@@ -1,0 +1,43 @@
+# Copy this folder to campaigns/<campaign-name>/ for every joined campaign.
+campaign:
+  name: ""
+  url: ""                      # the Content Rewards campaign page
+  joined_on: ""                # YYYY-MM-DD
+  deadline: ""
+  approved_by_owner: false     # must be true before any clipping starts
+
+payout:
+  rate_per_1k_views_usd: 0
+  budget_left_usd: 0
+  min_payout_usd: 0
+  max_payout_per_clip_usd: 0
+  platform_fee_pct: 10         # check against Whop's terms
+
+sources:
+  provided_files: []           # Drive / Dropbox links from the brief
+  allowed_channels: []         # only if the brief says "clip from my channel"
+  date_range: { from: "", to: "" }
+  video_list: []
+  authorising_text: |          # paste the exact campaign text that allows clipping
+
+
+platforms_allowed: []          # youtube, tiktok, instagram, x, facebook
+
+clip:
+  min_seconds: 15
+  max_seconds: 90
+  required_hashtags: []
+  required_mentions: []
+  required_credit_text: ""
+  caption_style: ""
+  required_intro: ""
+  required_outro: ""
+  banned_styles: []            # e.g. "no reaction overlays", "no AI voiceover"
+
+music:
+  mode: none                   # none | campaign_track | royalty_free
+  campaign_track: { file: "", start: "", volume_db: -20, length: "" }
+
+assets_dir: assets/            # logos, overlays, fonts from the brief
+
+questions_for_owner: []        # anything unclear or missing goes here, no guessing

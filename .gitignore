@@ -1,0 +1,13 @@
+.env
+secrets/
+client_secret*.json
+token*.json
+*.pickle
+campaigns/*/source/
+campaigns/*/clips/
+outputs/
+data/
+vendor/
+.venv/
+__pycache__/
+.DS_Store
