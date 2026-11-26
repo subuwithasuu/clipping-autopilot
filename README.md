@@ -16,7 +16,7 @@ Separate from `pinterest-autopilot`.
 |---|---|---|
 | 1 | Campaign intake, `campaigns/<name>/rules.yaml`, official source files | template ready |
 | 2 | Transcribe + score 15–90s moments (Gemini) | not built |
-| 3 | Cut + edit 9:16 (PeakCut, opensource-clipping for 2+ speakers) | tools audited, not installed |
+| 3 | Cut + edit 9:16, hook-first (`docs/editing-spec.md`, `docs/style-guide.md`) | spec written, tools audited, not installed |
 | 4 | Quality gate against rules.yaml | not built |
 | 5 | Upload with spacing + daily caps | blocked on API approvals (see `docs/YOUR_TURN.md`) |
 | 6 | `posted.csv` log per campaign | not built |

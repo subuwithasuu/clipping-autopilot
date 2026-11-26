@@ -1,0 +1,28 @@
+# Hook-first editing settings (see docs/editing-spec.md). Tuned weekly from results.
+styles: [cold_open, bold_line, open_loop, reaction_first]
+style_weights: { cold_open: 1.0, bold_line: 1.0, open_loop: 1.0, reaction_first: 1.0 }
+
+hook_window_seconds: { min: 1, max: 3 }
+transition: { type: flash, seconds: 0.2 }      # flash | whoosh_zoom | zoom
+cold_open_min_peak_offset_s: 8
+
+overlay:
+  seconds: 2
+  words: { min: 5, max: 10 }
+  options_generated: 3
+  position: top_center
+  safe_top_pct: 12
+
+pacing:
+  max_silence_s: 0.35
+  remove_fillers: [um, uh, erm, "you know", "i mean"]
+  cut_every_s: { min: 2, max: 4 }
+  punch_in_scale: { min: 1.10, max: 1.15 }
+
+captions: { mode: word_by_word, highlight: [numbers, money, names, strong_verbs] }
+
+ending: { fade: false, prefer_loop_line: true }
+
+ab_test: { top_moments: 3, versions: 2 }
+
+quality_gate: { max_reedits: 2 }

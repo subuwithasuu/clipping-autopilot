@@ -32,7 +32,9 @@ clip:
   caption_style: ""
   required_intro: ""
   required_outro: ""
-  banned_styles: []            # e.g. "no reaction overlays", "no AI voiceover"
+  banned_styles: []            # e.g. "no reaction overlays", "no AI voiceover", "no effects"
+  hook_styles_allowed: [cold_open, bold_line, open_loop, reaction_first]
+  effects: { grade: light, texture: off, shake: peak_only, cut_blur: subtle }
 
 music:
   mode: none                   # none | campaign_track | royalty_free
