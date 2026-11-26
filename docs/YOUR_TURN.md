@@ -36,7 +36,7 @@ cd ~/"pro edit"/clipping-autopilot && cp -n .env.example .env && open -e .env
    Client ID and secret into `.env`. Used for the official live check, Get Clips and chat.
 
 ## Decide
-- **GitHub repo:** create `clipping-autopilot` as a **private** repo under subuwithasuu? (Answer yes/no; I won't push before that.)
+- **GitHub repo:** done, private at https://github.com/subuwithasuu/clipping-autopilot
 - **Where it runs:** downloading, live recording and rendering run on **your Mac** (it has to be on and awake during
   streams and the daily run). GitHub's free runners have no GPU, a 6-hour limit, and YouTube often blocks downloads from
   their servers, so they can't do the live part. Colab is a manual extra for heavy batches.
