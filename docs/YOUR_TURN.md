@@ -8,7 +8,19 @@ Never paste a key or password into chat. Keys go into `clipping-autopilot/.env` 
 - 3 test clips approved by you (2026-11-27).
 - GitHub repo: private at https://github.com/subuwithasuu/clipping-autopilot
 
-## NOW: 4 clip accounts (about 30–45 min, all free)
+## Account status (2026-11-27)
+- Page name: **Scale Mindset Daily**, handle `@scalemindsetdaily` (free on YouTube and Instagram).
+- **YouTube: DONE.** Brand channel https://www.youtube.com/@scalemindsetdaily (channel UCPtFNvqOb65MjT-De6d18dA),
+  description + link to Wojo's YouTube published. Linking to Content Rewards: waiting for your Allow click.
+- **TikTok: not possible from India** (banned since 2020; a VPN would break our no-fake-location rule). Ask the
+  Wojo campaign if YouTube + Instagram + Facebook is OK (draft message below).
+- **Facebook Page + Instagram: your turn** (you're not logged in to Facebook in Chrome; signups need your codes).
+
+Draft message to Wojo's campaign (send only if you agree):
+> Hi! I'm clipping for your campaign from India, where TikTok is banned. I'll post every approved clip on
+> YouTube Shorts, Instagram Reels and Facebook Reels with your bio link. Is that OK without TikTok? Thanks!
+
+## Original plan: 4 clip accounts (about 30–45 min, all free)
 Content Rewards won't accept even a draft until a social account is linked. Wojo requires every clip on **all 4**.
 
 **Pick ONE page name and use it everywhere.** It must NOT look like Wojo's own account (no "Jason Wojo Official",
