@@ -1,0 +1,77 @@
+campaign:
+  name: Boxabl Official Clipping (Clip Farm)
+  url: https://contentrewards.com/c/campaigns/188c3e39-7850-4896-94df-e7a5be0cfec3
+  brief_doc: https://docs.google.com/document/d/1DP7iD-sndoSnaihYhwppziogPXi5ZT3OkTHiOQI__X0
+  content_doc: https://docs.google.com/document/d/1QwGNf5KW_ACPqlkLpVvraUXlM8-lJz170yz2YOuR-SE
+  joined_on: 2026-11-27
+  deadline: ""
+  approved_by_owner: false
+
+payout:
+  rate_per_1k_views_usd: 0.50
+  budget_total_usd: 85000
+  budget_left_usd: 60956           # 2026-11-27
+  min_payout_usd: 1.00
+  max_payout_per_clip_usd: 500
+  average_clipper_earnings_usd: 11.88
+
+sources:
+  provided_files:
+    - https://drive.google.com/file/d/1OnH2B5N-TaGyHqPdmT0uxdCeA-38FXry   # Elon Musk
+  allowed_channels: [https://www.youtube.com/@BOXABL/videos]
+  video_list:
+    - https://youtu.be/8JMrfSFQdpo   # Enes Yilmazer 15M
+    - https://youtu.be/eS-fnedN2yI   # Orkun Isitmak 6.3M
+    - https://youtu.be/uu5aORByttg   # Faze Rug 4.7M
+    - https://youtu.be/0Cdqs2Q1Vis   # Graham Stephan 3M
+    - https://youtu.be/7rX5cPQrx_s   # Airrack 2.3M
+    - https://youtu.be/5Lo54Lx7MCU   # 808 1.7M
+    - https://youtu.be/KrahQlLAz44   # Ellie in Space 1.3M
+    - https://youtu.be/3plLxp_7Jlo   # Irina Dee 904K
+    - https://youtu.be/JbS_VhA0rRo   # Casita Tour 1.6M
+    - https://youtu.be/IBV7eIH3Bdw   # Factory update
+    - https://youtu.be/b9erzF6LHKI
+    - https://youtu.be/9ThVUNGj3To
+    - https://youtu.be/rUArr8SWyf8
+    - https://youtu.be/Cz9cwL_fqTI   # NYSE interview
+  authorising_text: |
+    "You're clipping from a list of pre-approved YouTube videos." Content doc: "any of the content provided below is approved".
+
+platforms_allowed: [tiktok, instagram, youtube, x]
+
+workflow:
+  drafts_need_preapproval: false
+  share_audience_demographics: true
+
+audience:
+  target: at least 40% Tier 1 (US, UK, CA, AUS)
+
+clip:
+  min_seconds: 15
+  max_seconds: 90
+  required_mentions: ["@boxabl"]        # TikTok, IG, YT: tag in caption. X: tracking URL instead (still needed)
+  caption_must_mention: Boxabl / the Casita / foldable home / the factory
+  spelling: captions must spell "BOXABL" correctly
+  must_show: the whole Boxabl home, with "BOXABL" said or on screen when the home shows
+  hook: strong visual or celebrity face in the first 2s, no slow intro, no logo intro
+  captions: bold, story works with sound off
+  banned_styles:
+    - Kanye clips
+    - mentioning Boxabl stock or ticker
+    - raw uncut rips, low-effort slop, engagement bait unrelated to the home
+    - negativity toward Boxabl, the product or featured talent
+    - political or controversial content
+    - other brand watermarks
+    - story boosting, paid boosts, view bots
+    - same moment posted repeatedly
+  hook_styles_allowed: [cold_open, bold_line, open_loop, reaction_first]
+  effects: { grade: light, texture: off, shake: peak_only, cut_blur: subtle }
+
+music: { mode: royalty_free }
+
+optional:
+  affiliate: boxabl.com/affiliate ($1 per form, 3% per sale). Owner's choice, not set up.
+
+questions_for_owner:
+  - X needs a Boxabl tracking URL; where it comes from isn't in the brief yet. Skip X at first?
+  - 40% Tier-1 audience is required; same US-targeting question as Jason Wojo.

@@ -1,0 +1,67 @@
+campaign:
+  name: Jason Wojo Clipping | Coach & Mentor | Viral Clips
+  url: https://contentrewards.com/c/campaigns/401f9458-d426-47fb-9f8f-83002a162cb5
+  guidelines_doc: https://docs.google.com/document/d/14SbflPvmzOFIlFfQfbqICfi5auiyJGe0lVUpyR322W4
+  joined_on: 2026-11-27
+  deadline: ""                     # none stated; ends when budget runs out
+  approved_by_owner: false
+
+payout:
+  rate_per_1k_views_usd: 1.50
+  budget_total_usd: 4000
+  budget_left_usd: 3247            # 2026-11-27
+  min_payout_usd: 1.00
+  max_payout_per_clip_usd: 500
+  min_views_for_approval: 1000
+
+sources:
+  provided_files: []
+  allowed_channels: [https://www.youtube.com/@JasonWojoOfficial]
+  video_list:
+    - https://www.youtube.com/watch?v=IovzboQ2-tU
+    - https://www.youtube.com/watch?v=wl5Jh-IaQQs
+    - https://www.youtube.com/watch?v=2B4NCIx-E18
+    - https://www.youtube.com/watch?v=qTlipFxrPPs
+    - https://www.youtube.com/watch?v=2PgDFN6QEig
+    - https://www.youtube.com/watch?v=fcBnncr-2R4
+  authorising_text: |
+    "Clip Jason Wojo's Content To Push More YouTube Subscribers: Clip From Podcasts, Events, Speeches, Keynotes,
+    YouTube Long Form and Front Facing Content Already!" SOP section 1: "Download content from the provided links."
+
+platforms_allowed: [tiktok, instagram, facebook, youtube]
+platforms_required_per_clip: [tiktok, instagram, facebook, youtube]   # SOP: post every approved video on ALL four
+
+workflow:
+  drafts_need_preapproval: true    # submit draft in Content Rewards, post only after approval
+  submit_link_after_posting: true
+
+audience:
+  target: United States only       # "not international bot views; refund required if bots found"
+
+clip:
+  min_seconds: 15
+  max_seconds: 90
+  required_mentions: ["@thejasonwojo"]
+  required_hashtags: []
+  recommended_hashtags: ["#Mindset", "#Entrepreneur", "#Business", "#Motivation", "#Success", "#JasonWojo"]
+  caption_style: short and engaging (e.g. "Most people will ignore this advice.")
+  bio_required: "Daily business & mindset clips from Jason Wojo 👇 Full videos on YouTube + link to youtube.com/@JasonWojoOfficial"
+  branding: match fonts and branding on @thejasonwojo Instagram; professional B2B look
+  hook: strong hook in first 1-3s
+  captions: accurate spelling, readable, well-timed, clean
+  quality: HD minimum, clear audio, no blur, no watermark overlap, fast pacing, no dead space
+  banned_styles:
+    - spelling errors in captions
+    - heavy cursing (a little is fine, not 10 curse words)
+    - misleading edits or fake quotes
+    - anything that hurts brand reputation
+    - overposting for views
+    - bot views, clipping agencies
+  hook_styles_allowed: [cold_open, bold_line, open_loop, reaction_first]
+  effects: { grade: light, texture: off, shake: off, cut_blur: subtle }   # clean B2B look
+
+music: { mode: none }
+
+questions_for_owner:
+  - Audience must be US. New accounts run from India mostly reach Indian viewers. OK to target US by English, US topics and US posting times (no VPN/fake location)?
+  - Need one dedicated account per platform (TikTok, Instagram, Facebook Page, YouTube) with the required bio.
