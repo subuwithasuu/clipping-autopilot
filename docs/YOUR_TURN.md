@@ -1,42 +1,47 @@
-# YOUR TURN: accounts and keys (step a)
+# YOUR TURN: accounts and keys
 
-Do these in one sitting (about 60–90 min). Everything is free. Never paste a key into chat: keys go into
-`clipping-autopilot/.env` on your Mac, which git ignores. To open it:
+Never paste a key or password into chat. Keys go into `clipping-autopilot/.env` with `zsh scripts/set_key.sh NAME`.
 
-```bash
-cd ~/"pro edit"/clipping-autopilot && cp -n .env.example .env && open -e .env
-```
+## Done
+- Gemini API key: in `.env` (tested OK) and in GitHub Secrets for this repo and the Pinterest repo (2026-11-27).
+- Content Rewards: signed in, joined Jason Wojo + BOXABL (2026-11-27).
+- 3 test clips approved by you (2026-11-27).
+- GitHub repo: private at https://github.com/subuwithasuu/clipping-autopilot
 
-## Needed now (for step b, the 3 test clips)
-1. **Gemini API key.** DONE 2026-11-27: in `.env` (tested OK) and in GitHub Secrets for this repo and the Pinterest repo.
-   You can reuse the Pinterest project's key, but a separate key keeps the free-tier limits apart.
-2. **Content Rewards account.** Sign in at contentrewards.com (Whop login). Join ONE business/podcast campaign and send me its
-   name. I'll write the 1-screen summary for you to approve.
-3. **One sample video** from that campaign's official files (or a video from a channel the brief names). Put it in
-   `clipping-autopilot/campaigns/<name>/source/`, or tell me the link from the brief.
+## NOW: 4 clip accounts (about 30–45 min, all free)
+Content Rewards won't accept even a draft until a social account is linked. Wojo requires every clip on **all 4**.
 
-## Needed for uploading (step c). You can do these now or later.
-4. **New YouTube channel** for business clips: youtube.com → profile → Create a channel (a Brand Account works under
-   your existing Google login).
-5. **Google Cloud project** (free) → enable "YouTube Data API v3" and "YouTube Analytics API" → OAuth consent screen
-   (External, add yourself as a user) → Credentials → OAuth client ID → *Desktop app* → Download JSON → save it as
-   `clipping-autopilot/secrets/client_secret.json`.
-   - Set the consent screen to **In production** (no Google review needed for your own use). In "Testing" mode the
-     login expires every 7 days and uploads stop.
-   - **Important:** uploads from an API project that hasn't passed Google's audit are **locked to private**, and locked
-     videos can't be made public later. Until the audit passes (free form, takes weeks, needs a privacy policy page),
-     the plan is: I prepare the clips, titles and schedule, and you bulk-upload them in YouTube Studio (about 10 min/week).
-6. **Instagram:** switch the account to Professional (Creator) and link it to a Facebook Page → developers.facebook.com →
-   create an app (Business type) → add Instagram product. While the app is in development mode it can post to accounts
-   with a role on the app, which yours does, so no App Review is needed. Put the App ID and secret in `.env`.
-7. **TikTok:** developers.tiktok.com → create an app → add the "Content Posting API". Until TikTok audits the app,
-   API posts can only be **private (only me)**. Same plan as YouTube: auto-upload once audited; until then I prepare the
-   files and you post from the TikTok app.
-8. **Twitch app** (only if a campaign is a Twitch streamer): dev.twitch.tv/console → Register application →
-   Client ID and secret into `.env`. Used for the official live check, Get Clips and chat.
+**Pick ONE page name and use it everywhere.** It must NOT look like Wojo's own account (no "Jason Wojo Official",
+no his photo as avatar). Good examples: `Agency Growth Clips`, `Scale Mindset Daily`, `Founder Clips HQ`.
 
-## Decide
-- **GitHub repo:** done, private at https://github.com/subuwithasuu/clipping-autopilot
-- **Where it runs:** downloading, live recording and rendering run on **your Mac** (it has to be on and awake during
-  streams and the daily run). GitHub's free runners have no GPU, a 6-hour limit, and YouTube often blocks downloads from
-  their servers, so they can't do the live part. Colab is a manual extra for heavy batches.
+**Bio for all 4** (Wojo's rule; the link is required):
+> Daily business & mindset clips from Jason Wojo 👇 Full videos on YouTube
+> https://www.youtube.com/@JasonWojoOfficial
+
+| # | Platform | Steps |
+|---|---|---|
+| 1 | **YouTube** | youtube.com → your picture → *Create a channel* → choose **"Use a custom name"** (a separate Brand Account under your Google login). Add the bio + link in *Customize channel*. |
+| 2 | **Instagram** | New account (Instagram app → *Add account*). Then *Settings → Account type → Switch to Professional → Creator*. Add bio + link. |
+| 3 | **Facebook** | facebook.com → *Pages → Create new Page* with the same name (Category: "Digital creator"). Add bio + link. Then in Instagram: *Settings → Accounts Center* → connect this Page. |
+| 4 | **TikTok** | New account (TikTok app → *Add account*). Add bio; the link field appears after switching to a Business account (*Settings → Account → Switch to Business*). |
+
+Codes, CAPTCHAs, phone checks and passwords are yours. I won't touch them.
+
+**Then link them in Content Rewards:** open the Jason Wojo campaign → *Submit clip* → *Link account* → pick each
+platform → log in and click *Allow*. Tell me when all 4 are linked and I'll submit the 3 clips as drafts, after your OK.
+
+## Audience (both campaigns want US viewers)
+- Set each new account's language to English. No VPN or fake location (that can void earnings).
+- I'll schedule posts for US evenings (6–10 pm ET = 4:30–8:30 am IST next day), so posting needs to be automatic.
+
+## LATER: automatic posting (step c)
+5. **Google Cloud project** (free) → enable "YouTube Data API v3" + "YouTube Analytics API" → OAuth consent screen
+   (External, set to **In production**) → Credentials → OAuth client ID → *Desktop app* → download JSON →
+   save as `clipping-autopilot/secrets/client_secret.json`.
+   Note: API uploads stay **locked private** until Google's audit passes (free, takes weeks). Until then: I prepare and
+   schedule, you bulk-upload in YouTube Studio (~10 min/week).
+6. **Meta app** (Instagram + Facebook Reels): developers.facebook.com → create app (Business) → add Instagram + Facebook
+   Pages products. Development mode is enough for your own accounts. App ID + secret via `scripts/set_key.sh`.
+7. **TikTok app**: developers.tiktok.com → create app → Content Posting API. Posts stay private until TikTok audits the
+   app; until then you post from the TikTok app.
+8. **Twitch app**: only if we add a Twitch streamer campaign.
