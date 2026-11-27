@@ -19,8 +19,8 @@ Never paste a key or password into chat. Keys go into `clipping-autopilot/.env` 
 - **Instagram: DONE.** Brand-new `@scalemindsetdaily` (bthesiblings10@gmail.com), Creator, bio set, following 0,
   connected to the Facebook Page. Old @thehandoverbook left unchanged (logged out in Chrome).
 - **Content Rewards links (2026-11-27):** Instagram ✅ Connected, YouTube ✅ Connected (Scale Mindset Daily),
-  Facebook ⏳ Verify: needs a public Reel on the Page with caption code CR-QOC4LN, then paste its link.
-  Ready-made welcome Reel: assets/brand/welcome_reel.mp4 (waiting for your OK to post).
+  Facebook ✅ Connected (@scale-mindset-daily), verified with the public welcome Reel
+  https://www.facebook.com/reel/1169213479090218 (caption code CR-QOC4LM).
 
 Draft message to Wojo's campaign (send only if you agree):
 > Hi! I'm clipping for your campaign from India, where TikTok is banned. I'll post every approved clip on
