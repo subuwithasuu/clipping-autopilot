@@ -1,4 +1,4 @@
-# Scheduled task: post approved clips (not active yet)
+# Scheduled task: post approved clips (ACTIVE since 2026-11-27, Auto mode)
 
 Creating this scheduled task was blocked by Claude Code's permission check (2026-11-27), because it would publish
 to public accounts unattended. To turn it on, allow `mcp__scheduled-tasks__create_scheduled_task` (approve the
