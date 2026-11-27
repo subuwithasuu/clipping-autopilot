@@ -81,12 +81,14 @@ def analyse(src, t0, t1, sw, sh):
         _, fs = det.detect(f)
         if fs is not None and len(fs):
             best = max(fs, key=lambda x: x[2] * x[3])
-            faces.append((t, (best[0] + best[2] / 2) * sw / w, (best[1] + best[3] / 2) * sh / h))
+            faces.append((t, (best[0] + best[2] / 2) * sw / w, (best[1] + best[3] / 2) * sh / h, best[3] * sh / h))
     cuts.append(t1 + 1)
     shots = []
     for a, b in zip(cuts, cuts[1:]):
-        fx = [x for t, x, _ in faces if a <= t < b]
-        fy = [y for t, _, y in faces if a <= t < b]
+        fx = [x for t, x, _, _ in faces if a <= t < b]
+        fy = [y for t, _, y, _ in faces if a <= t < b]
+        fh = [hh for t, _, _, hh in faces if a <= t < b]
+        FACE_H[a] = float(np.median(fh)) if fh else sh * 0.25
         shots.append((a, b, float(np.median(fx)) if fx else None, float(np.median(fy)) if fy else None))
     last = (sw / 2, sh / 3)
     out = []
@@ -98,6 +100,7 @@ def analyse(src, t0, t1, sw, sh):
     return out
 
 
+FACE_H = {}                     # shot start -> face height in source px
 LOGO = (0.0, 0.0, 0.20, 0.17)  # source show's logo corner (fraction of frame); kept out of every crop
 
 
@@ -220,7 +223,28 @@ def main():
 
     # 4. pass 2: overlays
     fcap = ImageFont.truetype(FONT, 74)
-    fhook = ImageFont.truetype(FONT, 76)
+    fhook = ImageFont.truetype(FONT, 68)
+    # hook position: top safe area unless that covers the face, then just below the face
+    probe_d = ImageDraw.Draw(Image.new("RGB", (W, H)))
+    n_lines = len(wrap(probe_d, m["hook_text"].upper(), fhook, 900))
+    hook_h = n_lines * 100
+    face_top, face_bot, out_t2 = H, 0, 0.0
+    for s, e, tag, z in edl:
+        if out_t2 > 2.6:
+            break
+        cw_, ch_, cx_, cy_ = crop_for(shots, (s + e) / 2, sw, sh, z)
+        sx, sy = next(((x, y) for a_, b_, x, y in shots if a_ <= (s + e) / 2 < b_), (sw / 2, sh / 3))
+        fh = next((FACE_H.get(a_, sh * 0.25) for a_, b_, x, y in shots if a_ <= (s + e) / 2 < b_), sh * 0.25)
+        face_top = min(face_top, (sy - fh * 0.75 - cy_) * H / ch_)
+        face_bot = max(face_bot, (sy + fh * 0.65 - cy_) * H / ch_)
+        out_t2 += e - s
+    cap_top = H * 0.68 - 30
+    if 240 + hook_h < face_top - 10:
+        hook_y = 240
+    elif face_bot + 30 + hook_h < cap_top:
+        hook_y = int(face_bot + 30)
+    else:
+        hook_y = int(cap_top - hook_h - 10)
     hook_lines = None
     hook_until = 2.2 if style != "open_loop" else 2.6
     dec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", inter, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"],
@@ -245,12 +269,12 @@ def main():
         if t < hook_until:
             if hook_lines is None:
                 hook_lines = wrap(d, m["hook_text"].upper(), fhook, 900)
-            y = 300
+            y = hook_y
             for ln in hook_lines:
                 tw = d.textlength(ln, font=fhook)
-                d.rounded_rectangle([(W - tw) / 2 - 26, y - 12, (W + tw) / 2 + 26, y + 92], 18, fill=(255, 255, 255, 245))
+                d.rounded_rectangle([(W - tw) / 2 - 24, y - 10, (W + tw) / 2 + 24, y + 84], 16, fill=(255, 255, 255, 250))
                 d.text(((W - tw) / 2, y), ln, font=fhook, fill=(10, 10, 10))
-                y += 112
+                y += 100
         # captions
         live = [x for x in timeline if x["s"] <= t < x["chunk_end"]]
         if live:

@@ -9,6 +9,7 @@ import json
 import os
 import re
 import sys
+import time
 
 import yaml
 from dotenv import load_dotenv
@@ -20,18 +21,28 @@ load_dotenv(os.path.join(ROOT, ".env"))
 MODELS = ["gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite", "gemini-flash-latest"]  # same as Pinterest
 
 
+def clean_w(w):
+    return re.sub(r"[^\w$]", "", w).lower()
+
+
 def ask(client, prompt, schema):
+    """Try each model; on a free-tier rate limit (429) wait once and retry before moving on."""
     last = None
     for m in MODELS:
-        try:
-            r = client.models.generate_content(
-                model=m, contents=prompt,
-                config=types.GenerateContentConfig(response_mime_type="application/json", response_schema=schema,
-                                                   temperature=0.4))
-            return json.loads(r.text)
-        except Exception as e:  # noqa: BLE001 - try the next model
-            last = e
-            print(f"  {m} failed: {str(e)[:160]}", file=sys.stderr)
+        for attempt in range(2):
+            try:
+                r = client.models.generate_content(
+                    model=m, contents=prompt,
+                    config=types.GenerateContentConfig(response_mime_type="application/json",
+                                                       response_schema=schema, temperature=0.4))
+                return json.loads(r.text)
+            except Exception as e:  # noqa: BLE001 - retry or try the next model
+                last = e
+                print(f"  {m} failed: {str(e)[:120]}", file=sys.stderr)
+                if "429" in str(e) and attempt == 0:
+                    time.sleep(25)
+                    continue
+                break
     raise SystemExit(f"Gemini failed: {last}")
 
 
@@ -39,18 +50,60 @@ def fmt(t):
     return f"{int(t // 60)}:{t % 60:05.2f}"
 
 
+def merge_fragments(words):
+    """Whisper splits numbers like "$80" ",000" or "3" "%": glue them back into one caption word."""
+    out = []
+    for w in words:
+        if out and re.match(r"^[,.]?\d|^%|^,\d", w["w"]) and re.search(r"\d$", out[-1]["w"]) \
+                and w["s"] - out[-1]["e"] < 0.3 and re.match(r"^[,.%]", w["w"]):
+            out[-1] = {**out[-1], "w": out[-1]["w"] + w["w"], "e": w["e"]}
+        else:
+            out.append(dict(w))
+    return out
+
+
+END = re.compile(r"[.?!][\"')\]]*$")
+
+
+def snap(words, start, end, payoff_at):
+    """Start on a sentence start (back up to 6s, else forward); end at the end of the payoff sentence."""
+    idx = [i for i, w in enumerate(words) if start - 0.3 <= w["s"] <= end + 0.3]
+    if not idx:
+        return None
+    i0, i1 = idx[0], idx[-1]
+    if i0 > 0 and not END.search(words[i0 - 1]["w"]):
+        back = next((j for j in range(i0 - 1, -1, -1)
+                     if END.search(words[j]["w"]) or words[i0]["s"] - words[j]["s"] > 6), None)
+        if back is not None and END.search(words[back]["w"]) and words[i0]["s"] - words[back + 1]["s"] <= 6:
+            i0 = back + 1
+        else:
+            fwd = next((j for j in range(i0, i1) if END.search(words[j]["w"])), None)
+            if fwd is not None and words[fwd + 1]["s"] - words[i0]["s"] <= 6:
+                i0 = fwd + 1
+    # end: finish the sentence that contains the payoff, unless the clip would get too short
+    pay = next((j for j in range(i0, len(words)) if words[j]["s"] >= payoff_at - 0.2), i1)
+    stop = next((j for j in range(pay, min(len(words), pay + 60)) if END.search(words[j]["w"])), None)
+    if stop is not None and words[stop]["e"] - words[i0]["s"] >= 15:
+        i1 = stop
+    elif not END.search(words[i1]["w"]):
+        nxt = next((j for j in range(i1, min(len(words), i1 + 25)) if END.search(words[j]["w"])), i1)
+        i1 = nxt
+    return words[i0: i1 + 1]
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("transcript"); ap.add_argument("rules"); ap.add_argument("out")
     ap.add_argument("--exclude", nargs="*", default=[], help="ranges in minutes, e.g. 16.3-17.45")
     ap.add_argument("--n", type=int, default=3)
+    ap.add_argument("--reuse-raw", action="store_true", help="reuse OUT.raw.json candidates instead of asking again")
     a = ap.parse_args()
 
     tr = json.load(open(a.transcript))
     rules = yaml.safe_load(open(a.rules))
     excl = [tuple(float(x) * 60 for x in r.split("-")) for r in a.exclude]
-    words = [w for s in tr["segments"] for w in s["words"]
-             if not any(lo <= w["s"] <= hi for lo, hi in excl)]
+    words = merge_fragments([w for s in tr["segments"] for w in s["words"]
+                             if not any(lo <= w["s"] <= hi for lo, hi in excl)])
     segs = [s for s in tr["segments"] if not any(lo <= s["start"] <= hi for lo, hi in excl)]
     lines = "\n".join(f"[{fmt(s['start'])}-{fmt(s['end'])}] {s['text']}" for s in segs)
     clip = rules["clip"]
@@ -80,32 +133,36 @@ Guest (the person we promote): Jason Wojo, founder of Wojo Media (paid ads agenc
 Campaign rules: B2B brand, professional, no misleading edits or fake quotes, no heavy cursing, nothing that hurts
 the guest's reputation. Audience: US entrepreneurs, coaches, agency owners.
 
-Find the {a.n} best standalone clips ({clip['min_seconds']}-60 seconds, ideally 30-50s) where JASON WOJO is speaking.
-Score each 1-10 on: hook strength of its single strongest line, complete point/story, energy, quotable line,
-surprise (without being misleading).
-For each clip:
-- start/end in seconds: start at a sentence start, end right after the payoff (no trailing filler).
-- hook_line: the single strongest sentence INSIDE the clip, with hook_start/hook_end seconds (2-5s long).
+Find the {a.n * 2} best standalone clips ({clip['min_seconds']}-60 seconds, ideally 30-50s) where JASON WOJO is
+speaking. They must not overlap. Score each 1-10 on: hook strength of its single strongest line, complete
+point/story, energy, quotable line, surprise (without being misleading).
+For each clip (ALL times as total seconds from the start, e.g. 12:30.50 -> 750.5):
+- start/end: start at a sentence start, end right after the payoff (no trailing filler).
+- hook_line: the single strongest sentence INSIDE the clip, with hook_start/hook_end (2-5s long).
 - payoff_at: the time the hook/question is answered inside the clip, and payoff_line.
-- hook_style: use each of cold_open, bold_line, open_loop exactly once across the {a.n} clips, matching each clip:
-  cold_open only if the hook line is at least 8s after start; open_loop only if the payoff is in the last 30%.
-- hook_texts: 3 different on-screen hook texts, 5-10 words each, that match what is actually said
-  (no invented numbers, claims or promises). Plain words, no emojis, no hashtags.
+- hook_style: the best fit for this clip. cold_open only if the hook line is at least 8s after start;
+  open_loop only if the payoff is in the last 30%; otherwise bold_line. Try to give a mix of all three.
+- hook_texts: 3 different on-screen hook texts, 5-10 words each, that only restate what is actually said
+  (no invented numbers, claims, promises or generalisations beyond the speaker's words). Plain words, no emojis.
 - title: short post caption (campaign style, e.g. "Most people will ignore this advice.").
-Return the {a.n} clips best first.
+Return them best first.
 
 TRANSCRIPT (timestamps m:ss.ss):
 {lines}"""
-    print("asking Gemini for moments...", file=sys.stderr)
-    moments = ask(client, prompt, moment_schema)["moments"][: a.n]
+    if a.reuse_raw and os.path.exists(a.out + ".raw.json"):
+        moments = json.load(open(a.out + ".raw.json"))
+    else:
+        print("asking Gemini for moments...", file=sys.stderr)
+        moments = ask(client, prompt, moment_schema)["moments"][: a.n * 2]
+        json.dump(moments, open(a.out + ".raw.json", "w"), indent=1)
 
     out = []
     for i, m in enumerate(moments):
-        cw = [w for w in words if m["start"] - 0.3 <= w["s"] <= m["end"] + 0.3]
+        cw = snap(words, m["start"], m["end"], m["payoff_at"])
         if not cw:
             continue
-        # snap to word boundaries
         m["start"], m["end"] = cw[0]["s"], cw[-1]["e"]
+        m["hook_start"] = max(m["hook_start"], m["start"])
         # truth check + spelling fix + key words, in one call
         check_schema = {"type": "OBJECT", "properties": {
             "hook_checks": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
@@ -113,38 +170,97 @@ TRANSCRIPT (timestamps m:ss.ss):
                 "reason": {"type": "STRING"}}}},
             "words": {"type": "ARRAY", "items": {"type": "STRING"}},
             "key_word_indices": {"type": "ARRAY", "items": {"type": "INTEGER"}},
-            "misleading_risk": {"type": "STRING"}},
-            "required": ["hook_checks", "words", "key_word_indices", "misleading_risk"]}
+            "misleading_risk": {"type": "STRING"},
+            "changes": {"type": "ARRAY", "items": {"type": "STRING"}}},
+            "required": ["hook_checks", "words", "key_word_indices", "misleading_risk", "changes"]}
         wl = [w["w"] for w in cw]
         cprompt = f"""Clip transcript (word list, {len(wl)} words): {json.dumps(wl)}
 
 1. For each hook text below, say if it is FAITHFUL to what is said in this clip (no overstatement, no invented
    facts), and rate its scroll-stopping strength 1-10: {json.dumps(m['hook_texts'])}
 2. Return "words": the SAME {len(wl)} words in the same order, with spelling, capitalisation and punctuation
-   fixed for on-screen captions (names: "Wojo", "Wojo Media", "William"). Never merge, split, add or drop words.
+   fixed for on-screen captions. The speech recogniser often mishears NAMES: correct any misheard name of a
+   well-known person, company or product to its real spelling (e.g. a famous entrepreneur's surname), and
+   "Wojo", "Wojo Media", "William". Write money as digits ($80,000); when the unit is clear from context
+   (e.g. revenue in millions) write it so a viewer reads it right ($3M). Never merge, split, add or drop words.
    Fillers like "um"/"uh" stay as they are (the editor removes them).
+   Also list every word you changed in "changes" as "old -> new".
 3. key_word_indices: up to 8 indices of words worth highlighting (numbers, money, strong verbs, key nouns).
 4. misleading_risk: "none" or a one-line note if this clip could be read out of context."""
         chk = ask(client, cprompt, check_schema)
-        fixed = chk["words"] if len(chk["words"]) == len(wl) else wl
+        if len(chk["words"]) == len(wl):
+            fixed = chk["words"]
+        else:                       # apply the listed corrections in order instead
+            fixed, pos = list(wl), 0
+            for c in chk.get("changes", []):
+                if "->" not in c:
+                    continue
+                old, new = (x.strip() for x in c.split("->", 1))
+                j = next((k for k in range(pos, len(fixed)) if fixed[k] == old), None)
+                if j is not None and new and " " not in new:
+                    fixed[j], pos = new, j + 1
+            chk["words"] = fixed
+        for k in range(1, len(fixed)):          # "$3M million" -> "$3 million" (and "$1M to" before it)
+            if re.match(r"(?i)million", fixed[k]) and re.match(r"^\$\d+M$", fixed[k - 1]):
+                for j in range(max(0, k - 4), k):
+                    if re.match(r"^\$\d+M$", fixed[j]):
+                        fixed[j] = fixed[j][:-1]
+        # end on the payoff line if it is inside the clip
+        tail = [clean_w(x) for x in m["payoff_line"].split()][-3:]
+        cwn = [clean_w(w["w"]) for w in cw]
+        hit = next((k + len(tail) - 1 for k in range(len(cwn) - len(tail), -1, -1) if cwn[k:k + len(tail)] == tail), None)
+        if hit is not None and cw[hit]["e"] - cw[0]["s"] >= 15 and hit < len(cw) - 1:
+            cw, fixed = cw[: hit + 1], fixed[: hit + 1]
+            m["end"] = cw[-1]["e"]
+            chk["key_word_indices"] = [k for k in chk["key_word_indices"] if k <= hit]
         good = [h for h in chk["hook_checks"] if h.get("faithful")]
         if not good:
-            print(f"  clip {i+1}: no faithful hook text, skipped", file=sys.stderr)
+            print(f"  clip {i+1}: no faithful hook text, skipped: "
+                  + "; ".join(f"{h['text']} -> {h['reason']}" for h in chk["hook_checks"]), file=sys.stderr)
             continue
         best = max(good, key=lambda h: h.get("strength", 0))
         m.update({
             "hook_text": best["text"], "hook_checks": chk["hook_checks"],
-            "misleading_risk": chk["misleading_risk"],
+            "misleading_risk": chk["misleading_risk"], "spelling_changes": chk.get("changes", []),
             "words": [{"w": f, "s": w["s"], "e": w["e"], "p": w["p"]} for f, w in zip(fixed, cw)],
             "key_words": [k for k in chk["key_word_indices"] if 0 <= k < len(cw)],
-            "spelling_fixed": len(chk["words"]) == len(wl),
+            "spelling_fixed": True,
         })
         if not (m["start"] <= m["payoff_at"] <= m["end"] + 0.5):
             m["payoff_warning"] = "payoff outside clip"
         out.append(m)
-        print(f"clip {i+1}: {fmt(m['start'])}-{fmt(m['end'])} ({m['end']-m['start']:.0f}s) {m['hook_style']}: "
+        print(f"candidate {i+1}: {fmt(m['start'])}-{fmt(m['end'])} ({m['end']-m['start']:.0f}s) {m['hook_style']}: "
               f"\"{m['hook_text']}\"", file=sys.stderr)
-    json.dump(out, open(a.out, "w"), indent=1)
+        if len(out) >= a.n * 2:
+            break
+
+    # keep the best n, preferring a different hook style for each (spec: 3 samples, 3 styles)
+    def total(m):
+        return sum(m["scores"].values())
+    out = [m for m in out if "payoff_warning" not in m and 12 <= m["end"] - m["start"] <= 75]
+    out.sort(key=total, reverse=True)
+    picked, styles = [], set()
+    for m in out:
+        if m["hook_style"] not in styles:
+            picked.append(m); styles.add(m["hook_style"])
+    for m in out:                                   # fill up if a style had no candidate
+        if len(picked) >= a.n:
+            break
+        if m not in picked:
+            picked.append(m)
+    picked = picked[: a.n]
+    missing = [s for s in ("cold_open", "bold_line", "open_loop") if s not in {m["hook_style"] for m in picked}]
+    for m in picked:                                # re-assign a duplicate style if the clip allows it
+        if missing and sum(1 for x in picked if x["hook_style"] == m["hook_style"]) > 1:
+            s = missing[0]
+            rel_hook = m["hook_start"] - m["start"]
+            rel_pay = (m["payoff_at"] - m["start"]) / max(m["end"] - m["start"], 1)
+            if (s == "cold_open" and rel_hook >= 8) or (s == "open_loop" and rel_pay >= 0.7) or s == "bold_line":
+                m["hook_style"] = missing.pop(0)
+    for m in picked:
+        print(f"PICKED {fmt(m['start'])}-{fmt(m['end'])} {m['hook_style']} score {total(m)}: \"{m['hook_text']}\"",
+              file=sys.stderr)
+    json.dump(picked, open(a.out, "w"), indent=1)
 
 
 if __name__ == "__main__":
