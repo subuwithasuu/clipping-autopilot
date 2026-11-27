@@ -8,7 +8,7 @@ cd ~/"pro edit"/clipping-autopilot && cp -n .env.example .env && open -e .env
 ```
 
 ## Needed now (for step b, the 3 test clips)
-1. **Gemini API key.** https://aistudio.google.com/apikey → Create API key → paste it after `GEMINI_API_KEY=` in `.env`.
+1. **Gemini API key.** DONE 2026-11-27: in `.env` (tested OK) and in GitHub Secrets for this repo and the Pinterest repo.
    You can reuse the Pinterest project's key, but a separate key keeps the free-tier limits apart.
 2. **Content Rewards account.** Sign in at contentrewards.com (Whop login). Join ONE business/podcast campaign and send me its
    name. I'll write the 1-screen summary for you to approve.
