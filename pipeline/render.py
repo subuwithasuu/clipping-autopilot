@@ -15,6 +15,8 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
+import graphics
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 W, H, FPS = 1080, 1920, 24000 / 1001
 FONT = os.path.join(ROOT, "assets/fonts/Lato-Black.ttf")
@@ -153,6 +155,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("src"); ap.add_argument("moments"); ap.add_argument("index", type=int); ap.add_argument("out")
     ap.add_argument("--style")
+    ap.add_argument("--layout", choices=["full", "split"], default="full")
+    ap.add_argument("--beats", help="beats.json from plan_beats.py (split layout)")
     a = ap.parse_args()
     m = json.load(open(a.moments))[a.index]
     style = a.style or m["hook_style"]
@@ -222,7 +226,18 @@ def main():
             x["chunk_end"] = min(c_end, c[-1]["e"] + 0.6)
 
     # 4. pass 2: overlays
-    fcap = ImageFont.truetype(FONT, 74)
+    split = a.layout == "split"
+    PANEL_H, BAND_Y = 864, 330
+    beats, beat_times = [], [0.0]
+    if split:
+        beats = json.load(open(a.beats))
+        beat_times = []
+        for k, b in enumerate(beats):
+            hits = [x["s"] for x in timeline if x["i"] >= b["start_word"] and x["tag"] == "main"]
+            beat_times.append(0.0 if k == 0 or not hits else min(hits))
+        for k in range(1, len(beat_times)):       # keep order, at least 1.2 s per beat
+            beat_times[k] = max(beat_times[k], beat_times[k - 1] + 1.2)
+    fcap = ImageFont.truetype(FONT, 64 if split else 74)
     fhook = ImageFont.truetype(FONT, 68)
     # hook position: top safe area unless that covers the face, then just below the face
     probe_d = ImageDraw.Draw(Image.new("RGB", (W, H)))
@@ -264,9 +279,21 @@ def main():
         t = f / FPS
         img = Image.frombuffer("RGB", (W, H), buf)
         img = img.copy()
+        cap_y = int(H * 0.68)
+        if split:
+            # top: animated graphic panel; bottom: speaker band (face sits ~40% into the band)
+            bi = max(k for k, bt in enumerate(beat_times) if bt <= t + 1e-6)
+            panel = graphics.draw_panel(beats[bi], t - beat_times[bi], t, (W, PANEL_H),
+                                        since_cut=(t - beat_times[bi]) if bi else None)
+            canvas = Image.new("RGB", (W, H))
+            canvas.paste(panel, (0, 0))
+            canvas.paste(img.crop((0, BAND_Y, W, BAND_Y + H - PANEL_H)), (0, PANEL_H))
+            img = canvas
+            ImageDraw.Draw(img).line([(0, PANEL_H), (W, PANEL_H)], fill=(96, 165, 250), width=3)
+            cap_y = PANEL_H + 40
         d = ImageDraw.Draw(img, "RGBA")
         # hook overlay (top safe area, from frame 0 so it reads with sound off)
-        if t < hook_until:
+        if t < hook_until and not split:
             if hook_lines is None:
                 hook_lines = wrap(d, m["hook_text"].upper(), fhook, 900)
             y = hook_y
@@ -283,7 +310,7 @@ def main():
             items = [(x, x["w"].upper()) for x in chunk]
             space = d.textlength(" ", font=fcap)
             total = sum(d.textlength(s, font=fcap) for _, s in items) + space * (len(items) - 1)
-            x0, y0 = (W - total) / 2, int(H * 0.68)
+            x0, y0 = (W - total) / 2, cap_y
             for x, s in items:
                 tw = d.textlength(s, font=fcap)
                 if x is cur_word:
