@@ -1,0 +1,48 @@
+name: Post clip now (Instagram + Facebook)
+
+# Run from the GitHub mobile app: Actions > "Post clip now" > Run workflow.
+# Only run for a clip the brand has APPROVED. Then paste the links into Content Rewards within 30 minutes.
+on:
+  workflow_dispatch:
+    inputs:
+      clip:
+        description: "Clip name in the 'clips' release (e.g. wojo_clip_1)"
+        required: true
+      only:
+        description: "Post to: both, ig or fb"
+        required: false
+        default: both
+      dry_run:
+        description: "Dry run (check tokens only, post nothing)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: post-clip
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch clip and caption from the 'clips' release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download clips --pattern "${{ inputs.clip }}.mp4" --pattern "${{ inputs.clip }}.txt" --dir work
+          ls -la work
+      - name: Post
+        env:
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+        run: |
+          ARGS=""
+          [ "${{ inputs.only }}" = "ig" ] && ARGS="--only ig"
+          [ "${{ inputs.only }}" = "fb" ] && ARGS="--only fb"
+          [ "${{ inputs.dry_run }}" = "true" ] && ARGS="$ARGS --dry-run"
+          python3 scripts/post_meta.py "work/${{ inputs.clip }}.mp4" "work/${{ inputs.clip }}.txt" $ARGS
