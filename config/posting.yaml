@@ -1,0 +1,20 @@
+# Posting rules (owner approved auto-posting of brand-approved clips on 2026-11-27)
+auto_post_approved: true          # only clips whose draft is APPROVED in Content Rewards
+never_post:
+  - drafts that are pending, need changes or were rejected
+  - the same clip twice to one account
+accounts:
+  instagram: scalemindsetdaily
+  facebook_page: "61596844117351"   # Scale Mindset Daily
+  youtube: scalemindsetdaily        # API uploads locked private until Google audit -> post via YouTube Studio
+schedule:
+  timezone: America/New_York
+  windows: ["18:00-22:00"]          # US evening = 04:30-08:30 IST next day
+  max_posts_per_day_per_account: 3
+  min_gap_minutes: 90
+after_posting:
+  - submit each live link in Content Rewards (Submissions)
+  - append platform, URL, time, hook style to campaigns/<name>/posted.csv
+audience:
+  follow_accounts: false            # never follow anyone (owner: no Indian accounts; target US/UK)
+  use_vpn: false
