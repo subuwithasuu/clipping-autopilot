@@ -11,13 +11,16 @@ Never paste a key or password into chat. Keys go into `clipping-autopilot/.env` 
 ## Account status (2026-11-27)
 - Page name: **Scale Mindset Daily**, handle `@scalemindsetdaily` (free on YouTube and Instagram).
 - **YouTube: DONE.** Brand channel https://www.youtube.com/@scalemindsetdaily (channel UCPtFNvqOb65MjT-De6d18dA),
-  description + link to Wojo's YouTube published. Linking to Content Rewards: waiting for your Allow click.
+  description + link to Wojo's YouTube published. Linked to Content Rewards.
 - **TikTok: not possible from India** (banned since 2020; a VPN would break our no-fake-location rule). Ask the
   Wojo campaign if YouTube + Instagram + Facebook is OK (draft message below).
 - **Facebook: DONE.** New Page "Scale Mindset Daily" (Digital creator), bio + Wojo link + website set:
   https://www.facebook.com/profile.php?id=61596844117351 . Old Pages/profiles untouched.
-- **Instagram: in progress.** Brand-new account `@scalemindsetdaily` with bthesiblings10@gmail.com (separate from
-  the old accounts). Old @thehandoverbook left unchanged (logged out in Chrome).
+- **Instagram: DONE.** Brand-new `@scalemindsetdaily` (bthesiblings10@gmail.com), Creator, bio set, following 0,
+  connected to the Facebook Page. Old @thehandoverbook left unchanged (logged out in Chrome).
+- **Content Rewards links (2026-11-27):** Instagram ✅ Connected, YouTube ✅ Connected (Scale Mindset Daily),
+  Facebook ⏳ Verify: needs a public Reel on the Page with caption code CR-QOC4LN, then paste its link.
+  Ready-made welcome Reel: assets/brand/welcome_reel.mp4 (waiting for your OK to post).
 
 Draft message to Wojo's campaign (send only if you agree):
 > Hi! I'm clipping for your campaign from India, where TikTok is banned. I'll post every approved clip on
