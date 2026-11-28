@@ -32,4 +32,5 @@ jobs:
           a=$(age metrics.yml); [ "$a" -ge 1380 ] && start metrics.yml "$a"
           a=$(age health.yml);  [ "$a" -ge 360 ]  && start health.yml "$a"
           a=$(age learn.yml);   [ "$dow" = 1 ] && [ "$(date -u +%H)" -ge 4 ] && [ "$a" -ge 8640 ] && start learn.yml "$a"
+          a=$(age trends.yml);  [ "$dow" = 7 ] && [ "$(date -u +%H)" -ge 6 ] && [ "$a" -ge 8640 ] && start trends.yml "$a"
           echo done

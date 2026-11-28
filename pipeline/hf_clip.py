@@ -1,0 +1,231 @@
+"""Full-frame HyperFrames clip engine: one 1080x1920 composition per clip, layouts change through the clip.
+
+Inputs come from render.py (after cutting/cropping the speaker footage) and plan_edit.py (the edit plan):
+  speaker video (9:16, already cut), word timeline in output time, caption chunks, duration, plan segments.
+Each plan segment has a layout (config/formats.yaml vocabulary):
+  speaker_full   speaker fills the frame; punch-ins on key words
+  speaker_card   speaker full + a glass card with the beat graphic between the chin and the captions
+  graphic_full   full-screen animated graphic while the voice continues (speaker hidden)
+  kinetic_text   full-screen words of the line being spoken, word by word, in sync
+  pip            graphic on top, speaker in a rounded card bottom-right
+  split          graphic panel on top, speaker band below (only when a campaign needs it)
+Layout changes are animated (0.4 s expo moves of the speaker frame, zoom-blur graphic entrances, light streak).
+Captions are word-by-word with the spoken word highlighted, and move to fit each layout.
+The beat graphics reuse hf_panel.py (odometers, rings, bars, flows, checklists, quotes).
+
+render_clip(...) -> renders video with HyperFrames, then muxes the original cut audio (loudness -14 LUFS).
+"""
+from __future__ import annotations
+
+import html
+import json
+import os
+import shutil
+import subprocess
+import tempfile
+from pathlib import Path
+
+import hf_panel
+
+ROOT = Path(__file__).resolve().parent.parent
+W, H, FPS = 1080, 1920, 30
+PANEL_W, PANEL_H = 1080, 864
+BEAT_LAYOUTS = {"speaker_card", "graphic_full", "pip", "split"}
+FACE_LAYOUTS = {"speaker_full", "speaker_card", "pip", "split"}
+
+# where things go per layout (1080x1920; Reels/Shorts UI covers roughly the top 230 px and bottom 384 px)
+BOX = {   # beat graphic box: top-left x, y, scale of the 1080x864 panel
+    "graphic_full": (-108, 290, 1.2), "pip": (0, 200, 0.86), "split": (0, 0, 1.0), "speaker_card": (238, 990, 0.56),
+}
+SPK = {   # speaker frame: x, y, scale, radius, opacity
+    "speaker_full": (0, 0, 1, 0, 1), "speaker_card": (0, 0, 1, 0, 1), "graphic_full": (0, 0, 1, 0, 0),
+    "kinetic_text": (0, 0, 1, 0, 0), "pip": (735, 985, 0.29, 120, 1), "split": (0, 534, 1, 0, 1),
+}
+CAP = {   # captions: y, x shift, scale
+    "speaker_full": (1260, 0, 1), "speaker_card": (895, 0, 0.92), "graphic_full": (1390, 0, 1),
+    "kinetic_text": (1330, 0, 0.9), "pip": (1250, -175, 0.78), "split": (905, 0, 0.9),
+}
+
+CLIP_CSS = """
+#spk { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; transform-origin: 0 0; overflow: hidden; }
+#punch { position: absolute; inset: 0; transform-origin: 50% 35%; }
+#v { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; object-fit: cover; }
+#spkframe { position: absolute; inset: 0; border: 0 solid #60a5fa; box-sizing: border-box; pointer-events: none; }
+.gbg { position: absolute; inset: 0; opacity: 0; }
+.gbg .bg2 { position: absolute; inset: 0; background: radial-gradient(120% 70% at 50% 60%, #12204a 0%, #0a1024 55%, #070b18 100%); }
+.gbg .grid { width: 1280px; height: 2120px; }
+.gbg .glow { left: 240px; top: 560px; width: 600px; height: 600px; }
+.layer { position: absolute; inset: 0; }
+.box { position: absolute; width: 1080px; height: 864px; transform-origin: 0 0; }
+.box.card { border-radius: 40px; background: rgba(9,14,32,.82); border: 2px solid rgba(96,165,250,.55);
+  box-shadow: 0 20px 60px rgba(0,0,0,.5), 0 0 40px rgba(37,99,235,.35); overflow: hidden; }
+.box.paneltop { background: #070b18; }
+.box .scene { padding: 40px 60px; }
+.box.paneltop .scene { padding-top: 230px; }
+.kt { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 10px 26px;
+  position: absolute; left: 80px; right: 80px; top: 420px; height: 900px; font-family: Anton; font-size: 128px;
+  line-height: 1.05; text-transform: uppercase; text-align: center; }
+.kt .kw { display: inline-block; color: #f5f7fc; }
+.kt .kw.key { color: #60a5fa; }
+#caps { position: absolute; left: 0; top: 0; width: 1080px; transform-origin: 50% 0; }
+.cap { position: absolute; left: 0; top: 0; width: 1080px; display: flex; justify-content: center; }
+.cap .row { display: flex; gap: 18px; font-family: LatoBlack; font-size: 66px; text-transform: uppercase; }
+.cap .cw { display: inline-block; padding: 4px 14px; border-radius: 14px; color: #fff; background-color: rgba(37,99,235,0);
+  text-shadow: 0 4px 0 #000, 0 0 3px #000, 3px 3px 0 #000, -3px -3px 0 #000, 3px -3px 0 #000, -3px 3px 0 #000; }
+.cap .cw.key { color: #93c5fd; }
+.flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
+.progress.top { top: 0; bottom: auto; }
+"""
+
+
+def esc(s) -> str:
+    return html.escape(str(s or ""), quote=True)
+
+
+def segment_times(plan: list[dict], timeline: list[dict], dur: float) -> list[dict]:
+    """Plan segments are anchored to word indexes; turn them into output times."""
+    segs, prev = [], 0.0
+    for k, sgm in enumerate(plan):                 # first occurrence of the word after the previous segment
+        w = sgm.get("from_word", 0)                # (a cold open repeats the hook words later)
+        t = 0.0 if k == 0 else next((x["s"] for x in timeline if x["i"] >= w and x["s"] >= prev), dur)
+        prev = t
+        segs.append({**sgm, "t": round(t, 3)})
+    segs = [s for k, s in enumerate(segs) if k == 0 or s["t"] < dur - 0.4]
+    for k in range(1, len(segs)):                         # monotonic, at least 1.0 s each
+        segs[k]["t"] = max(segs[k]["t"], segs[k - 1]["t"] + 1.0)
+    segs = [s for s in segs if s["t"] < dur - 0.4]
+    for k, s in enumerate(segs):
+        s["end"] = round(segs[k + 1]["t"] if k + 1 < len(segs) else dur, 3)
+    return segs
+
+
+def build(project: Path, speaker_mp4: str, timeline: list[dict], chunks: list[list[dict]], dur: float,
+          segs: list[dict], cold_end: float = 0.0, hook_text: str = "") -> Path:
+    project.mkdir(parents=True, exist_ok=True)
+    (project / "fonts").mkdir(exist_ok=True)
+    for f in ("Anton-Regular.ttf", "Lato-Black.ttf"):
+        shutil.copy(ROOT / "assets" / "fonts" / f, project / "fonts" / f)
+    shutil.copy(ROOT / "assets" / "vendor" / "gsap.min.js", project / "gsap.min.js")
+    shutil.copy(speaker_mp4, project / "speaker.mp4")
+
+    beats_meta, gsecs, ktsecs, capsecs = [], [], [], []
+    for k, s in enumerate(segs):
+        lay = s["layout"]
+        ln = max(0.2, s["end"] - s["t"])
+        if lay in BEAT_LAYOUTS and s.get("beat"):
+            bi = len(beats_meta)
+            x, y, sc = BOX[lay]
+            cls = "box card" if lay == "speaker_card" else ("box paneltop" if lay == "split" else "box")
+            beats_meta.append({"t": s["t"], "len": round(ln, 3), "type": s["beat"].get("type", "keyword")})
+            gsecs.append(f'<section id="s{bi}" class="clip layer" data-start="{s["t"]}" data-duration="{ln:.3f}" '
+                         f'data-track-index="3"><div class="{cls}" style="left:{x}px;top:{y}px;transform:scale({sc})">'
+                         f'<div class="scene"><div class="inner">{hf_panel.beat_html(s["beat"], bi)}</div></div></div>'
+                         f'</section>')
+        if lay == "kinetic_text" and k == 0 and hook_text:
+            # opening: the hook line itself, readable on frame 0 (thumbnail, sound off); captions run below it
+            hw = hook_text.split()
+            spans = "".join(f'<span class="kw hk{" key" if j == len(hw) - 1 else ""}" data-t="{0.06 * j:.3f}">'
+                            f'{esc(w)}</span>' for j, w in enumerate(hw))
+            ktsecs.append(f'<section id="kt{k}" class="clip layer" data-start="{s["t"]}" data-duration="{ln:.3f}" '
+                          f'data-track-index="4"><div class="kt">{spans}</div></section>')
+        elif lay == "kinetic_text":
+            ws = [x for x in timeline if s["t"] <= x["s"] < s["end"]][:12]
+            spans = "".join(f'<span class="kw{" key" if x["key"] else ""}" data-t="{x["s"]:.3f}">{esc(x["w"])}</span>'
+                            for x in ws)
+            ktsecs.append(f'<section id="kt{k}" class="clip layer" data-start="{s["t"]}" data-duration="{ln:.3f}" '
+                          f'data-track-index="4"><div class="kt">{spans}</div></section>')
+    for c, chunk in enumerate(chunks):
+        st = chunk[0]["s"]
+        en = chunk[-1].get("chunk_end", chunk[-1]["e"] + 0.3)
+        if en - st < 0.05:
+            continue
+        ends = [chunk[j + 1]["s"] for j in range(len(chunk) - 1)] + [en]   # highlight until the next word starts
+        words = "".join(f'<span class="cw{" key" if x["key"] else ""}" data-t="{x["s"]:.3f}" data-e="'
+                        f'{e:.3f}">{esc(x["w"].upper())}</span>' for x, e in zip(chunk, ends))
+        capsecs.append(f'<section id="c{c}" class="clip cap" data-start="{st:.3f}" data-duration="{en - st:.3f}" '
+                       f'data-track-index="5"><div class="row">{words}</div></section>')
+
+    lay_js = [{"t": s["t"], "end": s["end"], "layout": s["layout"]} for s in segs]
+    punch = [round(x["s"], 3) for x in timeline if x["key"]]
+    clip_js = f"""
+const SEGS = {json.dumps(lay_js)}, SPK = {json.dumps(SPK)}, CAP = {json.dumps(CAP)};
+const PUNCH = {json.dumps(punch)}, COLD = {cold_end:.3f};
+const GBG = new Set(["graphic_full", "kinetic_text", "pip"]);
+SEGS.forEach((s, k) => {{
+  const [x, y, sc, r, op] = SPK[s.layout], [cy, cx, cs] = CAP[s.layout];
+  const d = k === 0 ? 0 : 0.4, at = k === 0 ? 0 : s.t - 0.05;
+  tl.to("#spk", {{ x: x, y: y, scale: sc, borderRadius: r, opacity: op, duration: d, ease: "expo.inOut" }}, at);
+  tl.to("#spkframe", {{ borderWidth: s.layout === "pip" ? 10 : 0, duration: d }}, at);
+  tl.to(".gbg", {{ opacity: GBG.has(s.layout) ? 1 : 0, duration: d * 0.8, ease: "power2.out" }}, at);
+  tl.to("#caps", {{ y: cy, x: cx, scale: cs, opacity: cs ? 1 : 0, duration: d, ease: "expo.inOut" }}, at);
+  if (k > 0 && s.layout !== SEGS[k - 1].layout)
+    tl.fromTo(".streak", {{ opacity: 0.9, x: -300 }}, {{ opacity: 0, x: 300, duration: 0.3, ease: "power2.out", immediateRender: false }}, s.t);
+}});
+// punch-ins on key words while the speaker is full screen (alternate 1.0 / 1.07, at most every 1.8 s)
+let lastP = -9, big = false;
+PUNCH.forEach(t => {{
+  const s = SEGS.find(g => t >= g.t && t < g.end);
+  if (!s || (s.layout !== "speaker_full" && s.layout !== "speaker_card") || t - lastP < 1.8) return;
+  big = !big; lastP = t;
+  tl.to("#punch", {{ scale: big ? 1.07 : 1.0, duration: 0.22, ease: "power3.out" }}, t);
+}});
+document.querySelectorAll(".cap").forEach(c => {{
+  tl.fromTo(c.querySelector(".row"), {{ y: 26, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.16, ease: "power3.out" }}, +c.dataset.start);
+  c.querySelectorAll(".cw").forEach(w => {{
+    tl.set(w, {{ backgroundColor: "rgba(37,99,235,1)", color: "#ffffff" }}, +w.dataset.t);
+    tl.set(w, {{ backgroundColor: "rgba(37,99,235,0)", color: w.classList.contains("key") ? "#93c5fd" : "#ffffff" }},
+      Math.min(+w.dataset.e, +c.dataset.start + +c.dataset.duration - 0.02));
+  }});
+}});
+document.querySelectorAll(".kt .kw").forEach(w => {{
+  if (w.classList.contains("hk")) {{   // hook words: on screen from frame 0 (thumbnail), small settle
+    tl.fromTo(w, {{ y: 14 }}, {{ y: 0, duration: 0.4, ease: "back.out(2)" }}, +w.dataset.t);
+    return;
+  }}
+  tl.fromTo(w, {{ y: 60, opacity: 0, scale: 1.3, filter: "blur(8px)" }},
+    {{ y: 0, opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.28, ease: "back.out(2)" }}, Math.max(0, +w.dataset.t - 0.06));
+}});
+if (COLD > 0) tl.fromTo(".flash", {{ opacity: 0.85 }}, {{ opacity: 0, duration: 0.18, immediateRender: false }}, COLD);
+window.__timelines["clip"] = tl;
+"""
+    beat_js = hf_panel.JS.replace("__BEATS__", json.dumps(beats_meta)).replace("__DUR__", f"{dur:.3f}")
+    beat_js = beat_js.replace('window.__timelines["panel"] = tl;', "")
+    doc = f"""<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width={W}, height={H}"/>
+<title>clip</title><script src="gsap.min.js"></script><style>{hf_panel.CSS}{CLIP_CSS}</style></head>
+<body>
+<div id="root" data-composition-id="clip" data-start="0" data-width="{W}" data-height="{H}" data-fps="{FPS}"
+  data-duration="{dur:.3f}">
+  <div class="gbg"><div class="bg2"></div><div class="grid"></div><div class="glow"></div></div>
+  <div id="spk"><div id="punch"><video id="v" src="speaker.mp4" muted data-start="0" data-duration="{dur:.3f}"></video></div>
+    <div id="spkframe"></div></div>
+  {''.join(gsecs)}
+  {''.join(ktsecs)}
+  <div id="caps">{''.join(capsecs)}</div>
+  <div class="streak"></div><div class="grain"></div><div class="progress top"></div><div class="flash"></div>
+</div>
+<script>{beat_js}{clip_js}</script>
+</body></html>"""
+    (project / "index.html").write_text(doc, encoding="utf-8")
+    return project / "index.html"
+
+
+def render_clip(inter_mov: str, timeline, chunks, dur, segs_plan, out_mp4: str, cold_end=0.0,
+                keep_project: str | None = None, quality: str = "looks", hook_text: str = "") -> dict:
+    proj = Path(keep_project) if keep_project else Path(tempfile.mkdtemp(prefix="hfclip_"))
+    proj.mkdir(parents=True, exist_ok=True)
+    spk = proj / "speaker_src.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", inter_mov, "-an", "-c:v", "libx264", "-preset", "veryfast",
+                    "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(spk)], check=True)
+    segs = segment_times(segs_plan, timeline, dur)
+    build(proj, str(spk), timeline, chunks, dur, segs, cold_end, hook_text)
+    spk.unlink()
+    silent = str(proj / "video.mp4")
+    hf_panel.render(proj, silent, quality)
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", silent, "-i", inter_mov, "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k",
+                    "-ar", "48000", "-shortest", "-movflags", "+faststart", out_mp4], check=True)
+    if not keep_project:
+        shutil.rmtree(proj, ignore_errors=True)
+    face = sum(s["end"] - s["t"] for s in segs if s["layout"] in FACE_LAYOUTS) / max(dur, 0.1)
+    return {"segments": [{k: s[k] for k in ("t", "end", "layout")} for s in segs], "face_share": round(face, 2)}

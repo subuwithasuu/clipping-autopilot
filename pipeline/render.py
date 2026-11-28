@@ -157,6 +157,12 @@ def main():
     ap.add_argument("--style")
     ap.add_argument("--layout", choices=["full", "split"], default="full")
     ap.add_argument("--beats", help="beats.json from plan_beats.py (split layout)")
+    ap.add_argument("--engine", choices=["hf", "pil"], default="hf",
+                    help="hf = full-frame HyperFrames engine with a planned format (hf_clip.py + plan_edit.py); "
+                         "pil = old Python overlay renderer (full / split layouts)")
+    ap.add_argument("--plan", help="edit plan JSON from plan_edit.py (default: plan it now)")
+    ap.add_argument("--rules", help="campaign rules.yaml (format limits)")
+    ap.add_argument("--keep-project", help="keep the HyperFrames project folder here (debugging)")
     ap.add_argument("--panel", choices=["hf", "pil"], default="hf",
                     help="split-layout panel: hf = HyperFrames (hf_panel.py, default), pil = old graphics.py")
     a = ap.parse_args()
@@ -227,7 +233,31 @@ def main():
         for x in c:
             x["chunk_end"] = min(c_end, c[-1]["e"] + 0.6)
 
-    # 4. pass 2: overlays
+    # 4a. full-frame HyperFrames engine (default): plan the format, render everything in one composition
+    if a.engine == "hf":
+        import hf_clip
+        import plan_edit
+        import yaml
+        rules = yaml.safe_load(open(a.rules)) if a.rules else {}
+        if a.plan:
+            ed = json.load(open(a.plan))
+        else:
+            print("planning the edit...", file=sys.stderr)
+            ed = plan_edit.plan(m, timeline, dur, rules)
+            json.dump(ed, open(base + ".plan.json", "w"), indent=1)
+        print(f"format {ed['format_id']}; rendering with HyperFrames...", file=sys.stderr)
+        info = hf_clip.render_clip(inter, timeline, chunks, dur, ed["segments"], a.out, cold_end, a.keep_project,
+                                   hook_text=m["hook_text"])
+        os.remove(inter)
+        report = {"engine": "hf", "format_id": ed["format_id"], "style": style, "duration": round(dur, 2),
+                  "pieces": len(edl), "hook_text": m["hook_text"], **info,
+                  "payoff_in_clip": any(s - 0.5 <= m["payoff_at"] <= e + 0.5 for s, e, tag, z in edl if tag == "main"),
+                  "cold_open_s": round(cold_end, 2), "captions_words": len(timeline)}
+        json.dump(report, open(base + ".report.json", "w"), indent=1)
+        print(json.dumps(report))
+        return
+
+    # 4. pass 2: overlays (old PIL engine)
     split = a.layout == "split"
     PANEL_H, BAND_Y = 864, 330
     beats, beat_times = [], [0.0]

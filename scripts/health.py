@@ -32,8 +32,8 @@ ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
 REPO = os.environ.get("GITHUB_REPOSITORY") or "subuwithasuu/clipping-autopilot"
 WORKFLOWS = {"post-clip.yml": "Post clip now", "metrics.yml": "Daily views", "learn.yml": "Weekly learning",
-             "tick.yml": "Hourly tick"}
-EXPECT_MIN = {"metrics.yml": 26 * 60, "tick.yml": 4 * 60}       # alert if no run for this long (minutes)
+             "tick.yml": "Hourly tick", "trends.yml": "Weekly trend scout"}
+EXPECT_MIN = {"metrics.yml": 26 * 60, "tick.yml": 4 * 60, "trends.yml": 8 * 24 * 60}       # alert if no run for this long (minutes)
 
 try:
     from dotenv import load_dotenv

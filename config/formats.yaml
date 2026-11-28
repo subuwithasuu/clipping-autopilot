@@ -1,0 +1,46 @@
+# Format library: the edit patterns the planner (pipeline/plan_edit.py) can choose from.
+# scripts/trend_scout.py updates it every week from viral Shorts it actually watched (via Gemini), so new trending
+# formats get added and old ones fade. trend_score: 0-1, decays with a 21-day half-life unless seen again.
+# Layout vocabulary the engine (pipeline/hf_clip.py) can render:
+#   speaker_full   speaker fills the 9:16 frame, captions, punch-ins on emphasis
+#   graphic_full   full-screen animated graphic while the audio continues (numbers, lists, comparisons, flows)
+#   kinetic_text   full-screen word-by-word typography of the line being spoken
+#   speaker_card   speaker full + a floating glass card (stat / keyword) that never covers the face
+#   pip            full-screen graphic with the speaker in a rounded card in a lower corner
+#   split          top graphic / bottom speaker (only when a campaign or the content needs both all the time)
+half_life_days: 21
+formats:
+  - id: hook_kinetic_then_face
+    name: "Kinetic hook, then face"
+    trend_score: 0.7
+    source: seed
+    when: any clip with a strong one-line hook
+    recipe: "0-1.8s kinetic_text of the hook line (works muted) -> speaker_full; every 5-8s a graphic_full or
+      speaker_card beat when a number, list or contrast is said; last 2s speaker_full on the loop line"
+  - id: explainer_cutaways
+    name: "Talking head with full-screen explainer cutaways"
+    trend_score: 0.7
+    source: seed
+    when: the speaker explains a mechanism, process, or numbers
+    recipe: "speaker_full most of the time; each concept gets a 1.5-3s graphic_full (flow, compare, stat) while
+      the voice continues; never more than 8s without a visual change"
+  - id: pip_breakdown
+    name: "Graphic breakdown with speaker in picture-in-picture"
+    trend_score: 0.6
+    source: seed
+    when: lists, frameworks, step-by-step advice
+    recipe: "open speaker_full for the hook; switch to pip while a checklist/flow builds item by item in sync
+      with speech; return to speaker_full for the conclusion"
+  - id: stat_slam
+    name: "Number slam"
+    trend_score: 0.6
+    source: seed
+    when: the clip contains a surprising number or money figure
+    recipe: "open with graphic_full of the number (odometer) for 1.5s, then speaker_full saying it; repeat the
+      number as a speaker_card when it is mentioned again"
+  - id: split_info_panel
+    name: "Split screen info panel"
+    trend_score: 0.35
+    source: seed
+    when: only if the campaign requires the face on screen at all times, or two things must be seen together
+    recipe: "split for the whole clip; panel beats every 2-3s"

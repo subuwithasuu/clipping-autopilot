@@ -67,6 +67,16 @@ missing), YOUTUBE_API_KEY secret, cron-job.org tick for this repo.
 Watch: Gemini free quota is SHARED with Pinterest (429s seen 2026-11-28); a separate Gemini key/project for clipping
 would protect both. Phase 2 BUILT 2026-11-28: pipeline/hf_panel.py (HyperFrames panel, default in render.py split layout, ~50 s per
 clip on the M5). Sample campaigns/jason-wojo/clips/hf_2.mp4 passed frame_qc; sent to owner for OK on the look.
+Phase 2b BUILT 2026-11-28 (owner: "decent isn't enough, no fixed half-face, follow trending formats"):
+- pipeline/hf_clip.py = full-frame HyperFrames engine, DEFAULT in render.py (--engine hf). Layouts change through
+  the clip: speaker_full / speaker_card / graphic_full / kinetic_text / pip / split; hook text on frame 0; word
+  captions follow the layout; punch-ins; streak cuts. ~2 min render for 19 s. Old PIL path: --engine pil.
+- pipeline/plan_edit.py = Gemini edit planner: picks a format from config/formats.yaml (trend_score), honours
+  rules.yaml `format:` (allowed_layouts, face_min_share default 0.55), repairs the plan in code.
+- scripts/trend_scout.py + trends.yml (Sundays): YouTube Data API outlier Shorts across 16 niches -> Gemini watches
+  them -> formats.yaml updated (21-day half-life). Needs YOUTUBE_API_KEY. Claude task clipping-trend-research
+  (Sundays 10:30 IST, Auto mode) adds IG/TikTok web research; unbuildable patterns -> docs/engine-wishlist.md.
+- scripts/owner_setup.zsh = one command for the owner's key/permission steps.
 Next: phase 3 campaign scout + rules reader (Claude in Chrome, 1 Discover read/day), then phase 4/5.
 
 ## Open follow-ups

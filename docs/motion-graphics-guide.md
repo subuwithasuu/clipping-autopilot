@@ -57,3 +57,12 @@ per beat, lots of negative space.
   Frame 0 shows the hook fully readable (it's the thumbnail). Sample: campaigns/jason-wojo/clips/hf_2.mp4.
 - HyperFrames / Remotion are for premium one-off pieces and the long-form documentary channel
   (`cartoon-3d-short` skill for animated story shorts).
+
+## Engine v3 (2026-11-28): formats, not a fixed layout
+Owner: "half face, half graphic is not good unless the campaign requires it; follow what's trending".
+- Default engine `pipeline/hf_clip.py` renders the whole clip in HyperFrames and switches layouts with the speech.
+- `pipeline/plan_edit.py` chooses the format per clip from `config/formats.yaml`, which the weekly trend scout and
+  the weekly web-research task keep current. Campaign limits go in rules.yaml:
+  `format: {allowed_layouts: [...], face_min_share: 0.55, notes: "..."}`.
+- Ideas the engine can't render yet are collected in `docs/engine-wishlist.md` (e.g. big word behind the speaker
+  needs person segmentation).
