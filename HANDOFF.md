@@ -38,7 +38,7 @@ docs/style-guide.md, docs/motion-graphics-guide.md. Sample motion-graphics clip:
   Tested: tap → IG live 30 s, FB 46 s. Owner can run it from the GitHub mobile app.
 - YouTube: upload via YouTube Studio in Chrome (API uploads would be private-locked until Google audit).
 - Then submit links in Content Rewards → Drafts → Submit link (IG auto-detected; FB/YT paste).
-- Mac scheduled task `clipping-post-approved` is PAUSED on purpose (no unattended link submission).
+- Mac scheduled task `clipping-post-approved` ACTIVE again (owner OK 2026-11-28), 05:00 IST, one clip/day.
 
 ## Status right now
 - Wojo drafts: all 3 APPROVED. Clip 1 (Grant Cardone, open_loop) POSTED on IG + FB + YT and all links submitted
@@ -51,6 +51,12 @@ docs/style-guide.md, docs/motion-graphics-guide.md. Sample motion-graphics clip:
 - claude-mem 17.0.2 installed, observer = local Ollama (openai-compatible preset), telemetry off. If Ollama is down it
   silently falls back to the Claude login, so keep Ollama running. Optional: `npx claude-mem repair` for smart search.
 - Skill installed: ~/.claude/skills/cartoon-3d-short (animated story shorts, for the owner's other YouTube niches).
+
+## Full autopilot plan (2026-11-28)
+See docs/AUTOPILOT_PLAN.md. Owner decisions: Claude MAY use the owner's logged-in Chrome on Content Rewards
+(1 Discover read/day, drafts, link submits; joining = owner tap); YouTube via Mac helper Chrome; one clip/day.
+Task `clipping-post-approved` re-enabled 05:00 IST daily (posts next approved clip, submits links, emails owner if blocked).
+Next: build phase 1 (metrics + learn loop, hook critic, frame QC, tick + health + email).
 
 ## Open follow-ups
 1. Post clips 2 and 3 (spaced), each: workflow → submit IG/FB → YouTube Studio upload → submit.
