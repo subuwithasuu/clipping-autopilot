@@ -5,7 +5,18 @@ campaign:
   content_doc: https://docs.google.com/document/d/1QwGNf5KW_ACPqlkLpVvraUXlM8-lJz170yz2YOuR-SE
   joined_on: 2026-11-27
   deadline: ""
-  approved_by_owner: false
+  approved_by_owner: true          # owner joined 2026-11-27 (joining = approval)
+
+creator:
+  name: BOXABL (the foldable Casita home, its factory and featured creators)
+  about: "Clip the pre-approved videos; the home itself is the star. Say or show BOXABL when the home is on screen."
+  names: ["BOXABL", "Casita", "Galiano Tiramani", "Paolo Tiramani", "Elon Musk", "Enes Yilmazer", "Graham Stephan", "Airrack", "Faze Rug"]
+
+format:
+  allowed_layouts: [speaker_full, speaker_card, kinetic_text, graphic_full]
+  face_min_share: 0.75           # here "face" = the source footage: the whole home must be visible most of the time
+  notes: "The HOME is the hero: keep the footage on screen; graphics only as short cards (price, size, setup time)
+    that are said. Write BOXABL in caps. No stock/ticker talk, nothing negative, no politics."
 
 payout:
   rate_per_1k_views_usd: 0.50
@@ -73,5 +84,5 @@ optional:
   affiliate: boxabl.com/affiliate ($1 per form, 3% per sale). Owner's choice, not set up.
 
 questions_for_owner:
-  - X needs a Boxabl tracking URL; where it comes from isn't in the brief yet. Skip X at first?
+  - X skipped (we don't post on X).
   - 40% Tier-1 audience is required; same US-targeting question as Jason Wojo.

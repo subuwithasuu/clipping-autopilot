@@ -4,7 +4,17 @@ campaign:
   guidelines_doc: https://docs.google.com/document/d/14SbflPvmzOFIlFfQfbqICfi5auiyJGe0lVUpyR322W4
   joined_on: 2026-11-27
   deadline: ""                     # none stated; ends when budget runs out
-  approved_by_owner: false
+  approved_by_owner: true          # owner joined + approved drafts 2026-11-27
+
+creator:
+  name: Jason Wojo
+  about: "Founder of Wojo Media (paid ads agency), coach and mentor. Often a guest on podcasts (e.g. host William Stern)."
+  names: ["Jason Wojo", "Wojo", "Wojo Media", "William Stern", "Stern Talk", "Grant Cardone"]
+
+format:
+  allowed_layouts: [speaker_full, speaker_card, graphic_full, kinetic_text, pip]
+  face_min_share: 0.6
+  notes: "Professional B2B brand: premium-minimal graphics, no meme/chaotic effects."
 
 payout:
   rate_per_1k_views_usd: 1.50
