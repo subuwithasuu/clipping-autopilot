@@ -157,6 +157,8 @@ def main():
     ap.add_argument("--style")
     ap.add_argument("--layout", choices=["full", "split"], default="full")
     ap.add_argument("--beats", help="beats.json from plan_beats.py (split layout)")
+    ap.add_argument("--panel", choices=["hf", "pil"], default="hf",
+                    help="split-layout panel: hf = HyperFrames (hf_panel.py, default), pil = old graphics.py")
     a = ap.parse_args()
     m = json.load(open(a.moments))[a.index]
     style = a.style or m["hook_style"]
@@ -237,6 +239,19 @@ def main():
             beat_times.append(0.0 if k == 0 or not hits else min(hits))
         for k in range(1, len(beat_times)):       # keep order, at least 1.2 s per beat
             beat_times[k] = max(beat_times[k], beat_times[k - 1] + 1.2)
+        while len(beat_times) > 1 and beat_times[-1] > dur - 0.6:   # drop beats that would start at the very end
+            beat_times.pop(); beats.pop()
+    panel_dec = None
+    if split and a.panel == "hf":
+        import hf_panel
+        panel_mp4 = base + ".panel.mp4"
+        print("rendering HyperFrames panel...", file=sys.stderr)
+        hf_panel.build_and_render(beats, beat_times, dur + 0.1, panel_mp4)
+        panel_dec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", panel_mp4, "-vf", f"fps={FPS:.5f}",
+                                      "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE,
+                                     stderr=subprocess.DEVNULL)
+        panel_size = W * 864 * 3
+        last_panel = None
     fcap = ImageFont.truetype(FONT, 64 if split else 74)
     fhook = ImageFont.truetype(FONT, 68)
     # hook position: top safe area unless that covers the face, then just below the face
@@ -282,9 +297,15 @@ def main():
         cap_y = int(H * 0.68)
         if split:
             # top: animated graphic panel; bottom: speaker band (face sits ~40% into the band)
-            bi = max(k for k, bt in enumerate(beat_times) if bt <= t + 1e-6)
-            panel = graphics.draw_panel(beats[bi], t - beat_times[bi], t, (W, PANEL_H),
-                                        since_cut=(t - beat_times[bi]) if bi else None)
+            if panel_dec:
+                pbuf = panel_dec.stdout.read(panel_size)
+                if len(pbuf) == panel_size:
+                    last_panel = Image.frombuffer("RGB", (W, PANEL_H), pbuf).copy()
+                panel = last_panel
+            else:
+                bi = max(k for k, bt in enumerate(beat_times) if bt <= t + 1e-6)
+                panel = graphics.draw_panel(beats[bi], t - beat_times[bi], t, (W, PANEL_H),
+                                            since_cut=(t - beat_times[bi]) if bi else None)
             canvas = Image.new("RGB", (W, H))
             canvas.paste(panel, (0, 0))
             canvas.paste(img.crop((0, BAND_Y, W, BAND_Y + H - PANEL_H)), (0, PANEL_H))
@@ -328,6 +349,9 @@ def main():
         enc.stdin.write(img.tobytes())
         f += 1
     enc.stdin.close(); enc.wait(); dec.wait()
+    if panel_dec:
+        panel_dec.stdout.close(); panel_dec.wait()
+        os.remove(base + ".panel.mp4")
     os.remove(inter)
 
     report = {"style": style, "duration": round(dur, 2), "pieces": len(edl), "hook_text": m["hook_text"],

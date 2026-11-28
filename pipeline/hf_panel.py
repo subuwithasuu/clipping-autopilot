@@ -1,0 +1,318 @@
+"""HyperFrames top panel for split-screen clips (phase 2 upgrade of graphics.py).
+
+build_and_render(beats, beat_times, duration, out_mp4) writes a standalone HyperFrames composition
+(1080x864, the top panel of the 9:16 frame) and renders it with `npx hyperframes render`.
+render.py then stacks it above the face-tracked speaker band.
+
+Look (docs/motion-graphics-guide.md): near-black navy tinted to one accent blue, white type, Anton for big words,
+Lato Black for labels. A drifting grid, a breathing glow, film grain and a progress bar keep the panel alive.
+Every beat has its own move:
+  keyword   letters slam in from blur with a small squash, the accent word gets a light sweep
+  stat      odometer reels per digit with motion blur, a ring fills, then a landing pulse
+  compare   bars grow with a moving shine, values count up, the winner glows
+  flow      nodes pop on springs while an SVG connector draws between them
+  checklist rows rise, check marks draw on
+  quote     a big quote mark scales in, words rise one by one out of blur, an underline sweeps
+Between beats: a 0.25 s zoom-blur cut with a light streak.
+
+  python pipeline/hf_panel.py BEATS.json DURATION OUT.mp4 [--times 0,2.4,...]   (test on its own)
+"""
+from __future__ import annotations
+
+import html
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+W, H = 1080, 864
+FPS = 30
+
+
+def esc(s) -> str:
+    return html.escape(str(s or ""), quote=True)
+
+
+def accent_html(text: str, accent: str | None) -> str:
+    """Words as spans; the accent word gets the accent class."""
+    out = []
+    for w in str(text).split():
+        cls = "w acc" if accent and re.sub(r"\W", "", w).lower() == re.sub(r"\W", "", accent).lower() else "w"
+        out.append(f'<span class="{cls}">{esc(w)}</span>')
+    return " ".join(out)
+
+
+def fmt_value(v, prefix="", suffix="") -> str:
+    if v is None:
+        return ""
+    v = float(v)
+    s = f"{v:,.0f}" if v >= 100 or v == int(v) else f"{v:,.1f}"
+    return f"{prefix or ''}{s}{suffix or ''}"
+
+
+def reels(text: str) -> str:
+    """Odometer markup: each digit is a reel of 0-9 repeated 3 times; other characters are static."""
+    out = []
+    for ch in text:
+        if ch.isdigit():
+            cells = "".join(f"<i>{d % 10}</i>" for d in range(30))
+            out.append(f'<span class="reel" data-d="{ch}"><span class="strip">{cells}</span></span>')
+        else:
+            out.append(f'<span class="ch">{esc(ch)}</span>')
+    return "".join(out)
+
+
+def beat_html(b: dict, k: int) -> str:
+    t = b.get("type", "keyword")
+    kick = f'<div class="kicker">{esc(b.get("kicker"))}</div>' if b.get("kicker") else ""
+    if t == "stat":
+        return (f'<div class="stat">{kick}<div class="ring"><svg viewBox="0 0 200 200"><circle class="track" cx="100" '
+                f'cy="100" r="88"/><circle class="fill" cx="100" cy="100" r="88"/></svg></div>'
+                f'<div class="num">{reels(fmt_value(b.get("value"), b.get("prefix"), b.get("suffix")))}</div>'
+                f'<div class="label">{accent_html(b.get("text"), b.get("accent_word"))}</div></div>')
+    if t == "compare":
+        items = (b.get("items") or [])[:3]
+        mx = max([float(i.get("value") or 0) for i in items] + [1])
+        rows = "".join(
+            f'<div class="row"><div class="rl">{esc(i.get("label"))}</div><div class="bar">'
+            f'<div class="barfill" data-w="{max(0.06, float(i.get("value") or 0) / mx):.3f}"><div class="shine"></div>'
+            f'</div></div><div class="rv">{reels(fmt_value(i.get("value"), b.get("prefix"), b.get("suffix")))}</div></div>'
+            for i in items)
+        return f'<div class="compare"><div class="title">{accent_html(b.get("text"), b.get("accent_word"))}</div>{rows}</div>'
+    if t == "flow":
+        items = (b.get("items") or [])[:4]
+        nodes = "".join(f'<div class="node"><span>{esc(i.get("label"))}</span></div>' for i in items)
+        return (f'<div class="flow"><div class="title">{accent_html(b.get("text"), b.get("accent_word"))}</div>'
+                f'<div class="nodes n{len(items)}"><svg class="link" viewBox="0 0 1000 20" preserveAspectRatio="none">'
+                f'<line x1="40" y1="10" x2="960" y2="10"/></svg>{nodes}</div></div>')
+    if t == "checklist":
+        items = (b.get("items") or [])[:4]
+        rows = "".join(f'<div class="ck"><svg viewBox="0 0 40 40"><rect x="2" y="2" width="36" height="36" rx="9"/>'
+                       f'<path d="M10 21 L17 28 L30 13"/></svg><span>{esc(i.get("label"))}</span></div>' for i in items)
+        return f'<div class="check"><div class="title">{accent_html(b.get("text"), b.get("accent_word"))}</div>{rows}</div>'
+    if t == "quote":
+        return (f'<div class="quote"><div class="qm">&ldquo;</div><div class="qt">'
+                f'{accent_html(b.get("text"), b.get("accent_word"))}</div><div class="ul"></div></div>')
+    # keyword (default)
+    return f'<div class="keyword">{kick}<div class="big">{accent_html(b.get("text"), b.get("accent_word"))}</div></div>'
+
+
+CSS = """
+@font-face { font-family: Anton; src: url(fonts/Anton-Regular.ttf); }
+@font-face { font-family: LatoBlack; src: url(fonts/Lato-Black.ttf); }
+html, body { margin: 0; background: #070b18; }
+#root { position: relative; width: 100%; height: 100%; overflow: hidden; color: #f5f7fc;
+  font-family: LatoBlack, sans-serif; }
+.bg { position: absolute; inset: 0; background: radial-gradient(120% 90% at 50% 110%, #12204a 0%, #0a1024 55%, #070b18 100%); }
+.grid { position: absolute; left: -100px; top: -100px; width: 1280px; height: 1064px; opacity: .16;
+  background-image: linear-gradient(#60a5fa 1px, transparent 1px), linear-gradient(90deg, #60a5fa 1px, transparent 1px);
+  background-size: 72px 72px; }
+.glow { position: absolute; left: 290px; top: 230px; width: 500px; height: 500px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(37,99,235,.55) 0%, rgba(37,99,235,0) 70%); }
+.grain { position: absolute; inset: 0; opacity: .07; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' seed='7'/></filter><rect width='160' height='160' filter='url(%23n)'/></svg>"); }
+.progress { position: absolute; left: 0; bottom: 0; height: 6px; width: 1080px; background: #60a5fa;
+  transform-origin: 0 50%; box-shadow: 0 0 18px #60a5fa; }
+.streak { position: absolute; left: 0; top: 380px; width: 1080px; height: 90px; opacity: 0;
+  background: linear-gradient(90deg, transparent, rgba(147,197,253,.9), transparent); filter: blur(18px); }
+.scene { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  padding: 230px 70px 70px; box-sizing: border-box; }
+.inner { width: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.w { display: inline-block; }
+.acc { color: #60a5fa; background: linear-gradient(100deg, #60a5fa 30%, #e0f2fe 50%, #60a5fa 70%);
+  background-size: 300% 100%; background-position: 100% 0; -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent; }
+.kicker { font-size: 34px; letter-spacing: 6px; color: #93c5fd; text-transform: uppercase; margin-bottom: 18px; }
+.keyword .big { font-family: Anton; font-size: 118px; line-height: 1.02; text-transform: uppercase; max-width: 940px; }
+.stat { position: relative; display: flex; flex-direction: column; align-items: center; }
+.ring { position: absolute; top: 30px; width: 330px; height: 330px; opacity: .9; }
+.ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
+.ring circle { fill: none; stroke-width: 7; }
+.ring .track { stroke: rgba(96,165,250,.15); }
+.ring .fill { stroke: #60a5fa; stroke-dasharray: 553; stroke-dashoffset: 553; stroke-linecap: round; }
+.num { font-family: Anton; font-size: 170px; line-height: 1; display: flex; margin-top: 90px; height: 172px;
+  text-shadow: 0 0 40px rgba(96,165,250,.45); }
+.reel { display: inline-block; height: 1em; overflow: hidden; position: relative; }
+.strip { display: flex; flex-direction: column; }
+.strip i { font-style: normal; height: 1em; line-height: 1em; display: block; }
+.ch { display: inline-block; line-height: 1em; }
+.label { font-size: 46px; margin-top: 80px; max-width: 900px; line-height: 1.2; }
+.title { font-size: 56px; margin-bottom: 40px; line-height: 1.2; max-width: 940px; }
+.compare, .flow, .check { width: 100%; }
+.row { display: flex; align-items: center; gap: 22px; margin: 22px 0; }
+.rl { width: 300px; text-align: right; font-size: 34px; line-height: 1.1; color: #cbd5e1; }
+.bar { flex: 1; height: 64px; border-radius: 14px; background: rgba(96,165,250,.12); overflow: hidden; position: relative; }
+.barfill { position: absolute; left: 0; top: 0; bottom: 0; width: 100%; border-radius: 14px;
+  background: linear-gradient(90deg, #2563eb, #60a5fa); transform-origin: 0 50%; overflow: hidden; }
+.shine { position: absolute; top: 0; bottom: 0; width: 140px; left: -160px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,.55), transparent); }
+.rv { width: 230px; text-align: left; font-family: Anton; font-size: 56px; display: flex; height: 58px; }
+.nodes { position: relative; display: flex; justify-content: space-between; gap: 18px; }
+.link { position: absolute; left: 0; right: 0; top: 50%; width: 100%; height: 20px; margin-top: -10px; }
+.link line { stroke: #60a5fa; stroke-width: 4; stroke-dasharray: 1000; stroke-dashoffset: 1000; }
+.node { position: relative; flex: 1; display: flex; align-items: center; justify-content: center; min-height: 150px;
+  border-radius: 24px; padding: 14px; background: rgba(15,27,61,.92); border: 2px solid rgba(96,165,250,.6);
+  box-shadow: 0 0 30px rgba(37,99,235,.35); font-size: 36px; line-height: 1.15; }
+.ck { display: flex; align-items: center; gap: 28px; margin: 24px auto; width: 860px; text-align: left; font-size: 54px; }
+.ck svg { width: 72px; height: 72px; flex: none; }
+.ck rect { fill: rgba(37,99,235,.18); stroke: #60a5fa; stroke-width: 2.5; }
+.ck path { fill: none; stroke: #e0f2fe; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 40; stroke-dashoffset: 40; }
+.quote { position: relative; display: flex; flex-direction: column; align-items: center; }
+.qm { font-family: Anton; font-size: 260px; line-height: .6; color: #2563eb; height: 130px; }
+.qt { font-family: Anton; font-size: 92px; line-height: 1.08; max-width: 940px; text-transform: uppercase; }
+.ul { width: 520px; height: 8px; margin-top: 26px; border-radius: 4px; background: #60a5fa; transform-origin: 0 50%;
+  box-shadow: 0 0 20px #60a5fa; }
+"""
+
+JS = """
+const B = __BEATS__; const DUR = __DUR__;
+const tl = gsap.timeline({ paused: true });
+// ambient life over the whole clip
+tl.fromTo(".grid", { x: 0, y: 0 }, { x: -72, y: -72, duration: DUR, ease: "none" }, 0);
+tl.fromTo(".glow", { scale: 0.9, opacity: 0.7 }, { scale: 1.15, opacity: 1, duration: 2.2, ease: "sine.inOut",
+  yoyo: true, repeat: Math.max(0, Math.floor(DUR / 2.2) - 1) }, 0);
+tl.fromTo(".progress", { scaleX: 0 }, { scaleX: 1, duration: DUR, ease: "none" }, 0);
+
+function odometer(scope, at, dur) {
+  scope.querySelectorAll(".reel").forEach((r, i) => {
+    const d = +r.dataset.d, strip = r.querySelector(".strip");
+    tl.fromTo(strip, { y: "0em", filter: "blur(6px)" },
+      { y: -(20 + d) + "em", filter: "blur(0px)", duration: dur, ease: "power4.out" }, at + i * 0.06);
+  });
+}
+B.forEach((b, k) => {
+  const s = document.getElementById("s" + k), t0 = b.t, len = b.len;
+  const inner = s.querySelector(".inner");
+  // entrance cut (zoom-blur) and exit
+  const first = k === 0;   // frame 0 is the thumbnail and must read with sound off: no blur-in on the first beat
+  if (!first) {
+    tl.fromTo(inner, { scale: 1.18, filter: "blur(14px)", opacity: 0 },
+      { scale: 1, filter: "blur(0px)", opacity: 1, duration: 0.32, ease: "expo.out", immediateRender: false }, t0);
+    tl.fromTo(".streak", { opacity: 0.85, x: -300 },
+      { opacity: 0, x: 300, duration: 0.3, ease: "power2.out", immediateRender: false }, t0);
+  }
+  tl.fromTo(inner, { y: 0 }, { y: -14, duration: Math.max(len, 0.5), ease: "none" }, t0);   // slow drift, never still
+  if (len > 0.7) tl.to(inner, { opacity: 0, scale: 0.96, duration: 0.18, ease: "power2.in" }, t0 + len - 0.2);
+  const kick = s.querySelector(".kicker");
+  if (kick) tl.fromTo(kick, { opacity: 0, y: -24 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, t0 + 0.05);
+  const words = s.querySelectorAll(".big .w, .qt .w, .label .w, .title .w");
+  if (b.type === "keyword" && first) {
+    tl.fromTo(s.querySelector(".big"), { scale: 1.12 }, { scale: 1, duration: 0.6, ease: "back.out(2)" }, 0);
+  } else if (b.type === "keyword") {
+    tl.fromTo(words, { scale: 1.7, opacity: 0, filter: "blur(10px)", scaleY: 0.82 },
+      { scale: 1, scaleY: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(2.2)", stagger: 0.08 }, t0 + 0.08);
+  } else if (b.type === "quote") {
+    tl.fromTo(s.querySelector(".qm"), { scale: 0, rotation: -12 }, { scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2)" }, t0);
+    tl.fromTo(words, { y: 50, opacity: 0, filter: "blur(8px)" },
+      { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", stagger: 0.07 }, t0 + 0.15);
+    tl.fromTo(s.querySelector(".ul"), { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "expo.inOut" }, t0 + 0.2 + words.length * 0.07);
+  } else {
+    tl.fromTo(words, { y: 34, opacity: 0, filter: "blur(6px)" },
+      { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", stagger: 0.05 }, t0 + 0.1);
+  }
+  if (b.type === "stat") {
+    tl.fromTo(s.querySelector(".ring .fill"), { strokeDashoffset: 553 }, { strokeDashoffset: 60, duration: 1.1, ease: "power3.out" }, t0 + 0.1);
+    odometer(s.querySelector(".num"), t0 + 0.1, 1.0);
+    tl.fromTo(s.querySelector(".num"), { scale: 1 }, { scale: 1.08, duration: 0.14, yoyo: true, repeat: 1, ease: "power2.out" }, t0 + 1.25);
+  }
+  if (b.type === "compare") {
+    s.querySelectorAll(".row").forEach((r, i) => {
+      const f = r.querySelector(".barfill"), at = t0 + 0.25 + i * 0.22;
+      tl.fromTo(r, { x: -60, opacity: 0 }, { x: 0, opacity: 1, duration: 0.35, ease: "expo.out" }, at - 0.1);
+      tl.fromTo(f, { scaleX: 0 }, { scaleX: +f.dataset.w, duration: 0.9, ease: "power3.out" }, at);
+      tl.fromTo(r.querySelector(".shine"), { x: 0 }, { x: 1100, duration: 0.9, ease: "power2.inOut" }, at + 0.6);
+      odometer(r.querySelector(".rv"), at, 0.9);
+    });
+  }
+  if (b.type === "flow") {
+    tl.fromTo(s.querySelector(".link line"), { strokeDashoffset: 1000 }, { strokeDashoffset: 0, duration: 1.0, ease: "power2.inOut" }, t0 + 0.25);
+    tl.fromTo(s.querySelectorAll(".node"), { scale: 0.4, opacity: 0, y: 30 },
+      { scale: 1, opacity: 1, y: 0, duration: 0.5, ease: "back.out(2.4)", stagger: 0.28 }, t0 + 0.2);
+  }
+  if (b.type === "checklist") {
+    s.querySelectorAll(".ck").forEach((r, i) => {
+      const at = t0 + 0.25 + i * 0.35;
+      tl.fromTo(r, { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, at);
+      tl.fromTo(r.querySelector("path"), { strokeDashoffset: 40 }, { strokeDashoffset: 0, duration: 0.35, ease: "power2.out" }, at + 0.2);
+    });
+  }
+  const acc = s.querySelectorAll(".acc");
+  if (acc.length) tl.fromTo(acc, { backgroundPosition: "100% 0" }, { backgroundPosition: "0% 0", duration: 0.9, ease: "power2.inOut" }, t0 + 0.5);
+});
+window.__timelines["panel"] = tl;
+"""
+
+
+def build(beats: list[dict], times: list[float], duration: float, out_dir: Path) -> Path:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    (out_dir / "fonts").mkdir(exist_ok=True)
+    for f in ("Anton-Regular.ttf", "Lato-Black.ttf"):
+        shutil.copy(ROOT / "assets" / "fonts" / f, out_dir / "fonts" / f)
+    shutil.copy(ROOT / "assets" / "vendor" / "gsap.min.js", out_dir / "gsap.min.js")
+    scenes, meta = [], []
+    for k, b in enumerate(beats):
+        t0 = round(times[k], 3)
+        t1 = round(times[k + 1] if k + 1 < len(beats) else duration, 3)
+        ln = max(0.2, t1 - t0)
+        meta.append({"t": t0, "len": round(ln, 3), "type": b.get("type", "keyword")})
+        scenes.append(f'<section id="s{k}" class="clip scene" data-start="{t0}" data-duration="{ln:.3f}" '
+                      f'data-track-index="2"><div class="inner">{beat_html(b, k)}</div></section>')
+    doc = f"""<!doctype html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width={W}, height={H}"/>
+<title>panel</title><script src="gsap.min.js"></script><style>{CSS}</style></head>
+<body>
+<div id="root" data-composition-id="panel" data-start="0" data-width="{W}" data-height="{H}" data-fps="{FPS}"
+  data-duration="{duration:.3f}">
+  <div class="bg"></div><div class="grid"></div><div class="glow"></div>
+  {''.join(scenes)}
+  <div class="streak"></div><div class="grain"></div><div class="progress"></div>
+</div>
+<script>{JS.replace("__BEATS__", json.dumps(meta)).replace("__DUR__", f"{duration:.3f}")}</script>
+</body></html>"""
+    (out_dir / "index.html").write_text(doc, encoding="utf-8")
+    return out_dir / "index.html"
+
+
+def render(project: Path, out_mp4: str, quality: str = "looks") -> None:
+    r = subprocess.run(["npx", "-y", "hyperframes", "render", "--quality", quality, "--fps", str(FPS),
+                        "--output", os.path.abspath(out_mp4)], cwd=project, capture_output=True, text=True)
+    if r.returncode or not os.path.exists(out_mp4) or os.path.getsize(out_mp4) == 0:
+        raise RuntimeError(f"hyperframes render failed: {(r.stderr or r.stdout)[-1500:]}")
+
+
+def build_and_render(beats, times, duration, out_mp4, keep_project: str | None = None, quality="looks") -> str:
+    proj = Path(keep_project) if keep_project else Path(tempfile.mkdtemp(prefix="hfpanel_"))
+    build(beats, times, duration, proj)
+    render(proj, out_mp4, quality)
+    if not keep_project:
+        shutil.rmtree(proj, ignore_errors=True)
+    return out_mp4
+
+
+def main() -> int:
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("beats"); ap.add_argument("duration", type=float); ap.add_argument("out")
+    ap.add_argument("--times", help="comma list of beat start times (default: evenly spaced)")
+    ap.add_argument("--project", help="keep the HyperFrames project in this folder")
+    ap.add_argument("--quality", default="looks")
+    ap.add_argument("--build-only", action="store_true")
+    a = ap.parse_args()
+    beats = json.load(open(a.beats))
+    times = [float(x) for x in a.times.split(",")] if a.times else [a.duration * k / len(beats) for k in range(len(beats))]
+    if a.build_only:
+        print(build(beats, times, a.duration, Path(a.project or "work/hf_panel")))
+        return 0
+    build_and_render(beats, times, a.duration, a.out, a.project, a.quality)
+    print(a.out)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

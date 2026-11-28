@@ -50,6 +50,10 @@ per beat, lots of negative space.
 
 ## Pipeline mapping
 - Gemini plans the graphic beats per clip (type, text, numbers, timing) from the transcript → `beats.json`.
-- `pipeline/graphics.py` renders the beats with springs/odometers/bars in Python (fast, automatic, free).
+- `pipeline/hf_panel.py` (default since 2026-11-28) turns the beats into a HyperFrames composition (HTML + GSAP,
+  vendored in assets/vendor) and renders the 1080x864 top panel: odometer reels, ring fill, bars with shine,
+  SVG flow/check draw-on, zoom-blur cuts with a light streak, grid drift, glow, grain, progress bar. render.py
+  stacks it over the speaker band (`--layout split --beats B.json`; `--panel pil` = old `graphics.py`).
+  Frame 0 shows the hook fully readable (it's the thumbnail). Sample: campaigns/jason-wojo/clips/hf_2.mp4.
 - HyperFrames / Remotion are for premium one-off pieces and the long-form documentary channel
   (`cartoon-3d-short` skill for animated story shorts).
