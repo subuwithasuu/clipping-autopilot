@@ -1,0 +1,174 @@
+"""Weekly learning step: which clips won, which lost, and why. The next clips use the result.
+
+Reads state/metrics.csv (from metrics.py) and campaigns/*/posted.csv. Writes:
+  state/clip_scores.csv     one row per clip: views per platform, a relative score, its attributes
+  state/learnings.md        short rules the moment picker and hook critic read before every new clip
+  config/hooks.yaml         style_weights nudged toward the styles that win (slowly, bounded 0.5-2.0)
+  state/report.md           the weekly table (it goes in the health email only when you need to act)
+
+Needs at least MIN_CLIPS clips that are 48 h old before it changes anything. Until then it only reports.
+
+  python scripts/learn.py
+  python scripts/learn.py --no-ai     # skip the Gemini summary
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import glob
+import json
+import os
+import re
+import statistics
+import sys
+from collections import defaultdict
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE = ROOT / "state"
+HOOKS = ROOT / "config" / "hooks.yaml"
+MIN_CLIPS = 3          # clips aged >= MATURE_H needed before anything changes
+MATURE_H = 48
+sys.path.insert(0, str(ROOT / "pipeline"))
+
+
+def latest_metrics() -> dict:
+    """(clip_id, platform) -> latest snapshot row."""
+    best: dict = {}
+    f = STATE / "metrics.csv"
+    if not f.exists():
+        return best
+    for r in csv.DictReader(open(f, encoding="utf-8")):
+        k = (r["clip_id"], r["platform"])
+        if k not in best or r["checked_at"] > best[k]["checked_at"]:
+            best[k] = r
+    return best
+
+
+def clip_attrs() -> dict:
+    attrs = {}
+    for f in glob.glob(str(ROOT / "campaigns" / "*" / "posted.csv")):
+        for r in csv.DictReader(open(f, encoding="utf-8")):
+            a = attrs.setdefault(r["clip_id"], {"campaign": Path(f).parent.name, **{
+                k: r.get(k, "") for k in ("hook_style", "hook_text", "length_s", "posted_at", "source_video")}})
+            a.setdefault("platforms", []).append(r["platform"])
+    return attrs
+
+
+def score_clips(metrics: dict, attrs: dict) -> list[dict]:
+    """Relative score = mean over platforms of views / that platform's median views (1.0 = typical)."""
+    per_plat = defaultdict(list)
+    for (cid, plat), r in metrics.items():
+        per_plat[plat].append(int(r["views"] or 0))
+    med = {p: max(statistics.median(v), 1) for p, v in per_plat.items()}
+    rows = []
+    for cid, a in attrs.items():
+        views = {p: int(metrics[(cid, p)]["views"] or 0) for p in a["platforms"] if (cid, p) in metrics}
+        if not views:
+            continue
+        hours = max(float(metrics[(cid, p)]["hours_since_post"] or 0) for p in views)
+        eng = sum(int(metrics[(cid, p)][k] or 0) for p in views for k in ("likes", "comments", "shares", "saves"))
+        rows.append({"clip_id": cid, **{k: a[k] for k in ("campaign", "hook_style", "hook_text", "length_s", "posted_at")},
+                     "hours": round(hours), "views_total": sum(views.values()),
+                     **{f"views_{p}": v for p, v in views.items()},
+                     "engagement_rate": round(eng / max(sum(views.values()), 1), 4),
+                     "score": round(statistics.mean(v / med[p] for p, v in views.items()), 3)})
+    rows.sort(key=lambda r: r["score"], reverse=True)
+    return rows
+
+
+def update_style_weights(rows: list[dict]) -> dict:
+    mature = [r for r in rows if r["hours"] >= MATURE_H]
+    txt = HOOKS.read_text()
+    m = re.search(r"style_weights:\s*\{([^}]*)\}", txt)
+    old = {k.strip(): float(v) for k, v in (p.split(":") for p in m.group(1).split(",") if ":" in p)}
+    if len(mature) < MIN_CLIPS:
+        return old
+    overall = statistics.mean(r["score"] for r in mature) or 1
+    by = defaultdict(list)
+    for r in mature:
+        by[r["hook_style"]].append(r["score"])
+    new = dict(old)
+    for style, scores in by.items():
+        if style in new and len(scores) >= 2:            # one clip is luck, two is a hint
+            target = statistics.mean(scores) / overall
+            new[style] = round(min(2.0, max(0.5, 0.7 * old[style] + 0.3 * target)), 2)
+    if new != old:
+        body = ", ".join(f"{k}: {v}" for k, v in new.items())
+        HOOKS.write_text(txt[:m.start()] + f"style_weights: {{ {body} }}" + txt[m.end():])
+    return new
+
+
+def ai_learnings(rows: list[dict]) -> str | None:
+    try:
+        from google import genai
+        from pick_moments import ask
+    except ImportError:
+        return None
+    if not os.environ.get("GEMINI_API_KEY"):
+        return None
+    schema = {"type": "OBJECT", "properties": {"rules": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
+        "rule": {"type": "STRING"}, "evidence": {"type": "STRING"}, "confidence": {"type": "STRING",
+                                                                                 "enum": ["low", "medium", "high"]}},
+        "required": ["rule", "evidence", "confidence"]}}}, "required": ["rules"]}
+    prompt = f"""You coach a short-form clipping channel (business/mindset clips for US viewers on Instagram Reels,
+Facebook Reels and YouTube Shorts). Below is every clip with its hook style, on-screen hook text, length and results.
+score = views relative to a typical clip on the same platform (1.0 = typical, 2.0 = twice as many views).
+
+Write at most 6 practical rules for the NEXT clips: what to do more of and what to stop. Base each one only on
+this data and give the evidence (clip ids and numbers). With little data say so and mark confidence low. No generic
+advice that the data does not show.
+
+DATA:
+{json.dumps(rows, indent=1)}"""
+    try:
+        res = ask(genai.Client(api_key=os.environ["GEMINI_API_KEY"]), prompt, schema)
+    except SystemExit:
+        return None
+    return "\n".join(f"- {r['rule']} (evidence: {r['evidence']}; confidence {r['confidence']})" for r in res["rules"])
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--no-ai", action="store_true")
+    a = ap.parse_args()
+    try:
+        from dotenv import load_dotenv
+        load_dotenv(ROOT / ".env")
+    except ImportError:
+        pass
+    STATE.mkdir(exist_ok=True)
+    rows = score_clips(latest_metrics(), clip_attrs())
+    if rows:
+        keys = sorted({k for r in rows for k in r}, key=lambda k: list(rows[0]).index(k) if k in rows[0] else 99)
+        with open(STATE / "clip_scores.csv", "w", newline="", encoding="utf-8") as f:
+            w = csv.DictWriter(f, fieldnames=keys)
+            w.writeheader()
+            w.writerows(rows)
+    weights = update_style_weights(rows)
+    mature = [r for r in rows if r["hours"] >= MATURE_H]
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+
+    table = ["| clip | style | hook | hours | views | score |", "|---|---|---|---|---|---|"]
+    table += [f"| {r['clip_id']} | {r['hook_style']} | {r['hook_text'][:50]} | {r['hours']} | {r['views_total']} | "
+              f"{r['score']} |" for r in rows]
+    (STATE / "report.md").write_text(f"# Clip report {today}\n\n" + "\n".join(table) +
+                                     f"\n\nHook style weights: {weights}\n")
+
+    if len(mature) < MIN_CLIPS:
+        body = (f"Not enough data yet ({len(mature)} of {MIN_CLIPS} clips are {MATURE_H} h old). "
+                "Use the editing spec as written.")
+    else:
+        body = (None if a.no_ai else ai_learnings(rows)) or "(AI summary unavailable this week; see the table.)"
+    (STATE / "learnings.md").write_text(
+        f"# What our results say (updated {today}, {len(mature)} mature clips)\n\n"
+        "Read before picking moments and writing hooks. Data beats taste; low-confidence rules are hints only.\n\n"
+        f"{body}\n\nHook style weights now: {weights}\n")
+    print((STATE / "report.md").read_text())
+    print((STATE / "learnings.md").read_text())
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,35 @@
+name: Tick
+# GitHub often skips scheduled runs, so an outside timer (cron-job.org) starts this every hour through the API,
+# and the Mac helper does too when it's on. It starts whichever jobs are due and never one that ran recently,
+# so the timers can't cause double runs.
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "7 */3 * * *"
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: tick
+  cancel-in-progress: true
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Start due jobs
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+        run: |
+          now=$(date -u +%s); dow=$(date -u +%u)   # 1=Mon .. 7=Sun
+          age() {   # minutes since the workflow's last run started (huge if never)
+            t=$(gh run list -R "$REPO" -w "$1" -L 1 --json createdAt -q '.[0].createdAt' 2>/dev/null)
+            [ -z "$t" ] && { echo 999999; return; }
+            echo $(( (now - $(date -u -d "$t" +%s)) / 60 ))
+          }
+          start() { echo "start $1 (last run $2 min ago)"; gh workflow run "$1" -R "$REPO"; }
+          a=$(age metrics.yml); [ "$a" -ge 1380 ] && start metrics.yml "$a"
+          a=$(age health.yml);  [ "$a" -ge 360 ]  && start health.yml "$a"
+          a=$(age learn.yml);   [ "$dow" = 1 ] && [ "$(date -u +%H)" -ge 4 ] && [ "$a" -ge 8640 ] && start learn.yml "$a"
+          echo done

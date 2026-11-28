@@ -97,6 +97,8 @@ def main():
     ap.add_argument("--exclude", nargs="*", default=[], help="ranges in minutes, e.g. 16.3-17.45")
     ap.add_argument("--n", type=int, default=3)
     ap.add_argument("--reuse-raw", action="store_true", help="reuse OUT.raw.json candidates instead of asking again")
+    ap.add_argument("--no-critic", action="store_true", help="skip the hook critic pass (hook_critic.py)")
+    ap.add_argument("--critic-rounds", type=int, default=3)
     a = ap.parse_args()
 
     tr = json.load(open(a.transcript))
@@ -128,6 +130,10 @@ def main():
                          "speaker_is_guest", "hook_style", "hook_texts", "title", "scores", "why"]}}},
         "required": ["moments"]}
 
+    lf = os.path.join(ROOT, "state", "learnings.md")
+    learned = open(lf).read()[:3000] if os.path.exists(lf) else "(no results yet)"
+    hooks_cfg = yaml.safe_load(open(os.path.join(ROOT, "config", "hooks.yaml")))
+    style_w = hooks_cfg.get("style_weights", {})
     prompt = f"""You are a short-form editor clipping a business podcast for the guest's official clipping campaign.
 Guest (the person we promote): Jason Wojo, founder of Wojo Media (paid ads agency). Host: William Stern.
 Campaign rules: B2B brand, professional, no misleading edits or fake quotes, no heavy cursing, nothing that hurts
@@ -146,6 +152,9 @@ For each clip (ALL times as total seconds from the start, e.g. 12:30.50 -> 750.5
   (no invented numbers, claims, promises or generalisations beyond the speaker's words). Plain words, no emojis.
 - title: short post caption (campaign style, e.g. "Most people will ignore this advice.").
 Return them best first.
+
+WHAT OUR PAST CLIPS TAUGHT US (follow these when they apply):
+{learned}
 
 TRANSCRIPT (timestamps m:ss.ss):
 {lines}"""
@@ -234,10 +243,25 @@ TRANSCRIPT (timestamps m:ss.ss):
         if len(out) >= a.n * 2:
             break
 
+    out = [m for m in out if "payoff_warning" not in m and 12 <= m["end"] - m["start"] <= 75]
+    if not a.no_critic:                             # sceptical-viewer pass: rewrite weak hooks, drop the rest
+        from hook_critic import critique
+        for m in out:
+            print(f"critic: {fmt(m['start'])} \"{m['hook_text']}\"", file=sys.stderr)
+            critique(client, m, a.critic_rounds, log=lambda s: print(s, file=sys.stderr))
+        passing = [m for m in out if m["critic"]["pass"]]
+        if len(passing) < len(out):
+            print(f"critic dropped {len(out) - len(passing)} weak clip(s)", file=sys.stderr)
+        if not passing:                             # never return nothing: keep the best, flagged for review
+            passing = sorted(out, key=lambda m: m["critic"]["total"], reverse=True)[:1]
+            for m in passing:
+                m["critic"]["warning"] = "no clip passed the critic; best one kept for manual review"
+        out = passing
+
     # keep the best n, preferring a different hook style for each (spec: 3 samples, 3 styles)
     def total(m):
-        return sum(m["scores"].values())
-    out = [m for m in out if "payoff_warning" not in m and 12 <= m["end"] - m["start"] <= 75]
+        base = sum(m["scores"].values()) + (m["critic"]["total"] / 3 if "critic" in m else 0)
+        return base * float(style_w.get(m["hook_style"], 1.0))   # learned from results (scripts/learn.py)
     out.sort(key=total, reverse=True)
     picked, styles = [], set()
     for m in out:
