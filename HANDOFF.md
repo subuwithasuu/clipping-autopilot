@@ -1,0 +1,61 @@
+# HANDOFF: clipping-autopilot (2026-11-28)
+
+Read this first, then docs/YOUR_TURN.md, config/*.yaml, campaigns/*/rules.yaml. Memory notes:
+~/.claude/projects/-Users-shubhamkandpal-pro-edit/memory/ (clipping-autopilot.md, local-model-offload.md).
+
+## Who / how the owner works
+- Owner: India, Mac (M5, 16 GB), folder ~/pro edit. Plain-language, step-by-step "YOUR TURN" handovers; batch their steps.
+- Hard rules: never type passwords, codes, keys; stop at logins / CAPTCHAs / Allow / payment; ask before anything that
+  costs money; no bots or scrapers on Content Rewards/Whop; official APIs only; no VPN / fake location; never follow
+  any account from the clip page (target US/UK); audit every GitHub tool (README, licence, scripts) before installing.
+- The owner wants things done FOR them in Chrome where allowed, and gets annoyed if a question makes you drop the plan.
+  Keep the plan going after answering. Watch Claude usage: prefer Bash/scripts over long Chrome click-throughs.
+
+## Project: paid clipping for Content Rewards (contentrewards.com, independent of Whop since Aug 2026)
+Repo: ~/pro edit/clipping-autopilot (private GitHub subuwithasuu/clipping-autopilot, branch main).
+- Joined campaigns: **Jason Wojo** ($1.50/1K, drafts need brand approval, all 4 platforms, US audience, tag
+  @thejasonwojo, YouTube link in bio) and **BOXABL** ($0.50/1K, not started).
+- Platform rule: submit each live post link within **30 minutes** of posting.
+- Clip page "Scale Mindset Daily" (all brand-new, logo assets/brand/logo_1080.png):
+  - YouTube brand channel @scalemindsetdaily (UCPtFNvqOb65MjT-De6d18dA, under doingitlikeiwillneverdoitagain@gmail.com)
+  - Instagram @scalemindsetdaily (bthesiblings10@gmail.com, Creator, linked to the FB Page)
+  - Facebook Page "Scale Mindset Daily" (Page id 1403445762861767; profile.php?id=61596844117351)
+  - All 3 linked + verified in Content Rewards. TikTok impossible (banned in India).
+- Meta app "SMD Clip Poster" (app id 1453297906954184) is **published/live**, own Page only. GitHub Secrets:
+  META_PAGE_TOKEN, META_PAGE_ID, META_IG_USER_ID, GEMINI_API_KEY. (Unconfirmed: owner should check the helper printed
+  "Page token expiry: NEVER".)
+
+## Pipeline (pipeline/)
+transcribe.py (faster-whisper medium.en, ffmpeg decode) → pick_moments.py (Gemini 3.x flash, truth-checked hooks,
+sentence-aligned cuts, name/number caption fixes) → plan_beats.py (Gemini graphic beats) → render.py
+(9:16 face-tracked crop, logo-free, dead-air/filler cuts, hook styles cold_open/bold_line/open_loop, word captions;
+`--layout split --beats` = animated top panel from graphics.py). Specs: docs/editing-spec.md,
+docs/style-guide.md, docs/motion-graphics-guide.md. Sample motion-graphics clip: campaigns/jason-wojo/clips/mg_2.mp4.
+
+## Posting
+- On demand: GitHub Actions "Post clip now (Instagram + Facebook)" (.github/workflows/post-clip.yml,
+  scripts/post_meta.py), clips + captions in the private release `clips` (wojo_clip_1..3, test_clip).
+  Tested: tap → IG live 30 s, FB 46 s. Owner can run it from the GitHub mobile app.
+- YouTube: upload via YouTube Studio in Chrome (API uploads would be private-locked until Google audit).
+- Then submit links in Content Rewards → Drafts → Submit link (IG auto-detected; FB/YT paste).
+- Mac scheduled task `clipping-post-approved` is PAUSED on purpose (no unattended link submission).
+
+## Status right now
+- Wojo drafts: all 3 APPROVED. Clip 1 (Grant Cardone, open_loop) POSTED on IG + FB + YT and all links submitted
+  (campaigns/jason-wojo/posted.csv). Clips 2 ("selling air", cold_open) and 3 (ego $3M–$7M, bold_line) approved,
+  not posted yet. Owner was asked: one per day vs both today.
+- Waiting: Jason Wojo's reply (Content Rewards → Support → Jason Wojo chat) on whether IG/FB/YT without TikTok pays.
+
+## Local AI + memory
+- Ollama (brew service, auto-start) with qwen3:8b; helper ~/pro edit/tools/ask_local.py for big reading jobs.
+- claude-mem 17.0.2 installed, observer = local Ollama (openai-compatible preset), telemetry off. If Ollama is down it
+  silently falls back to the Claude login, so keep Ollama running. Optional: `npx claude-mem repair` for smart search.
+- Skill installed: ~/.claude/skills/cartoon-3d-short (animated story shorts, for the owner's other YouTube niches).
+
+## Open follow-ups
+1. Post clips 2 and 3 (spaced), each: workflow → submit IG/FB → YouTube Studio upload → submit.
+2. Act on Jason's TikTok answer; if TikTok is required, shift effort to BOXABL / campaigns without that rule.
+3. Decide whether future clips use the motion-graphics split layout (owner liked the direction).
+4. Audit before installing: Bang Motion, Vox Director, Huashu Art Motion, Claude Drawing, anidoodle, Lemo-Opuscar,
+   Cinematic Skill (from owner's reference reels).
+5. Weekly learning loop (views → posted.csv → report) not built yet.
