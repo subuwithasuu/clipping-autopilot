@@ -1,0 +1,128 @@
+"""Mac helper for the clipping autopilot: runs at login and every hour (launchd, scripts/install_mac_helper.sh).
+It only does what needs this Mac (heavy video work, the helper Chrome for YouTube); GitHub does the rest.
+
+Each run (a lock stops overlapping runs; every step is independent, so one failure never blocks the others):
+  1. wait for network, git pull
+  2. kick: if GitHub's hourly tick hasn't run for 2 h, start it (GitHub's own scheduler skips runs)
+  3. produce: keep 4 checked clips ready per active campaign (scripts/produce.py)
+  4. growth: keep 2 growth Reels ready (scripts/growth_reel.py), max 1 new per run
+  5. youtube login check: if the helper Chrome is logged out, note it (health emails the owner, once a day)
+  6. commit + push state, write a heartbeat (state/mac_heartbeat.json) so health.py can tell the helper is alive
+Log: ~/Library/Logs/clipping-helper.log
+Posting + link submission run in the Claude task `clipping-post-approved` (it needs Chrome for Content Rewards).
+
+  .venv/bin/python scripts/mac_helper.py            # one run
+  .venv/bin/python scripts/mac_helper.py --no-produce
+"""
+from __future__ import annotations
+
+import argparse
+import fcntl
+import json
+import subprocess
+import sys
+import time
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+PY = str(ROOT / ".venv" / "bin" / "python")
+REPO = "subuwithasuu/clipping-autopilot"
+LOCK = Path.home() / "Library" / "Application Support" / "ClippingAutopilot" / "helper.lock"
+
+
+def log(msg: str) -> None:
+    print(f"{datetime.now():%Y-%m-%d %H:%M:%S} {msg}", flush=True)
+
+
+def sh(args: list[str], timeout: int = 600, check: bool = False) -> subprocess.CompletedProcess:
+    return subprocess.run(args, capture_output=True, text=True, timeout=timeout, cwd=ROOT, check=check)
+
+
+def network(minutes: int = 10) -> bool:
+    for _ in range(minutes * 2):
+        try:
+            urllib.request.urlopen("https://api.github.com", timeout=10)
+            return True
+        except Exception:  # noqa: BLE001
+            time.sleep(30)
+    return False
+
+
+def step(name: str, fn, results: dict) -> None:
+    t0 = time.time()
+    try:
+        results[name] = fn() or "ok"
+    except Exception as e:  # noqa: BLE001
+        results[name] = f"error: {str(e)[:200]}"
+    log(f"{name}: {results[name]} ({time.time() - t0:.0f}s)")
+
+
+def kick() -> str:
+    t = sh(["gh", "run", "list", "-R", REPO, "-w", "tick.yml", "-L", "1", "--json", "createdAt", "-q", ".[0].createdAt"]).stdout.strip()
+    age_h = (datetime.now(timezone.utc) - datetime.fromisoformat(t.replace("Z", "+00:00"))).total_seconds() / 3600 if t else 99
+    if age_h >= 2:
+        sh(["gh", "workflow", "run", "tick.yml", "-R", REPO])
+        return f"tick was {age_h:.1f} h old, started it"
+    return f"tick fresh ({age_h:.1f} h)"
+
+
+def produce() -> str:
+    r = sh([PY, "scripts/produce.py"], timeout=6 * 3600)
+    return (r.stdout.strip().splitlines() or ["no output"])[-1]
+
+
+def growth() -> str:
+    q = json.loads((ROOT / "state" / "growth_queue.json").read_text()) if (ROOT / "state" / "growth_queue.json").exists() else []
+    ready = sum(1 for x in q if x["status"] == "ready")
+    if ready >= 2:
+        return f"{ready} growth reels ready"
+    r = sh([PY, "scripts/growth_reel.py"], timeout=3600)
+    return (r.stdout.strip().splitlines() or ["no output"])[-1]
+
+
+def youtube_login() -> str:
+    prof = Path.home() / "Library" / "Application Support" / "ClippingAutopilot" / "chrome-youtube"
+    status = "never_logged_in" if not prof.exists() else "profile_present"
+    (ROOT / "state" / "youtube_helper.json").write_text(json.dumps({"status": status,
+                                                                    "checked": datetime.now(timezone.utc).isoformat(timespec="minutes")}))
+    return status
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--no-produce", action="store_true")
+    a = ap.parse_args()
+    LOCK.parent.mkdir(parents=True, exist_ok=True)
+    lock = open(LOCK, "w")
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        log("previous run still going"); return 0
+    if not network():
+        log("no network"); return 0
+    import yaml
+    sw = yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text())
+    res: dict = {}
+    step("pull", lambda: sh(["git", "pull", "-q", "--rebase", "--autostash"]).stderr.strip()[:120] or "ok", res)
+    step("kick", kick, res)
+    if not a.no_produce and sw.get("production"):
+        step("produce", produce, res)
+    if sw.get("growth_build"):
+        step("growth", growth, res)
+    step("youtube_login", youtube_login, res)
+    (ROOT / "state" / "mac_heartbeat.json").write_text(json.dumps(
+        {"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "results": res}, indent=1))
+    sh(["git", "add", "state/", "campaigns/"])
+    if sh(["git", "diff", "--cached", "--quiet"]).returncode:
+        sh(["git", "-c", "user.name=subuwithasuu", "-c", "user.email=subuwithasuu@users.noreply.github.com",
+            "commit", "-q", "-m", "mac helper: state"])
+        sh(["git", "pull", "-q", "--rebase", "--autostash"])
+        sh(["git", "push", "-q"])
+    log("run done")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

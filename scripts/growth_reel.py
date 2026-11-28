@@ -1,0 +1,190 @@
+"""Growth Reels: original, faceless, motion-graphic Reels that grow our own page (no campaign footage).
+
+Why: country-paid campaigns pay Instagram by the account's follower country, and accounts under 100 followers
+earn the lowest rate. Original daily Reels in our niche are the fastest legitimate way to real US followers.
+
+Steps (all automatic; posting only when config/growth.yaml enabled: true):
+  1. Topic: an evergreen niche topic, angled on a rising topic (state/topics.json) when it fits.
+  2. Script (Gemini): 18-35 s, one idea, a frame-0 hook, a precise open loop, a payoff, a loop-back last line,
+     ONLY well-established facts with a named source. A second Gemini pass fact-checks and rejects weak claims.
+  3. Voice: Kokoro (local, free), then faster-whisper gives word timings.
+  4. Edit plan: plan_edit.py with faceless layouts (kinetic_text + graphic_full), research digest, trends.
+  5. Render with hf_clip.py (or --build-only to just build and lint the HyperFrames project), frame QC.
+  6. Queue: state/growth_queue.json (+ release 'growth' for GitHub posting).
+
+  python scripts/growth_reel.py --build-only      # system check: script + voice + plan + project, no video
+  python scripts/growth_reel.py                   # full: render + QC + queue
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import random
+import re
+import subprocess
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "pipeline"))
+OUT = ROOT / "work" / "growth"
+QUEUE = ROOT / "state" / "growth_queue.json"
+
+try:
+    from dotenv import load_dotenv
+    load_dotenv(ROOT / ".env")
+except ImportError:
+    pass
+
+SCRIPT_SCHEMA = {"type": "OBJECT", "properties": {
+    "topic": {"type": "STRING"}, "hook_text": {"type": "STRING"},
+    "lines": {"type": "ARRAY", "items": {"type": "STRING"}},
+    "facts": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
+        "claim": {"type": "STRING"}, "source": {"type": "STRING"}}, "required": ["claim", "source"]}},
+    "caption": {"type": "STRING"}, "hashtags": {"type": "ARRAY", "items": {"type": "STRING"}}},
+    "required": ["topic", "hook_text", "lines", "facts", "caption", "hashtags"]}
+CHECK_SCHEMA = {"type": "OBJECT", "properties": {
+    "ok": {"type": "BOOLEAN"}, "problems": {"type": "ARRAY", "items": {"type": "STRING"}}},
+    "required": ["ok", "problems"]}
+
+
+def recent_topics(n=30) -> list[str]:
+    q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []
+    return [x["topic"] for x in q[-n:]]
+
+
+def write_script(client, cfg: dict) -> dict:
+    from knowledge import digest
+    from pick_moments import ask
+    rising = []
+    tf = ROOT / "state" / "topics.json"
+    if cfg.get("use_rising_topics") and tf.exists():
+        rising = [t["name"] for t in json.loads(tf.read_text())[:12]]
+    seed = random.choice(cfg["niche_topics"])
+    prompt = f"""Write a {cfg['length_seconds']['min']}-{cfg['length_seconds']['max']} second faceless Reel script
+for "Scale Mindset Daily" (business & mindset, US audience). Theme family: {seed}.
+If one of these rising topics gives a natural, non-forced angle, use it: {rising or 'none'}.
+Do NOT repeat these recent topics: {recent_topics()}.
+
+{digest(1500)}
+
+Rules: hook_text = the frame-0 on-screen line, 4-9 words, specific and surprising (no "Did you know").
+lines = the voiceover, 5-9 short spoken sentences: hook, a precise open question, the idea with ONE concrete
+example or number, the payoff, last line loops back to the hook. Plain spoken English, no jargon, no emojis.
+facts = every factual claim with a real, well-known source (study author+year, book, company filing). Use ONLY
+widely established facts; if unsure, leave it out. caption = 1-2 lines + the CTA "{cfg['cta']}".
+hashtags = {cfg['hashtags_max']} targeted ones (no #fyp/#viral)."""
+    return ask(client, prompt, SCRIPT_SCHEMA)
+
+
+def fact_check(client, sc: dict) -> dict:
+    from pick_moments import ask
+    return ask(client, f"""Fact-check this short video script strictly. Mark ok=false if ANY claim is wrong,
+exaggerated, misattributed, or not well established, or if the hook overpromises what the script delivers.
+SCRIPT: {json.dumps(sc)}""", CHECK_SCHEMA)
+
+
+def voice(text: str, wav: Path, cfg: dict) -> None:
+    import numpy as np
+    import soundfile as sf
+    from kokoro_onnx import Kokoro
+    d = Path(os.environ.get("KOKORO_DIR", Path.home() / "tools" / "kokoro"))
+    k = Kokoro(str(d / "kokoro-v1.0.onnx"), str(d / "voices-v1.0.bin"))
+    parts, sr = [], 24000
+    for line in text:
+        s, sr = k.create(line, voice=cfg["voice"]["kokoro_voice"], speed=cfg["voice"]["speed"], lang="en-us")
+        parts += [s, np.zeros(int(sr * 0.18), dtype=s.dtype)]
+    sf.write(str(wav), np.concatenate(parts), sr)
+
+
+def words_of(wav: Path) -> list[dict]:
+    import numpy as np
+    from faster_whisper import WhisperModel
+    pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", str(wav), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
+                         capture_output=True, check=True).stdout
+    audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
+    segs, _ = WhisperModel("small.en", device="cpu", compute_type="int8").transcribe(audio, word_timestamps=True)
+    out = []
+    for s in segs:
+        for w in s.words or []:
+            out.append({"i": len(out), "w": w.word.strip(), "s": round(w.start, 3), "e": round(w.end, 3)})
+    return out
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--build-only", action="store_true", help="stop after building + linting the project")
+    a = ap.parse_args()
+    from google import genai
+    import hf_clip
+    import plan_edit
+    cfg = yaml.safe_load((ROOT / "config" / "growth.yaml").read_text())
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%d-%H%M")
+    work = OUT / stamp
+    work.mkdir(parents=True, exist_ok=True)
+
+    for attempt in range(3):
+        sc = write_script(client, cfg)
+        chk = fact_check(client, sc)
+        print(f"script {attempt + 1}: {sc['hook_text']} -> {'OK' if chk['ok'] else chk['problems']}")
+        if chk["ok"]:
+            break
+    else:
+        print("no script passed the fact check; nothing queued")
+        return 1
+    (work / "script.json").write_text(json.dumps(sc, indent=1))
+    wav = work / "voice.wav"
+    voice(sc["lines"], wav, cfg)
+    words = words_of(wav)
+    dur = words[-1]["e"] + 0.6
+    key = {i for i, w in enumerate(words) if re.search(r"\d|%|\$", w["w"])}
+    timeline = [{**w, "key": w["i"] in key, "tag": "main"} for w in words]
+    chunks, cur = [], []
+    for tw in timeline:
+        cur.append(tw)
+        if len(cur) >= 3 or re.search(r"[.,?!]$", tw["w"]):
+            chunks.append(cur); cur = []
+    if cur:
+        chunks.append(cur)
+    for k, c in enumerate(chunks):
+        nxt = chunks[k + 1][0]["s"] if k + 1 < len(chunks) else c[-1]["e"] + 0.4
+        for x in c:
+            x["chunk_end"] = min(nxt, c[-1]["e"] + 0.6)
+    moment = {"hook_text": sc["hook_text"], "words": words}
+    rules = {"format": {"allowed_layouts": ["kinetic_text", "graphic_full"], "face_min_share": 0, "faceless": True,
+                        "notes": "Faceless original Reel: alternate kinetic_text and graphic_full; a graphic for every "
+                                 "number or named concept."}}
+    ed = plan_edit.plan(moment, timeline, dur, rules, client)
+    (work / "plan.json").write_text(json.dumps(ed, indent=1))
+    print(f"format {ed['format_id']}: " + ", ".join(s["layout"] for s in ed["segments"]))
+    out_mp4 = str(work / "reel.mp4")
+    info = hf_clip.render_clip(str(wav), timeline, chunks, dur, ed["segments"], out_mp4,
+                               keep_project=str(work / "project"), hook_text=sc["hook_text"], build_only=a.build_only)
+    if a.build_only:
+        r = subprocess.run(["npx", "-y", "hyperframes", "lint"], cwd=work / "project", capture_output=True, text=True)
+        tail = [ln for ln in (r.stdout + r.stderr).splitlines() if "error(s)" in ln or "✗" in ln]
+        print("lint:", "; ".join(tail) or "ok")
+        print(f"built (no video): {work}")
+        return 0
+    qc = subprocess.run([sys.executable, str(ROOT / "pipeline" / "frame_qc.py"), out_mp4], capture_output=True, text=True)
+    print(qc.stdout.strip())
+    if qc.returncode:
+        print("QC failed; not queued")
+        return 1
+    caption = f"{sc['caption']}\n\n" + " ".join(sc["hashtags"][:cfg["hashtags_max"]])
+    (work / "caption.txt").write_text(caption)
+    q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []
+    q.append({"id": f"growth_{stamp}", "topic": sc["topic"], "hook": sc["hook_text"], "file": out_mp4,
+              "caption_file": str(work / "caption.txt"), "status": "ready", "created": stamp, **info})
+    QUEUE.write_text(json.dumps(q, indent=1))
+    print(f"queued growth_{stamp}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

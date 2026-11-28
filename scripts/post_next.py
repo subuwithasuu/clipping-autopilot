@@ -1,0 +1,167 @@
+"""Post the next due clip everywhere and print its live links (run by the Claude posting task, which then submits
+the links in Content Rewards right away, so the 30-minute rule always holds).
+
+Queues (written by produce.py / growth_reel.py / the draft-status check):
+  state/post_queue.json    campaign clips ready to post (no approval needed, or the brand approved the draft)
+  state/growth_queue.json  our own growth Reels (only if config/growth.yaml enabled: true)
+Rules: config/posting.yaml (US evening windows, max posts/day/account, min gap), never the same clip twice.
+
+Steps for one item: upload the file + caption to the GitHub release -> run the "Post clip now" workflow (IG + FB
+via Graph API) -> read the 2 links -> YouTube Shorts upload via the helper Chrome (youtube_upload.py) -> append to
+campaigns/<c>/posted.csv -> print JSON {"id", "campaign", "links": {...}, "youtube_failed": bool}.
+If YouTube upload fails, the JSON says so and the Claude task uploads that one in the owner's Chrome instead.
+
+  python scripts/post_next.py            # post one due item (or print {"nothing_due": true})
+  python scripts/post_next.py --dry-run  # say what would be posted
+  python scripts/post_next.py --force    # ignore the time window (manual run)
+"""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import re
+import subprocess
+import sys
+import time
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE = ROOT / "state"
+REPO = "subuwithasuu/clipping-autopilot"
+FIELDS = ["platform", "url", "posted_at", "clip_id", "source_video", "start_s", "end_s", "length_s", "hook_style",
+          "hook_text", "ab_group", "music_track", "music_licence", "quality_gate"]
+
+
+def load(p: Path, d):
+    return json.loads(p.read_text()) if p.exists() else d
+
+
+def in_window(cfg: dict, now: datetime) -> bool:
+    tz = ZoneInfo(cfg["schedule"]["timezone"])
+    t = now.astimezone(tz).strftime("%H:%M")
+    return any(a <= t <= b for a, b in (w.split("-") for w in cfg["schedule"]["windows"]))
+
+
+def posts_today(now: datetime) -> tuple[int, datetime | None]:
+    n, last = 0, None
+    for f in (ROOT / "campaigns").glob("*/posted.csv"):
+        for r in csv.DictReader(open(f, encoding="utf-8")):
+            if r["platform"] != "instagram" or not r.get("posted_at"):
+                continue
+            t = datetime.fromisoformat(r["posted_at"].replace("Z", "+00:00"))
+            if now - t < timedelta(hours=24):
+                n += 1
+            last = max(last, t) if last else t
+    return n, last
+
+
+def gh(*a, check=True) -> str:
+    return subprocess.run(["gh", *a], capture_output=True, text=True, check=check, cwd=ROOT).stdout
+
+
+def post_meta(item: dict) -> dict:
+    rel = "clips" if item["kind"] == "campaign" else "growth"
+    work = ROOT / "work" / "release"
+    work.mkdir(parents=True, exist_ok=True)
+    mp4, txt = work / f"{item['id']}.mp4", work / f"{item['id']}.txt"
+    subprocess.run(["cp", item["file"], str(mp4)], check=True)
+    txt.write_text(item["caption"])
+    if not gh("release", "view", rel, "-R", REPO, check=False):
+        gh("release", "create", rel, "-R", REPO, "--title", rel, "--notes", "clip files", "--prerelease")
+    gh("release", "upload", rel, str(mp4), str(txt), "-R", REPO, "--clobber")
+    before = gh("run", "list", "-R", REPO, "-w", "post-clip.yml", "-L", "1", "--json", "databaseId", "-q", ".[0].databaseId",
+                check=False).strip()
+    gh("workflow", "run", "post-clip.yml", "-R", REPO, "-f", f"clip={item['id']}", "-f", f"release={rel}")
+    run_id = before
+    for _ in range(30):
+        time.sleep(4)
+        run_id = gh("run", "list", "-R", REPO, "-w", "post-clip.yml", "-L", "1", "--json", "databaseId", "-q",
+                    ".[0].databaseId", check=False).strip()
+        if run_id and run_id != before:
+            break
+    subprocess.run(["gh", "run", "watch", run_id, "-R", REPO, "--exit-status"], capture_output=True, cwd=ROOT)
+    logtxt = gh("run", "view", run_id, "-R", REPO, "--log", check=False)
+    links = {}
+    for plat, pat in (("instagram", r"Instagram: (https://\S+)"), ("facebook", r"Facebook: (https://\S+)")):
+        m = re.search(pat, logtxt)
+        if m:
+            links[plat] = m.group(1)
+    return links
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--force", action="store_true")
+    a = ap.parse_args()
+    cfg = yaml.safe_load((ROOT / "config" / "posting.yaml").read_text())
+    growth = yaml.safe_load((ROOT / "config" / "growth.yaml").read_text())
+    now = datetime.now(timezone.utc)
+    n, last = posts_today(now)
+    if not a.force:
+        if not in_window(cfg, now):
+            print(json.dumps({"nothing_due": True, "why": "outside posting window"})); return 0
+        if n >= cfg["schedule"]["max_posts_per_day_per_account"]:
+            print(json.dumps({"nothing_due": True, "why": f"{n} posts in 24 h"})); return 0
+        if last and now - last < timedelta(minutes=cfg["schedule"]["min_gap_minutes"]):
+            print(json.dumps({"nothing_due": True, "why": "min gap"})); return 0
+    posted_ids = set()                      # never post a clip twice, whoever posted it (task, helper, by hand)
+    for f in (ROOT / "campaigns").glob("*/posted.csv"):
+        posted_ids |= {r["clip_id"] for r in csv.DictReader(open(f, encoding="utf-8"))}
+    pq = [x for x in load(STATE / "post_queue.json", []) if x["id"] not in posted_ids]
+    gq = [x for x in load(STATE / "growth_queue.json", []) if x["id"] not in posted_ids]
+    item = next(({**x, "kind": "campaign"} for x in pq if x["status"] in ("ready", "approved")), None)
+    if not item and growth.get("enabled"):
+        g = next((x for x in gq if x["status"] == "ready"), None)
+        if g:
+            item = {**g, "kind": "growth", "campaign": "_growth",
+                    "caption": Path(g["caption_file"]).read_text() if Path(g["caption_file"]).exists() else g["hook"]}
+    if not item:
+        print(json.dumps({"nothing_due": True, "why": "queues empty"})); return 0
+    if a.dry_run:
+        print(json.dumps({"would_post": item["id"], "campaign": item["campaign"]})); return 0
+    links = post_meta(item)
+    yt_failed = False
+    try:
+        title = re.split(r"(?<=[.!?])\s", item["caption"].strip())[0][:95]
+        r = subprocess.run([str(ROOT / ".venv" / "bin" / "python"), "scripts/youtube_upload.py", item["file"], title,
+                            item["caption"]], capture_output=True, text=True, timeout=1200, cwd=ROOT)
+        if r.returncode or "youtube.com/shorts/" not in r.stdout:
+            raise RuntimeError((r.stderr or r.stdout)[-300:])
+        links["youtube"] = r.stdout.strip().splitlines()[-1]
+    except Exception as e:  # noqa: BLE001
+        yt_failed = True
+        (STATE / "youtube_problem.txt").write_text(f"{now.isoformat()} {item['id']}: {e}")
+    stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    camp_dir = ROOT / "campaigns" / (item["campaign"] if item["kind"] == "campaign" else "_growth")
+    camp_dir.mkdir(exist_ok=True)
+    pf = camp_dir / "posted.csv"
+    new = not pf.exists()
+    with open(pf, "a", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=FIELDS)
+        if new:
+            w.writeheader()
+        for plat, url in links.items():
+            w.writerow({"platform": plat, "url": url, "posted_at": stamp, "clip_id": item["id"],
+                        "source_video": item.get("source", ""), "start_s": item.get("start", ""),
+                        "end_s": item.get("end", ""), "length_s": "", "hook_style": item.get("hook_style", ""),
+                        "hook_text": item.get("hook", ""), "ab_group": "A", "music_track": "none",
+                        "music_licence": "none", "quality_gate": "pass"})
+    qf = STATE / ("post_queue.json" if item["kind"] == "campaign" else "growth_queue.json")
+    q = load(qf, [])
+    for x in q:
+        if x["id"] == item["id"]:
+            x["status"], x["posted_at"], x["links"] = "posted", stamp, links
+    qf.write_text(json.dumps(q, indent=1))
+    print(json.dumps({"id": item["id"], "campaign": item["campaign"], "kind": item["kind"], "links": links,
+                      "youtube_failed": yt_failed, "file": item["file"], "caption": item["caption"],
+                      "submit_by": (now + timedelta(minutes=30)).isoformat(timespec="minutes")}))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

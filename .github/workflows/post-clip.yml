@@ -8,6 +8,10 @@ on:
       clip:
         description: "Clip name in the 'clips' release (e.g. wojo_clip_1)"
         required: true
+      release:
+        description: "Release that holds the file: clips or growth"
+        required: false
+        default: clips
       only:
         description: "Post to: both, ig or fb"
         required: false
@@ -33,7 +37,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release download clips --pattern "${{ inputs.clip }}.mp4" --pattern "${{ inputs.clip }}.txt" --dir work
+          gh release download "${{ inputs.release || 'clips' }}" --pattern "${{ inputs.clip }}.mp4" --pattern "${{ inputs.clip }}.txt" --dir work
           ls -la work
       - name: Post
         env:

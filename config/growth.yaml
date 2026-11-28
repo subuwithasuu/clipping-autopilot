@@ -1,0 +1,18 @@
+# Instagram growth engine (goal: 100+ followers, mostly US, so country-paid campaigns pay on Instagram).
+# Only legitimate levers: original content, replies to comments, consistent posting at US times.
+# Never: bought followers/likes, follow-for-follow, mass DMs, engagement pods (fake/non-US followers don't raise
+# our pay rate and risk a ban; the owner also never follows accounts).
+enabled: false              # posting of growth Reels; OWNER switches this on (scripts build + queue them anyway)
+reels_per_day: 1            # on top of campaign clips; 1-2/day is a healthy cadence for a new account
+post_window_et: ["12:00-13:30", "19:00-21:00"]
+niche_topics:               # evergreen, factual, on-brand (the page promise: business & mindset, daily)
+  - a named psychology principle and how founders/sellers use it (Zeigarnik, anchoring, loss aversion, ...)
+  - one business math idea (margins, LTV/CAC, compounding, pricing) with a worked example
+  - a famous company decision and what it teaches (only well-documented facts)
+  - a productivity/mindset habit backed by research (name the study or author)
+use_rising_topics: true     # angle a reel on a rising topic from state/topics.json when it fits the niche
+cta: "Follow @scalemindsetdaily for one business idea a day."
+hashtags_max: 5
+voice: { kokoro_voice: am_michael, speed: 1.08 }
+length_seconds: { min: 18, max: 35 }
+comment_replies: { enabled: true, max_per_run: 15, skip_if_contains: ["http", "dm me", "promo", "collab"] }

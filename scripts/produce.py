@@ -1,0 +1,182 @@
+"""Production orchestrator: keeps finished, checked clips ready for every active campaign. Runs on the Mac
+(mac_helper.py calls it hourly); every step is resumable, so a crash or a closed laptop just continues next run.
+
+For each campaigns/<name>/rules.yaml with approved_by_owner: true and no `status: paused`:
+  1. source  : next video from sources.video_list / provided_files not yet used (yt-dlp, campaign-given links
+               only; files cached in campaigns/<name>/source/)
+  2. transcribe (faster-whisper)                -> work/<id>.transcript.json
+  3. moments  (pick_moments.py + hook critic)   -> work/<campaign>/<id>.moments.json
+  4. render   (render.py, HyperFrames engine, trend-picked format, campaign `format:` rules)
+  5. QC       (frame_qc.py; failed clips are re-rendered once with another hook style, then dropped)
+  6. queue    : drafts_need_preapproval -> state/draft_queue.json (Claude task uploads the draft)
+               else                      -> state/post_queue.json  (posting task posts at US evening times)
+Keeps `buffer` clips ready per campaign (config below) so posting never waits on rendering.
+State: state/production.json (what was done per source video and clip).
+
+  python scripts/produce.py               # one pass over all campaigns
+  python scripts/produce.py --dry-run     # show what it would do
+  python scripts/produce.py --campaign jason-wojo --max-clips 2
+"""
+from __future__ import annotations
+
+import argparse
+import fcntl
+import json
+import re
+import subprocess
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+PY = str(ROOT / ".venv" / "bin" / "python")
+STATE = ROOT / "state"
+PROD = STATE / "production.json"
+BUFFER = 4                  # ready clips to keep per campaign
+LOCK = ROOT / "work" / ".produce.lock"
+
+
+def log(msg: str) -> None:
+    print(f"{datetime.now():%H:%M:%S} {msg}", flush=True)
+
+
+def load(p: Path, default):
+    return json.loads(p.read_text()) if p.exists() else default
+
+
+def run(args: list[str], timeout: int = 3600) -> subprocess.CompletedProcess:
+    log("$ " + " ".join(str(a) for a in args[:6]) + (" ..." if len(args) > 6 else ""))
+    return subprocess.run(args, capture_output=True, text=True, timeout=timeout, cwd=ROOT)
+
+
+def video_id(url: str) -> str:
+    m = re.search(r"(?:v=|youtu\.be/|shorts/)([\w-]{11})", url)
+    return m.group(1) if m else re.sub(r"\W+", "_", url)[-40:]
+
+
+def active_campaigns(only: str | None) -> list[tuple[str, dict]]:
+    out = []
+    for f in sorted((ROOT / "campaigns").glob("*/rules.yaml")):
+        name = f.parent.name
+        if name.startswith("_") or (only and name != only):
+            continue
+        r = yaml.safe_load(f.read_text()) or {}
+        if r.get("status") == "paused" or not (r.get("campaign") or {}).get("approved_by_owner"):
+            continue
+        out.append((name, r))
+    return out
+
+
+def ready_count(name: str) -> int:
+    q = load(STATE / "draft_queue.json", []) + load(STATE / "post_queue.json", [])
+    return sum(1 for x in q if x["campaign"] == name and x["status"] in ("ready", "draft_pending", "approved"))
+
+
+def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> int:
+    camp = prod.setdefault(name, {"sources": {}})
+    need = min(max_clips, BUFFER - ready_count(name))
+    if need <= 0:
+        log(f"{name}: buffer full"); return 0
+    srcs = (rules.get("sources") or {}).get("video_list", []) + (rules.get("sources") or {}).get("provided_files", [])
+    todo = [u for u in srcs if camp["sources"].get(video_id(u), {}).get("status") != "exhausted"]
+    if not todo:
+        log(f"{name}: all sources used; the campaign scout should add new ones"); return 0
+    url = todo[0]
+    vid = video_id(url)
+    st = camp["sources"].setdefault(vid, {"url": url, "status": "new", "clips_made": 0, "used_ranges": []})
+    log(f"{name}: source {vid} ({st['status']}), need {need} clip(s)")
+    if dry:
+        return 0
+    src_dir = ROOT / "campaigns" / name / "source"
+    src_dir.mkdir(parents=True, exist_ok=True)
+    mp4 = src_dir / f"{vid}.mp4"
+    if not mp4.exists():
+        r = run([str(ROOT / ".venv" / "bin" / "yt-dlp"), "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[ext=mp4]/b",
+                 "--merge-output-format", "mp4", "-o", str(mp4), url], timeout=3600)
+        if r.returncode or not mp4.exists():
+            st["status"] = "download_failed"; st["error"] = r.stderr[-300:]; return 0
+    tr = ROOT / "work" / f"{vid}.transcript.json"
+    if not tr.exists():
+        hint = ", ".join((rules.get("creator") or {}).get("names", [])) or (rules.get("campaign") or {}).get("name", "")
+        r = run([PY, "pipeline/transcribe.py", str(mp4), str(tr), "medium.en", hint], timeout=7200)
+        if r.returncode:
+            st["status"] = "transcribe_failed"; st["error"] = r.stderr[-300:]; return 0
+    wdir = ROOT / "work" / name
+    wdir.mkdir(parents=True, exist_ok=True)
+    moments = wdir / f"{vid}.moments.json"
+    excl = [f"{a / 60:.2f}-{b / 60:.2f}" for a, b in st["used_ranges"]]
+    r = run([PY, "pipeline/pick_moments.py", str(tr), str(ROOT / "campaigns" / name / "rules.yaml"), str(moments),
+             "--n", str(need), *(["--exclude", *excl] if excl else [])], timeout=1800)
+    ms = json.loads(moments.read_text()) if moments.exists() and not r.returncode else []
+    if not ms:
+        st["status"] = "exhausted"; log(f"{name}: no more good moments in {vid}"); return 0
+    made = 0
+    for i, m in enumerate(ms):
+        cid = f"{name}_{vid}_{int(m['start'])}"
+        out = ROOT / "campaigns" / name / "clips" / f"{cid}.mp4"
+        out.parent.mkdir(parents=True, exist_ok=True)
+        ok = False
+        for attempt, style in enumerate([m["hook_style"], "bold_line"][:2]):
+            r = run([PY, "pipeline/render.py", str(mp4), str(moments), str(i), str(out), "--style", style,
+                     "--rules", str(ROOT / "campaigns" / name / "rules.yaml")], timeout=3600)
+            if r.returncode:
+                log(f"  render failed: {r.stderr[-200:]}"); continue
+            q = run([PY, "pipeline/frame_qc.py", str(out), "--moment", str(moments), "--index", str(i),
+                     "--rules", str(ROOT / "campaigns" / name / "rules.yaml")], timeout=900)
+            if q.returncode == 0:
+                ok = True; break
+            log(f"  QC failed (try {attempt + 1}): {q.stdout[-200:]}")
+        st["used_ranges"].append([m["start"], m["end"]])
+        if not ok:
+            continue
+        mention = " ".join((rules.get("clip") or {}).get("required_mentions", []))
+        tags = " ".join(((rules.get("clip") or {}).get("required_hashtags") or [])
+                        + ((rules.get("clip") or {}).get("recommended_hashtags") or [])[:4])
+        caption = f"{m.get('title', m['hook_text'])} {mention}\n\n{tags}".strip()
+        item = {"id": cid, "campaign": name, "file": str(out), "caption": caption, "hook": m["hook_text"],
+                "hook_style": m["hook_style"], "source": vid, "start": m["start"], "end": m["end"],
+                "created": datetime.now(timezone.utc).isoformat(timespec="minutes")}
+        if (rules.get("workflow") or {}).get("drafts_need_preapproval"):
+            qf, item["status"] = STATE / "draft_queue.json", "ready"
+        else:
+            qf, item["status"] = STATE / "post_queue.json", "ready"
+        q = load(qf, [])
+        q.append(item)
+        qf.write_text(json.dumps(q, indent=1))
+        made += 1
+        st["clips_made"] += 1
+        log(f"  queued {cid} -> {qf.name}")
+    st["status"] = "in_use"
+    return made
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--campaign"); ap.add_argument("--max-clips", type=int, default=3)
+    ap.add_argument("--dry-run", action="store_true")
+    a = ap.parse_args()
+    LOCK.parent.mkdir(parents=True, exist_ok=True)
+    lock = open(LOCK, "w")
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)        # never two productions at once
+    except BlockingIOError:
+        log("another production run is active"); return 0
+    STATE.mkdir(exist_ok=True)
+    prod = load(PROD, {})
+    total = 0
+    for name, rules in active_campaigns(a.campaign):
+        try:
+            total += produce(name, rules, prod, a.max_clips, a.dry_run)
+        except Exception as e:  # noqa: BLE001 - one campaign failing must not stop the others
+            log(f"{name}: error {e}")
+            prod.setdefault(name, {}).setdefault("errors", []).append(f"{datetime.now():%F %H:%M} {str(e)[:200]}")
+        if not a.dry_run:
+            PROD.write_text(json.dumps(prod, indent=1))
+    log(f"done: {total} new clip(s)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

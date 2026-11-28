@@ -1,0 +1,20 @@
+# Tools the owner found (reels 2026-11-28) + earlier follow-ups. tool_scout.py audits these (read-only).
+p5.brush
+reanimate
+motion-design-skill
+mg-styles-15
+huashu-art-motion
+anidoodle
+3b1b/manim
+blender-skills
+Alchemist0823/three.quarks
+pmndrs/react-postprocessing
+cocopon/tweakpane
+EffectCraft
+cinetic
+motionmaxxing
+WordPress/openverse
+librosa/librosa
+m-bain/whisperX
+remotion-dev/skills
+FFmpeg/FFmpeg

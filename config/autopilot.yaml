@@ -1,0 +1,5 @@
+# Master switches. Everything is built and tested; these decide what actually RUNS.
+# The owner flips them (or tells Claude "go live").
+production: false      # Mac helper makes campaign clips (download, transcribe, pick, render, QC, queue)
+growth_build: false    # Mac helper makes growth Reels ahead of time (posting is config/growth.yaml enabled)
+posting: true          # the posting task posts queued, approved clips (clips 2 and 3 of Jason Wojo are in it)
