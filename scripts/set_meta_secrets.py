@@ -32,7 +32,7 @@ def secret(name, value):
     print(f"  saved {name}")
 
 
-app_id = input("App ID: ").strip()
+app_id = input("App ID [Enter = SMD Clip Poster 1453297906954184]: ").strip() or "1453297906954184"
 app_secret = getpass.getpass("App secret (hidden): ").strip()
 short = getpass.getpass("User token from Graph API Explorer (hidden): ").strip()
 
