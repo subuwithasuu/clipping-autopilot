@@ -1,5 +1,43 @@
 [
  {
+  "owner": "ClippedIn",
+  "age": "2w",
+  "age_days": 14,
+  "title": "$8,500 FaZe Tournament Clipping Campaign",
+  "raw": [
+   "$3.5K",
+   "/$8.5K",
+   "25",
+   "$2/1K"
+  ],
+  "used": 3500.0,
+  "total": 8500.0,
+  "clippers": 25,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm",
+  "slug": "8-500-faze-tournament-clipping-campaign",
+  "joined": false,
+  "left": 5000.0,
+  "left_frac": 0.5882352941176471,
+  "opportunity_only": true,
+  "score": 57.47,
+  "parts": {
+   "value": 141.4,
+   "comp": 0.67,
+   "life": 0.95,
+   "days_left": 20,
+   "fit": 0.8,
+   "fit_word": "faze",
+   "platform": 1.0,
+   "ours": 1.0
+  },
+  "why": [
+   "needs gaming_page"
+  ]
+ },
+ {
   "owner": "TopDRWR Distribution",
   "age": "4d",
   "age_days": 4,
@@ -424,41 +462,6 @@
   "why": []
  },
  {
-  "owner": "ClippedIn",
-  "age": "2w",
-  "age_days": 14,
-  "title": "$8,500 FaZe Tournament Clipping Campaign",
-  "raw": [
-   "$3.5K",
-   "/$8.5K",
-   "25",
-   "$2/1K"
-  ],
-  "used": 3500.0,
-  "total": 8500.0,
-  "clippers": 25,
-  "rate_text": "$2/1K",
-  "rate": 2.0,
-  "rate_varies": false,
-  "kind": "cpm",
-  "slug": "8-500-faze-tournament-clipping-campaign",
-  "joined": false,
-  "left": 5000.0,
-  "left_frac": 0.5882352941176471,
-  "score": 2.02,
-  "parts": {
-   "value": 141.4,
-   "comp": 0.67,
-   "life": 0.95,
-   "days_left": 20,
-   "fit": 0.15,
-   "fit_word": "faze",
-   "platform": 1.0,
-   "ours": 1.0
-  },
-  "why": []
- },
- {
   "owner": "ClipScales",
   "age": "4d",
   "age_days": 4,
@@ -515,7 +518,7 @@
   "joined": false,
   "left": 1645.0,
   "left_frac": 0.9676470588235294,
-  "score": 0.81,
+  "score": 0.98,
   "parts": {
    "value": 40.6,
    "comp": 0.89,
@@ -526,7 +529,9 @@
    "platform": 1.0,
    "ours": 1.0
   },
-  "why": []
+  "why": [
+   "rising topic: mckenna grace"
+  ]
  },
  {
   "owner": "Cutpoint Media",

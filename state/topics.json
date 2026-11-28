@@ -1,0 +1,90 @@
+[
+ {
+  "name": "alexandra daddario",
+  "kind": "person",
+  "keywords": [
+   "actress",
+   "alexandra daddario",
+   "movies"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "zelda switch 2",
+  "kind": "game",
+  "keywords": [
+   "nintendo",
+   "switch 2",
+   "zelda",
+   "zelda switch 2"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "leeds united",
+  "kind": "subject",
+  "keywords": [
+   "championship",
+   "football",
+   "leeds",
+   "leeds united"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "ben wang",
+  "kind": "person",
+  "keywords": [
+   "actor",
+   "ben wang",
+   "karate kid"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "mckenna grace",
+  "kind": "person",
+  "keywords": [
+   "actress",
+   "film",
+   "mckenna grace",
+   "mckenna grace movies"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "matt damon",
+  "kind": "person",
+  "keywords": [
+   "actor",
+   "home life",
+   "matt damon",
+   "matt damon family"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "paw patrol",
+  "kind": "product",
+  "keywords": [
+   "nickelodeon",
+   "paw patrol",
+   "pups"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ }
+]

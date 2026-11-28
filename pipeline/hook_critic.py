@@ -36,6 +36,9 @@ FAITH_SCHEMA = {"type": "OBJECT", "properties": {"checks": {"type": "ARRAY", "it
     "required": ["checks"]}
 
 
+from knowledge import digest  # noqa: E402
+
+
 def learnings() -> str:
     f = ROOT / "state" / "learnings.md"
     return f.read_text()[:3000] if f.exists() else "(no results yet)"
@@ -75,6 +78,9 @@ FULL CLIP TRANSCRIPT: "{words}"
 
 WHAT PAST CLIPS TAUGHT US:
 {learnings()}
+
+RESEARCH-BACKED RULES (judge against these):
+{digest(1500)}
 
 Score 1-10: stop_scroll (would you stop?), curiosity (is there a question you need answered?), clarity (do you get
 it without knowing who this is?), payoff (is the question really answered?). Say in one line what the viewer gets

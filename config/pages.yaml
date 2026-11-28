@@ -1,0 +1,15 @@
+# Our clip pages. The campaign scout scores every campaign for the best-fitting page; a campaign that only fits a
+# page with status "planned" is reported as an opportunity ("needs <page>"), never worked.
+pages:
+  - id: scale_mindset_daily
+    status: live
+    name: Scale Mindset Daily
+    platforms: [instagram, facebook, youtube]
+    niches: "business entrepreneur mindset coach mentor money finance invest psycholog sales marketing founder ceo
+      startup wealth real estate education self-improvement productivity ai app trading podcast interview keynote"
+  - id: gaming_page
+    status: planned        # owner decision needed (account creation is the owner's step)
+    name: "(gaming / GTA 6 / Roblox clips page)"
+    platforms: [instagram, facebook, youtube]
+    niches: "gta gta 6 gta vi roblox brainrot fortnite call of duty minecraft gaming gameplay streamer faze tournament
+      logo meme"

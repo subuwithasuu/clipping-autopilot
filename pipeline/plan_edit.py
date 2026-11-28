@@ -25,6 +25,7 @@ import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pick_moments import ask  # noqa: E402
+from knowledge import digest  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LAYOUTS = ["speaker_full", "speaker_card", "graphic_full", "kinetic_text", "pip", "split"]
@@ -143,6 +144,9 @@ RULES
 
 FORMAT LIBRARY (live trends, updated weekly):
 {fmts}
+
+RESEARCH-BACKED RULES:
+{digest()}
 
 WHAT OUR OWN RESULTS TAUGHT US:
 {learned}

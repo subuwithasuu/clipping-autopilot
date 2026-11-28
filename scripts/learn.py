@@ -129,6 +129,55 @@ DATA:
     return "\n".join(f"- {r['rule']} (evidence: {r['evidence']}; confidence {r['confidence']})" for r in res["rules"])
 
 
+PM_SCHEMA = {"type": "OBJECT", "properties": {
+    "first_2s": {"type": "STRING"}, "failure_reasons": {"type": "ARRAY", "items": {"type": "STRING"}},
+    "biggest_problem": {"type": "STRING"}, "fix_rule": {"type": "STRING"}},
+    "required": ["first_2s", "failure_reasons", "biggest_problem", "fix_rule"]}
+
+
+def postmortems(rows: list[dict]) -> None:
+    """Gemini watches our weakest mature YouTube Shorts and says why they didn't travel (state/postmortems.json)."""
+    try:
+        from google import genai
+        from google.genai import types
+        from pick_moments import MODELS
+    except ImportError:
+        return
+    if not os.environ.get("GEMINI_API_KEY"):
+        return
+    pmf = STATE / "postmortems.json"
+    done = json.loads(pmf.read_text()) if pmf.exists() else []
+    seen = {p["clip_id"] for p in done}
+    urls = {}
+    for f in glob.glob(str(ROOT / "campaigns" / "*" / "posted.csv")):
+        for r in csv.DictReader(open(f, encoding="utf-8")):
+            if r["platform"] == "youtube":
+                urls[r["clip_id"]] = r["url"]
+    mature = [r for r in rows if r["hours"] >= MATURE_H and r["clip_id"] in urls and r["clip_id"] not in seen]
+    flops = [r for r in mature if r["score"] < 0.7][:3]
+    kb = (ROOT / "docs" / "knowledge" / "viewer-psychology-and-motion.md").read_text().split("## 6.")[-1][:1500] \
+        if (ROOT / "docs" / "knowledge" / "viewer-psychology-and-motion.md").exists() else ""
+    client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+    for r in flops:
+        prompt = f"""This is our own Short. It got {r['views_total']} views in {r['hours']} h, a score of {r['score']}
+(1.0 = our typical clip). Watch it like a cold US viewer and explain why it did NOT travel. Use this checklist of
+common failure reasons: {kb}
+Give the first 2 s as a viewer experiences them, all failure reasons that apply, the biggest one, and one rule
+that would fix it next time."""
+        for m in MODELS[::-1]:
+            try:
+                res = client.models.generate_content(model=m, contents=types.Content(parts=[
+                    types.Part(file_data=types.FileData(file_uri=urls[r["clip_id"]])), types.Part(text=prompt)]),
+                    config=types.GenerateContentConfig(response_mime_type="application/json", response_schema=PM_SCHEMA))
+                done.append({"clip_id": r["clip_id"], "score": r["score"], "views": r["views_total"],
+                             **json.loads(res.text)})
+                print(f"post-mortem {r['clip_id']}: {done[-1]['biggest_problem']}")
+                break
+            except Exception as e:  # noqa: BLE001
+                print(f"  {m}: {str(e)[:100]}", file=sys.stderr)
+    pmf.write_text(json.dumps(done[-60:], indent=1))
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-ai", action="store_true")
@@ -147,6 +196,8 @@ def main() -> int:
             w.writeheader()
             w.writerows(rows)
     weights = update_style_weights(rows)
+    if not a.no_ai:
+        postmortems(rows)
     mature = [r for r in rows if r["hours"] >= MATURE_H]
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 

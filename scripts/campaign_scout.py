@@ -112,6 +112,35 @@ def follower_count(platform: str) -> int:
     return int((json.loads(f.read_text()).get(platform) or {}).get("followers", 0)) if f.exists() else 0
 
 
+def pages() -> list[dict]:
+    import yaml
+    f = ROOT / "config" / "pages.yaml"
+    return yaml.safe_load(f.read_text())["pages"] if f.exists() else []
+
+
+def page_fit(c: dict) -> tuple[str, str]:
+    """Which of our pages a campaign belongs to (by keyword overlap with the page niches)."""
+    t = f"{c['title']} {c['owner']}".lower()
+    best, hits_best = ("", ""), 0
+    for p in pages():
+        hits = sum(1 for k in p["niches"].split() if len(k) > 2 and re.search(rf"\b{re.escape(k)}", t))
+        if hits > hits_best:
+            best, hits_best = (p["id"], p["status"]), hits
+    return best
+
+
+def topic_boost(c: dict) -> tuple[float, str]:
+    """Campaigns about something rising right now (state/topics.json from research_brain.py) get up to +30%."""
+    f = ROOT / "state" / "topics.json"
+    if not f.exists():
+        return 1.0, ""
+    t = f"{c['title']} {c['owner']}".lower()
+    for tp in json.loads(f.read_text()):
+        if tp.get("momentum", 1) > 1 and any(len(k) > 2 and k.lower() in t for k in tp.get("keywords", [])):
+            return min(1.3, 1 + 0.1 * tp["momentum"]), tp["name"]
+    return 1.0, ""
+
+
 def slug(title: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")[:48]
 
@@ -150,7 +179,16 @@ def score(cs: list[dict], details: dict) -> list[dict]:
             why.append("IG unpaid <100 followers")
         platform = pf * (1.0 if not d.get("platforms") else min(1.0, 0.45 + 0.2 * len(plats)))
         ours = 1.3 if c["slug"] in earning else (1.1 if c["joined"] else 1.0)
-        s = value * comp * life * fit ** 2 * platform * ours      # fit squared: off-niche clips hurt our page
+        page, page_status = page_fit(c)
+        if page and page_status != "live":
+            fit = max(fit, 0.8)                      # it fits a page we don't have yet: report, don't work it
+            why.append(f"needs {page}")
+        boost, topic = topic_boost(c)
+        if topic:
+            why.append(f"rising topic: {topic}")
+        s = value * comp * life * fit ** 2 * platform * ours * boost   # fit squared: off-niche clips hurt our page
+        if page and page_status != "live":
+            c["opportunity_only"] = True
         c.update(score=round(s, 2), parts={"value": round(value, 1), "comp": round(comp, 2), "life": round(life, 2),
                                            "days_left": round(days_left), "fit": fit, "fit_word": fit_word,
                                            "platform": platform, "ours": ours}, why=why)
@@ -180,11 +218,20 @@ def main() -> int:
     (OUT / f"ranking-{today}.json").write_text(json.dumps(ranked, indent=1))
     rows = ["| # | campaign | rate | left | clippers | days left | fit | score | joined | note |",
             "|---|---|---|---|---|---|---|---|---|---|"]
-    for k, c in enumerate([c for c in ranked if c["score"] > 0][:a.top], 1):
+    live = [c for c in ranked if c["score"] > 0 and not c.get("opportunity_only")]
+    opp = [c for c in ranked if c["score"] > 0 and c.get("opportunity_only")]
+    for k, c in enumerate(live[:a.top], 1):
         p = c["parts"]
         rows.append(f"| {k} | {c['title'][:48].replace('|', '/')} | {c['rate_text']} | ${c['left']:,.0f} | {c['clippers']} | "
                     f"{p['days_left']} | {p['fit']} ({p['fit_word']}) | {c['score']} | {'yes' if c['joined'] else ''} | "
                     f"{'; '.join(c['why'])}{'' if c['slug'] in details else ' needs page check'} |")
+    if opp:
+        rows += ["", "## Opportunities for pages we don't have yet", "",
+                 "| campaign | rate | left | clippers | score | page |", "|---|---|---|---|---|---|"]
+        rows += [f"| {c['title'][:48].replace('|', '/')} | {c['rate_text']} | ${c['left']:,.0f} | {c['clippers']} | "
+                 f"{c['score']} | {'; '.join(c['why'])} |" for c in opp[:8]]
+        tot = sum(c["left"] for c in opp)
+        rows += ["", f"Total budget left in these: ${tot:,.0f}"]
     md = f"# Campaign ranking {today}\n\n" + "\n".join(rows) + "\n"
     (OUT / f"ranking-{today}.md").write_text(md)
     print(md)

@@ -145,6 +145,56 @@ recipe = one or two sentences in the layout words above, generic enough to reuse
     return None
 
 
+CONTRAST_SCHEMA = {"type": "OBJECT", "properties": {
+    "hit_does": {"type": "STRING"}, "flop_does": {"type": "STRING"},
+    "difference_that_matters": {"type": "STRING"}, "rule": {"type": "STRING"}},
+    "required": ["hit_does", "flop_does", "difference_that_matters", "rule"]}
+
+
+def flop_of(channel_id: str, hit_id: str) -> dict | None:
+    """The same channel's weakest recent Short (>= 3 days old), to compare with its hit."""
+    ch = yt("channels", part="contentDetails", id=channel_id).get("items", [])
+    if not ch:
+        return None
+    up = ch[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids = [i["contentDetails"]["videoId"] for i in
+           yt("playlistItems", part="contentDetails", playlistId=up, maxResults=20).get("items", [])]
+    ids = [i for i in ids if i != hit_id]
+    if not ids:
+        return None
+    now = datetime.now(timezone.utc)
+    vids = [v for v in yt("videos", part="statistics,contentDetails,snippet", id=",".join(ids)).get("items", [])
+            if 8 <= iso_dur(v["contentDetails"]["duration"]) <= 180
+            and (now - datetime.fromisoformat(v["snippet"]["publishedAt"].replace("Z", "+00:00"))).days >= 3]
+    if len(vids) < 3:
+        return None
+    v = min(vids, key=lambda v: int(v["statistics"].get("viewCount", 0)))
+    return {"id": v["id"], "url": f"https://www.youtube.com/shorts/{v['id']}",
+            "views": int(v["statistics"].get("viewCount", 0)), "title": v["snippet"]["title"]}
+
+
+def contrast(client, hit: dict, flop: dict) -> dict | None:
+    from google.genai import types
+    from pick_moments import MODELS
+    prompt = f"""Two Shorts from the SAME channel. Video 1 got {hit['views']:,} views, video 2 got {flop['views']:,}.
+Same creator, same audience, so the difference is mostly the video itself. Compare them: what does the hit do in its
+first 2 seconds, structure, pacing, visuals, topic framing and ending that the flop doesn't? Give the single
+difference that matters most and turn it into one reusable editing rule."""
+    for m in MODELS[::-1]:
+        try:
+            r = client.models.generate_content(model=m, contents=types.Content(parts=[
+                types.Part(file_data=types.FileData(file_uri=hit["url"])),
+                types.Part(file_data=types.FileData(file_uri=flop["url"])), types.Part(text=prompt)]),
+                config=types.GenerateContentConfig(response_mime_type="application/json",
+                                                   response_schema=CONTRAST_SCHEMA, temperature=0.3))
+            return json.loads(r.text)
+        except Exception as e:  # noqa: BLE001
+            print(f"  contrast {m}: {str(e)[:120]}", file=sys.stderr)
+            if "429" in str(e):
+                time.sleep(20)
+    return None
+
+
 MERGE_SCHEMA = {"type": "OBJECT", "properties": {"formats": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
     "id": {"type": "STRING"}, "name": {"type": "STRING"}, "when": {"type": "STRING"}, "recipe": {"type": "STRING"},
     "evidence": {"type": "ARRAY", "items": {"type": "STRING"}}, "matches_existing_id": {"type": "STRING"}},
@@ -198,6 +248,7 @@ def main() -> int:
     ap.add_argument("--max-watch", type=int, default=10)
     ap.add_argument("--urls", nargs="*", default=[])
     ap.add_argument("--no-merge", action="store_true")
+    ap.add_argument("--contrasts", type=int, default=3, help="hit-vs-flop comparisons per run")
     a = ap.parse_args()
     from google import genai
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
@@ -217,9 +268,28 @@ def main() -> int:
         analyses.append(p)
         if p["analysis"]:
             print(f"  -> {p['analysis']['format_name']}: {p['analysis']['recipe'][:140]}")
+    contrasts = []
+    if cands and a.contrasts:                      # hit vs the same channel's flop: what actually made the difference
+        for c in cands[:a.contrasts * 2]:
+            if len(contrasts) >= a.contrasts:
+                break
+            try:
+                vid = yt("videos", part="snippet", id=c["id"])["items"][0]
+                fl = flop_of(vid["snippet"]["channelId"], c["id"])
+            except (SystemExit, IndexError, KeyError):
+                fl = None
+            if not fl or fl["views"] * 5 > c["views"]:
+                continue
+            print(f"contrast: {c['views']:,} vs {fl['views']:,} ({c['channel']})", file=sys.stderr)
+            r = contrast(client, c, fl)
+            if r:
+                contrasts.append({"hit": c["url"], "hit_views": c["views"], "flop": fl["url"], "flop_views": fl["views"],
+                                  "niche": c["niche"], **r})
+                print(f"  rule: {r['rule']}")
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     OUT.mkdir(parents=True, exist_ok=True)
-    (OUT / f"{today}.json").write_text(json.dumps({"candidates": cands[:40], "watched": analyses}, indent=1))
+    (OUT / f"{today}.json").write_text(json.dumps({"candidates": cands[:40], "watched": analyses,
+                                                   "contrasts": contrasts}, indent=1))
     if not a.no_merge and analyses:
         lib = yaml.safe_load(FORMATS.read_text())
         lib = merge(client, analyses, lib)
