@@ -63,3 +63,11 @@ platform → log in and click *Allow*. Tell me when all 4 are linked and I'll su
 7. **TikTok app**: developers.tiktok.com → create app → Content Posting API. Posts stay private until TikTok audits the
    app; until then you post from the TikTok app.
 8. **Twitch app**: only if we add a Twitch streamer campaign.
+
+## Cloud posting: READY (2026-11-28)
+- Meta app "SMD Clip Poster" (dev mode, own Page only). Secrets META_PAGE_TOKEN / META_PAGE_ID / META_IG_USER_ID saved.
+- Dry run OK; timed test: tap -> Instagram live 30 s, Facebook live 46 s, 62 s total. Test posts deleted.
+- To post an APPROVED clip: GitHub app -> clipping-autopilot -> Actions -> "Post clip now" -> Run workflow ->
+  clip = wojo_clip_1 / _2 / _3 -> open the run -> copy the 2 links -> Content Rewards Drafts -> "Submit link"
+  (within 30 minutes). YouTube: upload the same file in the YouTube app/Studio and submit that link too.
+- 2026-11-28: all 3 Wojo drafts APPROVED; TikTok question sent to Jason Wojo's team (waiting).
