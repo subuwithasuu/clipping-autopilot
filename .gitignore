@@ -13,3 +13,4 @@ __pycache__/
 .DS_Store
 work/
 *.pass1.mov
+state/health.local.json

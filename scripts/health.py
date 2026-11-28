@@ -176,7 +176,7 @@ def main() -> int:
     out = {"checked": datetime.now(timezone.utc).isoformat(timespec="minutes"), "where": "mac" if a.local else "github",
            "ok": not issues, "issues": issues}
     STATE.mkdir(exist_ok=True)
-    (STATE / "health.json").write_text(json.dumps(out, indent=1) + "\n")
+    (STATE / ("health.local.json" if a.local else "health.json")).write_text(json.dumps(out, indent=1) + "\n")
     print("OK" if not issues else f"{len(issues)} issue(s):")
     for i in issues:
         print(f"  [{i['who']}] {i['title']}: {i['detail']}\n        fix: {i['fix']}")
