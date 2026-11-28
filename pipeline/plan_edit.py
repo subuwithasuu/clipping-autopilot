@@ -48,7 +48,7 @@ SCHEMA = {"type": "OBJECT", "properties": {
 def campaign_format(rules: dict) -> dict:
     f = (rules or {}).get("format") or {}
     return {"allowed": f.get("allowed_layouts") or LAYOUTS, "face_min": float(f.get("face_min_share", 0.55)),
-            "notes": f.get("notes", "")}
+            "notes": f.get("notes", ""), "faceless": bool(f.get("faceless"))}
 
 
 def library(n: int = 8) -> list[dict]:
@@ -73,6 +73,8 @@ def repair(segs: list[dict], words: list[dict], dur: float, cf: dict) -> list[di
         b = s.get("beat")
         if lay in {"graphic_full", "pip", "split", "speaker_card"} and not b:
             lay = "speaker_full"
+        if lay in FACE and "speaker_full" not in cf["allowed"]:          # faceless reels: no speaker to show
+            lay = "graphic_full" if b and "graphic_full" in cf["allowed"] else "kinetic_text"
         if b and b.get("value") is not None:                     # a number on screen must be a number that is said
             v = f"{float(b['value']):g}"
             if not any(v.replace(".0", "") in n or n in v for n in said):
@@ -93,7 +95,9 @@ def repair(segs: list[dict], words: list[dict], dur: float, cf: dict) -> list[di
         if cap and end - s["t"] > cap + 0.3:
             nxt = next((x["i"] for x in words if x["s"] >= s["t"] + cap), None)
             if nxt is not None:
-                out.insert(k + 1, {"from_word": nxt, "layout": "speaker_full", "t": t_of(nxt, s["t"]), "reason": "back to face"})
+                back = "speaker_full" if "speaker_full" in cf["allowed"] else "kinetic_text"
+                if back != s["layout"]:
+                    out.insert(k + 1, {"from_word": nxt, "layout": back, "t": t_of(nxt, s["t"]), "reason": "change"})
 
     def face_share():
         tot = 0.0

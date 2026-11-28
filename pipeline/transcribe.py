@@ -1,4 +1,4 @@
-"""Transcribe a video with word timestamps (faster-whisper, CPU). Usage: transcribe.py VIDEO OUT.json [model]"""
+"""Transcribe a video with word timestamps (faster-whisper, CPU). Usage: transcribe.py VIDEO OUT.json [model] ["Names, terms hint"]"""
 import json
 import subprocess
 import sys
@@ -16,8 +16,7 @@ pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", video, "-ac", "1", "-ar", "
 audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
 model = WhisperModel(model_name, device="cpu", compute_type="int8")
 segments, info = model.transcribe(audio, beam_size=5, word_timestamps=True, vad_filter=True,
-                                  initial_prompt="Jason Wojo, Wojo Media, William Stern, Stern Talk. Paid ads, "
-                                                 "agency, coaches, consultants, clients, funnel.")
+                                  initial_prompt=(sys.argv[4] if len(sys.argv) > 4 else None))  # names hint
 result = {"model": model_name, "duration": info.duration, "segments": []}
 for s in segments:
     result["segments"].append({

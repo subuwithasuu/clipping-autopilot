@@ -106,7 +106,8 @@ def build(project: Path, speaker_mp4: str, timeline: list[dict], chunks: list[li
     for f in ("Anton-Regular.ttf", "Lato-Black.ttf"):
         shutil.copy(ROOT / "assets" / "fonts" / f, project / "fonts" / f)
     shutil.copy(ROOT / "assets" / "vendor" / "gsap.min.js", project / "gsap.min.js")
-    shutil.copy(speaker_mp4, project / "speaker.mp4")
+    if speaker_mp4:
+        shutil.copy(speaker_mp4, project / "speaker.mp4")
 
     beats_meta, gsecs, ktsecs, capsecs = [], [], [], []
     for k, s in enumerate(segs):
@@ -190,6 +191,9 @@ window.__timelines["clip"] = tl;
 """
     beat_js = hf_panel.JS.replace("__BEATS__", json.dumps(beats_meta)).replace("__DUR__", f"{dur:.3f}")
     beat_js = beat_js.replace('window.__timelines["panel"] = tl;', "")
+    spk_html = (f'<div id="spk"><div id="punch"><video id="v" src="speaker.mp4" muted data-start="0" '
+                f'data-duration="{dur:.3f}"></video></div><div id="spkframe"></div></div>') if speaker_mp4 else \
+        '<div id="spk"><div id="punch"></div><div id="spkframe"></div></div>'
     doc = f"""<!doctype html>
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width={W}, height={H}"/>
 <title>clip</title><script src="gsap.min.js"></script><style>{hf_panel.CSS}{CLIP_CSS}</style></head>
@@ -197,8 +201,7 @@ window.__timelines["clip"] = tl;
 <div id="root" data-composition-id="clip" data-start="0" data-width="{W}" data-height="{H}" data-fps="{FPS}"
   data-duration="{dur:.3f}">
   <div class="gbg"><div class="bg2"></div><div class="grid"></div><div class="glow"></div></div>
-  <div id="spk"><div id="punch"><video id="v" src="speaker.mp4" muted data-start="0" data-duration="{dur:.3f}"></video></div>
-    <div id="spkframe"></div></div>
+  {spk_html}
   {''.join(gsecs)}
   {''.join(ktsecs)}
   <div id="caps">{''.join(capsecs)}</div>
@@ -210,16 +213,28 @@ window.__timelines["clip"] = tl;
     return project / "index.html"
 
 
+def video_has_picture(path: str) -> bool:
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v", "-show_entries", "stream=codec_type",
+                        "-of", "csv=p=0", path], capture_output=True, text=True)
+    return "video" in r.stdout
+
+
 def render_clip(inter_mov: str, timeline, chunks, dur, segs_plan, out_mp4: str, cold_end=0.0,
-                keep_project: str | None = None, quality: str = "looks", hook_text: str = "") -> dict:
+                keep_project: str | None = None, quality: str = "looks", hook_text: str = "",
+                build_only: bool = False) -> dict:
     proj = Path(keep_project) if keep_project else Path(tempfile.mkdtemp(prefix="hfclip_"))
     proj.mkdir(parents=True, exist_ok=True)
-    spk = proj / "speaker_src.mp4"
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", inter_mov, "-an", "-c:v", "libx264", "-preset", "veryfast",
-                    "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(spk)], check=True)
+    spk = None
+    if video_has_picture(inter_mov):          # faceless reels pass a plain audio file (no speaker footage)
+        spk = proj / "speaker_src.mp4"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", inter_mov, "-an", "-c:v", "libx264", "-preset",
+                        "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(spk)], check=True)
     segs = segment_times(segs_plan, timeline, dur)
-    build(proj, str(spk), timeline, chunks, dur, segs, cold_end, hook_text)
-    spk.unlink()
+    build(proj, str(spk) if spk else None, timeline, chunks, dur, segs, cold_end, hook_text)
+    if spk:
+        spk.unlink()
+    if build_only:
+        return {"project": str(proj), "segments": [{k: s[k] for k in ("t", "end", "layout")} for s in segs]}
     silent = str(proj / "video.mp4")
     hf_panel.render(proj, silent, quality)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", silent, "-i", inter_mov, "-map", "0:v", "-map", "1:a",

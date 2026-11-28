@@ -134,13 +134,18 @@ def main():
     learned = open(lf).read()[:3000] if os.path.exists(lf) else "(no results yet)"
     hooks_cfg = yaml.safe_load(open(os.path.join(ROOT, "config", "hooks.yaml")))
     style_w = hooks_cfg.get("style_weights", {})
-    prompt = f"""You are a short-form editor clipping a business podcast for the guest's official clipping campaign.
-Guest (the person we promote): Jason Wojo, founder of Wojo Media (paid ads agency). Host: William Stern.
-Campaign rules: B2B brand, professional, no misleading edits or fake quotes, no heavy cursing, nothing that hurts
-the guest's reputation. Audience: US entrepreneurs, coaches, agency owners.
+    cr = rules.get("creator") or {}
+    who = cr.get("name") or rules.get("campaign", {}).get("name", "the creator")
+    about = cr.get("about", "")
+    banned = "; ".join(clip.get("banned_styles", []) or [])
+    audience = (rules.get("audience") or {}).get("target", "US viewers")
+    prompt = f"""You are a short-form editor clipping long-form content for the creator's official clipping campaign.
+Creator (the person we promote): {who}. {about}
+Campaign: {rules.get("campaign", {}).get("name", "")}. Banned: {banned or "misleading edits, fake quotes"}.
+Never hurt the creator's reputation. Audience: {audience}.
 
-Find the {a.n * 2} best standalone clips ({clip['min_seconds']}-60 seconds, ideally 30-50s) where JASON WOJO is
-speaking. They must not overlap. Score each 1-10 on: hook strength of its single strongest line, complete
+Find the {a.n * 2} best standalone clips ({clip['min_seconds']}-60 seconds, ideally 30-50s) where {who.upper()} is
+speaking (skip other speakers' monologues). They must not overlap. Score each 1-10 on: hook strength of its single strongest line, complete
 point/story, energy, quotable line, surprise (without being misleading).
 For each clip (ALL times as total seconds from the start, e.g. 12:30.50 -> 750.5):
 - start/end: start at a sentence start, end right after the payoff (no trailing filler).
@@ -190,7 +195,7 @@ TRANSCRIPT (timestamps m:ss.ss):
 2. Return "words": the SAME {len(wl)} words in the same order, with spelling, capitalisation and punctuation
    fixed for on-screen captions. The speech recogniser often mishears NAMES: correct any misheard name of a
    well-known person, company or product to its real spelling (e.g. a famous entrepreneur's surname), and
-   "Wojo", "Wojo Media", "William". Write money as digits ($80,000); when the unit is clear from context
+   and these names: {json.dumps(cr.get("names", []))}. Write money as digits ($80,000); when the unit is clear from context
    (e.g. revenue in millions) write it so a viewer reads it right ($3M). Never merge, split, add or drop words.
    Fillers like "um"/"uh" stay as they are (the editor removes them).
    Also list every word you changed in "changes" as "old -> new".
