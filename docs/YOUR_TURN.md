@@ -65,7 +65,7 @@ platform → log in and click *Allow*. Tell me when all 4 are linked and I'll su
 8. **Twitch app**: only if we add a Twitch streamer campaign.
 
 ## Cloud posting: READY (2026-11-28)
-- Meta app "SMD Clip Poster" (dev mode, own Page only). Secrets META_PAGE_TOKEN / META_PAGE_ID / META_IG_USER_ID saved.
+- Meta app "SMD Clip Poster" is LIVE (published 2026-11-28; dev-mode posts were invisible to Content Rewards). Own Page only. Secrets META_PAGE_TOKEN / META_PAGE_ID / META_IG_USER_ID saved.
 - Dry run OK; timed test: tap -> Instagram live 30 s, Facebook live 46 s, 62 s total. Test posts deleted.
 - To post an APPROVED clip: GitHub app -> clipping-autopilot -> Actions -> "Post clip now" -> Run workflow ->
   clip = wojo_clip_1 / _2 / _3 -> open the run -> copy the 2 links -> Content Rewards Drafts -> "Submit link"
