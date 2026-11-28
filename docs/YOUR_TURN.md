@@ -71,3 +71,32 @@ platform → log in and click *Allow*. Tell me when all 4 are linked and I'll su
   clip = wojo_clip_1 / _2 / _3 -> open the run -> copy the 2 links -> Content Rewards Drafts -> "Submit link"
   (within 30 minutes). YouTube: upload the same file in the YouTube app/Studio and submit that link too.
 - 2026-11-28: all 3 Wojo drafts APPROVED; TikTok question sent to Jason Wojo's team (waiting).
+
+## NEXT (2026-11-28): 3 small steps so the autopilot can learn and keep itself running (about 10 min)
+
+### 1. Let the autopilot read views (Instagram + Facebook), about 3 min
+The posting token can post but can't read views yet.
+1. Open https://developers.facebook.com/tools/explorer → app **SMD Clip Poster** → *User Token*.
+2. Under Permissions keep the ones already ticked and **add**: `pages_read_engagement`, `read_insights`,
+   `instagram_manage_insights`, `pages_show_list`. Click *Generate Access Token* → choose **Scale Mindset Daily**
+   (Page + Instagram) → *Allow*.
+3. In Terminal: `cd ~/pro\ edit/clipping-autopilot && .venv/bin/python scripts/set_meta_secrets.py` and paste
+   when asked (hidden). Check it prints "Page token expiry: NEVER".
+
+### 2. YouTube views key (free), about 4 min
+1. https://console.cloud.google.com → pick or create a project (free, no billing) → *APIs & Services* → *Library* →
+   **YouTube Data API v3** → *Enable*.
+2. *Credentials* → *Create credentials* → **API key** → *Edit API key* → under *API restrictions* pick
+   "YouTube Data API v3" → Save.
+3. Terminal: `cd ~/pro\ edit/clipping-autopilot && gh secret set YOUTUBE_API_KEY` and paste the key (hidden).
+
+### 3. Hourly timer (cron-job.org, same as Pinterest), about 3 min
+GitHub skips scheduled runs, so the outside timer starts `tick.yml` every hour.
+1. https://github.com/settings/personal-access-tokens/new → name `clip-tick` → Repository access: *Only select* →
+   **clipping-autopilot** → Permissions: *Actions: Read and write* → Generate. Copy it.
+2. In your cron-job.org account → *Create cronjob*: title `clip tick`, URL
+   `https://api.github.com/repos/subuwithasuu/clipping-autopilot/actions/workflows/tick.yml/dispatches`,
+   every hour at minute 13. *Advanced*: method **POST**, headers `Authorization: Bearer <token>`,
+   `Accept: application/vnd.github+json`, body `{"ref":"main"}`. Save, then *Test run* (expect 204).
+
+When done, just say "done" and I'll check all three.

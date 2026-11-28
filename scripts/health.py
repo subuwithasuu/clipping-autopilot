@@ -107,11 +107,11 @@ def run_checks(local: bool) -> list[dict]:
                 "No YOUTUBE_API_KEY, so the learning loop has no YouTube data",
                 "Google Cloud console > APIs > enable YouTube Data API v3 > Credentials > API key; "
                 "then: gh secret set YOUTUBE_API_KEY (docs/YOUR_TURN.md)")
-        if any("instagram_manage_insights" in p["error"] for p in probs):
+        if any("instagram_manage_insights" in p["error"] or "must be granted" in p["error"] for p in probs):
             add("ig-insights", "you", "Instagram views can't be read",
-                "The Page token has no instagram_manage_insights permission",
-                "Graph API Explorer: tick instagram_manage_insights + read_insights, new token, scripts/set_meta_secrets.py")
-        other = [p for p in probs if "YOUTUBE_API_KEY" not in p["error"] and "instagram_manage_insights" not in p["error"]]
+                "The Page token can post but not read views (needs pages_read_engagement, read_insights, instagram_manage_insights)",
+                "docs/YOUR_TURN.md > 'Let the autopilot read views' (about 3 min)")
+        other = [p for p in probs if not any(k in p["error"] for k in ("YOUTUBE_API_KEY", "instagram_manage_insights", "must be granted"))]
         if other:
             add("metrics-errors", "auto", f"{len(other)} views lookups failed", json.dumps(other[:3])[:300],
                 "Check scripts/metrics.py against the API error")
