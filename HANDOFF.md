@@ -56,7 +56,16 @@ docs/style-guide.md, docs/motion-graphics-guide.md. Sample motion-graphics clip:
 See docs/AUTOPILOT_PLAN.md. Owner decisions: Claude MAY use the owner's logged-in Chrome on Content Rewards
 (1 Discover read/day, drafts, link submits; joining = owner tap); YouTube via Mac helper Chrome; one clip/day.
 Task `clipping-post-approved` re-enabled 05:00 IST daily (posts next approved clip, submits links, emails owner if blocked).
-Next: build phase 1 (metrics + learn loop, hook critic, frame QC, tick + health + email).
+Phase 1 BUILT 2026-11-28 (tested): scripts/metrics.py (daily.yml=metrics.yml -> state/metrics.csv), scripts/learn.py
+(learn.yml Mondays -> state/learnings.md, clip_scores.csv, hooks.yaml style_weights), pipeline/hook_critic.py (on by
+default inside pick_moments.py; reads state/learnings.md), pipeline/frame_qc.py (ffmpeg checks + Gemini vision contact
+sheets, exits 1 on fail), scripts/health.py (health.yml 6-hourly; --local -> state/health.local.json), tick.yml.
+Claude task `clipping-health` every 4 h fixes "auto" issues, emails owner (self) for "you" issues, dedupe
+~/Library/Application Support/ClippingAutopilot/alerts.json.
+Waiting on owner (docs/YOUR_TURN.md NEXT): Meta token with read permissions (views currently fail: pages_read_engagement
+missing), YOUTUBE_API_KEY secret, cron-job.org tick for this repo.
+Watch: Gemini free quota is SHARED with Pinterest (429s seen 2026-11-28); a separate Gemini key/project for clipping
+would protect both. Next: phase 2 (HyperFrames motion graphics upgrade + 1 sample clip for owner's OK on the look).
 
 ## Open follow-ups
 1. Post clips 2 and 3 (spaced), each: workflow → submit IG/FB → YouTube Studio upload → submit.
