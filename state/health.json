@@ -1,0 +1,28 @@
+{
+ "checked": "2026-11-28T15:38+00:00",
+ "where": "github",
+ "ok": false,
+ "issues": [
+  {
+   "id": "meta-token",
+   "who": "you",
+   "title": "Instagram/Facebook posting token stopped working",
+   "detail": "Graph API said 400: {\"error\":{\"message\":\"Any of the pages_read_engagement, pages_manage_metadata,\\n        pages_read_user_content, pages_manage_ads, pages_show_list or\\n",
+   "fix": "Open Graph API Explorer, make a new Page token, run scripts/set_meta_secrets.py (2 min)"
+  },
+  {
+   "id": "yt-key",
+   "who": "you",
+   "title": "YouTube views can't be read yet",
+   "detail": "No YOUTUBE_API_KEY, so the learning loop has no YouTube data",
+   "fix": "Google Cloud console > APIs > enable YouTube Data API v3 > Credentials > API key; then: gh secret set YOUTUBE_API_KEY (docs/YOUR_TURN.md)"
+  },
+  {
+   "id": "ig-insights",
+   "who": "you",
+   "title": "Instagram views can't be read",
+   "detail": "The Page token can post but not read views (needs pages_read_engagement, read_insights, instagram_manage_insights)",
+   "fix": "docs/YOUR_TURN.md > 'Let the autopilot read views' (about 3 min)"
+  }
+ ]
+}
