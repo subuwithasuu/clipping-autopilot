@@ -201,9 +201,30 @@ def main() -> int:
                "extra": json.dumps(m.get("extra", {}), separators=(",", ":"))}
         out.append(row)
         print(f"  {r['platform']:9} {r['clip_id']}: {row['views']} views, {row['likes']} likes ({hours:.0f} h)")
+    accounts = {"checked": now.isoformat(timespec="minutes")}
+    try:                                  # our own follower counts: country-paid campaigns need IG >= 100
+        if TOKEN and IG:
+            ig = get(f"{G}/{IG}", {"fields": "followers_count,media_count", "access_token": TOKEN})
+            accounts["instagram"] = {"followers": num(ig.get("followers_count")), "posts": num(ig.get("media_count"))}
+        page = os.environ.get("META_PAGE_ID", "")
+        if TOKEN and page:
+            fb = get(f"{G}/{page}", {"fields": "followers_count,fan_count", "access_token": TOKEN})
+            accounts["facebook"] = {"followers": num(fb.get("followers_count") or fb.get("fan_count"))}
+    except ApiError as e:
+        problems.append({"platform": "accounts", "clip_id": "-", "error": str(e)[:300]})
+    if YT_KEY:
+        try:
+            ch = get("https://www.googleapis.com/youtube/v3/channels",
+                     {"part": "statistics", "id": "UCPtFNvqOb65MjT-De6d18dA", "key": YT_KEY}).get("items", [{}])[0]
+            accounts["youtube"] = {"followers": num(ch.get("statistics", {}).get("subscriberCount"))}
+        except (ApiError, IndexError) as e:
+            problems.append({"platform": "accounts", "clip_id": "-", "error": str(e)[:300]})
+    print("accounts:", accounts)
     if a.dry_run:
         print(json.dumps(problems, indent=1))
         return 0
+    STATE.mkdir(exist_ok=True)
+    (STATE / "accounts.json").write_text(json.dumps(accounts, indent=1))
     STATE.mkdir(exist_ok=True)
     new = not METRICS.exists()
     with open(METRICS, "a", newline="", encoding="utf-8") as f:

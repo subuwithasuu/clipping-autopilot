@@ -77,7 +77,14 @@ Phase 2b BUILT 2026-11-28 (owner: "decent isn't enough, no fixed half-face, foll
   them -> formats.yaml updated (21-day half-life). Needs YOUTUBE_API_KEY. Claude task clipping-trend-research
   (Sundays 10:30 IST, Auto mode) adds IG/TikTok web research; unbuildable patterns -> docs/engine-wishlist.md.
 - scripts/owner_setup.zsh = one command for the owner's key/permission steps.
-Next: phase 3 campaign scout + rules reader (Claude in Chrome, 1 Discover read/day), then phase 4/5.
+Phase 3 BUILT 2026-11-28: scripts/campaign_scout.py (parse Discover text + score: rate x sqrt(left) x competition x
+budget life x fit^2 x platform x ours; details.json per campaign) and Claude task clipping-campaign-scout (daily
+09:40 IST, Auto mode): reads Discover once, checks top 6 pages, writes rules.yaml for campaigns the OWNER joined
+(joining = approval), pauses joined campaigns <15% budget, emails owner only for join-worthy campaigns (7-day dedupe).
+KEY FINDING: country-paid campaigns pay Instagram by the ACCOUNT's follower country and pay the lowest rate (often
+$0) under 100 followers. metrics.py now writes state/accounts.json (IG/FB/YT followers) and the scorer uses it.
+Growing IG to 100+ US followers matters. Next: phase 4/5 (auto drafts + link submits for any campaign, Mac helper
+Chrome for YouTube uploads, end-to-end orchestrator from new campaign -> clips), then a watched week.
 
 ## Open follow-ups
 1. Post clips 2 and 3 (spaced), each: workflow → submit IG/FB → YouTube Studio upload → submit.

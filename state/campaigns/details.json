@@ -1,0 +1,35 @@
+{
+ "dr-guillaume-dulude-psychology-clipping": {
+  "checked": "2026-11-28",
+  "url": "https://contentrewards.com/c/campaigns/463491d6-3df2-4dd2-ae32-1d1d5d8b1735",
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "fit": 1.0,
+  "niche": "psychology / human behaviour talks",
+  "rates": {
+   "tiktok": 2.0,
+   "instagram": 1.5,
+   "youtube": 2.0
+  },
+  "max_payout": 600,
+  "min_payout": 2,
+  "pays_countries": [
+   "US",
+   "UK",
+   "AU"
+  ],
+  "not_paid": [
+   "IN",
+   "PK",
+   "BD",
+   "other",
+   "no data"
+  ],
+  "instagram_rule": "pays by account follower country; under 100 followers = lowest rate (here $0)",
+  "source": "talks, interviews, podcast moments; 1 reference file after joining",
+  "blocked": ""
+ }
+}

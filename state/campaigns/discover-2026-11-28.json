@@ -1,0 +1,338 @@
+[
+ {
+  "owner": "Artist Influence",
+  "age": "1w",
+  "age_days": 7,
+  "title": "ZHU & KamJam - Party Goin' | Party/Film/80s/Repost",
+  "raw": [
+   "$55",
+   "/$1.7K",
+   "2",
+   "$1/1K"
+  ],
+  "used": 55.0,
+  "total": 1700.0,
+  "clippers": 2,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClippedIn",
+  "age": "2w",
+  "age_days": 14,
+  "title": "$8,500 FaZe Tournament Clipping Campaign",
+  "raw": [
+   "$3.5K",
+   "/$8.5K",
+   "25",
+   "$2/1K"
+  ],
+  "used": 3500.0,
+  "total": 8500.0,
+  "clippers": 25,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "The Clip Ship",
+  "age": "1w",
+  "age_days": 7,
+  "title": "Mumford & Sons / Chris Stapleton Live Performance",
+  "raw": [
+   "$1.9K",
+   "/$12.4K",
+   "35",
+   "$2/1K"
+  ],
+  "used": 1900.0,
+  "total": 12400.0,
+  "clippers": 35,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "TopDRWR Distribution",
+  "age": "4d",
+  "age_days": 4,
+  "title": "eBay Live: Ovechkin, Bam Margera & Evan Mobley",
+  "raw": [
+   "$1.1K",
+   "/$4K",
+   "14",
+   "$4/1K"
+  ],
+  "used": 1100.0,
+  "total": 4000.0,
+  "clippers": 14,
+  "rate_text": "$4/1K",
+  "rate": 4.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Reach",
+  "age": "3w",
+  "age_days": 21,
+  "title": "$9,000 Jason Pool Campaign",
+  "raw": [
+   "3.7K",
+   "$9K pool"
+  ],
+  "kind": "pool"
+ },
+ {
+  "owner": "Canadian National Pickleball League",
+  "age": "1w",
+  "age_days": 7,
+  "title": "Clip Pro Pickleball: CNPL Rallies & Highlights",
+  "raw": [
+   "$129",
+   "/$2.5K",
+   "23",
+   "$1.50/1K"
+  ],
+  "used": 129.0,
+  "total": 2500.0,
+  "clippers": 23,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "TopDRWR Distribution",
+  "age": "4d",
+  "age_days": 4,
+  "title": "Card Breaks with Emma Roberts | Fanatics Live",
+  "raw": [
+   "$81",
+   "/$4K",
+   "1",
+   "$4/1K"
+  ],
+  "used": 81.0,
+  "total": 4000.0,
+  "clippers": 1,
+  "rate_text": "$4/1K",
+  "rate": 4.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Yomi Denzel Clipping",
+  "age": "12mo",
+  "age_days": 360,
+  "title": "FR Yomi Denzel Campagne Principale",
+  "raw": [
+   "$350.8K",
+   "/$353K",
+   "362",
+   "$0.70/1K"
+  ],
+  "used": 350800.0,
+  "total": 353000.0,
+  "clippers": 362,
+  "rate_text": "$0.70/1K",
+  "rate": 0.7,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClipScales",
+  "age": "4d",
+  "age_days": 4,
+  "title": "Podcast Clipping | Patricia AI App",
+  "raw": [
+   "$335",
+   "/$1K",
+   "56",
+   "$1.50/1K"
+  ],
+  "used": 335.0,
+  "total": 1000.0,
+  "clippers": 56,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clip Farm",
+  "age": "4mo",
+  "age_days": 120,
+  "title": "BOXABL",
+  "raw": [
+   "$27.3K",
+   "/$173K",
+   "986",
+   "$0.50\u2013$1/1K"
+  ],
+  "used": 27300.0,
+  "total": 173000.0,
+  "clippers": 986,
+  "rate_text": "$0.50\u2013$1/1K",
+  "rate": 1.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipping Culture",
+  "age": "1w",
+  "age_days": 7,
+  "title": "Dr. Guillaume Dulude - Psychology Clipping",
+  "raw": [
+   "$3.4K",
+   "/$10.5K",
+   "221",
+   "Up to $2.00 per 1K views, by viewer country",
+   "Up to $2.00/1K"
+  ],
+  "used": 3400.0,
+  "total": 10500.0,
+  "clippers": 221,
+  "rate_text": "Up to $2.00/1K",
+  "rate": 2.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Michael Sartain's Clipper Army",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "Michael Sartain's Clipping Army",
+  "raw": [
+   "$16.8K",
+   "/$20K",
+   "34",
+   "$1\u2013$2/1K"
+  ],
+  "used": 16800.0,
+  "total": 20000.0,
+  "clippers": 34,
+  "rate_text": "$1\u2013$2/1K",
+  "rate": 2.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Cutpoint Media",
+  "age": "1w",
+  "age_days": 7,
+  "title": "MAYDAY PODCAST $1000 CLIPPING CAMPAIGN",
+  "raw": [
+   "$449",
+   "/$1K",
+   "145",
+   "$0.50/1K"
+  ],
+  "used": 449.0,
+  "total": 1000.0,
+  "clippers": 145,
+  "rate_text": "$0.50/1K",
+  "rate": 0.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClipLaunch",
+  "age": "3w",
+  "age_days": 21,
+  "title": "Let Him Mansplain Podcast Clipping",
+  "raw": [
+   "$5.4K",
+   "/$10.5K",
+   "120",
+   "$0.50\u2013$1/1K"
+  ],
+  "used": 5400.0,
+  "total": 10500.0,
+  "clippers": 120,
+  "rate_text": "$0.50\u2013$1/1K",
+  "rate": 1.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Acrune",
+  "age": "2w",
+  "age_days": 14,
+  "title": "3rd-i",
+  "raw": [
+   "$6K",
+   "/$10K",
+   "69",
+   "Up to $2.50 per 1K views, by viewer country",
+   "Up to $2.50/1K"
+  ],
+  "used": 6000.0,
+  "total": 10000.0,
+  "clippers": 69,
+  "rate_text": "Up to $2.50/1K",
+  "rate": 2.5,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Jason Wojo",
+  "age": "1w",
+  "age_days": 7,
+  "title": "Jason Wojo Clipping | Coach & Mentor | Viral Clips",
+  "raw": [
+   "$1.2K",
+   "/$4K",
+   "120",
+   "$1.50/1K"
+  ],
+  "used": 1200.0,
+  "total": 4000.0,
+  "clippers": 120,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Eneba",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Eneba Clipping and UGC",
+  "raw": [
+   "$3.2K",
+   "/$11.9K",
+   "65",
+   "$2.50\u2013$3/1K"
+  ],
+  "used": 3200.0,
+  "total": 11900.0,
+  "clippers": 65,
+  "rate_text": "$2.50\u2013$3/1K",
+  "rate": 3.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Reachify",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "TradeLens [SLIDESHOWS]",
+  "raw": [
+   "$3K",
+   "/$6K",
+   "35",
+   "$1.25/1K"
+  ],
+  "used": 3000.0,
+  "total": 6000.0,
+  "clippers": 35,
+  "rate_text": "$1.25/1K",
+  "rate": 1.25,
+  "rate_varies": false,
+  "kind": "cpm"
+ }
+]
