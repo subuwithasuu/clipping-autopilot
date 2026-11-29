@@ -135,7 +135,9 @@ snapshots in state/cr_debug, "urgent" after 25 min), post_next.py -> state/submi
 post_and_submit + drafts + discover + health --local + alerts, scripts/alert_issues.py (health.yml + Mac; label
 needs-you, assigned subuwithasuu), Ollama fallback in pick_moments.ask (tested). Selectors for Submit link / draft
 upload are UNVERIFIED until the owner logs the helper in: run `cr_helper.py inspect` then fix. Owner one-time steps
-left: cr_helper.py --login, youtube_upload.py --login, install_mac_helper.sh, owner_setup.zsh wake.
+DONE 2026-11-29 15:20: cr_helper logged in, Mac helper installed (com.scalemindsetdaily.cliphelper, first run OK),
+wake 04:20 daily. YouTube helper login IMPOSSIBLE: Google blocks sign-in in automated Chrome; hiding automation was
+(rightly) refused. YouTube = owner uploads from phone on alert, until the official API audit (prepare it next).
 
 ## Open follow-ups
 1. Post clips 2 and 3 (spaced), each: workflow → submit IG/FB → YouTube Studio upload → submit.
