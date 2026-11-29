@@ -146,6 +146,9 @@ videos. Tested: logged in, 0 new (Wojo/BOXABL known); the write path is untested
 Hermes: Gemini key in own project "Hermes"; gemini-flash-latest gave 503 (Google overload) -> use gemini-3.8-flash.
 Next (Claude resets Thu): verify first live post+submit, upgrade graphics with installed skills, YouTube API audit.
 
+## Agent task queue
+Work these in order: docs/tasks/01-graphics-upgrade.md, docs/tasks/02-youtube-api-audit.md.
+
 ## Open follow-ups
 1. Post clips 2 and 3 (spaced), each: workflow → submit IG/FB → YouTube Studio upload → submit.
 2. Act on Jason's TikTok answer; if TikTok is required, shift effort to BOXABL / campaigns without that rule.
