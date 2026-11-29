@@ -1,87 +1,190 @@
 [
  {
-  "name": "alexandra daddario",
-  "kind": "person",
+  "name": "thanksgiving & holiday season",
+  "kind": "event",
   "keywords": [
-   "actress",
-   "alexandra daddario",
-   "movies"
+   "christmas lights",
+   "holiday season",
+   "thanksgiving",
+   "thanksgiving chaos",
+   "thanksgiving dinner",
+   "thanksgiving vlog"
   ],
-  "momentum": 2.0,
+  "momentum": 9.0,
   "weeks_seen": 1,
-  "this_week": 1
+  "this_week": 8
  },
  {
-  "name": "zelda switch 2",
+  "name": "gta 6",
   "kind": "game",
   "keywords": [
-   "nintendo",
-   "switch 2",
-   "zelda",
-   "zelda switch 2"
+   "grand theft auto 6",
+   "gta 6",
+   "gta 6 cheats",
+   "gta 6 secrets",
+   "gta vi",
+   "gta6 pc"
   ],
-  "momentum": 2.0,
+  "momentum": 8.0,
   "weeks_seen": 1,
-  "this_week": 1
+  "this_week": 7
  },
  {
-  "name": "leeds united",
-  "kind": "subject",
+  "name": "black friday deals & hauls",
+  "kind": "event",
   "keywords": [
-   "championship",
-   "football",
-   "leeds",
-   "leeds united"
+   "amazon black friday",
+   "black friday",
+   "black friday deals",
+   "black friday haul",
+   "shopping vlog"
   ],
-  "momentum": 2.0,
+  "momentum": 7.0,
   "weeks_seen": 1,
-  "this_week": 1
+  "this_week": 6
  },
  {
-  "name": "ben wang",
-  "kind": "person",
+  "name": "roblox",
+  "kind": "game",
   "keywords": [
-   "actor",
-   "ben wang",
-   "karate kid"
+   "brookhaven roblox",
+   "dress to impress roblox",
+   "roblox",
+   "roblox funny moments",
+   "roblox simulator"
   ],
-  "momentum": 2.0,
+  "momentum": 6.0,
   "weeks_seen": 1,
-  "this_week": 1
+  "this_week": 5
  },
  {
-  "name": "mckenna grace",
-  "kind": "person",
-  "keywords": [
-   "actress",
-   "film",
-   "mckenna grace",
-   "mckenna grace movies"
-  ],
-  "momentum": 2.0,
-  "weeks_seen": 1,
-  "this_week": 1
- },
- {
-  "name": "matt damon",
-  "kind": "person",
-  "keywords": [
-   "actor",
-   "home life",
-   "matt damon",
-   "matt damon family"
-  ],
-  "momentum": 2.0,
-  "weeks_seen": 1,
-  "this_week": 1
- },
- {
-  "name": "paw patrol",
+  "name": "playstation & xbox hardware",
   "kind": "product",
   "keywords": [
-   "nickelodeon",
-   "paw patrol",
-   "pups"
+   "gaming accessories",
+   "playstation portal",
+   "ps5",
+   "switch 2",
+   "xbox controller"
+  ],
+  "momentum": 6.0,
+  "weeks_seen": 1,
+  "this_week": 5
+ },
+ {
+  "name": "minecraft",
+  "kind": "game",
+  "keywords": [
+   "grian minecraft",
+   "minecraft",
+   "minecraft aphmau",
+   "minecraft smp",
+   "minecraft war"
+  ],
+  "momentum": 5.0,
+  "weeks_seen": 1,
+  "this_week": 4
+ },
+ {
+  "name": "iphone & smartphone tech",
+  "kind": "product",
+  "keywords": [
+   "iphone",
+   "iphone 18 pro",
+   "iphone 19",
+   "microwaved iphone",
+   "samsung s26 ultra"
+  ],
+  "momentum": 5.0,
+  "weeks_seen": 1,
+  "this_week": 4
+ },
+ {
+  "name": "adhd sensory hoodie",
+  "kind": "product",
+  "keywords": [
+   "adhd clothing",
+   "adhd hoodie",
+   "fidget hoodie",
+   "sensory hoodie"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1,
+  "this_week": 3
+ },
+ {
+  "name": "diy & home room makeovers",
+  "kind": "subject",
+  "keywords": [
+   "dining room makeover",
+   "diy makeover",
+   "home decor",
+   "room makeover"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1,
+  "this_week": 3
+ },
+ {
+  "name": "fortnite",
+  "kind": "game",
+  "keywords": [
+   "fortnite",
+   "fortnite 2",
+   "fortnite chapter",
+   "fortnite end event"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1,
+  "this_week": 2
+ },
+ {
+  "name": "winter storm & el ni\u00f1o weather",
+  "kind": "subject",
+  "keywords": [
+   "el nino",
+   "weather alert",
+   "winter storm",
+   "winter storm warning"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1,
+  "this_week": 2
+ },
+ {
+  "name": "avengers: doomsday",
+  "kind": "event",
+  "keywords": [
+   "avengers doomsday",
+   "avengers trailer",
+   "marvel",
+   "mcu"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "ufc 335",
+  "kind": "event",
+  "keywords": [
+   "mma fight",
+   "ufc 335",
+   "ufc changes",
+   "ufc fight card"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "australia vs england cricket",
+  "kind": "event",
+  "keywords": [
+   "ashes",
+   "aus vs eng",
+   "australia vs england",
+   "cricket"
   ],
   "momentum": 2.0,
   "weeks_seen": 1,
