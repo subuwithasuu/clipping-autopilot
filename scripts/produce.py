@@ -114,7 +114,12 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     if not ms:
         st["status"] = "exhausted"; log(f"{name}: no more good moments in {vid}"); return 0
     made = 0
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import power
     for i, m in enumerate(ms):
+        ok, why = power.ok()
+        if not ok:                                      # battery dropped: stop between clips, resume later
+            log(f"  {why}"); break
         cid = f"{name}_{vid}_{int(m['start'])}"
         out = ROOT / "campaigns" / name / "clips" / f"{cid}.mp4"
         out.parent.mkdir(parents=True, exist_ok=True)

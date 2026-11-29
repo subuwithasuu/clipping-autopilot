@@ -128,8 +128,9 @@ def main() -> int:
     res: dict = {}
     step("pull", lambda: sh(["git", "pull", "-q", "--rebase", "--autostash"]).stderr.strip()[:120] or "ok", res)
     step("kick", kick, res)
-    on_ac = "AC Power" in sh(["pmset", "-g", "batt"]).stdout          # heavy video work only while charging
-    res["power"] = "charging" if on_ac else "battery: clip-making paused until the charger is back"
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import power
+    on_ac, res["power"] = power.ok()        # heavy work only on charger or battery > 60%
     if not a.no_produce and sw.get("production") and on_ac:
         step("produce", produce, res)
     if sw.get("growth_build") and on_ac:
