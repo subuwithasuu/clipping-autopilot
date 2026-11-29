@@ -65,8 +65,8 @@ def debug(page, step: str) -> str:
 
 
 def logged_in(page) -> bool:
-    page.goto(f"{BASE}/c/discover", wait_until="domcontentloaded")
-    page.wait_for_timeout(4000)
+    page.goto(f"{BASE}/c/campaigns", wait_until="domcontentloaded")    # needs login (Discover is public)
+    page.wait_for_timeout(5000)
     ok = "/login" not in page.url and "sign" not in page.url.lower()
     (STATE / "cr_status.json").write_text(json.dumps({"logged_in": ok, "checked": datetime.now(timezone.utc)
                                                       .isoformat(timespec="minutes")}))
@@ -78,10 +78,10 @@ def login() -> int:
     with sync_playwright() as p:
         ctx = browser(p)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
-        page.goto(f"{BASE}/c/discover")
+        page.goto(f"{BASE}/c/campaigns")
         print("Log in to Content Rewards in this window (same account as always). Waiting up to 30 min.")
         for _ in range(180):
-            if "/c/" in page.url and "login" not in page.url:
+            if "/c/campaigns" in page.url and "login" not in page.url and page.get_by_text("Joined").count():
                 time.sleep(3)
                 ctx.close()
                 print("logged in")
