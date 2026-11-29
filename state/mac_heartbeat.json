@@ -1,8 +1,13 @@
 {
- "at": "2026-11-29T04:25+00:00",
+ "at": "2026-11-29T09:49+00:00",
  "results": {
-  "pull": "Applied autostash.",
-  "kick": "tick fresh (0.0 h)",
-  "youtube_login": "never_logged_in"
+  "pull": "ok",
+  "kick": "tick fresh (0.8 h)",
+  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 15:18:49 nothing to submit",
+  "drafts": "15:18:49 no drafts to handle",
+  "discover": "-",
+  "youtube_login": "profile_present",
+  "health": "OK",
+  "alerts": "1 owner alert(s) active"
  }
 }
