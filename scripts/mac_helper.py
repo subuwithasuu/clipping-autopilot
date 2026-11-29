@@ -69,7 +69,7 @@ def kick() -> str:
 
 
 def produce() -> str:
-    r = sh([PY, "scripts/produce.py"], timeout=6 * 3600)
+    r = sh(["taskpolicy", "-b", PY, "scripts/produce.py"], timeout=8 * 3600)   # efficiency cores only = much cooler
     return (r.stdout.strip().splitlines() or ["no output"])[-1]
 
 
@@ -78,7 +78,7 @@ def growth() -> str:
     ready = sum(1 for x in q if x["status"] == "ready")
     if ready >= 2:
         return f"{ready} growth reels ready"
-    r = sh([PY, "scripts/growth_reel.py"], timeout=3600)
+    r = sh(["taskpolicy", "-b", PY, "scripts/growth_reel.py"], timeout=3600)
     return (r.stdout.strip().splitlines() or ["no output"])[-1]
 
 
