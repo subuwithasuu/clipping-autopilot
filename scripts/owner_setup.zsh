@@ -77,7 +77,7 @@ step_wake() {
   print "\n== 5. Wake the Mac before posting time (fixes 'waiting: no connection' overnight) =="
   print "The posting task runs 04:35-08:35 IST (US evening). This makes the Mac wake at 04:20 every day."
   print "macOS asks for YOUR Mac password (typed by you, not stored anywhere)."
-  sudo pmset repeat wakeorpoweron MTWRFSU 04:20:00 && pmset -g sched
+  sudo pmset repeat wakeorpoweron MTWRFSU 16:25:00 && pmset -g sched
   print "Also: System Settings > Battery/Energy > 'Wake for network access' ON, and keep the Claude app open (it"
   print "opens at login). Leave the Mac on the charger with the lid open, or plugged into a display."
 }

@@ -9,7 +9,7 @@ accounts:
   youtube: scalemindsetdaily        # API uploads locked private until Google audit -> post via YouTube Studio
 schedule:
   timezone: America/New_York
-  windows: ["18:00-22:00"]          # US evening = 04:30-08:30 IST next day
+  windows: ["12:00-14:00", "17:00-19:00"]   # US lunch + after work = 22:30-00:30 and 03:30-05:30 IST (owner: Mac on 16:30-05:30)
   max_posts_per_day_per_account: 3
   min_gap_minutes: 90
 after_posting:

@@ -128,9 +128,11 @@ def main() -> int:
     res: dict = {}
     step("pull", lambda: sh(["git", "pull", "-q", "--rebase", "--autostash"]).stderr.strip()[:120] or "ok", res)
     step("kick", kick, res)
-    if not a.no_produce and sw.get("production"):
+    on_ac = "AC Power" in sh(["pmset", "-g", "batt"]).stdout          # heavy video work only while charging
+    res["power"] = "charging" if on_ac else "battery: clip-making paused until the charger is back"
+    if not a.no_produce and sw.get("production") and on_ac:
         step("produce", produce, res)
-    if sw.get("growth_build"):
+    if sw.get("growth_build") and on_ac:
         step("growth", growth, res)
     if sw.get("posting"):
         step("post_and_submit", post_and_submit, res)
