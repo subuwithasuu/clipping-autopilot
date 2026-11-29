@@ -116,7 +116,7 @@ Chrome for YouTube uploads, end-to-end orchestrator from new campaign -> clips),
   key, cron-job.org tick, Mac wake), `scripts/install_mac_helper.sh`, `.venv/bin/python scripts/youtube_upload.py
   --login`, approve posting task v2, click Run now once on clipping-health, then flip config/autopilot.yaml.
 
-## NEXT PRIORITY (owner, 2026-11-29): make the daily loop run WITHOUT Claude usage
+## No-Claude daily loop (2026-11-29) — BUILT (commit 6def544); was: make the daily loop run WITHOUT Claude usage
 Owner's Claude Pro limits keep filling (5-h 100%, weekly 90%). Claude must only be the engineer, not in the daily loop.
 Done today: Meta token with insights+comments (views read OK: clip1 IG 153), YOUTUBE_API_KEY, own GEMINI_API_KEY
 (project "Clipping Autopilot"), cron-job.org job "clipping-autopilot tick" (hourly, test 204). Mac wake step was
@@ -130,6 +130,12 @@ Build next (no Claude in the loop):
 3. Alerts without Claude: health.yml opens/updates a GitHub issue for "you" issues (GitHub emails the owner).
 4. Gemini (free, own key) for all reasoning; Ollama qwen3:8b fallback when Gemini 429s.
 5. Then cut Claude scheduled tasks to: weekly caretaker (fix code from health issues) + optional web research.
+STATUS: built scripts/cr_helper.py (submit/drafts/discover/inspect, own profile chrome-cr, text/role selectors, debug
+snapshots in state/cr_debug, "urgent" after 25 min), post_next.py -> state/submit_queue.json, mac_helper.py runs
+post_and_submit + drafts + discover + health --local + alerts, scripts/alert_issues.py (health.yml + Mac; label
+needs-you, assigned subuwithasuu), Ollama fallback in pick_moments.ask (tested). Selectors for Submit link / draft
+upload are UNVERIFIED until the owner logs the helper in: run `cr_helper.py inspect` then fix. Owner one-time steps
+left: cr_helper.py --login, youtube_upload.py --login, install_mac_helper.sh, owner_setup.zsh wake.
 
 ## Open follow-ups
 1. Post clips 2 and 3 (spaced), each: workflow → submit IG/FB → YouTube Studio upload → submit.
