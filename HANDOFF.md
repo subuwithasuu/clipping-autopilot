@@ -139,6 +139,13 @@ DONE 2026-11-29 15:20: cr_helper logged in, Mac helper installed (com.scaleminds
 wake 04:20 daily. YouTube helper login IMPOSSIBLE: Google blocks sign-in in automated Chrome; hiding automation was
 (rightly) refused. YouTube = owner uploads from phone on alert, until the official API audit (prepare it next).
 
+## 2026-11-29 late: gap 1 closed (joining = only owner step)
+cr_helper.py rules (run hourly by mac_helper): finds joined campaigns on /c/campaigns without a rules.yaml, reads the
+page, Gemini fills rules (creator, format, payout, sources, clip rules), approved_by_owner true, paused if no source
+videos. Tested: logged in, 0 new (Wojo/BOXABL known); the write path is untested until the owner joins a new one.
+Hermes: Gemini key in own project "Hermes"; gemini-flash-latest gave 503 (Google overload) -> use gemini-3.8-flash.
+Next (Claude resets Thu): verify first live post+submit, upgrade graphics with installed skills, YouTube API audit.
+
 ## Open follow-ups
 1. Post clips 2 and 3 (spaced), each: workflow → submit IG/FB → YouTube Studio upload → submit.
 2. Act on Jason's TikTok answer; if TikTok is required, shift effort to BOXABL / campaigns without that rule.

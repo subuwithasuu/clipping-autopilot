@@ -137,6 +137,8 @@ def main() -> int:
         step("drafts", drafts, res)
     if sw.get("campaign_scout", True):
         step("discover", discover_daily, res)
+        step("new_campaign_rules", lambda: (sh([PY, "scripts/cr_helper.py", "rules"], timeout=1200).stdout.strip()
+                                            .splitlines() or ["-"])[-1], res)
     step("youtube_login", youtube_login, res)
     step("health", lambda: (sh([PY, "scripts/health.py", "--local"]).stdout.strip().splitlines() or ["-"])[0], res)
     step("alerts", lambda: (sh([PY, "scripts/alert_issues.py"]).stdout.strip().splitlines() or ["-"])[-1], res)

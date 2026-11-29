@@ -231,9 +231,118 @@ def cmd_drafts(headless: bool) -> int:
     return 0
 
 
+RULES_SCHEMA = {"type": "OBJECT", "properties": {
+    "folder": {"type": "STRING"}, "name": {"type": "STRING"},
+    "creator_name": {"type": "STRING"}, "creator_about": {"type": "STRING"},
+    "names": {"type": "ARRAY", "items": {"type": "STRING"}},
+    "rate_per_1k_usd": {"type": "NUMBER"}, "budget_total_usd": {"type": "NUMBER"}, "budget_left_usd": {"type": "NUMBER"},
+    "min_payout_usd": {"type": "NUMBER"}, "max_payout_per_clip_usd": {"type": "NUMBER"},
+    "platforms_allowed": {"type": "ARRAY", "items": {"type": "STRING"}},
+    "pays_countries": {"type": "ARRAY", "items": {"type": "STRING"}},
+    "drafts_need_preapproval": {"type": "BOOLEAN"},
+    "video_list": {"type": "ARRAY", "items": {"type": "STRING"}},
+    "provided_files": {"type": "ARRAY", "items": {"type": "STRING"}},
+    "authorising_text": {"type": "STRING"},
+    "min_seconds": {"type": "NUMBER"}, "max_seconds": {"type": "NUMBER"},
+    "required_mentions": {"type": "ARRAY", "items": {"type": "STRING"}},
+    "required_hashtags": {"type": "ARRAY", "items": {"type": "STRING"}},
+    "caption_rules": {"type": "STRING"},
+    "banned_styles": {"type": "ARRAY", "items": {"type": "STRING"}},
+    "allowed_layouts": {"type": "ARRAY", "items": {"type": "STRING", "enum": [
+        "speaker_full", "speaker_card", "graphic_full", "kinetic_text", "pip", "split"]}},
+    "face_min_share": {"type": "NUMBER"}, "style_notes": {"type": "STRING"},
+    "questions_for_owner": {"type": "ARRAY", "items": {"type": "STRING"}}},
+    "required": ["folder", "name", "creator_name", "creator_about", "names", "rate_per_1k_usd", "platforms_allowed",
+                 "drafts_need_preapproval", "video_list", "provided_files", "authorising_text", "min_seconds",
+                 "max_seconds", "required_mentions", "required_hashtags", "caption_rules", "banned_styles",
+                 "allowed_layouts", "face_min_share", "style_notes", "questions_for_owner"]}
+
+
+def cmd_rules(headless: bool) -> int:
+    """Joined campaigns without campaigns/<folder>/rules.yaml: read the campaign page, Gemini writes the rules.
+    The owner joining = approval (owner rule 2026-11-28), so production starts on the next Mac-helper run."""
+    import yaml
+    sys.path.insert(0, str(ROOT / "pipeline"))
+    from pick_moments import ask
+    from google import genai
+    known = set()
+    for f in (ROOT / "campaigns").glob("*/rules.yaml"):
+        known.add(((yaml.safe_load(f.read_text()) or {}).get("campaign") or {}).get("url", "").rstrip("/").split("/")[-1])
+    from playwright.sync_api import sync_playwright
+    made = 0
+    with sync_playwright() as p:
+        ctx = browser(p, headless)
+        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        if not logged_in(page):
+            ctx.close(); log("LOGIN needed"); return 2
+        page.goto(f"{BASE}/c/campaigns", wait_until="domcontentloaded")
+        human_pause(4, 6)
+        hrefs = {h.split("?")[0].rstrip("/") for h in page.eval_on_selector_all(
+            "a[href*='/c/campaigns/']", "els => els.map(e => e.href)")}
+        new = [h for h in hrefs if re.search(r"/c/campaigns/[0-9a-f-]{20,}$", h) and h.split("/")[-1] not in known]
+        client = genai.Client(api_key=__import__("os").environ["GEMINI_API_KEY"])
+        for url in new[:3]:
+            page.goto(url, wait_until="domcontentloaded")
+            human_pause(4, 6)
+            if "Joined" not in page.locator("main").inner_text():
+                continue
+            for b in page.get_by_text(re.compile(r"^show more$", re.I)).all()[:3]:
+                try:
+                    b.click(); human_pause(1, 2)
+                except Exception:  # noqa: BLE001
+                    pass
+            text = page.locator("main").inner_text()[:15000]
+            links = [h for h in page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
+                     if re.search(r"youtu|drive\.google|dropbox|docs\.google", h)]
+            r = ask(client, f"""This is the page of a Content Rewards clipping campaign the owner just joined. Fill the
+fields for our clipping pipeline (we clip their long-form videos into short vertical clips for Instagram Reels,
+Facebook Reels and YouTube Shorts; TikTok is impossible for us). Use ONLY what the page says; quote the exact text
+that allows clipping in authorising_text; put anything unclear in questions_for_owner. folder = short lowercase
+slug (e.g. jason-wojo). allowed_layouts: drop split unless required; drop graphic_full/kinetic_text if the brief
+demands the person/product on screen all the time; face_min_share 0.55 default, higher if they want the
+person/product visible. video_list = source video links the page gives (only those).
+PAGE TEXT: {text}
+LINKS ON PAGE: {links[:60]}""", RULES_SCHEMA)
+            folder = re.sub(r"[^a-z0-9-]+", "-", r["folder"].lower()).strip("-")[:40] or "campaign"
+            d = ROOT / "campaigns" / folder
+            if (d / "rules.yaml").exists():
+                folder += "-2"; d = ROOT / "campaigns" / folder
+            d.mkdir(parents=True, exist_ok=True)
+            rules = {
+                "campaign": {"name": r["name"], "url": url, "joined_on": datetime.now().strftime("%Y-%m-%d"),
+                             "approved_by_owner": True, "created_by": "cr_helper rules (Gemini) - check once"},
+                "creator": {"name": r["creator_name"], "about": r["creator_about"], "names": r["names"]},
+                "format": {"allowed_layouts": r["allowed_layouts"], "face_min_share": r["face_min_share"],
+                           "notes": r["style_notes"]},
+                "payout": {"rate_per_1k_views_usd": r["rate_per_1k_usd"], "budget_total_usd": r.get("budget_total_usd"),
+                           "budget_left_usd": r.get("budget_left_usd"), "min_payout_usd": r.get("min_payout_usd"),
+                           "max_payout_per_clip_usd": r.get("max_payout_per_clip_usd"),
+                           "pays_countries": r.get("pays_countries", [])},
+                "sources": {"video_list": r["video_list"], "provided_files": r["provided_files"],
+                            "authorising_text": r["authorising_text"]},
+                "platforms_allowed": r["platforms_allowed"],
+                "workflow": {"drafts_need_preapproval": r["drafts_need_preapproval"], "submit_link_after_posting": True},
+                "audience": {"target": "US / tier-1 viewers"},
+                "clip": {"min_seconds": r["min_seconds"] or 15, "max_seconds": r["max_seconds"] or 90,
+                         "required_mentions": r["required_mentions"], "required_hashtags": r["required_hashtags"],
+                         "caption_style": r["caption_rules"], "banned_styles": r["banned_styles"],
+                         "hook_styles_allowed": ["cold_open", "bold_line", "open_loop"]},
+                "questions_for_owner": r["questions_for_owner"]}
+            (d / "rules.yaml").write_text(yaml.safe_dump(rules, sort_keys=False, allow_unicode=True, width=110))
+            (d / "posted.csv").write_text((ROOT / "campaigns" / "_template" / "posted.csv").read_text())
+            if not r["video_list"] and not r["provided_files"]:
+                rules["status"] = "paused"
+                (d / "rules.yaml").write_text(yaml.safe_dump(rules, sort_keys=False, allow_unicode=True, width=110))
+            log(f"rules written: campaigns/{folder}/rules.yaml ({len(r['video_list'])} source videos)")
+            made += 1
+        ctx.close()
+    log(f"{made} new campaign(s) set up")
+    return 0
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", nargs="?", choices=["submit", "drafts", "discover", "inspect"])
+    ap.add_argument("cmd", nargs="?", choices=["submit", "drafts", "discover", "inspect", "rules"])
     ap.add_argument("url", nargs="?")
     ap.add_argument("--login", action="store_true")
     ap.add_argument("--headless", action="store_true")
@@ -246,6 +355,13 @@ def main() -> int:
         return cmd_drafts(a.headless)
     if a.cmd == "discover":
         return cmd_discover(a.headless)
+    if a.cmd == "rules":
+        try:
+            from dotenv import load_dotenv
+            load_dotenv(ROOT / ".env")
+        except ImportError:
+            pass
+        return cmd_rules(a.headless)
     if a.cmd == "inspect":
         from playwright.sync_api import sync_playwright
         with sync_playwright() as p:
