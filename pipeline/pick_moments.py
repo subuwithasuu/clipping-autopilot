@@ -43,7 +43,38 @@ def ask(client, prompt, schema):
                     time.sleep(25)
                     continue
                 break
+    if isinstance(prompt, str):                 # Gemini out (quota/outage): local model, slower but free
+        try:
+            return ask_local(prompt, schema)
+        except Exception as e:  # noqa: BLE001
+            last = f"{last}; local fallback failed: {e}"
     raise SystemExit(f"Gemini failed: {last}")
+
+
+def _json_schema(s):
+    """Gemini-style schema (type: OBJECT/STRING...) -> standard JSON schema for Ollama."""
+    if isinstance(s, dict):
+        out = {k: _json_schema(v) for k, v in s.items()}
+        if isinstance(out.get("type"), str):
+            out["type"] = out["type"].lower()
+        return out
+    if isinstance(s, list):
+        return [_json_schema(x) for x in s]
+    return s
+
+
+def ask_local(prompt, schema, model=os.environ.get("LOCAL_MODEL", "qwen3:8b")):
+    """Ollama on this Mac (http://127.0.0.1:11434). Only reached when every Gemini model failed."""
+    import urllib.request
+    body = json.dumps({"model": model, "stream": False, "format": _json_schema(schema),
+                       "options": {"temperature": 0.4, "num_ctx": 16384},
+                       "messages": [{"role": "user", "content": prompt + "\n/no_think"}]}).encode()
+    req = urllib.request.Request("http://127.0.0.1:11434/api/chat", data=body,
+                                 headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=900) as r:
+        msg = json.loads(r.read())["message"]["content"]
+    print(f"  used local model {model}", file=sys.stderr)
+    return json.loads(msg)
 
 
 def fmt(t):

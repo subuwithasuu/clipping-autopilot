@@ -82,6 +82,27 @@ def growth() -> str:
     return (r.stdout.strip().splitlines() or ["no output"])[-1]
 
 
+def post_and_submit() -> str:
+    """US-evening posting window: post one due clip, then submit its links immediately (no Claude needed)."""
+    r = sh([PY, "scripts/post_next.py"], timeout=2400)
+    out = (r.stdout.strip().splitlines() or ["{}"])[-1]
+    s = sh([PY, "scripts/cr_helper.py", "submit"], timeout=1200)   # also retries earlier failed submissions
+    return f"post: {out[:160]} | submit: {(s.stdout.strip().splitlines() or ['-'])[-1][:120]}"
+
+
+def drafts() -> str:
+    r = sh([PY, "scripts/cr_helper.py", "drafts"], timeout=1800)
+    return (r.stdout.strip().splitlines() or ["-"])[-1]
+
+
+def discover_daily() -> str:
+    f = ROOT / "work" / "discover.txt"
+    if f.exists() and time.time() - f.stat().st_mtime < 20 * 3600:
+        return "read today already"
+    r = sh([PY, "scripts/cr_helper.py", "discover"], timeout=900)
+    return (r.stdout.strip().splitlines() or ["-"])[-1][:200]
+
+
 def youtube_login() -> str:
     prof = Path.home() / "Library" / "Application Support" / "ClippingAutopilot" / "chrome-youtube"
     status = "never_logged_in" if not prof.exists() else "profile_present"
@@ -111,7 +132,14 @@ def main() -> int:
         step("produce", produce, res)
     if sw.get("growth_build"):
         step("growth", growth, res)
+    if sw.get("posting"):
+        step("post_and_submit", post_and_submit, res)
+        step("drafts", drafts, res)
+    if sw.get("campaign_scout", True):
+        step("discover", discover_daily, res)
     step("youtube_login", youtube_login, res)
+    step("health", lambda: (sh([PY, "scripts/health.py", "--local"]).stdout.strip().splitlines() or ["-"])[0], res)
+    step("alerts", lambda: (sh([PY, "scripts/alert_issues.py"]).stdout.strip().splitlines() or ["-"])[-1], res)
     (ROOT / "state" / "mac_heartbeat.json").write_text(json.dumps(
         {"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "results": res}, indent=1))
     sh(["git", "add", "state/", "campaigns/"])

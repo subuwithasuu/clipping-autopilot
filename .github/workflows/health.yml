@@ -8,6 +8,7 @@ on:
 permissions:
   contents: write
   actions: read
+  issues: write
 concurrency:
   group: repo-write
   cancel-in-progress: false
@@ -31,7 +32,9 @@ jobs:
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python scripts/health.py
+        run: |
+          python scripts/health.py
+          python scripts/alert_issues.py
       - name: Save state
         run: |
           git config user.name "clip-bot"

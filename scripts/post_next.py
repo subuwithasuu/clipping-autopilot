@@ -151,6 +151,11 @@ def main() -> int:
                         "end_s": item.get("end", ""), "length_s": "", "hook_style": item.get("hook_style", ""),
                         "hook_text": item.get("hook", ""), "ab_group": "A", "music_track": "none",
                         "music_licence": "none", "quality_gate": "pass"})
+    if item["kind"] == "campaign" and links:          # cr_helper.py submits these right away (30-min rule)
+        sq = load(STATE / "submit_queue.json", [])
+        sq.append({"id": item["id"], "campaign": item["campaign"], "hook": item.get("hook", ""),
+                   "caption": item["caption"], "links": links, "posted_at": stamp, "status": "pending"})
+        (STATE / "submit_queue.json").write_text(json.dumps(sq, indent=1))
     qf = STATE / ("post_queue.json" if item["kind"] == "campaign" else "growth_queue.json")
     q = load(qf, [])
     for x in q:
