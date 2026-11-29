@@ -116,6 +116,21 @@ Chrome for YouTube uploads, end-to-end orchestrator from new campaign -> clips),
   key, cron-job.org tick, Mac wake), `scripts/install_mac_helper.sh`, `.venv/bin/python scripts/youtube_upload.py
   --login`, approve posting task v2, click Run now once on clipping-health, then flip config/autopilot.yaml.
 
+## NEXT PRIORITY (owner, 2026-11-29): make the daily loop run WITHOUT Claude usage
+Owner's Claude Pro limits keep filling (5-h 100%, weekly 90%). Claude must only be the engineer, not in the daily loop.
+Done today: Meta token with insights+comments (views read OK: clip1 IG 153), YOUTUBE_API_KEY, own GEMINI_API_KEY
+(project "Clipping Autopilot"), cron-job.org job "clipping-autopilot tick" (hourly, test 204). Mac wake step was
+in progress (owner_setup.zsh wake, needs owner's Mac password).
+Build next (no Claude in the loop):
+1. scripts/cr_helper.py (Playwright, own Chrome profile ~/Library/Application Support/ClippingAutopilot/chrome-cr,
+   owner logs in once): submit live links right after post_next.py, upload drafts + read draft status, read
+   Discover text daily (-> campaign_scout.py; Gemini fills details.json from campaign pages). Owner allowed
+   Content Rewards browser automation 2026-11-28 (slow, person-like).
+2. mac_helper.py runs post_next.py + cr_helper.py in the US window (so posting+submit = Python only).
+3. Alerts without Claude: health.yml opens/updates a GitHub issue for "you" issues (GitHub emails the owner).
+4. Gemini (free, own key) for all reasoning; Ollama qwen3:8b fallback when Gemini 429s.
+5. Then cut Claude scheduled tasks to: weekly caretaker (fix code from health issues) + optional web research.
+
 ## Open follow-ups
 1. Post clips 2 and 3 (spaced), each: workflow → submit IG/FB → YouTube Studio upload → submit.
 2. Act on Jason's TikTok answer; if TikTok is required, shift effort to BOXABL / campaigns without that rule.
