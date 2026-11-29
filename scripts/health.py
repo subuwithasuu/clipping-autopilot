@@ -32,7 +32,8 @@ ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
 REPO = os.environ.get("GITHUB_REPOSITORY") or "subuwithasuu/clipping-autopilot"
 WORKFLOWS = {"post-clip.yml": "Post clip now", "metrics.yml": "Daily views", "learn.yml": "Weekly learning",
-             "tick.yml": "Hourly tick", "trends.yml": "Weekly trend scout"}
+             "tick.yml": "Hourly tick", "trends.yml": "Weekly trend scout",
+             "engage.yml": "Comment replies", "research.yml": "Research brain"}
 EXPECT_MIN = {"metrics.yml": 26 * 60, "tick.yml": 4 * 60, "trends.yml": 8 * 24 * 60}       # alert if no run for this long (minutes)
 
 try:
@@ -158,6 +159,41 @@ def run_checks(local: bool) -> list[dict]:
             add("mac-ollama", "auto", "Local model (Ollama) is down", "claude-mem falls back to Claude usage",
                 "brew services restart ollama")
 
+    def autopilot():
+        st = ROOT / "state"
+        hb = st / "mac_heartbeat.json"
+        if hb.exists():
+            at = datetime.fromisoformat(json.loads(hb.read_text())["at"])
+            age = (now - (at if at.tzinfo else at.replace(tzinfo=timezone.utc))).total_seconds() / 3600
+            if age > 30:
+                add("mac-helper-silent", "you", "The Mac helper hasn't run for over a day",
+                    f"last heartbeat {age:.0f} h ago", "Open the Mac and log in (it runs at login), or run "
+                    "scripts/install_mac_helper.sh again")
+            for k, v in json.loads(hb.read_text()).get("results", {}).items():
+                if str(v).startswith("error"):
+                    add(f"helper-{k}", "auto", f"Mac helper step '{k}' failed", str(v)[:200], "Check ~/Library/Logs/clipping-helper.log")
+        yp = st / "youtube_problem.txt"
+        if yp.exists() and (now - datetime.fromtimestamp(yp.stat().st_mtime, timezone.utc)).days < 2:
+            txt = yp.read_text()
+            add("youtube-upload", "you" if "LOGIN" in txt else "auto", "YouTube helper upload failed", txt[:200],
+                "If it says LOGIN: run .venv/bin/python scripts/youtube_upload.py --login once. Otherwise fix the "
+                "selectors in scripts/youtube_upload.py (the posting task uploaded that clip by hand)")
+        ep = st / "engage_problem.txt"
+        if ep.exists() and "must be granted" in ep.read_text() or (ep.exists() and "permission" in ep.read_text().lower()):
+            add("engage-perms", "you", "Comment replies need 2 more permissions",
+                "instagram_manage_comments + pages_manage_engagement", "zsh scripts/owner_setup.zsh meta")
+        for qn in ("post_queue.json", "draft_queue.json"):
+            q = json.loads((st / qn).read_text()) if (st / qn).exists() else []
+            def created(x):
+                t = datetime.fromisoformat(str(x.get("created") or "2026-01-01").replace("Z", "+00:00"))
+                return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+            stuck = [x["id"] for x in q if x.get("status") in ("ready", "approved", "draft_pending")
+                     and (now - created(x)).days >= 4]
+            if stuck:
+                add(f"stuck-{qn}", "auto", f"{len(stuck)} item(s) waiting 4+ days in {qn}", ", ".join(stuck[:5]),
+                    "Check the posting task runs (Scheduled > clipping-post-approved) and Content Rewards draft status")
+
+    guard("autopilot", autopilot)
     guard("meta", meta_token)
     guard("gemini", gemini)
     guard("metrics", metrics_problems)

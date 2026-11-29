@@ -2,7 +2,7 @@
 # One place for the owner-only setup steps. It opens each page for you, tells you what to click, takes the pasted
 # value HIDDEN, saves it to GitHub Secrets (+ .env), and tests it. Nothing secret is printed or written to history.
 #   zsh scripts/owner_setup.zsh          (menu)
-#   zsh scripts/owner_setup.zsh youtube  (one step: meta | youtube | gemini | tick)
+#   zsh scripts/owner_setup.zsh youtube  (one step: meta | youtube | gemini | tick | wake)
 cd "${0:A:h}/.." || exit 1
 REPO=subuwithasuu/clipping-autopilot
 
@@ -20,7 +20,8 @@ pause() { print -n "\n$1  Press Enter when done. "; read -r _; }
 step_meta() {
   print "\n== 1. Let the autopilot read views (Instagram + Facebook) =="
   print "In the page that opens: app 'SMD Clip Poster' > User Token. Keep the ticked permissions and ADD:"
-  print "  pages_read_engagement, read_insights, instagram_manage_insights, pages_show_list"
+  print "  pages_read_engagement, read_insights, instagram_manage_insights, pages_show_list,"
+  print "  instagram_manage_comments, pages_manage_engagement   (the last two let it reply to comments)"
   print "Click 'Generate Access Token', pick Scale Mindset Daily (Page + Instagram), click Allow."
   open "https://developers.facebook.com/tools/explorer/"
   pause "Then copy the token shown in the Access Token box."
@@ -72,9 +73,18 @@ step_tick() {
   pause "Saved and tested?"
 }
 
+step_wake() {
+  print "\n== 5. Wake the Mac before posting time (fixes 'waiting: no connection' overnight) =="
+  print "The posting task runs 04:35-08:35 IST (US evening). This makes the Mac wake at 04:20 every day."
+  print "macOS asks for YOUR Mac password (typed by you, not stored anywhere)."
+  sudo pmset repeat wakeorpoweron MTWRFSU 04:20:00 && pmset -g sched
+  print "Also: System Settings > Battery/Energy > 'Wake for network access' ON, and keep the Claude app open (it"
+  print "opens at login). Leave the Mac on the charger with the lid open, or plugged into a display."
+}
+
 case "$1" in
-  meta) step_meta ;; youtube) step_youtube ;; gemini) step_gemini ;; tick) step_tick ;;
+  meta) step_meta ;; youtube) step_youtube ;; gemini) step_gemini ;; tick) step_tick ;; wake) step_wake ;;
   *) print "Clipping autopilot: owner setup (about 10 min). Each step can be skipped with Ctrl+C and rerun later."
-     step_meta; step_youtube; step_gemini; step_tick
+     step_meta; step_youtube; step_gemini; step_tick; step_wake
      print "\nAll done. Tell Claude 'done' and it will check everything." ;;
 esac

@@ -86,6 +86,36 @@ $0) under 100 followers. metrics.py now writes state/accounts.json (IG/FB/YT fol
 Growing IG to 100+ US followers matters. Next: phase 4/5 (auto drafts + link submits for any campaign, Mac helper
 Chrome for YouTube uploads, end-to-end orchestrator from new campaign -> clips), then a watched week.
 
+## Phase 4 + research brain + growth engine (2026-11-28/29) — BUILT, switched OFF until owner says go
+- Master switches: config/autopilot.yaml (production / growth_build false; posting true). Owner flips them.
+- scripts/produce.py: per active campaign (rules approved_by_owner true, not paused): yt-dlp campaign sources ->
+  transcribe (names hint per campaign) -> pick_moments (now generic: reads `creator:` in rules) + critic -> render
+  (HF engine, campaign `format:`) -> frame_qc (1 retry) -> state/draft_queue.json or post_queue.json. Buffer 4.
+  Wojo + BOXABL rules now approved (owner joined), with creator + format sections (BOXABL: footage-first, 0.75).
+- scripts/post_next.py: one due item (US window, caps, gap, never twice) -> release upload -> post-clip.yml
+  (new `release` input) -> YouTube via scripts/youtube_upload.py (helper Chrome profile, --login once) -> posted.csv.
+- Posting task v2 (queues, drafts, hourly 04:35-08:35 IST) is in docs/posting-task-v2.md: the auto-mode classifier
+  BLOCKED updating the scheduled task (widens unattended posting) -> needs the owner's approval. v1 (05:00 daily,
+  Wojo drafts.csv) still active; post_next skips anything already in posted.csv, so no double posts.
+- scripts/mac_helper.py + install_mac_helper.sh (launchd com.scalemindsetdaily.cliphelper, NOT installed yet):
+  pull, kick stale tick, produce, growth reels, YouTube login status, heartbeat state/mac_heartbeat.json.
+- Growth engine (IG 100+ US followers): config/growth.yaml (enabled false), scripts/growth_reel.py (Gemini script +
+  fact check, Kokoro voice ~/tools/kokoro, faceless HF render; --build-only dry run PASSED), scripts/engage.py +
+  engage.yml (comment replies; needs instagram_manage_comments + pages_manage_engagement).
+- Research brain: docs/knowledge/viewer-psychology-and-motion.md (+ motion-design refs) feeds plan_edit +
+  hook_critic via pipeline/knowledge.py; scripts/research_brain.py + research.yml (Google Trends RSS + YouTube
+  charts -> topic momentum state/topics.json; insights.md from all trend data); trend_scout hit-vs-flop contrasts;
+  learn.py post-mortems of our flops; campaign_scout uses rising topics + config/pages.yaml (gaming page = planned,
+  GTA/FaZe campaigns reported as opportunities).
+- Tools: scripts/tool_scout.py (read-only audit -> docs/tool-registry.md). Installed after audit into ~/.claude/skills:
+  motion-design (LottieFiles), anidoodle, huashu-art-motion, motionmaxxing, reanimate. Weekly research task now
+  also scouts tools + adds research to the knowledge base.
+- RELIABILITY: overnight 28->29 Nov all Mac tasks showed "waiting: no_connection" (Mac asleep/offline), so clip 2
+  did not post at 05:00. Fix in owner_setup.zsh step "wake" (sudo pmset repeat wakeorpoweron 04:20) + cron-job.org.
+- Owner's end-of-setup checklist: `zsh scripts/owner_setup.zsh` (meta perms incl. comments, YouTube key, own Gemini
+  key, cron-job.org tick, Mac wake), `scripts/install_mac_helper.sh`, `.venv/bin/python scripts/youtube_upload.py
+  --login`, approve posting task v2, click Run now once on clipping-health, then flip config/autopilot.yaml.
+
 ## Open follow-ups
 1. Post clips 2 and 3 (spaced), each: workflow → submit IG/FB → YouTube Studio upload → submit.
 2. Act on Jason's TikTok answer; if TikTok is required, shift effort to BOXABL / campaigns without that rule.
