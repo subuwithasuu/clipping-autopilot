@@ -84,3 +84,8 @@ idea is spoken; graphics show structure (numbers, comparisons, steps), not repea
 every few seconds. High-arousal positive emotion. Motion: most important element first, eased (fast-out 250-450
 ms), depth via layers/light, no flat template boxes, max ~7 words on screen, keep out of top 12% / bottom 20%.
 Match the campaign's world: premium-minimal for business, chaotic/meme for gaming.
+
+## Weekly additions
+
+- 2026-11-29 [C] OSF preprint "The Science of the First Three Seconds" analyses 46,605 TikTok hooks (opening line of text/speech) across 20+ categories for emotional tone and rhetorical style; only the abstract was visible, so no effect sizes yet — check full text before using. https://sciety.org/articles/activity/10.31235/osf.io/rj2mz_v1
+- 2026-11-29 [B] Clutch consumer survey (Nov 2025): 95% watch short-form regularly, 71% daily, but only 9% say they give full attention — design for partial attention (muted-readable text, visual change every few seconds). https://clutch.co/resources/what-makes-viewers-watch

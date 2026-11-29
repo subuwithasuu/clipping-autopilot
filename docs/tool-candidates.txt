@@ -18,3 +18,8 @@ librosa/librosa
 m-bain/whisperX
 remotion-dev/skills
 FFmpeg/FFmpeg
+# Added 2026-11-29 (weekly trend research)
+calesthio/OpenMontage
+heygen-com/hyperframes
+claude-motion-studio
+autoae
