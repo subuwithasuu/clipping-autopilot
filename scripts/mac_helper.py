@@ -144,6 +144,7 @@ def main() -> int:
                                             .splitlines() or ["-"])[-1], res)
     step("youtube_login", youtube_login, res)
     step("health", lambda: (sh([PY, "scripts/health.py", "--local"]).stdout.strip().splitlines() or ["-"])[0], res)
+    step("daily_report", lambda: (sh([PY, "scripts/daily_report.py"]).stdout.strip() or "not yet"), res)
     step("alerts", lambda: (sh([PY, "scripts/alert_issues.py"]).stdout.strip().splitlines() or ["-"])[-1], res)
     (ROOT / "state" / "mac_heartbeat.json").write_text(json.dumps(
         {"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "results": res}, indent=1))

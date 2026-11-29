@@ -65,7 +65,8 @@ def problems() -> list[dict]:
                         "detail": f"1. Download the video (open in the GitHub app): {y['download']}\n"
                                   f"2. YouTube app > + > Short > pick the video.\n3. Title: {y['title']}\n"
                                   f"4. Description:\n{y['description']}\n5. Audience: No, not made for kids. "
-                                  f"Visibility: Public. Thumbnail: keep the first frame (it shows the hook).",
+                                  f"Visibility: Public.\n6. Thumbnail (optional, Shorts mostly use frame 0): "
+                                  f"{y.get('thumbnail', 'keep the first frame')}",
                         "fix": "After uploading, paste the YouTube Shorts link as a COMMENT on this issue: the "
                                "autopilot submits it to Content Rewards and closes this issue."})
     cs = ROOT / "state" / "cr_status.json"

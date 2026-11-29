@@ -137,10 +137,15 @@ def main() -> int:
         yt_failed = True
         (STATE / "youtube_problem.txt").write_text(f"{now.isoformat()} {item['id']}: {e}")
         rel = "clips" if item["kind"] == "campaign" else "growth"
+        thumb = ROOT / "work" / "release" / f"{item['id']}_thumb.jpg"      # thumbnail = the hook frame (frame 0)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", item["file"], "-frames:v", "1", "-q:v", "2", str(thumb)])
+        if thumb.exists():
+            gh("release", "upload", rel, str(thumb), "-R", REPO, "--clobber", check=False)
         yq = load(STATE / "youtube_manual.json", [])
         tags = " ".join(w for w in item["caption"].split() if w.startswith("#"))[:300]
         yq.append({"id": item["id"], "campaign": item["campaign"], "kind": item["kind"], "status": "waiting",
                    "download": f"https://github.com/{REPO}/releases/download/{rel}/{item['id']}.mp4",
+                   "thumbnail": f"https://github.com/{REPO}/releases/download/{rel}/{item['id']}_thumb.jpg",
                    "title": (re.split(r"(?<=[.!?])\s", item["caption"].strip())[0][:90] + " #Shorts"),
                    "description": item["caption"], "tags": tags, "posted_at": now.isoformat(timespec="minutes")})
         (STATE / "youtube_manual.json").write_text(json.dumps(yq, indent=1))
