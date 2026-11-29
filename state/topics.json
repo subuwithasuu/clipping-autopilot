@@ -23,33 +23,23 @@
    "gta 6 cheats",
    "gta 6 secrets",
    "gta vi",
-   "gta6 pc"
+   "gta6 pc",
+   "rockstar games"
   ],
-  "momentum": 8.0,
+  "momentum": 6.0,
   "weeks_seen": 1,
-  "this_week": 7
- },
- {
-  "name": "black friday deals & hauls",
-  "kind": "event",
-  "keywords": [
-   "amazon black friday",
-   "black friday",
-   "black friday deals",
-   "black friday haul",
-   "shopping vlog"
-  ],
-  "momentum": 7.0,
-  "weeks_seen": 1,
-  "this_week": 6
+  "this_week": 5
  },
  {
   "name": "roblox",
   "kind": "game",
   "keywords": [
+   "brookhaven",
    "brookhaven roblox",
+   "dress to impress",
    "dress to impress roblox",
    "roblox",
+   "roblox funny",
    "roblox funny moments",
    "roblox simulator"
   ],
@@ -72,14 +62,43 @@
   "this_week": 5
  },
  {
+  "name": "gaming consoles & hardware",
+  "kind": "product",
+  "keywords": [
+   "gaming controller",
+   "nintendo switch",
+   "playstation",
+   "ps5",
+   "xbox"
+  ],
+  "momentum": 6.0,
+  "weeks_seen": 1,
+  "this_week": 5
+ },
+ {
   "name": "minecraft",
   "kind": "game",
   "keywords": [
    "grian minecraft",
    "minecraft",
    "minecraft aphmau",
+   "minecraft hardcore",
    "minecraft smp",
    "minecraft war"
+  ],
+  "momentum": 5.0,
+  "weeks_seen": 1,
+  "this_week": 4
+ },
+ {
+  "name": "black friday deals & hauls",
+  "kind": "event",
+  "keywords": [
+   "amazon black friday",
+   "black friday",
+   "black friday deals",
+   "black friday haul",
+   "shopping vlog"
   ],
   "momentum": 5.0,
   "weeks_seen": 1,
@@ -100,12 +119,26 @@
   "this_week": 4
  },
  {
+  "name": "thanksgiving celebrations",
+  "kind": "event",
+  "keywords": [
+   "holiday vlog",
+   "thanksgiving",
+   "thanksgiving chaos",
+   "thanksgiving dinner"
+  ],
+  "momentum": 5.0,
+  "weeks_seen": 1,
+  "this_week": 4
+ },
+ {
   "name": "adhd sensory hoodie",
   "kind": "product",
   "keywords": [
    "adhd clothing",
    "adhd hoodie",
    "fidget hoodie",
+   "hoodie secret",
    "sensory hoodie"
   ],
   "momentum": 4.0,
@@ -126,13 +159,27 @@
   "this_week": 3
  },
  {
+  "name": "iphone & apple hardware",
+  "kind": "product",
+  "keywords": [
+   "apple iphone",
+   "ios",
+   "iphone",
+   "iphone rumors"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1,
+  "this_week": 3
+ },
+ {
   "name": "fortnite",
   "kind": "game",
   "keywords": [
    "fortnite",
    "fortnite 2",
    "fortnite chapter",
-   "fortnite end event"
+   "fortnite end event",
+   "fortnite event"
   ],
   "momentum": 3.0,
   "weeks_seen": 1,
@@ -146,6 +193,84 @@
    "weather alert",
    "winter storm",
    "winter storm warning"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1,
+  "this_week": 2
+ },
+ {
+  "name": "nfl football",
+  "kind": "event",
+  "keywords": [
+   "american football",
+   "nfl",
+   "nfl games",
+   "nfl inactives"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1,
+  "this_week": 2
+ },
+ {
+  "name": "college football rivalries",
+  "kind": "event",
+  "keywords": [
+   "alabama vs auburn",
+   "college football",
+   "iron bowl",
+   "michigan vs ohio state"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1,
+  "this_week": 2
+ },
+ {
+  "name": "celta de vigo vs villarreal",
+  "kind": "event",
+  "keywords": [
+   "celta de vigo",
+   "celta vs villarreal",
+   "la liga",
+   "villarreal"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1,
+  "this_week": 2
+ },
+ {
+  "name": "gender reveal celebrations",
+  "kind": "format",
+  "keywords": [
+   "baby reveal",
+   "gender reveal",
+   "gender reveal party",
+   "unique gender reveal"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1,
+  "this_week": 2
+ },
+ {
+  "name": "diy room makeovers",
+  "kind": "format",
+  "keywords": [
+   "bedroom makeover",
+   "dining room makeover",
+   "diy decor",
+   "room makeover"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1,
+  "this_week": 2
+ },
+ {
+  "name": "costco grocery hauls",
+  "kind": "format",
+  "keywords": [
+   "costco grocery",
+   "costco haul",
+   "costco shopping",
+   "grocery haul"
   ],
   "momentum": 3.0,
   "weeks_seen": 1,
