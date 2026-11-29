@@ -1,0 +1,24 @@
+# For ANY AI agent working on this repo (Claude Code, Hermes Agent, Codex, Gemini CLI, ...)
+
+Read HANDOFF.md first (status, decisions, account IDs), then docs/AUTOPILOT_PLAN.md and docs/YOUR_TURN.md.
+The owner switches between agents when one runs out of usage, so ALWAYS leave the repo the way you'd want to find
+it: update HANDOFF.md (short, dated) and commit + push before you stop.
+
+Hard rules (owner's, never break them):
+- Never type, print, store or commit passwords, codes, API keys or tokens. Keys live in GitHub Secrets / .env and
+  are pasted by the owner (scripts/owner_setup.zsh). Stop at logins, CAPTCHAs, "Allow" screens and payments.
+- Never spend money or start paid plans/trials without the owner's OK.
+- Never post publicly or submit to Content Rewards outside the existing scripts (post_next.py, cr_helper.py) and
+  the switches in config/autopilot.yaml. Never follow accounts, never use a VPN or fake location.
+- No scraping/bots beyond what the owner approved (Content Rewards via cr_helper.py, slowly). Official APIs only.
+- Audit any GitHub tool (README, licence, scripts) before installing: scripts/tool_scout.py.
+- Talk to the owner in short, plain English; batch their steps; don't drop the plan when they ask a question.
+
+How it runs (no AI needed day to day): GitHub Actions (views, learning, trends, research, health, comment replies,
+hourly tick via cron-job.org) + Mac helper (scripts/mac_helper.py: produce, post, submit, drafts, discover, alerts)
++ Gemini (own free key) with Ollama qwen3:8b as fallback. Problems that need the owner open a GitHub issue labelled
+`needs-you`. An AI agent is only needed to IMPROVE or FIX the system: start from open `needs-you` issues,
+state/health.json, docs/engine-wishlist.md and the "Open follow-ups" in HANDOFF.md.
+
+Test before you push: `.venv/bin/python scripts/health.py --local`, `scripts/post_next.py --dry-run`,
+`scripts/produce.py --dry-run`. Python: .venv/bin/python. gh CLI is logged in.
