@@ -53,8 +53,8 @@ formats:
   added: 2026-11-29
   last_seen: 2026-11-29
   when: the hook line is a surprising or provocative statement that works as text
-  recipe: 0-1.5s kinetic_text where the hook starts tiny (~8% width) and zooms fast to full frame with eased
-    scale, then speaker_full; normal cutaways after
+  recipe: 0-1.5s kinetic_text where the hook starts tiny (~8% width) and zooms fast to full frame with eased scale,
+    then speaker_full; normal cutaways after
 - id: question_title_open
   name: Big question title open
   trend_score: 0.3
@@ -62,8 +62,8 @@ formats:
   added: 2026-11-29
   last_seen: 2026-11-29
   when: the clip answers a clear why/how question (searchable keyword in the question)
-  recipe: 0-2s graphic_full or kinetic_text with a huge "WHY ...?" question; cut to speaker_full answering;
-    explainer graphic_full beats on each reason; end speaker_full on the answer line
+  recipe: 0-2s graphic_full or kinetic_text with a huge "WHY ...?" question; cut to speaker_full answering; explainer
+    graphic_full beats on each reason; end speaker_full on the answer line
 - id: headline_banner
   name: Persistent headline banner
   trend_score: 0.3
@@ -71,8 +71,8 @@ formats:
   added: 2026-11-29
   last_seen: 2026-11-29
   when: story or opinion clips where context helps a viewer who lands mid-clip
-  recipe: speaker_full for the whole clip with a speaker_card pinned at the top (below the top 12% safe zone)
-    holding one bold POV/headline line; captions as usual; graphic beats keep the banner visible
+  recipe: speaker_full for the whole clip with a speaker_card pinned at the top (below the top 12% safe zone) holding
+    one bold POV/headline line; captions as usual; graphic beats keep the banner visible
 - id: score_meter
   name: Score meter that moves
   trend_score: 0.3
@@ -80,5 +80,5 @@ formats:
   added: 2026-11-29
   last_seen: 2026-11-29
   when: the speaker rates, ranks or judges something, or a situation gets better/worse step by step
-  recipe: speaker_full hook; graphic_full of a gauge/bar with a big score; each argument returns to a
-    speaker_card meter that animates up or down; final graphic_full shows the end score
+  recipe: speaker_full hook; graphic_full of a gauge/bar with a big score; each argument returns to a speaker_card
+    meter that animates up or down; final graphic_full shows the end score
