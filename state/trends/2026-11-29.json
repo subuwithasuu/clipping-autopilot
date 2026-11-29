@@ -1,0 +1,1265 @@
+{
+ "candidates": [
+  {
+   "id": "a_0yAIenuNE",
+   "url": "https://www.youtube.com/shorts/a_0yAIenuNE",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 4254656,
+   "subs": 9300,
+   "age_days": 2.5,
+   "duration": 9,
+   "outlier": 17350.4,
+   "analysis": {
+    "format_name": "Viral AI-Enhanced Animal Sketch",
+    "one_line": "A funny short featuring AI-altered cats blowing bubblegum with comedic sound effects.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 4,
+      "layout": "graphic_full",
+      "what": "Two sitting cats blowing and popping a pink bubblegum."
+     },
+     {
+      "from_s": 4,
+      "to_s": 8,
+      "layout": "other",
+      "what": "A woman blowing a balloon alongside an AI cat blowing a blue bubble that pops on its face."
+     }
+    ],
+    "first_2s": "A realistic cat blowing a pink bubblegum bubble that pops unexpectedly.",
+    "hook_mechanic": "Visual absurdity of cats chewing bubblegum in human-like sitting positions.",
+    "graphics_style": "AI-generated animal face filters and bubblegum animations.",
+    "caption_style": "No captions used in this video.",
+    "cuts_per_10s": 2.5,
+    "sound": "Cartoon sound effects including chewing, popping, and laughter.",
+    "why_it_holds": "The absurdity and unexpected twist of the woman blowing balloons next to the cat keep viewers engaged.",
+    "fits_podcast_clips": false,
+    "recipe": "Start with graphic_full showing a bizarre or funny animal action, then cut to other showing the behind-the-scenes reveal."
+   }
+  },
+  {
+   "id": "xhrjOriAboo",
+   "url": "https://www.youtube.com/shorts/xhrjOriAboo",
+   "title": "He Spilled Tea on Japan's Deadliest Samurai",
+   "channel": "Pigeon's Clip",
+   "niche": "history animation",
+   "views": 2133554,
+   "subs": 1730,
+   "age_days": 4.7,
+   "duration": 73,
+   "outlier": 10944.6,
+   "analysis": {
+    "format_name": "animated_storytelling_short",
+    "one_line": "An animated historical tale about a nervous tea master facing the deadliest samurai in Japan.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 65,
+      "layout": "graphic_full",
+      "what": "Full-screen 2D animated cartoon storytelling with voiceover narration and central captions."
+     }
+    ],
+    "first_2s": "An animated character accidentally spilling hot tea on a grumpy samurai, accompanied by voiceover narration.",
+    "hook_mechanic": "Narrative curiosity gap: establishing an extreme underdog scenario where a tea master who has never lifted a sword is challenged to a duel by the deadliest samurai.",
+    "graphics_style": "Cute 2D vector animation with bold outlines, muted historical color palette (greens, browns, dark blues), and expressive character faces.",
+    "caption_style": "Centered single-word or short-phrase pop-up captions in white lowercase font.",
+    "cuts_per_10s": 0,
+    "sound": "Engaging narrative voiceover combined with ambient sound effects and dramatic musical scoring.",
+    "why_it_holds": "Compelling storytelling arc, high-stakes conflict, humorous character reactions, and smooth narrative pacing that drives curiosity to the resolution.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full for the entire animated narrative accompanied by voiceover and pop-up captions."
+   }
+  },
+  {
+   "id": "qeeiNN345Bw",
+   "url": "https://www.youtube.com/shorts/qeeiNN345Bw",
+   "title": "anakin is gone #motivation #selfimprovement #productivity",
+   "channel": "Shifted",
+   "niche": "self improvement",
+   "views": 1451448,
+   "subs": 867,
+   "age_days": 5.3,
+   "duration": 8,
+   "outlier": 8674.2,
+   "analysis": {
+    "format_name": "Radar Chart Transformation Animation",
+    "one_line": "An animated radar chart shrinking drastically to simulate a drastic drop in life stats after a breakup.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 7.0,
+      "layout": "graphic_full",
+      "what": "An animated dark-themed radar chart representing life attributes shrinking from a score of 11 down to 0, accompanied by dramatic music."
+     }
+    ],
+    "first_2s": "POV text on top and a radar chart with an overall rating of 11 shrinking rapidly.",
+    "hook_mechanic": "Relatable meme text at the top combined with an unexpected and dramatic visual drop in stats.",
+    "graphics_style": "Dark minimalist UI design, purple neon accent color, sleek hexagonal radar grid with smooth morphing animations.",
+    "caption_style": "Simple white sans-serif text on a black background at the top, static.",
+    "cuts_per_10s": 0.0,
+    "sound": "Deep cinematic impact sound effects followed by a dramatic moody soundtrack.",
+    "why_it_holds": "The extreme visual shrinking of stats creates immediate curiosity and comedic shock value.",
+    "fits_podcast_clips": false,
+    "recipe": "Use graphic_full to display an animated data visualization that dynamically shifts to match a humorous or dramatic narrative."
+   }
+  },
+  {
+   "id": "dmCePAkpW08",
+   "url": "https://www.youtube.com/shorts/dmCePAkpW08",
+   "title": "trust is dangerous game \ud83d\udc80#motivation #quotes #selfimprovement #shorts",
+   "channel": "VEILED",
+   "niche": "self improvement",
+   "views": 1514015,
+   "subs": 646,
+   "age_days": 6.6,
+   "duration": 14,
+   "outlier": 7213.7,
+   "analysis": {
+    "format_name": "Viral Animal Shock Clip",
+    "one_line": "A man petting a calm deer suddenly cuts to a wall of taxidermy deer heads with ominous music and a skull icon, shocking the viewer.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 7.0,
+      "layout": "other",
+      "what": "Man petting a live deer in a backyard setting."
+     },
+     {
+      "from_s": 7.0,
+      "to_s": 14.0,
+      "layout": "other",
+      "what": "Sudden jump cut to a wall mounted with many taxidermy deer heads, overlaid with a skull emoji."
+     }
+    ],
+    "first_2s": "A man gently petting a deer while a text banner reads 'Trust Is a Dangerous Game. Play at Your Own Risk'.",
+    "hook_mechanic": "Subversive text overlay warning about trust paired with a wholesome interaction, creating immediate curiosity about a dark twist.",
+    "graphics_style": "Simple black text inside a white banner at the top, and a static skull emoji graphic on the second scene.",
+    "caption_style": "Top banner headline with clean sans-serif font.",
+    "cuts_per_10s": 1.4,
+    "sound": "Suspenseful build-up music that dramatically drops into a heavy cinematic impact sound when the twist is revealed.",
+    "why_it_holds": "The setup looks wholesome and calm, forcing the viewer to watch until the unexpected dark punchline.",
+    "fits_podcast_clips": false,
+    "recipe": "Start with a calm, wholesome video clip under a warning text banner, then abruptly cut to a dark, shocking twist reveal accompanied by dramatic sound effects."
+   }
+  },
+  {
+   "id": "xBqCZDzFmog",
+   "url": "https://www.youtube.com/shorts/xBqCZDzFmog",
+   "title": "Who did you guess to win? #motivation #mindset #discipline",
+   "channel": "MindsetEvolving",
+   "niche": "self improvement",
+   "views": 11518444,
+   "subs": 20700,
+   "age_days": 12.5,
+   "duration": 45,
+   "outlier": 6427.4,
+   "analysis": {
+    "format_name": "animated simulation race",
+    "one_line": "An animated stick figure climbing race illustrating concepts of discipline vs ego, motivation, and obsession.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 3.0,
+      "layout": "graphic_full",
+      "what": "Intro question 'WHO REACHES THE TOP?' with stick figures on ropes."
+     },
+     {
+      "from_s": 3.0,
+      "to_s": 41.0,
+      "layout": "graphic_full",
+      "what": "Race simulation featuring motivation, ego, obsession, discipline, day 1, and drugs climbing and failing."
+     },
+     {
+      "from_s": 41.0,
+      "to_s": 45.0,
+      "layout": "kinetic_text",
+      "what": "Final moral takeaways appearing as text overlays on screen."
+     }
+    ],
+    "first_2s": "Title question 'WHO REACHES THE TOP?' with colorful glowing stick figures hanging from ropes against a dark background.",
+    "hook_mechanic": "Visual curiosity gap and competitive race format where viewers want to see which character wins.",
+    "graphics_style": "2D neon-style stick figure animation with glowing colors, particle effects, and upward scrolling camera movement.",
+    "caption_style": "Minimalistic bold white text on top and status updates next to characters.",
+    "cuts_per_10s": 0.0,
+    "sound": "Upbeat rhythmic electronic music with game-like sound effects.",
+    "why_it_holds": "The rapid elimination of characters and visual progress bar create high suspense and anticipation.",
+    "fits_podcast_clips": false,
+    "recipe": "Use graphic_full animations to visualize a competitive metaphor or race to hook viewers instantly."
+   }
+  },
+  {
+   "id": "rIk6vlkFN2E",
+   "url": "https://www.youtube.com/shorts/rIk6vlkFN2E",
+   "title": "Mr. Alappuzha 2026 . His peak condition .subscribe for fitness tips #motivation #gym #bodybuilding",
+   "channel": "Adexx Fitness ",
+   "niche": "fitness tips",
+   "views": 2970535,
+   "subs": 4340,
+   "age_days": 7.0,
+   "duration": 51,
+   "outlier": 6424.7,
+   "analysis": {
+    "format_name": "Bodybuilding Competition Prep and Victory Montage",
+    "one_line": "A high-energy transformation and competition reel showcasing a bodybuilder getting prepped, posing on stage, and winning a championship.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.0,
+      "layout": "speaker_full",
+      "what": "A male bodybuilder takes off his black shirt outside, revealing his muscular physique."
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 14.0,
+      "layout": "other",
+      "what": "Close-up shots of tanning lotion being applied to his body by coaches in an outdoor setting."
+     },
+     {
+      "from_s": 14.0,
+      "to_s": 36.0,
+      "layout": "other",
+      "what": "Stage competition footage where the bodybuilder poses and flexes his muscles under lights."
+     },
+     {
+      "from_s": 36.0,
+      "to_s": 51.0,
+      "layout": "other",
+      "what": "Medal and trophy presentation ceremony followed by a final team photo celebration."
+     }
+    ],
+    "first_2s": "A man aggressively taking off his shirt to reveal an extremely ripped physique outdoors.",
+    "hook_mechanic": "Immediate shirtless shirt-removal revealing extreme muscle definition, creating visual shock and curiosity.",
+    "graphics_style": "Minimalistic text watermark appearing at the end of the video.",
+    "caption_style": "No captions used in the video.",
+    "cuts_per_10s": 5.0,
+    "sound": "Upbeat regional energetic song with dynamic percussion matching the visual pace.",
+    "why_it_holds": "The rapid pacing, dramatic transformation from prep to stage success, and impressive physique keep the viewer hooked until the trophy reveal.",
+    "fits_podcast_clips": false,
+    "recipe": "speaker_full followed by rapid other segments showing the behind-the-scenes process and ultimate triumph."
+   }
+  },
+  {
+   "id": "bcJZ7HANeNY",
+   "url": "https://www.youtube.com/shorts/bcJZ7HANeNY",
+   "title": "Motivation vs Discipline vs Obsession vs Anger: The Mine \ud83e\ude78 #motivation #discipline #animation",
+   "channel": "MindFrame Animation ",
+   "niche": "motivation speech",
+   "views": 24713286,
+   "subs": 91500,
+   "age_days": 13.3,
+   "duration": 32,
+   "outlier": 6123.3,
+   "analysis": {
+    "format_name": "multilane_animation_race",
+    "one_line": "Four animated stick figures representing different mindsets race through rock mines toward diamonds in a split-screen layout.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 30,
+      "layout": "split",
+      "what": "Four horizontal lanes running simultaneously, each showing a stick figure miner with different driving forces (Anger, Obsession, Discipline, Motivation) digging through rock toward diamond targets."
+     }
+    ],
+    "first_2s": "Text 'WHO REACHES THE DIAMONDS?' at the top with four parallel mining lanes below, each featuring a stick figure mining.",
+    "hook_mechanic": "Visual competition with clear labels (Anger, Obsession, Discipline, Motivation) creating instant curiosity about who will win.",
+    "graphics_style": "2D animated stick figures in a dark subterranean aesthetic with red accent for anger and glowing blue diamonds.",
+    "caption_style": "Minimal text dialogue appearing above characters in white and red sans-serif font.",
+    "cuts_per_10s": 0,
+    "sound": "Upbeat suspenseful electronic background music with rhythmic pickaxe mining sound effects.",
+    "why_it_holds": "The parallel lanes create a constant comparison race, keeping viewers watching to see which psychological trait succeeds first.",
+    "fits_podcast_clips": false,
+    "recipe": "split layout showing four parallel animated tracks or timelines racing toward a common goal with contrasting labels."
+   }
+  },
+  {
+   "id": "JY0-DxvTJKE",
+   "url": "https://www.youtube.com/shorts/JY0-DxvTJKE",
+   "title": "Why Empty Oil Tankers Are More Dangerous",
+   "channel": "Things Explained",
+   "niche": "science explained",
+   "views": 2165409,
+   "subs": 11100,
+   "age_days": 3.5,
+   "duration": 130,
+   "outlier": 5801.9,
+   "analysis": {
+    "format_name": "animated_explainer",
+    "one_line": "An animated explainer video using a 3D block-style simulator to illustrate why oil tankers are dangerous when empty.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.1,
+      "layout": "graphic_full",
+      "what": "3D animated oil tanker at port with title 'WHY IS EMPTY DANGEROUS?'"
+     },
+     {
+      "from_s": 2.1,
+      "to_s": 11.0,
+      "layout": "graphic_full",
+      "what": "Voiceover introduces the scenario of pumping oil out of a full tanker while a blocky cook prepares a barbecue."
+     },
+     {
+      "from_s": 11.0,
+      "to_s": 22.0,
+      "layout": "graphic_full",
+      "what": "Introduction of the new deck cadet starting his shift and watching the oxygen gauge."
+     },
+     {
+      "from_s": 22.0,
+      "to_s": 52.0,
+      "layout": "graphic_full",
+      "what": "The cadet monitors the oxygen levels dropping as the oil is pumped out, leading to an emergency stop of the fans."
+     },
+     {
+      "from_s": 52.0,
+      "to_s": 105.0,
+      "layout": "graphic_full",
+      "what": "The cook complains about the stopped fan, leading to a discussion on why empty tanks require oxygen control."
+     },
+     {
+      "from_s": 105.0,
+      "to_s": 210.0,
+      "layout": "graphic_full",
+      "what": "Explanation of fumes, inert gas systems, and the final resolution as the tanker finishes emptying at sunrise."
+     }
+    ],
+    "first_2s": "A 3D animated view of an oil tanker docked with large title text reading 'WHY IS EMPTY DANGEROUS?'.",
+    "hook_mechanic": "Posing a counter-intuitive question about danger in emptiness, paired with smooth 3D animation simulation.",
+    "graphics_style": "Clean low-poly 3D block-style simulation with bright saturated colors and a clean UI gauge overlay.",
+    "caption_style": "Bold, centered, yellow and white sans-serif kinetic captions highlighting key words word-by-word.",
+    "cuts_per_10s": 1.5,
+    "sound": "Narrative voiceover accompanied by sound effects like pump hums, fan whirs, and ambient port sounds.",
+    "why_it_holds": "It tells a mini narrative with relatable blocky characters inside a fascinating industrial engineering simulator.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full animation illustrating a complex real-world mechanism while a narrator tells a step-by-step story."
+   }
+  },
+  {
+   "id": "00qEKkuZuZM",
+   "url": "https://www.youtube.com/shorts/00qEKkuZuZM",
+   "title": "Why Warships Were Painted Like Zebras",
+   "channel": "claudeguy",
+   "niche": "history animation",
+   "views": 4426941,
+   "subs": 4760,
+   "age_days": 11.5,
+   "duration": 65,
+   "outlier": 5601.5,
+   "analysis": {
+    "format_name": "animated_explainer",
+    "one_line": "An animated video explaining how optical illusion dazzle camouflage on ships worked during wartime.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.0,
+      "layout": "graphic_full",
+      "what": "An animated stick-figure character painting zebra stripes onto the side of a warship."
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 10.0,
+      "layout": "graphic_full",
+      "what": "Animation showing warship and navy captains discussing the unusual zebra pattern on the ship."
+     },
+     {
+      "from_s": 10.0,
+      "to_s": 30.0,
+      "layout": "graphic_full",
+      "what": "Close-up of the painter adding fake waves and zigzags while sailors react to the bizarre design."
+     },
+     {
+      "from_s": 30.0,
+      "to_s": 50.0,
+      "layout": "graphic_full",
+      "what": "Submarine view through a periscope, showing how the striped ship confuses aiming and causes torpedoes to miss."
+     },
+     {
+      "from_s": 50.0,
+      "to_s": 64.0,
+      "layout": "graphic_full",
+      "what": "Analogy with a fly, then a king looking through a spyglass, followed by thousands of painted ships across the ocean."
+     }
+    ],
+    "first_2s": "A stick-figure character with a red cap is painting bold zebra stripes onto the hull of a large warship.",
+    "hook_mechanic": "Presents a bizarre and counter-intuitive premise\u2014painting a warship like a circus zebra in the middle of a war\u2014creating immediate curiosity about why someone would do that.",
+    "graphics_style": "2D and 3D animated stick-figure style with vibrant colors, simple character designs, and dynamic camera movements following the story.",
+    "caption_style": "Centered, bold, yellow and white sans-serif words appearing word-by-word with slight scaling and drop shadows for maximum readability.",
+    "cuts_per_10s": 3.5,
+    "sound": "Upbeat, playful background music accompanied by clear narration and subtle sound effects like brush strokes, ship horns, and explosions.",
+    "why_it_holds": "The narrative unfolds as a visual puzzle with high-stakes action (submarines and torpedoes), paired with quirky animations and a surprising historical fact that keeps the viewer guessing.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full (storytelling with animated visuals matching the narration) + graphic_full (diagrams and visual analogies to explain complex concepts)"
+   }
+  },
+  {
+   "id": "I6vwEP86MTY",
+   "url": "https://www.youtube.com/shorts/I6vwEP86MTY",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 1752491,
+   "subs": 9300,
+   "age_days": 3.5,
+   "duration": 10,
+   "outlier": 5129.8,
+   "analysis": {
+    "format_name": "Cat and Human Comedy Skit",
+    "one_line": "A woman and a cat-filter character perform a synced bubble gum popping comedy skit.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 3,
+      "layout": "graphic_full",
+      "what": "Two cats sitting together, one blowing a pink bubble gum that pops."
+     },
+     {
+      "from_s": 3,
+      "to_s": 9,
+      "layout": "other",
+      "what": "A woman next to a cat with a cat filter blowing up a blue balloon which bursts in its face."
+     }
+    ],
+    "first_2s": "Two Siamese cats sitting on a rug, one blowing a pink bubble that inflates and pops with sound.",
+    "hook_mechanic": "Visual surprise of a cat chewing and blowing bubble gum, creating instant humor and curiosity.",
+    "graphics_style": "CGI cat face filter with vibrant blue and pink bubble animations overlaying real video.",
+    "caption_style": "No captions used in this video.",
+    "cuts_per_10s": 2,
+    "sound": "Cartoonish bubble inflation and popping sounds mixed with comedic laughter.",
+    "why_it_holds": "Absurd humor and seamless integration of animal filters with human interaction keep viewers watching.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full followed by other with comedic filter effects and sound design."
+   }
+  },
+  {
+   "id": "VMcyP5tyq_k",
+   "url": "https://www.youtube.com/shorts/VMcyP5tyq_k",
+   "title": "How Roman Swords Broke a Wall of 20 Foot Pikes",
+   "channel": "War From Above",
+   "niche": "history animation",
+   "views": 3182661,
+   "subs": 10300,
+   "age_days": 6.3,
+   "duration": 70,
+   "outlier": 4996.2
+  },
+  {
+   "id": "yw1R3iAMTGY",
+   "url": "https://www.youtube.com/shorts/yw1R3iAMTGY",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 2117548,
+   "subs": 9300,
+   "age_days": 4.5,
+   "duration": 10,
+   "outlier": 4833.6
+  },
+  {
+   "id": "qeYe2Sw9qi8",
+   "url": "https://www.youtube.com/shorts/qeYe2Sw9qi8",
+   "title": "Why Pothole Always Coming Back",
+   "channel": "Things Explained",
+   "niche": "science explained",
+   "views": 2446198,
+   "subs": 11100,
+   "age_days": 6.5,
+   "duration": 132,
+   "outlier": 3548.7
+  },
+  {
+   "id": "cf6lBRAKG_Y",
+   "url": "https://www.youtube.com/shorts/cf6lBRAKG_Y",
+   "title": "\"WHY DO PERIODS HAPPEN EVERY MONTH?!\" \ud83d\ude31\ud83e\ude78\ud83d\udd25 #shorts #seeppahuja #periods #biology #neet2027",
+   "channel": "AIIMS Motivation",
+   "niche": "science explained",
+   "views": 590694,
+   "subs": 939,
+   "age_days": 5.7,
+   "duration": 58,
+   "outlier": 3277.4
+  },
+  {
+   "id": "Z30w7q0siMw",
+   "url": "https://www.youtube.com/shorts/Z30w7q0siMw",
+   "title": "We Only Move When It Blinks",
+   "channel": "Volze",
+   "niche": "history animation",
+   "views": 30082821,
+   "subs": 738000,
+   "age_days": 11.4,
+   "duration": 142,
+   "outlier": 3062.0
+  },
+  {
+   "id": "kB3jtVYghz4",
+   "url": "https://www.youtube.com/shorts/kB3jtVYghz4",
+   "title": "Ninja Mask \ud83e\udd77\ud83c\udfff#2 #mindset#selfimprovement#motivation #discipline",
+   "channel": "\u1d05\u1d07\u1d07\u1d18 \u0262\u1d00\u1d0d\u1d07\u0280x\u2079\u2079",
+   "niche": "self improvement",
+   "views": 1357270,
+   "subs": 14700,
+   "age_days": 3.7,
+   "duration": 24,
+   "outlier": 3001.0
+  },
+  {
+   "id": "CL59g-OIUEM",
+   "url": "https://www.youtube.com/shorts/CL59g-OIUEM",
+   "title": "Can Charging Cable Shock Your Child #shorts #ytshorts #science #facts #shock #electricity #children",
+   "channel": "IT'S NEXUS",
+   "niche": "science explained",
+   "views": 535645,
+   "subs": 3050,
+   "age_days": 3.7,
+   "duration": 21,
+   "outlier": 2607.3
+  },
+  {
+   "id": "AH_4pHwyfqI",
+   "url": "https://www.youtube.com/shorts/AH_4pHwyfqI",
+   "title": "Can Countries Roll Down a Hill (Roundest city) #geography #animation",
+   "channel": "Had I Known",
+   "niche": "history animation",
+   "views": 2433852,
+   "subs": 4920,
+   "age_days": 13.8,
+   "duration": 68,
+   "outlier": 2508.1
+  },
+  {
+   "id": "ocmMA5ui5hQ",
+   "url": "https://www.youtube.com/shorts/ocmMA5ui5hQ",
+   "title": "Why Concrete Can't Wait for You",
+   "channel": "Things Explained",
+   "niche": "science explained",
+   "views": 1279809,
+   "subs": 11100,
+   "age_days": 6.0,
+   "duration": 134,
+   "outlier": 2010.3
+  },
+  {
+   "id": "aVY91Q1XdCA",
+   "url": "https://www.youtube.com/shorts/aVY91Q1XdCA",
+   "title": "If youre the oldest child how accurate was this Comment OLDEST",
+   "channel": "Sibling Mind",
+   "niche": "psychology facts",
+   "views": 748640,
+   "subs": 1420,
+   "age_days": 10.2,
+   "duration": 66,
+   "outlier": 1953.7
+  },
+  {
+   "id": "wrBb_9Cldac",
+   "url": "https://www.youtube.com/shorts/wrBb_9Cldac",
+   "title": "Talent have no limits \ud83d\udd25\ud83d\udd25 #mindset #selfimprovement #discipline",
+   "channel": "No emotion edit",
+   "niche": "self improvement",
+   "views": 3563488,
+   "subs": 29600,
+   "age_days": 10.8,
+   "duration": 16,
+   "outlier": 1922.9
+  },
+  {
+   "id": "LMpKHT2rxm0",
+   "url": "https://www.youtube.com/shorts/LMpKHT2rxm0",
+   "title": "Psychology of Money #lifelesson  #motivation #inspiration #wealth  #investment #moneytips",
+   "channel": "Delta Senthil",
+   "niche": "money tips",
+   "views": 647761,
+   "subs": 10600,
+   "age_days": 3.8,
+   "duration": 64,
+   "outlier": 1661.2
+  },
+  {
+   "id": "lg4ZmuwUH5g",
+   "url": "https://www.youtube.com/shorts/lg4ZmuwUH5g",
+   "title": "Nail Hole Effect \u2705 #trending #viral #storytelling #mindset #motivation #psychology #effects #facts",
+   "channel": "Keerthana_pov",
+   "niche": "psychology facts",
+   "views": 750074,
+   "subs": 78000,
+   "age_days": 1.7,
+   "duration": 44,
+   "outlier": 1595.0
+  },
+  {
+   "id": "5oJsNp-aIb4",
+   "url": "https://www.youtube.com/shorts/5oJsNp-aIb4",
+   "title": "The best trick by Raj \ud83e\udee1||#rajshamani#podcast#explorepage#trending#viral#shorts#fyp# #aajtak#success",
+   "channel": "Grow Raj24",
+   "niche": "entrepreneur podcast",
+   "views": 336268,
+   "subs": 1610,
+   "age_days": 5.5,
+   "duration": 32,
+   "outlier": 1523.2
+  },
+  {
+   "id": "idLZIJUw72Y",
+   "url": "https://www.youtube.com/shorts/idLZIJUw72Y",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 887324,
+   "subs": 9300,
+   "age_days": 6.5,
+   "duration": 10,
+   "outlier": 1407.7
+  },
+  {
+   "id": "cizMhpdq_WA",
+   "url": "https://www.youtube.com/shorts/cizMhpdq_WA",
+   "title": "How a Staircase Becomes a Priest Hole \ud83e\udd2b",
+   "channel": "Made Clear",
+   "niche": "history animation",
+   "views": 2245305,
+   "subs": 35600,
+   "age_days": 8.5,
+   "duration": 67,
+   "outlier": 1396.2
+  },
+  {
+   "id": "ZzivQ7QO_Qg",
+   "url": "https://www.youtube.com/shorts/ZzivQ7QO_Qg",
+   "title": "Why keep paying rent when you could own your dream villa in Dubai? \ud83c\udfe1\ud83d\udd25Comment \u201cVILLA\u201d and discover!",
+   "channel": "Sachin Kumar Singh",
+   "niche": "real estate",
+   "views": 2599009,
+   "subs": 39300,
+   "age_days": 9.7,
+   "duration": 172,
+   "outlier": 1347.4
+  },
+  {
+   "id": "mZfpP3lH5QY",
+   "url": "https://www.youtube.com/shorts/mZfpP3lH5QY",
+   "title": "\u0906\u0926\u093f\u092e\u093e\u0928\u0935 \u0928\u0947 \u092a\u0939\u0932\u093e \u0905\u092e\u0930\u0942\u0926 \u0915\u092c \u0914\u0930 \u0915\u0948\u0938\u0947 \u0916\u093e\u092f\u093e? | History of Guava #shorts #history  #documentary  #facts",
+   "channel": "GS Perspective 360 ",
+   "niche": "history animation",
+   "views": 2264129,
+   "subs": 25900,
+   "age_days": 10.7,
+   "duration": 78,
+   "outlier": 1311.1
+  },
+  {
+   "id": "kUFFocFiKR0",
+   "url": "https://www.youtube.com/shorts/kUFFocFiKR0",
+   "title": "\u0c15\u0c3e\u0c32\u0c02 \u0c2e\u0c3e\u0c30\u0c3f\u0c28\u0c3e\u2026 \u0c2d\u0c42\u0c2e\u0c3f\u0c15\u0c3f \u0c09\u0c28\u0c4d\u0c28 \u0c35\u0c3f\u0c32\u0c41\u0c35 \u0c2e\u0c3e\u0c30\u0c26\u0c41.! #Hyperaadhi #Realestate #Land #Plot #Investment",
+   "channel": "Gowithcsr",
+   "niche": "real estate",
+   "views": 1366651,
+   "subs": 11700,
+   "age_days": 9.7,
+   "duration": 54,
+   "outlier": 1298.5
+  },
+  {
+   "id": "avcOCMCzAGo",
+   "url": "https://www.youtube.com/shorts/avcOCMCzAGo",
+   "title": "\u0938\u094d\u091f\u0947\u0925\u094b\u0938\u094d\u0915\u094b\u092a \u0915\u0948\u0938\u0947 \u092c\u0928\u0924\u093e \u0939\u0948? \ud83d\ude31  | #science #sciencefacts #scienceshorts #fact #scienceexplained",
+   "channel": "Prerna Inspired ",
+   "niche": "science explained",
+   "views": 434880,
+   "subs": 1530,
+   "age_days": 8.7,
+   "duration": 166,
+   "outlier": 1280.4
+  },
+  {
+   "id": "WYCywkKoXjw",
+   "url": "https://www.youtube.com/shorts/WYCywkKoXjw",
+   "title": "PM Modi's 3 Key Claims Explained: Gold, Al Jobs, and Investing in Government Companies #shorts",
+   "channel": "ANIQORA",
+   "niche": "investing explained",
+   "views": 273154,
+   "subs": 723,
+   "age_days": 7.0,
+   "duration": 179,
+   "outlier": 1234.2
+  },
+  {
+   "id": "2cYdQi7SIdI",
+   "url": "https://www.youtube.com/shorts/2cYdQi7SIdI",
+   "title": "The story of  Parle-G Girl \ud83e\uddd2  #shorts #animation #trending #explainer #parlegbiscuits #facts",
+   "channel": "Curious Clippy",
+   "niche": "animated explainer",
+   "views": 493641,
+   "subs": 929,
+   "age_days": 13.0,
+   "duration": 42,
+   "outlier": 1204.8
+  },
+  {
+   "id": "Z-HYbC9sfGQ",
+   "url": "https://www.youtube.com/shorts/Z-HYbC9sfGQ",
+   "title": "Bro Just Explained the Future of Computing \ud83e\udd2f #nvidia #shorts",
+   "channel": "VisionX Lab",
+   "niche": "tech explained",
+   "views": 5996016,
+   "subs": 188000,
+   "age_days": 11.5,
+   "duration": 67,
+   "outlier": 1203.5
+  },
+  {
+   "id": "vtRRlHH8JXE",
+   "url": "https://www.youtube.com/shorts/vtRRlHH8JXE",
+   "title": "\u0926\u0941\u0928\u093f\u092f\u093e \u0915\u0940 \u0915\u0921\u093c\u0935\u0940 \u0938\u091a\u094d\u091a\u093e\u0908 \ud83d\udd25\ud83d\udcaf #motivation #lifelessons #viral #shorts",
+   "channel": "Ek baar socho_11",
+   "niche": "self improvement",
+   "views": 1129512,
+   "subs": 15200,
+   "age_days": 7.9,
+   "duration": 46,
+   "outlier": 1155.8
+  },
+  {
+   "id": "8BvpM5jisqA",
+   "url": "https://www.youtube.com/shorts/8BvpM5jisqA",
+   "title": "Mera School Sabse Alag Hoga! \ud83d\ude02\ud83c\udfeb | Funny School Psychology#shots",
+   "channel": "Phyco Secret ",
+   "niche": "psychology facts",
+   "views": 946582,
+   "subs": 8010,
+   "age_days": 9.8,
+   "duration": 35,
+   "outlier": 1077.8
+  },
+  {
+   "id": "J7AQB3W_VWY",
+   "url": "https://www.youtube.com/shorts/J7AQB3W_VWY",
+   "title": "He Paid To Feed His Killers \ud83e\udd14",
+   "channel": "Zelva",
+   "niche": "history animation",
+   "views": 2021399,
+   "subs": 27500,
+   "age_days": 11.4,
+   "duration": 91,
+   "outlier": 1068.8
+  },
+  {
+   "id": "ECIMdRKdLOw",
+   "url": "https://www.youtube.com/shorts/ECIMdRKdLOw",
+   "title": "The Snake and the Saw! #shorts  #psychology #facts",
+   "channel": "Thought Xchange",
+   "niche": "psychology facts",
+   "views": 915839,
+   "subs": 11600,
+   "age_days": 8.3,
+   "duration": 108,
+   "outlier": 1025.0
+  },
+  {
+   "id": "3NN1yfaO24M",
+   "url": "https://www.youtube.com/shorts/3NN1yfaO24M",
+   "title": "Would you live here? #realestate #housetour #hometour #luxury #luxuryhomes",
+   "channel": "Rishi Gautam",
+   "niche": "real estate",
+   "views": 1144084,
+   "subs": 13000,
+   "age_days": 10.1,
+   "duration": 123,
+   "outlier": 993.6
+  },
+  {
+   "id": "J_j2fKc3_oQ",
+   "url": "https://www.youtube.com/shorts/J_j2fKc3_oQ",
+   "title": "How a Single Indian Pilot Fought Against Six Pakistani Fighter Jets?",
+   "channel": "XAnimating",
+   "niche": "history animation",
+   "views": 1732150,
+   "subs": 19000,
+   "age_days": 12.9,
+   "duration": 135,
+   "outlier": 974.4
+  },
+  {
+   "id": "gqwTW2fVGNE",
+   "url": "https://www.youtube.com/shorts/gqwTW2fVGNE",
+   "title": "Wait For That Day\ud83d\udcaf\u2728 #adityadhar #inspiration #success #dhurandhar #ranveersingh #yamigautam #speech",
+   "channel": "Visionary Podcast",
+   "niche": "motivation speech",
+   "views": 1824904,
+   "subs": 105000,
+   "age_days": 5.8,
+   "duration": 22,
+   "outlier": 972.8
+  }
+ ],
+ "watched": [
+  {
+   "id": "a_0yAIenuNE",
+   "url": "https://www.youtube.com/shorts/a_0yAIenuNE",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 4254656,
+   "subs": 9300,
+   "age_days": 2.5,
+   "duration": 9,
+   "outlier": 17350.4,
+   "analysis": {
+    "format_name": "Viral AI-Enhanced Animal Sketch",
+    "one_line": "A funny short featuring AI-altered cats blowing bubblegum with comedic sound effects.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 4,
+      "layout": "graphic_full",
+      "what": "Two sitting cats blowing and popping a pink bubblegum."
+     },
+     {
+      "from_s": 4,
+      "to_s": 8,
+      "layout": "other",
+      "what": "A woman blowing a balloon alongside an AI cat blowing a blue bubble that pops on its face."
+     }
+    ],
+    "first_2s": "A realistic cat blowing a pink bubblegum bubble that pops unexpectedly.",
+    "hook_mechanic": "Visual absurdity of cats chewing bubblegum in human-like sitting positions.",
+    "graphics_style": "AI-generated animal face filters and bubblegum animations.",
+    "caption_style": "No captions used in this video.",
+    "cuts_per_10s": 2.5,
+    "sound": "Cartoon sound effects including chewing, popping, and laughter.",
+    "why_it_holds": "The absurdity and unexpected twist of the woman blowing balloons next to the cat keep viewers engaged.",
+    "fits_podcast_clips": false,
+    "recipe": "Start with graphic_full showing a bizarre or funny animal action, then cut to other showing the behind-the-scenes reveal."
+   }
+  },
+  {
+   "id": "xhrjOriAboo",
+   "url": "https://www.youtube.com/shorts/xhrjOriAboo",
+   "title": "He Spilled Tea on Japan's Deadliest Samurai",
+   "channel": "Pigeon's Clip",
+   "niche": "history animation",
+   "views": 2133554,
+   "subs": 1730,
+   "age_days": 4.7,
+   "duration": 73,
+   "outlier": 10944.6,
+   "analysis": {
+    "format_name": "animated_storytelling_short",
+    "one_line": "An animated historical tale about a nervous tea master facing the deadliest samurai in Japan.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 65,
+      "layout": "graphic_full",
+      "what": "Full-screen 2D animated cartoon storytelling with voiceover narration and central captions."
+     }
+    ],
+    "first_2s": "An animated character accidentally spilling hot tea on a grumpy samurai, accompanied by voiceover narration.",
+    "hook_mechanic": "Narrative curiosity gap: establishing an extreme underdog scenario where a tea master who has never lifted a sword is challenged to a duel by the deadliest samurai.",
+    "graphics_style": "Cute 2D vector animation with bold outlines, muted historical color palette (greens, browns, dark blues), and expressive character faces.",
+    "caption_style": "Centered single-word or short-phrase pop-up captions in white lowercase font.",
+    "cuts_per_10s": 0,
+    "sound": "Engaging narrative voiceover combined with ambient sound effects and dramatic musical scoring.",
+    "why_it_holds": "Compelling storytelling arc, high-stakes conflict, humorous character reactions, and smooth narrative pacing that drives curiosity to the resolution.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full for the entire animated narrative accompanied by voiceover and pop-up captions."
+   }
+  },
+  {
+   "id": "qeeiNN345Bw",
+   "url": "https://www.youtube.com/shorts/qeeiNN345Bw",
+   "title": "anakin is gone #motivation #selfimprovement #productivity",
+   "channel": "Shifted",
+   "niche": "self improvement",
+   "views": 1451448,
+   "subs": 867,
+   "age_days": 5.3,
+   "duration": 8,
+   "outlier": 8674.2,
+   "analysis": {
+    "format_name": "Radar Chart Transformation Animation",
+    "one_line": "An animated radar chart shrinking drastically to simulate a drastic drop in life stats after a breakup.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 7.0,
+      "layout": "graphic_full",
+      "what": "An animated dark-themed radar chart representing life attributes shrinking from a score of 11 down to 0, accompanied by dramatic music."
+     }
+    ],
+    "first_2s": "POV text on top and a radar chart with an overall rating of 11 shrinking rapidly.",
+    "hook_mechanic": "Relatable meme text at the top combined with an unexpected and dramatic visual drop in stats.",
+    "graphics_style": "Dark minimalist UI design, purple neon accent color, sleek hexagonal radar grid with smooth morphing animations.",
+    "caption_style": "Simple white sans-serif text on a black background at the top, static.",
+    "cuts_per_10s": 0.0,
+    "sound": "Deep cinematic impact sound effects followed by a dramatic moody soundtrack.",
+    "why_it_holds": "The extreme visual shrinking of stats creates immediate curiosity and comedic shock value.",
+    "fits_podcast_clips": false,
+    "recipe": "Use graphic_full to display an animated data visualization that dynamically shifts to match a humorous or dramatic narrative."
+   }
+  },
+  {
+   "id": "dmCePAkpW08",
+   "url": "https://www.youtube.com/shorts/dmCePAkpW08",
+   "title": "trust is dangerous game \ud83d\udc80#motivation #quotes #selfimprovement #shorts",
+   "channel": "VEILED",
+   "niche": "self improvement",
+   "views": 1514015,
+   "subs": 646,
+   "age_days": 6.6,
+   "duration": 14,
+   "outlier": 7213.7,
+   "analysis": {
+    "format_name": "Viral Animal Shock Clip",
+    "one_line": "A man petting a calm deer suddenly cuts to a wall of taxidermy deer heads with ominous music and a skull icon, shocking the viewer.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 7.0,
+      "layout": "other",
+      "what": "Man petting a live deer in a backyard setting."
+     },
+     {
+      "from_s": 7.0,
+      "to_s": 14.0,
+      "layout": "other",
+      "what": "Sudden jump cut to a wall mounted with many taxidermy deer heads, overlaid with a skull emoji."
+     }
+    ],
+    "first_2s": "A man gently petting a deer while a text banner reads 'Trust Is a Dangerous Game. Play at Your Own Risk'.",
+    "hook_mechanic": "Subversive text overlay warning about trust paired with a wholesome interaction, creating immediate curiosity about a dark twist.",
+    "graphics_style": "Simple black text inside a white banner at the top, and a static skull emoji graphic on the second scene.",
+    "caption_style": "Top banner headline with clean sans-serif font.",
+    "cuts_per_10s": 1.4,
+    "sound": "Suspenseful build-up music that dramatically drops into a heavy cinematic impact sound when the twist is revealed.",
+    "why_it_holds": "The setup looks wholesome and calm, forcing the viewer to watch until the unexpected dark punchline.",
+    "fits_podcast_clips": false,
+    "recipe": "Start with a calm, wholesome video clip under a warning text banner, then abruptly cut to a dark, shocking twist reveal accompanied by dramatic sound effects."
+   }
+  },
+  {
+   "id": "xBqCZDzFmog",
+   "url": "https://www.youtube.com/shorts/xBqCZDzFmog",
+   "title": "Who did you guess to win? #motivation #mindset #discipline",
+   "channel": "MindsetEvolving",
+   "niche": "self improvement",
+   "views": 11518444,
+   "subs": 20700,
+   "age_days": 12.5,
+   "duration": 45,
+   "outlier": 6427.4,
+   "analysis": {
+    "format_name": "animated simulation race",
+    "one_line": "An animated stick figure climbing race illustrating concepts of discipline vs ego, motivation, and obsession.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 3.0,
+      "layout": "graphic_full",
+      "what": "Intro question 'WHO REACHES THE TOP?' with stick figures on ropes."
+     },
+     {
+      "from_s": 3.0,
+      "to_s": 41.0,
+      "layout": "graphic_full",
+      "what": "Race simulation featuring motivation, ego, obsession, discipline, day 1, and drugs climbing and failing."
+     },
+     {
+      "from_s": 41.0,
+      "to_s": 45.0,
+      "layout": "kinetic_text",
+      "what": "Final moral takeaways appearing as text overlays on screen."
+     }
+    ],
+    "first_2s": "Title question 'WHO REACHES THE TOP?' with colorful glowing stick figures hanging from ropes against a dark background.",
+    "hook_mechanic": "Visual curiosity gap and competitive race format where viewers want to see which character wins.",
+    "graphics_style": "2D neon-style stick figure animation with glowing colors, particle effects, and upward scrolling camera movement.",
+    "caption_style": "Minimalistic bold white text on top and status updates next to characters.",
+    "cuts_per_10s": 0.0,
+    "sound": "Upbeat rhythmic electronic music with game-like sound effects.",
+    "why_it_holds": "The rapid elimination of characters and visual progress bar create high suspense and anticipation.",
+    "fits_podcast_clips": false,
+    "recipe": "Use graphic_full animations to visualize a competitive metaphor or race to hook viewers instantly."
+   }
+  },
+  {
+   "id": "rIk6vlkFN2E",
+   "url": "https://www.youtube.com/shorts/rIk6vlkFN2E",
+   "title": "Mr. Alappuzha 2026 . His peak condition .subscribe for fitness tips #motivation #gym #bodybuilding",
+   "channel": "Adexx Fitness ",
+   "niche": "fitness tips",
+   "views": 2970535,
+   "subs": 4340,
+   "age_days": 7.0,
+   "duration": 51,
+   "outlier": 6424.7,
+   "analysis": {
+    "format_name": "Bodybuilding Competition Prep and Victory Montage",
+    "one_line": "A high-energy transformation and competition reel showcasing a bodybuilder getting prepped, posing on stage, and winning a championship.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.0,
+      "layout": "speaker_full",
+      "what": "A male bodybuilder takes off his black shirt outside, revealing his muscular physique."
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 14.0,
+      "layout": "other",
+      "what": "Close-up shots of tanning lotion being applied to his body by coaches in an outdoor setting."
+     },
+     {
+      "from_s": 14.0,
+      "to_s": 36.0,
+      "layout": "other",
+      "what": "Stage competition footage where the bodybuilder poses and flexes his muscles under lights."
+     },
+     {
+      "from_s": 36.0,
+      "to_s": 51.0,
+      "layout": "other",
+      "what": "Medal and trophy presentation ceremony followed by a final team photo celebration."
+     }
+    ],
+    "first_2s": "A man aggressively taking off his shirt to reveal an extremely ripped physique outdoors.",
+    "hook_mechanic": "Immediate shirtless shirt-removal revealing extreme muscle definition, creating visual shock and curiosity.",
+    "graphics_style": "Minimalistic text watermark appearing at the end of the video.",
+    "caption_style": "No captions used in the video.",
+    "cuts_per_10s": 5.0,
+    "sound": "Upbeat regional energetic song with dynamic percussion matching the visual pace.",
+    "why_it_holds": "The rapid pacing, dramatic transformation from prep to stage success, and impressive physique keep the viewer hooked until the trophy reveal.",
+    "fits_podcast_clips": false,
+    "recipe": "speaker_full followed by rapid other segments showing the behind-the-scenes process and ultimate triumph."
+   }
+  },
+  {
+   "id": "bcJZ7HANeNY",
+   "url": "https://www.youtube.com/shorts/bcJZ7HANeNY",
+   "title": "Motivation vs Discipline vs Obsession vs Anger: The Mine \ud83e\ude78 #motivation #discipline #animation",
+   "channel": "MindFrame Animation ",
+   "niche": "motivation speech",
+   "views": 24713286,
+   "subs": 91500,
+   "age_days": 13.3,
+   "duration": 32,
+   "outlier": 6123.3,
+   "analysis": {
+    "format_name": "multilane_animation_race",
+    "one_line": "Four animated stick figures representing different mindsets race through rock mines toward diamonds in a split-screen layout.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 30,
+      "layout": "split",
+      "what": "Four horizontal lanes running simultaneously, each showing a stick figure miner with different driving forces (Anger, Obsession, Discipline, Motivation) digging through rock toward diamond targets."
+     }
+    ],
+    "first_2s": "Text 'WHO REACHES THE DIAMONDS?' at the top with four parallel mining lanes below, each featuring a stick figure mining.",
+    "hook_mechanic": "Visual competition with clear labels (Anger, Obsession, Discipline, Motivation) creating instant curiosity about who will win.",
+    "graphics_style": "2D animated stick figures in a dark subterranean aesthetic with red accent for anger and glowing blue diamonds.",
+    "caption_style": "Minimal text dialogue appearing above characters in white and red sans-serif font.",
+    "cuts_per_10s": 0,
+    "sound": "Upbeat suspenseful electronic background music with rhythmic pickaxe mining sound effects.",
+    "why_it_holds": "The parallel lanes create a constant comparison race, keeping viewers watching to see which psychological trait succeeds first.",
+    "fits_podcast_clips": false,
+    "recipe": "split layout showing four parallel animated tracks or timelines racing toward a common goal with contrasting labels."
+   }
+  },
+  {
+   "id": "JY0-DxvTJKE",
+   "url": "https://www.youtube.com/shorts/JY0-DxvTJKE",
+   "title": "Why Empty Oil Tankers Are More Dangerous",
+   "channel": "Things Explained",
+   "niche": "science explained",
+   "views": 2165409,
+   "subs": 11100,
+   "age_days": 3.5,
+   "duration": 130,
+   "outlier": 5801.9,
+   "analysis": {
+    "format_name": "animated_explainer",
+    "one_line": "An animated explainer video using a 3D block-style simulator to illustrate why oil tankers are dangerous when empty.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.1,
+      "layout": "graphic_full",
+      "what": "3D animated oil tanker at port with title 'WHY IS EMPTY DANGEROUS?'"
+     },
+     {
+      "from_s": 2.1,
+      "to_s": 11.0,
+      "layout": "graphic_full",
+      "what": "Voiceover introduces the scenario of pumping oil out of a full tanker while a blocky cook prepares a barbecue."
+     },
+     {
+      "from_s": 11.0,
+      "to_s": 22.0,
+      "layout": "graphic_full",
+      "what": "Introduction of the new deck cadet starting his shift and watching the oxygen gauge."
+     },
+     {
+      "from_s": 22.0,
+      "to_s": 52.0,
+      "layout": "graphic_full",
+      "what": "The cadet monitors the oxygen levels dropping as the oil is pumped out, leading to an emergency stop of the fans."
+     },
+     {
+      "from_s": 52.0,
+      "to_s": 105.0,
+      "layout": "graphic_full",
+      "what": "The cook complains about the stopped fan, leading to a discussion on why empty tanks require oxygen control."
+     },
+     {
+      "from_s": 105.0,
+      "to_s": 210.0,
+      "layout": "graphic_full",
+      "what": "Explanation of fumes, inert gas systems, and the final resolution as the tanker finishes emptying at sunrise."
+     }
+    ],
+    "first_2s": "A 3D animated view of an oil tanker docked with large title text reading 'WHY IS EMPTY DANGEROUS?'.",
+    "hook_mechanic": "Posing a counter-intuitive question about danger in emptiness, paired with smooth 3D animation simulation.",
+    "graphics_style": "Clean low-poly 3D block-style simulation with bright saturated colors and a clean UI gauge overlay.",
+    "caption_style": "Bold, centered, yellow and white sans-serif kinetic captions highlighting key words word-by-word.",
+    "cuts_per_10s": 1.5,
+    "sound": "Narrative voiceover accompanied by sound effects like pump hums, fan whirs, and ambient port sounds.",
+    "why_it_holds": "It tells a mini narrative with relatable blocky characters inside a fascinating industrial engineering simulator.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full animation illustrating a complex real-world mechanism while a narrator tells a step-by-step story."
+   }
+  },
+  {
+   "id": "00qEKkuZuZM",
+   "url": "https://www.youtube.com/shorts/00qEKkuZuZM",
+   "title": "Why Warships Were Painted Like Zebras",
+   "channel": "claudeguy",
+   "niche": "history animation",
+   "views": 4426941,
+   "subs": 4760,
+   "age_days": 11.5,
+   "duration": 65,
+   "outlier": 5601.5,
+   "analysis": {
+    "format_name": "animated_explainer",
+    "one_line": "An animated video explaining how optical illusion dazzle camouflage on ships worked during wartime.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.0,
+      "layout": "graphic_full",
+      "what": "An animated stick-figure character painting zebra stripes onto the side of a warship."
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 10.0,
+      "layout": "graphic_full",
+      "what": "Animation showing warship and navy captains discussing the unusual zebra pattern on the ship."
+     },
+     {
+      "from_s": 10.0,
+      "to_s": 30.0,
+      "layout": "graphic_full",
+      "what": "Close-up of the painter adding fake waves and zigzags while sailors react to the bizarre design."
+     },
+     {
+      "from_s": 30.0,
+      "to_s": 50.0,
+      "layout": "graphic_full",
+      "what": "Submarine view through a periscope, showing how the striped ship confuses aiming and causes torpedoes to miss."
+     },
+     {
+      "from_s": 50.0,
+      "to_s": 64.0,
+      "layout": "graphic_full",
+      "what": "Analogy with a fly, then a king looking through a spyglass, followed by thousands of painted ships across the ocean."
+     }
+    ],
+    "first_2s": "A stick-figure character with a red cap is painting bold zebra stripes onto the hull of a large warship.",
+    "hook_mechanic": "Presents a bizarre and counter-intuitive premise\u2014painting a warship like a circus zebra in the middle of a war\u2014creating immediate curiosity about why someone would do that.",
+    "graphics_style": "2D and 3D animated stick-figure style with vibrant colors, simple character designs, and dynamic camera movements following the story.",
+    "caption_style": "Centered, bold, yellow and white sans-serif words appearing word-by-word with slight scaling and drop shadows for maximum readability.",
+    "cuts_per_10s": 3.5,
+    "sound": "Upbeat, playful background music accompanied by clear narration and subtle sound effects like brush strokes, ship horns, and explosions.",
+    "why_it_holds": "The narrative unfolds as a visual puzzle with high-stakes action (submarines and torpedoes), paired with quirky animations and a surprising historical fact that keeps the viewer guessing.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full (storytelling with animated visuals matching the narration) + graphic_full (diagrams and visual analogies to explain complex concepts)"
+   }
+  },
+  {
+   "id": "I6vwEP86MTY",
+   "url": "https://www.youtube.com/shorts/I6vwEP86MTY",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 1752491,
+   "subs": 9300,
+   "age_days": 3.5,
+   "duration": 10,
+   "outlier": 5129.8,
+   "analysis": {
+    "format_name": "Cat and Human Comedy Skit",
+    "one_line": "A woman and a cat-filter character perform a synced bubble gum popping comedy skit.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 3,
+      "layout": "graphic_full",
+      "what": "Two cats sitting together, one blowing a pink bubble gum that pops."
+     },
+     {
+      "from_s": 3,
+      "to_s": 9,
+      "layout": "other",
+      "what": "A woman next to a cat with a cat filter blowing up a blue balloon which bursts in its face."
+     }
+    ],
+    "first_2s": "Two Siamese cats sitting on a rug, one blowing a pink bubble that inflates and pops with sound.",
+    "hook_mechanic": "Visual surprise of a cat chewing and blowing bubble gum, creating instant humor and curiosity.",
+    "graphics_style": "CGI cat face filter with vibrant blue and pink bubble animations overlaying real video.",
+    "caption_style": "No captions used in this video.",
+    "cuts_per_10s": 2,
+    "sound": "Cartoonish bubble inflation and popping sounds mixed with comedic laughter.",
+    "why_it_holds": "Absurd humor and seamless integration of animal filters with human interaction keep viewers watching.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full followed by other with comedic filter effects and sound design."
+   }
+  }
+ ],
+ "contrasts": [
+  {
+   "hit": "https://www.youtube.com/shorts/a_0yAIenuNE",
+   "hit_views": 4254656,
+   "flop": "https://www.youtube.com/shorts/ftstnh-tJVE",
+   "flop_views": 16327,
+   "niche": "fitness tips",
+   "hit_does": "The hit video starts instantly with dynamic cats and a bubble bursting, grabbing the viewer's attention right away.",
+   "flop_does": "The flop video starts with a slow, plain shot of a foot stepping on a toy car without any dynamic action.",
+   "difference_that_matters": "The hit immediately shows a visually engaging and surprising element in the first frame, whereas the flop starts with a slow and predictable action.",
+   "rule": "Always start your video with high-energy action or a surprising visual hook in the very first second to prevent immediate drop-off."
+  },
+  {
+   "hit": "https://www.youtube.com/shorts/xhrjOriAboo",
+   "hit_views": 2133554,
+   "flop": "https://www.youtube.com/shorts/BA0TQRWb3_s",
+   "flop_views": 4058,
+   "niche": "history animation",
+   "hit_does": "Video 1 immediately shows a high-stakes, chaotic action (spilling hot tea on the deadliest samurai) with close-up dynamic framing and a direct character conflict.",
+   "flop_does": "Video 2 starts with a slow, wide establishing shot of a western landscape and a dry narrative buildup without immediate tension or physical action.",
+   "difference_that_matters": "Immediate visual tension and character vulnerability vs slow situational setup.",
+   "rule": "Open with an unexpected mistake or high-stakes action involving the protagonist within the first two seconds to hook viewers instantly."
+  },
+  {
+   "hit": "https://www.youtube.com/shorts/qeeiNN345Bw",
+   "hit_views": 1451448,
+   "flop": "https://www.youtube.com/shorts/7BFHninzLQA",
+   "flop_views": 1535,
+   "niche": "self improvement",
+   "hit_does": "The hit Short immediately grabs attention with a humorous and relatable POV text hook ('pov: that one bro after a breakup') paired with an eye-catching, fast-shrinking radar chart graphic that visually illustrates dramatic life transformation, keeping pacing rapid and curiosity high.",
+   "flop_does": "The flop Short starts with a generic POV text hook and a dark, blurry visual of a rotating hexagon that lacks immediate context or emotional punch, making it feel slower and less engaging in the opening seconds.",
+   "difference_that_matters": "The specific narrative context (a breakup arc) combined with dynamic visual data collapse creates an instantly understandable, dramatic story in the first two seconds, whereas the flop relies on a generic self-improvement framing with weaker visual storytelling.",
+   "rule": "Frame self-improvement content with a specific humorous or dramatic character arc in the opening seconds and use fast, high-contrast visual transformations to illustrate the narrative progression."
+  }
+ ]
+}
