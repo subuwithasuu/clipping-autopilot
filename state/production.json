@@ -1,0 +1,30 @@
+{
+ "boxabl": {
+  "sources": {
+   "8JMrfSFQdpo": {
+    "url": "https://youtu.be/8JMrfSFQdpo",
+    "status": "in_use",
+    "clips_made": 1,
+    "used_ranges": [
+     [
+      443.74,
+      486.66
+     ]
+    ]
+   }
+  }
+ },
+ "jason-wojo": {
+  "sources": {
+   "IovzboQ2-tU": {
+    "url": "https://www.youtube.com/watch?v=IovzboQ2-tU",
+    "status": "new",
+    "clips_made": 0,
+    "used_ranges": []
+   }
+  },
+  "errors": [
+   "2026-11-29 19:11 Command '['/Users/shubhamkandpal/pro edit/clipping-autopilot/.venv/bin/python', 'pipeline/transcribe.py', '/Users/shubhamkandpal/pro edit/clipping-autopilot/campaigns/jason-wojo/source/IovzboQ2-tU.mp4"
+  ]
+ }
+}

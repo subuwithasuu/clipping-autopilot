@@ -1,0 +1,74 @@
+[
+ {
+  "id": "growth_20261129-1341",
+  "topic": "Black Friday LTV to CAC pricing math",
+  "hook": "Most Black Friday discounts destroy your business.",
+  "file": "/Users/shubhamkandpal/pro edit/clipping-autopilot/work/growth/20261129-1341/reel.mp4",
+  "caption_file": "/Users/shubhamkandpal/pro edit/clipping-autopilot/work/growth/20261129-1341/caption.txt",
+  "status": "ready",
+  "created": "20261129-1341",
+  "segments": [
+   {
+    "t": 0.0,
+    "end": 3.2,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 3.2,
+    "end": 7.34,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 7.34,
+    "end": 8.34,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 8.34,
+    "end": 11.22,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 11.22,
+    "end": 12.22,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 12.22,
+    "end": 15.08,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 15.08,
+    "end": 17.38,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 17.38,
+    "end": 20.98,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 20.98,
+    "end": 23.6,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 23.6,
+    "end": 27.34,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 27.34,
+    "end": 28.52,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 28.52,
+    "end": 32.32,
+    "layout": "graphic_full"
+   }
+  ],
+  "face_share": 0.0
+ }
+]

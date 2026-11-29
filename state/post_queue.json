@@ -26,5 +26,18 @@
   "status": "approved",
   "created": "2026-11-27",
   "note": "brand-approved draft"
+ },
+ {
+  "id": "boxabl_8JMrfSFQdpo_443",
+  "campaign": "boxabl",
+  "file": "/Users/shubhamkandpal/pro edit/clipping-autopilot/campaigns/boxabl/clips/boxabl_8JMrfSFQdpo_443.mp4",
+  "caption": "Building a complete home in 15 minutes. @boxabl",
+  "hook": "How this factory plans to build a house every 90 minutes",
+  "hook_style": "cold_open",
+  "source": "8JMrfSFQdpo",
+  "start": 443.74,
+  "end": 486.66,
+  "created": "2026-11-29T11:39+00:00",
+  "status": "ready"
  }
 ]
