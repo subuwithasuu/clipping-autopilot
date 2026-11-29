@@ -67,7 +67,10 @@ def debug(page, step: str) -> str:
 def logged_in(page) -> bool:
     page.goto(f"{BASE}/c/discover", wait_until="domcontentloaded")
     page.wait_for_timeout(4000)
-    return "/login" not in page.url and "sign" not in page.url.lower()
+    ok = "/login" not in page.url and "sign" not in page.url.lower()
+    (STATE / "cr_status.json").write_text(json.dumps({"logged_in": ok, "checked": datetime.now(timezone.utc)
+                                                      .isoformat(timespec="minutes")}))
+    return ok
 
 
 def login() -> int:

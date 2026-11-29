@@ -45,13 +45,35 @@ def problems() -> list[dict]:
     rk = sorted((ROOT / "state" / "campaigns").glob("ranking-*.json"))
     if rk:                                   # join-worthy campaigns (joining stays the owner's one tap)
         for c in json.loads(rk[-1].read_text())[:15]:
+            active = sum(1 for f in (ROOT / "campaigns").glob("*/rules.yaml")
+                         if "status: paused" not in f.read_text() and not f.parent.name.startswith("_"))
+            if active >= 4:                      # capacity: max 4 active campaigns until the page has followers
+                break
             if c.get("score", 0) >= 10 and not c.get("joined") and not c.get("opportunity_only"):
                 p = c.get("parts", {})
                 out.append({"id": f"join-{c['slug']}", "title": f"Worth joining: {c['title'][:60]}",
                             "detail": f"{c.get('rate_text')} per 1K, ${c.get('left', 0):,.0f} left, {c.get('clippers')} "
                                       f"clippers, ~{p.get('days_left')} days of budget, niche fit {p.get('fit')}. "
                                       f"{'; '.join(c.get('why', []))}",
-                            "fix": "Open contentrewards.com > Discover, find it, tap Join Campaign. The autopilot does the rest."})
+                            "fix": f"Open {c.get('url') or 'https://contentrewards.com/c/discover?section=all'} , read the terms, "
+                                   f"tap Join Campaign. That's all: rules, clips, posting and submitting are automatic. "
+                                   f"We join at most 4 at a time ({active} active now) so every campaign gets enough clips."})
+    ym = ROOT / "state" / "youtube_manual.json"
+    for y in (json.loads(ym.read_text()) if ym.exists() else []):
+        if y.get("status") == "waiting":
+            out.append({"id": f"yt-{y['id']}", "title": f"Upload to YouTube from your phone ({y['id']})",
+                        "detail": f"1. Download the video (open in the GitHub app): {y['download']}\n"
+                                  f"2. YouTube app > + > Short > pick the video.\n3. Title: {y['title']}\n"
+                                  f"4. Description:\n{y['description']}\n5. Audience: No, not made for kids. "
+                                  f"Visibility: Public. Thumbnail: keep the first frame (it shows the hook).",
+                        "fix": "After uploading, paste the YouTube Shorts link as a COMMENT on this issue: the "
+                               "autopilot submits it to Content Rewards and closes this issue."})
+    cs = ROOT / "state" / "cr_status.json"
+    if cs.exists() and not json.loads(cs.read_text()).get("logged_in", True):
+        out.append({"id": "cr-login", "title": "Content Rewards helper is logged out",
+                    "detail": "The helper Chrome window can't see your account, so link submitting is paused.",
+                    "fix": "On the Mac, Terminal: cd ~/pro\\ edit/clipping-autopilot && .venv/bin/python "
+                           "scripts/cr_helper.py --login  (log in in the window that opens)."})
     seen, uniq = set(), []
     for i in out:
         if i["id"] not in seen:
@@ -82,6 +104,26 @@ def main() -> int:
             gh("issue", "create", "--title", f"[Clipping] {p['title']}", "--body", body, "--label", LABEL,
                "--assignee", OWNER)
             print(f"opened: {p['title']}")
+    ym = ROOT / "state" / "youtube_manual.json"           # owner pasted a YouTube link as a comment -> submit it
+    if ym.exists():
+        yq = json.loads(ym.read_text())
+        for y in yq:
+            i = by_id.get(f"yt-{y['id']}")
+            if y.get("status") != "waiting" or not i:
+                continue
+            com = gh("issue", "view", str(i["number"]), "--json", "comments", "-q", ".comments[].body")
+            m = __import__("re").search(r"https://(?:www\.)?(?:youtube\.com/shorts/|youtu\.be/)[\w-]{11}", com or "")
+            if m:
+                y["status"], y["url"] = "uploaded", m.group(0)
+                if y.get("kind") == "campaign":
+                    sq_f = ROOT / "state" / "submit_queue.json"
+                    sq = json.loads(sq_f.read_text()) if sq_f.exists() else []
+                    sq.append({"id": y["id"] + "_yt", "campaign": y["campaign"], "hook": "", "caption": y["description"],
+                               "links": {"youtube": y["url"]}, "posted_at": now.isoformat(timespec="minutes"),
+                               "status": "pending"})
+                    sq_f.write_text(json.dumps(sq, indent=1))
+                current = [c for c in current if c["id"] != f"yt-{y['id']}"]
+        ym.write_text(json.dumps(yq, indent=1))
     ids = {p["id"] for p in current}
     for tag, i in by_id.items():
         if tag not in ids:

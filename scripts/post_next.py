@@ -136,6 +136,14 @@ def main() -> int:
     except Exception as e:  # noqa: BLE001
         yt_failed = True
         (STATE / "youtube_problem.txt").write_text(f"{now.isoformat()} {item['id']}: {e}")
+        rel = "clips" if item["kind"] == "campaign" else "growth"
+        yq = load(STATE / "youtube_manual.json", [])
+        tags = " ".join(w for w in item["caption"].split() if w.startswith("#"))[:300]
+        yq.append({"id": item["id"], "campaign": item["campaign"], "kind": item["kind"], "status": "waiting",
+                   "download": f"https://github.com/{REPO}/releases/download/{rel}/{item['id']}.mp4",
+                   "title": (re.split(r"(?<=[.!?])\s", item["caption"].strip())[0][:90] + " #Shorts"),
+                   "description": item["caption"], "tags": tags, "posted_at": now.isoformat(timespec="minutes")})
+        (STATE / "youtube_manual.json").write_text(json.dumps(yq, indent=1))
     stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     camp_dir = ROOT / "campaigns" / (item["campaign"] if item["kind"] == "campaign" else "_growth")
     camp_dir.mkdir(exist_ok=True)
