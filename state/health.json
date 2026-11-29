@@ -1,14 +1,6 @@
 {
- "checked": "2026-11-29T07:17+00:00",
+ "checked": "2026-11-29T14:01+00:00",
  "where": "github",
- "ok": false,
- "issues": [
-  {
-   "id": "yt-key",
-   "who": "you",
-   "title": "YouTube views can't be read yet",
-   "detail": "No YOUTUBE_API_KEY, so the learning loop has no YouTube data",
-   "fix": "Google Cloud console > APIs > enable YouTube Data API v3 > Credentials > API key; then: gh secret set YOUTUBE_API_KEY (docs/YOUR_TURN.md)"
-  }
- ]
+ "ok": true,
+ "issues": []
 }
