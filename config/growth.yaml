@@ -2,7 +2,7 @@
 # Only legitimate levers: original content, replies to comments, consistent posting at US times.
 # Never: bought followers/likes, follow-for-follow, mass DMs, engagement pods (fake/non-US followers don't raise
 # our pay rate and risk a ban; the owner also never follows accounts).
-enabled: false              # posting of growth Reels; OWNER switches this on (scripts build + queue them anyway)
+enabled: true               # owner: go live 2026-11-29
 reels_per_day: 1            # on top of campaign clips; 1-2/day is a healthy cadence for a new account
 post_window_et: ["12:00-13:30", "19:00-21:00"]
 niche_topics:               # evergreen, factual, on-brand (the page promise: business & mindset, daily)

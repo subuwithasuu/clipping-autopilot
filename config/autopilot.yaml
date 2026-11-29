@@ -1,6 +1,6 @@
 # Master switches. Everything is built and tested; these decide what actually RUNS.
 # The owner flips them (or tells Claude "go live").
-production: false      # Mac helper makes campaign clips (download, transcribe, pick, render, QC, queue)
-growth_build: false    # Mac helper makes growth Reels ahead of time (posting is config/growth.yaml enabled)
+production: true       # Mac helper makes campaign clips (download, transcribe, pick, render, QC, queue)
+growth_build: true     # Mac helper makes growth Reels ahead of time (posting is config/growth.yaml enabled)
 posting: true          # Mac helper posts due clips (US evening) and submits links right away (cr_helper.py)
 campaign_scout: true   # Mac helper reads Content Rewards Discover once a day (cr_helper.py discover)

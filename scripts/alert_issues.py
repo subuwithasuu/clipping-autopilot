@@ -42,6 +42,16 @@ def problems() -> list[dict]:
             out.append({"id": f"submit-{x['id']}", "title": f"Submit these links in Content Rewards NOW ({x['id']})",
                         "detail": f"Posted {x['posted_at']}; automatic submission failed.\n{links}",
                         "fix": "Open contentrewards.com > Drafts > Submit link for each URL (the 30-minute rule)."})
+    rk = sorted((ROOT / "state" / "campaigns").glob("ranking-*.json"))
+    if rk:                                   # join-worthy campaigns (joining stays the owner's one tap)
+        for c in json.loads(rk[-1].read_text())[:15]:
+            if c.get("score", 0) >= 10 and not c.get("joined") and not c.get("opportunity_only"):
+                p = c.get("parts", {})
+                out.append({"id": f"join-{c['slug']}", "title": f"Worth joining: {c['title'][:60]}",
+                            "detail": f"{c.get('rate_text')} per 1K, ${c.get('left', 0):,.0f} left, {c.get('clippers')} "
+                                      f"clippers, ~{p.get('days_left')} days of budget, niche fit {p.get('fit')}. "
+                                      f"{'; '.join(c.get('why', []))}",
+                            "fix": "Open contentrewards.com > Discover, find it, tap Join Campaign. The autopilot does the rest."})
     seen, uniq = set(), []
     for i in out:
         if i["id"] not in seen:
