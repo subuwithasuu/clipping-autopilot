@@ -14,7 +14,7 @@ t0 = time.time()
 pcm = subprocess.run(["ffmpeg", "-v", "error", "-i", video, "-ac", "1", "-ar", "16000", "-f", "s16le", "-"],
                      capture_output=True, check=True).stdout
 audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
-model = WhisperModel(model_name, device="cpu", compute_type="int8")
+model = WhisperModel(model_name, device="cpu", compute_type="int8", cpu_threads=3)  # cooler Mac
 segments, info = model.transcribe(audio, beam_size=5, word_timestamps=True, vad_filter=True,
                                   initial_prompt=(sys.argv[4] if len(sys.argv) > 4 else None))  # names hint
 result = {"model": model_name, "duration": info.duration, "segments": []}
