@@ -79,7 +79,8 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     need = min(max_clips, BUFFER - ready_count(name))
     if need <= 0:
         log(f"{name}: buffer full"); return 0
-    srcs = (rules.get("sources") or {}).get("video_list", []) + (rules.get("sources") or {}).get("provided_files", [])
+    srcs = [u for u in (rules.get("sources") or {}).get("video_list", []) + (rules.get("sources") or {}).get("provided_files", [])
+            if re.search(r"youtu|\.mp4$|vimeo", u)]           # only downloadable videos (not docs / folders)
     todo = [u for u in srcs if camp["sources"].get(video_id(u), {}).get("status") != "exhausted"]
     if not todo:
         log(f"{name}: all sources used; the campaign scout should add new ones"); return 0

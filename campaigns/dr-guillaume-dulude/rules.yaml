@@ -1,0 +1,69 @@
+campaign:
+  name: Dr. Guillaume Dulude - Psychology Clipping
+  url: https://contentrewards.com/c/campaigns/463491d6-3df2-4dd2-ae32-1d1d5d8b1735
+  joined_on: '2026-11-29'
+  approved_by_owner: true
+  created_by: cr_helper rules (Gemini) - check once
+creator:
+  name: Dr. Guillaume Dulude
+  about: Dr. Guillaume Dulude teaches lessons and talks about psychology and human behavior.
+  names:
+  - Dr. Guillaume Dulude
+  - Guillaume Dulude
+format:
+  allowed_layouts:
+  - speaker_full
+  - speaker_card
+  - pip
+  face_min_share: 0.55
+  notes: Keep it professional and clean. Background music allowed if voice is clearly audible. Subtitles recommended.
+    Do not cut words to change meaning.
+payout:
+  rate_per_1k_views_usd: 2.0
+  budget_total_usd: 10500
+  budget_left_usd: 6591
+  min_payout_usd: 2.0
+  max_payout_per_clip_usd: 600.0
+  pays_countries:
+  - United States
+  - United Kingdom
+  - Australia
+sources:
+  video_list:
+  - https://www.youtube.com/watch?v=nFxbiWD0lpY
+  - https://www.youtube.com/watch?v=EeSQL7M7Ps0
+  provided_files:
+  - https://docs.google.com/document/d/1h4F6oiKDAcCO1HdhDBS-UBUjI_h1YRt2fbnugB1qi9w/edit?usp=sharing
+  - https://f.io/3JvrlVwb
+  authorising_text: Clip Dr. Guillaume Dulude talking about psychology and human behavior. Use his talks, interviews,
+    podcast moments, and lessons.
+platforms_allowed:
+- Instagram Reels
+- YouTube Shorts
+workflow:
+  drafts_need_preapproval: false
+  submit_link_after_posting: true
+audience:
+  target: US / tier-1 viewers
+clip:
+  min_seconds: 10
+  max_seconds: 60
+  required_mentions:
+  - '@guillaume.dulude'
+  - '@DrGuillaumeDulude'
+  required_hashtags: []
+  caption_style: Must include platform-specific tag for Guillaume (@guillaume.dulude on IG, @DrGuillaumeDulude on
+    YT) and a CTA to follow Guillaume for more. Keep captions genuine, professional, accurate to what he says, and
+    do not copy other clippers.
+  banned_styles:
+  - memes, jokes, or humorous edits
+  - AI voiceovers or AI-generated voices
+  - logos or watermarks on screen
+  - exaggerated hooks, rage bait, or hate bait
+  - edits that change what Guillaume meant
+  - NSFW, violent, or controversial content
+  hook_styles_allowed:
+  - cold_open
+  - bold_line
+  - open_loop
+questions_for_owner: []

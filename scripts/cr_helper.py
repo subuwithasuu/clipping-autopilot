@@ -282,6 +282,16 @@ def cmd_rules(headless: bool) -> int:
         human_pause(4, 6)
         hrefs = {h.split("?")[0].rstrip("/") for h in page.eval_on_selector_all(
             "a[href*='/c/campaigns/']", "els => els.map(e => e.href)")}
+        n_cards = page.get_by_text(re.compile(r"^view campaign$", re.I)).count()
+        for i in range(min(n_cards, 12)):            # cards are buttons: open each one like a person would
+            page.goto(f"{BASE}/c/campaigns", wait_until="domcontentloaded")
+            human_pause(3, 5)
+            btns = page.get_by_text(re.compile(r"^view campaign$", re.I))
+            if btns.count() <= i:
+                break
+            btns.nth(i).click()
+            page.wait_for_timeout(4000)
+            hrefs.add(page.url.split("?")[0].rstrip("/"))
         new = [h for h in hrefs if re.search(r"/c/campaigns/[0-9a-f-]{20,}$", h) and h.split("/")[-1] not in known]
         client = genai.Client(api_key=__import__("os").environ["GEMINI_API_KEY"])
         for url in new[:3]:
@@ -297,6 +307,17 @@ def cmd_rules(headless: bool) -> int:
             text = page.locator("main").inner_text()[:15000]
             links = [h for h in page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
                      if re.search(r"youtu|drive\.google|dropbox|docs\.google", h)]
+            docs_text = ""                       # briefs in public Google Docs often hold the rules + source videos
+            for h in links:
+                m = re.search(r"docs\.google\.com/document/d/([\w-]+)", h)
+                if m:
+                    try:
+                        import urllib.request
+                        with urllib.request.urlopen(f"https://docs.google.com/document/d/{m.group(1)}/export?format=txt",
+                                                    timeout=30) as resp:
+                            docs_text += "\n--- BRIEF DOC ---\n" + resp.read().decode("utf-8", "replace")[:12000]
+                    except Exception as e:  # noqa: BLE001
+                        log(f"brief doc not readable: {e}")
             r = ask(client, f"""This is the page of a Content Rewards clipping campaign the owner just joined. Fill the
 fields for our clipping pipeline (we clip their long-form videos into short vertical clips for Instagram Reels,
 Facebook Reels and YouTube Shorts; TikTok is impossible for us). Use ONLY what the page says; quote the exact text
@@ -304,8 +325,11 @@ that allows clipping in authorising_text; put anything unclear in questions_for_
 slug (e.g. jason-wojo). allowed_layouts: drop split unless required; drop graphic_full/kinetic_text if the brief
 demands the person/product on screen all the time; face_min_share 0.55 default, higher if they want the
 person/product visible. video_list = source video links the page gives (only those).
+Source videos are often listed in the brief doc: put every YouTube link there in video_list (not docs, not
+frame.io/drive folders; list those in provided_files instead).
 PAGE TEXT: {text}
-LINKS ON PAGE: {links[:60]}""", RULES_SCHEMA)
+LINKS ON PAGE: {links[:60]}
+{docs_text}""", RULES_SCHEMA)
             folder = re.sub(r"[^a-z0-9-]+", "-", r["folder"].lower()).strip("-")[:40] or "campaign"
             d = ROOT / "campaigns" / folder
             if (d / "rules.yaml").exists():
