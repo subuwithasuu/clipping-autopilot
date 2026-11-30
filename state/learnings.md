@@ -1,4 +1,4 @@
-# What our results say (updated 2026-11-29, 0 mature clips)
+# What our results say (updated 2026-11-30, 0 mature clips)
 
 Read before picking moments and writing hooks. Data beats taste; low-confidence rules are hints only.
 
