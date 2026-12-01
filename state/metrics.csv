@@ -22,3 +22,6 @@ checked_at,campaign,clip_id,platform,url,hours_since_post,views,likes,comments,s
 2026-12-01T11:01Z,jason-wojo,wojo_clip_1,instagram,https://www.instagram.com/reel/DgSFgG7zlJ6/,72.1,153,0,0,0,1,"{""reach"":133,""avg_watch_ms"":8030}"
 2026-12-01T11:01Z,jason-wojo,wojo_clip_1,facebook,https://www.facebook.com/reel/1720376116322021,72.1,1,0,0,0,0,"{""reach"":0,""avg_watch_ms"":1600}"
 2026-12-01T11:01Z,jason-wojo,wojo_clip_1,youtube,https://youtube.com/shorts/1fneEDp1Mlk,71.8,89,0,0,0,0,{}
+2026-12-01T19:32Z,jason-wojo,wojo_clip_1,instagram,https://www.instagram.com/reel/DgSFgG7zlJ6/,80.6,153,0,0,0,1,"{""reach"":133,""avg_watch_ms"":8030}"
+2026-12-01T19:32Z,jason-wojo,wojo_clip_1,facebook,https://www.facebook.com/reel/1720376116322021,80.6,1,0,0,0,0,"{""reach"":0,""avg_watch_ms"":1600}"
+2026-12-01T19:32Z,jason-wojo,wojo_clip_1,youtube,https://youtube.com/shorts/1fneEDp1Mlk,80.3,89,0,0,0,0,{}
