@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-02T09:01+00:00",
+ "checked": "2026-12-02T15:01+00:00",
  "where": "github",
  "ok": false,
  "issues": [
@@ -7,7 +7,7 @@
    "id": "mac-helper-silent",
    "who": "you",
    "title": "The Mac helper hasn't run for over a day",
-   "detail": "last heartbeat 67 h ago",
+   "detail": "last heartbeat 73 h ago",
    "fix": "Open the Mac and log in (it runs at login), or run scripts/install_mac_helper.sh again"
   },
   {
@@ -21,7 +21,7 @@
    "id": "backlog-jason-wojo",
    "who": "auto",
    "title": "2 approved clip(s) waiting in jason-wojo",
-   "detail": "last post 94 h ago; the daily posting task may not be running",
+   "detail": "last post 100 h ago; the daily posting task may not be running",
    "fix": "Check the scheduled task clipping-post-approved and its last run"
   }
  ]
