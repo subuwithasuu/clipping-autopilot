@@ -1,21 +1,14 @@
 {
- "checked": "2026-12-03T14:01+00:00",
+ "checked": "2026-12-03T21:01+00:00",
  "where": "github",
  "ok": false,
  "issues": [
   {
    "id": "stuck-post_queue.json",
    "who": "auto",
-   "title": "3 item(s) waiting 4+ days in post_queue.json",
-   "detail": "wojo_clip_2, wojo_clip_3, boxabl_8JMrfSFQdpo_443",
+   "title": "2 item(s) waiting 4+ days in post_queue.json",
+   "detail": "wojo_clip_3, boxabl_8JMrfSFQdpo_443",
    "fix": "Check the posting task runs (Scheduled > clipping-post-approved) and Content Rewards draft status"
-  },
-  {
-   "id": "backlog-jason-wojo",
-   "who": "auto",
-   "title": "2 approved clip(s) waiting in jason-wojo",
-   "detail": "last post 123 h ago; the daily posting task may not be running",
-   "fix": "Check the scheduled task clipping-post-approved and its last run"
   }
  ]
 }
