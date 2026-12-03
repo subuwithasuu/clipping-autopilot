@@ -1,6 +1,6 @@
 # For ANY AI agent working on this repo (Claude Code, Hermes Agent, Codex, Gemini CLI, ...)
 
-Read HANDOFF.md first (status, decisions, account IDs) and docs/MISTAKES.md (past mistakes: never repeat them), then docs/AUTOPILOT_PLAN.md and docs/YOUR_TURN.md.
+Read HANDOFF.md first (status, decisions, account IDs) and docs/MISTAKES.md (past mistakes: never repeat them); full history of old sessions is indexed in docs/PAST_SESSIONS.md (search it, never read whole), then docs/AUTOPILOT_PLAN.md and docs/YOUR_TURN.md.
 The owner switches between agents when one runs out of usage, so ALWAYS leave the repo the way you'd want to find
 it: update HANDOFF.md (short, dated) and commit + push before you stop.
 
