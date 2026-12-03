@@ -127,6 +127,10 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
              "--n", str(need), *(["--exclude", *excl] if excl else [])], timeout=1800)
     ms = json.loads(moments.read_text()) if moments.exists() and not r.returncode else []
     if not ms:
+        if r.returncode or CLOUD:
+            log(f"  pick_moments rc={r.returncode}: {(r.stderr or '')[-700:]}")
+        if r.returncode:                                 # a crash (LLM down/quota) is not "no good moments": retry next run
+            return 0
         st["status"] = "exhausted"; log(f"{name}: no more good moments in {vid}"); return 0
     made = 0
     sys.path.insert(0, str(ROOT / "scripts"))

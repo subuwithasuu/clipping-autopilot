@@ -38,6 +38,13 @@ jobs:
             ~/.cache/hyperframes
             ~/.npm
           key: render-cache-v1
+      - name: Cache transcripts
+        if: steps.sw.outputs.on
+        uses: actions/cache@v4
+        with:
+          path: work/*.transcript.json
+          key: transcripts-${{ github.run_id }}
+          restore-keys: transcripts-
       - name: Install
         if: steps.sw.outputs.on
         run: |
