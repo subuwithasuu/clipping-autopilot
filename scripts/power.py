@@ -32,6 +32,7 @@ def keep_awake(pid: int):
         return None
 
 
+# shortcut: lid closed or a reboot waiting for login still stops runs; upgrade = owner runs `sudo pmset -b sleep 0` if needed.
 BRIDGE = ["caffeinate", "-i", "-t", "3900"]   # 65 min: until the next hourly run renews it
 
 
