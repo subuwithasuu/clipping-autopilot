@@ -25,6 +25,9 @@ def clean_w(w):
     return re.sub(r"[^\w$]", "", w).lower()
 
 
+_DEAD: set = set()      # models that failed in this process
+
+
 def ask(client, prompt, schema):
     """Try each model; on a free-tier rate limit (429) wait once and retry before moving on."""
     last = None
@@ -36,6 +39,8 @@ def ask(client, prompt, schema):
         except Exception as e:  # noqa: BLE001
             print(f"  omniroute skipped: {str(e)[:80]}", file=sys.stderr)
     for m in MODELS:
+        if m in _DEAD:                          # failed earlier in this run: don't pay for it again (cloud run lost 20 min to this)
+            continue
         for attempt in range(2):
             try:
                 r = client.models.generate_content(
@@ -49,6 +54,7 @@ def ask(client, prompt, schema):
                 if "429" in str(e) and attempt == 0:
                     time.sleep(25)
                     continue
+                _DEAD.add(m)
                 break
     if isinstance(prompt, str):                 # Gemini out (quota/outage): other free providers, then local model
         for name, url, key_env, model in FREE_PROVIDERS:

@@ -175,6 +175,8 @@ def main():
     # 1. edit decision list in source time
     main_lo = m["hook_start"] if style == "bold_line" else None
     pieces = [(r[0], r[1], "main") for r in runs_from(words, lo=main_lo)]
+    if not pieces and main_lo is not None:             # bold_line start fell after every word: use the whole clip
+        pieces = [(r[0], r[1], "main") for r in runs_from(words, lo=None)]
     prefix = []
     if style == "cold_open":
         prefix = [(r[0], r[1], "cold") for r in runs_from(words, lo=m["hook_start"], hi=m["hook_end"])]
