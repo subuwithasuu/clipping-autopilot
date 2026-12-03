@@ -29,9 +29,10 @@ def main() -> int:
     for name, rules in active_campaigns(None):
         srcs = [u for u in (rules.get("sources") or {}).get("video_list", []) + (rules.get("sources") or {}).get("provided_files", [])
                 if re.search(r"youtu|\.mp4$|vimeo", u)]
+        got = 0                                         # round-robin: at most 1 new source per campaign per run
         for u in srcs:
             vid = video_id(u)
-            if done >= n or f"{name}__{vid}.mp4" in have:
+            if done >= n or got or f"{name}__{vid}.mp4" in have:
                 continue
             if (prod.get(name, {}).get("sources", {}).get(vid, {}).get("status")) == "exhausted":
                 continue
@@ -45,6 +46,7 @@ def main() -> int:
             f.unlink(missing_ok=True)
             print(f"uploaded {name}__{vid}.mp4" if not up.returncode else f"upload failed: {up.stderr[-150:]}")
             done += up.returncode == 0
+            got += up.returncode == 0
     # the cloud job decides what is exhausted from the repo copy: keep it current
     subprocess.run(["git", "add", "state/production.json"], cwd=ROOT)
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode:
