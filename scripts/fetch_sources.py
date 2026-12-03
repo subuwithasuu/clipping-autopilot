@@ -45,6 +45,12 @@ def main() -> int:
             f.unlink(missing_ok=True)
             print(f"uploaded {name}__{vid}.mp4" if not up.returncode else f"upload failed: {up.stderr[-150:]}")
             done += up.returncode == 0
+    # the cloud job decides what is exhausted from the repo copy: keep it current
+    subprocess.run(["git", "add", "state/production.json"], cwd=ROOT)
+    if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode:
+        subprocess.run(["git", "commit", "-qm", "Mac: production state"], cwd=ROOT)
+        subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT)
+        subprocess.run(["git", "push", "-q"], cwd=ROOT)
     print(f"fetch_sources: {done} new source(s)")
     return 0
 
