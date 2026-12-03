@@ -1,16 +1,18 @@
 {
- "at": "2026-12-03T02:28+00:00",
+ "at": "2026-12-03T14:21+00:00",
  "results": {
   "pull": "ok",
-  "kick": "tick fresh (0.4 h)",
-  "power": "battery 35% <= 60%: clip-making paused until the charger is connected",
-  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 07:56:57 nothing to submit",
-  "drafts": "07:56:57 no drafts to handle",
-  "discover": "-",
-  "new_campaign_rules": "07:57:57 0 new campaign(s) set up",
+  "kick": "tick fresh (0.2 h)",
+  "power": "battery 83% (> 60%)",
+  "produce": "19:41:34 done: 0 new clip(s)",
+  "growth": "QC failed; not queued",
+  "post_and_submit": "post: {\"id\": \"wojo_clip_2\", \"campaign\": \"jason-wojo\", \"kind\": \"campaign\", \"links\": {}, \"youtube_failed\": true, \"file\": \"/Users/shubhamkandpal/pro edit/clipping-autopi | submit: 19:50:33 nothing to submit",
+  "drafts": "19:50:34 no drafts to handle",
+  "discover": "read today already",
+  "new_campaign_rules": "19:51:03 0 new campaign(s) set up",
   "youtube_login": "profile_present",
-  "health": "3 issue(s):",
+  "health": "4 issue(s):",
   "daily_report": "not yet",
-  "alerts": "5 owner alert(s) active"
+  "alerts": "3 owner alert(s) active"
  }
 }

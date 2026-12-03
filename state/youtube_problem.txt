@@ -1,0 +1,5 @@
+2026-12-03T14:19:01.036482+00:00 wojo_clip_2:   print(upload(a.file, a.title, a.description or a.title, a.headless))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shubhamkandpal/pro edit/clipping-autopilot/scripts/youtube_upload.py", line 57, in upload
+    raise RuntimeError("LOGIN")
+RuntimeError: LOGIN
