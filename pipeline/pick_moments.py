@@ -88,7 +88,7 @@ def ask_openai_compat(prompt, schema, name, url, key, model):
     body = json.dumps({"model": model, "temperature": 0.4, "response_format": {"type": "json_object"},
                        "messages": [{"role": "user", "content": prompt + "\n\nReply with ONLY a JSON object matching this schema:\n"
                                      + json.dumps(_json_schema(schema))}]}).encode()
-    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json",
+    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "User-Agent": "clip-autopilot/1.0",
                                                          "Authorization": f"Bearer {key}"})
     with urllib.request.urlopen(req, timeout=180) as r:
         out = json.loads(json.loads(r.read())["choices"][0]["message"]["content"])
