@@ -124,7 +124,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     moments = wdir / f"{vid}.moments.json"
     excl = [f"{a / 60:.2f}-{b / 60:.2f}" for a, b in st["used_ranges"]]
     r = run([PY, "pipeline/pick_moments.py", str(tr), str(ROOT / "campaigns" / name / "rules.yaml"), str(moments),
-             "--n", str(need), *(["--exclude", *excl] if excl else [])], timeout=1800)
+             "--n", str(need * 2 if CLOUD else need), *(["--exclude", *excl] if excl else [])], timeout=1800)
     ms = json.loads(moments.read_text()) if moments.exists() and not r.returncode else []
     if not ms:
         if r.returncode or CLOUD:
@@ -137,6 +137,8 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     import power
     lw = {**LOOK_DEFAULT, **load(STATE / "look_weights.json", {}).get(name, {})}   # learned per campaign (learn.py)
     for i, m in enumerate(ms):
+        if made >= need:                                # cloud asks for 2x candidates: QC rejects many (watermarks, caption glitches)
+            break
         look = random.choices(list(lw), weights=list(lw.values()))[0]
         ok, why = (True, "") if CLOUD else power.ok()
         if not ok:                                      # battery dropped: stop between clips, resume later
