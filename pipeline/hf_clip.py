@@ -78,8 +78,17 @@ CLIP_CSS = """
 #banner { position: absolute; left: 70px; right: 70px; top: 180px; display: flex; justify-content: center; }
 #banner span { font-family: Anton; font-size: 64px; line-height: 1.08; text-transform: uppercase; text-align: center;
   color: #fff; background: rgba(0,0,0,.8); padding: 14px 30px; border-radius: 18px; border-bottom: 8px solid var(--acc); }
+#hbar { position: absolute; left: 0; top: 0; width: 1080px; height: 330px; background: #000; display: flex;
+  align-items: flex-end; justify-content: center; padding: 0 60px 34px; box-sizing: border-box; }
+#hbar .t { font-family: Anton; font-size: 82px; line-height: 1.06; text-transform: uppercase; text-align: center;
+  color: #fff; }
+#hbar .t b { font-weight: normal; color: var(--acc); }
 #zoomhook .zbg { position: absolute; inset: 0; background: radial-gradient(120% 70% at 50% 50%, #161a2e 0%, #05060c 100%); }
 """
+
+# headline_bar: video moves down under the bar so the face is not covered (bottom 200 px stays black, like rivals).
+# shortcut: pip/split layouts also get the 200 px shift, fine while this look is speaker-led; revisit if it looks off.
+BAR_CSS = "#v { top: 200px; } .progress.top { top: 330px; }"
 
 # Looks = caption + hook skin, picked per clip by scripts/produce.py and learned per campaign by scripts/learn.py
 # (docs/viral-formats.md). pop: spoken word pops (scale + colour) instead of a highlight box.
@@ -87,6 +96,9 @@ LOOKS = {
     "clean_blue": {"pop": False, "on": "#ffffff", "key": "#93c5fd", "banner": False, "zoom": False},
     "pop_banner": {"pop": True, "on": "#ffe14d", "key": "#4ade80", "banner": True, "zoom": False},
     "zoom_hook": {"pop": True, "on": "#4ade80", "key": "#ffe14d", "banner": False, "zoom": True},
+    # competitor look (docs/competitor-benchmark.md): face on frame 0 + solid black headline bar that stays all clip
+    "headline_bar": {"pop": True, "on": "#ffe14d", "key": "#4ade80", "banner": False, "zoom": False,
+                     "bar": True, "face_first": True},
 }
 
 
@@ -114,6 +126,8 @@ def segment_times(plan: list[dict], timeline: list[dict], dur: float) -> list[di
 def build(project: Path, speaker_mp4: str, timeline: list[dict], chunks: list[list[dict]], dur: float,
           segs: list[dict], cold_end: float = 0.0, hook_text: str = "", look: str = "clean_blue") -> Path:
     lk = LOOKS[look]
+    if lk.get("face_first") and speaker_mp4 and segs and segs[0]["layout"] == "kinetic_text":
+        segs = [{**segs[0], "layout": "speaker_full"}] + segs[1:]   # the speaker, not a text card, on frame 0
     project.mkdir(parents=True, exist_ok=True)
     (project / "fonts").mkdir(exist_ok=True)
     for f in ("Anton-Regular.ttf", "Lato-Black.ttf"):
@@ -162,6 +176,11 @@ def build(project: Path, speaker_mp4: str, timeline: list[dict], chunks: list[li
     extra = ""
     if lk["banner"] and hook_text:
         extra += f'<div id="banner"><span>{esc(hook_text)}</span></div>'
+    if lk.get("bar") and hook_text:              # last 2 words (or any number) in the accent colour
+        hw = hook_text.split()
+        extra += '<div id="hbar"><div class="t">' + " ".join(
+            f"<b>{esc(w)}</b>" if j >= len(hw) - 2 or any(ch.isdigit() for ch in w) else esc(w)
+            for j, w in enumerate(hw)) + '</div></div>'
     opens_kt = bool(segs) and segs[0]["layout"] == "kinetic_text" and hook_text
     if lk["zoom"] and hook_text and not opens_kt:     # kinetic hook opening already exists: zoom that instead
         hw = hook_text.split()
@@ -233,7 +252,7 @@ window.__timelines["clip"] = tl;
         '<div id="spk"><div id="punch"></div><div id="spkframe"></div></div>'
     doc = f"""<!doctype html>
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width={W}, height={H}"/>
-<title>clip</title><script src="gsap.min.js"></script><style>{hf_panel.CSS}{CLIP_CSS}</style></head>
+<title>clip</title><script src="gsap.min.js"></script><style>{hf_panel.CSS}{CLIP_CSS}{BAR_CSS if lk.get("bar") else ""}</style></head>
 <body>
 <div id="root" style="--acc:{lk['on']}" data-composition-id="clip" data-start="0" data-width="{W}" data-height="{H}" data-fps="{FPS}"
   data-duration="{dur:.3f}">

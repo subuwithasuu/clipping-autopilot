@@ -101,6 +101,44 @@ def discover(days: int, per_niche: int) -> list[dict]:
     return out
 
 
+def campaign_creators() -> list[dict]:
+    """Joined, active campaigns and the name to search Shorts by (first of creator.names)."""
+    out = []
+    for f in sorted((ROOT / "campaigns").glob("*/rules.yaml")):
+        r = yaml.safe_load(f.read_text()) or {}
+        names = (r.get("creator") or {}).get("names") or []
+        if f.parent.name.startswith("_") or not names or str(r.get("status", "")).startswith("paused"):
+            continue
+        own = [u.rstrip("/").split("/@")[-1].split("/")[0].lower() for u in (r.get("sources") or {}).get("allowed_channels") or [] if "/@" in u]
+        out.append({"campaign": f.parent.name, "q": names[0], "own": own})
+    return out
+
+
+def competitors(days: int, per_campaign: int) -> list[dict]:
+    """Other clippers' Shorts about each joined campaign's creator, most viewed first (the creator's own channel
+    is skipped: we want what rival clippers do with the same source)."""
+    since = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    out = []
+    for c in campaign_creators():
+        r = yt("search", part="snippet", type="video", videoDuration="short", order="viewCount", q=c["q"],
+               publishedAfter=since, relevanceLanguage="en", maxResults=25)
+        key = c["q"].lower().replace(" ", "").replace(".", "")
+        ids = [it["id"]["videoId"] for it in r.get("items", [])
+               if key not in it["snippet"]["channelTitle"].lower().replace(" ", "").replace(".", "")]
+        if not ids:
+            continue
+        vids = yt("videos", part="snippet,statistics,contentDetails", id=",".join(ids)).get("items", [])
+        rows = [{"campaign": c["campaign"], "id": v["id"], "url": f"https://www.youtube.com/shorts/{v['id']}",
+                 "title": v["snippet"]["title"], "channel": v["snippet"]["channelTitle"],
+                 "views": int(v["statistics"].get("viewCount", 0)), "duration": iso_dur(v["contentDetails"]["duration"]),
+                 "published": v["snippet"]["publishedAt"][:10]}
+                for v in vids if 8 <= iso_dur(v["contentDetails"]["duration"]) <= 180
+                and not any(o and o in v["snippet"]["channelTitle"].lower().replace(" ", "") for o in c["own"])]
+        rows.sort(key=lambda x: x["views"], reverse=True)
+        out += rows[:per_campaign]
+    return out
+
+
 WATCH_SCHEMA = {"type": "OBJECT", "properties": {
     "format_name": {"type": "STRING"},
     "one_line": {"type": "STRING"},
@@ -250,11 +288,19 @@ def main() -> int:
     ap.add_argument("--urls", nargs="*", default=[])
     ap.add_argument("--no-merge", action="store_true")
     ap.add_argument("--contrasts", type=int, default=3, help="hit-vs-flop comparisons per run")
+    ap.add_argument("--rivals", type=int, default=3, help="top rival-clipper Shorts watched per joined campaign")
+    ap.add_argument("--rivals-only", action="store_true", help="only the competitor scan (no niche discovery)")
     a = ap.parse_args()
     from google import genai
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
     cands = []
-    if os.environ.get("YOUTUBE_API_KEY"):
+    rivals = competitors(30, a.rivals) if os.environ.get("YOUTUBE_API_KEY") and a.rivals else []
+    for rv in rivals:                               # what rival clippers of OUR campaigns do, every run
+        print(f"rival {rv['campaign']}: {rv['views']:,} {rv['channel']} {rv['url']}", file=sys.stderr)
+        rv["analysis"] = watch(client, rv["url"])
+    if a.rivals_only:
+        a.max_watch, a.contrasts, a.no_merge = 0, 0, True
+    elif os.environ.get("YOUTUBE_API_KEY"):
         cands = discover(a.days, a.per_niche)
         print(f"found {len(cands)} recent Shorts; top outliers:")
         for c in cands[:a.max_watch]:
@@ -290,7 +336,8 @@ def main() -> int:
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / f"{today}.json").write_text(json.dumps({"candidates": cands[:40], "watched": analyses,
-                                                   "contrasts": contrasts}, indent=1))
+                                                   "contrasts": contrasts, "rivals": rivals}, indent=1))
+    analyses += [rv for rv in rivals if rv["analysis"]]   # rivals also feed the format library
     if not a.no_merge and analyses:
         lib = yaml.safe_load(FORMATS.read_text())
         lib = merge(client, analyses, lib)
@@ -300,6 +347,12 @@ def main() -> int:
     lines = [f"# Trend scout {today}", "", "| format | views | outlier | first 2 s | url |", "|---|---|---|---|---|"]
     lines += [f"| {x['analysis']['format_name']} | {x.get('views', '')} | {x.get('outlier', '')} | "
               f"{x['analysis']['first_2s'][:80]} | {x['url']} |" for x in analyses if x["analysis"]]
+    if rivals:
+        lines += ["", "## Rival clippers in our campaigns", "", "| campaign | views | channel | cuts/10s | first 2 s | captions | url |",
+                  "|---|---|---|---|---|---|---|"]
+        lines += [f"| {r['campaign']} | {r['views']} | {r['channel']} | {(r['analysis'] or {}).get('cuts_per_10s', '')} | "
+                  f"{(r['analysis'] or {}).get('first_2s', '')[:70]} | {(r['analysis'] or {}).get('caption_style', '')[:60]} | {r['url']} |"
+                  for r in rivals]
     (OUT / f"{today}.md").write_text("\n".join(lines) + "\n")
     print(f"saved state/trends/{today}.md")
     return 0

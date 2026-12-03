@@ -1,9 +1,9 @@
-name: Weekly trend scout
-# Sundays: find Shorts that exploded this fortnight (YouTube Data API), let Gemini watch the top outliers and
+name: Trend scout (every 3 days)
+# Every 3 days: top Shorts of rival clippers in our joined campaigns (by creator name) + Shorts that exploded this fortnight (YouTube Data API), let Gemini watch the top outliers and
 # describe their format, then update config/formats.yaml (new formats in, old ones fade) + state/trends/.
 on:
   schedule:
-    - cron: "41 5 * * 0"
+    - cron: "41 5 */3 * *"
   workflow_dispatch:
     inputs:
       max_watch:
