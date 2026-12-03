@@ -9,6 +9,10 @@
    "facebook": "https://www.facebook.com/reel/1435931448730329"
   },
   "posted_at": "2026-12-03T14:20:00Z",
-  "status": "pending"
+  "status": "done",
+  "submitted": {
+   "instagram": "exists",
+   "facebook": "exists"
+  }
  }
 ]
