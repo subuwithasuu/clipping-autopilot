@@ -100,3 +100,10 @@ GitHub skips scheduled runs, so the outside timer starts `tick.yml` every hour.
    `Accept: application/vnd.github+json`, body `{"ref":"main"}`. Save, then *Test run* (expect 204).
 
 When done, just say "done" and I'll check all three.
+
+## YouTube automatic uploads (task 02, optional, slow: Google review takes weeks)
+1. console.cloud.google.com > new project "Clip Uploader" > enable "YouTube Data API v3" > OAuth consent screen (External, add yourself as test user) >
+   Credentials > Create OAuth client ID > Desktop app > download JSON, save as `secrets/youtube_client.json` in the repo folder.
+2. Terminal: `.venv/bin/python scripts/youtube_api_upload.py --login` (browser opens, approve with your channel account).
+3. Make a GitHub Pages page with the privacy text in docs/youtube-audit-application.md, then submit the audit form with those answers.
+4. When Google approves: set `youtube_api_upload: true` in config/autopilot.yaml. Until then uploads stay manual from your phone.

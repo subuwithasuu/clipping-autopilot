@@ -5,3 +5,4 @@ growth_build: true     # Mac helper makes growth Reels ahead of time (posting is
 posting: true          # Mac helper posts due clips (US evening) and submits links right away (cr_helper.py)
 campaign_scout: true   # Mac helper reads Content Rewards Discover once a day (cr_helper.py discover)
 cloud_production: false  # true = GitHub Action cloud-produce.yml renders clips; the Mac only fetches sources (scripts/fetch_sources.py). Flip after one tested cloud run.
+youtube_api_upload: false  # true only AFTER Google approves the YouTube API audit (docs/youtube-audit-application.md) and secrets/youtube_token.json exists; unaudited API uploads are private

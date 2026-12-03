@@ -134,7 +134,10 @@ def main() -> int:
     yt_failed = False
     try:
         title = re.split(r"(?<=[.!?])\s", item["caption"].strip())[0][:95]
-        r = subprocess.run([str(ROOT / ".venv" / "bin" / "python"), "scripts/youtube_upload.py", item["file"], title,
+        api = (ROOT / "secrets" / "youtube_token.json").exists() and \
+            yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text()).get("youtube_api_upload")   # only after Google's audit
+        r = subprocess.run([str(ROOT / ".venv" / "bin" / "python"),
+                            "scripts/youtube_api_upload.py" if api else "scripts/youtube_upload.py", item["file"], title,
                             item["caption"]], capture_output=True, text=True, timeout=1200, cwd=ROOT)
         if r.returncode or "youtube.com/shorts/" not in r.stdout:
             raise RuntimeError((r.stderr or r.stdout)[-300:])
