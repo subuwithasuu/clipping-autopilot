@@ -43,7 +43,14 @@ def ask(client, prompt, schema):
                     time.sleep(25)
                     continue
                 break
-    if isinstance(prompt, str):                 # Gemini out (quota/outage): local model, slower but free
+    if isinstance(prompt, str):                 # Gemini out (quota/outage): other free providers, then local model
+        for name, url, key_env, model in FREE_PROVIDERS:
+            if not os.environ.get(key_env):
+                continue
+            try:
+                return ask_openai_compat(prompt, schema, name, url, os.environ[key_env], model)
+            except Exception as e:  # noqa: BLE001
+                last = f"{last}; {name} failed: {str(e)[:100]}"
         try:
             return ask_local(prompt, schema)
         except Exception as e:  # noqa: BLE001
@@ -61,6 +68,32 @@ def _json_schema(s):
     if isinstance(s, list):
         return [_json_schema(x) for x in s]
     return s
+
+
+# Free OpenAI-compatible APIs, tried in order after Gemini when their key is in .env / GitHub Secrets.
+# Add a line + a key to add a provider. Models change often: override with env <KEY>_MODEL if one is retired.
+FREE_PROVIDERS = [
+    ("groq", "https://api.groq.com/openai/v1/chat/completions", "GROQ_API_KEY",
+     os.environ.get("GROQ_API_KEY_MODEL", "llama-3.3-70b-versatile")),
+    ("cerebras", "https://api.cerebras.ai/v1/chat/completions", "CEREBRAS_API_KEY",
+     os.environ.get("CEREBRAS_API_KEY_MODEL", "llama-3.3-70b")),
+    ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY",
+     os.environ.get("OPENROUTER_API_KEY_MODEL", "meta-llama/llama-3.3-70b-instruct:free")),
+]
+
+
+def ask_openai_compat(prompt, schema, name, url, key, model):
+    """Any OpenAI-style chat API in JSON mode. The schema goes into the prompt (these APIs ignore Gemini schemas)."""
+    import urllib.request
+    body = json.dumps({"model": model, "temperature": 0.4, "response_format": {"type": "json_object"},
+                       "messages": [{"role": "user", "content": prompt + "\n\nReply with ONLY a JSON object matching this schema:\n"
+                                     + json.dumps(_json_schema(schema))}]}).encode()
+    req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json",
+                                                         "Authorization": f"Bearer {key}"})
+    with urllib.request.urlopen(req, timeout=180) as r:
+        out = json.loads(json.loads(r.read())["choices"][0]["message"]["content"])
+    print(f"  used {name} {model}", file=sys.stderr)
+    return out
 
 
 def ask_local(prompt, schema, model=os.environ.get("LOCAL_MODEL", "qwen3:8b")):

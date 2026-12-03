@@ -97,6 +97,8 @@ Owner's limits: Claude usage, a fanless MacBook Air M5 16 GB that heats, power c
 9. 2026-12-03 13:45: took over all clipping work. Benchmark (docs/competitor-benchmark.md) + headline_bar look DONE. Open gaps: music/SFX bed
    (needs royalty-free source + per-campaign music rules), real visuals/B-roll over glass cards. health --local = 2 [auto] issues
    (wojo_clip_2/3 stuck 4+ days) = just the sleep outage; clears if tonight's 22:30 IST post works. needs-you: only TradeLens join (owner's call).
+10. 2026-12-03 owner: wants NOTHING dependent on Claude/Mac. See docs/CLOUD_PLAN.md (tested limits, build order). Done: free-LLM chain
+   (Groq/Cerebras/OpenRouter after Gemini, needs owner keys). Next: owner adds keys; cloud producer; trend->animation recipes (Roblox-style); PLAYBOOK.md.
 7. Weekly Claude usage plan: one short "check + fix" session per day max; heavy building only right after reset.
 
 # HANDOFF: clipping-autopilot (2026-11-28)
