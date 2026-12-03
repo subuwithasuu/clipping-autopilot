@@ -58,16 +58,19 @@ Owner's limits: Claude usage, a fanless MacBook Air M5 16 GB that heats, power c
 ## Next steps, in order (short session each)
 1. DONE 2026-12-03: mac_helper holds `caffeinate -i -w <its pid>` (power.keep_awake) for the whole run, so the Mac
    can't idle-sleep mid produce/post/submit; the assertion ends with the run. Battery rule unchanged (AC or >60%).
-   LIMIT: between runs the battery profile (sleep=1) still sleeps the Mac and launchd won't fire while asleep ->
-   owner must keep it PLUGGED IN (lid open) 16:30-05:30 IST. TO VERIFY after one night:
+   + BRIDGE (same day, after owner's night unplugged at 70-75% failed again): at the end of each run
+   power.bridge_to_next_run() holds `caffeinate -i -t 3900` (65 min, detached) if AC or battery >60%, so the Mac stays
+   awake until the next hourly run renews it. Week view: plugged = always awake; unplugged >60% = awake, drains to 60%
+   then sleeps until charger; lid closed or a reboot needing login still stops it. TO VERIFY after one night:
    `grep -E "caffeinate|post_and_submit|run done" ~/Library/Logs/clipping-helper.log | tail -30` (hourly runs, no gaps)
    and `pmset -g log | grep -E " Sleep | Wake |caffeinate" | tail -40` (no Sleep during a run). Not yet verified live.
 2. Speed: measure one clip per change; target <=15 min/clip; maybe drop lowpowermode, keep -b only for HyperFrames.
 3. Join alerts: recompute joined at alert time; fit >= 0.6; close stale ones.
 4. Verify first live post_next + cr_helper submit in a posting window (watch log), then YouTube phone-issue flow.
 5. docs/tasks/01-graphics-upgrade.md (Hermes or Claude), docs/tasks/02-youtube-api-audit.md.
-6. Owner sent an IG reel about avoiding the Claude 5-hour limit (https://www.instagram.com/reel/DfRkwRHI0QP/) —
-   not reviewed yet (Chrome extension was disconnected). Check it (transcribe/frames) and apply what's valid.
+6. DONE: IG reel DfRkwRHI0QP = ad for "Graphify" (codebase -> knowledge graph, claims 71x fewer tokens). Not
+   installed: our usage goes on long chats/screenshots, not code rereads; claude-mem already covers memory. Real
+   savers: one item per session, keep START HERE short, no screenshots, smaller model for small checks.
 7. Weekly Claude usage plan: one short "check + fix" session per day max; heavy building only right after reset.
 
 # HANDOFF: clipping-autopilot (2026-11-28)

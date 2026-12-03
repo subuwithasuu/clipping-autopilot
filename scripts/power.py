@@ -30,3 +30,18 @@ def keep_awake(pid: int):
                                 stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     except FileNotFoundError:
         return None
+
+
+BRIDGE = ["caffeinate", "-i", "-t", "3900"]   # 65 min: until the next hourly run renews it
+
+
+def bridge_to_next_run() -> str:
+    """Battery profile has sleep=1, and launchd can't start the hourly run while the Mac sleeps. So while the power
+    rule allows work (charging or > 60%), keep the Mac awake (no idle sleep; screen may go dark) until the next run.
+    At 60% or below on battery it is not renewed, so the Mac sleeps within 65 min. Lid closed still sleeps."""
+    subprocess.run(["pkill", "-f", " ".join(BRIDGE)], capture_output=True)
+    good, why = ok()
+    if not good:
+        return f"no bridge ({why}): Mac may sleep until charger"
+    subprocess.Popen(BRIDGE, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
+    return f"awake until next run ({why})"

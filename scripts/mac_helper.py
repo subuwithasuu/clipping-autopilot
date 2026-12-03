@@ -158,6 +158,7 @@ def main() -> int:
             "commit", "-q", "-m", "mac helper: state"])
         sh(["git", "pull", "-q", "--rebase", "--autostash"])
         sh(["git", "push", "-q"])
+    log(f"bridge: {power.bridge_to_next_run()}")
     if awake:
         awake.terminate()
     log("run done")
