@@ -127,6 +127,7 @@ def main() -> int:
     import power
     awake = power.keep_awake(os.getpid())   # no idle sleep while this run works (produce/post/submit/...); ends with it
     log(f"caffeinate -i held (pid {awake.pid})" if awake else "caffeinate missing: Mac may sleep mid-run")
+    log(f"bridge: {power.bridge_to_next_run()}")   # renew now too, so an early exit (no network, crash) can't let it sleep
     if not network():
         log("no network"); return 0
     import yaml
