@@ -12,7 +12,7 @@ half_life_days: 21
 formats:
 - id: hook_kinetic_then_face
   name: Kinetic hook, then face
-  trend_score: 0.8
+  trend_score: 0.701
   source: seed
   last_seen: 2026-11-29
   when: any clip with a strong one-line hook
@@ -20,7 +20,7 @@ formats:
     beat when a number, list or contrast is said; last 2s speaker_full on the loop line
 - id: explainer_cutaways
   name: Talking head with full-screen explainer cutaways
-  trend_score: 0.8
+  trend_score: 0.701
   source: seed
   last_seen: 2026-11-29
   when: the speaker explains a mechanism, process, or numbers
@@ -48,7 +48,7 @@ formats:
   recipe: split for the whole clip; panel beats every 2-3s
 - id: tiny_text_zoom_hook
   name: Small text zoom hook
-  trend_score: 0.3
+  trend_score: 0.263
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29
@@ -57,7 +57,7 @@ formats:
     then speaker_full; normal cutaways after
 - id: question_title_open
   name: Big question title open
-  trend_score: 0.3
+  trend_score: 0.263
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29
@@ -66,7 +66,7 @@ formats:
     graphic_full beats on each reason; end speaker_full on the answer line
 - id: headline_banner
   name: Persistent headline banner
-  trend_score: 0.3
+  trend_score: 0.263
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29
@@ -75,7 +75,7 @@ formats:
     one bold POV/headline line; captions as usual; graphic beats keep the banner visible
 - id: score_meter
   name: Score meter that moves
-  trend_score: 0.3
+  trend_score: 0.263
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29

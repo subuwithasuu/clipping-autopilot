@@ -1,0 +1,1577 @@
+{
+ "candidates": [
+  {
+   "id": "BH923G_PuMw",
+   "url": "https://www.youtube.com/shorts/BH923G_PuMw",
+   "title": "He Walked 1,600 Miles for a Haircut \ud83d\ude2e\ud83d\udc87 #animation #history",
+   "channel": "Wobble Works",
+   "niche": "history animation",
+   "views": 2136778,
+   "subs": 467,
+   "age_days": 5.5,
+   "duration": 60,
+   "outlier": 12310.3,
+   "analysis": {
+    "format_name": "animated_history_storytelling",
+    "one_line": "An animated historical narrative about a secret message tattooed on a servant's scalp to incite a revolt.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 4,
+      "layout": "graphic_full",
+      "what": "Animated king tattooing the head of a servant."
+     },
+     {
+      "from_s": 4,
+      "to_s": 12,
+      "layout": "graphic_full",
+      "what": "Animated character walking through a guarded ancient city."
+     },
+     {
+      "from_s": 12,
+      "to_s": 22,
+      "layout": "graphic_full",
+      "what": "Timeline progressing as hair grows, followed by a sudden camera pan."
+     },
+     {
+      "from_s": 22,
+      "to_s": 27,
+      "layout": "graphic_full",
+      "what": "Map animation tracking the long journey across checkpoints."
+     },
+     {
+      "from_s": 27,
+      "to_s": 44,
+      "layout": "graphic_full",
+      "what": "Various checkpoint guards searching the servant and checking his bags."
+     },
+     {
+      "from_s": 44,
+      "to_s": 54,
+      "layout": "graphic_full",
+      "what": "The servant arriving at the destination and getting a haircut revealing the hidden tattoo."
+     },
+     {
+      "from_s": 54,
+      "to_s": 60,
+      "layout": "graphic_full",
+      "what": "The aftermath showing the capital burning and summarizing the historical impact."
+     }
+    ],
+    "first_2s": "A close-up animation of a king tattooing letters onto a servant's bald head while a voiceover introduces a secret plot.",
+    "hook_mechanic": "Visual curiosity hook presenting an unusual historical conspiracy: tattooing a secret message on someone's scalp and waiting for hair to grow back.",
+    "graphics_style": "2D vector cartoon animation with rich historical colors, dynamic camera pans, and overlaid UI elements like maps, counters, and day markers.",
+    "caption_style": "Centered kinetic word-by-word bold subtitles with color highlights on key terms.",
+    "cuts_per_10s": 4,
+    "sound": "Engaging cinematic voiceover paired with dramatic sound effects (pen strokes, paper rustling, sword shinks) and light background music.",
+    "why_it_holds": "Fast-paced storytelling with high visual variety, constant motion, and an intriguing narrative arc that builds suspense toward the big reveal.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full animation tracking a chronological historical narrative with frequent visual updates and dynamic text overlays."
+   }
+  },
+  {
+   "id": "7kdYqH1VxJI",
+   "url": "https://www.youtube.com/shorts/7kdYqH1VxJI",
+   "title": "Same Journey, Different Luck \ud83d\udc80\ud83d\udd25 #motivation #inspiration #fyp#selfimprovement #motivation #success",
+   "channel": "PrimeAnimations",
+   "niche": "self improvement",
+   "views": 1040337,
+   "subs": 556,
+   "age_days": 4.1,
+   "duration": 10,
+   "outlier": 8007.7,
+   "analysis": {
+    "format_name": "animated_meme_story",
+    "one_line": "An animated stick figure narrative showing a satirical take on life struggles with background music.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 9.0,
+      "layout": "graphic_full",
+      "what": "An animated loop showing two stick figures on bicycles dealing with rain and desert weather differences."
+     }
+    ],
+    "first_2s": "Text overlay saying POV: That's How Life Works with an animated stick figure on a bicycle holding an umbrella over another figure.",
+    "hook_mechanic": "The relational dynamic and contrasting fortunes of the two characters create curiosity about how the story ends.",
+    "graphics_style": "2D stick figure animation, saturated blue and brown color palettes, looping meme style.",
+    "caption_style": "Simple static headline text at the top of the video.",
+    "cuts_per_10s": 0,
+    "sound": "Upbeat remix track with heavy bass drops.",
+    "why_it_holds": "The visual irony and relatable meme format keep viewers watching until the end loop.",
+    "fits_podcast_clips": false,
+    "recipe": "Use a continuous graphic_full animation loop combined with dynamic background music to illustrate a satirical story or meme concept."
+   }
+  },
+  {
+   "id": "M0v05PZ9dsg",
+   "url": "https://www.youtube.com/shorts/M0v05PZ9dsg",
+   "title": "Never Run From A Fallen Power Line",
+   "channel": "Jim's Survival Guide",
+   "niche": "science explained",
+   "views": 2875880,
+   "subs": 3710,
+   "age_days": 6.3,
+   "duration": 44,
+   "outlier": 7474.8,
+   "analysis": {
+    "format_name": "Educational 3D Animation Breakdown",
+    "one_line": "An animated explainer demonstrating why running from a downed power line can kill you, using color-coded ground voltage rings and a 3D avatar.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.0,
+      "layout": "graphic_full",
+      "what": "Aerial view of a downed power line sparking on suburban grass with title captions."
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 7.0,
+      "layout": "graphic_full",
+      "what": "3D avatar running away from the sparking wire with animated step-by-step impact."
+     },
+     {
+      "from_s": 7.0,
+      "to_s": 17.0,
+      "layout": "graphic_full",
+      "what": "Visualization of concentric rings showing voltage drop radiating outward from the wire."
+     },
+     {
+      "from_s": 17.0,
+      "to_s": 31.0,
+      "layout": "graphic_full",
+      "what": "Close-up of avatar's feet demonstrating voltage difference during running versus standing."
+     },
+     {
+      "from_s": 31.0,
+      "to_s": 43.0,
+      "layout": "graphic_full",
+      "what": "Demonstration of safe survival technique: shuffling feet together without lifting them."
+     }
+    ],
+    "first_2s": "A wide aerial shot of a downed power line sparking on green grass, accompanied by bold white captions stating 'IF A POWER'.",
+    "hook_mechanic": "Contrasts a common survival instinct (running away) with a fatal hidden danger, triggering curiosity and urgency.",
+    "graphics_style": "Clean 3D cartoon simulation with rainbow-colored ground rings representing voltage zones and clear text labels.",
+    "caption_style": "Large, bold, center-aligned yellow and white words appearing one or two at a time with subtle bounce animation.",
+    "cuts_per_10s": 2.0,
+    "sound": "Engaging voiceover with clear tone, accented by subtle electronic buzzing and spark sound effects.",
+    "why_it_holds": "It deconstructs a counter-intuitive survival scenario using visual 3D simulations that make invisible physics easy to understand.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full with 3D animated demonstration and step-by-step kinetic captions."
+   }
+  },
+  {
+   "id": "a_0yAIenuNE",
+   "url": "https://www.youtube.com/shorts/a_0yAIenuNE",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 4293959,
+   "subs": 10200,
+   "age_days": 6.4,
+   "duration": 9,
+   "outlier": 6621.7,
+   "analysis": {
+    "format_name": "Viral TikTok Cat and Human Sketch",
+    "one_line": "A comedic sketch featuring human and cat interactions with bubble gum CGI effects.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 3.0,
+      "layout": "other",
+      "what": "Two cats sitting together on a carpet, one blowing a bubble gum."
+     },
+     {
+      "from_s": 3.0,
+      "to_s": 5.0,
+      "layout": "other",
+      "what": "Cat pops the bubble and eats the gum."
+     },
+     {
+      "from_s": 5.0,
+      "to_s": 9.0,
+      "layout": "other",
+      "what": "A woman blowing a balloon beside a cat, creating a funny prank effect."
+     }
+    ],
+    "first_2s": "Two Siamese cats sitting on a rug, one with a pink bubble gum in front of its mouth.",
+    "hook_mechanic": "Visual absurdity of a cat blowing a bubble gum.",
+    "graphics_style": "Digital CGI bubble gum and slime overlay on live-action cat footage.",
+    "caption_style": "No captions used.",
+    "cuts_per_10s": 3.0,
+    "sound": "Cartoon sound effects, chewing sounds, and a playful giggle at the end.",
+    "why_it_holds": "The absurdity of cats acting like humans chewing bubble gum creates high novelty and comedic value.",
+    "fits_podcast_clips": false,
+    "recipe": "Use other layout with funny CGI overlays on real pet footage to create a humorous and viral sketch."
+   }
+  },
+  {
+   "id": "xhrjOriAboo",
+   "url": "https://www.youtube.com/shorts/xhrjOriAboo",
+   "title": "He Spilled Tea on Japan's Deadliest Samurai",
+   "channel": "Pigeon's Clip",
+   "niche": "history animation",
+   "views": 2694608,
+   "subs": 2310,
+   "age_days": 8.6,
+   "duration": 73,
+   "outlier": 6545.9,
+   "analysis": {
+    "format_name": "animated_storytelling",
+    "one_line": "An animated historical tale about a tea master who outsmarts a deadly samurai through zen-like composure.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 15.0,
+      "layout": "graphic_full",
+      "what": "Introduction of the tea master and the samurai challenge on the bridge."
+     },
+     {
+      "from_s": 15.0,
+      "to_s": 42.0,
+      "layout": "graphic_full",
+      "what": "Flashback to the tea master seeking advice from the old master and learning the secret technique."
+     },
+     {
+      "from_s": 42.0,
+      "to_s": 72.0,
+      "layout": "graphic_full",
+      "what": "The final duel at sunrise, revealing the sword stillness and winning the samurai's respect."
+     }
+    ],
+    "first_2s": "An animated character accidentally spills hot tea on the deadliest samurai in Japan.",
+    "hook_mechanic": "High-stakes storytelling combining an everyday clumsy accident with extreme mortal danger.",
+    "graphics_style": "2D minimalist cartoon animation with warm earthy tones, fluid motion, and expressive character faces.",
+    "caption_style": "Center-aligned large white kinetic text highlighting single words on screen synchronously with voiceover.",
+    "cuts_per_10s": 4.5,
+    "sound": "Narrative voiceover paired with dramatic cinematic background music and subtle sound effects like tea pouring and wind.",
+    "why_it_holds": "Compelling narrative tension, engaging animation style, and unexpected comedic timing keep viewers hooked until the resolution.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full"
+   }
+  },
+  {
+   "id": "f1ud5yFOYHw",
+   "url": "https://www.youtube.com/shorts/f1ud5yFOYHw",
+   "title": "Subah Uthte Hi Aisa Kyun Hota Hai? \ud83e\udd14 Science Explained in 3D #shorts",
+   "channel": "The Fizay",
+   "niche": "science explained",
+   "views": 593561,
+   "subs": 470,
+   "age_days": 3.9,
+   "duration": 62,
+   "outlier": 4844.6,
+   "analysis": {
+    "format_name": "Educational 3D Anatomy Explainer",
+    "one_line": "A 3D medical animation explainer breaking down the biological science of morning wood during REM sleep.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 2,
+      "layout": "speaker_full",
+      "what": "3D animated man lying in bed under a blanket waking up."
+     },
+     {
+      "from_s": 2,
+      "to_s": 10,
+      "layout": "graphic_full",
+      "what": "3D X-ray view of pelvic blood vessels and anatomical structures."
+     },
+     {
+      "from_s": 10,
+      "to_s": 15,
+      "layout": "graphic_full",
+      "what": "Cross-section 3D medical model showing Corpora Cavernosa and sponge-like chambers."
+     },
+     {
+      "from_s": 15,
+      "to_s": 18,
+      "layout": "speaker_full",
+      "what": "Close-up on sleeping man with brain activity overlay."
+     },
+     {
+      "from_s": 18,
+      "to_s": 23,
+      "layout": "graphic_full",
+      "what": "Sleep cycle stage graph and REM sleep brain visualization."
+     },
+     {
+      "from_s": 23,
+      "to_s": 29,
+      "layout": "graphic_full",
+      "what": "Brainwaves chart, brain stem and nervous system connecting to pelvic nerves."
+     },
+     {
+      "from_s": 29,
+      "to_s": 48,
+      "layout": "graphic_full",
+      "what": "Microscopic view of artery blood flow filling sinusoids and creating pressure."
+     },
+     {
+      "from_s": 48,
+      "to_s": 54,
+      "layout": "graphic_full",
+      "what": "Sleep cycle chart with erection frequency markers and brain dream state model."
+     },
+     {
+      "from_s": 54,
+      "to_s": 60,
+      "layout": "speaker_full",
+      "what": "Sleeping man in bed concluding the explanation with title card Morning Wood."
+     }
+    ],
+    "first_2s": "A 3D animated man in bed waking up with a blanket tented over him.",
+    "hook_mechanic": "Visual curiosity hook showing a common bodily phenomenon in 3D X-ray view asking why it happens.",
+    "graphics_style": "Clean 3D medical animations with dark blue background, red arteries, blue veins, and crisp white labels.",
+    "caption_style": "Simple white sans-serif captions centered at the bottom with yellow highlights on key words.",
+    "cuts_per_10s": 3.5,
+    "sound": "Calm, clear Hindi voiceover paired with educational medical explainer background music and subtle sound effects.",
+    "why_it_holds": "High-quality 3D anatomical animations simplify a taboo biological topic with smooth transitions and clear visual steps.",
+    "fits_podcast_clips": false,
+    "recipe": "speaker_full then graphic_full looping between human character and 3D internal anatomy models with smooth zoom transitions."
+   }
+  },
+  {
+   "id": "ZAKjdyVaYLQ",
+   "url": "https://www.youtube.com/shorts/ZAKjdyVaYLQ",
+   "title": "Why the Mongols Never Conquered India\uff1f #animation #history #americanhistory",
+   "channel": "Empire Snacks",
+   "niche": "history animation",
+   "views": 1232786,
+   "subs": 2490,
+   "age_days": 5.7,
+   "duration": 142,
+   "outlier": 4366.7,
+   "analysis": {
+    "format_name": "animated history explainer",
+    "one_line": "An animated history short explaining why the Mongols never conquered India, using maps and humorous character sketches.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 7,
+      "layout": "graphic_full",
+      "what": "Animated world map showing the Mongol Empire expansion and their failure to conquer India."
+     },
+     {
+      "from_s": 7,
+      "to_s": 11,
+      "layout": "graphic_full",
+      "what": "Cartoon illustration comparing Indian and Mongol horsemen."
+     },
+     {
+      "from_s": 11,
+      "to_s": 16,
+      "layout": "graphic_full",
+      "what": "Map animation of Genghis Khan chasing a prince to the Indus River."
+     },
+     {
+      "from_s": 16,
+      "to_s": 20,
+      "layout": "graphic_full",
+      "what": "Cartoon animation of the prince jumping his horse off a cliff into the river."
+     },
+     {
+      "from_s": 20,
+      "to_s": 24,
+      "layout": "graphic_full",
+      "what": "Map showing the prince messaging the Sultan of Delhi."
+     },
+     {
+      "from_s": 24,
+      "to_s": 43,
+      "layout": "graphic_full",
+      "what": "Animated scene in the Sultan's palace where the letter is negotiated."
+     },
+     {
+      "from_s": 43,
+      "to_s": 52,
+      "layout": "graphic_full",
+      "what": "Map showing Genghis Khan leaving due to heat and later Mongol raids."
+     },
+     {
+      "from_s": 52,
+      "to_s": 144,
+      "layout": "graphic_full",
+      "what": "Series of cartoon character interactions depicting Delhi's Sultans, price fixing, and military defense."
+     },
+     {
+      "from_s": 144,
+      "to_s": 221,
+      "layout": "graphic_full",
+      "what": "Map and cartoon sequences showing the ultimate defeat of the Mongols and the rise of the Mughal Empire."
+     }
+    ],
+    "first_2s": "An animated map highlighting China, Persia, and Russia as conquered territories while text flashes 'MONGOLS CONQUERED'.",
+    "hook_mechanic": "Posing a historical mystery about an unstoppable empire failing at India's doorstep.",
+    "graphics_style": "Vector illustrations and 2D animated historical maps with bright primary colors and cartoon characters.",
+    "caption_style": "Large bold yellow text with black outlines, centered at the bottom, highlighting key words with pop-up animation.",
+    "cuts_per_10s": 4.5,
+    "sound": "Upbeat comedic background music paired with subtle cartoon sound effects and clear voiceover narration.",
+    "why_it_holds": "Fast narrative pacing, humorous character animations, and a compelling underdog story about defeating the Mongols.",
+    "fits_podcast_clips": false,
+    "recipe": "Use graphic_full with continuous animated maps and cartoon character skits to visually narrate a historical story."
+   }
+  },
+  {
+   "id": "VMcyP5tyq_k",
+   "url": "https://www.youtube.com/shorts/VMcyP5tyq_k",
+   "title": "How Roman Swords Broke a Wall of 20 Foot Pikes",
+   "channel": "War From Above",
+   "niche": "history animation",
+   "views": 3608158,
+   "subs": 11000,
+   "age_days": 10.2,
+   "duration": 70,
+   "outlier": 3387.9,
+   "analysis": {
+    "format_name": "Historical battle animation breakdown",
+    "one_line": "An animated historical battle narrative detailing how Roman legions defeated the Macedonian phalanx.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 7.0,
+      "layout": "graphic_full",
+      "what": "3D animated simulation of Roman soldiers facing the Macedonian phalanx with kinetic text overlays."
+     },
+     {
+      "from_s": 7.0,
+      "to_s": 33.0,
+      "layout": "graphic_full",
+      "what": "Overhead map view and close-up battle simulations of the Battle of Pydna with troop counts and animated spear formations."
+     },
+     {
+      "from_s": 33.0,
+      "to_s": 69.0,
+      "layout": "graphic_full",
+      "what": "Animated sequence showing the phalanx breaking on uneven terrain, Roman squads exploiting gaps, and destroying the formation."
+     }
+    ],
+    "first_2s": "An epic 3D cinematic view of Roman soldiers charging toward a massive wall of Macedonian pikes with bold yellow kinetic captions.",
+    "hook_mechanic": "Posing an irresistible historical paradox: how the ultimate conquering army couldn't even swing their swords.",
+    "graphics_style": "High-end 3D historical battle engine simulation with clean overhead tactical overlays, red and blue army banners, and clear numerical annotations.",
+    "caption_style": "Large, bold sans-serif yellow captions centred on screen with black outline, highlighting 1-3 impactful words at a time.",
+    "cuts_per_10s": 2.5,
+    "sound": "Cinematic orchestral battle score with realistic sound effects of marching feet, weapon clashes, and an authoritative voiceover.",
+    "why_it_holds": "Fascinating historical storytelling combined with smooth, high-quality 3D animations that visually prove the tactical maneuver.",
+    "fits_podcast_clips": false,
+    "recipe": "Use graphic_full with 3D simulation animations and kinetic captions to visually explain a complex historical or strategic narrative."
+   }
+  },
+  {
+   "id": "QAxeFEc2s-w",
+   "url": "https://www.youtube.com/shorts/QAxeFEc2s-w",
+   "title": "Anthropic Says AI Wrote a Yemen Rocket's Software \ud83d\udcbb #yemen  #ai  #anthropic  #rocket  #technology",
+   "channel": "Rainbow Lab Films",
+   "niche": "AI tools",
+   "views": 536896,
+   "subs": 3730,
+   "age_days": 2.6,
+   "duration": 52,
+   "outlier": 3363.3,
+   "analysis": {
+    "format_name": "ai_investigative_story",
+    "one_line": "An animated narrative detailing how a Yemeni weapons cell used Claude AI to program a rocket's flight software.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 6.0,
+      "layout": "graphic_full",
+      "what": "3D animated scene of a man programming a laptop in front of an open door showing a desert landscape with a rocket launcher."
+     },
+     {
+      "from_s": 6.0,
+      "to_s": 17.0,
+      "layout": "graphic_full",
+      "what": "3D animated shots showing multiple laptops running code, hardware setups, and a smartphone on a workbench."
+     },
+     {
+      "from_s": 17.0,
+      "to_s": 27.0,
+      "layout": "graphic_full",
+      "what": "Animated sequences showing prompts on a laptop screen, safety filters, and a rocket launch that explodes mid-air."
+     },
+     {
+      "from_s": 27.0,
+      "to_s": 35.0,
+      "layout": "graphic_full",
+      "what": "Close-up of the operator interacting with the laptop, reviewing flight logs, and Anthropic banning the account."
+     },
+     {
+      "from_s": 35.0,
+      "to_s": 47.0,
+      "layout": "graphic_full",
+      "what": "Shots of trajectory simulators on computer monitors and a world map highlighting Yemen and a 1200-mile range."
+     },
+     {
+      "from_s": 47.0,
+      "to_s": 52.0,
+      "layout": "graphic_full",
+      "what": "Wide shot of the man at the desk typing on the laptop as the scene loops or concludes."
+     }
+    ],
+    "first_2s": "A 3D animated character sitting at a desk with a laptop, typing code while a desert rocket launch scene is visible through an open door.",
+    "hook_mechanic": "Starting with a high-stakes geopolitical and technological claim about AI being used to program weapons, instantly creating curiosity and tension.",
+    "graphics_style": "High-end 3D animated environments and simulations with realistic lighting, earth tones, and clean UI overlays.",
+    "caption_style": "Large, bold, yellow and white kinetic text centered on the screen with word-by-word highlighting.",
+    "cuts_per_10s": 4.5,
+    "sound": "Clear, authoritative voiceover narration paired with subtle ambient sound effects and dramatic musical undertones.",
+    "why_it_holds": "The combination of cinematic 3D animations, fast pacing, and a compelling real-world investigative narrative keeps viewers glued to the screen.",
+    "fits_podcast_clips": false,
+    "recipe": "Use graphic_full with cinematic 3D animations and dynamic kinetic text to visually illustrate a compelling investigative story or news piece."
+   }
+  },
+  {
+   "id": "1u_Kv9cJeI8",
+   "url": "https://www.youtube.com/shorts/1u_Kv9cJeI8",
+   "title": "Bro has A Golden Heart \ud83e\udd79 #mindset #selfimprovement #motivation #discipline",
+   "channel": "Zaxkai Remix",
+   "niche": "self improvement",
+   "views": 3761977,
+   "subs": 35200,
+   "age_days": 6.0,
+   "duration": 56,
+   "outlier": 3349.7,
+   "analysis": {
+    "format_name": "Split Screen Storytelling Short",
+    "one_line": "Emotional storytelling video featuring a split-screen layout with an AI-generated or enhanced narrative on top and a reacting skeleton graphic on the bottom.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 5.0,
+      "layout": "split",
+      "what": "Top video shows a man giving money to a homeless man while bottom shows a skeleton graphic."
+     },
+     {
+      "from_s": 5.0,
+      "to_s": 12.0,
+      "layout": "split",
+      "what": "Man sets up a telescope in front of the homeless man to look at the Statue of Liberty."
+     },
+     {
+      "from_s": 12.0,
+      "to_s": 20.0,
+      "layout": "split",
+      "what": "Close up of the telescope view and creating a sign reading 'See the Statue of Liberty Up Close! $2 per View'."
+     },
+     {
+      "from_s": 20.0,
+      "to_s": 29.0,
+      "layout": "split",
+      "what": "Man placing the sign down next to the homeless man and leaving him to run the business."
+     },
+     {
+      "from_s": 29.0,
+      "to_s": 39.0,
+      "layout": "split",
+      "what": "People lining up and paying to use the telescope, generating income for the homeless man."
+     },
+     {
+      "from_s": 39.0,
+      "to_s": 44.0,
+      "layout": "split",
+      "what": "Close up shot of money piling up in the bowl."
+     },
+     {
+      "from_s": 44.0,
+      "to_s": 55.0,
+      "layout": "split",
+      "what": "Transition to an ice cream shop where the same older man is now working behind the counter."
+     }
+    ],
+    "first_2s": "A man drops money into a bowl held by an elderly homeless man on a boardwalk, with a skeleton graphic at the bottom.",
+    "hook_mechanic": "Emotional narrative storytelling combined with a curious setup involving a telescope and a business sign.",
+    "graphics_style": "AI-generated cinematic visual filter with enhanced contrast and colors, featuring a reactive skeleton animation at the bottom.",
+    "caption_style": "Simple top banner text stating 'Subscribe now or stay unsuccessful and ordinary' with an emoji.",
+    "cuts_per_10s": 3.0,
+    "sound": "Melodic, emotional background remix music.",
+    "why_it_holds": "The emotional transformation arc and the curiosity of how the telescope business will help the homeless man keep viewers engaged until the end.",
+    "fits_podcast_clips": false,
+    "recipe": "split screen with storytelling footage on top and a reaction graphic or meme animation on the bottom."
+   }
+  },
+  {
+   "id": "eMFnRKCFfWE",
+   "url": "https://www.youtube.com/shorts/eMFnRKCFfWE",
+   "title": "Claude was asked to build a trap for another AI. It built a way out.",
+   "channel": "Unprompted",
+   "niche": "AI tools",
+   "views": 465996,
+   "subs": 10900,
+   "age_days": 1.4,
+   "duration": 149,
+   "outlier": 3142.1
+  },
+  {
+   "id": "JY0-DxvTJKE",
+   "url": "https://www.youtube.com/shorts/JY0-DxvTJKE",
+   "title": "Why Empty Oil Tankers Are More Dangerous",
+   "channel": "Things Explained",
+   "niche": "science explained",
+   "views": 2557769,
+   "subs": 12700,
+   "age_days": 7.4,
+   "duration": 130,
+   "outlier": 3058.6
+  },
+  {
+   "id": "5P5ofpBTlgc",
+   "url": "https://www.youtube.com/shorts/5P5ofpBTlgc",
+   "title": "Vikram \ud83e\udd34 Betal \ud83d\udc79Part 12 -  #stories #animation #storytelling #hindi #history #horrorstories #facts",
+   "channel": "AshrafTheStoryTeller",
+   "niche": "history animation",
+   "views": 1420345,
+   "subs": 6880,
+   "age_days": 5.6,
+   "duration": 127,
+   "outlier": 3053.5
+  },
+  {
+   "id": "-FVLwbKGs4A",
+   "url": "https://www.youtube.com/shorts/-FVLwbKGs4A",
+   "title": "Bad, Good, Great. AI tools edition\u2728\ud83c\udf89\ud83d\udd25",
+   "channel": "Market Smart With Sahil",
+   "niche": "AI tools",
+   "views": 631946,
+   "subs": 1110,
+   "age_days": 6.6,
+   "duration": 17,
+   "outlier": 2857.7
+  },
+  {
+   "id": "fO6r2OzCnxQ",
+   "url": "https://www.youtube.com/shorts/fO6r2OzCnxQ",
+   "title": "Safe or not safe?",
+   "channel": "Natalia Nasonova",
+   "niche": "real estate",
+   "views": 1185699,
+   "subs": 6340,
+   "age_days": 5.4,
+   "duration": 65,
+   "outlier": 2735.6
+  },
+  {
+   "id": "yw1R3iAMTGY",
+   "url": "https://www.youtube.com/shorts/yw1R3iAMTGY",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 2270435,
+   "subs": 10200,
+   "age_days": 8.4,
+   "duration": 10,
+   "outlier": 2669.7
+  },
+  {
+   "id": "M6ieRUdrq58",
+   "url": "https://www.youtube.com/shorts/M6ieRUdrq58",
+   "title": "Delimitation Bill: What Changes | 3D Animation",
+   "channel": "3D Eye",
+   "niche": "animated explainer",
+   "views": 1888280,
+   "subs": 186000,
+   "age_days": 1.7,
+   "duration": 119,
+   "outlier": 2526.7
+  },
+  {
+   "id": "I6vwEP86MTY",
+   "url": "https://www.youtube.com/shorts/I6vwEP86MTY",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 1857427,
+   "subs": 10200,
+   "age_days": 7.4,
+   "duration": 10,
+   "outlier": 2478.4
+  },
+  {
+   "id": "zgCkGhvgl7U",
+   "url": "https://www.youtube.com/shorts/zgCkGhvgl7U",
+   "title": "Why the Mongols Never Conquered Japan\uff1f #americanhistory #animation #history",
+   "channel": "Empire Snacks",
+   "niche": "history animation",
+   "views": 795399,
+   "subs": 2490,
+   "age_days": 6.6,
+   "duration": 177,
+   "outlier": 2425.7
+  },
+  {
+   "id": "HVwaU8K39kY",
+   "url": "https://www.youtube.com/shorts/HVwaU8K39kY",
+   "title": "Abdul El Sayed calls out Trump #abdulelsayed #donaldtrump #uspolitics #podcast #podcastclips #short",
+   "channel": "Avatar Obi",
+   "niche": "podcast clips",
+   "views": 1338566,
+   "subs": 21500,
+   "age_days": 4.4,
+   "duration": 104,
+   "outlier": 2084.8
+  },
+  {
+   "id": "kB3jtVYghz4",
+   "url": "https://www.youtube.com/shorts/kB3jtVYghz4",
+   "title": "Ninja Mask \ud83e\udd77\ud83c\udfff#2 #mindset#selfimprovement#motivation #discipline",
+   "channel": "\u1d05\u1d07\u1d07\u1d18 \u0262\u1d00\u1d0d\u1d07\u0280x\u2079\u2079",
+   "niche": "self improvement",
+   "views": 1921842,
+   "subs": 15800,
+   "age_days": 7.6,
+   "duration": 24,
+   "outlier": 2009.6
+  },
+  {
+   "id": "10kEzNjy3to",
+   "url": "https://www.youtube.com/shorts/10kEzNjy3to",
+   "title": "The Rarest Personality INFJ Door Slam: Why They Cut You Off Forever \ud83d\udeaa #psychology #shorts",
+   "channel": "Mind Psycology ",
+   "niche": "psychology facts",
+   "views": 795371,
+   "subs": 3970,
+   "age_days": 6.5,
+   "duration": 118,
+   "outlier": 1957.1
+  },
+  {
+   "id": "FR_9Yb13UuE",
+   "url": "https://www.youtube.com/shorts/FR_9Yb13UuE",
+   "title": "\u0b9a\u0b9f\u0bcd\u0b9f\u0bae\u0bcd Self motivation speech Lifefacts #inspirational #lifefacts #reality",
+   "channel": "self motivation speech lifefacts ",
+   "niche": "motivation speech",
+   "views": 902358,
+   "subs": 349000,
+   "age_days": 0.8,
+   "duration": 76,
+   "outlier": 1844.1
+  },
+  {
+   "id": "mvHBnGfEJlg",
+   "url": "https://www.youtube.com/shorts/mvHBnGfEJlg",
+   "title": "5 Mistakes to Avoid After Age 40 | Healthy Aging & Fitness Tips | Dr Hasan Nasir Cheema",
+   "channel": "Health with Dr. Hasan Nasir",
+   "niche": "fitness tips",
+   "views": 1021513,
+   "subs": 156000,
+   "age_days": 1.6,
+   "duration": 106,
+   "outlier": 1623.3
+  },
+  {
+   "id": "CpRncwwgxH8",
+   "url": "https://www.youtube.com/shorts/CpRncwwgxH8",
+   "title": "Motivation vs Discipline vs Obsession \u2014 who breaks through?",
+   "channel": "MindFrame Animation ",
+   "niche": "self improvement",
+   "views": 1939491,
+   "subs": 99100,
+   "age_days": 4.2,
+   "duration": 35,
+   "outlier": 1478.3
+  },
+  {
+   "id": "Mrnangq5T0w",
+   "url": "https://www.youtube.com/shorts/Mrnangq5T0w",
+   "title": "\u0baa\u0b9a\u0bcd\u0b9a\u0bc8 \u0b95\u0bb1\u0bcd\u0baa\u0bc2\u0bb0\u0bae\u0bcd \u0b85\u0ba4\u0bbf\u0b9a\u0bbf\u0baf \u0baa\u0bb2\u0ba9\u0bcd\u0b95\u0bb3\u0bcd #murugan#murugan#tips#moneytips#god#shorts#trending#viral",
+   "channel": "MuruganAnbu",
+   "niche": "money tips",
+   "views": 520768,
+   "subs": 4070,
+   "age_days": 5.9,
+   "duration": 52,
+   "outlier": 1372.7
+  },
+  {
+   "id": "jEuQVdEy128",
+   "url": "https://www.youtube.com/shorts/jEuQVdEy128",
+   "title": "Could the Worst Squad Win an Olympic Marathon?",
+   "channel": "Story Fuel",
+   "niche": "history animation",
+   "views": 696270,
+   "subs": 8860,
+   "age_days": 5.4,
+   "duration": 61,
+   "outlier": 1364.6
+  },
+  {
+   "id": "ECQnwpHyvvQ",
+   "url": "https://www.youtube.com/shorts/ECQnwpHyvvQ",
+   "title": "Biggest English speaking market is India\ud83c\uddee\ud83c\uddf3 #rajshamani #motivation #inspiration #selfimprovement",
+   "channel": "Rihan editz",
+   "niche": "self improvement",
+   "views": 756489,
+   "subs": 7650,
+   "age_days": 6.9,
+   "duration": 26,
+   "outlier": 1261.0
+  },
+  {
+   "id": "xeWeTiqLm9s",
+   "url": "https://www.youtube.com/shorts/xeWeTiqLm9s",
+   "title": "Germany Offered Mexico Texas for Free. Mexico Said No  #history #animation #didyouknow",
+   "channel": "MapLore",
+   "niche": "history animation",
+   "views": 1091968,
+   "subs": 112000,
+   "age_days": 2.6,
+   "duration": 167,
+   "outlier": 1251.1
+  },
+  {
+   "id": "MpvfeCUz9HA",
+   "url": "https://www.youtube.com/shorts/MpvfeCUz9HA",
+   "title": "Motivation vs Discipline vs Obsession vs Anger: Deep Dive \ud83c\udf0a #animation #discipline #motivation",
+   "channel": "DeepThought Animation",
+   "niche": "motivation speech",
+   "views": 797502,
+   "subs": 2690,
+   "age_days": 12.4,
+   "duration": 33,
+   "outlier": 1239.1
+  },
+  {
+   "id": "ocmMA5ui5hQ",
+   "url": "https://www.youtube.com/shorts/ocmMA5ui5hQ",
+   "title": "Why Concrete Can't Wait for You",
+   "channel": "Things Explained",
+   "niche": "science explained",
+   "views": 1384556,
+   "subs": 12700,
+   "age_days": 9.9,
+   "duration": 134,
+   "outlier": 1238.4
+  },
+  {
+   "id": "3RerX9TgrPE",
+   "url": "https://www.youtube.com/shorts/3RerX9TgrPE",
+   "title": "\u0b8f\u0bb2\u0b95\u0bcd\u0b95\u0bbe\u0baf\u0bcd \u0bb5\u0bc0\u0b9f\u0bcd\u0b9f\u0bbf\u0bb2\u0bcd \u0b89\u0bb1\u0bcd\u0baa\u0ba4\u0bcd\u0ba4\u0bbf # motivation speech Tamil # agriculture #108jothi # short # vivasayam",
+   "channel": "108 VetriJothi motivation",
+   "niche": "motivation speech",
+   "views": 783857,
+   "subs": 48100,
+   "age_days": 2.9,
+   "duration": 56,
+   "outlier": 1232.6
+  },
+  {
+   "id": "p_LJLymo438",
+   "url": "https://www.youtube.com/shorts/p_LJLymo438",
+   "title": "\ud83d\ude31\ud83d\udcaf #rajshamani #investment #business #podcast",
+   "channel": "rajgrowmedia ",
+   "niche": "entrepreneur podcast",
+   "views": 221621,
+   "subs": 1160,
+   "age_days": 5.3,
+   "duration": 21,
+   "outlier": 1229.8
+  },
+  {
+   "id": "DOBjrSt6h-s",
+   "url": "https://www.youtube.com/shorts/DOBjrSt6h-s",
+   "title": "3 Most Unfortunate Letters name \ud83d\udc94\ud83d\ude2d||#shorts\u200b #shortvideo\u200b #shortsfeed\u200b#shorts\u200b",
+   "channel": "RAKESH GAMERZ",
+   "niche": "psychology facts",
+   "views": 288475,
+   "subs": 7710,
+   "age_days": 2.7,
+   "duration": 37,
+   "outlier": 1220.1
+  },
+  {
+   "id": "kUFFocFiKR0",
+   "url": "https://www.youtube.com/shorts/kUFFocFiKR0",
+   "title": "\u0c15\u0c3e\u0c32\u0c02 \u0c2e\u0c3e\u0c30\u0c3f\u0c28\u0c3e\u2026 \u0c2d\u0c42\u0c2e\u0c3f\u0c15\u0c3f \u0c09\u0c28\u0c4d\u0c28 \u0c35\u0c3f\u0c32\u0c41\u0c35 \u0c2e\u0c3e\u0c30\u0c26\u0c41.! #Hyperaadhi #Realestate #Land #Plot #Investment",
+   "channel": "Gowithcsr",
+   "niche": "real estate",
+   "views": 1817028,
+   "subs": 12000,
+   "age_days": 13.6,
+   "duration": 54,
+   "outlier": 1218.9
+  },
+  {
+   "id": "4nc4qznbROg",
+   "url": "https://www.youtube.com/shorts/4nc4qznbROg",
+   "title": "\u092c\u093f\u0928\u093e Bulky \u0939\u0941\u090f \u0905\u092a\u0928\u0940 Strength \u092c\u0922\u093c\u093e\u0913! \ud83d\udd25 @HindiCaptainWorkout85",
+   "channel": "Hindi Captain Workout ",
+   "niche": "fitness tips",
+   "views": 561879,
+   "subs": 10300,
+   "age_days": 4.6,
+   "duration": 48,
+   "outlier": 1190.7
+  },
+  {
+   "id": "sKO54-Uqhvs",
+   "url": "https://www.youtube.com/shorts/sKO54-Uqhvs",
+   "title": "BLACK FRIDAY SALE IS LIVE \ud83d\udda4 50% OFF EVERY. SINGLE. SET. We've literally never done this before.",
+   "channel": "NAILEVATED | Elevated Press-On Nails",
+   "niche": "sales tips",
+   "views": 1735267,
+   "subs": 115000,
+   "age_days": 4.5,
+   "duration": 22,
+   "outlier": 1148.2
+  },
+  {
+   "id": "9pOcUGpQ_BM",
+   "url": "https://www.youtube.com/shorts/9pOcUGpQ_BM",
+   "title": "Google Ceo Vs Stock Trader \u2620\ufe0f\ud83d\udd25 #misfithumans #podcast #trending #shorts",
+   "channel": "Reel stube",
+   "niche": "entrepreneur podcast",
+   "views": 87885,
+   "subs": 615,
+   "age_days": 2.6,
+   "duration": 27,
+   "outlier": 1063.3
+  },
+  {
+   "id": "GGmVw0we74w",
+   "url": "https://www.youtube.com/shorts/GGmVw0we74w",
+   "title": "\ud83d\udd25 \u0b89\u0ba9\u0bcd \u0bae\u0ba4\u0bbf\u0baa\u0bcd\u0baa\u0bc8 \u0b89\u0baf\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bcd 8 \u0bb0\u0b95\u0b9a\u0bbf\u0baf Personality Rules! | Self Respect & Confidence in Tamil",
+   "channel": "Mindset Start Here",
+   "niche": "self improvement",
+   "views": 757970,
+   "subs": 35300,
+   "age_days": 3.9,
+   "duration": 145,
+   "outlier": 1045.7
+  },
+  {
+   "id": "LMpKHT2rxm0",
+   "url": "https://www.youtube.com/shorts/LMpKHT2rxm0",
+   "title": "Psychology of Money #lifelesson  #motivation #inspiration #wealth  #investment #moneytips",
+   "channel": "Delta Senthil",
+   "niche": "money tips",
+   "views": 827077,
+   "subs": 11100,
+   "age_days": 7.7,
+   "duration": 64,
+   "outlier": 1024.1
+  }
+ ],
+ "watched": [
+  {
+   "id": "BH923G_PuMw",
+   "url": "https://www.youtube.com/shorts/BH923G_PuMw",
+   "title": "He Walked 1,600 Miles for a Haircut \ud83d\ude2e\ud83d\udc87 #animation #history",
+   "channel": "Wobble Works",
+   "niche": "history animation",
+   "views": 2136778,
+   "subs": 467,
+   "age_days": 5.5,
+   "duration": 60,
+   "outlier": 12310.3,
+   "analysis": {
+    "format_name": "animated_history_storytelling",
+    "one_line": "An animated historical narrative about a secret message tattooed on a servant's scalp to incite a revolt.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 4,
+      "layout": "graphic_full",
+      "what": "Animated king tattooing the head of a servant."
+     },
+     {
+      "from_s": 4,
+      "to_s": 12,
+      "layout": "graphic_full",
+      "what": "Animated character walking through a guarded ancient city."
+     },
+     {
+      "from_s": 12,
+      "to_s": 22,
+      "layout": "graphic_full",
+      "what": "Timeline progressing as hair grows, followed by a sudden camera pan."
+     },
+     {
+      "from_s": 22,
+      "to_s": 27,
+      "layout": "graphic_full",
+      "what": "Map animation tracking the long journey across checkpoints."
+     },
+     {
+      "from_s": 27,
+      "to_s": 44,
+      "layout": "graphic_full",
+      "what": "Various checkpoint guards searching the servant and checking his bags."
+     },
+     {
+      "from_s": 44,
+      "to_s": 54,
+      "layout": "graphic_full",
+      "what": "The servant arriving at the destination and getting a haircut revealing the hidden tattoo."
+     },
+     {
+      "from_s": 54,
+      "to_s": 60,
+      "layout": "graphic_full",
+      "what": "The aftermath showing the capital burning and summarizing the historical impact."
+     }
+    ],
+    "first_2s": "A close-up animation of a king tattooing letters onto a servant's bald head while a voiceover introduces a secret plot.",
+    "hook_mechanic": "Visual curiosity hook presenting an unusual historical conspiracy: tattooing a secret message on someone's scalp and waiting for hair to grow back.",
+    "graphics_style": "2D vector cartoon animation with rich historical colors, dynamic camera pans, and overlaid UI elements like maps, counters, and day markers.",
+    "caption_style": "Centered kinetic word-by-word bold subtitles with color highlights on key terms.",
+    "cuts_per_10s": 4,
+    "sound": "Engaging cinematic voiceover paired with dramatic sound effects (pen strokes, paper rustling, sword shinks) and light background music.",
+    "why_it_holds": "Fast-paced storytelling with high visual variety, constant motion, and an intriguing narrative arc that builds suspense toward the big reveal.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full animation tracking a chronological historical narrative with frequent visual updates and dynamic text overlays."
+   }
+  },
+  {
+   "id": "7kdYqH1VxJI",
+   "url": "https://www.youtube.com/shorts/7kdYqH1VxJI",
+   "title": "Same Journey, Different Luck \ud83d\udc80\ud83d\udd25 #motivation #inspiration #fyp#selfimprovement #motivation #success",
+   "channel": "PrimeAnimations",
+   "niche": "self improvement",
+   "views": 1040337,
+   "subs": 556,
+   "age_days": 4.1,
+   "duration": 10,
+   "outlier": 8007.7,
+   "analysis": {
+    "format_name": "animated_meme_story",
+    "one_line": "An animated stick figure narrative showing a satirical take on life struggles with background music.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 9.0,
+      "layout": "graphic_full",
+      "what": "An animated loop showing two stick figures on bicycles dealing with rain and desert weather differences."
+     }
+    ],
+    "first_2s": "Text overlay saying POV: That's How Life Works with an animated stick figure on a bicycle holding an umbrella over another figure.",
+    "hook_mechanic": "The relational dynamic and contrasting fortunes of the two characters create curiosity about how the story ends.",
+    "graphics_style": "2D stick figure animation, saturated blue and brown color palettes, looping meme style.",
+    "caption_style": "Simple static headline text at the top of the video.",
+    "cuts_per_10s": 0,
+    "sound": "Upbeat remix track with heavy bass drops.",
+    "why_it_holds": "The visual irony and relatable meme format keep viewers watching until the end loop.",
+    "fits_podcast_clips": false,
+    "recipe": "Use a continuous graphic_full animation loop combined with dynamic background music to illustrate a satirical story or meme concept."
+   }
+  },
+  {
+   "id": "M0v05PZ9dsg",
+   "url": "https://www.youtube.com/shorts/M0v05PZ9dsg",
+   "title": "Never Run From A Fallen Power Line",
+   "channel": "Jim's Survival Guide",
+   "niche": "science explained",
+   "views": 2875880,
+   "subs": 3710,
+   "age_days": 6.3,
+   "duration": 44,
+   "outlier": 7474.8,
+   "analysis": {
+    "format_name": "Educational 3D Animation Breakdown",
+    "one_line": "An animated explainer demonstrating why running from a downed power line can kill you, using color-coded ground voltage rings and a 3D avatar.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.0,
+      "layout": "graphic_full",
+      "what": "Aerial view of a downed power line sparking on suburban grass with title captions."
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 7.0,
+      "layout": "graphic_full",
+      "what": "3D avatar running away from the sparking wire with animated step-by-step impact."
+     },
+     {
+      "from_s": 7.0,
+      "to_s": 17.0,
+      "layout": "graphic_full",
+      "what": "Visualization of concentric rings showing voltage drop radiating outward from the wire."
+     },
+     {
+      "from_s": 17.0,
+      "to_s": 31.0,
+      "layout": "graphic_full",
+      "what": "Close-up of avatar's feet demonstrating voltage difference during running versus standing."
+     },
+     {
+      "from_s": 31.0,
+      "to_s": 43.0,
+      "layout": "graphic_full",
+      "what": "Demonstration of safe survival technique: shuffling feet together without lifting them."
+     }
+    ],
+    "first_2s": "A wide aerial shot of a downed power line sparking on green grass, accompanied by bold white captions stating 'IF A POWER'.",
+    "hook_mechanic": "Contrasts a common survival instinct (running away) with a fatal hidden danger, triggering curiosity and urgency.",
+    "graphics_style": "Clean 3D cartoon simulation with rainbow-colored ground rings representing voltage zones and clear text labels.",
+    "caption_style": "Large, bold, center-aligned yellow and white words appearing one or two at a time with subtle bounce animation.",
+    "cuts_per_10s": 2.0,
+    "sound": "Engaging voiceover with clear tone, accented by subtle electronic buzzing and spark sound effects.",
+    "why_it_holds": "It deconstructs a counter-intuitive survival scenario using visual 3D simulations that make invisible physics easy to understand.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full with 3D animated demonstration and step-by-step kinetic captions."
+   }
+  },
+  {
+   "id": "a_0yAIenuNE",
+   "url": "https://www.youtube.com/shorts/a_0yAIenuNE",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 4293959,
+   "subs": 10200,
+   "age_days": 6.4,
+   "duration": 9,
+   "outlier": 6621.7,
+   "analysis": {
+    "format_name": "Viral TikTok Cat and Human Sketch",
+    "one_line": "A comedic sketch featuring human and cat interactions with bubble gum CGI effects.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 3.0,
+      "layout": "other",
+      "what": "Two cats sitting together on a carpet, one blowing a bubble gum."
+     },
+     {
+      "from_s": 3.0,
+      "to_s": 5.0,
+      "layout": "other",
+      "what": "Cat pops the bubble and eats the gum."
+     },
+     {
+      "from_s": 5.0,
+      "to_s": 9.0,
+      "layout": "other",
+      "what": "A woman blowing a balloon beside a cat, creating a funny prank effect."
+     }
+    ],
+    "first_2s": "Two Siamese cats sitting on a rug, one with a pink bubble gum in front of its mouth.",
+    "hook_mechanic": "Visual absurdity of a cat blowing a bubble gum.",
+    "graphics_style": "Digital CGI bubble gum and slime overlay on live-action cat footage.",
+    "caption_style": "No captions used.",
+    "cuts_per_10s": 3.0,
+    "sound": "Cartoon sound effects, chewing sounds, and a playful giggle at the end.",
+    "why_it_holds": "The absurdity of cats acting like humans chewing bubble gum creates high novelty and comedic value.",
+    "fits_podcast_clips": false,
+    "recipe": "Use other layout with funny CGI overlays on real pet footage to create a humorous and viral sketch."
+   }
+  },
+  {
+   "id": "xhrjOriAboo",
+   "url": "https://www.youtube.com/shorts/xhrjOriAboo",
+   "title": "He Spilled Tea on Japan's Deadliest Samurai",
+   "channel": "Pigeon's Clip",
+   "niche": "history animation",
+   "views": 2694608,
+   "subs": 2310,
+   "age_days": 8.6,
+   "duration": 73,
+   "outlier": 6545.9,
+   "analysis": {
+    "format_name": "animated_storytelling",
+    "one_line": "An animated historical tale about a tea master who outsmarts a deadly samurai through zen-like composure.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 15.0,
+      "layout": "graphic_full",
+      "what": "Introduction of the tea master and the samurai challenge on the bridge."
+     },
+     {
+      "from_s": 15.0,
+      "to_s": 42.0,
+      "layout": "graphic_full",
+      "what": "Flashback to the tea master seeking advice from the old master and learning the secret technique."
+     },
+     {
+      "from_s": 42.0,
+      "to_s": 72.0,
+      "layout": "graphic_full",
+      "what": "The final duel at sunrise, revealing the sword stillness and winning the samurai's respect."
+     }
+    ],
+    "first_2s": "An animated character accidentally spills hot tea on the deadliest samurai in Japan.",
+    "hook_mechanic": "High-stakes storytelling combining an everyday clumsy accident with extreme mortal danger.",
+    "graphics_style": "2D minimalist cartoon animation with warm earthy tones, fluid motion, and expressive character faces.",
+    "caption_style": "Center-aligned large white kinetic text highlighting single words on screen synchronously with voiceover.",
+    "cuts_per_10s": 4.5,
+    "sound": "Narrative voiceover paired with dramatic cinematic background music and subtle sound effects like tea pouring and wind.",
+    "why_it_holds": "Compelling narrative tension, engaging animation style, and unexpected comedic timing keep viewers hooked until the resolution.",
+    "fits_podcast_clips": false,
+    "recipe": "graphic_full"
+   }
+  },
+  {
+   "id": "f1ud5yFOYHw",
+   "url": "https://www.youtube.com/shorts/f1ud5yFOYHw",
+   "title": "Subah Uthte Hi Aisa Kyun Hota Hai? \ud83e\udd14 Science Explained in 3D #shorts",
+   "channel": "The Fizay",
+   "niche": "science explained",
+   "views": 593561,
+   "subs": 470,
+   "age_days": 3.9,
+   "duration": 62,
+   "outlier": 4844.6,
+   "analysis": {
+    "format_name": "Educational 3D Anatomy Explainer",
+    "one_line": "A 3D medical animation explainer breaking down the biological science of morning wood during REM sleep.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 2,
+      "layout": "speaker_full",
+      "what": "3D animated man lying in bed under a blanket waking up."
+     },
+     {
+      "from_s": 2,
+      "to_s": 10,
+      "layout": "graphic_full",
+      "what": "3D X-ray view of pelvic blood vessels and anatomical structures."
+     },
+     {
+      "from_s": 10,
+      "to_s": 15,
+      "layout": "graphic_full",
+      "what": "Cross-section 3D medical model showing Corpora Cavernosa and sponge-like chambers."
+     },
+     {
+      "from_s": 15,
+      "to_s": 18,
+      "layout": "speaker_full",
+      "what": "Close-up on sleeping man with brain activity overlay."
+     },
+     {
+      "from_s": 18,
+      "to_s": 23,
+      "layout": "graphic_full",
+      "what": "Sleep cycle stage graph and REM sleep brain visualization."
+     },
+     {
+      "from_s": 23,
+      "to_s": 29,
+      "layout": "graphic_full",
+      "what": "Brainwaves chart, brain stem and nervous system connecting to pelvic nerves."
+     },
+     {
+      "from_s": 29,
+      "to_s": 48,
+      "layout": "graphic_full",
+      "what": "Microscopic view of artery blood flow filling sinusoids and creating pressure."
+     },
+     {
+      "from_s": 48,
+      "to_s": 54,
+      "layout": "graphic_full",
+      "what": "Sleep cycle chart with erection frequency markers and brain dream state model."
+     },
+     {
+      "from_s": 54,
+      "to_s": 60,
+      "layout": "speaker_full",
+      "what": "Sleeping man in bed concluding the explanation with title card Morning Wood."
+     }
+    ],
+    "first_2s": "A 3D animated man in bed waking up with a blanket tented over him.",
+    "hook_mechanic": "Visual curiosity hook showing a common bodily phenomenon in 3D X-ray view asking why it happens.",
+    "graphics_style": "Clean 3D medical animations with dark blue background, red arteries, blue veins, and crisp white labels.",
+    "caption_style": "Simple white sans-serif captions centered at the bottom with yellow highlights on key words.",
+    "cuts_per_10s": 3.5,
+    "sound": "Calm, clear Hindi voiceover paired with educational medical explainer background music and subtle sound effects.",
+    "why_it_holds": "High-quality 3D anatomical animations simplify a taboo biological topic with smooth transitions and clear visual steps.",
+    "fits_podcast_clips": false,
+    "recipe": "speaker_full then graphic_full looping between human character and 3D internal anatomy models with smooth zoom transitions."
+   }
+  },
+  {
+   "id": "ZAKjdyVaYLQ",
+   "url": "https://www.youtube.com/shorts/ZAKjdyVaYLQ",
+   "title": "Why the Mongols Never Conquered India\uff1f #animation #history #americanhistory",
+   "channel": "Empire Snacks",
+   "niche": "history animation",
+   "views": 1232786,
+   "subs": 2490,
+   "age_days": 5.7,
+   "duration": 142,
+   "outlier": 4366.7,
+   "analysis": {
+    "format_name": "animated history explainer",
+    "one_line": "An animated history short explaining why the Mongols never conquered India, using maps and humorous character sketches.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 7,
+      "layout": "graphic_full",
+      "what": "Animated world map showing the Mongol Empire expansion and their failure to conquer India."
+     },
+     {
+      "from_s": 7,
+      "to_s": 11,
+      "layout": "graphic_full",
+      "what": "Cartoon illustration comparing Indian and Mongol horsemen."
+     },
+     {
+      "from_s": 11,
+      "to_s": 16,
+      "layout": "graphic_full",
+      "what": "Map animation of Genghis Khan chasing a prince to the Indus River."
+     },
+     {
+      "from_s": 16,
+      "to_s": 20,
+      "layout": "graphic_full",
+      "what": "Cartoon animation of the prince jumping his horse off a cliff into the river."
+     },
+     {
+      "from_s": 20,
+      "to_s": 24,
+      "layout": "graphic_full",
+      "what": "Map showing the prince messaging the Sultan of Delhi."
+     },
+     {
+      "from_s": 24,
+      "to_s": 43,
+      "layout": "graphic_full",
+      "what": "Animated scene in the Sultan's palace where the letter is negotiated."
+     },
+     {
+      "from_s": 43,
+      "to_s": 52,
+      "layout": "graphic_full",
+      "what": "Map showing Genghis Khan leaving due to heat and later Mongol raids."
+     },
+     {
+      "from_s": 52,
+      "to_s": 144,
+      "layout": "graphic_full",
+      "what": "Series of cartoon character interactions depicting Delhi's Sultans, price fixing, and military defense."
+     },
+     {
+      "from_s": 144,
+      "to_s": 221,
+      "layout": "graphic_full",
+      "what": "Map and cartoon sequences showing the ultimate defeat of the Mongols and the rise of the Mughal Empire."
+     }
+    ],
+    "first_2s": "An animated map highlighting China, Persia, and Russia as conquered territories while text flashes 'MONGOLS CONQUERED'.",
+    "hook_mechanic": "Posing a historical mystery about an unstoppable empire failing at India's doorstep.",
+    "graphics_style": "Vector illustrations and 2D animated historical maps with bright primary colors and cartoon characters.",
+    "caption_style": "Large bold yellow text with black outlines, centered at the bottom, highlighting key words with pop-up animation.",
+    "cuts_per_10s": 4.5,
+    "sound": "Upbeat comedic background music paired with subtle cartoon sound effects and clear voiceover narration.",
+    "why_it_holds": "Fast narrative pacing, humorous character animations, and a compelling underdog story about defeating the Mongols.",
+    "fits_podcast_clips": false,
+    "recipe": "Use graphic_full with continuous animated maps and cartoon character skits to visually narrate a historical story."
+   }
+  },
+  {
+   "id": "VMcyP5tyq_k",
+   "url": "https://www.youtube.com/shorts/VMcyP5tyq_k",
+   "title": "How Roman Swords Broke a Wall of 20 Foot Pikes",
+   "channel": "War From Above",
+   "niche": "history animation",
+   "views": 3608158,
+   "subs": 11000,
+   "age_days": 10.2,
+   "duration": 70,
+   "outlier": 3387.9,
+   "analysis": {
+    "format_name": "Historical battle animation breakdown",
+    "one_line": "An animated historical battle narrative detailing how Roman legions defeated the Macedonian phalanx.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 7.0,
+      "layout": "graphic_full",
+      "what": "3D animated simulation of Roman soldiers facing the Macedonian phalanx with kinetic text overlays."
+     },
+     {
+      "from_s": 7.0,
+      "to_s": 33.0,
+      "layout": "graphic_full",
+      "what": "Overhead map view and close-up battle simulations of the Battle of Pydna with troop counts and animated spear formations."
+     },
+     {
+      "from_s": 33.0,
+      "to_s": 69.0,
+      "layout": "graphic_full",
+      "what": "Animated sequence showing the phalanx breaking on uneven terrain, Roman squads exploiting gaps, and destroying the formation."
+     }
+    ],
+    "first_2s": "An epic 3D cinematic view of Roman soldiers charging toward a massive wall of Macedonian pikes with bold yellow kinetic captions.",
+    "hook_mechanic": "Posing an irresistible historical paradox: how the ultimate conquering army couldn't even swing their swords.",
+    "graphics_style": "High-end 3D historical battle engine simulation with clean overhead tactical overlays, red and blue army banners, and clear numerical annotations.",
+    "caption_style": "Large, bold sans-serif yellow captions centred on screen with black outline, highlighting 1-3 impactful words at a time.",
+    "cuts_per_10s": 2.5,
+    "sound": "Cinematic orchestral battle score with realistic sound effects of marching feet, weapon clashes, and an authoritative voiceover.",
+    "why_it_holds": "Fascinating historical storytelling combined with smooth, high-quality 3D animations that visually prove the tactical maneuver.",
+    "fits_podcast_clips": false,
+    "recipe": "Use graphic_full with 3D simulation animations and kinetic captions to visually explain a complex historical or strategic narrative."
+   }
+  },
+  {
+   "id": "QAxeFEc2s-w",
+   "url": "https://www.youtube.com/shorts/QAxeFEc2s-w",
+   "title": "Anthropic Says AI Wrote a Yemen Rocket's Software \ud83d\udcbb #yemen  #ai  #anthropic  #rocket  #technology",
+   "channel": "Rainbow Lab Films",
+   "niche": "AI tools",
+   "views": 536896,
+   "subs": 3730,
+   "age_days": 2.6,
+   "duration": 52,
+   "outlier": 3363.3,
+   "analysis": {
+    "format_name": "ai_investigative_story",
+    "one_line": "An animated narrative detailing how a Yemeni weapons cell used Claude AI to program a rocket's flight software.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 6.0,
+      "layout": "graphic_full",
+      "what": "3D animated scene of a man programming a laptop in front of an open door showing a desert landscape with a rocket launcher."
+     },
+     {
+      "from_s": 6.0,
+      "to_s": 17.0,
+      "layout": "graphic_full",
+      "what": "3D animated shots showing multiple laptops running code, hardware setups, and a smartphone on a workbench."
+     },
+     {
+      "from_s": 17.0,
+      "to_s": 27.0,
+      "layout": "graphic_full",
+      "what": "Animated sequences showing prompts on a laptop screen, safety filters, and a rocket launch that explodes mid-air."
+     },
+     {
+      "from_s": 27.0,
+      "to_s": 35.0,
+      "layout": "graphic_full",
+      "what": "Close-up of the operator interacting with the laptop, reviewing flight logs, and Anthropic banning the account."
+     },
+     {
+      "from_s": 35.0,
+      "to_s": 47.0,
+      "layout": "graphic_full",
+      "what": "Shots of trajectory simulators on computer monitors and a world map highlighting Yemen and a 1200-mile range."
+     },
+     {
+      "from_s": 47.0,
+      "to_s": 52.0,
+      "layout": "graphic_full",
+      "what": "Wide shot of the man at the desk typing on the laptop as the scene loops or concludes."
+     }
+    ],
+    "first_2s": "A 3D animated character sitting at a desk with a laptop, typing code while a desert rocket launch scene is visible through an open door.",
+    "hook_mechanic": "Starting with a high-stakes geopolitical and technological claim about AI being used to program weapons, instantly creating curiosity and tension.",
+    "graphics_style": "High-end 3D animated environments and simulations with realistic lighting, earth tones, and clean UI overlays.",
+    "caption_style": "Large, bold, yellow and white kinetic text centered on the screen with word-by-word highlighting.",
+    "cuts_per_10s": 4.5,
+    "sound": "Clear, authoritative voiceover narration paired with subtle ambient sound effects and dramatic musical undertones.",
+    "why_it_holds": "The combination of cinematic 3D animations, fast pacing, and a compelling real-world investigative narrative keeps viewers glued to the screen.",
+    "fits_podcast_clips": false,
+    "recipe": "Use graphic_full with cinematic 3D animations and dynamic kinetic text to visually illustrate a compelling investigative story or news piece."
+   }
+  },
+  {
+   "id": "1u_Kv9cJeI8",
+   "url": "https://www.youtube.com/shorts/1u_Kv9cJeI8",
+   "title": "Bro has A Golden Heart \ud83e\udd79 #mindset #selfimprovement #motivation #discipline",
+   "channel": "Zaxkai Remix",
+   "niche": "self improvement",
+   "views": 3761977,
+   "subs": 35200,
+   "age_days": 6.0,
+   "duration": 56,
+   "outlier": 3349.7,
+   "analysis": {
+    "format_name": "Split Screen Storytelling Short",
+    "one_line": "Emotional storytelling video featuring a split-screen layout with an AI-generated or enhanced narrative on top and a reacting skeleton graphic on the bottom.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 5.0,
+      "layout": "split",
+      "what": "Top video shows a man giving money to a homeless man while bottom shows a skeleton graphic."
+     },
+     {
+      "from_s": 5.0,
+      "to_s": 12.0,
+      "layout": "split",
+      "what": "Man sets up a telescope in front of the homeless man to look at the Statue of Liberty."
+     },
+     {
+      "from_s": 12.0,
+      "to_s": 20.0,
+      "layout": "split",
+      "what": "Close up of the telescope view and creating a sign reading 'See the Statue of Liberty Up Close! $2 per View'."
+     },
+     {
+      "from_s": 20.0,
+      "to_s": 29.0,
+      "layout": "split",
+      "what": "Man placing the sign down next to the homeless man and leaving him to run the business."
+     },
+     {
+      "from_s": 29.0,
+      "to_s": 39.0,
+      "layout": "split",
+      "what": "People lining up and paying to use the telescope, generating income for the homeless man."
+     },
+     {
+      "from_s": 39.0,
+      "to_s": 44.0,
+      "layout": "split",
+      "what": "Close up shot of money piling up in the bowl."
+     },
+     {
+      "from_s": 44.0,
+      "to_s": 55.0,
+      "layout": "split",
+      "what": "Transition to an ice cream shop where the same older man is now working behind the counter."
+     }
+    ],
+    "first_2s": "A man drops money into a bowl held by an elderly homeless man on a boardwalk, with a skeleton graphic at the bottom.",
+    "hook_mechanic": "Emotional narrative storytelling combined with a curious setup involving a telescope and a business sign.",
+    "graphics_style": "AI-generated cinematic visual filter with enhanced contrast and colors, featuring a reactive skeleton animation at the bottom.",
+    "caption_style": "Simple top banner text stating 'Subscribe now or stay unsuccessful and ordinary' with an emoji.",
+    "cuts_per_10s": 3.0,
+    "sound": "Melodic, emotional background remix music.",
+    "why_it_holds": "The emotional transformation arc and the curiosity of how the telescope business will help the homeless man keep viewers engaged until the end.",
+    "fits_podcast_clips": false,
+    "recipe": "split screen with storytelling footage on top and a reaction graphic or meme animation on the bottom."
+   }
+  }
+ ],
+ "contrasts": [
+  {
+   "hit": "https://www.youtube.com/shorts/BH923G_PuMw",
+   "hit_views": 2136778,
+   "flop": "https://www.youtube.com/shorts/KCXTspuWMAQ",
+   "flop_views": 1495,
+   "niche": "history animation",
+   "hit_does": "Video 1 starts directly with the suspenseful animation of a secret tattoo on a servant's head, instantly raising a hook (a mystery about a revolt) that engages viewers.",
+   "flop_does": "Video 2 starts with a mundane historical statement about Chicago lifting brick buildings, lacking an immediate visual or narrative hook to catch viewer interest.",
+   "difference_that_matters": "Video 1 hooks the viewer instantly with a high-stakes visual mystery (tattooing a secret message on a servant's head), whereas Video 2 starts with a dry, educational statement.",
+   "rule": "Start the video with an immediate narrative hook and high-stakes visual mystery instead of an educational introduction."
+  },
+  {
+   "hit": "https://www.youtube.com/shorts/7kdYqH1VxJI",
+   "hit_views": 1040337,
+   "flop": "https://www.youtube.com/shorts/ywZRsIHyY34",
+   "flop_views": 232,
+   "niche": "self improvement",
+   "hit_does": "The hit immediately starts with an emotionally engaging and relatable concept (POV: That's How Life Works) accompanied by animated visual storytelling, drawing viewers in instantly.",
+   "flop_does": "The flop starts with generic text and abstract scenery without any compelling visual narrative or human element to grab attention.",
+   "difference_that_matters": "Visual storytelling with relatable human scenarios versus abstract footage with text.",
+   "rule": "Start every short with a relatable scenario or visual story in the first two seconds to hook viewers immediately."
+  },
+  {
+   "hit": "https://www.youtube.com/shorts/M0v05PZ9dsg",
+   "hit_views": 2875880,
+   "flop": "https://www.youtube.com/shorts/6_U_KyFSL9E",
+   "flop_views": 3602,
+   "niche": "science explained",
+   "hit_does": "The hit starts with a high-stakes, relatable survival dilemma involving personal danger ('if a power line snaps... your first step could kill you'), paired with an immediate extreme close-up of hazard and rapid voiceover pacing that hooks the viewer instantly.",
+   "flop_does": "The flop starts with a whimsical, niche historical/fantasy kidnapping story ('Greg kidnapped Jim's wife') that lacks immediate personal relevance or suspense for the viewer.",
+   "difference_that_matters": "Immediate personal risk and universal relevance versus abstract storytelling.",
+   "rule": "Hook viewers within the first two seconds by framing the video around a life-or-death scenario or relatable danger rather than niche storytelling."
+  }
+ ]
+}
