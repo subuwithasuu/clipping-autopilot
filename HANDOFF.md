@@ -80,7 +80,7 @@ Owner's limits: Claude usage, a fanless MacBook Air M5 16 GB that heats, power c
    banner + word-pop yellow captions), zoom_hook (tiny-text zoom hook + word-pop green). produce.py picks one per clip
    weighted per campaign from state/look_weights.json, passes `render.py --look`, stores `look` on the queue item;
    learn.py nudges per-campaign look weights (2 mature clips per look, 0.5-2.0). Sample: work/look_test/.
-   zoom_hook not rendered yet. pop_banner sample APPROVED by owner 2026-12-03 (QC 0 fails). Task 01 steps 1-4 (easing, depth, new beats) still open.
+   pop_banner APPROVED by owner 2026-12-03 (QC 0 fails). zoom_hook rendered (QC pass, 2 warns: weak frame 0) - owner: keep, let views decide. Task 01 steps 1-4 (easing, depth, new beats) still open.
 6. DONE: IG reel DfRkwRHI0QP = ad for "Graphify" (codebase -> knowledge graph, claims 71x fewer tokens). Not
    installed: our usage goes on long chats/screenshots, not code rereads; claude-mem already covers memory. Real
    savers: one item per session, keep START HERE short, no screenshots, smaller model for small checks.
