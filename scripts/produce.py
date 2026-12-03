@@ -25,6 +25,7 @@ import json
 import re
 import subprocess
 import sys
+import time
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -101,7 +102,12 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     tr = ROOT / "work" / f"{vid}.transcript.json"
     if not tr.exists():
         hint = ", ".join((rules.get("creator") or {}).get("names", [])) or (rules.get("campaign") or {}).get("name", "")
-        r = run([PY, "pipeline/transcribe.py", str(mp4), str(tr), "medium.en", hint], timeout=7200)
+        dur = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
+                        timeout=60).stdout.strip() or 0)
+        model = "small.en" if dur > 1800 else "medium.en"   # long sources: ~3x faster, captions still good
+        t0 = time.time()
+        r = run([PY, "pipeline/transcribe.py", str(mp4), str(tr), model, hint], timeout=7200)
+        log(f"  transcribed {dur / 60:.0f} min with {model} in {time.time() - t0:.0f}s")
         if r.returncode:
             st["status"] = "transcribe_failed"; st["error"] = r.stderr[-300:]; return 0
     wdir = ROOT / "work" / name
@@ -125,8 +131,10 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
         out.parent.mkdir(parents=True, exist_ok=True)
         ok = False
         for attempt, style in enumerate([m["hook_style"], "bold_line"][:2]):
+            t0 = time.time()
             r = run([PY, "pipeline/render.py", str(mp4), str(moments), str(i), str(out), "--style", style,
                      "--rules", str(ROOT / "campaigns" / name / "rules.yaml")], timeout=3600)
+            log(f"  rendered {cid} in {time.time() - t0:.0f}s")
             if r.returncode:
                 log(f"  render failed: {r.stderr[-200:]}"); continue
             q = run([PY, "pipeline/frame_qc.py", str(out), "--moment", str(moments), "--index", str(i),

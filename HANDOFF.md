@@ -64,7 +64,11 @@ Owner's limits: Claude usage, a fanless MacBook Air M5 16 GB that heats, power c
    then sleeps until charger; lid closed or a reboot needing login still stops it. TO VERIFY after one night:
    `grep -E "caffeinate|post_and_submit|run done" ~/Library/Logs/clipping-helper.log | tail -30` (hourly runs, no gaps)
    and `pmset -g log | grep -E " Sleep | Wake |caffeinate" | tail -40` (no Sleep during a run). Not yet verified live.
-2. Speed: measure one clip per change; target <=15 min/clip; maybe drop lowpowermode, keep -b only for HyperFrames.
+2. Speed (changed 2026-12-03, NOT measured yet): dropped `taskpolicy -b` for produce (was E-cores only); sources
+   >30 min transcribe with small.en (else medium.en); produce now logs "transcribed N min with X in Ns" and
+   "rendered <id> in Ns" into clipping-helper.log (lines "produce|"). Next: read those numbers after 1-2 runs;
+   if render still slow, look at render.py. lowpowermode=1 on AC is the owner's setting (sudo pmset -c lowpowermode 0
+   is the owner's call if still slow). Target <=15 min/clip. Queue now: 3 new sources need transcription.
 3. Join alerts: recompute joined at alert time; fit >= 0.6; close stale ones.
 4. Verify first live post_next + cr_helper submit in a posting window (watch log), then YouTube phone-issue flow.
 5. docs/tasks/01-graphics-upgrade.md (Hermes or Claude), docs/tasks/02-youtube-api-audit.md.

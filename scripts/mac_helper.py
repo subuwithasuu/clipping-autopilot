@@ -71,8 +71,13 @@ def kick() -> str:
 
 
 def produce() -> str:
-    r = sh(["taskpolicy", "-b", PY, "scripts/produce.py"], timeout=8 * 3600)   # efficiency cores only = much cooler
-    return (r.stdout.strip().splitlines() or ["no output"])[-1]
+    # no `taskpolicy -b`: background QoS pinned it to efficiency cores -> 2.9 h per clip (2026-11-29). macOS throttles
+    # a hot fanless Mac by itself; transcribe still caps at 3 threads.
+    r = sh([PY, "scripts/produce.py"], timeout=8 * 3600)
+    lines = r.stdout.strip().splitlines() or ["no output"]
+    for ln in lines[:-1]:
+        log(f"  produce| {ln}")          # per-stage timings, so speed can be measured from the log
+    return lines[-1]
 
 
 def growth() -> str:
