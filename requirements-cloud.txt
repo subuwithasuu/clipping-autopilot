@@ -1,0 +1,9 @@
+faster-whisper==1.2.1
+numpy
+opencv-python-headless
+pillow
+PyYAML
+python-dotenv
+google-genai
+requests
+jsonschema

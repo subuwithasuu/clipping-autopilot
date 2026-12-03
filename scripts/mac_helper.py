@@ -70,6 +70,11 @@ def kick() -> str:
     return f"tick fresh ({age_h:.1f} h)"
 
 
+def fetch_sources() -> str:
+    r = sh([PY, "scripts/fetch_sources.py"], timeout=3 * 3600)
+    return (r.stdout.strip().splitlines() or ["no output"])[-1]
+
+
 def produce() -> str:
     # no `taskpolicy -b`: background QoS pinned it to efficiency cores -> 2.9 h per clip (2026-11-29). macOS throttles
     # a hot fanless Mac by itself; transcribe still caps at 3 threads.
@@ -141,7 +146,9 @@ def main() -> int:
     step("pull", lambda: sh(["git", "pull", "-q", "--rebase", "--autostash"]).stderr.strip()[:120] or "ok", res)
     step("kick", kick, res)
     on_ac, res["power"] = power.ok()        # heavy work only on charger or battery > 60%
-    if not a.no_produce and sw.get("production") and on_ac:
+    if sw.get("cloud_production") and sw.get("production"):   # GitHub renders; the Mac only fetches sources (YouTube blocks GitHub IPs)
+        step("fetch_sources", fetch_sources, res)
+    elif not a.no_produce and sw.get("production") and on_ac:
         step("produce", produce, res)
     if sw.get("growth_build") and on_ac:
         step("growth", growth, res)

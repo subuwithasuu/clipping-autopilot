@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import fcntl
 import json
+import os
 import random
 import re
 import subprocess
@@ -33,7 +34,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
-PY = str(ROOT / ".venv" / "bin" / "python")
+CLOUD = bool(os.environ.get("CLOUD_PRODUCE"))     # GitHub Actions: sources come from release `sources`, clips go to release `clips`
+PY = sys.executable if CLOUD else str(ROOT / ".venv" / "bin" / "python")
 STATE = ROOT / "state"
 PROD = STATE / "production.json"
 BUFFER = 4                  # ready clips to keep per campaign
@@ -96,6 +98,11 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     src_dir = ROOT / "campaigns" / name / "source"
     src_dir.mkdir(parents=True, exist_ok=True)
     mp4 = src_dir / f"{vid}.mp4"
+    if not mp4.exists() and CLOUD:                       # YouTube blocks GitHub IPs: the Mac uploaded the file (fetch_sources.py)
+        r = run(["gh", "release", "download", "sources", "--pattern", f"{name}__{vid}.mp4", "--dir", str(src_dir), "--clobber"])
+        if r.returncode or not (src_dir / f"{name}__{vid}.mp4").exists():
+            log(f"{name}: source {vid} not uploaded yet (Mac fetch pending)"); return 0
+        (src_dir / f"{name}__{vid}.mp4").rename(mp4)
     if not mp4.exists():
         r = run([str(ROOT / ".venv" / "bin" / "yt-dlp"), "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[ext=mp4]/b",
                  "--merge-output-format", "mp4", "-o", str(mp4), url], timeout=3600)
@@ -127,7 +134,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     lw = {**LOOK_DEFAULT, **load(STATE / "look_weights.json", {}).get(name, {})}   # learned per campaign (learn.py)
     for i, m in enumerate(ms):
         look = random.choices(list(lw), weights=list(lw.values()))[0]
-        ok, why = power.ok()
+        ok, why = (True, "") if CLOUD else power.ok()
         if not ok:                                      # battery dropped: stop between clips, resume later
             log(f"  {why}"); break
         cid = f"{name}_{vid}_{int(m['start'])}"
@@ -160,6 +167,12 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
             qf, item["status"] = STATE / "draft_queue.json", "ready"
         else:
             qf, item["status"] = STATE / "post_queue.json", "ready"
+        if CLOUD:                                        # the runner disappears: keep the clip in the release, post_next fetches it
+            item["file"] = f"work/release/{cid}.mp4"
+            (ROOT / "work").mkdir(exist_ok=True)
+            (ROOT / "work" / f"{cid}.txt").write_text(caption)
+            run(["gh", "release", "upload", "clips", str(out), str(ROOT / "work" / f"{cid}.txt"), "--clobber"])
+            item["uploaded"] = True
         q = load(qf, [])
         q.append(item)
         qf.write_text(json.dumps(q, indent=1))

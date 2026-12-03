@@ -20,6 +20,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import re
 import subprocess
 import sys
@@ -69,7 +70,12 @@ def post_meta(item: dict) -> dict:
     work = ROOT / "work" / "release"
     work.mkdir(parents=True, exist_ok=True)
     mp4, txt = work / f"{item['id']}.mp4", work / f"{item['id']}.txt"
-    subprocess.run(["cp", item["file"], str(mp4)], check=True)
+    if not os.path.exists(os.path.join(ROOT, item["file"])) and item.get("uploaded"):     # made by the cloud producer: file lives in the release
+        gh("release", "download", rel, "--pattern", f"{item['id']}.mp4", "-R", REPO, "--dir", str(work), "--clobber")
+        item["file"] = str(mp4)
+    if os.path.abspath(os.path.join(ROOT, item["file"])) != str(mp4):
+        subprocess.run(["cp", os.path.join(ROOT, item["file"]), str(mp4)], check=True)
+    item["file"] = str(mp4)
     txt.write_text(item["caption"])
     if not gh("release", "view", rel, "-R", REPO, check=False):
         gh("release", "create", rel, "-R", REPO, "--title", rel, "--notes", "clip files", "--prerelease")

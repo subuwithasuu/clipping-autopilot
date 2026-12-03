@@ -73,7 +73,7 @@ def parse(text: str) -> list[dict]:
             c = {"owner": owner, "age": age, "age_days": age_days(age), "title": title, "raw": block}
             if len(block) >= 2 and block[1].startswith("/"):
                 c["used"], c["total"] = money(block[0]), money(block[1])
-                c["clippers"] = int(re.sub(r"\D", "", block[2]) or 0) if len(block) > 2 else 0
+                c["clippers"] = int(money(block[2]) or 0) if len(block) > 2 else 0
                 rate = block[-1]
                 c["rate_text"] = rate
                 nums = [float(x) for x in re.findall(r"\$([\d.]+)", rate)]

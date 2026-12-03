@@ -1,0 +1,60 @@
+name: Cloud produce
+# Renders clips on a free GitHub runner from sources the Mac uploaded to release `sources` (scripts/fetch_sources.py).
+# Only runs when config/autopilot.yaml has cloud_production: true (tick.yml / manual start). ~10 min per clip.
+on:
+  workflow_dispatch:
+    inputs:
+      force:
+        description: "Run even if cloud_production is false (test)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: cloud-produce
+  cancel-in-progress: false
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: Switch
+        id: sw
+        run: |
+          if grep -qE '^cloud_production: *true' config/autopilot.yaml || [ "${{ inputs.force }}" = "true" ]; then echo "on=1" >> $GITHUB_OUTPUT; else echo "cloud_production is off"; fi
+      - uses: actions/setup-python@v5
+        if: steps.sw.outputs.on
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements-cloud.txt}
+      - uses: actions/setup-node@v4
+        if: steps.sw.outputs.on
+        with: {node-version: "22"}
+      - name: Cache models + render browser
+        if: steps.sw.outputs.on
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/huggingface
+            ~/.cache/hyperframes
+            ~/.npm
+          key: render-cache-v1
+      - name: Install
+        if: steps.sw.outputs.on
+        run: pip install -r requirements-cloud.txt
+      - name: Produce
+        if: steps.sw.outputs.on
+        env:
+          CLOUD_PRODUCE: "1"
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python scripts/produce.py --max-clips 2
+      - name: Save queues
+        if: steps.sw.outputs.on
+        run: |
+          git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
+          git add state/post_queue.json state/draft_queue.json state/production.json 2>/dev/null || true
+          git diff --cached --quiet || { git commit -qm "Cloud produce: update queues"; git pull -q --rebase --autostash && git push -q; }

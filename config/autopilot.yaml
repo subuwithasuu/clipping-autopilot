@@ -4,3 +4,4 @@ production: true       # Mac helper makes campaign clips (download, transcribe, 
 growth_build: true     # Mac helper makes growth Reels ahead of time (posting is config/growth.yaml enabled)
 posting: true          # Mac helper posts due clips (US evening) and submits links right away (cr_helper.py)
 campaign_scout: true   # Mac helper reads Content Rewards Discover once a day (cr_helper.py discover)
+cloud_production: false  # true = GitHub Action cloud-produce.yml renders clips; the Mac only fetches sources (scripts/fetch_sources.py). Flip after one tested cloud run.
