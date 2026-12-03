@@ -28,6 +28,13 @@ def clean_w(w):
 def ask(client, prompt, schema):
     """Try each model; on a free-tier rate limit (429) wait once and retry before moving on."""
     last = None
+    if isinstance(prompt, str):                 # tier 1: OmniRoute (skipped silently if no key / not reachable)
+        try:
+            out = ask_omniroute(prompt, schema)
+            if out is not None:
+                return out
+        except Exception as e:  # noqa: BLE001
+            print(f"  omniroute skipped: {str(e)[:80]}", file=sys.stderr)
     for m in MODELS:
         for attempt in range(2):
             try:
@@ -94,6 +101,19 @@ def ask_openai_compat(prompt, schema, name, url, key, model):
         out = json.loads(json.loads(r.read())["choices"][0]["message"]["content"])
     print(f"  used {name} {model}", file=sys.stderr)
     return out
+
+
+def ask_omniroute(prompt, schema):
+    """OmniRoute gateway (OpenAI-compatible). Key: env OMNIROUTE_API_KEY or ~/.omniroute_key (never printed). None = tier unavailable."""
+    key = os.environ.get("OMNIROUTE_API_KEY")
+    if not key:
+        kf = os.path.expanduser("~/.omniroute_key")
+        key = open(kf).read().strip() if os.path.exists(kf) else ""
+    if not key:
+        return None
+    base = os.environ.get("OMNIROUTE_URL", "http://localhost:20128/v1").rstrip("/")
+    return ask_openai_compat(prompt, schema, "omniroute", base + "/chat/completions", key,
+                             os.environ.get("OMNIROUTE_MODEL", "auto"))
 
 
 def ask_local(prompt, schema, model=os.environ.get("LOCAL_MODEL", "qwen3:8b")):

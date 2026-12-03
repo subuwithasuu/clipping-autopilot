@@ -10,7 +10,7 @@
 - Instagram/Facebook reels: no official API for other people's reels -> no scraping (hard rule). Use YouTube Shorts + Gemini, plus owner-pasted links.
 
 ## LLM fallback chain (done in pipeline/pick_moments.ask, used by every script)
-Gemini models -> Groq -> Cerebras -> OpenRouter (free models) -> local Ollama. A provider is used only if its key exists.
+OmniRoute (Mac only until moved to a server) -> Gemini models -> Groq -> Cerebras -> OpenRouter (free models) -> local Ollama. A provider is used only if its key exists.
 Owner adds free keys (each ~2 min, sign up with email): GROQ_API_KEY (console.groq.com), CEREBRAS_API_KEY (cloud.cerebras.ai),
 OPENROUTER_API_KEY (openrouter.ai) with `zsh scripts/set_key.sh NAME`, and as GitHub Secrets for Actions.
 
