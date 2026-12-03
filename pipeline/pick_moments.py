@@ -74,7 +74,7 @@ def _json_schema(s):
 # Add a line + a key to add a provider. Models change often: override with env <KEY>_MODEL if one is retired.
 FREE_PROVIDERS = [
     ("groq", "https://api.groq.com/openai/v1/chat/completions", "GROQ_API_KEY",
-     os.environ.get("GROQ_API_KEY_MODEL", "llama-3.3-70b-versatile")),
+     os.environ.get("GROQ_API_KEY_MODEL", "openai/gpt-oss-120b")),
     ("cerebras", "https://api.cerebras.ai/v1/chat/completions", "CEREBRAS_API_KEY",
      os.environ.get("CEREBRAS_API_KEY_MODEL", "llama-3.3-70b")),
     ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY",
