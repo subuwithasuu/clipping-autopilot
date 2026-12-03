@@ -65,6 +65,10 @@ def gh(*a, check=True) -> str:
     return subprocess.run(["gh", *a], capture_output=True, text=True, check=check, cwd=ROOT).stdout
 
 
+class SkipYT(Exception):
+    pass
+
+
 def post_meta(item: dict) -> dict:
     rel = "clips" if item["kind"] == "campaign" else "growth"
     work = ROOT / "work" / "release"
@@ -136,32 +140,38 @@ def main() -> int:
         print(json.dumps({"would_post": item["id"], "campaign": item["campaign"]})); return 0
     links = post_meta(item)
     yt_failed = False
+    acfg = yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text())
+    api = (ROOT / "secrets" / "youtube_token.json").exists() and acfg.get("youtube_api_upload")   # only after Google's audit
+    manual = bool(acfg.get("youtube_manual_fallback"))      # owner uploads from the phone; OFF by default (owner wants zero manual work)
     try:
+        if not api and not manual:
+            raise SkipYT()
         title = re.split(r"(?<=[.!?])\s", item["caption"].strip())[0][:95]
-        api = (ROOT / "secrets" / "youtube_token.json").exists() and \
-            yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text()).get("youtube_api_upload")   # only after Google's audit
         r = subprocess.run([str(ROOT / ".venv" / "bin" / "python"),
                             "scripts/youtube_api_upload.py" if api else "scripts/youtube_upload.py", item["file"], title,
                             item["caption"]], capture_output=True, text=True, timeout=1200, cwd=ROOT)
         if r.returncode or "youtube.com/shorts/" not in r.stdout:
             raise RuntimeError((r.stderr or r.stdout)[-300:])
         links["youtube"] = r.stdout.strip().splitlines()[-1]
+    except SkipYT:
+        pass                                                # YouTube off until the API audit is approved (docs/youtube-audit-application.md)
     except Exception as e:  # noqa: BLE001
         yt_failed = True
         (STATE / "youtube_problem.txt").write_text(f"{now.isoformat()} {item['id']}: {e}")
-        rel = "clips" if item["kind"] == "campaign" else "growth"
-        thumb = ROOT / "work" / "release" / f"{item['id']}_thumb.jpg"      # thumbnail = the hook frame (frame 0)
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", item["file"], "-frames:v", "1", "-q:v", "2", str(thumb)])
-        if thumb.exists():
-            gh("release", "upload", rel, str(thumb), "-R", REPO, "--clobber", check=False)
-        yq = load(STATE / "youtube_manual.json", [])
-        tags = " ".join(w for w in item["caption"].split() if w.startswith("#"))[:300]
-        yq.append({"id": item["id"], "campaign": item["campaign"], "kind": item["kind"], "status": "waiting",
-                   "download": f"https://github.com/{REPO}/releases/download/{rel}/{item['id']}.mp4",
-                   "thumbnail": f"https://github.com/{REPO}/releases/download/{rel}/{item['id']}_thumb.jpg",
-                   "title": (re.split(r"(?<=[.!?])\s", item["caption"].strip())[0][:90] + " #Shorts"),
-                   "description": item["caption"], "tags": tags, "posted_at": now.isoformat(timespec="minutes")})
-        (STATE / "youtube_manual.json").write_text(json.dumps(yq, indent=1))
+        if manual:
+            rel = "clips" if item["kind"] == "campaign" else "growth"
+            thumb = ROOT / "work" / "release" / f"{item['id']}_thumb.jpg"      # thumbnail = the hook frame (frame 0)
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", item["file"], "-frames:v", "1", "-q:v", "2", str(thumb)])
+            if thumb.exists():
+                gh("release", "upload", rel, str(thumb), "-R", REPO, "--clobber", check=False)
+            yq = load(STATE / "youtube_manual.json", [])
+            tags = " ".join(w for w in item["caption"].split() if w.startswith("#"))[:300]
+            yq.append({"id": item["id"], "campaign": item["campaign"], "kind": item["kind"], "status": "waiting",
+                       "download": f"https://github.com/{REPO}/releases/download/{rel}/{item['id']}.mp4",
+                       "thumbnail": f"https://github.com/{REPO}/releases/download/{rel}/{item['id']}_thumb.jpg",
+                       "title": (re.split(r"(?<=[.!?])\s", item["caption"].strip())[0][:90] + " #Shorts"),
+                       "description": item["caption"], "tags": tags, "posted_at": now.isoformat(timespec="minutes")})
+            (STATE / "youtube_manual.json").write_text(json.dumps(yq, indent=1))
     stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     camp_dir = ROOT / "campaigns" / (item["campaign"] if item["kind"] == "campaign" else "_growth")
     camp_dir.mkdir(exist_ok=True)
