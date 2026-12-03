@@ -70,5 +70,53 @@
    }
   ],
   "face_share": 0.0
+ },
+ {
+  "id": "growth_20261203-1632",
+  "topic": "Apple's Custom Silicon Strategy",
+  "hook": "Apple's chip gamble paid off big time.",
+  "file": "/Users/shubhamkandpal/pro edit/clipping-autopilot/work/growth/20261203-1632/reel.mp4",
+  "caption_file": "/Users/shubhamkandpal/pro edit/clipping-autopilot/work/growth/20261203-1632/caption.txt",
+  "status": "ready",
+  "created": "20261203-1632",
+  "segments": [
+   {
+    "t": 0.0,
+    "end": 2.84,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 2.84,
+    "end": 5.6,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 5.6,
+    "end": 9.82,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 9.82,
+    "end": 10.82,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 10.82,
+    "end": 15.36,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 15.36,
+    "end": 16.36,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 16.36,
+    "end": 19.64,
+    "layout": "kinetic_text"
+   }
+  ],
+  "face_share": 0.0,
+  "look": "clean_blue"
  }
 ]

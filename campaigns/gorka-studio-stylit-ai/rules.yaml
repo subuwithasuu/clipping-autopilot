@@ -1,0 +1,62 @@
+campaign:
+  name: Stylit AI Outfit App
+  url: https://contentrewards.com/c/campaigns/27373fdf-e0f4-436e-a420-1102914639f4
+  joined_on: '2026-12-03'
+  approved_by_owner: true
+  created_by: cr_helper rules (Gemini) - check once
+creator:
+  name: Gorka Studio
+  about: Gorka Studio launched 1 campaign, making fashion, outfit, or app content and offering creator Discord for
+    scripts, examples, and coaching.
+  names:
+  - Stylit
+  - Stylit AI Outfit App
+format:
+  allowed_layouts:
+  - speaker_full
+  - speaker_card
+  - pip
+  face_min_share: 0.55
+  notes: 'Hook in the first 2 seconds. Proven formats: iMessage prank to a parent. Dream Closet IRL (the Clueless
+    computer), Nothing to Wear rescue. Say or show "Stylit" in the video and write "Stylit" in the caption. If any
+    part is AI-generated, turn on the platform''s AI label. Original content only.'
+payout:
+  rate_per_1k_views_usd: 3.0
+  budget_total_usd: 4949.0
+  budget_left_usd: 3407.0
+  min_payout_usd: 3.0
+  max_payout_per_clip_usd: 1000.0
+  pays_countries: []
+sources:
+  video_list: []
+  provided_files:
+  - Stylit_format_iMessage_prank.mp4
+  - Stylit_format_dream_closet_IRL.mp4
+  authorising_text: 'Join our creator Discord for scripts, examples and coaching: discord.gg/eEgW54zdKD'
+platforms_allowed:
+- Instagram
+- YouTube
+workflow:
+  drafts_need_preapproval: false
+  submit_link_after_posting: true
+audience:
+  target: US / tier-1 viewers
+clip:
+  min_seconds: 15
+  max_seconds: 90
+  required_mentions: []
+  required_hashtags: []
+  caption_style: write "Stylit" in the caption
+  banned_styles:
+  - reposts
+  - fake reviews
+  - fake testimonials
+  - competitor apps on screen
+  hook_styles_allowed:
+  - cold_open
+  - bold_line
+  - open_loop
+questions_for_owner:
+- Where are the full source video links located for clipping since only asset files and no YouTube source video
+  links were provided on the page?
+- What are the minimum and maximum video duration limits in seconds?
