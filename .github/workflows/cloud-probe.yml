@@ -1,0 +1,20 @@
+name: Cloud probe
+# Experiment: can a free GitHub runner download a source video and run the render tools? (decides cloud production)
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install yt-dlp
+      - name: yt-dlp download test
+        run: yt-dlp -f "worst[height>=360]" --max-filesize 30M -o probe.mp4 "https://youtu.be/8JMrfSFQdpo" 2>&1 | tail -8
+      - name: render tools
+        run: |
+          nproc; free -g | head -2
+          ffmpeg -version | head -1
+          node -v
+          npx --yes hyperframes --version 2>&1 | tail -2
