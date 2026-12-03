@@ -47,6 +47,7 @@ jobs:
         if: steps.sw.outputs.on
         env:
           CLOUD_PRODUCE: "1"
+          WHISPER_THREADS: "4"
           GH_TOKEN: ${{ github.token }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
