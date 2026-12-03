@@ -89,9 +89,9 @@ Owner's limits: Claude usage, a fanless MacBook Air M5 16 GB that heats, power c
    hourly lines; cause unknown - lid/sleep or long produce). Posting window opens 22:30 IST tonight: next check = tail
    ~/Library/Logs/clipping-helper.log after it (expect post_and_submit with a real post). Speed numbers still not read.
 8. 2026-12-03 COMPETITOR BENCHMARK: docs/competitor-benchmark.md. Rivals open on footage + a black headline bar held
-   all clip; ours opened on a dark text card. New look `headline_bar` (hf_clip.LOOKS: face_first + bar) is OPT-IN:
-   NOT in produce.py LOOK_DEFAULT until the owner approves work/look_test/benchmark_side_by_side.jpg. On approval:
-   add "headline_bar": 1.0 (or higher) to LOOK_DEFAULT. Open gaps: no music/SFX, no real B-roll/arrows.
+   all clip; ours opened on a dark text card. New look `headline_bar` (hf_clip.LOOKS: face_first + bar) APPROVED by owner 2026-12-03:
+   in produce.py LOOK_DEFAULT at weight 1.5 (others 1.0); learn.py adjusts per campaign from views.
+   Open gaps: no music/SFX, no real B-roll/arrows.
    trend_scout.py now also scans rival clippers per joined campaign (`--rivals`, creator.names[0], own channel
    skipped) -> state/trends/<date>.json "rivals" + .md table; trends.yml runs every 3 days.
 7. Weekly Claude usage plan: one short "check + fix" session per day max; heavy building only right after reset.

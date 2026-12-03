@@ -38,7 +38,7 @@ STATE = ROOT / "state"
 PROD = STATE / "production.json"
 BUFFER = 4                  # ready clips to keep per campaign
 LOCK = ROOT / "work" / ".produce.lock"
-LOOK_DEFAULT = {"clean_blue": 1.0, "pop_banner": 1.0, "zoom_hook": 1.0}   # pipeline/hf_clip.LOOKS
+LOOK_DEFAULT = {"clean_blue": 1.0, "pop_banner": 1.0, "zoom_hook": 1.0, "headline_bar": 1.5}   # owner-approved 2026-12-03; pipeline/hf_clip.LOOKS
 
 
 def log(msg: str) -> None:

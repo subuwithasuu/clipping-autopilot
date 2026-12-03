@@ -42,11 +42,11 @@ Wider business/psychology podcast pages: not scanned this time (Gemini 503 overl
 Not a gap: pacing. Measured cuts per 10 s: rivals 1.0-3.6, ours 2.1-3.2. Caption style is also close (word pop,
 yellow/green key words). Length: rivals 13-28 s, ours 18-45 s: fine.
 
-## What changed in the engine (opt-in until the owner approves)
+## What changed in the engine (owner approved 2026-12-03, in rotation at weight 1.5)
 
 New look `headline_bar` in pipeline/hf_clip.LOOKS (fixes gaps 1 + 2):
 - `face_first`: an opening kinetic_text card becomes speaker_full, so the speaker is on frame 0.
 - `bar`: solid black 330 px headline bar for the whole clip, Anton 82 px, last 2 words + numbers in yellow;
   the video shifts down 200 px under it so the face is not covered (bottom stays black, like the rivals).
-- Not in produce.py LOOK_DEFAULT yet: no real clip uses it until the owner says yes.
+- In produce.py LOOK_DEFAULT (1.5); learn.py tunes it per campaign.
 Sample: work/look_test/headline_bar.mp4, side-by-side: work/look_test/benchmark_side_by_side.jpg.
