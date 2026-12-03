@@ -9,7 +9,8 @@ Each run (a lock stops overlapping runs; every step is independent, so one failu
   5. youtube login check: if the helper Chrome is logged out, note it (health emails the owner, once a day)
   6. commit + push state, write a heartbeat (state/mac_heartbeat.json) so health.py can tell the helper is alive
 Log: ~/Library/Logs/clipping-helper.log
-Posting + link submission run in the Claude task `clipping-post-approved` (it needs Chrome for Content Rewards).
+Keeps the Mac awake (caffeinate -i -w <pid>) only for the length of a run; posting + submit run here (post_next.py,
+cr_helper.py submit) in the posting windows.
 
   .venv/bin/python scripts/mac_helper.py            # one run
   .venv/bin/python scripts/mac_helper.py --no-produce
@@ -19,6 +20,7 @@ from __future__ import annotations
 import argparse
 import fcntl
 import json
+import os
 import subprocess
 import sys
 import time
@@ -121,6 +123,10 @@ def main() -> int:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
     except BlockingIOError:
         log("previous run still going"); return 0
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import power
+    awake = power.keep_awake(os.getpid())   # no idle sleep while this run works (produce/post/submit/...); ends with it
+    log(f"caffeinate -i held (pid {awake.pid})" if awake else "caffeinate missing: Mac may sleep mid-run")
     if not network():
         log("no network"); return 0
     import yaml
@@ -128,8 +134,6 @@ def main() -> int:
     res: dict = {}
     step("pull", lambda: sh(["git", "pull", "-q", "--rebase", "--autostash"]).stderr.strip()[:120] or "ok", res)
     step("kick", kick, res)
-    sys.path.insert(0, str(ROOT / "scripts"))
-    import power
     on_ac, res["power"] = power.ok()        # heavy work only on charger or battery > 60%
     if not a.no_produce and sw.get("production") and on_ac:
         step("produce", produce, res)
@@ -154,6 +158,8 @@ def main() -> int:
             "commit", "-q", "-m", "mac helper: state"])
         sh(["git", "pull", "-q", "--rebase", "--autostash"])
         sh(["git", "push", "-q"])
+    if awake:
+        awake.terminate()
     log("run done")
     return 0
 

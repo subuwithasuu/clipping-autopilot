@@ -19,3 +19,14 @@ def ok() -> tuple[bool, str]:
     if pct > MIN_BATTERY:
         return True, f"battery {pct}% (> {MIN_BATTERY}%)"
     return False, f"battery {pct}% <= {MIN_BATTERY}%: clip-making paused until the charger is connected"
+
+
+def keep_awake(pid: int):
+    """Hold a macOS 'no idle sleep' assertion (caffeinate -i) until process `pid` exits, so the Mac cannot fall asleep
+    mid-job (battery profile has sleep=1). Display may still sleep; the assertion dies with the helper run, so the Mac
+    sleeps normally between runs. Returns the Popen (or None if caffeinate is missing)."""
+    try:
+        return subprocess.Popen(["caffeinate", "-i", "-w", str(pid)],
+                                stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except FileNotFoundError:
+        return None
