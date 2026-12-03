@@ -1,3 +1,71 @@
+# START HERE (updated 2026-12-03 08:15 IST) — read this block first, then the rest of the file
+
+## Where we are (verified 2026-12-03)
+- Everything is BUILT and pushed: Mac helper (launchd com.scalemindsetdaily.cliphelper, hourly) does produce -> post ->
+  submit -> drafts -> discover -> new-campaign rules (Gemini) -> health -> GitHub-issue alerts -> daily report.
+  GitHub Actions: metrics, learn, trends, research brain, engage (comment replies), health, tick (cron-job.org hourly).
+- Joined campaigns: jason-wojo, boxabl, dr-guillaume-dulude (rules auto-made from its Google-Doc brief, 2 videos).
+- Switches (config/autopilot.yaml): production, growth_build, posting, campaign_scout = all ON. growth.yaml enabled.
+- Posting windows (config/posting.yaml): US 12-14 + 17-19 ET = 22:30-00:30 and 03:30-05:30 IST.
+- REAL RESULT SO FAR: only clip 1 (Wojo) is posted (IG+FB+YT, Nov 28). Nothing posted since.
+  Queues: post_queue = wojo_clip_2, wojo_clip_3 (approved) + 1 BOXABL clip (ready); growth_queue 1 ready.
+- Owner's Claude Pro limits are the bottleneck (weekly ran out Nov 29 -> reset Dec 3 01:30). Keep sessions SHORT.
+- Hermes Agent (fallback chat) is on Google AI Studio key in its own project "Hermes"; use gemini-3.8-flash
+  (gemini-flash-latest gave 503 overload). Local qwen3:8b can't run Hermes (needs 64K context, 16 GB Mac can't).
+
+## Why nothing posted (diagnosed 2026-12-03) — FIX FIRST
+1. Mac helper did not run from 2026-11-29 19:17 to 2026-12-03 07:56. pmset battery profile has `sleep 1` (sleeps
+   after 1 min on battery). Owner left it unplugged at 70-75% battery -> Mac slept -> no production, no posting.
+   On AC, sleep=0 works. Options: owner keeps it plugged (simplest), or `sudo pmset -b sleep 0` while battery >60%
+   is NOT possible natively -> keep plugged; or a caffeinate/assertion held by mac_helper while it works
+   (`caffeinate -i -w <pid>` around produce/post) — implement this: it keeps the Mac awake ONLY while a job runs.
+2. Production far too slow: 1 clip in 10,343 s (2.9 h). Causes: taskpolicy -b (efficiency cores only) +
+   lowpowermode on AC + cpu_threads=3 + long BOXABL source. Need balance: keep -b only for render, or drop
+   lowpowermode; transcribe with small.en for long sources; cache transcripts. Target <= 15 min per clip.
+3. Old Claude posting task (clipping-post-approved, v1) also never ran (Claude app offline). It is now redundant;
+   post_next.py on the Mac does posting. Disable it or leave (post_next skips already-posted ids).
+4. Owner saw: screen black, then the helper Chrome window opened the 3-campaigns page and closed; CPU "idle 90-99%".
+   That was cr_helper (discover/rules) running after wake — normal. The stall was the sleep above.
+
+## Owner wants (unchanged goal, from the first prompts)
+Fully automatic clipping business: hunt best campaigns (high budget, many days, low competition, likely viral),
+owner only taps Join; system reads rules, makes premium trend-driven clips (motion graphics, psychology hooks),
+posts, submits links within 30 min, learns from views/flops, emails only when needed. Many campaigns, no babysitting.
+Owner's limits: Claude usage, a fanless MacBook Air M5 16 GB that heats, power cuts in India, no TikTok.
+
+## Mistakes made in the 2026-11-28/29 session (do NOT repeat)
+- Burned Claude usage on long chats, re-rendering test reels and screenshots. Owner explicitly said: build systems,
+  don't make test videos. Use Bash + short checks; render only when needed; small contact sheets at 0.4-0.6 scale.
+- Shipped features "untested live": cr_helper thought it was logged in because /c/discover is public (fixed to
+  /c/campaigns); joined-campaign cards are buttons not links (fixed: click "View campaign"); briefs live in Google
+  Docs (fixed: export?format=txt). LESSON: test every browser step against the REAL page before saying "done".
+- Told the owner "fully automated" before the Mac power/sleep behaviour was verified. LESSON: verify a full night
+  (pmset -g log, helper log) before claiming autonomy.
+- Over-cooled the Mac (efficiency cores + low power + 3 threads) without measuring speed -> 2.9 h per clip.
+  LESSON: change one thing, measure, then decide.
+- Join alerts are noisy and stale: Dulude still shown "worth joining" after joining (ranking computed before join;
+  GitHub-side alert uses old ranking), and off-niche campaigns (Card Breaks, Eneba, fit 0.35) pass score>=10.
+  FIX: recompute `joined` at alert time from campaigns/*/rules.yaml urls; require fit >= 0.6 for join alerts.
+- Google blocks sign-in inside Playwright Chrome. Do NOT try to hide automation (refused as detection evasion).
+  Content Rewards login works with EMAIL + 6-digit code in the helper window, not "Continue with Google".
+  YouTube helper upload is impossible -> YouTube = phone upload from the email (issue) until API audit (task 02).
+- Auto-mode classifier blocks: run_scheduled_task for email-sending tasks, widening unattended posting via
+  update_scheduled_task. Don't work around; tell the owner.
+- Keys pasted in the wrong place twice (a token at the "Press Enter" prompt; a Gemini key at the shell prompt).
+  LESSON: when a script prompts, tell the owner the exact prompt text to wait for; clean shell history after.
+- Owner gets confused by long multi-step messages. Give ONE action per message, exact button names, short lines.
+
+## Next steps, in order (short session each)
+1. Mac awake only while working: wrap produce/post/submit in `caffeinate -i` (mac_helper), keep battery rule
+   (AC or >60%). Tell owner: keep it plugged 16:30-05:30. Verify with pmset -g log after one night.
+2. Speed: measure one clip per change; target <=15 min/clip; maybe drop lowpowermode, keep -b only for HyperFrames.
+3. Join alerts: recompute joined at alert time; fit >= 0.6; close stale ones.
+4. Verify first live post_next + cr_helper submit in a posting window (watch log), then YouTube phone-issue flow.
+5. docs/tasks/01-graphics-upgrade.md (Hermes or Claude), docs/tasks/02-youtube-api-audit.md.
+6. Owner sent an IG reel about avoiding the Claude 5-hour limit (https://www.instagram.com/reel/DfRkwRHI0QP/) —
+   not reviewed yet (Chrome extension was disconnected). Check it (transcribe/frames) and apply what's valid.
+7. Weekly Claude usage plan: one short "check + fix" session per day max; heavy building only right after reset.
+
 # HANDOFF: clipping-autopilot (2026-11-28)
 
 Read this first, then docs/YOUR_TURN.md, config/*.yaml, campaigns/*/rules.yaml. Memory notes:
