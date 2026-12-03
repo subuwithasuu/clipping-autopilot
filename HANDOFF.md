@@ -84,6 +84,10 @@ Owner's limits: Claude usage, a fanless MacBook Air M5 16 GB that heats, power c
 6. DONE: IG reel DfRkwRHI0QP = ad for "Graphify" (codebase -> knowledge graph, claims 71x fewer tokens). Not
    installed: our usage goes on long chats/screenshots, not code rereads; claude-mem already covers memory. Real
    savers: one item per session, keep START HERE short, no screenshots, smaller model for small checks.
+8. 2026-12-03 13:30 check (main clipping session): ~/scripts/tmp/clip_mistakes.txt was EMPTY (nothing to merge). Helper run 12:57 live,
+   caffeinate held (pids 898/905), bridge logged; a produce render is running now (hyperframes 13:28). Log gap 08:58->12:57 (no
+   hourly lines; cause unknown - lid/sleep or long produce). Posting window opens 22:30 IST tonight: next check = tail
+   ~/Library/Logs/clipping-helper.log after it (expect post_and_submit with a real post). Speed numbers still not read.
 7. Weekly Claude usage plan: one short "check + fix" session per day max; heavy building only right after reset.
 
 # HANDOFF: clipping-autopilot (2026-11-28)
