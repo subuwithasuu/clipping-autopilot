@@ -69,7 +69,7 @@ Owner's limits: Claude usage, a fanless MacBook Air M5 16 GB that heats, power c
    "rendered <id> in Ns" into clipping-helper.log (lines "produce|"). Next: read those numbers after 1-2 runs;
    if render still slow, look at render.py. lowpowermode=1 on AC is the owner's setting (sudo pmset -c lowpowermode 0
    is the owner's call if still slow). Target <=15 min/clip. Queue now: 3 new sources need transcription.
-3. Join alerts: recompute joined at alert time; fit >= 0.6; close stale ones.
+3. DONE 2026-12-03: alert_issues.py recomputes joined from campaigns/*/rules.yaml at alert time and needs fit >= 0.6; Dulude/Eneba/Card Breaks issues closed. TradeLens (fit 0.6, slideshows) still alerts.
 4. Verify first live post_next + cr_helper submit in a posting window (watch log), then YouTube phone-issue flow.
 5. docs/tasks/01-graphics-upgrade.md (Hermes or Claude), docs/tasks/02-youtube-api-audit.md.
 6. DONE: IG reel DfRkwRHI0QP = ad for "Graphify" (codebase -> knowledge graph, claims 71x fewer tokens). Not

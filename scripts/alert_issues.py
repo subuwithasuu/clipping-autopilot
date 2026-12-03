@@ -44,7 +44,11 @@ def problems() -> list[dict]:
                         "fix": "Open contentrewards.com > Drafts > Submit link for each URL (the 30-minute rule)."})
     rk = sorted((ROOT / "state" / "campaigns").glob("ranking-*.json"))
     if rk:                                   # join-worthy campaigns (joining stays the owner's one tap)
+        # recompute "joined" now: the ranking can predate a join (Dulude kept alerting after it was joined)
+        joined = [f.parent.name for f in (ROOT / "campaigns").glob("*/rules.yaml") if not f.parent.name.startswith("_")]
         for c in json.loads(rk[-1].read_text())[:15]:
+            if any(j in c["slug"] for j in joined) or c.get("parts", {}).get("fit", 0) < 0.6:
+                continue                     # already ours, or off-niche (fit 0.35 Card Breaks/Eneba hurt the page)
             active = sum(1 for f in (ROOT / "campaigns").glob("*/rules.yaml")
                          if "status: paused" not in f.read_text() and not f.parent.name.startswith("_"))
             if active >= 4:                      # capacity: max 4 active campaigns until the page has followers
