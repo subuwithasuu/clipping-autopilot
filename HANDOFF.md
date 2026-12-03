@@ -102,6 +102,11 @@ Owner's limits: Claude usage, a fanless MacBook Air M5 16 GB that heats, power c
 11. 2026-12-03 DONE: OmniRoute tier 1 in ask(); trend_scout now saves animation_idea/headline_pattern/look per viral Short to
    state/animation_ideas.json and knowledge.digest() feeds the top 5 to the planner (tested: stick-figure race, 3D blocky story).
    GitHub-Actions-only plan + minutes budget in docs/CLOUD_PLAN.md. NEXT: Mac fetch job -> release `sources`; cloud-produce.yml.
+12. 2026-12-03 CLOUD PRODUCER (built, off: autopilot.yaml cloud_production:false): Mac scripts/fetch_sources.py -> release `sources`;
+   .github/workflows/cloud-produce.yml (workflow_dispatch force=true to test) downloads, transcribes (small.en, 4 threads), picks, renders,
+   QCs, uploads clip to release `clips` (item.uploaded) and commits queues; post_next fetches uploaded clips. Run 1: medium.en = 19 min per
+   15-min source (too slow) -> switched to small.en; render+queue still UNVERIFIED in cloud (check next run). Flip the switch after one clean run,
+   then add to tick.yml. Also: docs/PLAYBOOK.md (reusable), animation ideas feed the planner, Groq key set (local + GH secret).
 7. Weekly Claude usage plan: one short "check + fix" session per day max; heavy building only right after reset.
 
 # HANDOFF: clipping-autopilot (2026-11-28)
