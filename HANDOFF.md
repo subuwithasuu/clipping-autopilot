@@ -94,6 +94,9 @@ Owner's limits: Claude usage, a fanless MacBook Air M5 16 GB that heats, power c
    Open gaps: no music/SFX, no real B-roll/arrows.
    trend_scout.py now also scans rival clippers per joined campaign (`--rivals`, creator.names[0], own channel
    skipped) -> state/trends/<date>.json "rivals" + .md table; trends.yml runs every 3 days.
+9. 2026-12-03 13:45: took over all clipping work. Benchmark (docs/competitor-benchmark.md) + headline_bar look DONE. Open gaps: music/SFX bed
+   (needs royalty-free source + per-campaign music rules), real visuals/B-roll over glass cards. health --local = 2 [auto] issues
+   (wojo_clip_2/3 stuck 4+ days) = just the sleep outage; clears if tonight's 22:30 IST post works. needs-you: only TradeLens join (owner's call).
 7. Weekly Claude usage plan: one short "check + fix" session per day max; heavy building only right after reset.
 
 # HANDOFF: clipping-autopilot (2026-11-28)
