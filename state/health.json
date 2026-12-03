@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T05:01+00:00",
+ "checked": "2026-12-03T07:04+00:00",
  "where": "github",
  "ok": false,
  "issues": [
@@ -14,7 +14,7 @@
    "id": "backlog-jason-wojo",
    "who": "auto",
    "title": "2 approved clip(s) waiting in jason-wojo",
-   "detail": "last post 114 h ago; the daily posting task may not be running",
+   "detail": "last post 116 h ago; the daily posting task may not be running",
    "fix": "Check the scheduled task clipping-post-approved and its last run"
   }
  ]
