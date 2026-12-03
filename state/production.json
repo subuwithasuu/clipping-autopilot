@@ -3,7 +3,7 @@
   "sources": {
    "8JMrfSFQdpo": {
     "url": "https://youtu.be/8JMrfSFQdpo",
-    "status": "in_use",
+    "status": "exhausted",
     "clips_made": 1,
     "used_ranges": [
      [
@@ -25,6 +25,19 @@
   },
   "errors": [
    "2026-11-29 19:11 Command '['/Users/shubhamkandpal/pro edit/clipping-autopilot/.venv/bin/python', 'pipeline/transcribe.py', '/Users/shubhamkandpal/pro edit/clipping-autopilot/campaigns/jason-wojo/source/IovzboQ2-tU.mp4"
+  ]
+ },
+ "dr-guillaume-dulude": {
+  "sources": {
+   "nFxbiWD0lpY": {
+    "url": "https://www.youtube.com/watch?v=nFxbiWD0lpY",
+    "status": "new",
+    "clips_made": 0,
+    "used_ranges": []
+   }
+  },
+  "errors": [
+   "2026-12-02 22:10 Command '['/Users/shubhamkandpal/pro edit/clipping-autopilot/.venv/bin/python', 'pipeline/transcribe.py', '/Users/shubhamkandpal/pro edit/clipping-autopilot/campaigns/dr-guillaume-dulude/source/nFxbiW"
   ]
  }
 }

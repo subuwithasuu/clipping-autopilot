@@ -1,15 +1,16 @@
 {
- "at": "2026-11-29T13:46+00:00",
+ "at": "2026-12-03T02:28+00:00",
  "results": {
-  "pull": "Applied autostash.",
-  "kick": "tick fresh (0.8 h)",
-  "produce": "19:11:57 done: 1 new clip(s)",
-  "growth": "queued growth_20261129-1341",
-  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 19:16:24 nothing to submit",
-  "drafts": "19:16:24 no drafts to handle",
+  "pull": "ok",
+  "kick": "tick fresh (0.4 h)",
+  "power": "battery 35% <= 60%: clip-making paused until the charger is connected",
+  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 07:56:57 nothing to submit",
+  "drafts": "07:56:57 no drafts to handle",
   "discover": "-",
+  "new_campaign_rules": "07:57:57 0 new campaign(s) set up",
   "youtube_login": "profile_present",
-  "health": "OK",
+  "health": "3 issue(s):",
+  "daily_report": "not yet",
   "alerts": "5 owner alert(s) active"
  }
 }
