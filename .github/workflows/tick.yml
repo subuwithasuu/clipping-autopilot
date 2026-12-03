@@ -32,7 +32,7 @@ jobs:
           a=$(age metrics.yml); [ "$a" -ge 1380 ] && start metrics.yml "$a"
           a=$(age health.yml);  [ "$a" -ge 360 ]  && start health.yml "$a"
           a=$(age learn.yml);   [ "$dow" = 1 ] && [ "$(date -u +%H)" -ge 4 ] && [ "$a" -ge 8640 ] && start learn.yml "$a"
-          a=$(age trends.yml);  [ "$dow" = 7 ] && [ "$(date -u +%H)" -ge 6 ] && [ "$a" -ge 8640 ] && start trends.yml "$a"
+          a=$(age trends.yml);  [ "$a" -ge 4320 ] && start trends.yml "$a"   # every 3 days
           a=$(age engage.yml);   [ "$a" -ge 170 ] && start engage.yml "$a"
           a=$(age research.yml); [ "$dow" = 7 ] && [ "$(date -u +%H)" -ge 9 ] && [ "$a" -ge 8640 ] && start research.yml "$a"
           echo done

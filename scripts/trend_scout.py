@@ -39,7 +39,8 @@ sys.path.insert(0, str(ROOT / "pipeline"))
 FORMATS = ROOT / "config" / "formats.yaml"
 OUT = ROOT / "state" / "trends"
 YT = "https://www.googleapis.com/youtube/v3"
-NICHES = ["business advice", "entrepreneur podcast", "money tips", "investing explained", "AI tools",
+NICHES = ["podcast clips", "podcast clip business", "clipping viral shorts", "motion graphics explainer",
+          "animated infographic shorts", "kinetic typography shorts", "business advice", "entrepreneur podcast", "money tips", "investing explained", "AI tools",
           "tech explained", "science explained", "history animation", "psychology facts", "self improvement",
           "sales tips", "marketing tips", "real estate", "fitness tips", "motivation speech", "animated explainer"]
 LAYOUTS = ["speaker_full", "graphic_full", "kinetic_text", "speaker_card", "pip", "split", "other"]
