@@ -22,6 +22,7 @@ from __future__ import annotations
 import argparse
 import fcntl
 import json
+import random
 import re
 import subprocess
 import sys
@@ -37,6 +38,7 @@ STATE = ROOT / "state"
 PROD = STATE / "production.json"
 BUFFER = 4                  # ready clips to keep per campaign
 LOCK = ROOT / "work" / ".produce.lock"
+LOOK_DEFAULT = {"clean_blue": 1.0, "pop_banner": 1.0, "zoom_hook": 1.0}   # pipeline/hf_clip.LOOKS
 
 
 def log(msg: str) -> None:
@@ -122,7 +124,9 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     made = 0
     sys.path.insert(0, str(ROOT / "scripts"))
     import power
+    lw = {**LOOK_DEFAULT, **load(STATE / "look_weights.json", {}).get(name, {})}   # learned per campaign (learn.py)
     for i, m in enumerate(ms):
+        look = random.choices(list(lw), weights=list(lw.values()))[0]
         ok, why = power.ok()
         if not ok:                                      # battery dropped: stop between clips, resume later
             log(f"  {why}"); break
@@ -133,7 +137,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
         for attempt, style in enumerate([m["hook_style"], "bold_line"][:2]):
             t0 = time.time()
             r = run([PY, "pipeline/render.py", str(mp4), str(moments), str(i), str(out), "--style", style,
-                     "--rules", str(ROOT / "campaigns" / name / "rules.yaml")], timeout=3600)
+                     "--look", look, "--rules", str(ROOT / "campaigns" / name / "rules.yaml")], timeout=3600)
             log(f"  rendered {cid} in {time.time() - t0:.0f}s")
             if r.returncode:
                 log(f"  render failed: {r.stderr[-200:]}"); continue
@@ -150,7 +154,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
                         + ((rules.get("clip") or {}).get("recommended_hashtags") or [])[:4])
         caption = f"{m.get('title', m['hook_text'])} {mention}\n\n{tags}".strip()
         item = {"id": cid, "campaign": name, "file": str(out), "caption": caption, "hook": m["hook_text"],
-                "hook_style": m["hook_style"], "source": vid, "start": m["start"], "end": m["end"],
+                "hook_style": m["hook_style"], "look": look, "source": vid, "start": m["start"], "end": m["end"],
                 "created": datetime.now(timezone.utc).isoformat(timespec="minutes")}
         if (rules.get("workflow") or {}).get("drafts_need_preapproval"):
             qf, item["status"] = STATE / "draft_queue.json", "ready"

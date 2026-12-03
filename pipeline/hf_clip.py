@@ -75,7 +75,19 @@ CLIP_CSS = """
 .cap .cw.key { color: #93c5fd; }
 .flash { position: absolute; inset: 0; background: #fff; opacity: 0; }
 .progress.top { top: 0; bottom: auto; }
+#banner { position: absolute; left: 70px; right: 70px; top: 180px; display: flex; justify-content: center; }
+#banner span { font-family: Anton; font-size: 64px; line-height: 1.08; text-transform: uppercase; text-align: center;
+  color: #fff; background: rgba(0,0,0,.8); padding: 14px 30px; border-radius: 18px; border-bottom: 8px solid var(--acc); }
+#zoomhook .zbg { position: absolute; inset: 0; background: radial-gradient(120% 70% at 50% 50%, #161a2e 0%, #05060c 100%); }
 """
+
+# Looks = caption + hook skin, picked per clip by scripts/produce.py and learned per campaign by scripts/learn.py
+# (docs/viral-formats.md). pop: spoken word pops (scale + colour) instead of a highlight box.
+LOOKS = {
+    "clean_blue": {"pop": False, "on": "#ffffff", "key": "#93c5fd", "banner": False, "zoom": False},
+    "pop_banner": {"pop": True, "on": "#ffe14d", "key": "#4ade80", "banner": True, "zoom": False},
+    "zoom_hook": {"pop": True, "on": "#4ade80", "key": "#ffe14d", "banner": False, "zoom": True},
+}
 
 
 def esc(s) -> str:
@@ -100,7 +112,8 @@ def segment_times(plan: list[dict], timeline: list[dict], dur: float) -> list[di
 
 
 def build(project: Path, speaker_mp4: str, timeline: list[dict], chunks: list[list[dict]], dur: float,
-          segs: list[dict], cold_end: float = 0.0, hook_text: str = "") -> Path:
+          segs: list[dict], cold_end: float = 0.0, hook_text: str = "", look: str = "clean_blue") -> Path:
+    lk = LOOKS[look]
     project.mkdir(parents=True, exist_ok=True)
     (project / "fonts").mkdir(exist_ok=True)
     for f in ("Anton-Regular.ttf", "Lato-Black.ttf"):
@@ -146,11 +159,23 @@ def build(project: Path, speaker_mp4: str, timeline: list[dict], chunks: list[li
         capsecs.append(f'<section id="c{c}" class="clip cap" data-start="{st:.3f}" data-duration="{en - st:.3f}" '
                        f'data-track-index="5"><div class="row">{words}</div></section>')
 
+    extra = ""
+    if lk["banner"] and hook_text:
+        extra += f'<div id="banner"><span>{esc(hook_text)}</span></div>'
+    opens_kt = bool(segs) and segs[0]["layout"] == "kinetic_text" and hook_text
+    if lk["zoom"] and hook_text and not opens_kt:     # kinetic hook opening already exists: zoom that instead
+        hw = hook_text.split()
+        spans = "".join(f'<span class="kw hk{" key" if j == len(hw) - 1 else ""}" data-t="0">{esc(w)}</span>'
+                        for j, w in enumerate(hw))
+        extra += (f'<section id="zoomhook" class="clip layer" data-start="0" data-duration="1.3" data-track-index="6">'
+                  f'<div class="zbg"></div><div class="kt">{spans}</div></section>')
     lay_js = [{"t": s["t"], "end": s["end"], "layout": s["layout"]} for s in segs]
     punch = [round(x["s"], 3) for x in timeline if x["key"]]
     clip_js = f"""
 const SEGS = {json.dumps(lay_js)}, SPK = {json.dumps(SPK)}, CAP = {json.dumps(CAP)};
-const PUNCH = {json.dumps(punch)}, COLD = {cold_end:.3f};
+const PUNCH = {json.dumps(punch)}, COLD = {cold_end:.3f}, LOOK = {json.dumps(lk)};
+const BANNER = document.querySelector("#banner");
+if (BANNER) tl.fromTo(BANNER, {{ y: -30 }}, {{ y: 0, duration: 0.35, ease: "back.out(2)" }}, 0);
 const GBG = new Set(["graphic_full", "kinetic_text", "pip"]);
 SEGS.forEach((s, k) => {{
   const [x, y, sc, r, op] = SPK[s.layout], [cy, cx, cs] = CAP[s.layout];
@@ -158,6 +183,7 @@ SEGS.forEach((s, k) => {{
   tl.to("#spk", {{ x: x, y: y, scale: sc, borderRadius: r, opacity: op, duration: d, ease: "expo.inOut" }}, at);
   tl.to("#spkframe", {{ borderWidth: s.layout === "pip" ? 10 : 0, duration: d }}, at);
   tl.to(".gbg", {{ opacity: GBG.has(s.layout) ? 1 : 0, duration: d * 0.8, ease: "power2.out" }}, at);
+  if (BANNER) tl.to(BANNER, {{ opacity: GBG.has(s.layout) ? 0 : 1, duration: d * 0.8 }}, at);
   tl.to("#caps", {{ y: cy, x: cx, scale: cs, opacity: cs ? 1 : 0, duration: d, ease: "expo.inOut" }}, at);
   if (k > 0 && s.layout !== SEGS[k - 1].layout)
     tl.fromTo(".streak", {{ opacity: 0.9, x: -300 }}, {{ opacity: 0, x: 300, duration: 0.3, ease: "power2.out", immediateRender: false }}, s.t);
@@ -173,6 +199,12 @@ PUNCH.forEach(t => {{
 document.querySelectorAll(".cap").forEach(c => {{
   tl.fromTo(c.querySelector(".row"), {{ y: 26, opacity: 0 }}, {{ y: 0, opacity: 1, duration: 0.16, ease: "power3.out" }}, +c.dataset.start);
   c.querySelectorAll(".cw").forEach(w => {{
+    const endT = Math.min(+w.dataset.e, +c.dataset.start + +c.dataset.duration - 0.02);
+    if (LOOK.pop) {{
+      tl.to(w, {{ color: LOOK.on, scale: 1.15, duration: 0.08, ease: "power2.out" }}, +w.dataset.t);
+      tl.set(w, {{ color: w.classList.contains("key") ? LOOK.key : "#ffffff", scale: 1 }}, endT);
+      return;
+    }}
     tl.set(w, {{ backgroundColor: "rgba(37,99,235,1)", color: "#ffffff" }}, +w.dataset.t);
     tl.set(w, {{ backgroundColor: "rgba(37,99,235,0)", color: w.classList.contains("key") ? "#93c5fd" : "#ffffff" }},
       Math.min(+w.dataset.e, +c.dataset.start + +c.dataset.duration - 0.02));
@@ -186,6 +218,11 @@ document.querySelectorAll(".kt .kw").forEach(w => {{
   tl.fromTo(w, {{ y: 60, opacity: 0, scale: 1.3, filter: "blur(8px)" }},
     {{ y: 0, opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.28, ease: "back.out(2)" }}, Math.max(0, +w.dataset.t - 0.06));
 }});
+const ZH = LOOK.zoom && (document.querySelector("#zoomhook .kt") || document.querySelector("#kt0 .kt"));
+if (ZH) {{   // tiny-text zoom hook: curiosity gap + big motion on frame 1
+  tl.fromTo(ZH, {{ scale: 0.14 }}, {{ scale: 1, duration: 0.9, ease: "power4.in" }}, 0);
+  tl.fromTo(".flash", {{ opacity: 0.7 }}, {{ opacity: 0, duration: 0.16, immediateRender: false }}, 0.9);
+}}
 if (COLD > 0) tl.fromTo(".flash", {{ opacity: 0.85 }}, {{ opacity: 0, duration: 0.18, immediateRender: false }}, COLD);
 window.__timelines["clip"] = tl;
 """
@@ -198,12 +235,13 @@ window.__timelines["clip"] = tl;
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width={W}, height={H}"/>
 <title>clip</title><script src="gsap.min.js"></script><style>{hf_panel.CSS}{CLIP_CSS}</style></head>
 <body>
-<div id="root" data-composition-id="clip" data-start="0" data-width="{W}" data-height="{H}" data-fps="{FPS}"
+<div id="root" style="--acc:{lk['on']}" data-composition-id="clip" data-start="0" data-width="{W}" data-height="{H}" data-fps="{FPS}"
   data-duration="{dur:.3f}">
   <div class="gbg"><div class="bg2"></div><div class="grid"></div><div class="glow"></div></div>
   {spk_html}
   {''.join(gsecs)}
   {''.join(ktsecs)}
+  {extra}
   <div id="caps">{''.join(capsecs)}</div>
   <div class="streak"></div><div class="grain"></div><div class="progress top"></div><div class="flash"></div>
 </div>
@@ -221,7 +259,7 @@ def video_has_picture(path: str) -> bool:
 
 def render_clip(inter_mov: str, timeline, chunks, dur, segs_plan, out_mp4: str, cold_end=0.0,
                 keep_project: str | None = None, quality: str = "looks", hook_text: str = "",
-                build_only: bool = False) -> dict:
+                build_only: bool = False, look: str = "clean_blue") -> dict:
     proj = Path(keep_project) if keep_project else Path(tempfile.mkdtemp(prefix="hfclip_"))
     proj.mkdir(parents=True, exist_ok=True)
     spk = None
@@ -230,7 +268,7 @@ def render_clip(inter_mov: str, timeline, chunks, dur, segs_plan, out_mp4: str, 
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", inter_mov, "-an", "-c:v", "libx264", "-preset",
                         "veryfast", "-crf", "16", "-pix_fmt", "yuv420p", "-movflags", "+faststart", str(spk)], check=True)
     segs = segment_times(segs_plan, timeline, dur)
-    build(proj, str(spk) if spk else None, timeline, chunks, dur, segs, cold_end, hook_text)
+    build(proj, str(spk) if spk else None, timeline, chunks, dur, segs, cold_end, hook_text, look)
     if spk:
         spk.unlink()
     if build_only:
@@ -243,4 +281,5 @@ def render_clip(inter_mov: str, timeline, chunks, dur, segs_plan, out_mp4: str, 
     if not keep_project:
         shutil.rmtree(proj, ignore_errors=True)
     face = sum(s["end"] - s["t"] for s in segs if s["layout"] in FACE_LAYOUTS) / max(dur, 0.1)
-    return {"segments": [{k: s[k] for k in ("t", "end", "layout")} for s in segs], "face_share": round(face, 2)}
+    return {"segments": [{k: s[k] for k in ("t", "end", "layout")} for s in segs], "face_share": round(face, 2),
+            "look": look}

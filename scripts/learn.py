@@ -100,6 +100,30 @@ def update_style_weights(rows: list[dict]) -> dict:
     return new
 
 
+def update_look_weights(rows: list[dict]) -> dict:
+    """Per campaign: nudge each look (pipeline/hf_clip.LOOKS) toward its score vs that campaign's mean, 0.5-2.0."""
+    f = STATE / "look_weights.json"
+    weights = json.loads(f.read_text()) if f.exists() else {}
+    q = STATE / "post_queue.json"
+    look_of = {x["id"]: x.get("look") for x in (json.loads(q.read_text()) if q.exists() else [])}
+    by = defaultdict(lambda: defaultdict(list))
+    for r in rows:
+        if r["hours"] >= MATURE_H and look_of.get(r["clip_id"]):
+            by[r["campaign"]][look_of[r["clip_id"]]].append(r["score"])
+    for camp, looks in by.items():
+        scores = [x for v in looks.values() for x in v]
+        if len(scores) < MIN_CLIPS:
+            continue
+        overall = statistics.mean(scores) or 1
+        cw = weights.setdefault(camp, {})
+        for look, sc in looks.items():
+            if len(sc) >= 2:                              # one clip is luck, two is a hint
+                old = cw.get(look, 1.0)
+                cw[look] = round(min(2.0, max(0.5, 0.7 * old + 0.3 * statistics.mean(sc) / overall)), 2)
+    f.write_text(json.dumps(weights, indent=1))
+    return weights
+
+
 def ai_learnings(rows: list[dict]) -> str | None:
     try:
         from google import genai
@@ -196,6 +220,7 @@ def main() -> int:
             w.writeheader()
             w.writerows(rows)
     weights = update_style_weights(rows)
+    looks = update_look_weights(rows)
     if not a.no_ai:
         postmortems(rows)
     mature = [r for r in rows if r["hours"] >= MATURE_H]
@@ -205,7 +230,7 @@ def main() -> int:
     table += [f"| {r['clip_id']} | {r['hook_style']} | {r['hook_text'][:50]} | {r['hours']} | {r['views_total']} | "
               f"{r['score']} |" for r in rows]
     (STATE / "report.md").write_text(f"# Clip report {today}\n\n" + "\n".join(table) +
-                                     f"\n\nHook style weights: {weights}\n")
+                                     f"\n\nHook style weights: {weights}\nLook weights per campaign: {looks}\n")
 
     if len(mature) < MIN_CLIPS:
         body = (f"Not enough data yet ({len(mature)} of {MIN_CLIPS} clips are {MATURE_H} h old). "

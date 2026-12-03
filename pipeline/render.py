@@ -155,6 +155,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("src"); ap.add_argument("moments"); ap.add_argument("index", type=int); ap.add_argument("out")
     ap.add_argument("--style")
+    ap.add_argument("--look", default="clean_blue", help="caption/hook skin, see hf_clip.LOOKS")
     ap.add_argument("--layout", choices=["full", "split"], default="full")
     ap.add_argument("--beats", help="beats.json from plan_beats.py (split layout)")
     ap.add_argument("--engine", choices=["hf", "pil"], default="hf",
@@ -247,7 +248,7 @@ def main():
             json.dump(ed, open(base + ".plan.json", "w"), indent=1)
         print(f"format {ed['format_id']}; rendering with HyperFrames...", file=sys.stderr)
         info = hf_clip.render_clip(inter, timeline, chunks, dur, ed["segments"], a.out, cold_end, a.keep_project,
-                                   hook_text=m["hook_text"])
+                                   hook_text=m["hook_text"], look=a.look)
         os.remove(inter)
         report = {"engine": "hf", "format_id": ed["format_id"], "style": style, "duration": round(dur, 2),
                   "pieces": len(edl), "hook_text": m["hook_text"], **info,
