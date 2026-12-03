@@ -31,5 +31,125 @@
   "instagram_rule": "pays by account follower country; under 100 followers = lowest rate (here $0)",
   "source": "talks, interviews, podcast moments; 1 reference file after joining",
   "blocked": ""
+ },
+ "fundingpips-clipping": {
+  "url": "https://contentrewards.com/c/campaigns/c0c37381-e244-4643-98bd-edbff4bc1465",
+  "platforms": [
+   "instagram",
+   "tiktok",
+   "youtube"
+  ],
+  "rates": {
+   "instagram": 6.0,
+   "tiktok": 6.0,
+   "youtube": 6.0
+  },
+  "min_payout": 12,
+  "max_payout": 100,
+  "niche": "prop-firm trading / trader psychology & discipline",
+  "fit": 1.0,
+  "source": "official content vault: trader interviews, platform mechanics, psychology breakdowns (2 files after joining); 4 rules hidden until join",
+  "blocked": "",
+  "clippers_real": 2093,
+  "checked": "2026-12-03"
+ },
+ "priority-campaigns-post-these-first": {
+  "url": "https://contentrewards.com/c/campaigns/817a6422-c541-4d42-a19d-063ddb7873ee?group=1",
+  "platforms": [
+   "tiktok",
+   "instagram"
+  ],
+  "rates": {},
+  "niche": "grouped music/tour/gaming edit campaigns (Artist Influence)",
+  "fit": 0.15,
+  "source": "music videos, tour footage, edit repos",
+  "blocked": "",
+  "checked": "2026-12-03"
+ },
+ "tungle-launch-campaign": {
+  "url": "https://contentrewards.com/c/campaigns/88d8a25a-aa32-4bf1-a7c5-9ff413dc4500",
+  "platforms": [
+   "tiktok",
+   "youtube",
+   "instagram",
+   "facebook"
+  ],
+  "rates": {
+   "tiktok": 2.5,
+   "youtube": 2.5,
+   "instagram": 2.5,
+   "facebook": 2.5
+  },
+  "min_payout": 5,
+  "max_payout": 250,
+  "niche": "daily word game app (gaming)",
+  "fit": 0.15,
+  "source": "3 reference files after joining; 1 creator requirement hidden",
+  "blocked": "",
+  "checked": "2026-12-03"
+ },
+ "l3vel3-hair-and-barber-content-clipping": {
+  "url": "https://contentrewards.com/c/campaigns/23d30ca1-adc7-497c-b1c0-403bb80ed1a7",
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "rates": {
+   "tiktok": 2.0,
+   "instagram": 1.5,
+   "youtube": 2.0
+  },
+  "min_payout": 2,
+  "max_payout": 600,
+  "pays_countries": [
+   "other (non IN/PK/BD)"
+  ],
+  "not_paid": [
+   "IN",
+   "PK",
+   "BD",
+   "no data"
+  ],
+  "instagram_rule": "pays by account follower country; under 100 followers = lowest rate",
+  "niche": "hair / barber technique & transformations",
+  "fit": 0.35,
+  "source": "L3VEL3 content folder only",
+  "blocked": "",
+  "checked": "2026-12-03"
+ },
+ "eneba-clipping-and-ugc": {
+  "url": "https://contentrewards.com/c/campaigns/8c8542f8-5c6c-4d80-bb9b-91519d597b3c?group=1",
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "rates": {},
+  "niche": "gaming marketplace promo (original UGC + pack-opening edits, #Ad)",
+  "fit": 0.15,
+  "source": "original videos; BroPacks supplies pack-opening footage (18+)",
+  "blocked": "needs original gaming UGC/gambling-style pack openings; off-niche for our page",
+  "checked": "2026-12-03"
+ },
+ "stylit-ai-outfit-app-up-to-1-000-per-video": {
+  "url": "https://contentrewards.com/c/campaigns/27373fdf-e0f4-436e-a420-1102914639f4",
+  "platforms": [
+   "tiktok",
+   "instagram",
+   "youtube"
+  ],
+  "rates": {
+   "tiktok": 3.0,
+   "instagram": 3.0,
+   "youtube": 3.0
+  },
+  "min_payout": 3,
+  "max_payout": 1000,
+  "niche": "AI fashion/outfit app promo",
+  "fit": 0.35,
+  "source": "formats/scripts in Discord; app demo videos (product UGC)",
+  "blocked": "",
+  "checked": "2026-12-03"
  }
 }

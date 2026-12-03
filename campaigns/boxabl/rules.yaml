@@ -21,7 +21,7 @@ format:
 payout:
   rate_per_1k_views_usd: 0.50
   budget_total_usd: 85000
-  budget_left_usd: 60956           # 2026-11-27
+  budget_left_usd: 59540           # 2026-12-03 (scout: $25,460 of $85,000 paid, accepting)
   min_payout_usd: 1.00
   max_payout_per_clip_usd: 500
   average_clipper_earnings_usd: 11.88

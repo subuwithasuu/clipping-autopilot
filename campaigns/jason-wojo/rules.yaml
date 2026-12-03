@@ -19,7 +19,7 @@ format:
 payout:
   rate_per_1k_views_usd: 1.50
   budget_total_usd: 4000
-  budget_left_usd: 3247            # 2026-11-27
+  budget_left_usd: 1169            # 2026-12-03 (scout: $2,831 of $4,000 paid, 29% left, accepting)
   min_payout_usd: 1.00
   max_payout_per_clip_usd: 500
   min_views_for_approval: 1000
