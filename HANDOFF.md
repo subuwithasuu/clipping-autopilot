@@ -70,8 +70,17 @@ Owner's limits: Claude usage, a fanless MacBook Air M5 16 GB that heats, power c
    if render still slow, look at render.py. lowpowermode=1 on AC is the owner's setting (sudo pmset -c lowpowermode 0
    is the owner's call if still slow). Target <=15 min/clip. Queue now: 3 new sources need transcription.
 3. DONE 2026-12-03: alert_issues.py recomputes joined from campaigns/*/rules.yaml at alert time and needs fit >= 0.6; Dulude/Eneba/Card Breaks issues closed. TradeLens (fit 0.6, slideshows) still alerts.
-4. Verify first live post_next + cr_helper submit in a posting window (watch log), then YouTube phone-issue flow.
+4. Checked offline 2026-12-03: post_next --dry-run --force -> would_post wojo_clip_2; cr_status logged_in true;
+   YouTube fallback = release mp4+thumb -> `yt-<id>` needs-you issue -> owner comments Shorts link -> alert_issues
+   adds it to submit_queue -> cr_helper submit. NOT yet seen live: check log after tonight's 22:30 IST window.
+   Owner's Mac hours: 16:30-04:30 IST (covers window 1 fully, window 2 only 03:30-04:30).
 5. docs/tasks/01-graphics-upgrade.md (Hermes or Claude), docs/tasks/02-youtube-api-audit.md.
+   PARTLY DONE 2026-12-03: docs/viral-formats.md (7 formats from our scout + web research). New "looks"
+   (caption + hook skin) in pipeline/hf_clip.LOOKS: clean_blue (old default, control), pop_banner (pinned hook
+   banner + word-pop yellow captions), zoom_hook (tiny-text zoom hook + word-pop green). produce.py picks one per clip
+   weighted per campaign from state/look_weights.json, passes `render.py --look`, stores `look` on the queue item;
+   learn.py nudges per-campaign look weights (2 mature clips per look, 0.5-2.0). Sample: work/look_test/.
+   zoom_hook not rendered yet (only pop_banner sampled). Task 01 steps 1-4 (easing, depth, new beats) still open.
 6. DONE: IG reel DfRkwRHI0QP = ad for "Graphify" (codebase -> knowledge graph, claims 71x fewer tokens). Not
    installed: our usage goes on long chats/screenshots, not code rereads; claude-mem already covers memory. Real
    savers: one item per session, keep START HERE short, no screenshots, smaller model for small checks.
