@@ -151,9 +151,12 @@ WATCH_SCHEMA = {"type": "OBJECT", "properties": {
     "cuts_per_10s": {"type": "NUMBER"}, "sound": {"type": "STRING"},
     "why_it_holds": {"type": "STRING"},
     "fits_podcast_clips": {"type": "BOOLEAN"},
+    "animation_idea": {"type": "STRING"}, "headline_pattern": {"type": "STRING"},
+    "look": {"type": "STRING"},
     "recipe": {"type": "STRING"}},
     "required": ["format_name", "one_line", "segments", "first_2s", "hook_mechanic", "graphics_style",
-                 "caption_style", "cuts_per_10s", "sound", "why_it_holds", "fits_podcast_clips", "recipe"]}
+                 "caption_style", "cuts_per_10s", "sound", "why_it_holds", "fits_podcast_clips", "recipe",
+                 "animation_idea", "headline_pattern", "look"]}
 
 
 def watch(client, url: str) -> dict | None:
@@ -168,7 +171,12 @@ describe it). Say exactly what is on screen in the first 2 s and the hook mechan
 (motion, colours, type), caption style, cuts per 10 s, sound design and why it holds attention.
 fits_podcast_clips = could this pattern be applied to a clip cut from a two-person business podcast, using only
 the footage plus generated motion graphics (no new filming, no stock footage)?
-recipe = one or two sentences in the layout words above, generic enough to reuse on another clip."""
+recipe = one or two sentences in the layout words above, generic enough to reuse on another clip.
+animation_idea = the single most eye-catching animation/visual metaphor in it (e.g. a Roblox-style town that grows as
+money is mentioned, a race, a stack of coins, a map): what moves, how, and which spoken idea triggers it, described so a
+developer can rebuild it with HTML/CSS/JS/SVG motion graphics (no stock footage). headline_pattern = the exact headline
+formula on screen (words, position, how long it stays). look = fonts (name the closest Google Font), colours (hex),
+outline/shadow, sticker/emoji use."""
     for m in MODELS[::-1]:          # lite models first: this runs on many videos
         try:
             r = client.models.generate_content(
@@ -280,6 +288,19 @@ and the URLs as evidence. Only formats that can be built from podcast footage pl
     return lib
 
 
+IDEAS = ROOT / "state" / "animation_ideas.json"
+
+
+def save_ideas(analyses: list[dict], today: str) -> None:
+    """Keep the best viral animation ideas (newest first, max 40) so the planner can borrow them (pipeline/knowledge.py)."""
+    old = json.loads(IDEAS.read_text()) if IDEAS.exists() else []
+    seen = {i["url"] for i in old}
+    new = [{"date": today, "url": a["url"], "views": a.get("views"), "outlier": a.get("outlier"),
+            **{k: a["analysis"].get(k, "") for k in ("animation_idea", "headline_pattern", "look", "first_2s", "format_name")}}
+           for a in analyses if a.get("analysis") and a["analysis"].get("animation_idea") and a["url"] not in seen]
+    IDEAS.write_text(json.dumps((new + old)[:40], indent=1))
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--days", type=int, default=14)
@@ -338,6 +359,7 @@ def main() -> int:
     (OUT / f"{today}.json").write_text(json.dumps({"candidates": cands[:40], "watched": analyses,
                                                    "contrasts": contrasts, "rivals": rivals}, indent=1))
     analyses += [rv for rv in rivals if rv["analysis"]]   # rivals also feed the format library
+    save_ideas(analyses, today)
     if not a.no_merge and analyses:
         lib = yaml.safe_load(FORMATS.read_text())
         lib = merge(client, analyses, lib)

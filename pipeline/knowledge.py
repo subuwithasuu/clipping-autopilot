@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 
-def digest(max_chars: int = 2500) -> str:
+def digest(max_chars: int = 3600) -> str:
     out = []
     k = ROOT / "docs" / "knowledge" / "viewer-psychology-and-motion.md"
     if k.exists():
@@ -17,4 +17,10 @@ def digest(max_chars: int = 2500) -> str:
     ins = ROOT / "state" / "insights.md"
     if ins.exists():
         out.append("Current insights from trend data:\n" + ins.read_text()[:1200])
+    ai = ROOT / "state" / "animation_ideas.json"
+    if ai.exists():
+        import json
+        top = json.loads(ai.read_text())[:5]
+        out.append("Viral animation ideas seen this month (borrow the metaphor when the spoken idea fits; rebuild it, never copy footage):\n"
+                   + "\n".join(f"- {i['animation_idea'][:200]} | headline: {i['headline_pattern'][:100]} | look: {i['look'][:100]}" for i in top))
     return "\n\n".join(x for x in out if x)[:max_chars]

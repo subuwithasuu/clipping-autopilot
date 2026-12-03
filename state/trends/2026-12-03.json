@@ -1,313 +1,562 @@
 {
- "candidates": [],
- "watched": [],
- "contrasts": [],
- "rivals": [
+ "candidates": [
   {
-   "campaign": "boxabl",
-   "id": "8x_3F2tTTcc",
-   "url": "https://www.youtube.com/shorts/8x_3F2tTTcc",
-   "title": "THIS GUY GOT HUMBLED BY A BOXABL HOUSE! \ud83d\ude2d| @BOXABL",
-   "channel": "CARDZ_Z",
-   "views": 32258,
+   "id": "BH923G_PuMw",
+   "url": "https://www.youtube.com/shorts/BH923G_PuMw",
+   "title": "He Walked 1,600 Miles for a Haircut \ud83d\ude2e\ud83d\udc87 #animation #history",
+   "channel": "Wobble Works",
+   "niche": "history animation",
+   "views": 2350697,
+   "subs": 514,
+   "age_days": 5.9,
+   "duration": 60,
+   "outlier": 12630.8
+  },
+  {
+   "id": "7kdYqH1VxJI",
+   "url": "https://www.youtube.com/shorts/7kdYqH1VxJI",
+   "title": "Same Journey, Different Luck \ud83d\udc80\ud83d\udd25 #motivation #inspiration #fyp#selfimprovement #motivation #success",
+   "channel": "PrimeAnimations",
+   "niche": "self improvement",
+   "views": 1040360,
+   "subs": 556,
+   "age_days": 4.5,
+   "duration": 10,
+   "outlier": 7303.4
+  },
+  {
+   "id": "M0v05PZ9dsg",
+   "url": "https://www.youtube.com/shorts/M0v05PZ9dsg",
+   "title": "Never Run From A Fallen Power Line",
+   "channel": "Jim's Survival Guide",
+   "niche": "science explained",
+   "views": 2968405,
+   "subs": 3840,
+   "age_days": 6.7,
+   "duration": 44,
+   "outlier": 7135.9
+  },
+  {
+   "id": "xhrjOriAboo",
+   "url": "https://www.youtube.com/shorts/xhrjOriAboo",
+   "title": "He Spilled Tea on Japan's Deadliest Samurai",
+   "channel": "Pigeon's Clip",
+   "niche": "history animation",
+   "views": 2713973,
+   "subs": 2360,
+   "age_days": 9.0,
+   "duration": 73,
+   "outlier": 6234.3
+  },
+  {
+   "id": "a_0yAIenuNE",
+   "url": "https://www.youtube.com/shorts/a_0yAIenuNE",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 4295426,
+   "subs": 10300,
+   "age_days": 6.8,
+   "duration": 9,
+   "outlier": 6208.5
+  },
+  {
+   "id": "YvAFncPRNwA",
+   "url": "https://www.youtube.com/shorts/YvAFncPRNwA",
+   "title": "Bro Is On Another Level \ud83d\udc80 #mindset #selfimprovement #motivation #discipline",
+   "channel": "Zaxkai Remix",
+   "niche": "self improvement",
+   "views": 1575385,
+   "subs": 37200,
+   "age_days": 1.4,
    "duration": 14,
-   "published": "2026-11-28",
-   "analysis": {
-    "format_name": "Compilation/Reaction Highlight",
-    "one_line": "A multimodal comparison showing a multi-millionaire struggling to fold a wall, followed by a random worker kicking it down effortlessly.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 2.0,
-      "layout": "speaker_full",
-      "what": "A multi-millionaire influencer talking, transitioning quickly to streamer reaction face."
-     },
-     {
-      "from_s": 2.0,
-      "to_s": 5.0,
-      "layout": "speaker_full",
-      "what": "A worker in a warehouse struggling to push and fold a large wall panel."
-     },
-     {
-      "from_s": 5.0,
-      "to_s": 8.0,
-      "layout": "speaker_full",
-      "what": "A worker successfully folding the wall panel with a swift kick."
-     },
-     {
-      "from_s": 8.0,
-      "to_s": 13.0,
-      "layout": "speaker_full",
-      "what": "Behind the scenes warehouse footage where the worker is challenged to replicate the move and succeeds."
-     }
-    ],
-    "first_2s": "Shows a multi-millionaire influencer talking, with a bold text headline 'BRO GOT HUMBLED' at the top and bright red arrow pointing to the subject.",
-    "hook_mechanic": "Visual juxtaposition and provocative text headline 'BRO GOT HUMBLED' creating high curiosity about who failed and who succeeded.",
-    "graphics_style": "Bold red arrows, red circles highlighting the subject, and persistent top headline banner with a thick black outline and white fill.",
-    "caption_style": "Large central kinetic captions highlighting single keywords in green and white with bold sans-serif typeface.",
-    "cuts_per_10s": 7.0,
-    "sound": "Upbeat background electronic rhythm paired with exaggerated sound effects for the kick and comedic reactions.",
-    "why_it_holds": "Fast-paced cross-cutting between a famous personality failing and an everyday worker effortlessly succeeding builds immediate comedic tension and satisfaction.",
-    "fits_podcast_clips": false,
-    "recipe": "speaker_full to speaker_full with rapid cuts between related action clips, overlaid with kinetic text and red indicator arrows."
-   }
+   "outlier": 5920.5
   },
   {
-   "campaign": "boxabl",
-   "id": "ZvcflCysb58",
-   "url": "https://www.youtube.com/shorts/ZvcflCysb58",
-   "title": "Lambo Guy Tried to Karate Kick a BOXABL House and Lost \ud83d\udc80\ud83c\udfe0 @BOXABL\u200b",
-   "channel": "Card Central",
-   "views": 29570,
-   "duration": 13,
-   "published": "2026-11-28",
-   "analysis": {
-    "format_name": "Influencer Challenge & Reaction Showcase",
-    "one_line": "A fast-paced montage showing a famous influencer testing the durability of a modular house with high-energy reactions and rapid cuts.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 1.5,
-      "layout": "speaker_full",
-      "what": "Influencer talking to camera introducing the challenge about a lambo owner."
-     },
-     {
-      "from_s": 1.5,
-      "to_s": 2.5,
-      "layout": "speaker_card",
-      "what": "Influencer standing in front of a red lamborghini with graphic callout."
-     },
-     {
-      "from_s": 2.5,
-      "to_s": 3.8,
-      "layout": "speaker_full",
-      "what": "Reaction clip of another creator looking shocked."
-     },
-     {
-      "from_s": 3.8,
-      "to_s": 6.5,
-      "layout": "other",
-      "what": "B-roll showing the boxable house being delivered and set up in a warehouse."
-     },
-     {
-      "from_s": 6.5,
-      "to_s": 12.0,
-      "layout": "speaker_full",
-      "what": "Creator in construction gear kicking and testing the wall of the house."
-     }
-    ],
-    "first_2s": "A close-up shot of the host talking with dynamic center captions and a skull emoji title bar on top.",
-    "hook_mechanic": "Curiosity gap created by combining a rich influencer, an expensive lamborghini, and an extreme physical test of a house.",
-    "graphics_style": "Minimalistic bold arrows and emojis overlaying real-world footage with clean modern sans-serif text cards.",
-    "caption_style": "Center-aligned kinetic word-by-word highlighting with cyan and white font colors.",
-    "cuts_per_10s": 7.0,
-    "sound": "Upbeat background electronic beat with exaggerated sound effects on kicks and impacts.",
-    "why_it_holds": "Extremely high cut frequency, rapid context switching between reactions and action, and strong visual stakes keep viewer fatigue low.",
-    "fits_podcast_clips": false,
-    "recipe": "speaker_full for intro and challenge setup, cut quickly with other and speaker_card segments showing reaction and test footage."
-   }
+   "id": "f1ud5yFOYHw",
+   "url": "https://www.youtube.com/shorts/f1ud5yFOYHw",
+   "title": "Subah Uthte Hi Aisa Kyun Hota Hai? \ud83e\udd14 Science Explained in 3D #shorts",
+   "channel": "The Fizay",
+   "niche": "science explained",
+   "views": 655823,
+   "subs": 531,
+   "age_days": 4.3,
+   "duration": 62,
+   "outlier": 4856.1
   },
   {
-   "campaign": "boxabl",
-   "id": "2JxP3hfzXJ4",
-   "url": "https://www.youtube.com/shorts/2JxP3hfzXJ4",
-   "title": "A TINY HOUSE? \ud83d\ude31 Why Would Elon Musk Pick THIS? @BOXABL",
-   "channel": "Vancent",
-   "views": 29200,
-   "duration": 20,
-   "published": "2026-11-05",
-   "analysis": {
-    "format_name": "Celebrity Tiny House Documentary Style",
-    "one_line": "A fast-paced video exploring Elon Musk's tiny house living choice using stock B-roll and podcast interview clips.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 2.0,
-      "layout": "graphic_full",
-      "what": "Opening hook featuring Elon Musk smiling on a red carpet with overlaid text asking why he picked a tiny house."
-     },
-     {
-      "from_s": 2.0,
-      "to_s": 6.5,
-      "layout": "graphic_full",
-      "what": "B-roll clips of Elon Musk and interior and exterior shots of the Boxable tiny house."
-     },
-     {
-      "from_s": 6.5,
-      "to_s": 9.5,
-      "layout": "speaker_full",
-      "what": "Podcast interview footage showing Elon Musk talking with a host on a couch."
-     },
-     {
-      "from_s": 9.5,
-      "to_s": 12.0,
-      "layout": "graphic_full",
-      "what": "B-roll showing the tiny house being transported and craned into place."
-     },
-     {
-      "from_s": 12.0,
-      "to_s": 20.0,
-      "layout": "speaker_full",
-      "what": "Podcast interview footage continuing the conversation about his housing situation."
-     }
-    ],
-    "first_2s": "A red carpet video of Elon Musk with bold yellow and white text asking 'A Tiny House? Why Would Elon Musk Pick This?'.",
-    "hook_mechanic": "Curiosity gap combining an ultra-wealthy celebrity with an unexpected humble lifestyle choice, reinforced by an urgent question on screen.",
-    "graphics_style": "High contrast B-roll footage interspersed with clean, modern documentary-style text cards and screenshots.",
-    "caption_style": "Large, bold, centered kinetic captions appearing word-by-word with green highlights on key terms.",
-    "cuts_per_10s": 7.5,
-    "sound": "Upbeat mysterious documentary background music with clear voiceover and podcast audio.",
-    "why_it_holds": "Rapid cuts between intriguing celebrity lifestyle facts, dynamic kinetic typography, and direct interview quotes keep the viewer engaged throughout.",
-    "fits_podcast_clips": true,
-    "recipe": "Start with graphic_full showing compelling b-roll and text, then cut to speaker_full for the podcast interview response, alternating between graphic_full and speaker_full to pace the narrative."
-   }
+   "id": "ZAKjdyVaYLQ",
+   "url": "https://www.youtube.com/shorts/ZAKjdyVaYLQ",
+   "title": "Why the Mongols Never Conquered India\uff1f #animation #history #americanhistory",
+   "channel": "Empire Snacks",
+   "niche": "history animation",
+   "views": 1341667,
+   "subs": 2710,
+   "age_days": 6.1,
+   "duration": 142,
+   "outlier": 4257.2
   },
   {
-   "campaign": "jason-wojo",
-   "id": "zg-clhoO3HQ",
-   "url": "https://www.youtube.com/shorts/zg-clhoO3HQ",
-   "title": "This is how he hires Salespeople  \ud83d\udc40 | Jason Wojo",
-   "channel": "Future Minds",
-   "views": 8159,
+   "id": "V7kVk0CYn1o",
+   "url": "https://www.youtube.com/shorts/V7kVk0CYn1o",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "SINA Funny ",
+   "niche": "fitness tips",
+   "views": 950795,
+   "subs": 9910,
+   "age_days": 2.5,
+   "duration": 10,
+   "outlier": 3782.5
+  },
+  {
+   "id": "dNUhFHIfvDc",
+   "url": "https://www.youtube.com/shorts/dNUhFHIfvDc",
+   "title": "Nikhil Kamath backs ind\u0113 wild, becoming the face of its haircare range. A podcast sparks business!",
+   "channel": "InspireX",
+   "niche": "entrepreneur podcast",
+   "views": 341796,
+   "subs": 171,
+   "age_days": 3.1,
+   "duration": 24,
+   "outlier": 3483.8
+  },
+  {
+   "id": "1u_Kv9cJeI8",
+   "url": "https://www.youtube.com/shorts/1u_Kv9cJeI8",
+   "title": "Bro has A Golden Heart \ud83e\udd79 #mindset #selfimprovement #motivation #discipline",
+   "channel": "Zaxkai Remix",
+   "niche": "self improvement",
+   "views": 4203979,
+   "subs": 37200,
+   "age_days": 6.4,
+   "duration": 56,
+   "outlier": 3415.1
+  },
+  {
+   "id": "VMcyP5tyq_k",
+   "url": "https://www.youtube.com/shorts/VMcyP5tyq_k",
+   "title": "How Roman Swords Broke a Wall of 20 Foot Pikes",
+   "channel": "War From Above",
+   "niche": "history animation",
+   "views": 3630616,
+   "subs": 11100,
+   "age_days": 10.6,
+   "duration": 70,
+   "outlier": 3266.1
+  },
+  {
+   "id": "QAxeFEc2s-w",
+   "url": "https://www.youtube.com/shorts/QAxeFEc2s-w",
+   "title": "Anthropic Says AI Wrote a Yemen Rocket's Software \ud83d\udcbb #yemen  #ai  #anthropic  #rocket  #technology",
+   "channel": "Rainbow Lab Films",
+   "niche": "AI tools",
+   "views": 594558,
+   "subs": 3830,
+   "age_days": 3.0,
+   "duration": 52,
+   "outlier": 3191.6
+  },
+  {
+   "id": "JY0-DxvTJKE",
+   "url": "https://www.youtube.com/shorts/JY0-DxvTJKE",
+   "title": "Why Empty Oil Tankers Are More Dangerous",
+   "channel": "Things Explained",
+   "niche": "science explained",
+   "views": 2562518,
+   "subs": 12900,
+   "age_days": 7.8,
+   "duration": 130,
+   "outlier": 2886.3
+  },
+  {
+   "id": "-FVLwbKGs4A",
+   "url": "https://www.youtube.com/shorts/-FVLwbKGs4A",
+   "title": "Bad, Good, Great. AI tools edition\u2728\ud83c\udf89\ud83d\udd25",
+   "channel": "Market Smart With Sahil",
+   "niche": "AI tools",
+   "views": 656983,
+   "subs": 1150,
+   "age_days": 7.0,
+   "duration": 17,
+   "outlier": 2754.3
+  },
+  {
+   "id": "fO6r2OzCnxQ",
+   "url": "https://www.youtube.com/shorts/fO6r2OzCnxQ",
+   "title": "Safe or not safe?",
+   "channel": "Natalia Nasonova",
+   "niche": "real estate",
+   "views": 1292985,
+   "subs": 6740,
+   "age_days": 5.8,
+   "duration": 65,
+   "outlier": 2696.9
+  },
+  {
+   "id": "yw1R3iAMTGY",
+   "url": "https://www.youtube.com/shorts/yw1R3iAMTGY",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 2273642,
+   "subs": 10300,
+   "age_days": 8.8,
+   "duration": 10,
+   "outlier": 2540.9
+  },
+  {
+   "id": "2yLBMG5FqWo",
+   "url": "https://www.youtube.com/shorts/2yLBMG5FqWo",
+   "title": "Skills Matters \ud83c\udfaf #motivation #motivationalquotes #mindset #mindsetmatters",
+   "channel": "P I O N E E R",
+   "niche": "motivation speech",
+   "views": 1393186,
+   "subs": 95200,
+   "age_days": 1.8,
+   "duration": 34,
+   "outlier": 2473.6
+  },
+  {
+   "id": "I6vwEP86MTY",
+   "url": "https://www.youtube.com/shorts/I6vwEP86MTY",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 1858999,
+   "subs": 10300,
+   "age_days": 7.8,
+   "duration": 10,
+   "outlier": 2343.3
+  },
+  {
+   "id": "zgCkGhvgl7U",
+   "url": "https://www.youtube.com/shorts/zgCkGhvgl7U",
+   "title": "Why the Mongols Never Conquered Japan\uff1f #americanhistory #animation #history",
+   "channel": "Empire Snacks",
+   "niche": "history animation",
+   "views": 801587,
+   "subs": 2710,
+   "age_days": 7.0,
+   "duration": 177,
+   "outlier": 2210.0
+  },
+  {
+   "id": "M6ieRUdrq58",
+   "url": "https://www.youtube.com/shorts/M6ieRUdrq58",
+   "title": "Delimitation Bill: What Changes | 3D Animation",
+   "channel": "3D Eye",
+   "niche": "animated explainer",
+   "views": 1891923,
+   "subs": 187000,
+   "age_days": 2.1,
+   "duration": 119,
+   "outlier": 2054.8
+  },
+  {
+   "id": "KNJoNqZ41xo",
+   "url": "https://www.youtube.com/shorts/KNJoNqZ41xo",
+   "title": "Stop Saving People Who Keep Pulling You Down. \ud83e\udea8 #shorts",
+   "channel": "BillionInspire",
+   "niche": "self improvement",
+   "views": 2642957,
+   "subs": 73500,
+   "age_days": 5.0,
+   "duration": 9,
+   "outlier": 1967.4
+  },
+  {
+   "id": "HVwaU8K39kY",
+   "url": "https://www.youtube.com/shorts/HVwaU8K39kY",
+   "title": "Abdul El Sayed calls out Trump #abdulelsayed #donaldtrump #uspolitics #podcast #podcastclips #short",
+   "channel": "Avatar Obi",
+   "niche": "podcast clips",
+   "views": 1365931,
+   "subs": 21500,
+   "age_days": 4.8,
+   "duration": 104,
+   "outlier": 1950.9
+  },
+  {
+   "id": "kB3jtVYghz4",
+   "url": "https://www.youtube.com/shorts/kB3jtVYghz4",
+   "title": "Ninja Mask \ud83e\udd77\ud83c\udfff#2 #mindset#selfimprovement#motivation #discipline",
+   "channel": "\u1d05\u1d07\u1d07\u1d18 \u0262\u1d00\u1d0d\u1d07\u0280x\u2079\u2079",
+   "niche": "self improvement",
+   "views": 1929534,
+   "subs": 15800,
+   "age_days": 8.0,
+   "duration": 24,
+   "outlier": 1917.7
+  },
+  {
+   "id": "10kEzNjy3to",
+   "url": "https://www.youtube.com/shorts/10kEzNjy3to",
+   "title": "The Rarest Personality INFJ Door Slam: Why They Cut You Off Forever \ud83d\udeaa #psychology #shorts",
+   "channel": "Mind Psycology ",
+   "niche": "psychology facts",
+   "views": 845891,
+   "subs": 4210,
+   "age_days": 6.8,
+   "duration": 118,
+   "outlier": 1904.2
+  },
+  {
+   "id": "it7FElQKSK0",
+   "url": "https://www.youtube.com/shorts/it7FElQKSK0",
+   "title": "Why Can\u2019t Every Road Just Be Straight...\u2049\ufe0f\u2049\ufe0f #podcast #youshouldknow #yskpodcast",
+   "channel": "YSK Podcast Clipper",
+   "niche": "podcast clips",
+   "views": 2003856,
+   "subs": 20000,
+   "age_days": 7.6,
+   "duration": 60,
+   "outlier": 1853.8
+  },
+  {
+   "id": "mvHBnGfEJlg",
+   "url": "https://www.youtube.com/shorts/mvHBnGfEJlg",
+   "title": "5 Mistakes to Avoid After Age 40 | Healthy Aging & Fitness Tips | Dr Hasan Nasir Cheema",
+   "channel": "Health with Dr. Hasan Nasir",
+   "niche": "fitness tips",
+   "views": 1123907,
+   "subs": 157000,
+   "age_days": 2.0,
+   "duration": 106,
+   "outlier": 1425.7
+  },
+  {
+   "id": "TswsDUFUEjQ",
+   "url": "https://www.youtube.com/shorts/TswsDUFUEjQ",
+   "title": "Update on the real Home Alone house",
+   "channel": "Burp Mouth",
+   "niche": "real estate",
+   "views": 747686,
+   "subs": 43000,
+   "age_days": 2.8,
    "duration": 28,
-   "published": "2026-11-29",
-   "analysis": {
-    "format_name": "Interview snippet with green screen text overlay",
-    "one_line": "An entrepreneur shares two unexpected vetting questions he asks before hiring sales people.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 3.8,
-      "layout": "speaker_full",
-      "what": "Speaker talking in a podcast setup"
-     },
-     {
-      "from_s": 3.8,
-      "to_s": 7.4,
-      "layout": "graphic_full",
-      "what": "Studio graphic showing two people sitting at a table with text overlays"
-     },
-     {
-      "from_s": 7.4,
-      "to_s": 27.5,
-      "layout": "speaker_full",
-      "what": "Speaker talking with intermittent text and graphic overlays"
-     }
-    ],
-    "first_2s": "Speaker in black hoodie sitting in a studio podcast setup with large yellow captions overhead.",
-    "hook_mechanic": "Text title 'The 2 question he ask before hiring sales team' instantly sets up a high curiosity gap.",
-    "graphics_style": "Minimalist graphic slides with clean sans-serif text showing the questions and rent/car visuals.",
-    "caption_style": "Large center-aligned yellow and white dynamic captions with active word highlighting.",
-    "cuts_per_10s": 2.0,
-    "sound": "Clean podcast voice audio with crisp timing and subtle emphasis beats.",
-    "why_it_holds": "Unconventional metrics for hiring combine shock value and practical advice, keeping viewers hooked until the explanation.",
-    "fits_podcast_clips": true,
-    "recipe": "speaker_full for setup then graphic_full to illustrate the point, returning to speaker_full."
-   }
+   "outlier": 1297.0
   },
   {
-   "campaign": "jason-wojo",
-   "id": "z9KSmFFE9O4",
-   "url": "https://www.youtube.com/shorts/z9KSmFFE9O4",
-   "title": "Last one was harsh\ud83e\udd2f #shorts #jason",
-   "channel": "Wesker ",
-   "views": 4140,
-   "duration": 19,
-   "published": "2026-11-28",
-   "analysis": {
-    "format_name": "Podcast Commentary with Static Hook",
-    "one_line": "A two-person podcast discussing why wealthy people wear simple clothes, utilizing quick dialogue switches and persistent top-banner text.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 14.0,
-      "layout": "speaker_full",
-      "what": "First speaker talking about front row people with big egos wearing Gucci and having no money"
-     },
-     {
-      "from_s": 14.0,
-      "to_s": 18.0,
-      "layout": "speaker_full",
-      "what": "Second speaker agreeing with the observation about front rows and Gucci"
-     }
-    ],
-    "first_2s": "The first speaker is talking with a microphone in front of him, while a bold static header reads 'THAT'S WHY RICH PEOPLE WEAR SIMPLE CLOTHES \ud83d\udc80' at the top of the frame.",
-    "hook_mechanic": "A provocative title card at the top combined with conversational intrigue regarding rich people and ego.",
-    "graphics_style": "Minimalist top banner with black text on a white background and a skull emoji.",
-    "caption_style": "Centered animated captions highlighting spoken words dynamically with color shifts.",
-    "cuts_per_10s": 0.7,
-    "sound": "Clean podcast voice audio with subtle background room tone.",
-    "why_it_holds": "The bold curiosity gap at the top creates immediate interest, reinforced by relatable commentary on wealthy behavior.",
-    "fits_podcast_clips": true,
-    "recipe": "speaker_full with persistent static title banner at top and dynamic animated captions."
-   }
+   "id": "Mrnangq5T0w",
+   "url": "https://www.youtube.com/shorts/Mrnangq5T0w",
+   "title": "\u0baa\u0b9a\u0bcd\u0b9a\u0bc8 \u0b95\u0bb1\u0bcd\u0baa\u0bc2\u0bb0\u0bae\u0bcd \u0b85\u0ba4\u0bbf\u0b9a\u0bbf\u0baf \u0baa\u0bb2\u0ba9\u0bcd\u0b95\u0bb3\u0bcd #murugan#murugan#tips#moneytips#god#shorts#trending#viral",
+   "channel": "MuruganAnbu",
+   "niche": "money tips",
+   "views": 525104,
+   "subs": 4110,
+   "age_days": 6.3,
+   "duration": 52,
+   "outlier": 1291.3
   },
   {
-   "campaign": "jason-wojo",
-   "id": "3FEL6T9ojhc",
-   "url": "https://www.youtube.com/shorts/3FEL6T9ojhc",
-   "title": "your degree might not get you hired... @JasonWojoOfficial",
-   "channel": "ORBIT",
-   "views": 3760,
+   "id": "ROHDm2J5_xc",
+   "url": "https://www.youtube.com/shorts/ROHDm2J5_xc",
+   "title": "AI \ucee8\ub2dd \uc7a1\ub294 2036\ub144 \uc218\ub2a5 \ubbf8\ub798",
+   "channel": "\ubcf5\ub369\uc774",
+   "niche": "AI tools",
+   "views": 813032,
+   "subs": 27600,
+   "age_days": 4.1,
+   "duration": 65,
+   "outlier": 1185.1
+  },
+  {
+   "id": "ocmMA5ui5hQ",
+   "url": "https://www.youtube.com/shorts/ocmMA5ui5hQ",
+   "title": "Why Concrete Can't Wait for You",
+   "channel": "Things Explained",
+   "niche": "science explained",
+   "views": 1387219,
+   "subs": 12900,
+   "age_days": 10.3,
+   "duration": 134,
+   "outlier": 1183.9
+  },
+  {
+   "id": "p_LJLymo438",
+   "url": "https://www.youtube.com/shorts/p_LJLymo438",
+   "title": "\ud83d\ude31\ud83d\udcaf #rajshamani #investment #business #podcast",
+   "channel": "rajgrowmedia ",
+   "niche": "entrepreneur podcast",
+   "views": 222703,
+   "subs": 1160,
+   "age_days": 5.7,
+   "duration": 21,
+   "outlier": 1149.7
+  },
+  {
+   "id": "xeWeTiqLm9s",
+   "url": "https://www.youtube.com/shorts/xeWeTiqLm9s",
+   "title": "Germany Offered Mexico Texas for Free. Mexico Said No  #history #animation #didyouknow",
+   "channel": "MapLore",
+   "niche": "history animation",
+   "views": 1109747,
+   "subs": 112000,
+   "age_days": 3.0,
+   "duration": 167,
+   "outlier": 1103.8
+  },
+  {
+   "id": "4nc4qznbROg",
+   "url": "https://www.youtube.com/shorts/4nc4qznbROg",
+   "title": "\u092c\u093f\u0928\u093e Bulky \u0939\u0941\u090f \u0905\u092a\u0928\u0940 Strength \u092c\u0922\u093c\u093e\u0913! \ud83d\udd25 @HindiCaptainWorkout85",
+   "channel": "Hindi Captain Workout ",
+   "niche": "fitness tips",
+   "views": 578386,
+   "subs": 10800,
+   "age_days": 5.0,
+   "duration": 48,
+   "outlier": 1103.0
+  },
+  {
+   "id": "sKO54-Uqhvs",
+   "url": "https://www.youtube.com/shorts/sKO54-Uqhvs",
+   "title": "BLACK FRIDAY SALE IS LIVE \ud83d\udda4 50% OFF EVERY. SINGLE. SET. We've literally never done this before.",
+   "channel": "NAILEVATED | Elevated Press-On Nails",
+   "niche": "sales tips",
+   "views": 1744764,
+   "subs": 115000,
+   "age_days": 4.9,
+   "duration": 22,
+   "outlier": 1060.2
+  },
+  {
+   "id": "GGmVw0we74w",
+   "url": "https://www.youtube.com/shorts/GGmVw0we74w",
+   "title": "\ud83d\udd25 \u0b89\u0ba9\u0bcd \u0bae\u0ba4\u0bbf\u0baa\u0bcd\u0baa\u0bc8 \u0b89\u0baf\u0bb0\u0bcd\u0ba4\u0bcd\u0ba4\u0bc1\u0bae\u0bcd 8 \u0bb0\u0b95\u0b9a\u0bbf\u0baf Personality Rules! | Self Respect & Confidence in Tamil",
+   "channel": "Mindset Start Here",
+   "niche": "self improvement",
+   "views": 797027,
+   "subs": 35700,
+   "age_days": 4.3,
+   "duration": 145,
+   "outlier": 991.6
+  },
+  {
+   "id": "LMpKHT2rxm0",
+   "url": "https://www.youtube.com/shorts/LMpKHT2rxm0",
+   "title": "Psychology of Money #lifelesson  #motivation #inspiration #wealth  #investment #moneytips",
+   "channel": "Delta Senthil",
+   "niche": "money tips",
+   "views": 836283,
+   "subs": 11100,
+   "age_days": 8.1,
+   "duration": 64,
+   "outlier": 984.6
+  },
+  {
+   "id": "7e69zLlIKTs",
+   "url": "https://www.youtube.com/shorts/7e69zLlIKTs",
+   "title": "Raj Shamani on Marriage & Finding the Right Life Partner \ud83e\udd70#RajShamani #LifePartner #Shorts #marriage",
+   "channel": "Figuring out vibe",
+   "niche": "business advice",
+   "views": 233763,
+   "subs": 424,
+   "age_days": 7.8,
    "duration": 20,
-   "published": "2026-11-30",
+   "outlier": 952.0
+  },
+  {
+   "id": "9pOcUGpQ_BM",
+   "url": "https://www.youtube.com/shorts/9pOcUGpQ_BM",
+   "title": "Google Ceo Vs Stock Trader \u2620\ufe0f\ud83d\udd25 #misfithumans #podcast #trending #shorts",
+   "channel": "Reel stube",
+   "niche": "entrepreneur podcast",
+   "views": 90346,
+   "subs": 638,
+   "age_days": 3.0,
+   "duration": 27,
+   "outlier": 949.2
+  },
+  {
+   "id": "PB7si_WfJ5o",
+   "url": "https://www.youtube.com/shorts/PB7si_WfJ5o",
+   "title": "Les 5 consignes qui d\u00e9bloquent ton muscle-up",
+   "channel": "Mr Muscle up",
+   "niche": "fitness tips",
+   "views": 831289,
+   "subs": 9930,
+   "age_days": 8.8,
+   "duration": 12,
+   "outlier": 946.7
+  }
+ ],
+ "watched": [
+  {
+   "url": "https://www.youtube.com/shorts/xBqCZDzFmog",
+   "source": "manual",
    "analysis": {
-    "format_name": "Podcast Clip with B-Roll Intercuts",
-    "one_line": "A fast-paced business podcast clip intercut with relevant stock footage and B-roll to illustrate the guest's points.",
+    "format_name": "Stick Figure Race Simulation",
+    "one_line": "Animated stick figure race representing personality traits climbing ropes, where Discipline wins.",
     "segments": [
      {
       "from_s": 0.0,
-      "to_s": 4.0,
-      "layout": "speaker_full",
-      "what": "Host and guest discussing college degrees being overrated in a studio setting."
-     },
-     {
-      "from_s": 4.0,
-      "to_s": 5.0,
+      "to_s": 2.0,
       "layout": "graphic_full",
-      "what": "Stock photo of a large group of graduates on bleachers."
+      "what": "Intro race scene with stick figures labeled Motivation, Ego, Obsession, Discipline, Day 1, On Drugs."
      },
      {
-      "from_s": 5.0,
-      "to_s": 10.0,
-      "layout": "speaker_full",
-      "what": "Guest explaining they do not look at degrees when hiring."
-     },
-     {
-      "from_s": 10.0,
-      "to_s": 12.0,
+      "from_s": 2.0,
+      "to_s": 41.0,
       "layout": "graphic_full",
-      "what": "Stock video of a person working intensely on a laptop."
+      "what": "Simulation race progressing; traits dropping out one by one until Discipline and Day 1 reach the top."
      },
      {
-      "from_s": 12.0,
-      "to_s": 16.0,
-      "layout": "speaker_full",
-      "what": "Guest discussing employment history and job hopping."
-     },
-     {
-      "from_s": 16.0,
-      "to_s": 17.0,
+      "from_s": 41.0,
+      "to_s": 45.0,
       "layout": "graphic_full",
-      "what": "Stock video of a thoughtful person looking out a window."
-     },
-     {
-      "from_s": 17.0,
-      "to_s": 20.0,
-      "layout": "speaker_full",
-      "what": "Host reacting while guest explains red flags in hiring."
+      "what": "Final conclusion text overlays appearing on screen."
      }
     ],
-    "first_2s": "The video starts mid-sentence with the guest saying college degrees are overrated, accompanied by a bold headline title card at the top.",
-    "hook_mechanic": "Controversial statement upfront challenging conventional wisdom about college degrees, paired with rapid visual cuts.",
-    "graphics_style": "High-contrast stock photos and video clips illustrating concepts, accompanied by a permanent bold white headline at the top against a dark banner.",
-    "caption_style": "Centered dynamic word-by-word captions with yellow/white highlighting on current spoken words.",
-    "cuts_per_10s": 5.0,
-    "sound": "Clean studio dialogue with subtle ambient background tracks and punchy sound effects on cuts.",
-    "why_it_holds": "Constant visual stimulus via B-roll and frequent speaker switches prevent viewer fatigue, while the controversial topic drives curiosity.",
-    "fits_podcast_clips": true,
-    "recipe": "Alternate between speaker_full and graphic_full using relevant B-roll to visualize key talking points while keeping rapid cuts."
+    "first_2s": "Five glowing stick figures on vertical ropes labeled Motivation, Ego, Obsession, Discipline, Day 1, On Drugs, with big yellow text 'WHO REACHES THE TOP?' at the top.",
+    "hook_mechanic": "Visual curiosity hook: a race of stick figures with relatable life traits climbing ropes simultaneously against obstacles.",
+    "graphics_style": "2D glowing stick figures on dark background, vertical climbing mechanics, progress percentages and failure text labels in white and red.",
+    "caption_style": "Bold white sans-serif subtitles with black outline appearing centrally at the bottom.",
+    "cuts_per_10s": 0.0,
+    "sound": "Upbeat electronic arcade game background music with sound effects for jumping and failing.",
+    "why_it_holds": "Gamified storytelling and visual payoff keep the viewer watching until the end to see who wins the race.",
+    "fits_podcast_clips": false,
+    "animation_idea": "Five stick figures climbing parallel vertical ropes simultaneously; each figure has a glowing aura and text label above its head. As time progresses, figures experience failures like dropping down, crashing, or quitting, while the surviving figures continue upwards to reach a finish line flag.",
+    "headline_pattern": "WHO REACHES THE TOP? at 0:00-0:02",
+    "look": "Font: Montserrat. Colors: #FFFFFF white, #00FFFF cyan glow, #FF0000 red failure indicators, #000000 dark background.",
+    "recipe": "graphic_full (0-45s) featuring stick figure race simulation with text overlays."
+   }
+  },
+  {
+   "url": "https://www.youtube.com/shorts/JY0-DxvTJKE",
+   "source": "manual",
+   "analysis": {
+    "format_name": "3D Blocky Animated Storytelling",
+    "one_line": "3D blocky animation illustrating technical maritime procedures with a persistent UI gauge overlay and fast narrative pacing.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 2,
+      "layout": "split",
+      "what": "Top header text asking 'WHY IS EMPTY DANGEROUS?' over 3D rendered oil tanker visuals."
+     },
+     {
+      "from_s": 2,
+      "to_s": 129,
+      "layout": "graphic_full",
+      "what": "Full 3D blocky animated scene depicting ship crew, machinery, pipes, and dynamic UI meters."
+     }
+    ],
+    "first_2s": "A split view displaying a prominent question text header over an animated 3D oil tanker at a dock.",
+    "hook_mechanic": "Counter-intuitive question header ('Why is empty dangerous?') paired with high-contrast animated visuals.",
+    "graphics_style": "Roblox-like 3D low-poly animation with vibrant colors, animated schematics, and clear visual overlays.",
+    "caption_style": "Centered single-word to short-phrase animated kinetic captions in bold yellow and white text.",
+    "cuts_per_10s": 7,
+    "sound": "Engaging voiceover paired with immersive mechanical sound effects, engine hums, and ambient seaside audio.",
+    "why_it_holds": "High-pacing narrative structure combined with visual problem-solving and a persistent UI metric gauge.",
+    "fits_podcast_clips": false,
+    "animation_idea": "A live-updating circular oxygen percentage gauge overlaid in the top corner that shifts color from safe green to warning red based on narration.",
+    "headline_pattern": "Bold multi-line sans-serif question centered at the top in white with dark stroke.",
+    "look": "Font: Montserrat or Impact. Colors: #FFFFFF (White), #FFD700 (Yellow), #FF0000 (Red), #000000 (Black stroke). High contrast with clean 3D lighting.",
+    "recipe": "Combine a top split header with full-screen 3D blocky animation, rapid camera cuts, dynamic kinetic captions, and a fixed UI metric overlay."
    }
   }
- ]
+ ],
+ "contrasts": [],
+ "rivals": []
 }

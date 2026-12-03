@@ -99,6 +99,9 @@ Owner's limits: Claude usage, a fanless MacBook Air M5 16 GB that heats, power c
    (wojo_clip_2/3 stuck 4+ days) = just the sleep outage; clears if tonight's 22:30 IST post works. needs-you: only TradeLens join (owner's call).
 10. 2026-12-03 owner: wants NOTHING dependent on Claude/Mac. See docs/CLOUD_PLAN.md (tested limits, build order). Done: free-LLM chain
    (Groq/Cerebras/OpenRouter after Gemini, needs owner keys). Next: owner adds keys; cloud producer; trend->animation recipes (Roblox-style); PLAYBOOK.md.
+11. 2026-12-03 DONE: OmniRoute tier 1 in ask(); trend_scout now saves animation_idea/headline_pattern/look per viral Short to
+   state/animation_ideas.json and knowledge.digest() feeds the top 5 to the planner (tested: stick-figure race, 3D blocky story).
+   GitHub-Actions-only plan + minutes budget in docs/CLOUD_PLAN.md. NEXT: Mac fetch job -> release `sources`; cloud-produce.yml.
 7. Weekly Claude usage plan: one short "check + fix" session per day max; heavy building only right after reset.
 
 # HANDOFF: clipping-autopilot (2026-11-28)

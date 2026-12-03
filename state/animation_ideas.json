@@ -1,0 +1,24 @@
+[
+ {
+  "date": "2026-12-03",
+  "url": "https://www.youtube.com/shorts/xBqCZDzFmog",
+  "views": null,
+  "outlier": null,
+  "animation_idea": "Five stick figures climbing parallel vertical ropes simultaneously; each figure has a glowing aura and text label above its head. As time progresses, figures experience failures like dropping down, crashing, or quitting, while the surviving figures continue upwards to reach a finish line flag.",
+  "headline_pattern": "WHO REACHES THE TOP? at 0:00-0:02",
+  "look": "Font: Montserrat. Colors: #FFFFFF white, #00FFFF cyan glow, #FF0000 red failure indicators, #000000 dark background.",
+  "first_2s": "Five glowing stick figures on vertical ropes labeled Motivation, Ego, Obsession, Discipline, Day 1, On Drugs, with big yellow text 'WHO REACHES THE TOP?' at the top.",
+  "format_name": "Stick Figure Race Simulation"
+ },
+ {
+  "date": "2026-12-03",
+  "url": "https://www.youtube.com/shorts/JY0-DxvTJKE",
+  "views": null,
+  "outlier": null,
+  "animation_idea": "A live-updating circular oxygen percentage gauge overlaid in the top corner that shifts color from safe green to warning red based on narration.",
+  "headline_pattern": "Bold multi-line sans-serif question centered at the top in white with dark stroke.",
+  "look": "Font: Montserrat or Impact. Colors: #FFFFFF (White), #FFD700 (Yellow), #FF0000 (Red), #000000 (Black stroke). High contrast with clean 3D lighting.",
+  "first_2s": "A split view displaying a prominent question text header over an animated 3D oil tanker at a dock.",
+  "format_name": "3D Blocky Animated Storytelling"
+ }
+]

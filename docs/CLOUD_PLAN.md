@@ -24,3 +24,16 @@ OPENROUTER_API_KEY (openrouter.ai) with `zsh scripts/set_key.sh NAME`, and as Gi
 ## Not acted on
 - Cloud-credit programs (Azure/AWS/Google, Kaggle/Colab): owner's call (account creation, company details). Colab/Kaggle can't be
   driven unattended by us. Only useful if step 3 needs more than a free runner; it doesn't yet.
+
+## Owner decision 2026-12-03: GitHub Actions only (no Oracle/server)
+Already in Actions: metrics, learn, trends (+animation ideas), research, health, engage, tick, post-clip.yml (IG+FB through the Meta
+Graph API with the page token - NOT the Chrome profile, so posting itself needs no Mac).
+CANNOT run in Actions (tested/known):
+1. Source download (yt-dlp): YouTube bot-blocks GitHub IPs. 2. Content Rewards discover/drafts/submit/rules: need the owner's logged-in
+browser (no passwords/cookies in the cloud). 3. YouTube PUBLIC upload: API uploads stay private until the Google audit (task 02);
+Chrome-profile upload is impossible (Google blocks automated sign-in) -> YouTube = phone upload from an issue.
+Owner options: (a) Mac on a few hours/day to fetch sources + submit links (current); (b) buffer: Mac fetches many sources in one
+session, Actions renders/queues for days; (c) post only when Mac is on so the 30-min submit rule holds.
+Minutes budget (private repo 2000 min/mo free, Linux 1x): cloud producer ~10 min/clip with cached pip/npm/whisper model
+(transcribe small.en ~3, render ~3, QC+setup ~4) -> 1 clip/day ~300 min, 3/day ~900 min. Existing workflows ~150 min/mo. Keep timeout 20 min.
+Build order: cloud producer (cloud-produce.yml) after the Mac "fetch" job uploads sources to release `sources`.
