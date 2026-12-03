@@ -91,12 +91,16 @@ def post_meta(item: dict) -> dict:
         if run_id and run_id != before:
             break
     subprocess.run(["gh", "run", "watch", run_id, "-R", REPO, "--exit-status"], capture_output=True, cwd=ROOT)
-    logtxt = gh("run", "view", run_id, "-R", REPO, "--log", check=False)
     links = {}
-    for plat, pat in (("instagram", r"Instagram: (https://\S+)"), ("facebook", r"Facebook: (https://\S+)")):
-        m = re.search(pat, logtxt)
-        if m:
-            links[plat] = m.group(1)
+    for _ in range(8):                      # GitHub serves the log a bit after the run ends (links were lost 2026-12-03)
+        logtxt = gh("run", "view", run_id, "-R", REPO, "--log", check=False)
+        for plat, pat in (("instagram", r"Instagram: (https://\S+)"), ("facebook", r"Facebook: (https://\S+)")):
+            m = re.search(pat, logtxt)
+            if m:
+                links[plat] = m.group(1)
+        if len(links) == 2 or ("only" in item and links):
+            break
+        time.sleep(15)
     return links
 
 
