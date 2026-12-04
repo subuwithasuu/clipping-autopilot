@@ -26,13 +26,46 @@ def clean_w(w):
     return re.sub(r"[^\w$]", "", w).lower()
 
 
+_DEAD_P: dict = {}      # (provider, model) that rate-limited / timed out in this process
 _DEAD: set = set()      # models that failed in this process
 _T0 = time.time()
+CHUNK_CHARS = int(os.environ.get("PICK_CHUNK_CHARS", "28000"))
 BUDGET_S = int(os.environ.get("PICK_BUDGET_S", "900"))   # one source must not eat the 30-min cap (cloud run 47368047533 hung 30 min on a Wojo source)
 
 
 def ask(client, prompt, schema):
     """Try each model; on a free-tier rate limit (429) wait once and retry before moving on."""
+    last = None
+    ck = _cache_key(prompt, schema)
+    if ck and (hit := _cache_get(ck)) is not None:
+        print("  cache hit", file=sys.stderr)
+        return hit
+    out = _ask(client, prompt, schema)
+    if ck:
+        _cache_put(ck, out)
+    return out
+
+
+def _cache_key(prompt, schema):
+    import hashlib
+    return hashlib.sha1((prompt + json.dumps(schema, sort_keys=True)).encode()).hexdigest() if isinstance(prompt, str) else None
+
+
+def _cache_get(k):
+    f = Path(ROOT) / "work" / "llm_cache" / f"{k}.json"     # work/llm_cache is kept by the cloud-produce actions cache
+    try:
+        return json.loads(f.read_text())
+    except (OSError, ValueError):
+        return None
+
+
+def _cache_put(k, out):
+    d = Path(ROOT) / "work" / "llm_cache"
+    d.mkdir(parents=True, exist_ok=True)
+    (d / f"{k}.json").write_text(json.dumps(out))
+
+
+def _ask(client, prompt, schema):
     last = None
     if time.time() - _T0 > BUDGET_S:
         raise SystemExit(f"LLM time budget ({BUDGET_S}s) used up")
@@ -64,16 +97,19 @@ def ask(client, prompt, schema):
                 break
     if isinstance(prompt, str):                 # Gemini out (quota/outage): other free providers, then local model
         for name, url, key_env, model in FREE_PROVIDERS:
-            if not os.environ.get(key_env):
+            if not os.environ.get(key_env) or (name, model) in _DEAD_P:
                 continue
-            for attempt in range(3):            # free tiers rate-limit per minute: wait and retry
+            for attempt in range(2):            # free tiers rate-limit per minute: wait once, then rotate to the next provider
                 try:
                     return ask_openai_compat(prompt, schema, name, url, os.environ[key_env], model)
                 except Exception as e:  # noqa: BLE001
                     last = f"{last}; {name} failed: {str(e)[:100]}"
-                    if "429" not in str(e) or attempt == 2:
-                        break
-                    time.sleep(20)
+                    if "429" in str(e) and attempt == 0 and time.time() - _T0 < BUDGET_S - 60:
+                        time.sleep(15)
+                        continue
+                    if "429" in str(e) or "timed out" in str(e) or "HTTP 4" in str(e) or "HTTP 5" in str(e):
+                        _DEAD_P[(name, model)] = time.time()   # skip it for the rest of this run
+                    break
         try:
             return ask_local(prompt, schema)
         except Exception as e:  # noqa: BLE001
@@ -158,6 +194,61 @@ def ask_via(prompt, schema, tier, model=None):
         if name == tier and os.environ.get(key_env) and (model is None or model == m):
             return ask_openai_compat(prompt, schema, name, url, os.environ[key_env], m)
     raise RuntimeError(f"tier {tier}/{model} not configured")
+
+
+JUDGE_SCHEMA = {"type": "OBJECT", "properties": {"best": {"type": "INTEGER"}, "why": {"type": "STRING"}}, "required": ["best", "why"]}
+
+
+def routes():
+    """Three different models for best-of-3. Mac: OmniRoute code/chat models; cloud: distinct free providers that have a key."""
+    if os.environ.get("OMNIROUTE_API_KEY") or os.path.exists(os.path.expanduser("~/.omniroute_key")):
+        return [("omniroute", "cfp/moonshotai/kimi-k2.7-code"), ("omniroute", "cfp/zai-org/glm-5.2"), ("omniroute", "auto/deepseek")]
+    seen, out = set(), []
+    for name, _u, key_env, m in FREE_PROVIDERS:
+        if os.environ.get(key_env) and name not in seen and (name, m) not in _DEAD_P:
+            seen.add(name); out.append((name, m))
+    return out[:3]
+
+
+def best_of(client, prompt, schema, what, valid=lambda r: True, n=3, only_if=True):
+    """Best-of-N from different models, judged by yet another model (Gemini / omniroute auto/gemini).
+    Falls back to the normal single ask() when fewer than 2 candidates work or the LLM time budget is mostly spent."""
+    if not only_if or os.environ.get("BEST_OF", "1") == "0" or time.time() - _T0 > BUDGET_S * 0.6:
+        return ask(client, prompt, schema)
+    cands = []
+    for tier, model in routes()[:n]:
+        if time.time() - _T0 > BUDGET_S * 0.7:
+            break
+        ck = _cache_key(f"{tier}/{model}|{prompt}", schema)
+        r = _cache_get(ck)
+        if r is None:
+            try:
+                r = ask_via(prompt, schema, tier, model)
+            except (Exception, SystemExit) as e:  # noqa: BLE001 - one model down must not stop the others
+                print(f"  best-of {tier}/{model}: {str(e)[:80]}", file=sys.stderr)
+                if "429" in str(e) or "timed out" in str(e):
+                    _DEAD_P[(tier, model)] = time.time()
+                continue
+            _cache_put(ck, r)
+        if valid(r):
+            cands.append((f"{tier}/{model}", r))
+    if len(cands) < 2:
+        return cands[0][1] if cands else ask(client, prompt, schema)
+    listing = "\n".join(f"### CANDIDATE {i}\n{json.dumps(r)[:3500]}" for i, (_m, r) in enumerate(cands))
+    try:
+        os.environ["OMNIROUTE_MODEL"] = "auto/gemini"       # judge from a different family than the authors where possible
+        j = ask(client, f"You are a strict judge. Task that was given to {len(cands)} writers: {what}.\n\nTASK PROMPT (abridged):\n"
+                        f"{prompt[:2500]}\n\n{listing}\n\nPick the candidate that is most faithful to the transcript, most "
+                        f"scroll-stopping and valid. Reply best = its number.", JUDGE_SCHEMA)
+        k = int(j.get("best", 0))
+        k = k if 0 <= k < len(cands) else 0
+        print(f"  best-of: {what}: picked {cands[k][0]} of {[m for m, _ in cands]} ({str(j.get('why'))[:80]})", file=sys.stderr)
+        return cands[k][1]
+    except (Exception, SystemExit) as e:  # noqa: BLE001 - judge down: first candidate
+        print(f"  best-of judge failed ({str(e)[:60]}), using {cands[0][0]}", file=sys.stderr)
+        return cands[0][1]
+    finally:
+        os.environ["OMNIROUTE_MODEL"] = "auto"
 
 
 def ask_local(prompt, schema, model=os.environ.get("LOCAL_MODEL", "qwen3:8b")):
@@ -267,12 +358,13 @@ def main():
     about = cr.get("about", "")
     banned = "; ".join(clip.get("banned_styles", []) or [])
     audience = (rules.get("audience") or {}).get("target", "US viewers")
-    prompt = f"""You are a short-form editor clipping long-form content for the creator's official clipping campaign.
+    def mkprompt(lines, nn):
+      return f"""You are a short-form editor clipping long-form content for the creator's official clipping campaign.
 Creator (the person we promote): {who}. {about}
 Campaign: {rules.get("campaign", {}).get("name", "")}. Banned: {banned or "misleading edits, fake quotes"}.
 Never hurt the creator's reputation. Audience: {audience}.
 
-Find the {a.n * 2} best standalone clips ({clip['min_seconds']}-60 seconds, ideally 30-50s) where {who.upper()} is
+Find the {nn} best standalone clips ({clip['min_seconds']}-60 seconds, ideally 30-50s) where {who.upper()} is
 speaking (skip other speakers' monologues). They must not overlap. Score each 1-10 on: hook strength of its single strongest line, complete
 point/story, energy, quotable line, surprise (without being misleading).
 For each clip (ALL times as total seconds from the start, e.g. 12:30.50 -> 750.5):
@@ -295,7 +387,27 @@ TRANSCRIPT (timestamps m:ss.ss):
         moments = json.load(open(a.out + ".raw.json"))
     else:
         print("asking Gemini for moments...", file=sys.stderr)
-        moments = ask(client, prompt, moment_schema)["moments"][: a.n * 2]
+        # long transcripts: ask per ~8k-token chunk (free models choke / 429 on huge prompts), merge, keep order by chunk
+        seglines = lines.split("\n")
+        chunks, cur, size = [], [], 0
+        for ln in seglines:
+            if size + len(ln) > CHUNK_CHARS and cur:
+                chunks.append("\n".join(cur)); cur, size = [], 0
+            cur.append(ln); size += len(ln) + 1
+        if cur:
+            chunks.append("\n".join(cur))
+        per = max(2, -(-a.n * 2 // len(chunks)) + (1 if len(chunks) > 1 else 0))
+        moments = []
+        for ci, ch in enumerate(chunks):
+            print(f"asking for moments, chunk {ci + 1}/{len(chunks)}...", file=sys.stderr)
+            try:
+                moments += ask(client, mkprompt(ch, per), moment_schema)["moments"]
+            except SystemExit as e:                 # budget/LLM out: keep what earlier chunks gave
+                if not moments:
+                    raise
+                print(f"  stopping early: {e}", file=sys.stderr); break
+        moments.sort(key=lambda m: -sum((m.get("scores") or {}).values()))
+        moments = moments[: a.n * 2]
         json.dump(moments, open(a.out + ".raw.json", "w"), indent=1)
 
     out = []

@@ -61,7 +61,7 @@ def total(c: dict) -> int:
 
 
 def critique(client, m: dict, rounds: int = 3, log=print) -> dict:
-    from pick_moments import ask
+    from pick_moments import ask, best_of
     words = " ".join(w["w"] for w in m.get("words") or [])
     rel = lambda t: round(t - m["start"], 1)  # noqa: E731
     best_text, best, history = m["hook_text"], None, []
@@ -88,7 +88,8 @@ in the first 2 s. List swipe_risks: the seconds (from clip start) where you'd lo
 Then write 3 rewrites of the hook text, 5-10 words, plain words, no emojis, that would score higher. They must only
 restate what the speaker actually says in this transcript: no invented numbers, results or promises. Use a
 specific detail, a contrast, or an unanswered question. Say if another hook style fits better ("keep" if not)."""
-        c = ask(client, prompt, CRITIC_SCHEMA)
+        c = best_of(client, prompt, CRITIC_SCHEMA, "critique one short-form hook and write stronger, faithful rewrites",
+                    valid=lambda r: all(k in r for k in CRITIC_SCHEMA["required"]), only_if=(rnd == 1))
         c["hook_text"] = best_text
         history.append({k: c[k] for k in ("hook_text", "stop_scroll", "curiosity", "clarity", "payoff", "notes")})
         if best is None or total(c) > total(best):

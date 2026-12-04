@@ -24,7 +24,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from pick_moments import ask  # noqa: E402
+from pick_moments import ask, best_of  # noqa: E402
 from beat_stats import active_custom_beats as custom_beats, hint as beat_hint  # noqa: E402
 from knowledge import digest  # noqa: E402
 
@@ -161,7 +161,8 @@ WHAT OUR OWN RESULTS TAUGHT US:
 HOOK TEXT: "{moment.get('hook_text', '')}"
 CLIP WORDS [index|time]word:
 {words}"""
-    res = ask(client, prompt, SCHEMA)
+    res = best_of(client, prompt, SCHEMA, "plan the edit (format + segments) of one viral clip",
+                  valid=lambda r: bool(r.get("segments")) and "format_id" in r)
     segs = repair(res["segments"], timeline, dur, cf)
     return {"format_id": res["format_id"], "why": res["why"], "segments": segs}
 
