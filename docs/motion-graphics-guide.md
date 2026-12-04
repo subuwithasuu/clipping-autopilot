@@ -66,3 +66,7 @@ Owner: "half face, half graphic is not good unless the campaign requires it; fol
   `format: {allowed_layouts: [...], face_min_share: 0.55, notes: "..."}`.
 - Ideas the engine can't render yet are collected in `docs/engine-wishlist.md` (e.g. big word behind the speaker
   needs person segmentation).
+
+## Skill-sourced numbers (2026-12-04)
+Full table with the source skill per rule: docs/motion-graphics-guide.skills.md. Engine changes from it: stagger cap `SG()`, 70% exits, sine drift + tilt,
+parallax, motion QC gate in pipeline/frame_qc.py (frozen picture fails, end-on-rest warns), sound at -14 LUFS with bed/SFX profiles.

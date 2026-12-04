@@ -62,6 +62,12 @@ def hard_checks(path: str, rules: dict) -> tuple[list[dict], float]:
         issues.append({"severity": "fail", "at_s": float(m.group(1)), "what": f"black frames until {m.group(2)}s"})
     for m in re.finditer(r"silence_start: ([\d.]+)", ff(["-i", path, "-af", "silencedetect=n=-45dB:d=1.2", "-vn", "-f", "null", "-"])):
         issues.append({"severity": "warn", "at_s": float(m.group(1)), "what": "over 1.2 s of silence"})
+    # motion gate (ported from motionmaxxing look.py G0/G2 + its "never end on rest" rule): frozen picture = dead frames
+    for m in re.finditer(r"freeze_start: ([\d.]+)", ff(["-i", path, "-vf", "freezedetect=n=-55dB:d=0.9", "-an", "-f", "null", "-"])):
+        t = float(m.group(1))
+        issues.append({"severity": "fail" if t < dur - 1.5 else "warn", "at_s": t,
+                       "what": "picture frozen for 0.9 s+ (dead frames)" if t < dur - 1.5 else "clip ends on a held frame (end in motion)",
+                       "fix": "re-render; a graphic or card may have stalled"})
     lufs = re.findall(r"I:\s+(-?[\d.]+) LUFS", ff(["-i", path, "-af", "ebur128", "-vn", "-f", "null", "-"]))
     if lufs and not -18 <= float(lufs[-1]) <= -10:
         issues.append({"severity": "warn", "at_s": 0, "what": f"loudness {lufs[-1]} LUFS (aim for about -14)"})

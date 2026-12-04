@@ -261,7 +261,9 @@ html, body { margin: 0; background: #070b18; }
 """
 
 JS = """
-const CUSTOM = __CUSTOM__; const B = __BEATS__; const DUR = __DUR__;
+const CUSTOM = __CUSTOM__; // stagger cap (hyperframes-animation: items x stagger <= ~0.5 s so an arrival reads as one beat)
+const SG = (n, g) => Math.min(g, 0.5 / Math.max(n || 1, 1));
+const B = __BEATS__; const DUR = __DUR__;
 const tl = gsap.timeline({ paused: true });
 // ambient life over the whole clip
 tl.fromTo(".grid", { x: 0, y: 0 }, { x: -72, y: -72, duration: DUR, ease: "none" }, 0);
@@ -298,15 +300,15 @@ B.forEach((b, k) => {
     tl.fromTo(s.querySelector(".big"), { scale: 1.12 }, { scale: 1, duration: 0.6, ease: "back.out(2)" }, 0);
   } else if (b.type === "keyword") {
     tl.fromTo(words, { scale: 1.7, opacity: 0, filter: "blur(10px)", scaleY: 0.82 },
-      { scale: 1, scaleY: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(2.2)", stagger: 0.08 }, t0 + 0.08);
+      { scale: 1, scaleY: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(2.2)", stagger: SG(words.length, 0.08) }, t0 + 0.08);
   } else if (b.type === "quote") {
     tl.fromTo(s.querySelector(".qm"), { scale: 0, rotation: -12 }, { scale: 1, rotation: 0, duration: 0.5, ease: "back.out(2)" }, t0);
     tl.fromTo(words, { y: 50, opacity: 0, filter: "blur(8px)" },
-      { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", stagger: 0.07 }, t0 + 0.15);
+      { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", stagger: SG(words.length, 0.07) }, t0 + 0.15);
     tl.fromTo(s.querySelector(".ul"), { scaleX: 0 }, { scaleX: 1, duration: 0.6, ease: "expo.inOut" }, t0 + 0.2 + words.length * 0.07);
   } else {
     tl.fromTo(words, { y: 34, opacity: 0, filter: "blur(6px)" },
-      { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", stagger: 0.05 }, t0 + 0.1);
+      { y: 0, opacity: 1, filter: "blur(0px)", duration: 0.4, ease: "expo.out", stagger: SG(words.length, 0.05) }, t0 + 0.1);
   }
   if (b.type === "stat") {
     tl.fromTo(s.querySelector(".ring .fill"), { strokeDashoffset: 553 }, { strokeDashoffset: 60, duration: 1.1, ease: "power3.out" }, t0 + 0.1);
@@ -325,7 +327,7 @@ B.forEach((b, k) => {
   if (b.type === "flow") {
     tl.fromTo(s.querySelector(".link line"), { strokeDashoffset: 1000 }, { strokeDashoffset: 0, duration: 1.0, ease: "power2.inOut" }, t0 + 0.25);
     tl.fromTo(s.querySelectorAll(".node"), { scale: 0.4, opacity: 0, y: 30 },
-      { scale: 1, opacity: 1, y: 0, duration: 0.5, ease: "back.out(2.4)", stagger: 0.28 }, t0 + 0.2);
+      { scale: 1, opacity: 1, y: 0, duration: 0.5, ease: "back.out(2.4)", stagger: SG(s.querySelectorAll(".node").length, 0.28) }, t0 + 0.2);
   }
   if (b.type === "checklist") {
     s.querySelectorAll(".ck").forEach((r, i) => {
