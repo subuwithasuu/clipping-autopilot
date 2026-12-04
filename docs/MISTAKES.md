@@ -7,3 +7,4 @@ Newest last. Dedupe. One line each: what went wrong -> rule.
 - 2026-12-03: assumed cloud runners could download YouTube sources -> YouTube bot-blocks GitHub IPs; test the risky step on the real runner before designing around it (docs/CLOUD_PLAN.md).
 - 2026-12-04: oracle_grab.py died after 00:36 (Mac slept) and nobody noticed for 15 h -> after starting a long-running background job, record how to check it is alive (pgrep -fl oracle_grab) and re-check at every session start.
 - 2026-12-04: bound the user's Chrome tab for the IG sweep without checking which page it showed (it was claude.ai/chrome/installed) -> ask the user to open instagram.com in the active tab BEFORE 'opencli browser --session mine bind'.
+- 2026-12-04: run 8 ended 'success' with 0 clips: Gemini quota out + Groq 429, CEREBRAS/OPENROUTER secrets empty -> check the Produce log for 'done: N new clip(s)', not run conclusion; add free Cerebras/OpenRouter keys as secrets (owner).
