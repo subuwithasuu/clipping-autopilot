@@ -136,6 +136,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
             return 0
         st["status"] = "exhausted"; log(f"{name}: no more good moments in {vid}"); return 0
     made = 0
+    qc_fails = [0]
     sys.path.insert(0, str(ROOT / "scripts"))
     import power
     lw = {**LOOK_DEFAULT, **load(STATE / "look_weights.json", {}).get(name, {})}   # learned per campaign (learn.py)
@@ -170,6 +171,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
             if q.returncode == 0:
                 ok = True; break
             log(f"  QC failed (try {attempt + 1}): {q.stdout[-200:]}")
+            qc_fails[0] += 1
         st["used_ranges"].append([m["start"], m["end"]])
         if not ok:
             continue
@@ -197,6 +199,8 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
         st["clips_made"] += 1
         log(f"  queued {cid} -> {qf.name}")
     st["status"] = "in_use"
+    (STATE / "produce_last.json").write_text(json.dumps(
+        {"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "made": made, "qc_failed": qc_fails[0]}))
     return made
 
 

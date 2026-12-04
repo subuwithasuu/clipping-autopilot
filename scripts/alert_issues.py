@@ -42,6 +42,10 @@ def problems() -> list[dict]:
             out.append({"id": f"submit-{x['id']}", "title": f"Submit these links in Content Rewards NOW ({x['id']})",
                         "detail": f"Posted {x['posted_at']}; automatic submission failed.\n{links}",
                         "fix": "Open contentrewards.com > Drafts > Submit link for each URL (the 30-minute rule)."})
+    if datetime.now(timezone.utc) >= datetime(2027, 5, 13, tzinfo=timezone.utc):
+        out.append({"id": "pat-expiry", "title": "Renew the clip-tick GitHub token (expires about 2027-05-20)",
+                    "detail": "The cron-job.org hourly tick uses a fine-grained token that expires about 2027-05-20.",
+                    "fix": "github.com/settings/personal-access-tokens: regenerate clip-tick, paste it in the cron-job.org header."})
     rk = sorted((ROOT / "state" / "campaigns").glob("ranking-*.json"))
     if rk:                                   # join-worthy campaigns (joining stays the owner's one tap)
         # recompute "joined" now: the ranking can predate a join (Dulude kept alerting after it was joined)
@@ -55,7 +59,7 @@ def problems() -> list[dict]:
                 break
             if c.get("score", 0) >= 10 and not c.get("joined") and not c.get("opportunity_only"):
                 p = c.get("parts", {})
-                out.append({"id": f"join-{c['slug']}", "title": f"Worth joining: {c['title'][:60]}",
+                out.append({"id": f"join-{c['slug']}", "title": f"New campaign: {c['title'][:60]} ({c.get('rate_text')}/1K, ${c.get('left', 0):,.0f} left)",
                             "detail": f"{c.get('rate_text')} per 1K, ${c.get('left', 0):,.0f} left, {c.get('clippers')} "
                                       f"clippers, ~{p.get('days_left')} days of budget, niche fit {p.get('fit')}. "
                                       f"{'; '.join(c.get('why', []))}",

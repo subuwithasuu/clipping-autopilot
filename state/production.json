@@ -32,9 +32,10 @@
    },
    "7rX5cPQrx_s": {
     "url": "https://youtu.be/7rX5cPQrx_s",
-    "status": "new",
+    "status": "exhausted",
     "clips_made": 0,
-    "used_ranges": []
+    "used_ranges": [],
+    "error": "needs YouTube cookies even with Profile 2; skipped, no retries"
    }
   }
  },

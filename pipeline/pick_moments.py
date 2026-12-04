@@ -6,6 +6,7 @@ corrected caption words and key-word indices.
 """
 import argparse
 import json
+from pathlib import Path
 import os
 import re
 import sys
@@ -72,6 +73,11 @@ def ask(client, prompt, schema):
             return ask_local(prompt, schema)
         except Exception as e:  # noqa: BLE001
             last = f"{last}; local fallback failed: {e}"
+    try:                                        # health.py turns this into a needs-you issue when every tier is out
+        (Path(__file__).resolve().parent.parent / "state" / "llm_exhausted.json").write_text(
+            json.dumps({"at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "why": str(last)[:300]}))
+    except OSError:
+        pass
     raise SystemExit(f"Gemini failed: {last}")
 
 
@@ -97,7 +103,10 @@ FREE_PROVIDERS = [
     ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY",
      os.environ.get("OPENROUTER_API_KEY_MODEL", "google/gemma-4-31b-it:free")),
     ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY",
-     "nvidia/nemotron-3-ultra-550b-a55b:free"),          # free model ids change often: list them with curl https://openrouter.ai/api/v1/models
+     "nvidia/nemotron-3-ultra-550b-a55b:free"),
+    # GitHub Models: free with the workflow's GITHUB_TOKEN (needs `permissions: models: read`), last cloud tier
+    ("github", "https://models.github.ai/inference/chat/completions", "GITHUB_TOKEN",
+     os.environ.get("GITHUB_MODELS_MODEL", "openai/gpt-4.1-mini")),          # free model ids change often: list them with curl https://openrouter.ai/api/v1/models
 ]
 
 

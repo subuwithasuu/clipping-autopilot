@@ -18,10 +18,12 @@ import argparse
 import csv
 import glob
 import json
+import re
 import os
 import shutil
 import subprocess
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -117,6 +119,36 @@ def run_checks(local: bool) -> list[dict]:
             add("metrics-errors", "auto", f"{len(other)} views lookups failed", json.dumps(other[:3])[:300],
                 "Check scripts/metrics.py against the API error")
 
+    def micro():                                    # daily read-only look at the Oracle micro server (Mac only: needs the ssh key)
+        home = Path.home()
+        ipf, key = home / "scripts" / "oracle_micro_ip.txt", home / ".ssh" / "oracle_free"
+        stamp = ROOT / "work" / "micro_check.txt"
+        if not (ipf.exists() and key.exists()) or (stamp.exists() and time.time() - stamp.stat().st_mtime < 20 * 3600):
+            return
+        r = subprocess.run(["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=10", "-i", str(key), f"ubuntu@{ipf.read_text().strip()}",
+                            "tail -1 ~/scripts/oracle_grab.log; echo ==; ls ~/scripts/oracle_ip.txt 2>/dev/null && echo ARM; echo ==; tail -3 ~/kick.log 2>/dev/null"],
+                           capture_output=True, text=True, timeout=40)
+        if r.returncode and not r.stdout:
+            add("micro-unreachable", "you", "Oracle micro server unreachable", r.stderr[:150], "Check the instance in the Oracle console")
+            return
+        stamp.parent.mkdir(exist_ok=True); stamp.write_text(r.stdout)
+        grab, arm, kick = (r.stdout.split("==\n") + ["", "", ""])[:3]
+        if "ARM" in arm:
+            add("arm-created", "you", "ARM server created, move jobs", "~/scripts/oracle_ip.txt exists on the micro server",
+                "Tell the autopilot agent: the free ARM server is ready, move the render jobs there")
+        m = re.match(r"(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d)", grab.strip())
+        if m and (now - datetime.fromisoformat(m.group(1)).replace(tzinfo=timezone.utc)).total_seconds() > 3 * 3600:
+            add("oracle-grab-dead", "you", "Oracle ARM grab script stopped", f"last log line {m.group(1)} UTC",
+                "ssh to the micro server and restart ~/scripts/oracle_grab.py")
+        if re.search(r"error|fail|denied|401|403", kick, re.I):
+            add("micro-kick-errors", "you", "Micro server kicker has errors", kick.strip()[-200:], "ssh in and read ~/kick.log")
+
+    def cloud_produce():
+        runs = gh_runs("cloud-produce.yml", 2)
+        if len(runs) == 2 and all(r["conclusion"] == "failure" for r in runs):
+            add("cloud-produce-2x", "you", "Cloud produce failed twice in a row", f"runs {runs[0]['databaseId']}, {runs[1]['databaseId']}",
+                "gh run view <id> --log-failed")
+
     def workflows():
         for wf, label in WORKFLOWS.items():
             runs = gh_runs(wf)
@@ -165,13 +197,32 @@ def run_checks(local: bool) -> list[dict]:
         if hb.exists():
             at = datetime.fromisoformat(json.loads(hb.read_text())["at"])
             age = (now - (at if at.tzinfo else at.replace(tzinfo=timezone.utc))).total_seconds() / 3600
-            if age > 30:
-                add("mac-helper-silent", "you", "The Mac helper hasn't run for over a day",
+            if age > 6:
+                add("mac-helper-silent", "you", "The Mac helper hasn't run for over 6 hours",
                     f"last heartbeat {age:.0f} h ago", "Open the Mac and log in (it runs at login), or run "
                     "scripts/install_mac_helper.sh again")
-            for k, v in json.loads(hb.read_text()).get("results", {}).items():
+            res = json.loads(hb.read_text()).get("results", {})
+            if "pass cookies" in str(res.get("fetch_sources", "")):
+                add("yt-cookies", "you", "YouTube fetch blocked (bot check)", str(res["fetch_sources"])[:200],
+                    "Open Chrome Profile 2 (spare Google account), make sure it is logged in to YouTube, play a video once")
+            if re.search(r"error|fail|traceback", str(res.get("post_and_submit", "")), re.I) and "nothing_due" not in str(res.get("post_and_submit", "")):
+                add("posting-failing", "you", "Posting is failing", str(res["post_and_submit"])[:200],
+                    "Run .venv/bin/python scripts/post_next.py --dry-run and read the error (Meta token? Content Rewards login?)")
+            for k, v in res.items():
                 if str(v).startswith("error"):
                     add(f"helper-{k}", "auto", f"Mac helper step '{k}' failed", str(v)[:200], "Check ~/Library/Logs/clipping-helper.log")
+        ex = st / "llm_exhausted.json"
+        if ex.exists():
+            at = datetime.fromisoformat(json.loads(ex.read_text())["at"].replace("Z", "+00:00"))
+            if (now - at).total_seconds() < 6 * 3600:
+                add("llm-exhausted", "you", "Every free AI provider is out of quota", json.loads(ex.read_text())["why"][:200],
+                    "Wait for the daily quota reset, or add another free key (scripts/owner_setup.zsh)")
+        pl = st / "produce_last.json"
+        if pl.exists():
+            x = json.loads(pl.read_text())
+            if x.get("made") == 0 and x.get("qc_failed", 0) >= 3:
+                add("qc-rejects-all", "you", "Quality check rejects every clip", f"last run: {x['qc_failed']} rejected, 0 passed ({x['at']})",
+                    "Read the 'QC failed' lines in the Cloud produce log; the render or captions probably regressed")
         yp = st / "youtube_problem.txt"
         if yp.exists() and (now - datetime.fromtimestamp(yp.stat().st_mtime, timezone.utc)).days < 2:
             txt = yp.read_text()
@@ -198,9 +249,11 @@ def run_checks(local: bool) -> list[dict]:
     guard("gemini", gemini)
     guard("metrics", metrics_problems)
     guard("workflows", workflows)
+    guard("cloud_produce", cloud_produce)
     guard("backlog", posting_backlog)
     if local:
         guard("mac", mac)
+        guard("micro", micro)
     return issues
 
 
