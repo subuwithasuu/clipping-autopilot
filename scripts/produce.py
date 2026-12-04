@@ -157,7 +157,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     ms = json.loads(moments.read_text()) if moments.exists() and not r.returncode else []
     if not ms:
         if r.returncode or CLOUD:
-            log(f"  pick_moments rc={r.returncode}: {(r.stderr or '')[-700:]}")
+            log(f"  pick_moments rc={r.returncode}: {(r.stderr or '')[-2500:]}")
         if r.returncode:                                 # a crash (LLM down/quota) is not "no good moments": retry next run
             return 0
         st["status"] = "exhausted"; log(f"{name}: no more good moments in {vid}"); return 0

@@ -108,7 +108,9 @@ def _ask(client, prompt, schema):
                     if "429" in str(e) and attempt == 0 and time.time() - _T0 < BUDGET_S - 60:
                         time.sleep(15)
                         continue
-                    if "429" in str(e) or "timed out" in str(e) or "HTTP 4" in str(e) or "HTTP 5" in str(e):
+                    if attempt == 0 and ("validate JSON" in str(e) or "JSON" in type(e).__name__):   # model emitted bad JSON: one more try
+                        continue
+                    if re.search(r"429|timed out|HTTP (401|403|404|413|5\d\d)", str(e)):
                         _DEAD_P[(name, model)] = time.time()   # skip it for the rest of this run
                     break
         try:
@@ -140,6 +142,8 @@ def _json_schema(s):
 FREE_PROVIDERS = [
     ("groq", "https://api.groq.com/openai/v1/chat/completions", "GROQ_API_KEY",
      os.environ.get("GROQ_API_KEY_MODEL", "openai/gpt-oss-120b")),
+    ("groq", "https://api.groq.com/openai/v1/chat/completions", "GROQ_API_KEY", "qwen/qwen3.8-27b"),
+    ("groq", "https://api.groq.com/openai/v1/chat/completions", "GROQ_API_KEY", "openai/gpt-oss-20b"),   # own rate bucket (listed 2026-12-04); gpt-oss sometimes emits invalid JSON
     ("cerebras", "https://api.cerebras.ai/v1/chat/completions", "CEREBRAS_API_KEY",
      os.environ.get("CEREBRAS_API_KEY_MODEL", "llama-3.3-70b")),
     ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY",
