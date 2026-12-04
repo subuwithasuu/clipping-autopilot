@@ -44,5 +44,20 @@
   "end": 486.66,
   "created": "2026-11-29T11:39+00:00",
   "status": "ready"
+ },
+ {
+  "id": "boxabl_0Cdqs2Q1Vis_545",
+  "campaign": "boxabl",
+  "file": "work/release/boxabl_0Cdqs2Q1Vis_545.mp4",
+  "caption": "We engineered our own custom shower. @boxabl",
+  "hook": "We engineered our own custom shower",
+  "hook_style": "bold_line",
+  "look": "headline_bar",
+  "source": "0Cdqs2Q1Vis",
+  "start": 545,
+  "end": 0,
+  "created": "2026-12-04T11:00+00:00",
+  "status": "ready",
+  "uploaded": true
  }
 ]
