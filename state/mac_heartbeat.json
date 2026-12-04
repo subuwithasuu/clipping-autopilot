@@ -1,13 +1,13 @@
 {
- "at": "2026-12-04T22:53+00:00",
+ "at": "2026-12-04T23:23+00:00",
  "results": {
   "pull": "ok",
-  "kick": "tick fresh (0.8 h)",
+  "kick": "tick fresh (0.4 h)",
   "power": "charging (80%)",
   "fetch_sources": "outside browser window",
   "growth": "2 growth reels ready",
-  "post_and_submit": "post: {\"id\": \"boxabl_0Cdqs2Q1Vis_545\", \"campaign\": \"boxabl\", \"kind\": \"campaign\", \"links\": {\"instagram\": \"https://www.instagram.com/reel/Dgi0XvOB2YG/\", \"facebook\": \"ht | submit: 04:22:46 boxabl_0Cdqs2Q1Vis_545: done {'instagram': 'exists', 'facebook': 'exists'}",
-  "drafts": "04:22:47 no drafts to handle",
+  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"min gap\"} | submit: 04:53:13 nothing to submit",
+  "drafts": "04:53:13 no drafts to handle",
   "youtube_login": "profile_present",
   "health": "1 issue(s):",
   "daily_report": "not yet",
