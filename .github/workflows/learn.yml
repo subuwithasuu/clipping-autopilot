@@ -36,11 +36,12 @@ jobs:
         run: |
           python scripts/metrics.py
           python scripts/learn.py
+          python scripts/auto_lessons.py || true
       - name: Save state
         run: |
           git config user.name "clip-bot"
           git config user.email "clip-bot@users.noreply.github.com"
-          git add state/ config/hooks.yaml
+          git add state/ config/hooks.yaml docs/MISTAKES.md
           git diff --cached --quiet && exit 0
           git commit -q -m "weekly learning $(date -u +%FT%H:%MZ)"
           git pull -q --rebase && git push -q
