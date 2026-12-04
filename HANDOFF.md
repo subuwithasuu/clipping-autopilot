@@ -277,3 +277,8 @@ Work these in order: docs/tasks/01-graphics-upgrade.md, docs/tasks/02-youtube-ap
 - IG sweep: research/ig-trends/sweep_2026-12-04.md (likes only; follower filter impossible; weak evidence).
 - Oracle: oracle_grab.py restarted 15:4x (had died); ARM still "no capacity". ~/.gh_token for micro kick job still missing (owner).
 - OWNER TODO: free Cerebras + OpenRouter keys -> gh secret set; ~/.gh_token on micro; join campaigns (only manual step).
+- 2026-12-04 later: cloud run 9 made+QC-passed a boxabl clip (309 s render) -> cloud_production: true. BUG found+fixed: Save queues lost the queue entry
+  (git add of 3 named files failed silently) -> now `git add -A state/`; clip boxabl_0Cdqs2Q1Vis_545 is orphaned in release `clips` (re-run recreates it, run 47319948100).
+- New: annotate beat (hand-drawn circle/underline/arrow), pipeline/sound.py (synth whoosh+bed, only when rules music.mode=royalty_free; Wojo=none so silent),
+  OPENROUTER_API_KEY secret set (Cerebras needs a card: skipped). survival_race beat removed (overlapped headline); grow retries with stage-overflow rule.
+- NEXT: verify queue entry lands on main after run 47319948100; watch grow.yml first Wednesday run; arrows-on-speaker (benchmark gap 4) needs face tracking in hf_clip.
