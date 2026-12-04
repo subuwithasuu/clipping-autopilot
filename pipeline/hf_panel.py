@@ -154,7 +154,7 @@ html, body { margin: 0; background: #070b18; }
   background: linear-gradient(90deg, transparent, rgba(147,197,253,.9), transparent); filter: blur(18px); }
 .scene { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
   padding: 230px 70px 70px; box-sizing: border-box; }
-.inner { width: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; }
+.inner { transform-style: preserve-3d; perspective: 1200px; width: 100%; display: flex; flex-direction: column; align-items: center; text-align: center; }
 .w { display: inline-block; }
 .acc { color: #60a5fa; background: linear-gradient(100deg, #60a5fa 30%, #e0f2fe 50%, #60a5fa 70%);
   background-size: 300% 100%; background-position: 100% 0; -webkit-background-clip: text; background-clip: text;
@@ -255,8 +255,10 @@ B.forEach((b, k) => {
     tl.fromTo(".streak", { opacity: 0.85, x: -300 },
       { opacity: 0, x: 300, duration: 0.3, ease: "power2.out", immediateRender: false }, t0);
   }
-  tl.fromTo(inner, { y: 0 }, { y: -14, duration: Math.max(len, 0.5), ease: "none" }, t0);   // slow drift, never still
-  if (len > 0.7) tl.to(inner, { opacity: 0, scale: 0.96, duration: 0.18, ease: "power2.in" }, t0 + len - 0.2);
+  tl.fromTo(inner, { y: 0, rotationX: 2.5 }, { y: -14, rotationX: -2.5, duration: Math.max(len, 0.5), ease: "sine.inOut" }, t0);   // slow drift + gentle 3D tilt, never still
+  tl.fromTo(".glow", { x: 0 }, { x: -40, duration: Math.max(len, 0.5), ease: "sine.inOut" }, t0);   // parallax: background moves slower, opposite way
+  tl.fromTo(".grid", { rotation: 0 }, { rotation: 0.6, duration: Math.max(len, 0.5), ease: "sine.inOut" }, t0);
+  if (len > 0.7) tl.to(inner, { opacity: 0, scale: 0.96, duration: 0.22, ease: "power3.in" }, t0 + len - 0.24);   // exit = ~70% of entrance, ease-in
   const kick = s.querySelector(".kicker");
   if (kick) tl.fromTo(kick, { opacity: 0, y: -24 }, { opacity: 1, y: 0, duration: 0.5, ease: "expo.out" }, t0 + 0.05);
   const words = s.querySelectorAll(".big .w, .qt .w, .label .w, .title .w");
