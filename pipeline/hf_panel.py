@@ -67,6 +67,19 @@ def reels(text: str) -> str:
     return "".join(out)
 
 
+# hand-drawn 64x64 stroke icons (own artwork, no licence needed); name -> svg inner markup
+ICONS = {
+    "money": '<circle cx="32" cy="32" r="22"/><path d="M32 18 V46 M39 24 H28 a5 5 0 0 0 0 10 H36 a5 5 0 0 1 0 10 H25"/>',
+    "rocket": '<path d="M32 8 C42 16 44 30 40 44 H24 C20 30 22 16 32 8 Z"/><circle cx="32" cy="26" r="4"/><path d="M24 40 L14 48 L22 50 M40 40 L50 48 L42 50 M32 48 V58"/>',
+    "clock": '<circle cx="32" cy="32" r="23"/><path d="M32 16 V32 L43 38"/>',
+    "chart": '<path d="M8 8 V56 H58"/><path d="M16 44 L28 30 L38 38 L56 14 M44 14 H56 V26"/>',
+    "lock": '<rect x="14" y="28" width="36" height="26" rx="5"/><path d="M22 28 V20 a10 10 0 0 1 20 0 V28"/>',
+    "fire": '<path d="M32 6 C34 18 48 22 48 38 a16 16 0 0 1 -32 0 C16 30 22 26 24 18 C28 22 30 20 32 6 Z"/>',
+    "warning": '<path d="M32 8 L58 54 H6 Z"/><path d="M32 24 V38 M32 45 V47"/>',
+    "spark": '<path d="M32 6 L38 26 L58 32 L38 38 L32 58 L26 38 L6 32 L26 26 Z"/>',
+}
+
+
 def beat_html(b: dict, k: int) -> str:
     t = b.get("type", "keyword")
     kick = f'<div class="kicker">{esc(b.get("kicker"))}</div>' if b.get("kicker") else ""
@@ -98,6 +111,25 @@ def beat_html(b: dict, k: int) -> str:
     if t == "quote":
         return (f'<div class="quote"><div class="qm">&ldquo;</div><div class="qt">'
                 f'{accent_html(b.get("text"), b.get("accent_word"))}</div><div class="ul"></div></div>')
+    if t == "ranking":
+        items = (b.get("items") or [])[:4]
+        rows = "".join(f'<div class="rk"><b>{i + 1}</b><span>{esc(it.get("label"))}</span></div>' for i, it in enumerate(items))
+        return f'<div class="rank"><div class="title">{accent_html(b.get("text"), b.get("accent_word"))}</div>{rows}</div>'
+    if t == "timeline":
+        items = (b.get("items") or [])[:4]
+        pts = "".join(f'<div class="tp"><i></i><span>{esc(it.get("label"))}</span></div>' for it in items)
+        return (f'<div class="tline"><div class="title">{accent_html(b.get("text"), b.get("accent_word"))}</div>'
+                f'<div class="tl"><div class="rail"></div>{pts}</div></div>')
+    if t == "before_after":
+        it = (b.get("items") or [{}, {}]) + [{}, {}]
+        return (f'<div class="ba"><div class="title">{accent_html(b.get("text"), b.get("accent_word"))}</div><div class="pair">'
+                f'<div class="side bef"><small>BEFORE</small>{esc(it[0].get("label"))}</div>'
+                f'<svg class="arr" viewBox="0 0 80 40"><path d="M4 20 H68 M52 6 L68 20 L52 34"/></svg>'
+                f'<div class="side aft"><small>AFTER</small>{esc(it[1].get("label"))}</div></div></div>')
+    if t == "icon":
+        ic = ICONS.get(b.get("icon"), ICONS["spark"])
+        return (f'<div class="icon"><div class="ico"><svg viewBox="0 0 64 64">{ic}</svg></div>'
+                f'<div class="label">{accent_html(b.get("text"), b.get("accent_word"))}</div></div>')
     # keyword (default)
     return f'<div class="keyword">{kick}<div class="big">{accent_html(b.get("text"), b.get("accent_word"))}</div></div>'
 
@@ -163,6 +195,32 @@ html, body { margin: 0; background: #070b18; }
 .ck rect { fill: rgba(37,99,235,.18); stroke: #60a5fa; stroke-width: 2.5; }
 .ck path { fill: none; stroke: #e0f2fe; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round;
   stroke-dasharray: 40; stroke-dashoffset: 40; }
+.rank, .tline, .ba, .icon { width: 100%; }
+.rk { display: flex; align-items: center; gap: 30px; margin: 20px auto; width: 860px; padding: 16px 28px; font-size: 52px;
+  text-align: left; border-radius: 22px; background: rgba(15,27,61,.92); border: 2px solid rgba(96,165,250,.5); }
+.rk b { font-family: Anton; font-size: 84px; line-height: 1; color: #60a5fa; width: 70px; text-align: center; }
+.tl { position: relative; display: flex; justify-content: space-between; padding-top: 40px; }
+.rail { position: absolute; left: 4%; right: 4%; top: 52px; height: 6px; border-radius: 3px; background: #60a5fa;
+  transform-origin: 0 50%; box-shadow: 0 0 18px #60a5fa; }
+.tp { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; font-size: 34px; line-height: 1.15; padding: 0 8px; }
+.tp i { width: 34px; height: 34px; border-radius: 50%; background: #e0f2fe; border: 6px solid #2563eb; margin-bottom: 26px;
+  box-shadow: 0 0 24px #60a5fa; }
+.pair { display: flex; align-items: center; justify-content: center; gap: 18px; }
+.side { flex: 1; min-height: 250px; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  border-radius: 26px; padding: 20px; font-family: Anton; font-size: 62px; line-height: 1.1; text-transform: uppercase; }
+.side small { font-family: LatoBlack; font-size: 30px; letter-spacing: 5px; margin-bottom: 14px; opacity: .8; }
+.bef { background: rgba(100,116,139,.18); border: 2px solid rgba(148,163,184,.4); color: #94a3b8; }
+.aft { background: rgba(37,99,235,.28); border: 2px solid #60a5fa; box-shadow: 0 0 40px rgba(96,165,250,.5); }
+.arr { width: 90px; height: 50px; flex: none; }
+.arr path { fill: none; stroke: #60a5fa; stroke-width: 5; stroke-linecap: round; stroke-linejoin: round;
+  stroke-dasharray: 120; stroke-dashoffset: 120; }
+.icon { display: flex; flex-direction: column; align-items: center; }
+.ico { width: 300px; height: 300px; }
+.ico svg { width: 100%; height: 100%; fill: none; stroke: #60a5fa; stroke-width: 2.6; stroke-linecap: round;
+  stroke-linejoin: round; filter: drop-shadow(0 0 16px rgba(96,165,250,.7)); }
+.ico path, .ico circle, .ico rect { stroke-dasharray: 400; stroke-dashoffset: 400; }
+.icon .label { margin-top: 36px; font-size: 64px; }
+.node, .rk, .side { transform: perspective(900px) rotateX(0deg); }
 .quote { position: relative; display: flex; flex-direction: column; align-items: center; }
 .qm { font-family: Anton; font-size: 260px; line-height: .6; color: #2563eb; height: 130px; }
 .qt { font-family: Anton; font-size: 92px; line-height: 1.08; max-width: 940px; text-transform: uppercase; }
@@ -241,6 +299,28 @@ B.forEach((b, k) => {
       tl.fromTo(r, { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, at);
       tl.fromTo(r.querySelector("path"), { strokeDashoffset: 40 }, { strokeDashoffset: 0, duration: 0.35, ease: "power2.out" }, at + 0.2);
     });
+  }
+  if (b.type === "ranking") {
+    s.querySelectorAll(".rk").forEach((r, i) => {
+      tl.fromTo(r, { x: -140, rotationX: 40, opacity: 0 }, { x: 0, rotationX: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, t0 + 0.25 + i * 0.3);
+      tl.fromTo(r.querySelector("b"), { scale: 2.2 }, { scale: 1, duration: 0.4, ease: "back.out(2.4)" }, t0 + 0.3 + i * 0.3);
+    });
+  }
+  if (b.type === "timeline") {
+    tl.fromTo(s.querySelector(".rail"), { scaleX: 0 }, { scaleX: 1, duration: 1.1, ease: "power2.inOut" }, t0 + 0.2);
+    s.querySelectorAll(".tp").forEach((p, i, a) => {
+      tl.fromTo(p.querySelector("i"), { scale: 0 }, { scale: 1, duration: 0.4, ease: "back.out(3)" }, t0 + 0.3 + i * (1.0 / a.length));
+      tl.fromTo(p.querySelector("span"), { y: 24, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, t0 + 0.4 + i * (1.0 / a.length));
+    });
+  }
+  if (b.type === "before_after") {
+    tl.fromTo(s.querySelector(".bef"), { x: -80, rotationY: 25, opacity: 0 }, { x: 0, rotationY: 0, opacity: 1, duration: 0.5, ease: "expo.out" }, t0 + 0.2);
+    tl.fromTo(s.querySelector(".arr path"), { strokeDashoffset: 120 }, { strokeDashoffset: 0, duration: 0.5, ease: "power2.inOut" }, t0 + 0.6);
+    tl.fromTo(s.querySelector(".aft"), { x: 80, scale: 0.8, rotationY: -25, opacity: 0 }, { x: 0, scale: 1, rotationY: 0, opacity: 1, duration: 0.6, ease: "back.out(2)" }, t0 + 0.9);
+  }
+  if (b.type === "icon") {
+    tl.fromTo(s.querySelectorAll(".ico path, .ico circle, .ico rect"), { strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.9, ease: "power2.inOut", stagger: 0.1 }, t0 + 0.1);
+    tl.fromTo(s.querySelector(".ico"), { scale: 0.7, rotation: -8 }, { scale: 1, rotation: 0, duration: 0.7, ease: "back.out(2)" }, t0 + 0.1);
   }
   const acc = s.querySelectorAll(".acc");
   if (acc.length) tl.fromTo(acc, { backgroundPosition: "100% 0" }, { backgroundPosition: "0% 0", duration: 0.9, ease: "power2.inOut" }, t0 + 0.5);
