@@ -97,14 +97,18 @@ FREE_PROVIDERS = [
 
 def ask_openai_compat(prompt, schema, name, url, key, model):
     """Any OpenAI-style chat API in JSON mode. The schema goes into the prompt (these APIs ignore Gemini schemas)."""
+    import urllib.error
     import urllib.request
     body = json.dumps({"model": model, "temperature": 0.4, "response_format": {"type": "json_object"},
                        "messages": [{"role": "user", "content": prompt + "\n\nReply with ONLY a JSON object matching this schema:\n"
                                      + json.dumps(_json_schema(schema))}]}).encode()
     req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "User-Agent": "clip-autopilot/1.0",
                                                          "Authorization": f"Bearer {key}"})
-    with urllib.request.urlopen(req, timeout=180) as r:
-        out = json.loads(json.loads(r.read())["choices"][0]["message"]["content"])
+    try:
+        with urllib.request.urlopen(req, timeout=180) as r:
+            out = json.loads(json.loads(r.read())["choices"][0]["message"]["content"])
+    except urllib.error.HTTPError as e:                  # the body says why (too large / bad JSON / limit)
+        raise RuntimeError(f"HTTP {e.code}: {e.read()[:300]!r}") from None
     print(f"  used {name} {model}", file=sys.stderr)
     return out
 

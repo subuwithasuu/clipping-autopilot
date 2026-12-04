@@ -113,6 +113,9 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
         hint = ", ".join((rules.get("creator") or {}).get("names", [])) or (rules.get("campaign") or {}).get("name", "")
         dur = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
                         timeout=60).stdout.strip() or 0)
+        if CLOUD and dur > 2400:                         # a 1 h+ podcast does not transcribe inside the 40 min job limit
+            st["status"] = "exhausted"; st["error"] = f"too long for cloud ({dur / 60:.0f} min)"
+            log(f"  {vid}: {dur / 60:.0f} min, too long for cloud: skipped"); return 0
         model = "small.en" if (CLOUD or dur > 1800) else "medium.en"   # cloud: medium.en took 19 min per 15 min source on 4 CPUs   # long sources: ~3x faster, captions still good
         t0 = time.time()
         r = run([PY, "pipeline/transcribe.py", str(mp4), str(tr), model, hint], timeout=7200)

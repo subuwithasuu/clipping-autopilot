@@ -38,8 +38,9 @@ def main() -> int:
                 continue
             f = ROOT / "work" / f"{name}__{vid}.mp4"
             f.parent.mkdir(exist_ok=True)
+            # first 30 min only: the cloud transcribes ~3x realtime
             r = subprocess.run([str(ROOT / ".venv" / "bin" / "yt-dlp"), "-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/b",
-                                "--merge-output-format", "mp4", "-o", str(f), u], capture_output=True, text=True, timeout=3600)
+                                "--merge-output-format", "mp4", "--download-sections", "*0-1800", "-o", str(f), u], capture_output=True, text=True, timeout=3600)
             if r.returncode or not f.exists():
                 print(f"download failed {vid}: {r.stderr[-150:]}"); continue
             up = gh("release", "upload", "sources", str(f), "--clobber")
