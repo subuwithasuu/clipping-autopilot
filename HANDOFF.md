@@ -285,3 +285,6 @@ Work these in order: docs/tasks/01-graphics-upgrade.md, docs/tasks/02-youtube-ap
 - 2026-12-04 evening: face_first now on clean_blue+pop_banner too (speaker on frame 0); sound profiles learned (state/sound_weights.json); grow.yml daily + visual_review.py (OpenRouter gemma-4 vision, 429s on free tier);
   custom beats survival_race + oxygen_gauge hand-built (free LLMs write thin beats; gate rejects them -> consider a stronger model for grow_animations when Gemini quota is back).
   OpenRouter free model ids changed (see pick_moments.FREE_PROVIDERS). Local full render test: 95 s, frame_qc PASS. Cloud run 47321215920 pending.
+- 2026-12-04 ~17:35 IST: cloud runs 10-13 made 0 clips: picker starved of LLM quota (Gemini daily quota exhausted, Groq 429, OpenRouter slow) and a KeyError (fixed d... pick_moments tolerant of missing keys, fail-fast on quota, 90 s call cap).
+  tick.yml will retry on its own once Gemini quota resets (cloud_production is true). Run 9's boxabl clip is orphaned in release `clips`.
+  BLOCKER: Mac yt-dlp now says 'pass cookies' (YouTube bot check) for NEW sources; existing sources in release `sources` still work. Owner decision needed (own exported cookies file or manual source download).
