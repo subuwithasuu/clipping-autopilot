@@ -6,5 +6,20 @@
  "https://www.youtube.com/shorts/xBqCZDzFmog": {
   "status": "built",
   "slug": "survival_race"
+ },
+ "registry:ai-answer-rank": {
+  "status": "failed",
+  "why": "draws almost nothing beyond text (coverage 0.034)",
+  "tries": 1
+ },
+ "registry:bar-chart-race": {
+  "status": "failed",
+  "why": "draws almost nothing beyond text (coverage 0.038)",
+  "tries": 1
+ },
+ "registry:data-chart": {
+  "status": "failed",
+  "why": "forbidden construct (script/img/http/random/timer/rAF): beats must be seek-safe",
+  "tries": 1
  }
 }
