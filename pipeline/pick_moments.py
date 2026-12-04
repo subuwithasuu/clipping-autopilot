@@ -60,10 +60,14 @@ def ask(client, prompt, schema):
         for name, url, key_env, model in FREE_PROVIDERS:
             if not os.environ.get(key_env):
                 continue
-            try:
-                return ask_openai_compat(prompt, schema, name, url, os.environ[key_env], model)
-            except Exception as e:  # noqa: BLE001
-                last = f"{last}; {name} failed: {str(e)[:100]}"
+            for attempt in range(3):            # free tiers rate-limit per minute: wait and retry
+                try:
+                    return ask_openai_compat(prompt, schema, name, url, os.environ[key_env], model)
+                except Exception as e:  # noqa: BLE001
+                    last = f"{last}; {name} failed: {str(e)[:100]}"
+                    if "429" not in str(e) or attempt == 2:
+                        break
+                    time.sleep(35)
         try:
             return ask_local(prompt, schema)
         except Exception as e:  # noqa: BLE001
