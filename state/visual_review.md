@@ -1,0 +1,4 @@
+# Visual self-review (newest first)
+
+## 2026-12-04 boxabl_0Cdqs2Q1Vis_545.mp4
+review failed: HTTP Error 429: Too Many Requests

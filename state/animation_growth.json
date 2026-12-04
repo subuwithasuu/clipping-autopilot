@@ -1,7 +1,12 @@
 {
  "https://www.youtube.com/shorts/JY0-DxvTJKE": {
   "status": "failed",
-  "why": "draws almost nothing beyond text (coverage 0.043)",
+  "why": "draws almost nothing beyond text (coverage 0.046)",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/xBqCZDzFmog": {
+  "status": "failed",
+  "why": "draws almost nothing beyond text (coverage 0.035)",
   "tries": 1
  }
 }
