@@ -267,3 +267,13 @@ Work these in order: docs/tasks/01-graphics-upgrade.md, docs/tasks/02-youtube-ap
 4. Audit before installing: Bang Motion, Vox Director, Huashu Art Motion, Claude Drawing, anidoodle, Lemo-Opuscar,
    Cinematic Skill (from owner's reference reels).
 5. Weekly learning loop (views → posted.csv → report) not built yet.
+
+## 2026-12-04 (main session, merged) — what changed
+- Task 01 (graphics): new beats ranking/timeline/before_after/icon, perspective tilt, parallax, 70% exits (hf_panel.py). Annotation layer (step 4) still open.
+- SELF-GROWING animations: scripts/grow_animations.py turns state/animation_ideas.json into pipeline/custom_beats/<slug>.json (LLM writes html/css/js,
+  must render, not be blank, move, and draw more than text). hf_panel + planners load them automatically. Weekly grow.yml (Wed). Built: survival_race (headline overlap flaw: fix by hand), oxygen_gauge_alert failed validation (retries <=3).
+- Self-written lessons: scripts/auto_lessons.py (weekly in learn.yml) appends to docs/MISTAKES.md from failed runs.
+- Cloud produce: run 8 = 0 clips (Gemini quota out, Groq 429, Cerebras/OpenRouter secrets EMPTY); 429 retry added (11d557a); run 9 = 47314134103. cloud_production still false.
+- IG sweep: research/ig-trends/sweep_2026-12-04.md (likes only; follower filter impossible; weak evidence).
+- Oracle: oracle_grab.py restarted 15:4x (had died); ARM still "no capacity". ~/.gh_token for micro kick job still missing (owner).
+- OWNER TODO: free Cerebras + OpenRouter keys -> gh secret set; ~/.gh_token on micro; join campaigns (only manual step).
