@@ -51,7 +51,7 @@ def ask(client, prompt, schema):
             except Exception as e:  # noqa: BLE001 - retry or try the next model
                 last = e
                 print(f"  {m} failed: {str(e)[:120]}", file=sys.stderr)
-                if "429" in str(e) and attempt == 0:
+                if "429" in str(e) and "quota" not in str(e).lower() and attempt == 0:   # real rate limit: wait; exhausted quota: fail fast
                     time.sleep(25)
                     continue
                 _DEAD.add(m)
@@ -67,7 +67,7 @@ def ask(client, prompt, schema):
                     last = f"{last}; {name} failed: {str(e)[:100]}"
                     if "429" not in str(e) or attempt == 2:
                         break
-                    time.sleep(35)
+                    time.sleep(20)
         try:
             return ask_local(prompt, schema)
         except Exception as e:  # noqa: BLE001
@@ -111,7 +111,7 @@ def ask_openai_compat(prompt, schema, name, url, key, model):
     req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "User-Agent": "clip-autopilot/1.0",
                                                          "Authorization": f"Bearer {key}"})
     try:
-        with urllib.request.urlopen(req, timeout=180) as r:
+        with urllib.request.urlopen(req, timeout=90) as r:
             out = json.loads(json.loads(r.read())["choices"][0]["message"]["content"])
     except urllib.error.HTTPError as e:                  # the body says why (too large / bad JSON / limit)
         raise RuntimeError(f"HTTP {e.code}: {e.read()[:300]!r}") from None
