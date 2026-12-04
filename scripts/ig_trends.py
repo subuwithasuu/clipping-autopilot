@@ -21,12 +21,17 @@ MAX_REELS = 8
 
 
 def status(s: str) -> None:
-    STATUS.write_text(json.dumps({"status": s, "at": datetime.now(timezone.utc).isoformat(timespec="minutes")}))
+    STATUS.write_text(json.dumps({"status": s, "backoff_until": 0, "at": datetime.now(timezone.utc).isoformat(timespec="minutes")}))
 
 
 def main() -> int:
     from playwright.sync_api import sync_playwright
     login = "--login" in sys.argv
+    try:                                                   # owner limit: stop on any 429 and back off 24 h
+        if time.time() < json.loads(STATUS.read_text()).get("backoff_until", 0) and not login:
+            return print("backing off after a 429") or 0
+    except Exception:  # noqa: BLE001
+        pass
     if not login:
         import window
         if not window.inside("browser_jobs_ist"):
@@ -37,6 +42,8 @@ def main() -> int:
     with sync_playwright() as p:
         ctx = p.chromium.launch_persistent_context(str(PROFILE), channel="chrome", headless=not login, viewport={"width": 430, "height": 900})
         pg = ctx.pages[0] if ctx.pages else ctx.new_page()
+        hit429 = []
+        pg.on("response", lambda r: hit429.append(1) if r.status == 429 and "instagram.com" in r.url else None)
         pg.goto("https://www.instagram.com/reels/", wait_until="domcontentloaded")
         if login:
             input("Log in to Instagram in the window, then press Enter here... ")
@@ -56,7 +63,10 @@ def main() -> int:
                     pg.wait_for_timeout(1200)
                 subprocess.run([sys.executable, str(ROOT / "scripts" / "scout_ideas.py"), "--frames", str(d), url], cwd=ROOT)
                 seen += 1
-            pg.keyboard.press("ArrowDown")                    # next reel, human pace
+            if hit429:
+                STATUS.write_text(json.dumps({"status": "rate_limited", "backoff_until": time.time() + 86400}))
+                ctx.close(); return print("429: stopping, backing off 24 h") or 0
+            pg.keyboard.press("ArrowDown")                    # next reel, human pace (limit: >= 3 s between actions)
             pg.wait_for_timeout(random.randint(8000, 15000))
         ctx.close()
     STAMP.parent.mkdir(exist_ok=True); STAMP.write_text(str(seen))

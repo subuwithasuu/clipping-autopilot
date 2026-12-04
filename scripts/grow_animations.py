@@ -30,7 +30,7 @@ from dotenv import load_dotenv  # noqa: E402
 
 load_dotenv(ROOT / ".env")
 import hf_panel  # noqa: E402
-from pick_moments import ask  # noqa: E402
+from pick_moments import ask, ask_via  # noqa: E402
 from vlm import ask_vision_json  # noqa: E402
 
 IDEAS = ROOT / "state" / "animation_ideas.json"
@@ -85,6 +85,10 @@ def baseline() -> float:
 
 
 SCORES = ROOT / "state" / "beat_scores.json"
+# best-of-3 routes: three different code models. Mac: OmniRoute (tested 2026-12-04); cloud: free provider tiers.
+ROUTES = ([("omniroute", "cfp/moonshotai/kimi-k2.7-code"), ("omniroute", "cfp/zai-org/glm-5.2"), ("omniroute", "auto/deepseek")]
+          if os.path.exists(os.path.expanduser("~/.omniroute_key")) else
+          [("groq", None), ("openrouter", None), ("github", None)])
 MIN_SCORE = 7.0
 
 
@@ -191,37 +195,40 @@ def main() -> int:
                                                               "ranking", "timeline", "before_after", "icon", "annotate"])
         idea = f'{it.get("format_name", "")}: {it.get("animation_idea", "")} Look: {it.get("look", "")}'
         feedback, built, deferred, why = "", False, False, "-"
-        for attempt in range(3):
+        for rnd in range(3):                              # max 3 rounds; each round = 3 candidates from 3 different models, best one wins
             prompt = PROMPT.format(idea=idea, taken=taken)
             if feedback:
-                prompt += f"\nYour previous attempt was REJECTED: {feedback}\nFix exactly that and keep everything else good."
-            try:
-                for _ in range(3):                  # free models sometimes return JSON without every key
-                    spec = ask(client, prompt, SCHEMA)
-                    if all(isinstance(spec.get(k), str) and spec[k].strip() for k in SCHEMA["required"]):
-                        break
-                else:
-                    raise ValueError("model never returned all fields")
-                slug = re.sub(r"[^a-z0-9_]", "", spec["slug"].lower().replace(" ", "_"))[:30] or "custom"
-                if slug in taken:
-                    slug += "_v2"
-                spec["source"] = it["url"]
-                why, score = validate(slug, spec, it.get("refs", []))
-            except Defer as e:
-                print(f"DEFER {it['url']}: vision model unavailable ({e})"); deferred = True; break
-            except (Exception, SystemExit) as e:  # noqa: BLE001 - quota/outage must not kill the batch
-                print(f"LLM failed: {str(e)[:150]}"); deferred = True; break
-            if why is None:
+                prompt += f"\nYour previous candidates were REJECTED: {feedback}\nFix exactly that and keep everything else good."
+            cands, fails = [], []
+            for tier, model in ROUTES:
+                try:
+                    spec = ask_via(prompt, SCHEMA, tier, model)
+                    if not all(isinstance(spec.get(k), str) and spec[k].strip() for k in SCHEMA["required"]):
+                        raise ValueError("missing fields")
+                    slug = re.sub(r"[^a-z0-9_]", "", spec["slug"].lower().replace(" ", "_"))[:30] or "custom"
+                    if slug in taken:
+                        slug += "_v2"
+                    spec["source"], spec["model"] = it["url"], f"{tier}/{model}"
+                    w, score = validate(slug, spec, it.get("refs", []))
+                except Defer as e:
+                    print(f"DEFER {it['url']}: vision model unavailable ({e})"); deferred = True; break
+                except (Exception, SystemExit) as e:  # noqa: BLE001 - one model down must not stop the others
+                    print(f"  {tier}/{model} failed: {str(e)[:100]}"); continue
+                print(f"  {tier}/{model}: {'PASS ' + str(score) if w is None else 'rejected: ' + w[:120]}")
+                (cands if w is None else fails).append((score or 0, slug, spec, w))
+            if deferred:
+                break
+            if cands:
+                score, slug, spec, _ = max(cands, key=lambda c: c[0])
                 spec["score"] = score
                 (OUT / f"{slug}.json").write_text(json.dumps(spec, indent=1))
                 scores[slug] = score
                 SCORES.write_text(json.dumps(scores, indent=1))
-                log[it["url"]] = {"status": "built", "slug": slug, "score": score}
-                print(f"built {slug} (score {score}) from {it['url']}")
+                log[it["url"]] = {"status": "built", "slug": slug, "score": score, "model": spec["model"]}
+                print(f"built {slug} (score {score}, {spec['model']}, best of {len(cands)} passing) from {it['url']}")
                 built = True
                 break
-            feedback = why
-            print(f"  attempt {attempt + 1} rejected: {why}")
+            why = feedback = " | ".join(sorted({f[3] for f in fails})[:3]) or "no candidate produced"
         if not built and not deferred:
             log[it["url"]] = {"status": "failed", "why": why, "tries": log.get(it["url"], {}).get("tries", 0) + 1}
             print(f"FAILED {it['url']}: {why}")

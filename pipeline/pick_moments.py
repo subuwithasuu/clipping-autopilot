@@ -146,6 +146,20 @@ def ask_omniroute(prompt, schema):
                              os.environ.get("OMNIROUTE_MODEL", "auto"))
 
 
+def ask_via(prompt, schema, tier, model=None):
+    """One specific tier/model (used by best-of-N so candidates come from different models). tier = 'omniroute' or a FREE_PROVIDERS name."""
+    if tier == "omniroute":
+        os.environ["OMNIROUTE_MODEL"] = model or "auto"
+        out = ask_omniroute(prompt, schema)
+        if out is None:
+            raise RuntimeError("omniroute unavailable")
+        return out
+    for name, url, key_env, m in FREE_PROVIDERS:
+        if name == tier and os.environ.get(key_env) and (model is None or model == m):
+            return ask_openai_compat(prompt, schema, name, url, os.environ[key_env], m)
+    raise RuntimeError(f"tier {tier}/{model} not configured")
+
+
 def ask_local(prompt, schema, model=os.environ.get("LOCAL_MODEL", "qwen3:8b")):
     """Ollama on this Mac (http://127.0.0.1:11434). Only reached when every Gemini model failed."""
     import urllib.request

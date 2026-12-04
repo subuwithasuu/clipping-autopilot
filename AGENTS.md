@@ -11,6 +11,8 @@ Hard rules (owner's, never break them):
 - Never post publicly or submit to Content Rewards outside the existing scripts (post_next.py, cr_helper.py) and
   the switches in config/autopilot.yaml. Never follow accounts, never use a VPN or fake location.
 - No scraping/bots beyond what the owner approved (Content Rewards via cr_helper.py, slowly). Official APIs only.
+  Owner-approved exception (2026-12-04): recurring READ-ONLY Instagram trend viewing from the owner's Mac via scripts/ig_trends.py: weekly,
+  only inside 17:00-04:00 IST, >= 3 s between actions (it waits 8-15 s), never follow/like/save/comment/post, stop on any 429 and back off 24 h.
 - Audit any GitHub tool (README, licence, scripts) before installing: scripts/tool_scout.py.
 - Talk to the owner in short, plain English; batch their steps; don't drop the plan when they ask a question.
 

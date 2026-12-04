@@ -8,7 +8,11 @@ import os
 import urllib.request
 from pathlib import Path
 
-TIERS = [
+_k = Path.home() / ".omniroute_key"
+if not os.environ.get("OMNIROUTE_API_KEY") and _k.exists():
+    os.environ["OMNIROUTE_API_KEY"] = _k.read_text().strip()
+TIERS = ([("omniroute", os.environ.get("OMNIROUTE_URL", "http://127.0.0.1:20128/v1").rstrip("/") + "/chat/completions", "OMNIROUTE_API_KEY",
+           os.environ.get("OMNIROUTE_JUDGE", "auto/gemini"))] if os.path.exists(os.path.expanduser("~/.omniroute_key")) else []) + [
     ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY", os.environ.get("VISION_MODEL", "google/gemma-4-31b-it:free")),
     ("github", "https://models.github.ai/inference/chat/completions", "GITHUB_TOKEN", "openai/gpt-4.1-mini"),
 ]
