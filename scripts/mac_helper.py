@@ -146,8 +146,13 @@ def main() -> int:
     step("pull", lambda: sh(["git", "pull", "-q", "--rebase", "--autostash"]).stderr.strip()[:120] or "ok", res)
     step("kick", kick, res)
     on_ac, res["power"] = power.ok()        # heavy work only on charger or battery > 60%
+    import window
+    browser_ok = window.inside("browser_jobs_ist")    # account-touching jobs only 17:00-04:00 IST
     if sw.get("cloud_production") and sw.get("production"):   # GitHub renders; the Mac only fetches sources (YouTube blocks GitHub IPs)
-        step("fetch_sources", fetch_sources, res)
+        if browser_ok:
+            step("fetch_sources", fetch_sources, res)
+        else:
+            res["fetch_sources"] = "outside browser window"
     elif not a.no_produce and sw.get("production") and on_ac:
         step("produce", produce, res)
     if sw.get("growth_build") and on_ac:
@@ -155,7 +160,7 @@ def main() -> int:
     if sw.get("posting"):
         step("post_and_submit", post_and_submit, res)
         step("drafts", drafts, res)
-    if sw.get("campaign_scout", True):
+    if sw.get("campaign_scout", True) and browser_ok:
         step("discover", discover_daily, res)
         step("new_campaign_rules", lambda: (sh([PY, "scripts/cr_helper.py", "rules"], timeout=1200).stdout.strip()
                                             .splitlines() or ["-"])[-1], res)

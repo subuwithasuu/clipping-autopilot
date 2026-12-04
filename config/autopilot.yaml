@@ -7,3 +7,7 @@ campaign_scout: true   # Mac helper reads Content Rewards Discover once a day (c
 cloud_production: true  # true = GitHub Action cloud-produce.yml renders clips; the Mac only fetches sources (scripts/fetch_sources.py). Flip after one tested cloud run.
 youtube_api_upload: false  # true only AFTER Google approves the YouTube API audit (docs/youtube-audit-application.md) and secrets/youtube_token.json exists; unaudited API uploads are private
 youtube_manual_fallback: false  # true = open a needs-you issue so the owner uploads each clip to YouTube from the phone. OFF: owner wants zero manual work (YouTube waits for the API audit)
+
+# Mac availability (IST, set by owner 2026-12-04). ONE place for the window: read via scripts/window.py.
+mac_on_ist: "16:30-04:30"          # Mac is on + plugged in: "Mac helper not seen" alerts only inside this
+browser_jobs_ist: "17:00-04:00"    # account-touching browser jobs (IG sweep, Content Rewards scan, cookie YouTube fetch) only inside this

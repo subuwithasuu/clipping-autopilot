@@ -196,10 +196,11 @@ def run_checks(local: bool) -> list[dict]:
         hb = st / "mac_heartbeat.json"
         if hb.exists():
             at = datetime.fromisoformat(json.loads(hb.read_text())["at"])
-            age = (now - (at if at.tzinfo else at.replace(tzinfo=timezone.utc))).total_seconds() / 3600
-            if age > 6:
-                add("mac-helper-silent", "you", "The Mac helper hasn't run for over 6 hours",
-                    f"last heartbeat {age:.0f} h ago", "Open the Mac and log in (it runs at login), or run "
+            import window                      # Mac is only expected on 16:30-04:30 IST (config mac_on_ist)
+            age = window.silent_hours(at if at.tzinfo else at.replace(tzinfo=timezone.utc), now)
+            if age > 3:
+                add("mac-helper-silent", "you", "Mac helper not seen",
+                    f"no heartbeat for {age:.1f} h inside the Mac window (16:30-04:30 IST)", "Open the Mac and log in (it runs at login), or run "
                     "scripts/install_mac_helper.sh again")
             res = json.loads(hb.read_text()).get("results", {})
             if "pass cookies" in str(res.get("fetch_sources", "")):

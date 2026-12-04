@@ -27,3 +27,9 @@ state/animation_ideas.json (viral animations), docs/MISTAKES.md (what not to rep
 ## 4. New-channel checklist
 Pick niche -> list 5 rival channels -> run trend_scout --urls on their top Shorts -> copy config/formats.yaml + LOOKS -> make accounts (owner) ->
 set platform APIs (Meta Graph for IG/FB, YouTube API audit for uploads) -> one clip/day, learn weekly, keep a WRITTEN lesson list.
+
+## 5. Mac availability window (owner, 2026-12-04)
+Mac is on, plugged in, lid open 16:30-04:30 IST (config/autopilot.yaml `mac_on_ist`). Account-touching browser jobs (IG sweep, Content Rewards
+Discover/scan, cookie YouTube fetches) run only 17:00-04:00 IST (`browser_jobs_ist`), throttled. Heavy clip-making: any time the power rule allows.
+"Mac helper not seen" alerts only after >3 h without heartbeat inside the Mac window. Anything that needs the Mac must tolerate a gap of up to 12 h; prefer cloud.
+Helpers: scripts/window.py.
