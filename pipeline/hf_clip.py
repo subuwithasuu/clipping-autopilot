@@ -93,8 +93,8 @@ BAR_CSS = "#v { top: 200px; } .progress.top { top: 330px; }"
 # Looks = caption + hook skin, picked per clip by scripts/produce.py and learned per campaign by scripts/learn.py
 # (docs/viral-formats.md). pop: spoken word pops (scale + colour) instead of a highlight box.
 LOOKS = {
-    "clean_blue": {"pop": False, "on": "#ffffff", "key": "#93c5fd", "banner": False, "zoom": False},
-    "pop_banner": {"pop": True, "on": "#ffe14d", "key": "#4ade80", "banner": True, "zoom": False},
+    "clean_blue": {"pop": False, "on": "#ffffff", "key": "#93c5fd", "banner": False, "zoom": False, "face_first": True},
+    "pop_banner": {"pop": True, "on": "#ffe14d", "key": "#4ade80", "banner": True, "zoom": False, "face_first": True},
     "zoom_hook": {"pop": True, "on": "#4ade80", "key": "#ffe14d", "banner": False, "zoom": True},
     # competitor look (docs/competitor-benchmark.md): face on frame 0 + solid black headline bar that stays all clip
     "headline_bar": {"pop": True, "on": "#ffe14d", "key": "#4ade80", "banner": False, "zoom": False,
