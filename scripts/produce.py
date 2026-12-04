@@ -43,6 +43,14 @@ LOCK = ROOT / "work" / ".produce.lock"
 LOOK_DEFAULT = {"clean_blue": 1.0, "pop_banner": 1.0, "zoom_hook": 1.0, "headline_bar": 1.5}   # owner-approved 2026-12-03; pipeline/hf_clip.LOOKS
 
 
+T_START = time.time()
+DEADLINE_S = int(os.environ.get("PRODUCE_DEADLINE_S", "0"))     # cloud: stop before the job timeout (0 = no limit)
+
+
+def time_left() -> float:
+    return DEADLINE_S - (time.time() - T_START) if DEADLINE_S else 1e9
+
+
 def log(msg: str) -> None:
     print(f"{datetime.now():%H:%M:%S} {msg}", flush=True)
 
@@ -161,6 +169,8 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     for i, m in enumerate(ms):
         if made >= need:                                # cloud asks for 2x candidates: QC rejects many (watermarks, caption glitches)
             break
+        if time_left() < 900:                           # cloud: a render can take 11 min; stop cleanly so queues + caches are saved
+            log("  not enough time left for another render: stopping"); break
         look = random.choices(list(lw), weights=list(lw.values()))[0]
         ok, why = (True, "") if CLOUD else power.ok()
         if not ok:                                      # battery dropped: stop between clips, resume later
@@ -190,6 +200,9 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
                 ok = True; break
             log(f"  QC failed (try {attempt + 1}): {q.stdout[-200:]}")
             qc_fails[0] += 1
+            if re.search(r"(?i)subtitle", q.stdout) and attempt == 1:     # burned-in foreign subtitles are in the SOURCE: every clip from it fails
+                st["status"] = "exhausted"; st["error"] = "source has hard-coded subtitles"
+                log(f"  {vid}: hard-coded subtitles in the source, marked exhausted"); return made
         st["used_ranges"].append([m["start"], m["end"]])
         if not ok:
             continue
@@ -240,6 +253,8 @@ def main() -> int:
     prod = load(PROD, {})
     total = 0
     for name, rules in active_campaigns(a.campaign):
+        if time_left() < 900:
+            log("deadline near: remaining campaigns wait for the next run"); break
         try:
             total += produce(name, rules, prod, a.max_clips, a.dry_run)
         except Exception as e:  # noqa: BLE001 - one campaign failing must not stop the others
