@@ -25,12 +25,13 @@ import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pick_moments import ask  # noqa: E402
+from hf_panel import custom_beats  # noqa: E402
 from knowledge import digest  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LAYOUTS = ["speaker_full", "speaker_card", "graphic_full", "kinetic_text", "pip", "split"]
 FACE = {"speaker_full", "speaker_card", "pip", "split"}
-BEAT_PROPS = {"type": {"type": "STRING", "enum": ["keyword", "stat", "compare", "flow", "checklist", "quote", "ranking", "timeline", "before_after", "icon"]},
+BEAT_PROPS = {"type": {"type": "STRING", "enum": ["keyword", "stat", "compare", "flow", "checklist", "quote", "ranking", "timeline", "before_after", "icon", *custom_beats()]},
               "kicker": {"type": "STRING"}, "text": {"type": "STRING"},
               "value": {"type": "NUMBER"}, "prefix": {"type": "STRING"}, "suffix": {"type": "STRING"},
               "items": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
@@ -125,6 +126,7 @@ def plan(moment: dict, timeline: list[dict], dur: float, rules: dict | None = No
     words = " ".join(f"[{x['i']}|{x['s']:.1f}s]{x['w']}" for x in timeline)
     fmts = "\n".join(f"- {f['id']} (trend {f.get('trend_score', 0):.2f}): {f['name']}. When: {f.get('when', '')}. "
                      f"Recipe: {f['recipe']}" for f in library())
+    extra = "".join(f"; {k} = {v.get('when_to_use', '')}" for k, v in custom_beats().items())
     prompt = f"""You are the lead editor of a viral short-form channel. Plan the edit of this {dur:.1f}s vertical clip
 cut from a business podcast. Pick ONE format from the library (prefer high trend scores, but the content must fit)
 and lay it out as segments. Each segment starts at a word index and lasts until the next segment.
@@ -145,7 +147,7 @@ RULES
 - End on the face (speaker_full) for the last line so the loop back to the start feels natural.
 - Beat types: keyword, stat (value/prefix/suffix), compare (items with values), flow (2-4 steps),
   checklist (2-4 items), quote, ranking/timeline (2-4 items), before_after (2 items: before, after),
-  icon (icon = money|rocket|clock|chart|lock|fire|warning|spark). accent_word = one word of the text to colour.
+  icon (icon = money|rocket|clock|chart|lock|fire|warning|spark){extra}. accent_word = one word of the text to colour.
 
 FORMAT LIBRARY (live trends, updated weekly):
 {fmts}

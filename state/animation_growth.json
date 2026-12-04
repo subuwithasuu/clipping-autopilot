@@ -1,0 +1,11 @@
+{
+ "https://www.youtube.com/shorts/xBqCZDzFmog": {
+  "status": "built",
+  "slug": "survival_race"
+ },
+ "https://www.youtube.com/shorts/JY0-DxvTJKE": {
+  "status": "failed",
+  "why": "draws almost nothing beyond text (coverage 0.049)",
+  "tries": 1
+ }
+}

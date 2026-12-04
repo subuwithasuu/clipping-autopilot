@@ -34,6 +34,28 @@ W, H = 1080, 864
 FPS = 30
 
 
+def custom_beats() -> dict:
+    """Beat types written by scripts/grow_animations.py: pipeline/custom_beats/<slug>.json = {html, css, js, ...}."""
+    out = {}
+    for f in sorted((ROOT / "pipeline" / "custom_beats").glob("*.json")):
+        try:
+            out[f.stem] = json.loads(f.read_text())
+        except Exception:  # noqa: BLE001 - a bad file must never break rendering
+            pass
+    return out
+
+
+def fill(tpl: str, b: dict) -> str:
+    items = (b.get("items") or []) + [{}] * 6
+    rep = {"text": esc(b.get("text")), "kicker": esc(b.get("kicker"))}
+    for i in range(6):
+        rep[f"label{i}"] = esc(items[i].get("label"))
+        rep[f"value{i}"] = esc(items[i].get("value", ""))
+    for k, v in rep.items():
+        tpl = tpl.replace("{{" + k + "}}", v)
+    return tpl
+
+
 def esc(s) -> str:
     return html.escape(str(s or ""), quote=True)
 
@@ -82,6 +104,8 @@ ICONS = {
 
 def beat_html(b: dict, k: int) -> str:
     t = b.get("type", "keyword")
+    if t in custom_beats():
+        return f'<div class="cb cb-{t}">{fill(custom_beats()[t]["html"], b)}</div>'
     kick = f'<div class="kicker">{esc(b.get("kicker"))}</div>' if b.get("kicker") else ""
     if t == "stat":
         return (f'<div class="stat">{kick}<div class="ring"><svg viewBox="0 0 200 200"><circle class="track" cx="100" '
@@ -229,7 +253,7 @@ html, body { margin: 0; background: #070b18; }
 """
 
 JS = """
-const B = __BEATS__; const DUR = __DUR__;
+const CUSTOM = __CUSTOM__; const B = __BEATS__; const DUR = __DUR__;
 const tl = gsap.timeline({ paused: true });
 // ambient life over the whole clip
 tl.fromTo(".grid", { x: 0, y: 0 }, { x: -72, y: -72, duration: DUR, ease: "none" }, 0);
@@ -324,6 +348,7 @@ B.forEach((b, k) => {
     tl.fromTo(s.querySelectorAll(".ico path, .ico circle, .ico rect"), { strokeDashoffset: 400 }, { strokeDashoffset: 0, duration: 0.9, ease: "power2.inOut", stagger: 0.1 }, t0 + 0.1);
     tl.fromTo(s.querySelector(".ico"), { scale: 0.7, rotation: -8 }, { scale: 1, rotation: 0, duration: 0.7, ease: "back.out(2)" }, t0 + 0.1);
   }
+  if (CUSTOM[b.type]) CUSTOM[b.type](s, t0, len, b, tl);
   const acc = s.querySelectorAll(".acc");
   if (acc.length) tl.fromTo(acc, { backgroundPosition: "100% 0" }, { backgroundPosition: "0% 0", duration: 0.9, ease: "power2.inOut" }, t0 + 0.5);
 });
@@ -347,7 +372,7 @@ def build(beats: list[dict], times: list[float], duration: float, out_dir: Path)
                       f'data-track-index="2"><div class="inner">{beat_html(b, k)}</div></section>')
     doc = f"""<!doctype html>
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width={W}, height={H}"/>
-<title>panel</title><script src="gsap.min.js"></script><style>{CSS}</style></head>
+<title>panel</title><script src="gsap.min.js"></script><style>{CSS}{"".join(c.get("css","") for c in custom_beats().values())}</style></head>
 <body>
 <div id="root" data-composition-id="panel" data-start="0" data-width="{W}" data-height="{H}" data-fps="{FPS}"
   data-duration="{duration:.3f}">
@@ -355,7 +380,7 @@ def build(beats: list[dict], times: list[float], duration: float, out_dir: Path)
   {''.join(scenes)}
   <div class="streak"></div><div class="grain"></div><div class="progress"></div>
 </div>
-<script>{JS.replace("__BEATS__", json.dumps(meta)).replace("__DUR__", f"{duration:.3f}")}</script>
+<script>{JS.replace("__CUSTOM__", "{" + ",".join(f"{json.dumps(k)}: function(s, t0, len, b, tl) {{ {c.get('js', '')} }}" for k, c in custom_beats().items()) + "}").replace("__BEATS__", json.dumps(meta)).replace("__DUR__", f"{duration:.3f}")}</script>
 </body></html>"""
     (out_dir / "index.html").write_text(doc, encoding="utf-8")
     return out_dir / "index.html"

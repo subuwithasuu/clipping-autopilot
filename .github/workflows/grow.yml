@@ -1,0 +1,42 @@
+name: Grow animations (weekly)
+# Turns scouted viral animation ideas into new beat types (pipeline/custom_beats/*.json) that must render + pass checks. scripts/grow_animations.py
+on:
+  schedule:
+    - cron: "17 6 * * 3"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: repo-write
+  cancel-in-progress: false
+jobs:
+  grow:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements-cloud.txt}
+      - uses: actions/setup-node@v4
+        with: {node-version: "22"}
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/hyperframes
+            ~/.npm
+          key: render-cache-v1
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -r requirements-cloud.txt pillow
+      - name: Grow
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: python scripts/grow_animations.py --max 3
+      - name: Save
+        run: |
+          git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
+          git add pipeline/custom_beats state/animation_growth.json
+          git diff --cached --quiet || { git commit -qm "Grow animations: new beat types"; git pull -q --rebase --autostash && git push -q; }
