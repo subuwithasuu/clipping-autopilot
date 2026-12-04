@@ -66,5 +66,5 @@ jobs:
         if: steps.sw.outputs.on
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
-          git add state/post_queue.json state/draft_queue.json state/production.json 2>/dev/null || true
+          git add -A state/
           git diff --cached --quiet || { git commit -qm "Cloud produce: update queues"; git pull -q --rebase --autostash && git push -q; }
