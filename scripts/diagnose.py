@@ -67,7 +67,7 @@ def main() -> int:
               "- New accounts with no followers get tiny test audiences; growth comes from consistency (one clip a day) before any single clip breaks out.",
               "- Unconfirmed (April 2026 report): Instagram stops recommending accounts that mostly repost others' work. Each clip needs our own framing: "
               "headline bar, original captions, graphics, a hook line we write. Keep >= 40% of the picture ours (graphics, annotations, cuts).",
-              f"- Volume: only {len(scores)} clip(s) ever posted. Rivals post daily; the Mac was asleep Nov 29-Dec 3. One clip a day is the first fix.",
+              f"- Volume: only {len({c for c, _ in latest})} clip(s) ever posted. Rivals post daily; the Mac was asleep Nov 29-Dec 3. One clip a day is the first fix.",
               "", "## Experiments to run (suggestions, state/experiments.json)", ""]
     exp = ["15-22 s clips only for 7 days", "headline_bar look + face on frame 0 for every clip (now default)",
            "post one clip per day at 00:30 UTC, same time daily (check state/post_queue.json is not stuck)", "end every clip on a question or bold claim (comments)"]

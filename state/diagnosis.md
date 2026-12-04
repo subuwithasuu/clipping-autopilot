@@ -23,7 +23,7 @@ Clips measured: 2. Evidence is thin (few clips): treat as hypotheses.
 
 - New accounts with no followers get tiny test audiences; growth comes from consistency (one clip a day) before any single clip breaks out.
 - Unconfirmed (April 2026 report): Instagram stops recommending accounts that mostly repost others' work. Each clip needs our own framing: headline bar, original captions, graphics, a hook line we write. Keep >= 40% of the picture ours (graphics, annotations, cuts).
-- Volume: only 1 clip(s) ever posted. Rivals post daily; the Mac was asleep Nov 29-Dec 3. One clip a day is the first fix.
+- Volume: only 2 clip(s) ever posted. Rivals post daily; the Mac was asleep Nov 29-Dec 3. One clip a day is the first fix.
 
 ## Experiments to run (suggestions, state/experiments.json)
 
