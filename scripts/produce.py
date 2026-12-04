@@ -157,6 +157,13 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
             log(f"  rendered {cid} in {time.time() - t0:.0f}s")
             if r.returncode:
                 log(f"  render failed: {r.stderr[-200:]}"); continue
+            if (rules.get("music") or {}).get("mode") == "royalty_free":     # synthesized SFX + bed, only where rules allow music
+                try:
+                    sys.path.insert(0, str(ROOT / "pipeline"))
+                    import sound
+                    sound.add_sound(str(out), str(out))
+                except Exception as e:  # noqa: BLE001 - sound is a bonus, never block a clip
+                    log(f"  sound skipped: {str(e)[:120]}")
             q = run([PY, "pipeline/frame_qc.py", str(out), "--moment", str(moments), "--index", str(i),
                      "--rules", str(ROOT / "campaigns" / name / "rules.yaml")], timeout=900)
             if q.returncode == 0:
