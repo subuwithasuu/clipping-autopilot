@@ -1,8 +1,8 @@
-name: Grow animations (weekly)
+name: Grow animations (daily)
 # Turns scouted viral animation ideas into new beat types (pipeline/custom_beats/*.json) that must render + pass checks. scripts/grow_animations.py
 on:
   schedule:
-    - cron: "17 6 * * 3"
+    - cron: "17 6 * * *"
   workflow_dispatch:
 permissions:
   contents: write

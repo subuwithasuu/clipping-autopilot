@@ -161,7 +161,8 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
                 try:
                     sys.path.insert(0, str(ROOT / "pipeline"))
                     import sound
-                    sound.add_sound(str(out), str(out))
+                    sound_profile = random.choices(list(sound.PROFILES), weights=[load(STATE / "sound_weights.json", {}).get(name, {}).get(k, 1.0) for k in sound.PROFILES])[0]
+                    sound.add_sound(str(out), str(out), sound_profile)
                 except Exception as e:  # noqa: BLE001 - sound is a bonus, never block a clip
                     log(f"  sound skipped: {str(e)[:120]}")
             q = run([PY, "pipeline/frame_qc.py", str(out), "--moment", str(moments), "--index", str(i),
@@ -177,7 +178,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
                         + ((rules.get("clip") or {}).get("recommended_hashtags") or [])[:4])
         caption = f"{m.get('title', m['hook_text'])} {mention}\n\n{tags}".strip()
         item = {"id": cid, "campaign": name, "file": str(out), "caption": caption, "hook": m["hook_text"],
-                "hook_style": m["hook_style"], "look": look, "source": vid, "start": m["start"], "end": m["end"],
+                "hook_style": m["hook_style"], "look": look, "sound": locals().get("sound_profile", ""), "source": vid, "start": m["start"], "end": m["end"],
                 "created": datetime.now(timezone.utc).isoformat(timespec="minutes")}
         if (rules.get("workflow") or {}).get("drafts_need_preapproval"):
             qf, item["status"] = STATE / "draft_queue.json", "ready"

@@ -100,12 +100,12 @@ def update_style_weights(rows: list[dict]) -> dict:
     return new
 
 
-def update_look_weights(rows: list[dict]) -> dict:
+def update_look_weights(rows: list[dict], field: str = "look", fname: str = "look_weights.json") -> dict:
     """Per campaign: nudge each look (pipeline/hf_clip.LOOKS) toward its score vs that campaign's mean, 0.5-2.0."""
-    f = STATE / "look_weights.json"
+    f = STATE / fname
     weights = json.loads(f.read_text()) if f.exists() else {}
     q = STATE / "post_queue.json"
-    look_of = {x["id"]: x.get("look") for x in (json.loads(q.read_text()) if q.exists() else [])}
+    look_of = {x["id"]: x.get(field) for x in (json.loads(q.read_text()) if q.exists() else [])}
     by = defaultdict(lambda: defaultdict(list))
     for r in rows:
         if r["hours"] >= MATURE_H and look_of.get(r["clip_id"]):
@@ -221,6 +221,7 @@ def main() -> int:
             w.writerows(rows)
     weights = update_style_weights(rows)
     looks = update_look_weights(rows)
+    update_look_weights(rows, "sound", "sound_weights.json")   # same learning for sound profiles (pipeline/sound.PROFILES)
     if not a.no_ai:
         postmortems(rows)
     mature = [r for r in rows if r["hours"] >= MATURE_H]

@@ -59,17 +59,22 @@ def duration(mp4: str) -> float:
     return float(r.stdout.strip())
 
 
-def add_sound(src: str, dst: str) -> None:
+# bed volume, whoosh volume, opening pop volume. Learned per campaign from views (scripts/learn.py -> state/sound_weights.json)
+PROFILES = {"bed_soft": (0.09, 0.18, 0.15), "sfx_only": (0.0, 0.22, 0.15), "punchy": (0.06, 0.32, 0.25)}
+
+
+def add_sound(src: str, dst: str, profile: str = "bed_soft") -> None:
+    bed, wh, pp = PROFILES.get(profile, PROFILES["bed_soft"])
     dur = duration(src)
     buf = np.zeros(int(SR * dur) + SR)
     m = music(dur)
-    buf[:len(m)] += m * 0.09                                   # bed well under the voice
+    buf[:len(m)] += m * bed                                   # bed well under the voice
     w = whoosh()
     for t in cuts(src):
         i = int(t * SR)
-        buf[i:i + len(w)] += w[:len(buf) - i] * 0.18
+        buf[i:i + len(w)] += w[:len(buf) - i] * wh
     p = pop()
-    buf[: len(p)] += p * 0.15                                  # tiny pop on the very first frame
+    buf[: len(p)] += p * pp                                  # tiny pop on the very first frame
     buf = np.clip(buf[: int(SR * dur)], -1, 1)
     with tempfile.TemporaryDirectory() as d:
         wav = Path(d) / "fx.wav"
