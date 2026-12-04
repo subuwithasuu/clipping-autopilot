@@ -36,6 +36,13 @@
     "clips_made": 0,
     "used_ranges": [],
     "error": "needs YouTube cookies even with Profile 2; skipped, no retries"
+   },
+   "5Lo54Lx7MCU": {
+    "url": "https://www.youtube.com/watch?v=5Lo54Lx7MCU",
+    "status": "exhausted",
+    "clips_made": 0,
+    "used_ranges": [],
+    "error": "source has hard-coded Russian subtitles (cloud QC 2026-12-04)"
    }
   }
  },
