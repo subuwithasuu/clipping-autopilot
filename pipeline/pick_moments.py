@@ -27,11 +27,16 @@ def clean_w(w):
 
 
 _DEAD: set = set()      # models that failed in this process
+_T0 = time.time()
+BUDGET_S = int(os.environ.get("PICK_BUDGET_S", "900"))   # one source must not eat the 30-min cap (cloud run 47368047533 hung 30 min on a Wojo source)
 
 
 def ask(client, prompt, schema):
     """Try each model; on a free-tier rate limit (429) wait once and retry before moving on."""
     last = None
+    if time.time() - _T0 > BUDGET_S:
+        raise SystemExit(f"LLM time budget ({BUDGET_S}s) used up")
+    print(f"  [{time.time() - _T0:.0f}s] ask", file=sys.stderr, flush=True)
     if isinstance(prompt, str):                 # tier 1: OmniRoute (skipped silently if no key / not reachable)
         try:
             out = ask_omniroute(prompt, schema)

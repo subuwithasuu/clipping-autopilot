@@ -127,7 +127,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     moments = wdir / f"{vid}.moments.json"
     excl = [f"{a / 60:.2f}-{b / 60:.2f}" for a, b in st["used_ranges"]]
     r = run([PY, "pipeline/pick_moments.py", str(tr), str(ROOT / "campaigns" / name / "rules.yaml"), str(moments),
-             "--n", str(need * 2 if CLOUD else need), *(["--exclude", *excl] if excl else [])], timeout=1800)
+             "--n", str(need * 2 if CLOUD else need), *(["--exclude", *excl] if excl else [])], timeout=1300)
     ms = json.loads(moments.read_text()) if moments.exists() and not r.returncode else []
     if not ms:
         if r.returncode or CLOUD:
