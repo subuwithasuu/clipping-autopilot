@@ -29,8 +29,8 @@ def clean_w(w):
 _DEAD_P: dict = {}      # (provider, model) that rate-limited / timed out in this process
 _DEAD: set = set()      # models that failed in this process
 _T0 = time.time()
-CHUNK_CHARS = int(os.environ.get("PICK_CHUNK_CHARS", "28000"))
-BUDGET_S = int(os.environ.get("PICK_BUDGET_S", "900"))   # one source must not eat the 30-min cap (cloud run 47368047533 hung 30 min on a Wojo source)
+CHUNK_CHARS = int(os.environ.get("PICK_CHUNK_CHARS", "9000"))
+BUDGET_S = int(os.environ.get("PICK_BUDGET_S", "700"))   # one source must not eat the 30-min cap (cloud run 47368047533 hung 30 min on a Wojo source)
 
 
 def ask(client, prompt, schema):
@@ -104,6 +104,7 @@ def _ask(client, prompt, schema):
                     return ask_openai_compat(prompt, schema, name, url, os.environ[key_env], model)
                 except Exception as e:  # noqa: BLE001
                     last = f"{last}; {name} failed: {str(e)[:100]}"
+                    print(f"  {name} {model} failed: {str(e)[:160]}", file=sys.stderr)
                     if "429" in str(e) and attempt == 0 and time.time() - _T0 < BUDGET_S - 60:
                         time.sleep(15)
                         continue
@@ -161,7 +162,7 @@ def ask_openai_compat(prompt, schema, name, url, key, model):
     req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "User-Agent": "clip-autopilot/1.0",
                                                          "Authorization": f"Bearer {key}"})
     try:
-        with urllib.request.urlopen(req, timeout=90) as r:
+        with urllib.request.urlopen(req, timeout=60) as r:
             out = json.loads(json.loads(r.read())["choices"][0]["message"]["content"])
     except urllib.error.HTTPError as e:                  # the body says why (too large / bad JSON / limit)
         raise RuntimeError(f"HTTP {e.code}: {e.read()[:300]!r}") from None
