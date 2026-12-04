@@ -226,6 +226,7 @@ html, body { margin: 0; background: #070b18; }
 .ann .big { font-family: Anton; font-size: 104px; line-height: 1.1; text-transform: uppercase; max-width: 900px; }
 .mark { position: absolute; left: -70px; top: -230px; width: 1080px; height: 864px; pointer-events: none; overflow: visible; }
 .mark * { fill: none; stroke: #fbbf24; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 8px rgba(251,191,36,.7)); }
+.cb { overflow: hidden; max-height: 720px; max-width: 960px; }
 .rank, .tline, .ba, .icon { width: 100%; }
 .rk { display: flex; align-items: center; gap: 30px; margin: 20px auto; width: 860px; padding: 16px 28px; font-size: 52px;
   text-align: left; border-radius: 22px; background: rgba(15,27,61,.92); border: 2px solid rgba(96,165,250,.5); }

@@ -47,6 +47,7 @@ Rules:
 - js: BODY of function(s, t0, len, b, tl): s = scene element (use s.querySelector), t0 = start second, len = seconds,
   tl = the GSAP timeline. Only tl.fromTo(el, from, to, position) calls with position = t0 + offset. Everything must finish
   within len (usually 2-3 s). Entrance ease expo.out / back.out, exits power3.in, no randomness, no Date, no setTimeout.
+- Put every moving part inside ONE stage div (position:relative; overflow:hidden; fixed height) BELOW the headline text; nothing may travel outside the stage or over the headline.
 - It must tell a tiny story (things move because the idea is spoken), not just fade in.
 Return JSON."""
 
@@ -121,7 +122,12 @@ def main() -> int:
                                                               "ranking", "timeline", "before_after", "icon"])
         idea = f'{it.get("format_name", "")}: {it.get("animation_idea", "")} Look: {it.get("look", "")}'
         try:
-            spec = ask(client, PROMPT.format(idea=idea, taken=taken), SCHEMA)
+            for _ in range(3):                  # free models sometimes return JSON without every key
+                spec = ask(client, PROMPT.format(idea=idea, taken=taken), SCHEMA)
+                if all(isinstance(spec.get(k), str) and spec[k].strip() for k in SCHEMA["required"]):
+                    break
+            else:
+                raise ValueError("model never returned all fields")
             slug = re.sub(r"[^a-z0-9_]", "", spec["slug"].lower().replace(" ", "_"))[:30] or "custom"
             if slug in taken:
                 slug += "_v2"
