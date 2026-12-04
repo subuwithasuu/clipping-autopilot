@@ -1,0 +1,25 @@
+[
+ {
+  "id": "jason-wojo_2B4NCIx-E18_1704",
+  "campaign": "jason-wojo",
+  "file": "work/release/jason-wojo_2B4NCIx-E18_1704.mp4",
+  "caption": "Stop treating employees like property and start caring. @thejasonwojo\n\n#Mindset #Entrepreneur #Business #Motivation",
+  "hook": "Most bosses think hiring you means owning you.",
+  "hook_style": "cold_open",
+  "look": "clean_blue",
+  "sound": "",
+  "source": "2B4NCIx-E18",
+  "start": 1704.41,
+  "end": 1741.63,
+  "created": "2026-12-04T20:53+00:00",
+  "beats": [
+   "keyword",
+   "flow",
+   "keyword",
+   "checklist",
+   "keyword"
+  ],
+  "status": "ready",
+  "uploaded": true
+ }
+]

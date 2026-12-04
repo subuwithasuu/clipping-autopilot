@@ -49,6 +49,17 @@
     "status": "exhausted",
     "clips_made": 0,
     "used_ranges": []
+   },
+   "3plLxp_7Jlo": {
+    "url": "https://youtu.be/3plLxp_7Jlo",
+    "status": "in_use",
+    "clips_made": 0,
+    "used_ranges": [
+     [
+      529.37,
+      551.39
+     ]
+    ]
    }
   }
  },
@@ -68,9 +79,14 @@
    },
    "2B4NCIx-E18": {
     "url": "https://www.youtube.com/watch?v=2B4NCIx-E18",
-    "status": "new",
-    "clips_made": 0,
-    "used_ranges": []
+    "status": "in_use",
+    "clips_made": 1,
+    "used_ranges": [
+     [
+      1704.41,
+      1741.63
+     ]
+    ]
    }
   },
   "errors": [
