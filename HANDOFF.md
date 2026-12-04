@@ -282,3 +282,6 @@ Work these in order: docs/tasks/01-graphics-upgrade.md, docs/tasks/02-youtube-ap
 - New: annotate beat (hand-drawn circle/underline/arrow), pipeline/sound.py (synth whoosh+bed, only when rules music.mode=royalty_free; Wojo=none so silent),
   OPENROUTER_API_KEY secret set (Cerebras needs a card: skipped). survival_race beat removed (overlapped headline); grow retries with stage-overflow rule.
 - NEXT: verify queue entry lands on main after run 47319948100; watch grow.yml first Wednesday run; arrows-on-speaker (benchmark gap 4) needs face tracking in hf_clip.
+- 2026-12-04 evening: face_first now on clean_blue+pop_banner too (speaker on frame 0); sound profiles learned (state/sound_weights.json); grow.yml daily + visual_review.py (OpenRouter gemma-4 vision, 429s on free tier);
+  custom beats survival_race + oxygen_gauge hand-built (free LLMs write thin beats; gate rejects them -> consider a stronger model for grow_animations when Gemini quota is back).
+  OpenRouter free model ids changed (see pick_moments.FREE_PROVIDERS). Local full render test: 95 s, frame_qc PASS. Cloud run 47321215920 pending.
