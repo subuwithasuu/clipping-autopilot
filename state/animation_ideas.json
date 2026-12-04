@@ -412,5 +412,133 @@
    "state/refs/sNnhc9MDX98/hq3.jpg",
    "state/refs/sNnhc9MDX98/hqdefault.jpg"
   ]
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://www.instagram.com/reel/DecmOvyMaBp/?utm_source=popular_topic_grid",
+  "source": "instagram",
+  "format_name": "Fake Instagram Login Popup",
+  "animation_idea": "A realistic system popup modal scales up abruptly from the center with an elastic ease when the speaker drops a hook or call to action. The mouse cursor instantly snaps to the blue 'Sign up' button to simulate a forced user interaction.",
+  "look": "Text style is clean sans-serif system UI font with high contrast weights. Colours include white background #FFFFFF, dark text #000000, primary blue button #5851DB, and dark overlay backdrop #121212.",
+  "first_2s": "A fake Instagram login overlay pops up abruptly over a dark background, instantly tricking the viewer into thinking they are being forced to log in to watch the video.",
+  "headline_pattern": "Never miss a post from [username]",
+  "refs": [
+   "work/ig_frames/?utm_source=popular_topic_grid/0.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/1.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/2.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/3.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://www.instagram.com/reel/DdrAHpiytwX/?utm_source=popular_topic_grid",
+  "source": "instagram",
+  "format_name": "Fake UI Overlay Trap",
+  "animation_idea": "A simulated Instagram native pop-up modal slides in from the bottom with a spring easing feel over 0.4 seconds, triggered immediately at video start to trick viewers into pausing or tapping. The modal mimics a forced login wall, exploiting platform familiarity to artificially boost watch time and engagement.",
+  "look": "Text style uses clean sans-serif typography resembling Instagram's system UI fonts (San Francisco/Helvetica Neue). Colours include pure white modal background #FFFFFF, dark charcoal text #262626, Instagram brand blue #3897F0, and dark overlay backdrop #000000 with 60% opacity.",
+  "first_2s": "A deceptive Instagram login or notification pop-up suddenly blocks the video player, forcing the viewer to hesitate and figure out if the app is locking them out.",
+  "headline_pattern": "Never miss a post from [username]",
+  "refs": [
+   "work/ig_frames/?utm_source=popular_topic_grid/0.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/1.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/2.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/3.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://www.instagram.com/reel/DG3wk0jxxTO/?utm_source=popular_topic_grid",
+  "source": "instagram",
+  "format_name": "Fake Instagram Login Overlay",
+  "animation_idea": "A standard Instagram login modal abruptly pops up over the video on the very first spoken hook, mimicking an intrusive app wall. It uses a snappy ease-out scale and fade-in over 0.3 seconds to trick the user into thinking the app interrupted them.",
+  "look": "System UI font like San Francisco or Roboto, clean black headings with grey metadata, featuring Instagram blue (#3851fc) buttons and brand red (#e1306c) in the circular logo icon.",
+  "first_2s": "A fake Instagram login pop-up modal overlaying the video feed asking the user to sign in to see the content.",
+  "headline_pattern": "Never miss a post from [username]",
+  "refs": [
+   "work/ig_frames/?utm_source=popular_topic_grid/0.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/1.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/2.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/3.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://www.instagram.com/reel/Db6gF4PRMJ0/?utm_source=popular_topic_grid",
+  "source": "instagram",
+  "format_name": "Fake UI Pop-up Modal",
+  "animation_idea": "A replica Instagram login modal pops up and slides into center frame, triggered immediately at video start to trick viewers into pausing or interacting. The entrance uses a quick spring bounce easing effect over 0.4 seconds to mimic native mobile app UI behavior.",
+  "look": "text style is clean sans-serif matching Instagram's system UI font, colors include pure white #ffffff for the modal background, deep black #000000 for primary text, and Instagram blue #3b5998 or #5851db for buttons",
+  "first_2s": "A realistic Instagram login or sign-up pop-up overlay blocking a blurred background video, instantly causing visual confusion and stopping the scroll.",
+  "headline_pattern": "Never miss a post from [handle]",
+  "refs": [
+   "work/ig_frames/?utm_source=popular_topic_grid/0.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/1.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/2.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/3.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://www.instagram.com/reel/Ddw4o3qSyx3/?utm_source=popular_topic_grid",
+  "source": "instagram",
+  "format_name": "Fake Instagram Login Pop-up",
+  "animation_idea": "A replica of Instagram's native sign-up modal pops up instantly over the video within 0.5s to trigger pattern interrupt and confusion. Triggered immediately at video start to mimic an app interruption or paywall blocking content.",
+  "look": "System UI font stack, clean sans-serif like SF Pro Display. Colors: White #FFFFFF modal background, Instagram blue #3b5998 for buttons, dark grey #262626 for bold text, muted grey #8e8e8e for secondary text.",
+  "first_2s": "An unexpected Instagram login modal overlay abruptly appears over the video, halting normal scrolling behavior and demanding user interaction.",
+  "headline_pattern": "Why [Topic] in [Year]. The painful truth. Watch this. \ud83d\uded1",
+  "refs": [
+   "work/ig_frames/?utm_source=popular_topic_grid/0.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/1.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/2.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/3.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://www.instagram.com/reel/DbWHwjxu2lo/?utm_source=popular_topic_grid",
+  "source": "instagram",
+  "format_name": "Fake Instagram Login Overlay",
+  "animation_idea": "An exact replica of the Instagram login modal slides up from the bottom with a spring easing feel within the first 0.5s to trick scrollers into pausing. Triggered instantly at the video start to disrupt the feed pattern and capture immediate attention.",
+  "look": "{'text_style': 'System UI font stack, bold sans-serif headers, regular body text', 'fonts_feel': 'Clean, native mobile app typography', 'colours': {'background': '#FFFFFF', 'text_primary': '#000000', 'text_secondary': '#737373', 'button_primary': '#3897F0', 'overlay_backdrop': 'rgba(0, 0, 0, 0.6)'}}",
+  "first_2s": "A standard Instagram feed view that abruptly gets interrupted by a native-looking login or sign-up modal pop-up overlay.",
+  "headline_pattern": "Never miss a post from [username]",
+  "refs": [
+   "work/ig_frames/?utm_source=popular_topic_grid/0.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/1.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/2.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/3.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://www.instagram.com/reel/DXCZtS6jeUT/?utm_source=popular_topic_grid",
+  "source": "instagram",
+  "format_name": "Fake Instagram Login Popup",
+  "animation_idea": "The entire UI modal box slides up from the bottom with a quick bounce easing as the video starts, simulating a sudden interruption. It triggers immediately on the opening hook to trick users into stopping their scroll.",
+  "look": "Standard San Francisco system font, clean UI layout with pure white #FFFFFF background, dark black #000000 text, and Instagram blue #3851f5 for primary buttons.",
+  "first_2s": "An unexpected Instagram login overlay pops directly over the video content, causing momentary confusion and stopping the scroll.",
+  "headline_pattern": "Never miss a post from [handle]",
+  "refs": [
+   "work/ig_frames/?utm_source=popular_topic_grid/0.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/1.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/2.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/3.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "url": "https://www.instagram.com/reel/DWq4eAgDxWM/?utm_source=popular_topic_grid",
+  "source": "instagram",
+  "format_name": "Fake Instagram Login Pop-Up",
+  "animation_idea": "The entire native Instagram sign-up modal suddenly pops up over the video on the very first spoken hook, tricking users into pausing or reading. It appears instantly with a snappy cubic-bezier ease at 0.0s to maximize scroll-stop pattern interruption.",
+  "look": "System UI font stack, Inter/San Francisco, colors include #ffffff white background, #000000 black text, and #5851db blue button",
+  "first_2s": "A sudden, familiar Instagram login modal abruptly covers the video content, forcing the brain to process a fake app interruption.",
+  "headline_pattern": "Never miss a post from [username]",
+  "refs": [
+   "work/ig_frames/?utm_source=popular_topic_grid/0.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/1.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/2.jpg",
+   "work/ig_frames/?utm_source=popular_topic_grid/3.jpg"
+  ]
  }
 ]
