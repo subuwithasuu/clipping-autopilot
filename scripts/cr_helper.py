@@ -306,7 +306,7 @@ def cmd_rules(headless: bool) -> int:
                     pass
             text = page.locator("main").inner_text()[:15000]
             links = [h for h in page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
-                     if re.search(r"youtu|drive\.google|dropbox|docs\.google", h)]
+                     if re.search(r"youtu|twitch\.tv|rumble\.com|archive\.org|drive\.google|dropbox|docs\.google", h)]
             docs_text = ""                       # briefs in public Google Docs often hold the rules + source videos
             for h in links:
                 m = re.search(r"docs\.google\.com/document/d/([\w-]+)", h)

@@ -13,6 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 from produce import active_campaigns, load, video_id  # noqa: E402
+from sources import is_youtube  # noqa: E402
 
 
 def gh(*a) -> subprocess.CompletedProcess:
@@ -29,7 +30,7 @@ def main() -> int:
     done = 0
     for name, rules in active_campaigns(None):
         srcs = [u for u in (rules.get("sources") or {}).get("video_list", []) + (rules.get("sources") or {}).get("provided_files", [])
-                if re.search(r"youtu|\.mp4$|vimeo", u)]
+                if is_youtube(u)]                 # other hosts are downloaded by the cloud itself (scripts/sources.py)
         got = 0                                         # round-robin: at most 1 new source per campaign per run
         for u in srcs:
             vid = video_id(u)

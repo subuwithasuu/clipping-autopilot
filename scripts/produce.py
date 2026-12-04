@@ -56,9 +56,7 @@ def run(args: list[str], timeout: int = 3600) -> subprocess.CompletedProcess:
     return subprocess.run(args, capture_output=True, text=True, timeout=timeout, cwd=ROOT)
 
 
-def video_id(url: str) -> str:
-    m = re.search(r"(?:v=|youtu\.be/|shorts/)([\w-]{11})", url)
-    return m.group(1) if m else re.sub(r"\W+", "_", url)[-40:]
+from sources import download, fetchable, is_youtube, video_id  # noqa: E402
 
 
 def active_campaigns(only: str | None) -> list[tuple[str, dict]]:
@@ -101,7 +99,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     if need <= 0:
         log(f"{name}: buffer full or weekly quota reached ({made_wk}/{quota})"); return 0
     srcs = [u for u in (rules.get("sources") or {}).get("video_list", []) + (rules.get("sources") or {}).get("provided_files", [])
-            if re.search(r"youtu|\.mp4$|vimeo", u)]           # only downloadable videos (not docs / folders)
+            if fetchable(u)]           # only downloadable videos (not docs / folders)
     todo = [u for u in srcs if camp["sources"].get(video_id(u), {}).get("status") != "exhausted"]
     if not todo:
         log(f"{name}: all sources used; the campaign scout should add new ones"); return 0
@@ -114,6 +112,10 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     src_dir = ROOT / "campaigns" / name / "source"
     src_dir.mkdir(parents=True, exist_ok=True)
     mp4 = src_dir / f"{vid}.mp4"
+    if not mp4.exists() and CLOUD and not is_youtube(url):   # Twitch/Rumble/archive.org/Drive: the cloud fetches them itself (no cookies, no Mac)
+        err = download(url, mp4, 1800)
+        if err:
+            st["status"] = "download_failed"; st["error"] = err; log(f"{name}: direct download failed: {err}"); return 0
     if not mp4.exists() and CLOUD:                       # YouTube blocks GitHub IPs: the Mac uploaded the file (fetch_sources.py)
         r = run(["gh", "release", "download", "sources", "--pattern", f"{name}__{vid}.mp4", "--dir", str(src_dir), "--clobber"])
         if r.returncode or not (src_dir / f"{name}__{vid}.mp4").exists():

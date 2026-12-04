@@ -6,4 +6,5 @@ PyYAML
 python-dotenv
 google-genai
 requests
+yt-dlp
 jsonschema
