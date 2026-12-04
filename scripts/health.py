@@ -35,8 +35,9 @@ STATE = ROOT / "state"
 REPO = os.environ.get("GITHUB_REPOSITORY") or "subuwithasuu/clipping-autopilot"
 WORKFLOWS = {"post-clip.yml": "Post clip now", "metrics.yml": "Daily views", "learn.yml": "Weekly learning",
              "tick.yml": "Hourly tick", "trends.yml": "Weekly trend scout",
-             "engage.yml": "Comment replies", "research.yml": "Research brain"}
-EXPECT_MIN = {"metrics.yml": 26 * 60, "tick.yml": 4 * 60, "trends.yml": 8 * 24 * 60}       # alert if no run for this long (minutes)
+             "engage.yml": "Comment replies", "research.yml": "Research brain",
+             "weekly-review.yml": "Weekly review", "grow.yml": "Grow animations"}
+EXPECT_MIN = {"metrics.yml": 26 * 60, "tick.yml": 4 * 60, "trends.yml": 8 * 24 * 60, "weekly-review.yml": 9 * 24 * 60, "grow.yml": 3 * 24 * 60}       # alert if no run for this long (minutes)
 
 try:
     from dotenv import load_dotenv
@@ -149,6 +150,19 @@ def run_checks(local: bool) -> list[dict]:
             add("cloud-produce-2x", "you", "Cloud produce failed twice in a row", f"runs {runs[0]['databaseId']}, {runs[1]['databaseId']}",
                 "gh run view <id> --log-failed")
 
+    def sources_failing():
+        try:
+            prod = json.loads((STATE / "production.json").read_text())
+        except (OSError, ValueError):
+            return
+        for camp, v in prod.items():
+            ss = (v.get("sources") or {}) if isinstance(v, dict) else {}
+            bad = [k for k, x in ss.items() if x.get("status") in ("download_failed", "transcribe_failed") and str(x.get("url", "")).startswith("http")]
+            if bad and all(x.get("status") in ("download_failed", "transcribe_failed", "exhausted") for x in ss.values()):
+                add(f"sources-failing-{camp}", "you", f"No usable source video for {camp}",
+                    "; ".join(f"{k}: {str(ss[k].get('error', ''))[:80]}" for k in bad[:3]),
+                    "give the campaign a non-YouTube source (Twitch/Rumble/archive.org/Drive link) or run fetch_sources on the Mac")
+
     def workflows():
         for wf, label in WORKFLOWS.items():
             runs = gh_runs(wf)
@@ -255,6 +269,7 @@ def run_checks(local: bool) -> list[dict]:
     guard("metrics", metrics_problems)
     guard("workflows", workflows)
     guard("cloud_produce", cloud_produce)
+    guard("sources_failing", sources_failing)
     guard("backlog", posting_backlog)
     if local:
         guard("mac", mac)

@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import random
 import re
 import subprocess
@@ -29,7 +30,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
-PROFILE = Path.home() / "Library" / "Application Support" / "ClippingAutopilot" / "chrome-cr"
+# CR_PROFILE_DIR / CR_CHANNEL let the same helper run on a Linux server (Oracle) with its own logged-in profile; CR_CHANNEL="" = bundled Chromium
+PROFILE = Path(os.environ.get("CR_PROFILE_DIR") or Path.home() / "Library" / "Application Support" / "ClippingAutopilot" / "chrome-cr")
 DEBUG = STATE / "cr_debug"
 SUBMIT_Q = STATE / "submit_queue.json"
 BASE = "https://contentrewards.com"
@@ -49,7 +51,8 @@ def load(p: Path, d):
 
 def browser(p, headless=False):
     PROFILE.mkdir(parents=True, exist_ok=True)
-    return p.chromium.launch_persistent_context(str(PROFILE), channel="chrome", headless=headless,
+    ch = os.environ.get("CR_CHANNEL", "chrome")
+    return p.chromium.launch_persistent_context(str(PROFILE), **({"channel": ch} if ch else {}), headless=headless or os.environ.get("CR_HEADLESS") == "1",
                                                 viewport={"width": 1400, "height": 950})
 
 
