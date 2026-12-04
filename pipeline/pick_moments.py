@@ -95,7 +95,9 @@ FREE_PROVIDERS = [
     ("cerebras", "https://api.cerebras.ai/v1/chat/completions", "CEREBRAS_API_KEY",
      os.environ.get("CEREBRAS_API_KEY_MODEL", "llama-3.3-70b")),
     ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY",
-     os.environ.get("OPENROUTER_API_KEY_MODEL", "meta-llama/llama-3.3-70b-instruct:free")),
+     os.environ.get("OPENROUTER_API_KEY_MODEL", "google/gemma-4-31b-it:free")),
+    ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY",
+     "nvidia/nemotron-3-ultra-550b-a55b:free"),          # free model ids change often: list them with curl https://openrouter.ai/api/v1/models
 ]
 
 
