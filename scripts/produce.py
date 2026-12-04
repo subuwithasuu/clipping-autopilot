@@ -79,11 +79,27 @@ def ready_count(name: str) -> int:
     return sum(1 for x in q if x["campaign"] == name and x["status"] in ("ready", "draft_pending", "approved"))
 
 
+def week_quota(name: str) -> tuple[int, int]:
+    """(quota, made in last 7 days): config weekly_clips split over active campaigns by ranking score (rate x budget x fit), min 1 each."""
+    import yaml as _y
+    total = (_y.safe_load((ROOT / "config" / "autopilot.yaml").read_text()) or {}).get("weekly_clips", 22)
+    rk = sorted((STATE / "campaigns").glob("ranking-*.json"))
+    sc = {c["slug"]: max(c.get("score", 0), 0.5) for c in (json.loads(rk[-1].read_text()) if rk else [])}
+    act = [n for n, _ in active_campaigns(None)]
+    w = {n: next((v for k, v in sc.items() if n in k or k in n), 1.0) for n in act}
+    quota = max(1, round(total * w.get(name, 1.0) / (sum(w.values()) or 1)))
+    f = STATE / "produced.jsonl"
+    cut = time.time() - 7 * 86400
+    made = sum(1 for ln in (f.read_text().splitlines() if f.exists() else []) if json.loads(ln)["campaign"] == name and json.loads(ln)["ts"] > cut)
+    return quota, made
+
+
 def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> int:
     camp = prod.setdefault(name, {"sources": {}})
-    need = min(max_clips, BUFFER - ready_count(name))
+    quota, made_wk = week_quota(name)
+    need = min(max_clips, BUFFER - ready_count(name), quota - made_wk)
     if need <= 0:
-        log(f"{name}: buffer full"); return 0
+        log(f"{name}: buffer full or weekly quota reached ({made_wk}/{quota})"); return 0
     srcs = [u for u in (rules.get("sources") or {}).get("video_list", []) + (rules.get("sources") or {}).get("provided_files", [])
             if re.search(r"youtu|\.mp4$|vimeo", u)]           # only downloadable videos (not docs / folders)
     todo = [u for u in srcs if camp["sources"].get(video_id(u), {}).get("status") != "exhausted"]
@@ -197,6 +213,8 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
         q.append(item)
         qf.write_text(json.dumps(q, indent=1))
         made += 1
+        with open(STATE / "produced.jsonl", "a") as pj:
+            pj.write(json.dumps({"campaign": name, "id": cid, "ts": time.time()}) + "\n")
         st["clips_made"] += 1
         log(f"  queued {cid} -> {qf.name}")
     st["status"] = "in_use"

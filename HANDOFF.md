@@ -294,3 +294,10 @@ Work these in order: docs/tasks/01-graphics-upgrade.md, docs/tasks/02-youtube-ap
 - Idea supply: scripts/scout_ideas.py (--youtube in trends.yml, --frames from ig_trends, --registry seeds from HyperFrames registry). Ideas append-only in state/animation_ideas.json, frames in state/refs/.
 - Gate: scripts/grow_animations.py (lint, motion QC, free VLM score >= 7 and >= median; 3 attempts with feedback). pipeline/vlm.py = free VLM chain.
 - Live learning: clips tagged with beats (render report -> queue item "beats"); learn.py -> state/beat_weights.json; pipeline/beat_stats.py filters retired custom beats, prefers winners, 10% exploration.
+
+## 2026-12-04 night handoff (end of this Claude session; Claude budget <=20% of weekly limit from Thu 2026-12-10 01:30 IST)
+- Weekly quota: config `weekly_clips: 22`, split per campaign by ranking score in scripts/produce.py (week_quota, state/produced.jsonl). 22/wk ~ 3.1/day vs posting cap 3/day/account (config/posting.yaml): raise to 4 only if every campaign's rules allow; 2nd account only with owner OK.
+- UNPROVEN, check first (only open runs/state, no research): cloud-produce run 47374724118 (picker had 900 s LLM budget; need "done: N new clip(s)" with N>0 and the id in state/post_queue.json), grow run 47373753879 + local best-of-3 test (need a "built ..." line or rejection reasons; then check pipeline/custom_beats, state/beat_scores.json).
+- Owner TODO: `.venv/bin/python scripts/ig_trends.py --login` (spare IG account) so the weekly read-only IG pass starts; join campaigns.
+- Not built: best-of-N for hooks/plans (beats only); non-YouTube sources; weekly Claude review task (one short review/week: read state/health.json, open needs-you issues, state/diagnosis.md).
+- Claude rule: bulk reading/drafting/code gen -> `python3 ~/tools/offload/offload.py ask ... -p omniroute -m cfp/moonshotai/kimi-k2.7-code`; everything recurring runs on GitHub cron / Mac helper / free LLMs.

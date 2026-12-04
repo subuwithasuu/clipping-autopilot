@@ -11,3 +11,6 @@ youtube_manual_fallback: false  # true = open a needs-you issue so the owner upl
 # Mac availability (IST, set by owner 2026-12-04). ONE place for the window: read via scripts/window.py.
 mac_on_ist: "16:30-04:30"          # Mac is on + plugged in: "Mac helper not seen" alerts only inside this
 browser_jobs_ist: "17:00-04:00"    # account-touching browser jobs (IG sweep, Content Rewards scan, cookie YouTube fetch) only inside this
+
+# Weekly clip target (owner 2026-12-04: 20-25/week total), split over active campaigns by ranking score; produce.py enforces it
+weekly_clips: 22
