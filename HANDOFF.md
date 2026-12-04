@@ -1,3 +1,11 @@
+# STATUS 2026-12-05 (Claude session "cloud proof") — read first
+- PROVEN: Cloud produce run 47418875582 ended "done: 1 new clip(s)": jason-wojo_2B4NCIx-E18_1704 rendered, QC passed (2nd try), uploaded, now in state/draft_queue.json (Wojo needs brand pre-approval; Mac `drafts` step moves it to post after approval). Not yet proven: post + link submission of a cloud-made clip.
+- Cloud fixes: Groq whisper-large-v3-turbo transcription (10 s instead of 12 min), picker: LLM cache (work/llm_cache), 9k-char chunks, provider rotation, valid Groq models (gpt-oss-120b/qwen3.8-27b/gpt-oss-20b), PRODUCE_DEADLINE_S 2900 + job 55 min, hard-subtitle sources get exhausted (boxabl 5Lo54Lx7MCU). Render in cloud is slow (80-480 s).
+- Added: best-of-3 + judge (pipeline/pick_moments.best_of: hook critic round 1 + edit plan; BEST_OF=0 disables), non-YouTube sources (scripts/sources.py: Twitch/Rumble/archive.org/Vimeo/Drive/Dropbox, cloud downloads itself), weekly-review.yml (Sunday needs-you issue, free LLMs), docs/CLOUD_PLAN.md Mac audit.
+- Added (infra chat asks): ig_trends.py guest mode (login optional; may see only a login wall), session alerts in health.py (YouTube cookies via state/session_status.json, Content Rewards login; one issue each, auto-close), weekly Chrome Profile 2 keep-alive (mac_helper.keepalive), helper waits for network with backoff until window end, heartbeat after every step, "Mac offline or asleep since HH:MM" alert, install script has 30-min + 16:30/16:45 trigger (matches the user's plist), PLAYBOOK evening routine.
+- OPEN: CEREBRAS_API_KEY GitHub secret is empty (add or drop). OmniRoute auto/gemini returned 502 once. YouTube sources still need the Mac + cookies. Content Rewards browser steps stay on the Mac until the owner does a one-time login on the Oracle box (plan in docs/CLOUD_PLAN.md; cr_helper reads CR_PROFILE_DIR/CR_CHANNEL/CR_HEADLESS). No WatchPaths network trigger added (30-min interval covers it).
+- Not tested live: IG guest mode, keepalive, session alerts firing, helper backoff.
+
 # START HERE (updated 2026-12-03, step 1 done) — read this block first, then the rest of the file
 
 ## Where we are (verified 2026-12-03)
