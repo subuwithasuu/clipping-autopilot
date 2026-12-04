@@ -11,6 +11,7 @@ on:
         default: "10"
 permissions:
   contents: write
+  issues: write
 concurrency:
   group: repo-write
   cancel-in-progress: false
@@ -34,6 +35,11 @@ jobs:
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: python scripts/trend_scout.py --max-watch "${{ inputs.max_watch || '10' }}"
+      - name: Weekly trends issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/weekly_trends_issue.py
       - name: Save state
         run: |
           git config user.name "clip-bot"
