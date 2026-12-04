@@ -245,14 +245,14 @@ if (ZH) {{   // tiny-text zoom hook: curiosity gap + big motion on frame 1
 if (COLD > 0) tl.fromTo(".flash", {{ opacity: 0.85 }}, {{ opacity: 0, duration: 0.18, immediateRender: false }}, COLD);
 window.__timelines["clip"] = tl;
 """
-    beat_js = hf_panel.JS.replace("__BEATS__", json.dumps(beats_meta)).replace("__DUR__", f"{dur:.3f}")
+    beat_js = hf_panel.js_for(beats_meta, dur)
     beat_js = beat_js.replace('window.__timelines["panel"] = tl;', "")
     spk_html = (f'<div id="spk"><div id="punch"><video id="v" src="speaker.mp4" muted data-start="0" '
                 f'data-duration="{dur:.3f}"></video></div><div id="spkframe"></div></div>') if speaker_mp4 else \
         '<div id="spk"><div id="punch"></div><div id="spkframe"></div></div>'
     doc = f"""<!doctype html>
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width={W}, height={H}"/>
-<title>clip</title><script src="gsap.min.js"></script><style>{hf_panel.CSS}{CLIP_CSS}{BAR_CSS if lk.get("bar") else ""}</style></head>
+<title>clip</title><script src="gsap.min.js"></script><style>{hf_panel.CSS}{hf_panel.custom_css()}{CLIP_CSS}{BAR_CSS if lk.get("bar") else ""}</style></head>
 <body>
 <div id="root" style="--acc:{lk['on']}" data-composition-id="clip" data-start="0" data-width="{W}" data-height="{H}" data-fps="{FPS}"
   data-duration="{dur:.3f}">

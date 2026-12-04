@@ -381,6 +381,17 @@ window.__timelines["panel"] = tl;
 """
 
 
+def custom_css() -> str:
+    return "".join(c.get("css", "") for c in custom_beats().values())
+
+
+def js_for(meta: list[dict], duration: float) -> str:
+    """Panel/beat JS with beats, duration and custom beat functions filled in (hf_clip.py uses this too)."""
+    custom = "{" + ",".join(f"{json.dumps(k)}: function(s, t0, len, b, tl) {{ {c.get('js', '')} }}"
+                            for k, c in custom_beats().items()) + "}"
+    return JS.replace("__CUSTOM__", custom).replace("__BEATS__", json.dumps(meta)).replace("__DUR__", f"{duration:.3f}")
+
+
 def build(beats: list[dict], times: list[float], duration: float, out_dir: Path) -> Path:
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "fonts").mkdir(exist_ok=True)
@@ -397,7 +408,7 @@ def build(beats: list[dict], times: list[float], duration: float, out_dir: Path)
                       f'data-track-index="2"><div class="inner">{beat_html(b, k)}</div></section>')
     doc = f"""<!doctype html>
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width={W}, height={H}"/>
-<title>panel</title><script src="gsap.min.js"></script><style>{CSS}{"".join(c.get("css","") for c in custom_beats().values())}</style></head>
+<title>panel</title><script src="gsap.min.js"></script><style>{CSS}{custom_css()}</style></head>
 <body>
 <div id="root" data-composition-id="panel" data-start="0" data-width="{W}" data-height="{H}" data-fps="{FPS}"
   data-duration="{duration:.3f}">
@@ -405,7 +416,7 @@ def build(beats: list[dict], times: list[float], duration: float, out_dir: Path)
   {''.join(scenes)}
   <div class="streak"></div><div class="grain"></div><div class="progress"></div>
 </div>
-<script>{JS.replace("__CUSTOM__", "{" + ",".join(f"{json.dumps(k)}: function(s, t0, len, b, tl) {{ {c.get('js', '')} }}" for k, c in custom_beats().items()) + "}").replace("__BEATS__", json.dumps(meta)).replace("__DUR__", f"{duration:.3f}")}</script>
+<script>{js_for(meta, duration)}</script>
 </body></html>"""
     (out_dir / "index.html").write_text(doc, encoding="utf-8")
     return out_dir / "index.html"
