@@ -5,6 +5,7 @@ so the GitHub Action cloud-produce.yml can render clips without the Mac. File na
 import argparse
 import json
 import re
+import os
 import subprocess
 import sys
 from pathlib import Path
@@ -39,7 +40,8 @@ def main() -> int:
             f = ROOT / "work" / f"{name}__{vid}.mp4"
             f.parent.mkdir(exist_ok=True)
             # first 30 min only: the cloud transcribes ~3x realtime
-            r = subprocess.run([str(ROOT / ".venv" / "bin" / "yt-dlp"), "-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/b",
+            ck = os.environ.get("YT_COOKIES_BROWSER")     # e.g. "chrome:Profile 2": a throwaway Google account's profile, never the main one
+            r = subprocess.run([str(ROOT / ".venv" / "bin" / "yt-dlp"), *(["--cookies-from-browser", ck] if ck else []), "-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/b",
                                 "--merge-output-format", "mp4", "--download-sections", "*0-1800", "-o", str(f), u], capture_output=True, text=True, timeout=3600)
             if r.returncode or not f.exists():
                 print(f"download failed {vid}: {r.stderr[-150:]}"); continue
