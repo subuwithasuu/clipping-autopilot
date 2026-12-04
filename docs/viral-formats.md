@@ -54,3 +54,7 @@ Educational intros ("Today we talk about...") flop.
 - How the system learns: scripts/learn.py (learn workflow) scores clips vs platform median, then nudges each
   campaign's look weights (needs 2 mature clips of that look in that campaign; bounded 0.5-2.0), same rule as
   hook style weights.
+
+## IG explore sweep 2026-12-04 (research/ig-trends/sweep_2026-12-04.md; likes only, weak evidence)
+- Question hook as line 1 ("What is the first mistake in your life?") + "X vs Y" / "0% vs 100%" comparisons -> before_after / ranking beats.
+- "Which country has the best ...?" ranking format -> ranking beat. Looping satisfying simulation / aura VFX -> custom beats via scripts/grow_animations.py.
