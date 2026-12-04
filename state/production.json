@@ -23,6 +23,12 @@
     "status": "exhausted",
     "clips_made": 0,
     "used_ranges": []
+   },
+   "0Cdqs2Q1Vis": {
+    "url": "https://youtu.be/0Cdqs2Q1Vis",
+    "status": "new",
+    "clips_made": 0,
+    "used_ranges": []
    }
   }
  },
@@ -37,6 +43,12 @@
    "wl5Jh-IaQQs": {
     "url": "https://www.youtube.com/watch?v=wl5Jh-IaQQs",
     "status": "exhausted",
+    "clips_made": 0,
+    "used_ranges": []
+   },
+   "2B4NCIx-E18": {
+    "url": "https://www.youtube.com/watch?v=2B4NCIx-E18",
+    "status": "new",
     "clips_made": 0,
     "used_ranges": []
    }
@@ -57,5 +69,16 @@
   "errors": [
    "2026-12-02 22:10 Command '['/Users/shubhamkandpal/pro edit/clipping-autopilot/.venv/bin/python', 'pipeline/transcribe.py', '/Users/shubhamkandpal/pro edit/clipping-autopilot/campaigns/dr-guillaume-dulude/source/nFxbiW"
   ]
+ },
+ "gorka-studio-stylit-ai": {
+  "sources": {
+   "Stylit_format_iMessage_prank_mp4": {
+    "url": "Stylit_format_iMessage_prank.mp4",
+    "status": "download_failed",
+    "clips_made": 0,
+    "used_ranges": [],
+    "error": "ERROR: [generic] 'Stylit_format_iMessage_prank.mp4' is not a valid URL\n"
+   }
+  }
  }
 }
