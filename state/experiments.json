@@ -1,0 +1,9 @@
+{
+ "updated": "2026-12-04T12:24+00:00",
+ "experiments": [
+  "15-22 s clips only for 7 days",
+  "headline_bar look + face on frame 0 for every clip (now default)",
+  "post one clip per day at 00:30 UTC, same time daily (check state/post_queue.json is not stuck)",
+  "end every clip on a question or bold claim (comments)"
+ ]
+}

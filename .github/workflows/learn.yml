@@ -37,6 +37,7 @@ jobs:
           python scripts/metrics.py
           python scripts/learn.py
           python scripts/auto_lessons.py || true
+          python scripts/diagnose.py > /dev/null || true
       - name: Save state
         run: |
           git config user.name "clip-bot"
