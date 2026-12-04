@@ -1,20 +1,20 @@
 {
- "at": "2026-12-04T21:45+00:00",
+ "at": "2026-12-04T22:20+00:00",
  "results": {
   "pull": "ok",
-  "kick": "tick fresh (0.7 h)",
+  "kick": "tick fresh (0.2 h)",
   "power": "charging (80%)",
   "fetch_sources": "fetch_sources: 0 new source(s)",
   "growth": "2 growth reels ready",
-  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 03:13:56 nothing to submit",
-  "drafts": "03:13:56 no drafts to handle",
+  "post_and_submit": "post: {\"id\": \"boxabl_8JMrfSFQdpo_443\", \"campaign\": \"boxabl\", \"kind\": \"campaign\", \"links\": {}, \"youtube_failed\": false, \"file\": \"/Users/shubhamkandpal/pro edit/clippin | submit: 03:49:01 nothing to submit",
+  "drafts": "03:49:01 no drafts to handle",
   "discover": "-",
-  "new_campaign_rules": "03:14:57 0 new campaign(s) set up",
+  "new_campaign_rules": "03:50:02 0 new campaign(s) set up",
   "ig_trends": "done this week",
   "keepalive": "done this week",
   "youtube_login": "profile_present",
-  "health": "2 issue(s):",
+  "health": "3 issue(s):",
   "daily_report": "not yet",
-  "alerts": "1 owner alert(s) active"
+  "alerts": "2 owner alert(s) active"
  }
 }
