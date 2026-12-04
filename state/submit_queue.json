@@ -30,5 +30,21 @@
    "instagram": "exists",
    "facebook": "exists"
   }
+ },
+ {
+  "id": "boxabl_0Cdqs2Q1Vis_545",
+  "campaign": "boxabl",
+  "hook": "We engineered our own custom shower",
+  "caption": "We engineered our own custom shower. @boxabl",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/Dgi0XvOB2YG/",
+   "facebook": "https://www.facebook.com/reel/1628932955099449"
+  },
+  "posted_at": "2026-12-04T22:50:31Z",
+  "status": "done",
+  "submitted": {
+   "instagram": "exists",
+   "facebook": "exists"
+  }
  }
 ]

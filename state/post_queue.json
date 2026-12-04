@@ -64,7 +64,12 @@
   "start": 545,
   "end": 0,
   "created": "2026-12-04T11:00+00:00",
-  "status": "ready",
-  "uploaded": true
+  "status": "posted",
+  "uploaded": true,
+  "posted_at": "2026-12-04T22:50:31Z",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/Dgi0XvOB2YG/",
+   "facebook": "https://www.facebook.com/reel/1628932955099449"
+  }
  }
 ]
