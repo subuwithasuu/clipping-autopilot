@@ -301,8 +301,12 @@ TRANSCRIPT (timestamps m:ss.ss):
    Also list every word you changed in "changes" as "old -> new".
 3. key_word_indices: up to 8 indices of words worth highlighting (numbers, money, strong verbs, key nouns).
 4. misleading_risk: "none" or a one-line note if this clip could be read out of context."""
-        chk = ask(client, cprompt, check_schema)
-        if len(chk["words"]) == len(wl):
+        for _ in range(3):                 # free fallback models sometimes drop a key: ask again, then default
+            chk = ask(client, cprompt, check_schema)
+            if all(k in chk for k in ("hook_checks", "key_word_indices", "misleading_risk")):
+                break
+        chk.setdefault("hook_checks", []); chk.setdefault("key_word_indices", []); chk.setdefault("misleading_risk", "unknown")
+        if len(chk.get("words") or []) == len(wl):
             fixed = chk["words"]
         else:                       # apply the listed corrections in order instead
             fixed, pos = list(wl), 0
