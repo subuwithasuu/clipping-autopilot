@@ -33,3 +33,9 @@ Mac is on, plugged in, lid open 16:30-04:30 IST (config/autopilot.yaml `mac_on_i
 Discover/scan, cookie YouTube fetches) run only 17:00-04:00 IST (`browser_jobs_ist`), throttled. Heavy clip-making: any time the power rule allows.
 "Mac helper not seen" alerts only after >3 h without heartbeat inside the Mac window. Anything that needs the Mac must tolerate a gap of up to 12 h; prefer cloud.
 Helpers: scripts/window.py.
+
+## Owner's evening routine (set 2026-12-04)
+- 16:30 IST: open the lid and plug in the charger. Nothing to type. The helper (launchd, every 30 min + 16:30/16:45) starts by itself, waits out any Wi-Fi drop with backoff and resumes the same run.
+- 04:30 IST: the Mac may sleep. Account-touching browser jobs only run 17:00-04:00 IST.
+- Emails come only from GitHub issues labelled `needs-you` (one per problem, closes itself when fixed): Mac offline/asleep, YouTube cookies expired, Content Rewards login expired, new campaign worth joining, Weekly review (Sundays).
+- Instagram trend pass works without login (public pages, guest mode); logging in (`ig_trends.py --login`) is optional.

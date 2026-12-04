@@ -42,14 +42,46 @@ def sh(args: list[str], timeout: int = 600, check: bool = False) -> subprocess.C
     return subprocess.run(args, capture_output=True, text=True, timeout=timeout, cwd=ROOT, check=check)
 
 
-def network(minutes: int = 10) -> bool:
-    for _ in range(minutes * 2):
+def network() -> bool:
+    """Wait for the network with backoff (30 s -> 5 min) for as long as the Mac window lasts, then carry on with the SAME run.
+    Never gives up after a fixed time: a Wi-Fi drop in the evening must not cost the whole night (owner 2026-12-04)."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import window
+    delay, warned = 30, False
+    while True:
         try:
             urllib.request.urlopen("https://api.github.com", timeout=10)
+            if warned:
+                log("network is back")
             return True
         except Exception:  # noqa: BLE001
-            time.sleep(30)
-    return False
+            if not warned:
+                log("no network: waiting with backoff until it returns or the window ends"); warned = True
+            if not window.inside("mac_on_ist"):
+                return False
+            time.sleep(delay)
+            delay = min(delay * 2, 300)
+
+
+def beat(res: dict, phase: str) -> None:
+    """Heartbeat after every step: a crash or sleep mid-run still shows how far it got."""
+    f = ROOT / "state" / "mac_heartbeat.json"
+    f.write_text(json.dumps({"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "phase": phase, "results": res}, indent=1))
+
+
+def keepalive() -> str:
+    """Weekly low-volume visit so the spare YouTube profile's cookies do not go stale (inside the browser window only).
+    Opens ONE background tab in Chrome 'Profile 2'; no clicks, no typing, no login automation."""
+    stamp = ROOT / "work" / "keepalive.txt"
+    if stamp.exists() and time.time() - stamp.stat().st_mtime < 7 * 86400:
+        return "done this week"
+    ck = os.environ.get("YT_COOKIES_BROWSER", "")
+    prof = ck.split(":", 1)[1] if ck.startswith("chrome:") else ""
+    if not prof:
+        return "no cookie profile configured"
+    sh(["open", "-g", "-a", "Google Chrome", "--args", f"--profile-directory={prof}", "https://www.youtube.com/"])
+    stamp.parent.mkdir(exist_ok=True); stamp.write_text(prof)
+    return f"opened youtube.com in {prof}"
 
 
 def step(name: str, fn, results: dict) -> None:
@@ -59,6 +91,10 @@ def step(name: str, fn, results: dict) -> None:
     except Exception as e:  # noqa: BLE001
         results[name] = f"error: {str(e)[:200]}"
     log(f"{name}: {results[name]} ({time.time() - t0:.0f}s)")
+    try:
+        beat(results, name)
+    except OSError:
+        pass
 
 
 def kick() -> str:
@@ -139,8 +175,9 @@ def main() -> int:
     log(f"caffeinate -i held (pid {awake.pid})" if awake else "caffeinate missing: Mac may sleep mid-run")
     log(f"bridge: {power.bridge_to_next_run()}")   # renew now too, so an early exit (no network, crash) can't let it sleep
     if not network():
-        log("no network"); return 0
+        log("no network until the window ended"); return 0
     import yaml
+    beat({}, "start")
     sw = yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text())
     res: dict = {}
     step("pull", lambda: sh(["git", "pull", "-q", "--rebase", "--autostash"]).stderr.strip()[:120] or "ok", res)
@@ -164,8 +201,10 @@ def main() -> int:
         step("discover", discover_daily, res)
         step("new_campaign_rules", lambda: (sh([PY, "scripts/cr_helper.py", "rules"], timeout=1200).stdout.strip()
                                             .splitlines() or ["-"])[-1], res)
-    if browser_ok and (ROOT / "state" / "ig_status.json").exists():    # only after the owner logged in once (ig_trends.py --login)
+    if browser_ok:                                                      # logged in -> full pass, otherwise guest mode (ig_trends.py decides)
         step("ig_trends", lambda: (sh([PY, "scripts/ig_trends.py"], timeout=900).stdout.strip().splitlines() or ["-"])[-1], res)
+    if browser_ok:
+        step("keepalive", keepalive, res)
     step("youtube_login", youtube_login, res)
     step("health", lambda: (sh([PY, "scripts/health.py", "--local"]).stdout.strip().splitlines() or ["-"])[0], res)
     step("daily_report", lambda: (sh([PY, "scripts/daily_report.py"]).stdout.strip() or "not yet"), res)

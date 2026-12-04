@@ -16,6 +16,15 @@ from produce import active_campaigns, load, video_id  # noqa: E402
 from sources import is_youtube  # noqa: E402
 
 
+def session(name: str, status: str, why: str = "") -> None:
+    """state/session_status.json: last real outcome per login/cookie session (only real attempts change it)."""
+    f = ROOT / "state" / "session_status.json"
+    d = json.loads(f.read_text()) if f.exists() else {}
+    if d.get(name, {}).get("status") != status:
+        d[name] = {"status": status, "since": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).isoformat(timespec="minutes"), "why": why}
+        f.write_text(json.dumps(d, indent=1))
+
+
 def gh(*a) -> subprocess.CompletedProcess:
     return subprocess.run(["gh", *a], capture_output=True, text=True, cwd=ROOT)
 
@@ -45,7 +54,10 @@ def main() -> int:
             r = subprocess.run([str(ROOT / ".venv" / "bin" / "yt-dlp"), *(["--cookies-from-browser", ck] if ck else []), "-f", "bv*[height<=720][ext=mp4]+ba[ext=m4a]/b[height<=720][ext=mp4]/b",
                                 "--merge-output-format", "mp4", "--download-sections", "*0-1800", "-o", str(f), u], capture_output=True, text=True, timeout=3600)
             if r.returncode or not f.exists():
+                if re.search(r"(?i)pass cookies|sign in to confirm|not a bot", r.stderr):
+                    session("youtube", "expired", r.stderr[-150:])       # health.py opens ONE needs-you issue, closes it when this flips back
                 print(f"download failed {vid}: {r.stderr[-150:]}"); continue
+            session("youtube", "ok")
             up = gh("release", "upload", "sources", str(f), "--clobber")
             f.unlink(missing_ok=True)
             print(f"uploaded {name}__{vid}.mp4" if not up.returncode else f"upload failed: {up.stderr[-150:]}")

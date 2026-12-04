@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Weekly READ-ONLY Instagram trend pass on the Mac (owner approved 2026-12-04). Opens instagram.com/reels in its own Chrome profile
-(~/Library/Application Support/ClippingAutopilot/chrome-ig, the owner logs in there once), watches up to 8 reels slowly, takes 4 screenshots of
+(~/Library/Application Support/ClippingAutopilot/chrome-ig, login optional: without it the pass reads public pages as a guest), watches up to 8 reels slowly, takes 4 screenshots of
 each and lets a free vision model turn them into animation ideas (scripts/scout_ideas.py --frames). Never likes, follows, comments or posts.
 Runs only inside the browser window (config browser_jobs_ist), at most once per 6 days.  .venv/bin/python scripts/ig_trends.py [--login]"""
 from __future__ import annotations
@@ -18,6 +18,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 PROFILE = Path.home() / "Library" / "Application Support" / "ClippingAutopilot" / "chrome-ig"
 STAMP, STATUS = ROOT / "work" / "ig_trends.txt", ROOT / "state" / "ig_status.json"
 MAX_REELS = 8
+GUEST_PAGES = [f"https://www.instagram.com/explore/tags/{t}/" for t in ("podcastclips", "businesspodcast", "entrepreneurmindset")]   # public pages; edit freely
 
 
 def status(s: str) -> None:
@@ -49,10 +50,36 @@ def main() -> int:
             input("Log in to Instagram in the window, then press Enter here... ")
             status("ok"); ctx.close(); return 0
         pg.wait_for_timeout(6000)
-        if pg.locator("input[name=username]").count() or "login" in pg.url:
-            status("logged_out"); ctx.close(); return print("not logged in") or 0
-        status("ok")
+        guest = bool(pg.locator("input[name=username]").count() or "login" in pg.url)
         seen = 0
+        if guest:                       # no login (owner does not want to log in again): read public pages only, same limits
+            status("guest")
+            links: list[str] = []
+            for tgt in GUEST_PAGES:
+                pg.goto(tgt, wait_until="domcontentloaded"); pg.wait_for_timeout(random.randint(6000, 10000))
+                if hit429:
+                    break
+                links += [h for h in pg.eval_on_selector_all("a[href*='/reel/'], a[href*='/p/']", "e => e.map(x => x.href)") if h not in links]
+            if not links:
+                ctx.close(); return print("guest mode: login wall, no public reels visible (nothing to do)") or 0
+            for url in links[:MAX_REELS]:
+                pg.goto(url, wait_until="domcontentloaded"); pg.wait_for_timeout(5000)
+                if hit429:
+                    break
+                d = ROOT / "work" / "ig_frames" / url.rstrip("/").split("/")[-1]
+                d.mkdir(parents=True, exist_ok=True)
+                for k in range(4):
+                    pg.screenshot(path=str(d / f"{k}.jpg"), type="jpeg", quality=70)
+                    pg.wait_for_timeout(1200)
+                subprocess.run([sys.executable, str(ROOT / "scripts" / "scout_ideas.py"), "--frames", str(d), url], cwd=ROOT)
+                seen += 1
+                pg.wait_for_timeout(random.randint(8000, 15000))
+            if hit429:
+                STATUS.write_text(json.dumps({"status": "rate_limited", "backoff_until": time.time() + 86400}))
+                ctx.close(); return print("429: stopping, backing off 24 h") or 0
+            ctx.close(); STAMP.parent.mkdir(exist_ok=True); STAMP.write_text(str(seen))
+            return print(f"ig trends (guest): {seen} public reel(s) analysed") or 0
+        status("ok")
         for _ in range(MAX_REELS):
             url = pg.url
             if "/reel/" in url:

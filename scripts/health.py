@@ -213,29 +213,34 @@ def run_checks(local: bool) -> list[dict]:
             import window                      # Mac is only expected on 16:30-04:30 IST (config mac_on_ist)
             age = window.silent_hours(at if at.tzinfo else at.replace(tzinfo=timezone.utc), now)
             if age > 3:
-                add("mac-helper-silent", "you", "Mac helper not seen",
-                    f"no heartbeat for {age:.1f} h inside the Mac window (16:30-04:30 IST)", "Open the Mac and log in (it runs at login), or run "
-                    "scripts/install_mac_helper.sh again")
+                ist = at.astimezone(timezone(timedelta(hours=5, minutes=30))).strftime("%H:%M")
+                add("mac-helper-silent", "you", "Mac offline or asleep",
+                    f"Mac was offline or asleep since {ist} IST ({age:.1f} h of the 16:30-04:30 window with no sign of life)",
+                    "Open the lid, plug in the charger and check Wi-Fi. Nothing to type: the helper restarts itself within 30 min and this issue closes itself.")
             res = json.loads(hb.read_text()).get("results", {})
-            if "pass cookies" in str(res.get("fetch_sources", "")):
-                add("yt-cookies", "you", "YouTube fetch blocked (bot check)", str(res["fetch_sources"])[:200],
-                    "Open Chrome Profile 2 (spare Google account), make sure it is logged in to YouTube, play a video once")
             if re.search(r"error|fail|traceback", str(res.get("post_and_submit", "")), re.I) and "nothing_due" not in str(res.get("post_and_submit", "")):
                 add("posting-failing", "you", "Posting is failing", str(res["post_and_submit"])[:200],
                     "Run .venv/bin/python scripts/post_next.py --dry-run and read the error (Meta token? Content Rewards login?)")
             for k, v in res.items():
                 if str(v).startswith("error"):
                     add(f"helper-{k}", "auto", f"Mac helper step '{k}' failed", str(v)[:200], "Check ~/Library/Logs/clipping-helper.log")
+        ss = st / "session_status.json"           # last real outcome per session; one issue per expiry, closes itself when it flips to ok
+        sess = json.loads(ss.read_text()) if ss.exists() else {}
+        if sess.get("youtube", {}).get("status") == "expired":
+            add("yt-cookies", "you", "YouTube cookies expired (spare account)", f"since {sess['youtube']['since']}: {sess['youtube'].get('why', '')[:120]}",
+                "Open Chrome > Profile 2 > youtube.com, log in if asked, play any video for 10 s. The next Mac run (within 30 min, 17:00-04:00 IST) "
+                "fetches again and this issue closes itself. Non-YouTube sources keep working meanwhile.")
+        cr = st / "cr_status.json"
+        if cr.exists() and json.loads(cr.read_text()).get("logged_in") is False:
+            add("cr-login", "you", "Content Rewards login expired", "link submission and campaign reading are paused",
+                "Mac Terminal: cd ~/pro\\ edit/clipping-autopilot && .venv/bin/python scripts/cr_helper.py --login (email + 6-digit code, not Google). "
+                "Closes itself after the next successful run.")
         ex = st / "llm_exhausted.json"
         if ex.exists():
             at = datetime.fromisoformat(json.loads(ex.read_text())["at"].replace("Z", "+00:00"))
             if (now - at).total_seconds() < 6 * 3600:
                 add("llm-exhausted", "you", "Every free AI provider is out of quota", json.loads(ex.read_text())["why"][:200],
                     "Wait for the daily quota reset, or add another free key (scripts/owner_setup.zsh)")
-        ig = st / "ig_status.json"
-        if ig.exists() and json.loads(ig.read_text()).get("status") == "logged_out":
-            add("ig-trends-login", "you", "Instagram trend helper is logged out", "its own Chrome profile lost the login",
-                "Mac Terminal: cd ~/pro\\ edit/clipping-autopilot && .venv/bin/python scripts/ig_trends.py --login")
         pl = st / "produce_last.json"
         if pl.exists():
             x = json.loads(pl.read_text())
