@@ -135,6 +135,9 @@ def beat_html(b: dict, k: int) -> str:
     if t == "quote":
         return (f'<div class="quote"><div class="qm">&ldquo;</div><div class="qt">'
                 f'{accent_html(b.get("text"), b.get("accent_word"))}</div><div class="ul"></div></div>')
+    if t == "annotate":
+        return (f'<div class="ann"><div class="big">{accent_html(b.get("text"), b.get("accent_word"))}</div>'
+                f'<svg class="mark" viewBox="0 0 1080 864"><ellipse class="m-circ"/><path class="m-ul"/><path class="m-arr"/></svg></div>')
     if t == "ranking":
         items = (b.get("items") or [])[:4]
         rows = "".join(f'<div class="rk"><b>{i + 1}</b><span>{esc(it.get("label"))}</span></div>' for i, it in enumerate(items))
@@ -219,6 +222,10 @@ html, body { margin: 0; background: #070b18; }
 .ck rect { fill: rgba(37,99,235,.18); stroke: #60a5fa; stroke-width: 2.5; }
 .ck path { fill: none; stroke: #e0f2fe; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round;
   stroke-dasharray: 40; stroke-dashoffset: 40; }
+.ann { position: relative; width: 100%; display: flex; justify-content: center; }
+.ann .big { font-family: Anton; font-size: 104px; line-height: 1.1; text-transform: uppercase; max-width: 900px; }
+.mark { position: absolute; left: -70px; top: -230px; width: 1080px; height: 864px; pointer-events: none; overflow: visible; }
+.mark * { fill: none; stroke: #fbbf24; stroke-width: 7; stroke-linecap: round; stroke-linejoin: round; filter: drop-shadow(0 0 8px rgba(251,191,36,.7)); }
 .rank, .tline, .ba, .icon { width: 100%; }
 .rk { display: flex; align-items: center; gap: 30px; margin: 20px auto; width: 860px; padding: 16px 28px; font-size: 52px;
   text-align: left; border-radius: 22px; background: rgba(15,27,61,.92); border: 2px solid rgba(96,165,250,.5); }
@@ -325,6 +332,23 @@ B.forEach((b, k) => {
       tl.fromTo(r, { y: 40, opacity: 0 }, { y: 0, opacity: 1, duration: 0.4, ease: "expo.out" }, at);
       tl.fromTo(r.querySelector("path"), { strokeDashoffset: 40 }, { strokeDashoffset: 0, duration: 0.35, ease: "power2.out" }, at + 0.2);
     });
+  }
+  if (b.type === "annotate") {
+    const a = s.querySelector(".acc") || s.querySelector(".big .w"), box = s.querySelector(".ann").getBoundingClientRect();
+    const r = a.getBoundingClientRect(), svg = s.querySelector(".mark"), sb = svg.getBoundingClientRect();
+    const cx = r.left + r.width / 2 - sb.left, cy = r.top + r.height / 2 - sb.top, rx = r.width / 2 + 30, ry = r.height / 2 + 18;
+    const ell = s.querySelector(".m-circ");   // hand-drawn: slightly open, wobbly ellipse as a path
+    const pts = []; for (let i = 0; i <= 40; i++) { const t2 = -0.3 + i / 40 * (Math.PI * 2 + 0.6), w = 1 + 0.04 * Math.sin(i * 1.7);
+      pts.push((cx + Math.cos(t2) * rx * w).toFixed(1) + " " + (cy + Math.sin(t2) * ry * w).toFixed(1)); }
+    const circ = document.createElementNS("http://www.w3.org/2000/svg", "path"); circ.setAttribute("d", "M" + pts.join(" L")); ell.replaceWith(circ);
+    const ul = s.querySelector(".m-ul"), ar = s.querySelector(".m-arr"), by = cy + ry + 26;
+    ul.setAttribute("d", `M${cx - rx} ${by} q ${rx * 0.5} -14 ${rx} 0 t ${rx} 0`);
+    const sx = cx + rx + 120, sy = cy + ry + 110, ex = sx - 100, ey = sy - 70;   // arrow comes from lower right, points at the circle
+    ar.setAttribute("d", `M${sx} ${sy} q -70 0 -100 -70 M${ex} ${ey} l 32 4 M${ex} ${ey} l 6 34`);
+    [circ, ul, ar].forEach(el => { const L = el.getTotalLength(); el.style.strokeDasharray = L; el.style.strokeDashoffset = L; });
+    tl.fromTo(circ, { strokeDashoffset: circ.getTotalLength() }, { strokeDashoffset: 0, duration: 0.55, ease: "power2.inOut" }, t0 + 0.7);
+    tl.fromTo(ul, { strokeDashoffset: ul.getTotalLength() }, { strokeDashoffset: 0, duration: 0.4, ease: "power2.out" }, t0 + 1.2);
+    tl.fromTo(ar, { strokeDashoffset: ar.getTotalLength() }, { strokeDashoffset: 0, duration: 0.45, ease: "power2.out" }, t0 + 1.5);
   }
   if (b.type === "ranking") {
     s.querySelectorAll(".rk").forEach((r, i) => {

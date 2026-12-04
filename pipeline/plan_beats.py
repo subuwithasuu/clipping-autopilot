@@ -19,7 +19,7 @@ load_dotenv(os.path.join(ROOT, ".env"))
 
 SCHEMA = {"type": "OBJECT", "properties": {"beats": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
     "start_word": {"type": "INTEGER"},
-    "type": {"type": "STRING", "enum": ["keyword", "stat", "compare", "flow", "checklist", "quote", "ranking", "timeline", "before_after", "icon", *custom_beats()]},
+    "type": {"type": "STRING", "enum": ["keyword", "stat", "compare", "flow", "checklist", "quote", "ranking", "timeline", "before_after", "icon", "annotate", *custom_beats()]},
     "kicker": {"type": "STRING"},
     "text": {"type": "STRING"},
     "value": {"type": "NUMBER"}, "prefix": {"type": "STRING"}, "suffix": {"type": "STRING"},
@@ -52,6 +52,7 @@ Types:
 - flow: 2-4 short steps (items[].label, <= 3 words each), text = title. For cause->effect or a process.
 - checklist: 2-4 short points (items[].label), text = title.
 - quote: the punchiest line as said, <= 9 words (text).
+- annotate: the ONE key phrase said (text <= 5 words) with a hand-drawn circle/underline/arrow on accent_word (set it).
 - ranking: 2-4 ranked items SAID in order (items[].label), text = title.
 - timeline: 2-4 stages over time (items[].label), text = title.
 - before_after: exactly 2 items: items[0] = before, items[1] = after, text = title.
