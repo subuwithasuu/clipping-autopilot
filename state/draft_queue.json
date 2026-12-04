@@ -19,7 +19,8 @@
    "checklist",
    "keyword"
   ],
-  "status": "ready",
-  "uploaded": true
+  "status": "needs_fix",
+  "uploaded": true,
+  "error": "Locator.click: Timeout 30000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=re.compile(r\"(new|submit|u /Users/shubhamkandpal/pro edit/clipping-autopilot/state/cr_debug/20261205-024235_draft_upload"
  }
 ]
