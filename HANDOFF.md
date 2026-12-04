@@ -288,3 +288,9 @@ Work these in order: docs/tasks/01-graphics-upgrade.md, docs/tasks/02-youtube-ap
 - 2026-12-04 ~17:35 IST: cloud runs 10-13 made 0 clips: picker starved of LLM quota (Gemini daily quota exhausted, Groq 429, OpenRouter slow) and a KeyError (fixed d... pick_moments tolerant of missing keys, fail-fast on quota, 90 s call cap).
   tick.yml will retry on its own once Gemini quota resets (cloud_production is true). Run 9's boxabl clip is orphaned in release `clips`.
   BLOCKER: Mac yt-dlp now says 'pass cookies' (YouTube bot check) for NEW sources; existing sources in release `sources` still work. Owner decision needed (own exported cookies file or manual source download).
+
+## 2026-12-04 animation self-growth v2 (no Claude)
+- Owner APPROVED recurring read-only Instagram trend viewing from the Mac (2026-12-04): scripts/ig_trends.py, own Chrome profile, weekly, inside browser window only, never likes/follows/comments. Owner must log in once: `.venv/bin/python scripts/ig_trends.py --login` (until then mac_helper skips it).
+- Idea supply: scripts/scout_ideas.py (--youtube in trends.yml, --frames from ig_trends, --registry seeds from HyperFrames registry). Ideas append-only in state/animation_ideas.json, frames in state/refs/.
+- Gate: scripts/grow_animations.py (lint, motion QC, free VLM score >= 7 and >= median; 3 attempts with feedback). pipeline/vlm.py = free VLM chain.
+- Live learning: clips tagged with beats (render report -> queue item "beats"); learn.py -> state/beat_weights.json; pipeline/beat_stats.py filters retired custom beats, prefers winners, 10% exploration.

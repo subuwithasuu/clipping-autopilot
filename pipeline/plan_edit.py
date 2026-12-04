@@ -25,7 +25,7 @@ import yaml
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pick_moments import ask  # noqa: E402
-from hf_panel import custom_beats  # noqa: E402
+from beat_stats import active_custom_beats as custom_beats, hint as beat_hint  # noqa: E402
 from knowledge import digest  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -126,7 +126,7 @@ def plan(moment: dict, timeline: list[dict], dur: float, rules: dict | None = No
     words = " ".join(f"[{x['i']}|{x['s']:.1f}s]{x['w']}" for x in timeline)
     fmts = "\n".join(f"- {f['id']} (trend {f.get('trend_score', 0):.2f}): {f['name']}. When: {f.get('when', '')}. "
                      f"Recipe: {f['recipe']}" for f in library())
-    extra = "".join(f"; {k} = {v.get('when_to_use', '')}" for k, v in custom_beats().items())
+    extra = "".join(f"; {k} = {v.get('when_to_use', '')}" for k, v in custom_beats().items()) + beat_hint()
     prompt = f"""You are the lead editor of a viral short-form channel. Plan the edit of this {dur:.1f}s vertical clip
 cut from a business podcast. Pick ONE format from the library (prefer high trend scores, but the content must fit)
 and lay it out as segments. Each segment starts at a word index and lasts until the next segment.

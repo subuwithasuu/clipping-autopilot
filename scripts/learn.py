@@ -124,6 +124,36 @@ def update_look_weights(rows: list[dict], field: str = "look", fname: str = "loo
     return weights
 
 
+RETIRE_USES, RETIRE_BELOW = 6, 0.6
+
+
+def update_beat_weights(rows: list[dict]) -> dict:
+    """Per beat type (all campaigns): weight = mean clip score of clips using it vs overall, 0.5-2.0. A CUSTOM beat that lost after
+    RETIRE_USES clips (weight < RETIRE_BELOW) is retired; winners get boosted. pipeline/beat_stats.py reads this."""
+    f = STATE / "beat_weights.json"
+    old = json.loads(f.read_text()) if f.exists() else {}
+    beats_of = {}
+    for qn in ("post_queue.json", "draft_queue.json"):
+        q = STATE / qn
+        beats_of.update({x["id"]: x.get("beats") or [] for x in (json.loads(q.read_text()) if q.exists() else [])})
+    by = defaultdict(list)
+    allsc = [r["score"] for r in rows if r["hours"] >= MATURE_H]
+    for r in rows:
+        if r["hours"] >= MATURE_H:
+            for t in set(beats_of.get(r["clip_id"], [])):
+                by[t].append(r["score"])
+    if len(allsc) < MIN_CLIPS:
+        return old
+    overall = statistics.mean(allsc) or 1
+    custom = set((ROOT / "pipeline" / "custom_beats").glob("*.json"))
+    custom = {p.stem for p in custom}
+    for t, sc in by.items():
+        w = round(min(2.0, max(0.5, statistics.mean(sc) / overall)), 2)
+        old[t] = {"w": w, "uses": len(sc), "retired": t in custom and len(sc) >= RETIRE_USES and w < RETIRE_BELOW}
+    f.write_text(json.dumps(old, indent=1))
+    return old
+
+
 def ai_learnings(rows: list[dict]) -> str | None:
     try:
         from google import genai
@@ -221,6 +251,7 @@ def main() -> int:
             w.writerows(rows)
     weights = update_style_weights(rows)
     looks = update_look_weights(rows)
+    update_beat_weights(rows)
     update_look_weights(rows, "sound", "sound_weights.json")   # same learning for sound profiles (pipeline/sound.PROFILES)
     if not a.no_ai:
         postmortems(rows)

@@ -1,2 +1,3 @@
-clip_id,campaign,hook_style,hook_text,length_s,posted_at,hours,views_total,views_instagram,views_facebook,views_youtube,engagement_rate,score
-wojo_clip_1,jason-wojo,open_loop,Grant Cardone shared my video and flooded our calendar,38,2026-11-28T10:54:10Z,51,243,153,1,89,0.0041,1.0
+clip_id,campaign,hook_style,hook_text,length_s,posted_at,hours,views_total,views_instagram,views_facebook,engagement_rate,score,views_youtube
+wojo_clip_2,jason-wojo,cold_open,Why most agencies prefer selling air over done for you,,2026-12-03T14:20:00Z,13,251,36,215,0.0,1.186,
+wojo_clip_1,jason-wojo,open_loop,Grant Cardone shared my video and flooded our calendar,38,2026-11-28T10:54:10Z,136,243,153,1,0.0041,0.876,89

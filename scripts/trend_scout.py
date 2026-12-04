@@ -298,7 +298,7 @@ def save_ideas(analyses: list[dict], today: str) -> None:
     new = [{"date": today, "url": a["url"], "views": a.get("views"), "outlier": a.get("outlier"),
             **{k: a["analysis"].get(k, "") for k in ("animation_idea", "headline_pattern", "look", "first_2s", "format_name")}}
            for a in analyses if a.get("analysis") and a["analysis"].get("animation_idea") and a["url"] not in seen]
-    IDEAS.write_text(json.dumps((new + old)[:40], indent=1))
+    IDEAS.write_text(json.dumps(old + new, indent=1))   # library only grows (scripts/grow_animations.py works through it)
 
 
 def main() -> int:

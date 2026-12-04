@@ -4,6 +4,9 @@
 For each idea not yet tried: ask the free-LLM chain (pick_moments.ask) for a beat spec {html, css, js}, render it with
 pipeline/hf_panel.py, check the render is not blank and really moves, and only then save it to
 pipeline/custom_beats/<slug>.json. hf_panel + the planners pick up every file in that folder automatically.
+Quality gate before saving: forbidden-construct/lint rules, blank/moves/coverage checks, motion QC (starts and ends in motion), then a free
+vision model compares 4 frames of our render with the reference frames and scores 1-10; saved only if >= 7 and >= the median of existing
+beat scores (quality ratchet, state/beat_scores.json). Failure reasons are fed back into the next attempt (3 attempts per idea per run).
 Result per idea is stored in state/animation_growth.json (built / failed + why) so nothing is retried forever.
 
   python scripts/grow_animations.py [--max 2]
@@ -15,6 +18,7 @@ import argparse
 import json
 import os
 import re
+import statistics
 import subprocess
 import sys
 import tempfile
@@ -27,6 +31,7 @@ from dotenv import load_dotenv  # noqa: E402
 load_dotenv(ROOT / ".env")
 import hf_panel  # noqa: E402
 from pick_moments import ask  # noqa: E402
+from vlm import ask_vision_json  # noqa: E402
 
 IDEAS = ROOT / "state" / "animation_ideas.json"
 LOG = ROOT / "state" / "animation_growth.json"
@@ -79,10 +84,60 @@ def baseline() -> float:
     return _BASE["v"]
 
 
-def validate(slug: str, spec: dict) -> str | None:
-    """Return None when the beat renders, is not blank, and changes over time; else the reason."""
-    if re.search(r"<script|<img|http|setTimeout|Date\.|Math\.random", spec["html"] + spec["js"]):
-        return "forbidden construct (script/img/http/random/timer)"
+SCORES = ROOT / "state" / "beat_scores.json"
+MIN_SCORE = 7.0
+
+
+class Defer(Exception):
+    """Vision model unavailable: not the beat's fault, try again next run without using up an attempt."""
+
+
+def lint(spec: dict) -> str | None:
+    js, html = spec["js"], spec["html"]
+    if re.search(r"<script|<img|http|setTimeout|setInterval|Date\.|Math\.random|performance\.now|requestAnimationFrame", html + js):
+        return "forbidden construct (script/img/http/random/timer/rAF): beats must be seek-safe"
+    if re.search(r"repeat\s*:\s*-1", js):
+        return "infinite repeats are not seek-safe: finish within len"
+    if re.search(r"ease\s*:\s*['\"](?:none|linear)", js):
+        return "linear/none easing looks cheap: use expo.out / back.out / power3.in"
+    if not re.search(r"expo\.out|back\.out|power[1-4]\.(?:out|inOut)|elastic|sine", js):
+        return "no eased entrance found: use expo.out or back.out"
+    for m in re.finditer(r"stagger\s*:\s*([\d.]+)", js):
+        if float(m.group(1)) > 0.15:
+            return f"stagger {m.group(1)} s too slow: items x gap must stay <= 0.5 s"
+    return None
+
+
+def frames_of(mp4: Path, times, d: Path) -> list[Path]:
+    out = []
+    for t in times:
+        f = d / f"f{t}.jpg"
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(t), "-i", str(mp4), "-frames:v", "1", "-vf", "scale=480:-1", "-q:v", "5", str(f)], check=True)
+        out.append(f)
+    return out
+
+
+def vlm_score(mp4: Path, refs: list[str], d: Path) -> tuple[float, str]:
+    ours = frames_of(mp4, (0.3, 1.0, 1.8, 2.7), d)
+    ref = [ROOT / r for r in refs if (ROOT / r).exists()][:3]
+    prompt = ("Images 1-4 are frames (time order) of an animated beat WE built for a vertical short (dark navy panel).\n"
+              + (f"Images 5-{4 + len(ref)} are frames of the viral reference we are re-creating.\n" if ref else "")
+              + "Score OUR beat 1-10 (be strict; 7 = good enough to post) on: motion_clarity (can you tell what moves and why), legibility (text big, "
+                "high contrast, nothing clipped or overlapping), polish (spacing, hierarchy, looks premium not generic). "
+                'JSON: {"motion_clarity":n,"legibility":n,"polish":n,"fix":"one concrete change that would raise the score"}')
+    try:
+        r = ask_vision_json(prompt, ours + ref)
+        sc = [float(r[k]) for k in ("motion_clarity", "legibility", "polish")]
+    except Exception as e:  # noqa: BLE001
+        raise Defer(str(e)[:150]) from None
+    return round(sum(sc) / 3, 1), str(r.get("fix", ""))[:200]
+
+
+def validate(slug: str, spec: dict, refs: list[str]) -> tuple[str | None, float | None]:
+    """(None, score) when the beat passes every gate; else (reason, score-or-None). Raises Defer when the vision model is down."""
+    why = lint(spec)
+    if why:
+        return why, None
     OUT.mkdir(exist_ok=True)
     tmp = OUT / f"{slug}.json"
     tmp.write_text(json.dumps(spec))
@@ -90,20 +145,33 @@ def validate(slug: str, spec: dict) -> str | None:
         beat = {"type": slug, "text": "Test headline", "kicker": "Kicker", "accent_word": "headline",
                 "items": [{"label": f"Item {i}", "value": 10 * (i + 1)} for i in range(4)]}
         with tempfile.TemporaryDirectory() as d:
-            mp4 = Path(d) / "t.mp4"
+            d = Path(d)
+            mp4 = d / "t.mp4"
             hf_panel.build_and_render([beat], [0.0], 3.0, str(mp4))
             m1, a = frame_stats(mp4, 0.4)
             m2, b = frame_stats(mp4, 2.2)
             cov = coverage(mp4, 2.2)
-        if max(m1, m2) < 14:
-            return "blank render"
-        if a == b:
-            return "nothing moves"
-        if cov < max(0.045, baseline() * 1.6):
-            return f"draws almost nothing beyond text (coverage {cov:.3f})"
-        return None
+            if max(m1, m2) < 14:
+                return "blank render", None
+            if a == b:
+                return "nothing moves", None
+            if cov < max(0.045, baseline() * 1.6):
+                return f"draws almost nothing beyond text (coverage {cov:.3f})", None
+            if frame_stats(mp4, 0.0)[1] == frame_stats(mp4, 0.5)[1]:
+                return "dead start: nothing animates in the first 0.5 s", None
+            if frame_stats(mp4, 1.8)[1] == frame_stats(mp4, 2.7)[1]:
+                return "ends on a held frame: add an exit or keep moving to the end", None
+            score, fix = vlm_score(mp4, refs, d)
+        if score < MIN_SCORE:
+            return f"vision score {score} < {MIN_SCORE}: {fix}", score
+        scores = list(json.loads(SCORES.read_text()).values()) if SCORES.exists() else []
+        if scores and score < statistics.median(scores):
+            return f"vision score {score} below the library median {statistics.median(scores)} (quality ratchet): {fix}", score
+        return None, score
+    except Defer:
+        raise
     except Exception as e:  # noqa: BLE001
-        return f"render failed: {str(e)[-200:]}"
+        return f"render failed: {str(e)[-200:]}", None
     finally:
         tmp.unlink(missing_ok=True)
 
@@ -116,35 +184,49 @@ def main() -> int:
     client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY", "none"))
     ideas = json.loads(IDEAS.read_text()) if IDEAS.exists() else []
     log = json.loads(LOG.read_text()) if LOG.exists() else {}
-    todo = [i for i in ideas if log.get(i["url"], {}).get("status") != "built" and log.get(i["url"], {}).get("tries", 0) < 3][:n]
+    scores = json.loads(SCORES.read_text()) if SCORES.exists() else {}
+    todo = [i for i in ideas if log.get(i["url"], {}).get("status") != "built" and log.get(i["url"], {}).get("tries", 0) < 2][:n]
     for it in todo:
         taken = ", ".join(sorted(hf_panel.custom_beats()) + ["keyword", "stat", "compare", "flow", "checklist", "quote",
-                                                              "ranking", "timeline", "before_after", "icon"])
+                                                              "ranking", "timeline", "before_after", "icon", "annotate"])
         idea = f'{it.get("format_name", "")}: {it.get("animation_idea", "")} Look: {it.get("look", "")}'
-        try:
-            for _ in range(3):                  # free models sometimes return JSON without every key
-                spec = ask(client, PROMPT.format(idea=idea, taken=taken), SCHEMA)
-                if all(isinstance(spec.get(k), str) and spec[k].strip() for k in SCHEMA["required"]):
-                    break
-            else:
-                raise ValueError("model never returned all fields")
-            slug = re.sub(r"[^a-z0-9_]", "", spec["slug"].lower().replace(" ", "_"))[:30] or "custom"
-            if slug in taken:
-                slug += "_v2"
-            spec["source"] = it["url"]
-            why = validate(slug, spec)
-        except (Exception, SystemExit) as e:  # noqa: BLE001 - quota/outage must not kill the batch
-            slug, why = "-", f"LLM failed: {str(e)[:150]}"
-        if why is None:
-            (OUT / f"{slug}.json").write_text(json.dumps(spec, indent=1))
-            log[it["url"]] = {"status": "built", "slug": slug}
-            print(f"built {slug} from {it['url']}")
-        else:
+        feedback, built, deferred, why = "", False, False, "-"
+        for attempt in range(3):
+            prompt = PROMPT.format(idea=idea, taken=taken)
+            if feedback:
+                prompt += f"\nYour previous attempt was REJECTED: {feedback}\nFix exactly that and keep everything else good."
+            try:
+                for _ in range(3):                  # free models sometimes return JSON without every key
+                    spec = ask(client, prompt, SCHEMA)
+                    if all(isinstance(spec.get(k), str) and spec[k].strip() for k in SCHEMA["required"]):
+                        break
+                else:
+                    raise ValueError("model never returned all fields")
+                slug = re.sub(r"[^a-z0-9_]", "", spec["slug"].lower().replace(" ", "_"))[:30] or "custom"
+                if slug in taken:
+                    slug += "_v2"
+                spec["source"] = it["url"]
+                why, score = validate(slug, spec, it.get("refs", []))
+            except Defer as e:
+                print(f"DEFER {it['url']}: vision model unavailable ({e})"); deferred = True; break
+            except (Exception, SystemExit) as e:  # noqa: BLE001 - quota/outage must not kill the batch
+                print(f"LLM failed: {str(e)[:150]}"); deferred = True; break
+            if why is None:
+                spec["score"] = score
+                (OUT / f"{slug}.json").write_text(json.dumps(spec, indent=1))
+                scores[slug] = score
+                SCORES.write_text(json.dumps(scores, indent=1))
+                log[it["url"]] = {"status": "built", "slug": slug, "score": score}
+                print(f"built {slug} (score {score}) from {it['url']}")
+                built = True
+                break
+            feedback = why
+            print(f"  attempt {attempt + 1} rejected: {why}")
+        if not built and not deferred:
             log[it["url"]] = {"status": "failed", "why": why, "tries": log.get(it["url"], {}).get("tries", 0) + 1}
             print(f"FAILED {it['url']}: {why}")
-            if "LLM failed" in why:
-                del log[it["url"]]      # quota problem, not the idea's fault: try again next run
     LOG.write_text(json.dumps(log, indent=1))
+    print(f"beats in library: {len(hf_panel.custom_beats())} custom")
     return 0
 
 

@@ -1,0 +1,56 @@
+"""Free vision-language model call (never Claude): OpenRouter free gemma-4 -> GitHub Models gpt-4.1-mini (GITHUB_TOKEN) -> Gemini (free key).
+  ask_vision(prompt, [jpg/png paths]) -> str.  Raises RuntimeError when every tier fails (callers must treat that as "unscored", not "bad")."""
+from __future__ import annotations
+
+import base64
+import json
+import os
+import urllib.request
+from pathlib import Path
+
+TIERS = [
+    ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY", os.environ.get("VISION_MODEL", "google/gemma-4-31b-it:free")),
+    ("github", "https://models.github.ai/inference/chat/completions", "GITHUB_TOKEN", "openai/gpt-4.1-mini"),
+]
+
+
+def _b64(p) -> tuple[str, str]:
+    p = Path(p)
+    return base64.b64encode(p.read_bytes()).decode(), "png" if p.suffix == ".png" else "jpeg"
+
+
+def ask_vision(prompt: str, images: list, max_tokens: int = 700) -> str:
+    imgs = [_b64(p) for p in images]
+    content = [{"type": "text", "text": prompt}] + [{"type": "image_url", "image_url": {"url": f"data:image/{t};base64,{b}"}} for b, t in imgs]
+    errs = []
+    for name, url, env, model in TIERS:
+        key = os.environ.get(env)
+        if not key:
+            continue
+        body = json.dumps({"model": model, "temperature": 0.2, "max_tokens": max_tokens, "messages": [{"role": "user", "content": content}]}).encode()
+        req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "User-Agent": "clip-autopilot/1.0", "Authorization": f"Bearer {key}"})
+        try:
+            with urllib.request.urlopen(req, timeout=120) as r:
+                return json.loads(r.read())["choices"][0]["message"]["content"].strip()
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"{name}: {str(e)[:80]}")
+    key = os.environ.get("GEMINI_API_KEY")
+    if key:
+        try:
+            from google import genai
+            from google.genai import types
+            c = genai.Client(api_key=key)
+            parts = [types.Part.from_bytes(data=Path(p).read_bytes(), mime_type=f"image/{_b64(p)[1]}") for p in images]
+            return c.models.generate_content(model="gemini-3.5-flash-lite", contents=[prompt, *parts]).text.strip()
+        except Exception as e:  # noqa: BLE001
+            errs.append(f"gemini: {str(e)[:80]}")
+    raise RuntimeError("no vision model: " + "; ".join(errs))
+
+
+def ask_vision_json(prompt: str, images: list) -> dict:
+    import re
+    txt = ask_vision(prompt + "\nReply with ONLY one JSON object, no prose.", images)
+    m = re.search(r"\{.*\}", txt, re.S)
+    if not m:
+        raise RuntimeError("vision reply had no JSON")
+    return json.loads(m.group(0))

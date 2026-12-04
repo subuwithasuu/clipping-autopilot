@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  models: read
 concurrency:
   group: repo-write
   cancel-in-progress: false
@@ -34,12 +35,14 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: python scripts/grow_animations.py --max 3
       - name: Visual self-review of the newest clip
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: |
           f=$(gh release view clips --json assets --jq '[.assets[]|select(.name|endswith(".mp4"))]|sort_by(.updatedAt)|last|.name')
           [ -n "$f" ] && gh release download clips --pattern "$f" --dir work --clobber && python scripts/visual_review.py "work/$f"

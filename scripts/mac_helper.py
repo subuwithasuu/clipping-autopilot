@@ -164,6 +164,8 @@ def main() -> int:
         step("discover", discover_daily, res)
         step("new_campaign_rules", lambda: (sh([PY, "scripts/cr_helper.py", "rules"], timeout=1200).stdout.strip()
                                             .splitlines() or ["-"])[-1], res)
+    if browser_ok and (ROOT / "state" / "ig_status.json").exists():    # only after the owner logged in once (ig_trends.py --login)
+        step("ig_trends", lambda: (sh([PY, "scripts/ig_trends.py"], timeout=900).stdout.strip().splitlines() or ["-"])[-1], res)
     step("youtube_login", youtube_login, res)
     step("health", lambda: (sh([PY, "scripts/health.py", "--local"]).stdout.strip().splitlines() or ["-"])[0], res)
     step("daily_report", lambda: (sh([PY, "scripts/daily_report.py"]).stdout.strip() or "not yet"), res)

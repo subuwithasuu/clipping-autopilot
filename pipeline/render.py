@@ -255,7 +255,8 @@ def main():
         report = {"engine": "hf", "format_id": ed["format_id"], "style": style, "duration": round(dur, 2),
                   "pieces": len(edl), "hook_text": m["hook_text"], **info,
                   "payoff_in_clip": any(s - 0.5 <= m["payoff_at"] <= e + 0.5 for s, e, tag, z in edl if tag == "main"),
-                  "cold_open_s": round(cold_end, 2), "captions_words": len(timeline)}
+                  "cold_open_s": round(cold_end, 2), "captions_words": len(timeline),
+                  "beats": [(x.get("beat") or {}).get("type") for x in ed["segments"] if x.get("beat")]}
         json.dump(report, open(base + ".report.json", "w"), indent=1)
         print(json.dumps(report))
         return

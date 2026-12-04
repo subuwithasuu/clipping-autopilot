@@ -12,7 +12,7 @@ from google import genai
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from pick_moments import ask  # noqa: E402  (same model list + retry)
-from hf_panel import custom_beats  # noqa: E402
+from beat_stats import active_custom_beats as custom_beats, hint as beat_hint  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 load_dotenv(os.path.join(ROOT, ".env"))
@@ -36,7 +36,7 @@ def main():
     numbered = " ".join(f"[{i}]{w}" for i, w in enumerate(words))
     dur = m["words"][-1]["e"] - m["words"][0]["s"]
     n = max(4, min(12, round(dur / 3)))
-    custom = "".join(f"- {k}: {v.get('when_to_use', '')} (text, items[].label)\n" for k, v in custom_beats().items())
+    custom = "".join(f"- {k}: {v.get('when_to_use', '')} (text, items[].label)\n" for k, v in custom_beats().items()) + beat_hint()
     prompt = f"""You design the animated top-panel graphics for a vertical business podcast clip (speaker in the
 bottom half). Brand: professional B2B. Every graphic must restate ONLY what is said (no invented numbers or claims).
 

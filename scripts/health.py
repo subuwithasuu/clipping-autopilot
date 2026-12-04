@@ -218,6 +218,10 @@ def run_checks(local: bool) -> list[dict]:
             if (now - at).total_seconds() < 6 * 3600:
                 add("llm-exhausted", "you", "Every free AI provider is out of quota", json.loads(ex.read_text())["why"][:200],
                     "Wait for the daily quota reset, or add another free key (scripts/owner_setup.zsh)")
+        ig = st / "ig_status.json"
+        if ig.exists() and json.loads(ig.read_text()).get("status") == "logged_out":
+            add("ig-trends-login", "you", "Instagram trend helper is logged out", "its own Chrome profile lost the login",
+                "Mac Terminal: cd ~/pro\\ edit/clipping-autopilot && .venv/bin/python scripts/ig_trends.py --login")
         pl = st / "produce_last.json"
         if pl.exists():
             x = json.loads(pl.read_text())
