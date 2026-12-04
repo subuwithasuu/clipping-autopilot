@@ -62,7 +62,8 @@
   },
   "errors": [
    "2026-11-29 19:11 Command '['/Users/shubhamkandpal/pro edit/clipping-autopilot/.venv/bin/python', 'pipeline/transcribe.py', '/Users/shubhamkandpal/pro edit/clipping-autopilot/campaigns/jason-wojo/source/IovzboQ2-tU.mp4",
-   "2026-12-04 11:45 Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'pipeline/pick_moments.py', '/home/runner/work/clipping-autopilot/clipping-autopilot/work/2B4NCIx-E18.transcript.json', '/home/runner/wo"
+   "2026-12-04 11:45 Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'pipeline/pick_moments.py', '/home/runner/work/clipping-autopilot/clipping-autopilot/work/2B4NCIx-E18.transcript.json', '/home/runner/wo",
+   "2026-12-04 16:15 Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'pipeline/pick_moments.py', '/home/runner/work/clipping-autopilot/clipping-autopilot/work/2B4NCIx-E18.transcript.json', '/home/runner/wo"
   ]
  },
  "dr-guillaume-dulude": {
