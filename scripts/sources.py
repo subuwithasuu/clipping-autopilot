@@ -83,12 +83,16 @@ def download(url: str, out: Path, seconds: int = 1800, height: int = 720, sectio
     if via_proxy and not proxied:
         return "proxy not available (flag off, secret missing or budget used)"
     r = go([cmd[0], "--proxy", os.environ["IPROYAL_PROXY"], *cmd[1:]] if proxied else cmd)
+    for _ in range(3 if proxied else 0):      # residential exit IPs rotate; some are flagged by YouTube: a fresh one usually passes
+        if r.returncode == 0 or not re.search(r"(?i)not a bot|sign in to confirm", r.stderr):
+            break
+        r = go([cmd[0], "--proxy", os.environ["IPROYAL_PROXY"], *cmd[1:]])
     if r.returncode and not proxied and is_youtube(url) and re.search(r"(?i)not a bot|sign in to confirm", r.stderr) and proxy_ok():
         proxied = True
         r = go([cmd[0], "--proxy", os.environ["IPROYAL_PROXY"], *cmd[1:]])
     if proxied and out.exists():
         log_proxy_bytes(out.name, out.stat().st_size)      # file bytes only; protocol overhead is not counted (cap is 90% for that)
-    return None if r.returncode == 0 and out.exists() else (r.stderr[-200:] or "yt-dlp failed")
+    return None if r.returncode == 0 and out.exists() else (next((l for l in r.stderr.splitlines() if "ERROR" in l), r.stderr[-200:])[:160] or "yt-dlp failed")
 
 
 if __name__ == "__main__":
