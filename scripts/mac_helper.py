@@ -262,7 +262,11 @@ def main() -> int:
         step("post_and_submit", post_and_submit, res)
         if browser_ok:                                  # Content Rewards browser job: only 17:00-04:00 IST
             step("drafts", drafts, res)
-    if sw.get("youtube_studio_upload") and browser_ok:        # owner-approved only: Studio upload of posted clips (scripts/youtube_backfill.py)
+    if sw.get("youtube_studio_upload") and arm:         # uploads run on the ARM (arm_cr.sh); Mac only refreshes its cookies when Studio says logged out
+        ys = ROOT / "state" / "yt_status.json"
+        if ys.exists() and json.loads(ys.read_text()).get("logged_in") is False:
+            step("export_yt_session", lambda: (sh([PY, "scripts/export_yt_session.py"]).stdout.strip() or "failed")[:120], res)
+    elif sw.get("youtube_studio_upload") and browser_ok:        # owner-approved only: Studio upload of posted clips (scripts/youtube_backfill.py)
         step("youtube_backfill", lambda: (sh([PY, "scripts/youtube_backfill.py"], timeout=3 * 1800).stdout.strip().splitlines() or ["-"])[-1][:200], res)
     if sw.get("campaign_scout", True) and browser_ok:
         step("discover", discover_daily, res)

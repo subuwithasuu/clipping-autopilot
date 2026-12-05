@@ -11,6 +11,8 @@ posting task can do that one upload in the owner's normal Chrome instead (fallba
 from __future__ import annotations
 
 import argparse
+import json
+import os
 import re
 import sys
 import time
@@ -23,6 +25,8 @@ UPLOAD = f"https://studio.youtube.com/channel/{CHANNEL}/videos/upload?d=ud"
 
 
 def browser(p, headless=False):
+    if os.environ.get("YT_STATE"):                  # Oracle ARM: saved Studio cookies (exported by export_yt_session.py), no Chrome profile
+        return p.chromium.launch(headless=True).new_context(storage_state=os.environ["YT_STATE"], viewport={"width": 1400, "height": 950})
     PROFILE.mkdir(parents=True, exist_ok=True)
     return p.chromium.launch_persistent_context(str(PROFILE), channel="chrome", headless=headless,
                                                 viewport={"width": 1400, "height": 950})
@@ -46,6 +50,12 @@ def login() -> bool:
 
 
 DEBUG = Path(__file__).resolve().parent.parent / "state" / "cr_debug"
+STATUS = Path(__file__).resolve().parent.parent / "state" / "yt_status.json"
+
+
+def mark(ok: bool) -> None:
+    """health.py / alert_issues.py read this: logged_in false opens the needs-you issue (cookie expiry is never silent)."""
+    STATUS.write_text(json.dumps({"logged_in": ok, "checked": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())}))
 
 
 def check(headless: bool = True) -> str:
@@ -59,7 +69,8 @@ def check(headless: bool = True) -> str:
             page.goto(f"https://studio.youtube.com/channel/{CHANNEL}", wait_until="domcontentloaded")
             page.wait_for_timeout(6000)
             if "accounts.google" in page.url or "ServiceLogin" in page.url:
-                return "NOT_LOGGED_IN"
+                mark(False); return "NOT_LOGGED_IN"
+            mark(True)
             return f"LOGGED_IN channel={CHANNEL in page.url} url={page.url[:80]} title={page.title()[:60]}"
         finally:
             ctx.close()
@@ -89,11 +100,11 @@ def _upload(ctx, page, file: str, title: str, description: str) -> str:
         page.goto(UPLOAD, wait_until="domcontentloaded")
         page.wait_for_timeout(4000)
         if "accounts.google" in page.url or "ServiceLogin" in page.url:
-            raise RuntimeError("LOGIN")
+            mark(False); raise RuntimeError("LOGIN")
         page.set_input_files("input[type=file]", file)
         title_box = page.locator("#title-textarea #textbox, ytcp-social-suggestions-textbox#title-textarea #textbox").first
         title_box.wait_for(timeout=120000)
-        title_box.click(); page.keyboard.press("Meta+A"); page.keyboard.type(title[:100], delay=8)
+        title_box.click(); page.keyboard.press("ControlOrMeta+A"); page.keyboard.type(title[:100], delay=8)
         desc = page.locator("#description-textarea #textbox").first
         desc.click(); desc.type(description[:4900], delay=2)
         page.locator("tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']").first.click()

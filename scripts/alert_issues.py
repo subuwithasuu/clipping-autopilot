@@ -97,6 +97,12 @@ def problems() -> list[dict]:
                     "detail": "The Content Rewards login (on the ARM server) is logged out, so draft upload and link submitting are paused. The Mac helper copies fresh cookies to the ARM when it is next open IF the Mac profile is still logged in.",
                     "fix": "Only if this stays open after the next Mac run: on the Mac, Terminal: cd ~/pro\\ edit/clipping-autopilot && .venv/bin/python "
                            "scripts/cr_helper.py --login  (log in in the window that opens)."})
+    ys = ROOT / "state" / "yt_status.json"
+    if ys.exists() and not json.loads(ys.read_text()).get("logged_in", True):
+        out.append({"id": "yt-login", "title": "Refresh the YouTube Studio login on the Mac",
+                    "detail": "The YouTube Studio session on the ARM server expired, so clip uploads to Scale Mindset Daily and their Content Rewards link submits are paused.",
+                    "fix": "Mac Terminal: cd ~/pro\\ edit/clipping-autopilot && .venv/bin/python scripts/youtube_upload.py --login (log in in the window), then "
+                           ".venv/bin/python scripts/export_yt_session.py. Closes itself after the next successful ARM run."})
     seen, uniq = set(), []
     for i in out:
         if i["id"] not in seen:

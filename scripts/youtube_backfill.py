@@ -9,6 +9,7 @@ from __future__ import annotations
 import argparse
 import csv
 import json
+import os
 import random
 import subprocess
 import sys
@@ -48,8 +49,10 @@ def main() -> int:
     cfg = yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text())
     if not a.dry_run and (not cfg.get("youtube_studio_upload") or not window.inside("browser_jobs_ist")):
         print("youtube_backfill: off or outside the window"); return 0
+    if os.environ.get("YT_STATE") and not Path(os.environ["YT_STATE"]).exists():
+        print("youtube_backfill: no ~/yt_state.json yet"); return 0
     pq = load(STATE / "post_queue.json", [])
-    cutoff = datetime.now(timezone.utc) - timedelta(days=3)
+    cutoff = datetime.now(timezone.utc) - timedelta(days=14)
     todo = [x for x in pq if x.get("status") == "posted" and "youtube" not in x.get("links", {}) and x.get("yt_tries", 0) < 2 and x.get("campaign")
             and datetime.fromisoformat(x.get("posted_at", "2000-01-01T00:00:00Z").replace("Z", "+00:00")) > cutoff]
     room = MAX_PER_DAY - uploaded_today()
@@ -62,13 +65,15 @@ def main() -> int:
         mp4 = wd / f"{x['id']}.mp4"
         if not mp4.exists():
             subprocess.run(["gh", "release", "download", "clips", "--pattern", f"{x['id']}.mp4", "--dir", str(wd), "--clobber"], cwd=ROOT, capture_output=True)
-        x["yt_tries"] = x.get("yt_tries", 0) + 1
         link = ""
         if mp4.exists():
             title = (x["caption"].strip().split("\n")[0])[:95]
             r = subprocess.run([PY, "scripts/youtube_upload.py", str(mp4), title, x["caption"]], capture_output=True, text=True, timeout=1600, cwd=ROOT)
             out = r.stdout.strip().splitlines()
             link = out[-1] if r.returncode == 0 and out and "youtube.com/shorts/" in out[-1] else ""
+            if not link and "LOGIN" in (r.stderr + r.stdout):
+                print("youtube_backfill: logged out, stopping (yt-login issue opens)"); break
+            x["yt_tries"] = x.get("yt_tries", 0) + 1
             if not link:
                 (STATE / "youtube_problem.txt").write_text(f"{datetime.now(timezone.utc).isoformat()} {x['id']}: {(r.stderr or r.stdout)[-300:]}")
         if link:
