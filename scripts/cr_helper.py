@@ -210,13 +210,16 @@ def open_draft_form(page, campaign: str) -> None:
             for loc in (page.get_by_role("button", name=CREATE_RE), page.get_by_role("link", name=CREATE_RE),
                         page.get_by_text(CREATE_RE), page.locator("[aria-label*=raft i], [aria-label*=pload i]")):
                 if loc.count():
-                    loc.first.click(timeout=8000)
-                    human_pause()
-                    nd = page.get_by_text(re.compile(r"^a new draft", re.I))      # campaign page: "Submit clip" opens a menu (new draft / approved drafts)
-                    if not page.locator("input[type=file]").count() and nd.count():
-                        nd.first.click(timeout=8000); human_pause(2, 3)
-                    if page.locator("input[type=file]").count():
-                        return
+                    try:                                  # a hidden/unclickable match must not stop the other pages/controls from being tried
+                        loc.first.click(timeout=8000)
+                        human_pause()
+                        nd = page.get_by_text(re.compile(r"^a new draft", re.I))      # campaign page: "Submit clip" opens a menu (new draft / approved drafts)
+                        if not page.locator("input[type=file]").count() and nd.count():
+                            nd.first.click(timeout=8000); human_pause(2, 3)
+                        if page.locator("input[type=file]").count():
+                            return
+                    except Exception:  # noqa: BLE001
+                        continue
             seen += [t.strip()[:30] for t in page.locator("button, a[href]").all_inner_texts() if t.strip()]
     raise RuntimeError("no draft-upload control found; controls seen: " + " | ".join(dict.fromkeys(seen))[:600])
 
