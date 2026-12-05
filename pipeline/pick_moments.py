@@ -510,8 +510,15 @@ TRANSCRIPT (timestamps m:ss.ss):
     if not a.no_critic:                             # sceptical-viewer pass: rewrite weak hooks, drop the rest
         from hook_critic import critique
         for m in out:
+            if time.time() - _T0 > BUDGET_S * 0.8:      # out of time: skip the rest (they drop out unless nothing passes); a slow free model must not kill the run
+                m["critic"] = {"pass": False, "total": 0, "skipped": True}
+                continue
             print(f"critic: {fmt(m['start'])} \"{m['hook_text']}\"", file=sys.stderr)
-            critique(client, m, a.critic_rounds, log=lambda s: print(s, file=sys.stderr))
+            try:
+                critique(client, m, a.critic_rounds, log=lambda s: print(s, file=sys.stderr))
+            except Exception as e:  # noqa: BLE001
+                print(f"  critic failed: {str(e)[:150]}", file=sys.stderr)
+                m["critic"] = m.get("critic") or {"pass": False, "total": 0, "skipped": True}
         passing = [m for m in out if m["critic"]["pass"]]
         if len(passing) < len(out):
             print(f"critic dropped {len(out) - len(passing)} weak clip(s)", file=sys.stderr)
