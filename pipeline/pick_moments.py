@@ -364,6 +364,8 @@ def main():
 
     lf = os.path.join(ROOT, "state", "learnings.md")
     learned = open(lf).read()[:3000] if os.path.exists(lf) else "(no results yet)"
+    rf = os.path.join(ROOT, "state", "review_rules.md")             # scripts/review3.py: visual lessons from weak vs strong reels
+    learned += ("\n" + open(rf).read()[:800]) if os.path.exists(rf) else ""
     hooks_cfg = yaml.safe_load(open(os.path.join(ROOT, "config", "hooks.yaml")))
     style_w = hooks_cfg.get("style_weights", {})
     cr = rules.get("creator") or {}
