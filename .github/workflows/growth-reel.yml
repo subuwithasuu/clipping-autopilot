@@ -59,6 +59,9 @@ jobs:
         run: |
           python scripts/growth_reel.py
           python scripts/growth_upload.py
+      - uses: actions/upload-artifact@v4
+        if: failure() && steps.sw.outputs.on
+        with: {name: failed-reel, path: "work/growth/*/reel.mp4", retention-days: 3}
       - name: Save queue
         if: steps.sw.outputs.on
         run: |
