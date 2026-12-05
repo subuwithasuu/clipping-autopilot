@@ -262,7 +262,8 @@ def cmd_drafts(headless: bool) -> int:
                 page.set_input_files("input[type=file]", x["file"])
                 human_pause(3, 6)
                 for plat in ("Instagram", "Facebook"):        # the accounts we post to (config/posting.yaml); YouTube stays off until the API audit
-                    acc = page.get_by_text(plat, exact=True)
+                    dlg = page.locator("[role=dialog]").last if page.locator("[role=dialog]").count() else page
+                    acc = dlg.get_by_text(plat, exact=True)
                     if acc.count():
                         acc.first.click(timeout=8000); human_pause(0.8, 1.5)
                 cap = page.get_by_role("textbox").last
