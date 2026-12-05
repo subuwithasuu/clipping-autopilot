@@ -46,6 +46,9 @@ Done today: NVIDIA tier (moonshotai/kimi-k3.1-pro, mistralai/mistral-large-4-1t-
 
 # START HERE (updated 2026-12-03, step 1 done) — read this block first, then the rest of the file
 
+## 2026-12-05 YouTube Studio automation: BLOCKED on BOTH ARM and Mac (flag OFF)
+- Mac (residential IP, cookies from real Chrome) gets the same Google 'Verify that it's you' dialog right after the file uploads (re-auth for a new automated browser). Not automatable/bypassable. Stray DRAFT videos exist in Studio (boxabl_8JMrfSFQdpo_443, wojo_clip_2): owner may delete. Remaining legit routes: (a) YouTube Data API upload (scripts/youtube_upload API script, private until Google audit, audit draft in docs), (b) owner uploads by hand (existing yt-manual issue flow), (c) owner clicks Next and passes verification once in a headed window (may repeat).
+
 ## 2026-12-05 YouTube upload moved to the MAC (owner approved, flag ON)
 - Owner typed approval for the Mac route; AGENTS.md exception added. mac_helper exports Studio cookies from real Chrome 'Default' to ~/Library/Application Support/ClippingAutopilot/yt_state.json (refresh every 2 days) and runs youtube_backfill with YT_STATE. ARM no longer uploads. Google 'Verify that it's you' is detected -> yt-login issue. First real upload: see table below.
 

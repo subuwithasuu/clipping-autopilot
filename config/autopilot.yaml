@@ -6,7 +6,7 @@ posting: true          # Mac helper posts due clips (US evening) and submits lin
 campaign_scout: true   # Mac helper reads Content Rewards Discover once a day (cr_helper.py discover)
 cloud_production: true  # true = GitHub Action cloud-produce.yml renders clips; the Mac only fetches sources (scripts/fetch_sources.py). Flip after one tested cloud run.
 youtube_api_upload: false  # true only AFTER Google approves the YouTube API audit (docs/youtube-audit-application.md) and secrets/youtube_token.json exists; unaudited API uploads are private
-youtube_studio_upload: true   # true = Mac helper uploads each posted clip to YouTube Studio via the helper Chrome profile (scripts/youtube_backfill.py). Needs owner approval + AGENTS.md exception + the one-time helper login.
+youtube_studio_upload: false  # true = Mac helper uploads each posted clip to YouTube Studio via the helper Chrome profile (scripts/youtube_backfill.py). Needs owner approval + AGENTS.md exception + the one-time helper login.
 youtube_manual_fallback: false  # true = open a needs-you issue so the owner uploads each clip to YouTube from the phone. OFF: owner wants zero manual work (YouTube waits for the API audit)
 
 mac_short: true   # owner 2026-12-05: Mac only fetches YouTube sources (up to 8) + does the Content Rewards batch, posts due clips, then opens a 'Mac done' issue; no produce/growth/ig_trends there
