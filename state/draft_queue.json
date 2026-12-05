@@ -19,7 +19,8 @@
    "checklist",
    "keyword"
   ],
-  "status": "ready",
-  "uploaded": true
+  "status": "needs_fix",
+  "uploaded": true,
+  "error": "Locator.click: Timeout 8000ms exceeded.\nCall log:\n  - waiting for locator(\"[aria-label*=raft i], [aria-label*=pload i]\") /Users/shubhamkandpal/pro edit/clipping-autopilot/state/cr_debug/20261205-171555_draft_upload"
  }
 ]
