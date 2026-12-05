@@ -1,17 +1,17 @@
 {
- "at": "2026-12-05T13:56+00:00",
+ "at": "2026-12-05T14:27+00:00",
  "results": {
   "pull": "ok",
-  "kick": "tick fresh (0.9 h)",
+  "kick": "tick fresh (0.4 h)",
   "blockers": "no blockers",
-  "power": "charging (80%)",
+  "power": "battery 76% (> 60%)",
   "fetch_sources": "fetch_sources: 0 new source(s)",
   "discover": "-",
-  "new_campaign_rules": "19:25:45 0 new campaign(s) set up",
+  "new_campaign_rules": "19:57:19 0 new campaign(s) set up",
   "keepalive": "done this week",
   "mac_done": "already told",
   "youtube_login": "profile_present",
-  "health": "OK",
+  "health": "1 issue(s):",
   "daily_report": "not yet",
   "alerts": "0 owner alert(s) active"
  }
