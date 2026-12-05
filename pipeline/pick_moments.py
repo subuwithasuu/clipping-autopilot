@@ -33,6 +33,18 @@ CHUNK_CHARS = int(os.environ.get("PICK_CHUNK_CHARS", "9000"))
 BUDGET_S = int(os.environ.get("PICK_BUDGET_S", "700"))   # one source must not eat the 30-min cap (cloud run 47368047533 hung 30 min on a Wojo source)
 
 
+def formulas_text() -> str:
+    """config/hook_formulas.yaml as one prompt line (+ the best performers from state/formula_weights.json)."""
+    try:
+        fs = yaml.safe_load(open(os.path.join(ROOT, "config", "hook_formulas.yaml")))["formulas"]
+        wf = os.path.join(ROOT, "state", "formula_weights.json")
+        w = json.load(open(wf)) if os.path.exists(wf) else {}
+        best = ", ".join(sorted(w, key=w.get, reverse=True)[:3]) if w else ""
+        return "; ".join(f"{f['id']} ({f['how'].split('.')[0]})" for f in fs) + (f". BEST SO FAR: {best}" if best else "")
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def ask(client, prompt, schema):
     """Try each model; on a free-tier rate limit (429) wait once and retry before moving on."""
     last = None
@@ -392,6 +404,7 @@ For each clip (ALL times as total seconds from the start, e.g. 12:30.50 -> 750.5
   (no invented numbers, claims, promises or generalisations beyond the speaker's words). Plain words, no emojis.
 - title: short post caption (campaign style, e.g. "Most people will ignore this advice.").
 Return them best first.
+HOOK FORMULAS (write each hook text with ONE of these ids in mind): {formulas_text()}
 DOPAMINE LOOP (storytelling): prefer moments that run stakes -> big question -> head fake -> payoff; hooks should open the stakes or the question, never give the payoff away.
 
 WHAT OUR PAST CLIPS TAUGHT US (follow these when they apply):

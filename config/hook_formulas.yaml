@@ -1,0 +1,21 @@
+# Plain-data hook patterns (own wording, no scraped text). The hook writer picks ONE per hook; hook_critic records which formula each hook used;
+# scripts/early_signals.py weighs formulas by retention (state/formula_weights.json). Each hook must still restate only what the speaker says.
+formulas:
+  - {id: curiosity_gap,   how: "Name the result, hide the how. 'The one thing that doubled their sales.'"}
+  - {id: contrarian,      how: "State the opposite of common belief, stated by the speaker. 'Working harder is the wrong move.'"}
+  - {id: number_promise,  how: "A number plus what you get, only if the speaker says it. '3 rules for ...'"}
+  - {id: mistake_warning, how: "Name a costly mistake. 'The mistake that keeps people broke.'"}
+  - {id: before_after,    how: "Contrast two states. 'From 50 hours a week to 20.'"}
+  - {id: secret_reveal,   how: "Frame the line as something rarely said. 'What nobody tells you about hiring.'"}
+  - {id: stop_doing,      how: "Command to quit a habit. 'Stop treating employees like property.'"}
+  - {id: story_open_loop, how: "Start mid-story with an unanswered turn. 'Then he walked out of the room.'"}
+  - {id: bold_claim,      how: "One strong declarative opinion from the speaker, no hedge."}
+  - {id: direct_question, how: "Ask the viewer the question the clip answers."}
+  - {id: stakes,          how: "What is lost or won. 'This decision cost him the company.'"}
+  - {id: myth_bust,       how: "Quote a myth, then say it is wrong."}
+  - {id: us_vs_them,      how: "Contrast two groups. 'What winners do that everyone else skips.'"}
+  - {id: time_pressure,   how: "Use a clock the speaker mentions. 'You have 10 seconds to decide.'"}
+  - {id: confession,      how: "A first-person admission by the speaker. 'I lost everything at 30.'"}
+  - {id: simple_rule,     how: "A short rule of thumb the viewer can remember."}
+  - {id: shock_fact,      how: "A surprising fact the speaker states."}
+  - {id: you_address,     how: "Speak straight to the viewer. 'If you run a team, hear this.'"}

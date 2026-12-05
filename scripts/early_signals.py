@@ -35,7 +35,7 @@ def main() -> int:
             length = 38
         if 6 <= h <= 48 and x.get("avg_watch_ms"):
             best[r["clip_id"]] = {"hours": h, "watch_ratio": round(x["avg_watch_ms"] / 1000 / length, 3), "views_per_h": round(float(r["views"] or 0) / h, 2),
-                                  "look": a.get("look", ""), "hook_style": a.get("hook_style", ""), "length": round(length)}
+                                  "look": a.get("look", ""), "hook_style": a.get("hook_style", ""), "formula": a.get("formula", ""), "length": round(length)}
     (ROOT / "state" / "early_signals.json").write_text(json.dumps(best, indent=1))
     if len(best) < 3:
         brain.log("early_signals", f"{len(best)} clip(s) with 6-48 h retention: too few to adjust", "wait for more clips", to="early_signals"); return 0
@@ -44,6 +44,13 @@ def main() -> int:
     for v in best.values():
         if v["look"]:
             by[v["look"]].append(v["watch_ratio"] - med)
+    byf = defaultdict(list)
+    for v in best.values():
+        if v.get("formula"):
+            byf[v["formula"]].append(v["watch_ratio"])
+    if byf:                                           # hook formulas that hold viewers longer get a higher weight (read by pick_moments.formulas_text)
+        fw = {f: round(min(2.0, max(0.5, statistics.mean(r) / med)), 2) for f, r in byf.items()}
+        (ROOT / "state" / "formula_weights.json").write_text(json.dumps(fw, indent=1))
     wf = ROOT / "state" / "look_weights.json"
     w = json.loads(wf.read_text()) if wf.exists() else {}
     changed = {}

@@ -5,6 +5,7 @@
   "views_per_h": 3.25,
   "look": "",
   "hook_style": "",
+  "formula": "",
   "length": 38
  },
  "wojo_clip_2": {
@@ -13,6 +14,7 @@
   "views_per_h": 4.01,
   "look": "",
   "hook_style": "cold_open",
+  "formula": "",
   "length": 38
  },
  "wojo_clip_3": {
@@ -21,6 +23,7 @@
   "views_per_h": 7.31,
   "look": "",
   "hook_style": "bold_line",
+  "formula": "",
   "length": 38
  },
  "boxabl_0Cdqs2Q1Vis_545": {
@@ -29,6 +32,7 @@
   "views_per_h": 7.02,
   "look": "headline_bar",
   "hook_style": "bold_line",
+  "formula": "",
   "length": -545
  }
 }

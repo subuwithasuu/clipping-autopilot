@@ -28,7 +28,8 @@ CRITIC_SCHEMA = {"type": "OBJECT", "properties": {
         "at_s": {"type": "NUMBER"}, "why": {"type": "STRING"}}}},
     "rewrites": {"type": "ARRAY", "items": {"type": "STRING"}},
     "better_style": {"type": "STRING", "enum": ["keep", "cold_open", "bold_line", "open_loop"]},
-    "notes": {"type": "STRING"}},
+    "notes": {"type": "STRING"},
+    "formula": {"type": "STRING"}},
     "required": ["stop_scroll", "curiosity", "clarity", "payoff", "first_2s_what_viewer_gets", "swipe_risks",
                  "rewrites", "better_style", "notes"]}
 FAITH_SCHEMA = {"type": "OBJECT", "properties": {"checks": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
@@ -60,6 +61,14 @@ def total(c: dict) -> int:
     return c["stop_scroll"] * 2 + c["curiosity"] * 2 + c["clarity"] + c["payoff"]
 
 
+def formula_ids() -> str:
+    try:
+        import yaml
+        return ", ".join(f["id"] for f in yaml.safe_load(open(ROOT / "config" / "hook_formulas.yaml"))["formulas"])
+    except Exception:  # noqa: BLE001
+        return ""
+
+
 def critique(client, m: dict, rounds: int = 3, log=print) -> dict:
     from pick_moments import ask, best_of
     words = " ".join(w["w"] for w in m.get("words") or [])
@@ -87,7 +96,7 @@ it without knowing who this is?), payoff (is the question really answered?). Say
 in the first 2 s. List swipe_risks: the seconds (from clip start) where you'd lose interest, and why.
 Then write 3 rewrites of the hook text, 5-10 words, plain words, no emojis, that would score higher. They must only
 restate what the speaker actually says in this transcript: no invented numbers, results or promises. Use a
-specific detail, a contrast, or an unanswered question. Prefer rewrites that open stakes or a big question (dopamine loop: stakes -> big question -> head fake -> payoff) without giving the payoff away. Say if another hook style fits better ("keep" if not)."""
+specific detail, a contrast, or an unanswered question. Prefer rewrites that open stakes or a big question (dopamine loop: stakes -> big question -> head fake -> payoff) without giving the payoff away. Say if another hook style fits better ("keep" if not). Also name in "formula" the ONE hook formula id the (best) hook text uses, from: {formula_ids()}."""
         c = best_of(client, prompt, CRITIC_SCHEMA, "critique one short-form hook and write stronger, faithful rewrites",
                     valid=lambda r: all(k in r for k in CRITIC_SCHEMA["required"]), only_if=(rnd == 1))
         c["hook_text"] = best_text
@@ -109,6 +118,7 @@ speaker didn't make)? {json.dumps(c['rewrites'])}""", FAITH_SCHEMA)
             break
         best_text = ok[0]           # critic lists its strongest rewrite first
     m["hook_text"] = best["hook_text"]
+    m["formula"] = str(best.get("formula", ""))[:30]            # which formula the hook used: early_signals.py weighs formulas by retention
     m["critic"] = {"pass": passed(best), "total": total(best), "first_2s": best["first_2s_what_viewer_gets"],
                    "swipe_risks": best["swipe_risks"], "better_style": best["better_style"], "rounds": history}
     if best["better_style"] not in ("keep", m["hook_style"]):
