@@ -46,6 +46,9 @@ Done today: NVIDIA tier (moonshotai/kimi-k3.1-pro, mistralai/mistral-large-4-1t-
 
 # START HERE (updated 2026-12-03, step 1 done) — read this block first, then the rest of the file
 
+## 2026-12-05 style recipes (queue item 3)
+- 15 recipes in state/styles/*.json (mg-styles-15, MIT, audited, settings only, not installed) via scripts/style_extract.py. scripts/styles.py apply <beat> <recipe|random> re-colours a beat's hex colours (bg/accent/text/extra); rgba() colours and fonts untouched (limit). Not yet wired into grow_animations / hf render.
+
 ## Where we are (verified 2026-12-03)
 - Everything is BUILT and pushed: Mac helper (launchd com.scalemindsetdaily.cliphelper, hourly) does produce -> post ->
   submit -> drafts -> discover -> new-campaign rules (Gemini) -> health -> GitHub-issue alerts -> daily report.
