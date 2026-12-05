@@ -87,7 +87,7 @@ it without knowing who this is?), payoff (is the question really answered?). Say
 in the first 2 s. List swipe_risks: the seconds (from clip start) where you'd lose interest, and why.
 Then write 3 rewrites of the hook text, 5-10 words, plain words, no emojis, that would score higher. They must only
 restate what the speaker actually says in this transcript: no invented numbers, results or promises. Use a
-specific detail, a contrast, or an unanswered question. Say if another hook style fits better ("keep" if not)."""
+specific detail, a contrast, or an unanswered question. Prefer rewrites that open stakes or a big question (dopamine loop: stakes -> big question -> head fake -> payoff) without giving the payoff away. Say if another hook style fits better ("keep" if not)."""
         c = best_of(client, prompt, CRITIC_SCHEMA, "critique one short-form hook and write stronger, faithful rewrites",
                     valid=lambda r: all(k in r for k in CRITIC_SCHEMA["required"]), only_if=(rnd == 1))
         c["hook_text"] = best_text

@@ -144,6 +144,7 @@ RULES
 - Put graphics exactly where the idea is SAID (word index), so picture and voice match.
 - Graphics restate ONLY what is said: no invented numbers, names, or claims. stat/compare values must be numbers
   spoken in the clip. Keep text short (keyword <= 4 words, quote <= 9 words, list items <= 4 words).
+- DOPAMINE LOOP (storytelling): prefer moments that run stakes -> big question -> head fake -> payoff; hooks should open the stakes or the question, never give the payoff away. Time graphics to follow that arc.
 - End on the face (speaker_full) for the last line so the loop back to the start feels natural.
 - Beat types: keyword, stat (value/prefix/suffix), compare (items with values), flow (2-4 steps),
   checklist (2-4 items), quote, ranking/timeline (2-4 items), before_after (2 items: before, after),

@@ -53,6 +53,9 @@ def problems() -> list[dict]:
         for c in json.loads(rk[-1].read_text())[:15]:
             if any(j in c["slug"] for j in joined) or c.get("parts", {}).get("fit", 0) < 0.6:
                 continue                     # already ours, or off-niche (fit 0.35 Card Breaks/Eneba hurt the page)
+            trending = any("rising topic" in w for w in c.get("why", []))
+            if c.get("parts", {}).get("fit", 0) < 0.8 and not trending:
+                continue                     # owner only wants campaigns that fit our niche strongly or match a rising topic (trend scout/research brain): no noise
             active = sum(1 for f in (ROOT / "campaigns").glob("*/rules.yaml")
                          if "status: paused" not in f.read_text() and not f.parent.name.startswith("_"))
             if active >= 4:                      # capacity: max 4 active campaigns until the page has followers
@@ -63,7 +66,7 @@ def problems() -> list[dict]:
                             "detail": f"{c.get('rate_text')} per 1K, ${c.get('left', 0):,.0f} left, {c.get('clippers')} "
                                       f"clippers, ~{p.get('days_left')} days of budget, niche fit {p.get('fit')}. "
                                       f"{'; '.join(c.get('why', []))}",
-                            "fix": f"Open {c.get('url') or 'https://contentrewards.com/c/discover?section=all'} , read the terms, "
+                            "fix": f"Why: {'trending now (' + '; '.join(w for w in c.get('why', []) if 'rising' in w) + ')' if trending else 'strong niche fit'}, ${c.get('left', 0):,.0f} budget left. Open {c.get('url') or 'https://contentrewards.com/c/discover?section=all'} , read the terms, "
                                    f"tap Join Campaign. That's all: rules, clips, posting and submitting are automatic. "
                                    f"We join at most 4 at a time ({active} active now) so every campaign gets enough clips."})
     ym = ROOT / "state" / "youtube_manual.json"

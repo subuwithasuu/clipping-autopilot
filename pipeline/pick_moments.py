@@ -390,6 +390,7 @@ For each clip (ALL times as total seconds from the start, e.g. 12:30.50 -> 750.5
   (no invented numbers, claims, promises or generalisations beyond the speaker's words). Plain words, no emojis.
 - title: short post caption (campaign style, e.g. "Most people will ignore this advice.").
 Return them best first.
+DOPAMINE LOOP (storytelling): prefer moments that run stakes -> big question -> head fake -> payoff; hooks should open the stakes or the question, never give the payoff away.
 
 WHAT OUR PAST CLIPS TAUGHT US (follow these when they apply):
 {learned}
