@@ -1,0 +1,31 @@
+{
+ "id": "hanazi",
+ "name": "Variety Show Kinetic Captions",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FF007F",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FFD700",
+   "#00FFFF",
+   "#FF4500"
+  ]
+ },
+ "fonts": {
+  "head": "Baloo 2",
+  "body": "Noto Sans SC"
+ },
+ "easing": [
+  "back.out(1.7)",
+  "expo.out",
+  "elastic.out(1, 0.3)"
+ ],
+ "pace": "snappy 8-frame pops, 2-frame stagger",
+ "caption_style": "multi-layer stroke, high-saturation, reactive",
+ "signature": [
+  "elastic scale 0 to 1.15 overshoot",
+  "thick white stroke with colored outer glow",
+  "hand-drawn explosion and sweat drop icons"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

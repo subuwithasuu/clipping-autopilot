@@ -1,0 +1,31 @@
+{
+ "id": "paperclip",
+ "name": "Bold-Outline Sticker Explainer",
+ "colors": {
+  "bg": "#E9EEF2",
+  "accent": "#FF5A36",
+  "text": "#2D3748",
+  "extra": [
+   "#FFFFFF",
+   "#4A5568",
+   "#3182CE"
+  ]
+ },
+ "fonts": {
+  "head": "Noto Sans SC",
+  "body": "Inter"
+ },
+ "easing": [
+  "power3.out",
+  "expo.out",
+  "back.out"
+ ],
+ "pace": "rapid cuts every 0.8s, high information density",
+ "caption_style": "bold sans-serif with strict grid alignment",
+ "signature": [
+  "Photos with thick white sticker outlines",
+  "Continuous camera pan on giant canvas",
+  "Precise data charts with count-up numbers"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

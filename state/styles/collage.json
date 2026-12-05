@@ -1,0 +1,31 @@
+{
+ "id": "collage",
+ "name": "Collage Cutout",
+ "colors": {
+  "bg": "#F4E4BC",
+  "accent": "#D32F2F",
+  "text": "#1A1A1A",
+  "extra": [
+   "#FFFFFF",
+   "#8D6E63",
+   "#000000"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Special Elite"
+ },
+ "easing": [
+  "steps(1, end)",
+  "back.out(1.7)",
+  "power2.out"
+ ],
+ "pace": "12 fps stepped motion, snappy hits",
+ "caption_style": "Bold constructivist diagonal, rough edges",
+ "signature": [
+  "White scissor-edge cutouts on paper",
+  "Halftone texture overlay on elements",
+  "Stop-motion jitter and stepped frames"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "liquid",
+ "name": "Liquid Motion",
+ "colors": {
+  "bg": "#2E0854",
+  "accent": "#FF4500",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF1493",
+   "#8A2BE2",
+   "#FFD700"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "expo.out",
+  "back.out",
+  "power3.out"
+ ],
+ "pace": "fluid continuous flow, 10s total",
+ "caption_style": "minimalist white sans-serif, bottom-center",
+ "signature": [
+  "Metaball fusion with sticky necks",
+  "Wavy liquid transition floods screen",
+  "Squash and stretch on impact"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

@@ -1,0 +1,30 @@
+{
+ "id": "cel-boil",
+ "name": "Cel Boil Handmade",
+ "colors": {
+  "bg": "#FFF8E7",
+  "accent": "#FF6347",
+  "text": "#1A1A1A",
+  "extra": [
+   "#FFD700",
+   "#E0E0E0"
+  ]
+ },
+ "fonts": {
+  "head": "Caveat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)",
+  "expo.out"
+ ],
+ "pace": "on 2s rhythm with 1s smear bursts",
+ "caption_style": "hand-lettered with boiling ink edges",
+ "signature": [
+  "lines jitter every two frames",
+  "smear frames for fast action",
+  "paper grain multiply overlay"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "synthwave",
+ "name": "Retro Synthwave Y2K",
+ "colors": {
+  "bg": "#1a0d3c",
+  "accent": "#ff00ff",
+  "text": "#00ffff",
+  "extra": [
+   "#ff7f00",
+   "#ffd700",
+   "#39ff14"
+  ]
+ },
+ "fonts": {
+  "head": "Orbitron",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power3.out",
+  "expo.out",
+  "back.out"
+ ],
+ "pace": "cuts every 0.8\u202fs, snappy",
+ "caption_style": "glowing neon outline with tight blur",
+ "signature": [
+  "neon grid perspective rush",
+  "VHS scanlines with RGB split",
+  "acid\u2011chrome Y2K typography"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "pixel",
+ "name": "Pixel Quest 8-bit",
+ "colors": {
+  "bg": "#1a1a2e",
+  "accent": "#ff0055",
+  "text": "#ffffff",
+  "extra": [
+   "#00ffaa",
+   "#ffcc00",
+   "#3366ff"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "VT323"
+ },
+ "easing": [
+  "steps(1, end)",
+  "steps(2, end)",
+  "steps(4, end)"
+ ],
+ "pace": "8-12 fps sprite steps, snappy retro",
+ "caption_style": "Chunky pixel box with typing effect",
+ "signature": [
+  "Hard-edged low-res pixel art",
+  "Limited 16-32 color palette",
+  "Dithered gradients and CRT scanlines"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

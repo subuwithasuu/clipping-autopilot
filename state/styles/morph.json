@@ -1,0 +1,31 @@
+{
+ "id": "morph",
+ "name": "Morphing / Shape Morph",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#000000",
+  "text": "#000000",
+  "extra": [
+   "#FF5A5F",
+   "#00A8E8",
+   "#FFD166"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power3.inOut",
+  "expo.out",
+  "back.out"
+ ],
+ "pace": "smooth continuous morphs, 10-15% squash & stretch, no hard cuts",
+ "caption_style": "minimalist, centered, high contrast",
+ "signature": [
+  "continuous contour transition",
+  "intermediate shape bridging",
+  "squash and stretch on morph"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

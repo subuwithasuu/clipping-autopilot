@@ -1,0 +1,31 @@
+{
+ "id": "aurora-glass",
+ "name": "Aurora Glassmorphism",
+ "colors": {
+  "bg": "#0a0a1a",
+  "accent": "#8b5cf6",
+  "text": "#ffffff",
+  "extra": [
+   "#06b6d4",
+   "#d946ef",
+   "#3b82f6"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Inter"
+ },
+ "easing": [
+  "sine.inOut",
+  "power1.inOut",
+  "expo.out"
+ ],
+ "pace": "slow, breathing, continuous drift",
+ "caption_style": "minimal, high-contrast, subtle rise",
+ "signature": [
+  "Frosted glass cards with 1px highlight",
+  "Slow drifting aurora mesh gradients",
+  "Adjacent low-contrast color palette"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

@@ -1,0 +1,29 @@
+{
+ "id": "bauhaus",
+ "name": "Geometric Bauhaus Motion",
+ "colors": {
+  "bg": "#F1E9DA",
+  "accent": "#E03C31",
+  "text": "#111111",
+  "extra": [
+   "#F2B705",
+   "#1E4FA3"
+  ]
+ },
+ "fonts": {
+  "head": "Archivo Black",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "none"
+ ],
+ "pace": "strict 120 BPM, one module move per beat",
+ "caption_style": "vertical heavy geometric sans with small caps subheads",
+ "signature": [
+  "Shapes snap to strict modular grid lines",
+  "Limited palette of red, yellow, blue, black",
+  "Mechanical rotation pivots on geometric centers"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

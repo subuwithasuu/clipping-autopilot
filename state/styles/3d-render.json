@@ -1,0 +1,31 @@
+{
+ "id": "3d-render",
+ "name": "3D Render CGI Motion",
+ "colors": {
+  "bg": "#FFEBF5",
+  "accent": "#C8A2C8",
+  "text": "#333333",
+  "extra": [
+   "#FF9A8B",
+   "#F5E6FF",
+   "#A0C4FF"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power3.out",
+  "expo.out",
+  "back.out"
+ ],
+ "pace": "cuts every 0.8\u202fs, snappy",
+ "caption_style": "lowercase sans, semi\u2011transparent overlay",
+ "signature": [
+  "soft pastel PBR materials",
+  "cloner wave with squash\u2011stretch",
+  "shallow depth\u2011of\u2011field glow"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

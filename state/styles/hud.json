@@ -1,0 +1,31 @@
+{
+ "id": "hud",
+ "name": "Cyberpunk HUD / FUI",
+ "colors": {
+  "bg": "#050A0F",
+  "accent": "#00E5FF",
+  "text": "#E0F7FA",
+  "extra": [
+   "#FF6A00",
+   "#004D40",
+   "#1A237E"
+  ]
+ },
+ "fonts": {
+  "head": "Orbitron",
+  "body": "Share Tech Mono"
+ },
+ "easing": [
+  "expo.out",
+  "power3.inOut",
+  "back.out(1.7)"
+ ],
+ "pace": "rapid data flickers, snappy lock-on snaps",
+ "caption_style": "monospace typewriter with blinking cursor",
+ "signature": [
+  "Cyan neon wireframes with glow",
+  "Conic radar sweep with blips",
+  "Lock brackets snap scale 1.4 to 1.0"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

@@ -1,0 +1,31 @@
+{
+ "id": "isometric",
+ "name": "Isometric\u202f2.5D\u202fReel",
+ "colors": {
+  "bg": "#E0F7FA",
+  "accent": "#A8E6CF",
+  "text": "#FFFFFF",
+  "extra": [
+   "#C3B1E1",
+   "#FFCCBC",
+   "#F5F5F5"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power3.out",
+  "back.out(1.7)",
+  "expo.out"
+ ],
+ "pace": "cuts every 0.8\u202fs, snappy",
+ "caption_style": "lower\u2011case sans, slight tracking, semi\u2011transparent",
+ "signature": [
+  "30\u00b0 isometric projection",
+  "layered parallax motion",
+  "building growth animation"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

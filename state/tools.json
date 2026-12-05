@@ -44,16 +44,16 @@
  "Vincentwei1021/mg-styles-15": {
   "repo": "Vincentwei1021/mg-styles-15",
   "url": "https://github.com/Vincentwei1021/mg-styles-15",
-  "stars": 4097,
+  "stars": 4535,
   "license": "mit",
-  "pushed": "2026-11-29",
+  "pushed": "2026-12-02",
   "kind": "js_lib",
   "files": 389,
   "flags": [],
   "verdict": "candidate",
   "about": "15 motion design styles, each made by Claude Opus 5.5 writing code from one prompt: watch the films, copy the prompts, read the full source.",
-  "audited": "2026-11-29",
-  "asked_as": "mg-styles-15"
+  "audited": "2026-12-05",
+  "asked_as": "Vincentwei1021/mg-styles-15"
  },
  "alchaincyf/huashu-art-motion": {
   "repo": "alchaincyf/huashu-art-motion",

@@ -1,0 +1,31 @@
+{
+ "id": "line-art",
+ "name": "Line Art",
+ "colors": {
+  "bg": "#0B1320",
+  "accent": "#E9D7A5",
+  "text": "#E9D7A5",
+  "extra": [
+   "#5A5A5A",
+   "#F5F5F5",
+   "#2C3E50"
+  ]
+ },
+ "fonts": {
+  "head": "Playfair Display",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.inOut",
+  "expo.out",
+  "back.out"
+ ],
+ "pace": "continuous line flow, cuts every ~0.8\u202fs, snappy",
+ "caption_style": "minimal gold line captions with subtle glow",
+ "signature": [
+  "single continuous line narrative",
+  "constant thin stroke width",
+  "high negative space composition"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}

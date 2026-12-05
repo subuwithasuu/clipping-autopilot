@@ -1,0 +1,31 @@
+{
+ "id": "flat-vector",
+ "name": "Flat Vector 2D Motion",
+ "colors": {
+  "bg": "#FFF6E9",
+  "accent": "#2B2BFF",
+  "text": "#151433",
+  "extra": [
+   "#FF5A4E",
+   "#FFC62B",
+   "#2EE6A8"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power3.out",
+  "back.out(1.7)",
+  "expo.out"
+ ],
+ "pace": "cuts every 0.8\u202fs, snappy",
+ "caption_style": "bold uppercase, centered, high contrast",
+ "signature": [
+  "pure solid color blocks",
+  "geometric characters with squash\u2011stretch",
+  "staggered single\u2011hero entrances"
+ ],
+ "source": "mg-styles-15 (MIT), settings only"
+}
