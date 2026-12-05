@@ -13,6 +13,8 @@ if not os.environ.get("OMNIROUTE_API_KEY") and _k.exists():
     os.environ["OMNIROUTE_API_KEY"] = _k.read_text().strip()
 TIERS = ([("omniroute", os.environ.get("OMNIROUTE_URL", "http://127.0.0.1:20128/v1").rstrip("/") + "/chat/completions", "OMNIROUTE_API_KEY",
            os.environ.get("OMNIROUTE_JUDGE", "auto/gemini"))] if os.path.exists(os.path.expanduser("~/.omniroute_key")) else []) + [
+    ("nvidia", "https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY", "nvidia/nemotron-3.5-super-vl-120b-a12b"),
+    ("nvidia", "https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY", "google/gemma-3-12b-it"),
     ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY", os.environ.get("VISION_MODEL", "google/gemma-4-31b-it:free")),
     ("github", "https://models.github.ai/inference/chat/completions", "GITHUB_TOKEN", "openai/gpt-4.1-mini"),
 ]

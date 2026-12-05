@@ -104,7 +104,7 @@ SCORES = ROOT / "state" / "beat_scores.json"
 # best-of-3 routes: three different code models. Mac: OmniRoute (tested 2026-12-04); cloud: free provider tiers.
 ROUTES = ([("omniroute", "cfp/moonshotai/kimi-k2.7-code"), ("omniroute", "cfp/zai-org/glm-5.2"), ("omniroute", "auto/deepseek")]
           if os.path.exists(os.path.expanduser("~/.omniroute_key")) else
-          [("groq", None), ("openrouter", None), ("github", None)])
+          [("nvidia", "moonshotai/kimi-k3.1-pro"), ("nvidia", "mistralai/mistral-large-4-1t-a52b"), ("groq", None)])
 MIN_SCORE = 7.0
 
 
