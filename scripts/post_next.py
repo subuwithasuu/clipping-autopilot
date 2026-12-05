@@ -153,7 +153,7 @@ def main() -> int:
         g = next((x for x in gq if x["status"] == "ready" and ((ROOT / x["file"]).exists() or Path(x["file"]).exists() or x.get("uploaded"))), None)   # growth files live on the Mac: skip them elsewhere
         if g:
             item = {**g, "kind": "growth", "campaign": "_growth",
-                    "caption": Path(g["caption_file"]).read_text() if Path(g["caption_file"]).exists() else g["hook"]}
+                    "caption": g.get("caption") or (Path(g["caption_file"]).read_text() if Path(g["caption_file"]).exists() else g["hook"])}
     if not item:
         print(json.dumps({"nothing_due": True, "why": "queues empty"})); return 0
     if a.dry_run:

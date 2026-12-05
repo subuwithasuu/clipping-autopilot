@@ -155,8 +155,10 @@ def growth() -> str:
     q = json.loads((ROOT / "state" / "growth_queue.json").read_text()) if (ROOT / "state" / "growth_queue.json").exists() else []
     ready = sum(1 for x in q if x["status"] == "ready")
     if ready >= 2:
+        sh([PY, "scripts/growth_upload.py"], timeout=900)
         return f"{ready} growth reels ready"
     r = sh(["taskpolicy", "-b", PY, "scripts/growth_reel.py"], timeout=3600)
+    sh([PY, "scripts/growth_upload.py"], timeout=900)       # growth files readable from cloud/ARM (post_next --growth-only is no longer Mac-only)
     return (r.stdout.strip().splitlines() or ["no output"])[-1]
 
 
