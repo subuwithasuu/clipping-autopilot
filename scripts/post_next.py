@@ -74,7 +74,7 @@ def post_meta(item: dict) -> dict:
     work = ROOT / "work" / "release"
     work.mkdir(parents=True, exist_ok=True)
     mp4, txt = work / f"{item['id']}.mp4", work / f"{item['id']}.txt"
-    if not os.path.exists(os.path.join(ROOT, item["file"])) and item.get("uploaded"):     # made by the cloud producer: file lives in the release
+    if not os.path.exists(os.path.join(ROOT, item["file"])):     # made by the cloud producer: file lives in the release
         gh("release", "download", rel, "--pattern", f"{item['id']}.mp4", "-R", REPO, "--dir", str(work), "--clobber")
         item["file"] = str(mp4)
     if os.path.abspath(os.path.join(ROOT, item["file"])) != str(mp4):
@@ -86,7 +86,7 @@ def post_meta(item: dict) -> dict:
     gh("release", "upload", rel, str(mp4), str(txt), "-R", REPO, "--clobber")
     before = gh("run", "list", "-R", REPO, "-w", "post-clip.yml", "-L", "1", "--json", "databaseId", "-q", ".[0].databaseId",
                 check=False).strip()
-    gh("workflow", "run", "post-clip.yml", "-R", REPO, "-f", f"clip={item['id']}", "-f", f"release={rel}")
+    gh("workflow", "run", "post-clip.yml", "-R", REPO, "-f", f"clip={item['id']}", "-f", f"release={rel}", *(["-f", f"only={item['only']}"] if item.get("only") else []))
     run_id = before
     for _ in range(30):
         time.sleep(4)
@@ -124,6 +124,24 @@ def main() -> int:
             print(json.dumps({"nothing_due": True, "why": f"{n} posts in 24 h"})); return 0
         if last and now - last < timedelta(minutes=cfg["schedule"]["min_gap_minutes"]):
             print(json.dumps({"nothing_due": True, "why": "min gap"})); return 0
+    raw = load(STATE / "post_queue.json", [])      # a clip posted with Facebook only (Instagram failed): retry Instagram alone, max 2 times
+    fix = next((x for x in raw if x.get("status") == "posted" and "instagram" not in x.get("links", {}) and x.get("ig_tries", 0) < 2), None)
+    if fix and not a.dry_run:
+        fix["ig_tries"] = fix.get("ig_tries", 0) + 1
+        ig = post_meta({**fix, "kind": "campaign", "only": "ig"}).get("instagram")
+        stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+        if ig:
+            fix["links"]["instagram"] = ig
+            with open(ROOT / "campaigns" / fix["campaign"] / "posted.csv", "a", newline="", encoding="utf-8") as f:
+                csv.DictWriter(f, fieldnames=FIELDS).writerow({"platform": "instagram", "url": ig, "posted_at": stamp, "clip_id": fix["id"], "source_video": fix.get("source", ""),
+                    "start_s": fix.get("start", ""), "end_s": fix.get("end", ""), "length_s": "", "hook_style": fix.get("hook_style", ""), "hook_text": fix.get("hook", ""),
+                    "ab_group": "A", "music_track": "none", "music_licence": "none", "quality_gate": "pass"})
+            sq = load(STATE / "submit_queue.json", [])
+            sq.append({"id": fix["id"] + "_ig", "campaign": fix["campaign"], "hook": fix.get("hook", ""), "caption": fix["caption"], "links": {"instagram": ig},
+                       "posted_at": stamp, "status": "pending"})
+            (STATE / "submit_queue.json").write_text(json.dumps(sq, indent=1))
+        (STATE / "post_queue.json").write_text(json.dumps(raw, indent=1))
+        print(json.dumps({"ig_retry": fix["id"], "instagram": ig})); return 0 if ig else 1
     posted_ids = set()                      # never post a clip twice, whoever posted it (task, helper, by hand)
     for f in (ROOT / "campaigns").glob("*/posted.csv"):
         posted_ids |= {r["clip_id"] for r in csv.DictReader(open(f, encoding="utf-8"))}
@@ -210,7 +228,7 @@ def main() -> int:
             x["status"], x["posted_at"], x["links"] = "posted", stamp, links
     qf.write_text(json.dumps(q, indent=1))
     print(json.dumps({"id": item["id"], "campaign": item["campaign"], "kind": item["kind"], "links": links,
-                      "youtube_failed": yt_failed, "file": item["file"], "caption": item["caption"],
+                      "youtube": "failed" if yt_failed else ("uploaded" if "youtube" in links else "skipped: not enabled"), "youtube_failed": yt_failed, "file": item["file"], "caption": item["caption"],
                       "submit_by": (now + timedelta(minutes=30)).isoformat(timespec="minutes")}))
     return 0
 

@@ -218,7 +218,8 @@ def run_checks(local: bool) -> list[dict]:
                     f"Mac was offline or asleep since {ist} IST ({age:.1f} h of the 16:30-04:30 window with no sign of life)",
                     "Open the lid, plug in the charger and check Wi-Fi. Nothing to type: the helper restarts itself within 30 min and this issue closes itself.")
             res = json.loads(hb.read_text()).get("results", {})
-            if re.search(r"error|fail|traceback", str(res.get("post_and_submit", "")), re.I) and "nothing_due" not in str(res.get("post_and_submit", "")):
+            ps = re.sub(r'"youtube[a-z_]*": *(false|"[^"]*")|youtube_fail\w*', "", str(res.get("post_and_submit", "")))   # YouTube is off until the API audit: never a posting failure
+            if re.search(r"error|fail|traceback", ps, re.I) and "nothing_due" not in ps:
                 add("posting-failing", "you", "Posting is failing", str(res["post_and_submit"])[:200],
                     "Run .venv/bin/python scripts/post_next.py --dry-run and read the error (Meta token? Content Rewards login?)")
             for k, v in res.items():

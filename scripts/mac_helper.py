@@ -214,6 +214,9 @@ def main() -> int:
     if not a.force and not window.inside("mac_on_ist"):   # owner 2026-12-05: the Mac does NOTHING outside mac_on_ist (no jobs, no keep-awake)
         subprocess.run(["pkill", "-f", "caffeinate -i -t"], capture_output=True)   # drop a leftover bridge so the Mac can sleep
         log("outside the Mac window (config mac_on_ist): skipped, nothing started"); return 0
+    import signal                                    # a stuck step must not hold the lock for ever (the next tick would only log "previous run still going")
+    signal.signal(signal.SIGALRM, lambda *_: os._exit(3))
+    signal.alarm(6 * 3600)
     LOCK.parent.mkdir(parents=True, exist_ok=True)
     lock = open(LOCK, "w")
     try:

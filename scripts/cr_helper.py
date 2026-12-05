@@ -50,7 +50,23 @@ def load(p: Path, d):
     return json.loads(p.read_text()) if p.exists() else d
 
 
+_CTXS: list = []
+
+
+def newpage(ctx):
+    """First page with short default timeouts: a missing control fails in 25 s (selector in the error) instead of hanging the Mac screen."""
+    pg = ctx.pages[0] if ctx.pages else ctx.new_page()
+    pg.set_default_timeout(25000); pg.set_default_navigation_timeout(45000)
+    return pg
+
+
 def browser(p, headless=False):
+    ctx = _browser(p, headless)
+    _CTXS.append(ctx)
+    return ctx
+
+
+def _browser(p, headless=False):
     if os.environ.get("CR_STATE"):                 # Oracle ARM server: saved login cookies (owner-approved 2026-12-05), no persistent Chrome profile
         return p.chromium.launch(headless=True).new_context(storage_state=os.environ["CR_STATE"], viewport={"width": 1400, "height": 950})
     PROFILE.mkdir(parents=True, exist_ok=True)
@@ -64,7 +80,7 @@ def debug(page, step: str) -> str:
     stem = DEBUG / f"{datetime.now():%Y%m%d-%H%M%S}_{step}"
     try:
         page.screenshot(path=str(stem) + ".png", full_page=True)
-        Path(str(stem) + ".txt").write_text(page.locator("body").inner_text()[:20000])
+        Path(str(stem) + ".txt").write_text(f"URL: {page.url}\n" + page.locator("body").inner_text()[:20000])
     except Exception:  # noqa: BLE001
         pass
     return str(stem)
@@ -83,7 +99,7 @@ def login() -> int:
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         ctx = browser(p)
-        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        page = newpage(ctx)
         page.goto(f"{BASE}/c/campaigns")
         print("Log in to Content Rewards in this window (same account as always). Waiting up to 30 min.")
         for _ in range(180):
@@ -149,7 +165,7 @@ def cmd_submit(headless: bool) -> int:
     now = datetime.now(timezone.utc)
     with sync_playwright() as p:
         ctx = browser(p, headless)
-        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        page = newpage(ctx)
         if not logged_in(page):
             ctx.close()
             for x in todo:
@@ -172,7 +188,7 @@ def cmd_discover(headless: bool) -> int:
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         ctx = browser(p, headless)
-        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        page = newpage(ctx)
         if not logged_in(page):
             ctx.close(); log("LOGIN needed"); return 2
         page.goto(f"{BASE}/c/discover?section=all", wait_until="domcontentloaded")
@@ -234,7 +250,7 @@ def cmd_drafts(headless: bool) -> int:
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         ctx = browser(p, headless)
-        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        page = newpage(ctx)
         if not logged_in(page):
             ctx.close(); log("LOGIN needed"); return 2
         page.goto(f"{BASE}/c/drafts", wait_until="domcontentloaded")
@@ -320,7 +336,7 @@ def cmd_rules(headless: bool) -> int:
     made = 0
     with sync_playwright() as p:
         ctx = browser(p, headless)
-        page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        page = newpage(ctx)
         if not logged_in(page):
             ctx.close(); log("LOGIN needed"); return 2
         page.goto(f"{BASE}/c/campaigns", wait_until="domcontentloaded")
@@ -413,6 +429,20 @@ LINKS ON PAGE: {links[:60]}
 
 
 def main() -> int:
+    import signal
+    signal.signal(signal.SIGALRM, lambda *_: (_ for _ in ()).throw(TimeoutError("cr_helper hard time limit (30 min)")))
+    signal.alarm(1800)                            # whatever hangs, this process ends in 30 min and the finally below closes the browser
+    try:
+        return _main()
+    finally:
+        for c in _CTXS:
+            try:
+                c.close()
+            except Exception:  # noqa: BLE001
+                pass
+
+
+def _main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("cmd", nargs="?", choices=["submit", "drafts", "discover", "inspect", "rules"])
     ap.add_argument("url", nargs="?")
@@ -438,7 +468,7 @@ def main() -> int:
         from playwright.sync_api import sync_playwright
         with sync_playwright() as p:
             ctx = browser(p, a.headless)
-            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+            page = newpage(ctx)
             page.goto(a.url or f"{BASE}/c/drafts", wait_until="domcontentloaded")
             page.wait_for_timeout(5000)
             print(debug(page, "inspect"))
