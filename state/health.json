@@ -1,8 +1,15 @@
 {
- "checked": "2026-12-05T02:53+00:00",
+ "checked": "2026-12-05T07:36+00:00",
  "where": "github",
  "ok": false,
  "issues": [
+  {
+   "id": "stuck-post_queue.json",
+   "who": "auto",
+   "title": "1 item(s) waiting 4+ days in post_queue.json",
+   "detail": "boxabl_8JMrfSFQdpo_443",
+   "fix": "Check the posting task runs (Scheduled > clipping-post-approved) and Content Rewards draft status"
+  },
   {
    "id": "wf-trends.yml",
    "who": "auto",
