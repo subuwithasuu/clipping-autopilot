@@ -1,16 +1,16 @@
 {
- "at": "2026-12-05T05:33+00:00",
+ "at": "2026-12-05T06:03+00:00",
  "results": {
   "pull": "ok",
-  "kick": "tick fresh (0.2 h)",
-  "power": "charging (80%)",
+  "kick": "tick fresh (0.0 h)",
+  "power": "battery 80% (> 60%)",
   "fetch_sources": "outside browser window",
   "growth": "2 growth reels ready",
-  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 10:45:47 nothing to submit",
-  "grow_anim": "-",
+  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 11:33:08 nothing to submit",
+  "grow_anim": "done today",
   "youtube_login": "profile_present",
   "health": "2 issue(s):",
   "daily_report": "not yet",
-  "alerts": "1 owner alert(s) active"
+  "alerts": "0 owner alert(s) active"
  }
 }
