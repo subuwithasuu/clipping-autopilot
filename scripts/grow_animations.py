@@ -54,7 +54,23 @@ Rules:
   within len (usually 2-3 s). Entrance ease expo.out / back.out, exits power3.in, no randomness, no Date, no setTimeout.
 - Put every moving part inside ONE stage div (position:relative; overflow:hidden; fixed height) BELOW the headline text; nothing may travel outside the stage or over the headline.
 - It must tell a tiny story (things move because the idea is spoken), not just fade in.
+HARD GATES (a beat that fails any of them is thrown away):
+- BIG FILLED SHAPES: the stage must be visibly drawn, bright filled shapes (bars, discs, gauges, figures) covering >= 15% of the panel
+  (the gate measures bright pixels; thin strokes and small text score ~3% and FAIL). Use filled areas, width/height >= 120 px, fills #60a5fa / #fbbf24 / #4ade80 / white.
+- GSAP ONLY: no <script>, <img>, http, setTimeout, setInterval, Date, Math.random, performance.now, requestAnimationFrame, repeat:-1.
+  Everything is tl.fromTo/tl.to calls on the given timeline, finite durations, ease expo.out/back.out/power3.in/power1.inOut (never linear/none).
+- Something must already move in the first 0.5 s and keep moving until near the end (no held last frame).
+KNOWN-GOOD EXAMPLE (an accepted beat; copy its level of fill and motion, not its idea):
+{example}
 Return JSON."""
+
+
+def known_good() -> str:
+    try:
+        d = json.loads((ROOT / "pipeline" / "custom_beats" / "survival_race.json").read_text())
+        return json.dumps({k: d[k] for k in ("html", "css", "js")})[:3500]
+    except Exception:  # noqa: BLE001
+        return "(none available)"
 
 
 def frame_stats(mp4: Path, t: float) -> tuple[float, bytes]:
@@ -196,7 +212,7 @@ def main() -> int:
         idea = f'{it.get("format_name", "")}: {it.get("animation_idea", "")} Look: {it.get("look", "")}'
         feedback, built, deferred, why = "", False, False, "-"
         for rnd in range(3):                              # max 3 rounds; each round = 3 candidates from 3 different models, best one wins
-            prompt = PROMPT.format(idea=idea, taken=taken)
+            prompt = PROMPT.format(idea=idea, taken=taken, example=known_good())
             if feedback:
                 prompt += f"\nYour previous candidates were REJECTED: {feedback}\nFix exactly that and keep everything else good."
             cands, fails = [], []
