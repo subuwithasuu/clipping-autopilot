@@ -7,10 +7,10 @@ export PATH=/usr/bin:/usr/local/bin:$PATH
 cd ~/clipping-autopilot || exit 1
 exec 9>/tmp/arm_cr.lock; flock -n 9 || exit 0
 H=$(TZ=Asia/Kolkata date +%H%M); { [ "$H" -ge 1630 ] || [ "$H" -lt 430 ]; } || exit 0     # window gate
-git pull -q --rebase --autostash
+git rebase --abort 2>/dev/null; git checkout -q main 2>/dev/null; git checkout -q -- state/ campaigns/ 2>/dev/null; git pull -q --rebase || exit 1   # clean tree: ARM only commits its own results at the end of each run
 export CR_STATE=$HOME/cr_state.json
 PY=$HOME/pw/bin/python
 $PY scripts/cr_helper.py drafts --headless
 $PY scripts/post_next.py            # dispatches the cloud post workflow (IG+FB) when a clip is due and inside the US posting window
 $PY scripts/cr_helper.py submit --headless
-git add state/ && { git diff --cached --quiet || { git -c user.name=arm-cr -c user.email=arm-cr@users.noreply.github.com commit -qm "ARM: Content Rewards state" && git pull -q --rebase --autostash && git push -q; }; }
+git add state/ campaigns/ && { git diff --cached --quiet || { git -c user.name=arm-cr -c user.email=arm-cr@users.noreply.github.com commit -qm "ARM: Content Rewards state" && git pull -q --rebase --autostash && git push -q; }; }
