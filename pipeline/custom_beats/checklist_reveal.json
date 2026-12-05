@@ -1,0 +1,35 @@
+{
+ "type": "object",
+ "properties": {
+  "slug": {
+   "type": "string"
+  },
+  "when_to_use": {
+   "type": "string"
+  },
+  "html": {
+   "type": "string"
+  },
+  "css": {
+   "type": "string"
+  },
+  "js": {
+   "type": "string"
+  }
+ },
+ "required": [
+  "slug",
+  "when_to_use",
+  "html",
+  "css",
+  "js"
+ ],
+ "slug": "checklist_reveal",
+ "when_to_use": "Use this beat when you need to present a set of criteria, project metrics, or team strengths where items are revealed one by one with a drawing motion.",
+ "html": "<div class=\"cr\">\n  <div class=\"cr-head\">{{text}}</div>\n  <div class=\"cr-stage\">\n    <div class=\"cr-row r0\">\n      <div class=\"cr-fill\"></div>\n      <div class=\"cr-content\">\n        <div class=\"cr-l\">{{label0}}</div>\n        <div class=\"cr-v\">{{value0}}</div>\n        <div class=\"cr-bar\"></div>\n      </div>\n    </div>\n    <div class=\"cr-row r1\">\n      <div class=\"cr-fill\"></div>\n      <div class=\"cr-content\">\n        <div class=\"cr-l\">{{label1}}</div>\n        <div class=\"cr-v\">{{value1}}</div>\n        <div class=\"cr-bar\"></div>\n      </div>\n    </div>\n    <div class=\"cr-row r2\">\n      <div class=\"cr-fill\"></div>\n      <div class=\"cr-content\">\n        <div class=\"cr-l\">{{label2}}</div>\n        <div class=\"cr-v\">{{value2}}</div>\n        <div class=\"cr-bar\"></div>\n      </div>\n    </div>\n    <div class=\"cr-row r3\">\n      <div class=\"cr-fill\"></div>\n      <div class=\"cr-content\">\n        <div class=\"cr-l\">{{label3}}</div>\n        <div class=\"cr-v\">{{value3}}</div>\n        <div class=\"cr-bar\"></div>\n      </div>\n    </div>\n  </div>\n</div>",
+ "css": ".cb-checklist_reveal{width:940px;max-width:100%;margin:0 auto}.cr{background:#0f1b3d;padding:40px;box-sizing:border-box}.cr-head{font:64px Anton;text-transform:uppercase;color:#fff;margin-bottom:50px;border-bottom:2px solid rgba(96,165,250,0.3);padding-bottom:20px}.cr-stage{position:relative;height:600px;overflow:hidden}.cr-row{display:flex;align-items:center;margin-bottom:45px;opacity:0;transform:translateY(40px)}.cr-fill{width:120px;height:120px;background:#60a5fa;border-radius:50%;flex-shrink:0;margin-right:40px;box-shadow:0 0 30px rgba(96,165,250,0.3)}.cr-content{flex-grow:1}.cr-l{font:34px LatoBlack;color:#fff;margin-bottom:8px}.cr-v{font:48px Anton;color:#60a5fa;margin-bottom:12px}.cr-bar{height:8px;background:#60a5fa;width:0;border-radius:4px;box-shadow:0 0 15px rgba(96,165,250,0.5)}\n.cb-checklist_reveal{background:linear-gradient(160deg,#2563eb,#1e3a8a);border-radius:36px;padding:28px;box-sizing:border-box;box-shadow:0 18px 50px rgba(0,0,0,.45)}",
+ "js": "s.querySelectorAll('.cr-row').forEach((row,i)=>{const f=row.querySelector('.cr-fill'),b=row.querySelector('.cr-bar'),l=row.querySelector('.cr-l'),v=row.querySelector('.cr-v');tl.fromTo(row,{opacity:0,y:40},{opacity:1,y:0,duration:0.6,ease:'back.out(2)'},t0+0.1+i*0.15);tl.fromTo(f,{scale:0,scaleX:0},{scale:1,scaleX:1,duration:0.5,ease:'back.out(1.5)'},t0+0.15+i*0.15);tl.fromTo(b,{width:0},{width:'100%',duration:0.9,ease:'power1.inOut'},t0+0.25+i*0.15);tl.fromTo(l,{x:-20,opacity:0},{x:0,opacity:1,duration:0.4,ease:'power2.out'},t0+0.4+i*0.15);tl.fromTo(v,{x:-20,opacity:0},{x:0,opacity:1,duration:0.4,ease:'power2.out'},t0+0.45+i*0.15);});",
+ "source": "registry:mk-specs-list",
+ "model": "omniroute/cfp/moonshotai/kimi-k2.7-code",
+ "score": 7.7
+}

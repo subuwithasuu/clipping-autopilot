@@ -51,12 +51,23 @@
  },
  "registry:mk-callout-highlight": {
   "status": "failed",
-  "why": "vision score 4.0 < 7.0: Increase the contrast of the 'Kicker 10 20 30 40' text by using a darker color or white, as it is currently unreadable against the light blue banner.",
-  "tries": 1
+  "why": "vision score 4.7 < 7.0: Ensure elements stay within the bounded container instead of overflowing the edges, and maintain a consistent background card style across items.",
+  "tries": 2
  },
  "registry:mk-clone-wall-transition": {
   "status": "failed",
   "why": "no candidate produced",
+  "tries": 2
+ },
+ "registry:mk-line-graph": {
+  "status": "failed",
+  "why": "no candidate produced",
   "tries": 1
+ },
+ "registry:mk-specs-list": {
+  "status": "built",
+  "slug": "checklist_reveal",
+  "score": 7.7,
+  "model": "omniroute/cfp/moonshotai/kimi-k2.7-code"
  }
 }
