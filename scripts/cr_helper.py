@@ -247,6 +247,10 @@ def cmd_drafts(headless: bool) -> int:
                     x["status"], x["feedback"] = ("rejected" if "rejected" in low else "changes_requested"), seg[:300]
                 continue
             try:                                     # status "ready": upload as a new draft
+                if not (ROOT / x["file"]).exists() and x.get("uploaded"):    # cloud-made clip lives in release `clips`
+                    wd = ROOT / "work" / "release"; wd.mkdir(parents=True, exist_ok=True)
+                    subprocess.run(["gh", "release", "download", "clips", "--pattern", f"{x['id']}.mp4", "--dir", str(wd), "--clobber"], cwd=ROOT, capture_output=True)
+                    x["file"] = str(wd / f"{x['id']}.mp4")
                 open_draft_form(page, x["campaign"])
                 human_pause()
                 page.set_input_files("input[type=file]", x["file"])
