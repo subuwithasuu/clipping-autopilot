@@ -68,7 +68,10 @@
     "clips_made": 0,
     "used_ranges": []
    }
-  }
+  },
+  "errors": [
+   "2026-12-05 10:00 Command '['/opt/hostedtoolcache/Python/3.12.16/x64/bin/python', 'pipeline/pick_moments.py', '/home/runner/work/clipping-autopilot/clipping-autopilot/work/JbS_VhA0rRo.transcript.json', '/home/runner/wo"
+  ]
  },
  "jason-wojo": {
   "sources": {
