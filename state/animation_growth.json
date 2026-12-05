@@ -36,10 +36,15 @@
  },
  "registry:freeze-frame-dressing": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 1
+  "why": "vision score 3.7 < 7.0: Introduce meaningful motion or scaling changes across the frames, as the current animation is completely static and lacks visual feedback.",
+  "tries": 2
  },
  "registry:instagram-follow": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "registry:macos-notification": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 1
