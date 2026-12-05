@@ -74,5 +74,19 @@
   "submitted": {
    "facebook": "exists"
   }
+ },
+ {
+  "id": "boxabl_8JMrfSFQdpo_443_ig",
+  "campaign": "boxabl",
+  "hook": "How this factory plans to build a house every 90 minutes",
+  "caption": "Building a complete home in 15 minutes. @boxabl",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DgkgHZ_AdSJ/"
+  },
+  "posted_at": "2026-12-05T14:30:15Z",
+  "status": "done",
+  "submitted": {
+   "instagram": "exists"
+  }
  }
 ]
