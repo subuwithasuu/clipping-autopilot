@@ -9,8 +9,8 @@
  },
  "registry:ai-answer-rank": {
   "status": "failed",
-  "why": "draws almost nothing beyond text (coverage 0.034)",
-  "tries": 1
+  "why": "no candidate produced",
+  "tries": 2
  },
  "registry:bar-chart-race": {
   "status": "failed",
@@ -19,7 +19,7 @@
  },
  "registry:data-chart": {
   "status": "failed",
-  "why": "forbidden construct (script/img/http/random/timer/rAF): beats must be seek-safe",
-  "tries": 1
+  "why": "vision score 4.0 < 7.0: Fix the severe text overlapping and clipping at the bottom axis labels ('Item 0 Item 1 Item 2 Item 3' are mashed together) and ensure chart numbers are properly aligned above their corresponding bars.",
+  "tries": 2
  }
 }
