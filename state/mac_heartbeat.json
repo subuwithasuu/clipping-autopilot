@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T03:44+00:00",
+ "at": "2026-12-05T04:15+00:00",
  "results": {
   "pull": "ok",
-  "kick": "tick fresh (0.7 h)",
-  "power": "battery 80% (> 60%)",
+  "kick": "tick fresh (0.2 h)",
+  "power": "charging (80%)",
   "fetch_sources": "outside browser window",
   "growth": "2 growth reels ready",
-  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 09:14:40 nothing to submit",
+  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 09:45:01 nothing to submit",
   "youtube_login": "profile_present",
   "health": "2 issue(s):",
   "daily_report": "not yet",
