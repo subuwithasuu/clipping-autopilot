@@ -38,11 +38,15 @@ def form(d):
 
 
 def reencode(video):
-    """IG-safe copy: H.264 High yuv420p, <= 6 Mbps (cap 8), AAC 128k, 30 fps, faststart. Returns the new path."""
+    """IG-safe copy: H.264 High yuv420p, 30 fps, AAC 128k, faststart, sized to <= ~15 MB (the rupload POST of 38-66 MB bodies fails with
+    ProcessingFailedError 2026-12-04/05; 17-18 MB files were accepted). Video bitrate = what fits 15 MB, capped at 6 Mbps."""
     import subprocess
     out = video.rsplit(".", 1)[0] + "_ig.mp4"
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", video],
+                               capture_output=True, text=True).stdout.strip() or 30)
+    vb = int(max(1_200_000, min(6_000_000, 15e6 * 8 / dur - 140_000)))
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", video, "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p",
-                    "-b:v", "6M", "-maxrate", "8M", "-bufsize", "12M", "-r", "30", "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
+                    "-b:v", str(vb), "-maxrate", str(int(vb * 1.3)), "-bufsize", str(vb * 2), "-r", "30", "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
                     "-movflags", "+faststart", out], check=True)
     return out
 
@@ -51,7 +55,7 @@ def too_heavy(video):
     import subprocess
     br = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=bit_rate", "-of", "csv=p=0", video],
                         capture_output=True, text=True).stdout.strip()
-    return os.path.getsize(video) > 40_000_000 or (br.isdigit() and int(br) > 8_000_000)   # 66 MB / 10.8 Mbps clip failed IG processing 2026-12-04
+    return os.path.getsize(video) > 20_000_000 or (br.isdigit() and int(br) > 8_000_000)   # 38-66 MB uploads failed; 17-18 MB passed
 
 
 def post_instagram(video, caption):

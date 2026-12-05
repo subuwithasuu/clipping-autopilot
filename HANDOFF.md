@@ -1,5 +1,8 @@
 # 2026-12-05 later: dopamine-loop line added to picker, edit-plan and hook-critic prompts; join alerts now only fit>=0.8 or rising-topic campaigns with a "Why:" line (state: no current campaign qualifies, so no issue). claude-mem wiring dropped and Obscura probe skipped per owner. Draft upload live check = tonight's first in-window helper run.
 
+**2026-12-05 IG upload size + proxy approval note:** Instagram `rupload` fails (ProcessingFailedError) for 38-66 MB bodies; 17-18 MB files pass. post_meta.reencode now sizes to <=~15 MB (bitrate from duration, cap 6 Mbps) and re-encodes anything >20 MB; boxabl_8JMrfSFQdpo_443 (49 s) re-encodes to 14.8 MB locally. Real retry waits for the next posting window. Proxy-primary (#18): the owner typed the exact approval sentence in the worker's chat on 2026-12-05 (an earlier "Yes, send it" relayed by the peer was NOT used as approval); AGENTS.md updated; 90% budget stop kept. Watcher now starts a FRESH workflow run instead of re-running an old run (old runs use old commits).
+
+
 **2026-12-05 YouTube Studio upload PREPARED (off):** scripts/youtube_backfill.py (+ youtube_upload.py with --check, 30 s step timeouts, debug screenshot, 25 min cap) uploads POSTED clips lacking a YouTube link through the helper Chrome profile, max 3/IST day, links go to posted.csv + submit_queue (<id>_yt). Flag youtube_studio_upload: false. Dry run works; login check says NOT_LOGGED_IN: the owner must log in ONCE in the helper window (`.venv/bin/python scripts/youtube_upload.py --login`). Needs the owner's AGENTS.md exception. post_next retry now covers any missing IG/FB link (max 3 tries), cause of the FB-only posts = missing ffprobe in post-clip.yml.
 
 

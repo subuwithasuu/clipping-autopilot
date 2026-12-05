@@ -39,7 +39,12 @@ def main() -> int:
             seen[rid] = "superseded"; continue
         log = gh("run", "view", rid, "--log-failed")[-6000:]
         if TRANSIENT.search(log) and "rerun" not in seen.values():
-            gh("run", "rerun", rid, "--failed"); seen[rid] = "rerun"; out.append(f"rerun {wf} {rid}")
+            # a re-run of an old run uses the OLD commit (fixes pushed since are ignored): start a fresh run of the workflow on main instead
+            wid = gh("run", "view", rid, "--json", "workflowDatabaseId", "-q", ".workflowDatabaseId").strip()
+            r = subprocess.run(["gh", "workflow", "run", wid], capture_output=True, text=True, cwd=ROOT) if wid else None
+            if not r or r.returncode:
+                gh("run", "rerun", rid, "--failed")
+            seen[rid] = "rerun"; out.append(f"rerun {wf} {rid}")
         else:
             seen[rid] = "reported"
             tail = "\n".join(log.strip().splitlines()[-6:])[:700]
