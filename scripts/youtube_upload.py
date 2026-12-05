@@ -45,15 +45,50 @@ def login() -> bool:
     return False
 
 
+DEBUG = Path(__file__).resolve().parent.parent / "state" / "cr_debug"
+
+
+def check(headless: bool = True) -> str:
+    """Read-only: is the helper profile logged in and on the right channel? Uploads nothing."""
+    from playwright.sync_api import sync_playwright
+    with sync_playwright() as p:
+        ctx = browser(p, headless)
+        try:
+            page = ctx.pages[0] if ctx.pages else ctx.new_page()
+            page.set_default_timeout(25000)
+            page.goto(f"https://studio.youtube.com/channel/{CHANNEL}", wait_until="domcontentloaded")
+            page.wait_for_timeout(6000)
+            if "accounts.google" in page.url or "ServiceLogin" in page.url:
+                return "NOT_LOGGED_IN"
+            return f"LOGGED_IN channel={CHANNEL in page.url} url={page.url[:80]} title={page.title()[:60]}"
+        finally:
+            ctx.close()
+
+
 def upload(file: str, title: str, description: str, headless: bool = False) -> str:
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         ctx = browser(p, headless)
         page = ctx.pages[0] if ctx.pages else ctx.new_page()
+        page.set_default_timeout(30000)                           # a missing control fails in 30 s with its selector, never hangs
+        try:
+            return _upload(ctx, page, file, title, description)
+        except Exception:
+            try:
+                DEBUG.mkdir(parents=True, exist_ok=True)
+                page.screenshot(path=str(DEBUG / f"youtube_{int(time.time())}.png"))
+            except Exception:  # noqa: BLE001
+                pass
+            raise
+        finally:
+            ctx.close()
+
+
+def _upload(ctx, page, file: str, title: str, description: str) -> str:
+    if True:
         page.goto(UPLOAD, wait_until="domcontentloaded")
         page.wait_for_timeout(4000)
         if "accounts.google" in page.url or "ServiceLogin" in page.url:
-            ctx.close()
             raise RuntimeError("LOGIN")
         page.set_input_files("input[type=file]", file)
         title_box = page.locator("#title-textarea #textbox, ytcp-social-suggestions-textbox#title-textarea #textbox").first
@@ -80,7 +115,6 @@ def upload(file: str, title: str, description: str, headless: bool = False) -> s
             if page.locator("ytcp-video-share-dialog, #close-button").count():
                 break
             page.wait_for_timeout(2000)
-        ctx.close()
     m = re.search(r"(?:youtu\.be/|shorts/|v=)([\w-]{11})", link or "")
     if not m:
         raise RuntimeError(f"published but no link found ({link!r})")
@@ -91,7 +125,13 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("file", nargs="?"); ap.add_argument("title", nargs="?"); ap.add_argument("description", nargs="?")
     ap.add_argument("--login", action="store_true"); ap.add_argument("--headless", action="store_true")
+    ap.add_argument("--check", action="store_true", help="read-only login/channel check, uploads nothing")
     a = ap.parse_args()
+    import signal
+    signal.signal(signal.SIGALRM, lambda *_: (_ for _ in ()).throw(TimeoutError("youtube_upload hard time limit (25 min)")))
+    signal.alarm(1500)
+    if a.check:
+        print(check()); return 0
     if a.login:
         return 0 if login() else 1
     print(upload(a.file, a.title, a.description or a.title, a.headless))

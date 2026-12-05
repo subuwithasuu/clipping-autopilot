@@ -125,23 +125,24 @@ def main() -> int:
         if last and now - last < timedelta(minutes=cfg["schedule"]["min_gap_minutes"]):
             print(json.dumps({"nothing_due": True, "why": "min gap"})); return 0
     raw = load(STATE / "post_queue.json", [])      # a clip posted with Facebook only (Instagram failed): retry Instagram alone, max 2 times
-    fix = next((x for x in raw if x.get("status") == "posted" and "instagram" not in x.get("links", {}) and x.get("ig_tries", 0) < 2), None)
+    fix = next((x for x in raw if x.get("status") == "posted" and ("instagram" not in x.get("links", {}) or "facebook" not in x.get("links", {})) and x.get("ig_tries", 0) < 3), None)
     if fix and not a.dry_run:
         fix["ig_tries"] = fix.get("ig_tries", 0) + 1
-        ig = post_meta({**fix, "kind": "campaign", "only": "ig"}).get("instagram")
+        miss = "instagram" if "instagram" not in fix.get("links", {}) else "facebook"     # retry the missing platform alone
+        ig = post_meta({**fix, "kind": "campaign", "only": "ig" if miss == "instagram" else "fb"}).get(miss)
         stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
         if ig:
-            fix["links"]["instagram"] = ig
+            fix["links"][miss] = ig
             with open(ROOT / "campaigns" / fix["campaign"] / "posted.csv", "a", newline="", encoding="utf-8") as f:
-                csv.DictWriter(f, fieldnames=FIELDS).writerow({"platform": "instagram", "url": ig, "posted_at": stamp, "clip_id": fix["id"], "source_video": fix.get("source", ""),
+                csv.DictWriter(f, fieldnames=FIELDS).writerow({"platform": miss, "url": ig, "posted_at": stamp, "clip_id": fix["id"], "source_video": fix.get("source", ""),
                     "start_s": fix.get("start", ""), "end_s": fix.get("end", ""), "length_s": "", "hook_style": fix.get("hook_style", ""), "hook_text": fix.get("hook", ""),
                     "ab_group": "A", "music_track": "none", "music_licence": "none", "quality_gate": "pass"})
             sq = load(STATE / "submit_queue.json", [])
-            sq.append({"id": fix["id"] + "_ig", "campaign": fix["campaign"], "hook": fix.get("hook", ""), "caption": fix["caption"], "links": {"instagram": ig},
+            sq.append({"id": fix["id"] + "_ig", "campaign": fix["campaign"], "hook": fix.get("hook", ""), "caption": fix["caption"], "links": {miss: ig},
                        "posted_at": stamp, "status": "pending"})
             (STATE / "submit_queue.json").write_text(json.dumps(sq, indent=1))
         (STATE / "post_queue.json").write_text(json.dumps(raw, indent=1))
-        print(json.dumps({"ig_retry": fix["id"], "instagram": ig})); return 0 if ig else 1
+        print(json.dumps({"retry": fix["id"], "platform": miss, "link": ig})); return 0 if ig else 1
     posted_ids = set()                      # never post a clip twice, whoever posted it (task, helper, by hand)
     for f in (ROOT / "campaigns").glob("*/posted.csv"):
         posted_ids |= {r["clip_id"] for r in csv.DictReader(open(f, encoding="utf-8"))}
