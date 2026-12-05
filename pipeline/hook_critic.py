@@ -91,6 +91,8 @@ specific detail, a contrast, or an unanswered question. Prefer rewrites that ope
         c = best_of(client, prompt, CRITIC_SCHEMA, "critique one short-form hook and write stronger, faithful rewrites",
                     valid=lambda r: all(k in r for k in CRITIC_SCHEMA["required"]), only_if=(rnd == 1))
         c["hook_text"] = best_text
+        for k in CRITIC_SCHEMA["required"]:                   # weak fallback models drop fields in later rounds
+            c.setdefault(k, [] if k == "rewrites" else 0 if k in ("stop_scroll", "curiosity", "clarity", "payoff") else "")
         history.append({k: c.get(k, "") for k in ("hook_text", "stop_scroll", "curiosity", "clarity", "payoff", "notes")})
         if best is None or total(c) > total(best):
             best = c
