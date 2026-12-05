@@ -69,7 +69,7 @@ Return JSON."""
 def known_good() -> str:
     try:
         d = json.loads((ROOT / "pipeline" / "custom_beats" / "survival_race.json").read_text())
-        return json.dumps({k: d[k] for k in ("html", "css", "js")})[:3500]
+        return json.dumps({"html": d["html"][:380] + " ...", "css": d["css"][:700] + " ...", "js": d["js"]})   # OmniRoute rejects prompts > 6000 chars
     except Exception:  # noqa: BLE001
         return "(none available)"
 
