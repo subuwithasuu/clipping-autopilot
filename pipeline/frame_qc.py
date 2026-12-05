@@ -116,7 +116,7 @@ Check EVERY frame and report each real problem with its time:
 - text in the top 12% or bottom 20% of the frame (covered by app buttons)
 - typos, misspelled names, or captions that don't match the spoken words above
 - a source-channel logo, watermark or another creator's handle still visible
-- black, frozen, blurry or glitchy frames; graphics rendering broken
+- black, frozen, blurry or glitchy frames; graphics rendering broken. BUT these are intentional motion, never a fail from one still frame: digits mid-roll in an odometer/number reel (partially scrolled, blurred or stacked digits during the first ~1 s of a stat or bar), zoom-blur entrances and exits, stagger-in of words. Judge a number graphic only if it looks wrong in a settled state.
 - a first frame that would make a weak thumbnail (blurry, eyes closed, mid-blink, no text)
 severity "fail" = a viewer or the brand would notice it during playback; "warn" = minor. First-frame/thumbnail
 problems are always "warn" (Reels and Shorts start playing at once). Don't invent problems: an empty list is
