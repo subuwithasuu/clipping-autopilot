@@ -57,7 +57,8 @@ jobs:
           WHISPER_THREADS: "4"
           CLIP_STYLE: ${{ inputs.style }}
         run: |
-          python scripts/growth_reel.py
+          for i in 1 2 3; do python scripts/growth_reel.py && ok=1 && break; echo "attempt $i failed (Gemini quota/503?), waiting"; sleep 120; done
+          [ -n "$ok" ] || exit 1
           python scripts/growth_upload.py
       - uses: actions/upload-artifact@v4
         if: failure() && steps.sw.outputs.on
