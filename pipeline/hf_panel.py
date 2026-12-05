@@ -34,6 +34,27 @@ W, H = 1080, 864
 FPS = 30
 
 
+STYLE = None   # style recipe (state/styles/*.json) applied to custom beats of the clip being built; chosen in build()
+
+
+def pick_style(out_dir) -> dict | None:
+    """~40% of clips get a random recipe (A/B vs the beat's own colours); CLIP_STYLE=<id> forces one, CLIP_STYLE=none disables. Logged to state/style_uses.json."""
+    import random
+    import sys
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import styles
+    r, force = styles.recipes(), os.environ.get("CLIP_STYLE", "")
+    rec = None if force == "none" or not r else r.get(force) if force else (random.choice(list(r.values())) if random.random() < 0.4 else None)
+    f = ROOT / "state" / "style_uses.json"
+    try:
+        log = json.loads(f.read_text()) if f.exists() else {}
+        log[Path(out_dir).name] = rec["id"] if rec else "none"
+        f.write_text(json.dumps(dict(list(log.items())[-300:]), indent=1))
+    except Exception:  # noqa: BLE001
+        pass
+    return rec
+
+
 def custom_beats() -> dict:
     """Beat types written by scripts/grow_animations.py: pipeline/custom_beats/<slug>.json = {html, css, js, ...}."""
     out = {}
@@ -42,6 +63,9 @@ def custom_beats() -> dict:
             out[f.stem] = json.loads(f.read_text())
         except Exception:  # noqa: BLE001 - a bad file must never break rendering
             pass
+    if STYLE:
+        import styles
+        out = {k: {**styles.apply_recipe(v, STYLE), "slug": k} for k, v in out.items()}   # keep the slug: css classes are keyed on it
     return out
 
 
@@ -395,6 +419,8 @@ def js_for(meta: list[dict], duration: float) -> str:
 
 
 def build(beats: list[dict], times: list[float], duration: float, out_dir: Path) -> Path:
+    global STYLE
+    STYLE = pick_style(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     (out_dir / "fonts").mkdir(exist_ok=True)
     for f in ("Anton-Regular.ttf", "Lato-Black.ttf"):

@@ -4,6 +4,7 @@ name: Growth reel
 on:
   workflow_dispatch:
     inputs:
+      style: {description: "Force a style recipe id (test), or none", type: string, default: ""}
       force: {description: "Build even if 2 reels are ready (test)", type: boolean, default: false}
   schedule: [{cron: "20 3 * * *"}]
 permissions:
@@ -54,6 +55,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GH_TOKEN: ${{ github.token }}
           WHISPER_THREADS: "4"
+          CLIP_STYLE: ${{ inputs.style }}
         run: |
           python scripts/growth_reel.py
           python scripts/growth_upload.py
@@ -61,5 +63,5 @@ jobs:
         if: steps.sw.outputs.on
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
-          git add state/growth_queue.json
+          git add state/growth_queue.json state/style_uses.json 2>/dev/null || git add state/growth_queue.json
           git diff --cached --quiet || { git commit -qm "Growth reel: queue"; git pull -q --rebase --autostash && git push -q; }
