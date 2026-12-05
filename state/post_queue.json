@@ -97,7 +97,11 @@
    "stat",
    "quote"
   ],
-  "status": "ready",
-  "uploaded": true
+  "status": "posted",
+  "uploaded": true,
+  "posted_at": "2026-12-05T13:21:40Z",
+  "links": {
+   "facebook": "https://www.facebook.com/reel/1417091887162993"
+  }
  }
 ]

@@ -1,20 +1,20 @@
 {
- "at": "2026-12-05T12:54+00:00",
+ "at": "2026-12-05T13:27+00:00",
  "results": {
   "pull": "ok",
-  "kick": "tick fresh (0.8 h)",
+  "kick": "tick fresh (0.3 h)",
   "blockers": "no blockers",
-  "power": "battery 78% (> 60%)",
+  "power": "charging (76%)",
   "fetch_sources": "fetch_sources: 0 new source(s)",
-  "post_and_submit": "post: {\"id\": \"boxabl_8JMrfSFQdpo_443\", \"campaign\": \"boxabl\", \"kind\": \"campaign\", \"links\": {\"facebook\": \"https://www.facebook.com/reel/2271682560356755\"}, \"youtube_fai | submit: 18:23:04 boxabl_8JMrfSFQdpo_443: done {'facebook': 'exists'}",
-  "drafts": "18:23:04 no drafts to handle",
+  "post_and_submit": "post: {\"id\": \"boxabl_JbS_VhA0rRo_23\", \"campaign\": \"boxabl\", \"kind\": \"campaign\", \"links\": {\"facebook\": \"https://www.facebook.com/reel/1417091887162993\"}, \"youtube_fail | submit: 18:55:30 boxabl_JbS_VhA0rRo_23: done {'facebook': 'exists'}",
+  "drafts": "18:55:30 no drafts to handle",
   "discover": "-",
-  "new_campaign_rules": "18:24:04 0 new campaign(s) set up",
+  "new_campaign_rules": "18:56:40 0 new campaign(s) set up",
   "keepalive": "done this week",
   "mac_done": "already told",
   "youtube_login": "profile_present",
-  "health": "1 issue(s):",
+  "health": "2 issue(s):",
   "daily_report": "not yet",
-  "alerts": "0 owner alert(s) active"
+  "alerts": "1 owner alert(s) active"
  }
 }
