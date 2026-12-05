@@ -64,9 +64,14 @@
    },
    "JbS_VhA0rRo": {
     "url": "https://youtu.be/JbS_VhA0rRo",
-    "status": "new",
-    "clips_made": 0,
-    "used_ranges": []
+    "status": "in_use",
+    "clips_made": 1,
+    "used_ranges": [
+     [
+      23.68,
+      53.04
+     ]
+    ]
    }
   },
   "errors": [

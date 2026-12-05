@@ -73,5 +73,31 @@
    "instagram": "https://www.instagram.com/reel/Dgi0XvOB2YG/",
    "facebook": "https://www.facebook.com/reel/1628932955099449"
   }
+ },
+ {
+  "id": "boxabl_JbS_VhA0rRo_23",
+  "campaign": "boxabl",
+  "file": "work/release/boxabl_JbS_VhA0rRo_23.mp4",
+  "caption": "Most tiny homes make this big mistake. @boxabl",
+  "hook": "The 19 foot width trick that makes tiny homes feel huge",
+  "hook_style": "open_loop",
+  "look": "headline_bar",
+  "sound": "sfx_only",
+  "source": "JbS_VhA0rRo",
+  "start": 23.68,
+  "end": 53.04,
+  "created": "2026-12-05T13:20+00:00",
+  "beats": [
+   "quote",
+   "keyword",
+   "keyword",
+   "keyword",
+   "compare",
+   "keyword",
+   "stat",
+   "quote"
+  ],
+  "status": "ready",
+  "uploaded": true
  }
 ]
