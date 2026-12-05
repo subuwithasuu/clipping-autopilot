@@ -261,11 +261,11 @@ def cmd_drafts(headless: bool) -> int:
                 human_pause()
                 page.set_input_files("input[type=file]", x["file"])
                 human_pause(3, 6)
-                for plat in ("Instagram", "Facebook"):        # the accounts we post to (config/posting.yaml); YouTube stays off until the API audit
-                    dlg = page.locator("[role=dialog]").last if page.locator("[role=dialog]").count() else page
-                    acc = dlg.get_by_text(plat, exact=True)
-                    if acc.count():
-                        acc.first.click(timeout=8000); human_pause(0.8, 1.5)
+                dlg = page.locator("[role=dialog]").last
+                dlg.get_by_text("scalemindsetdaily", exact=True).first.click(timeout=8000)      # Instagram row (YouTube row is the 2nd match; stays off until the API audit)
+                human_pause(0.8, 1.5)
+                dlg.get_by_text("scale-mindset-daily", exact=True).first.click(timeout=8000)    # Facebook row
+                human_pause(0.8, 1.5)
                 cap = page.get_by_role("textbox").last
                 cap.fill(x["caption"])
                 page.get_by_role("button", name=re.compile(r"^(submit|upload|save|send)", re.I)).last.click()
