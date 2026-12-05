@@ -1,5 +1,8 @@
 # 2026-12-05 later: dopamine-loop line added to picker, edit-plan and hook-critic prompts; join alerts now only fit>=0.8 or rising-topic campaigns with a "Why:" line (state: no current campaign qualifies, so no issue). claude-mem wiring dropped and Obscura probe skipped per owner. Draft upload live check = tonight's first in-window helper run.
 
+**2026-12-05 3-day review PROVEN:** .github/workflows/review-3d.yml (cron every 3 days) -> scripts/review3.py: free VLM judges frames of weakest vs strongest reels by avg_watch_ms; writes state/diagnosis.md + state/review_rules.md (pick_moments.py reads it); one needs-you issue only if "SYSTEMATIC: yes". Run 47524871258 judged 2 weak / 2 strong, 4 rules. Still queued: learning loop (state/brain.json, templates, style recipes, variants, early signals), claude-free 401 debug, ARM CR go-live (needs owner `gh auth login` on ARM).
+
+
 **2026-12-05 Mac window gate:** mac_helper.py exits at once outside mac_on_ist (16:30-04:30 IST): no lock, no caffeinate, no jobs; it also drops a leftover keep-awake bridge and does not renew the bridge when the next tick falls outside. `--force` overrides for manual runs. Proof: tests/test_mac_window.py. health/alerts/pull outside the window = cloud health.yml only.
 
 
