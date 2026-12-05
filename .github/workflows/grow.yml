@@ -2,20 +2,20 @@ name: Grow animations (daily)
 # Turns scouted viral animation ideas into new beat types (pipeline/custom_beats/*.json) that must render + pass checks. scripts/grow_animations.py
 on:
   schedule:
-    - cron: "17 6 * * *"
+    - cron: "23 */4 * * *"          # all day, every 4 h; each run keeps rotating cloud models up to ~4 h
   workflow_dispatch:
 permissions:
   contents: write
   models: read
 concurrency:
-  group: repo-write
+  group: grow-animations
   cancel-in-progress: false
 env:
   LLM_SOFT_FAIL: "1"      # quota-only trouble => run ends success with "skipped:" (no failure email)
 jobs:
   grow:
     runs-on: ubuntu-latest
-    timeout-minutes: 55
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -40,7 +40,7 @@ jobs:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/grow_animations.py --max 3
+        run: python scripts/grow_animations.py --max 6 --target 3 --hours 4.2
       - name: Visual self-review of the newest clip
         continue-on-error: true
         env:
@@ -53,6 +53,7 @@ jobs:
           f=$(gh release view clips --json assets --jq '[.assets[]|select(.name|endswith(".mp4"))]|sort_by(.updatedAt)|last|.name')
           [ -n "$f" ] && gh release download clips --pattern "$f" --dir work --clobber && python scripts/visual_review.py "work/$f"
       - name: Save
+        if: always()
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
           git add -A pipeline/custom_beats state

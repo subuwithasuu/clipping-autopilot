@@ -212,6 +212,7 @@ def main() -> int:
     res: dict = {}
     step("pull", lambda: sh(["git", "pull", "-q", "--rebase", "--autostash"]).stderr.strip()[:120] or "ok", res)
     step("kick", kick, res)
+    step("blockers", lambda: (sh([PY, "scripts/blockers.py"]).stdout.strip() or "none")[:200], res)   # re-dispatch stuck cloud jobs (no Claude)
     on_ac, res["power"] = power.ok()        # heavy work only on charger or battery > 60%
     import window
     browser_ok = window.inside("browser_jobs_ist")    # account-touching jobs only 17:00-04:00 IST
@@ -234,8 +235,6 @@ def main() -> int:
                                             .splitlines() or ["-"])[-1], res)
     if browser_ok:                                                      # logged in -> full pass, otherwise guest mode (ig_trends.py decides)
         step("ig_trends", lambda: (sh([PY, "scripts/ig_trends.py"], timeout=900).stdout.strip().splitlines() or ["-"])[-1], res)
-    if on_ac:
-        step("grow_anim", grow_anim, res)
     if browser_ok:
         step("keepalive", keepalive, res)
     step("youtube_login", youtube_login, res)

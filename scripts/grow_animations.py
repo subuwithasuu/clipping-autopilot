@@ -105,7 +105,7 @@ SCORES = ROOT / "state" / "beat_scores.json"
 # best-of-3 routes: three different code models. Mac: OmniRoute (tested 2026-12-04); cloud: free provider tiers.
 ROUTES = ([("omniroute", "cfp/moonshotai/kimi-k2.7-code"), ("omniroute", "cfp/zai-org/glm-5.2"), ("omniroute", "auto/deepseek")]
           if os.path.exists(os.path.expanduser("~/.omniroute_key")) else
-          [("nvidia", "moonshotai/kimi-k3.1-pro"), ("nvidia", "mistralai/mistral-large-4-1t-a52b"), ("groq", None)])
+          [("nvidia", "moonshotai/kimi-k3.1-pro"), ("nvidia", "mistralai/mistral-large-4-1t-a52b"), ("groq", "qwen/qwen3.8-27b"), ("github", None), ("openrouter", None), ("groq", None)])
 MIN_SCORE = 7.0
 
 
@@ -202,64 +202,116 @@ def validate(slug: str, spec: dict, refs: list[str]) -> tuple[str | None, float 
         tmp.unlink(missing_ok=True)
 
 
+LESSONS = ROOT / "state" / "animation_lessons.md"
+BLOCKERS = ROOT / "state" / "blockers.json"
+
+
+def blocker(step: str, err: str) -> None:
+    """state/blockers.json: the Mac helper (blockers.py) reads this at login/wake, re-dispatches, and emails what it cannot fix."""
+    d = json.loads(BLOCKERS.read_text()) if BLOCKERS.exists() else {}
+    b = d.get("grow_animations", {})
+    d["grow_animations"] = {"step": step, "last_error": err[:300], "attempts": b.get("attempts", 0) + 1,
+                            "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "workflow": "grow.yml"}
+    BLOCKERS.write_text(json.dumps(d, indent=1))
+
+
+def clear_blocker() -> None:
+    if BLOCKERS.exists():
+        d = json.loads(BLOCKERS.read_text())
+        if d.pop("grow_animations", None):
+            BLOCKERS.write_text(json.dumps(d, indent=1))
+
+
+def lessons() -> str:
+    return "\n".join(LESSONS.read_text().splitlines()[-12:]) if LESSONS.exists() else ""
+
+
+def learn(reason: str) -> None:
+    """Persist short generic lessons so later runs start smarter (deduplicated, last 40 kept)."""
+    key = re.sub(r"\d+(\.\d+)?", "N", reason.split(":")[0])[:90]
+    old = LESSONS.read_text().splitlines() if LESSONS.exists() else []
+    if not any(key in x for x in old):
+        LESSONS.write_text("\n".join((old + [f"- rejected before: {key}"])[-40:]) + "\n")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--max", type=int, default=2)
-    n = ap.parse_args().max
+    ap.add_argument("--max", type=int, default=2, help="ideas per pass")
+    ap.add_argument("--target", type=int, default=0, help="stop after this many NEW beats (0 = one pass)")
+    ap.add_argument("--hours", type=float, default=0.6, help="time budget; the loop keeps rotating models/ideas until it ends")
+    a = ap.parse_args()
+    n, t_start, budget, new_beats, passes_dry = a.max, time.time(), a.hours * 3600, 0, 0
     from google import genai
     client = genai.Client(api_key=os.environ.get("GEMINI_API_KEY", "none"))
-    ideas = json.loads(IDEAS.read_text()) if IDEAS.exists() else []
-    log = json.loads(LOG.read_text()) if LOG.exists() else {}
-    scores = json.loads(SCORES.read_text()) if SCORES.exists() else {}
-    todo = [i for i in ideas if log.get(i["url"], {}).get("status") != "built" and log.get(i["url"], {}).get("tries", 0) < 2][:n]
-    t_start = time.time()
-    for it in todo:
-        if time.time() - t_start > 38 * 60:           # leave time for the commit step (job cap 55 min); the rest waits for the next run
-            print("deadline: stopping before the job timeout"); break
-        taken = ", ".join(sorted(hf_panel.custom_beats()) + ["keyword", "stat", "compare", "flow", "checklist", "quote",
-                                                              "ranking", "timeline", "before_after", "icon", "annotate"])
-        idea = f'{it.get("format_name", "")}: {it.get("animation_idea", "")} Look: {it.get("look", "")}'
-        feedback, built, deferred, why = "", False, False, "-"
-        for rnd in range(3):                              # max 3 rounds; each round = 3 candidates from 3 different models, best one wins
-            prompt = PROMPT.format(idea=idea, taken=taken, example=known_good())
-            if feedback:
-                prompt += f"\nYour previous candidates were REJECTED: {feedback}\nFix exactly that and keep everything else good."
-            cands, fails = [], []
-            for tier, model in ROUTES:
-                try:
-                    spec = ask_via(prompt, SCHEMA, tier, model)
-                    if not all(isinstance(spec.get(k), str) and spec[k].strip() for k in SCHEMA["required"]):
-                        raise ValueError("missing fields")
-                    slug = re.sub(r"[^a-z0-9_]", "", spec["slug"].lower().replace(" ", "_"))[:30] or "custom"
-                    if slug in taken:
-                        slug += "_v2"
-                    spec["source"], spec["model"] = it["url"], f"{tier}/{model}"
-                    w, score = validate(slug, spec, it.get("refs", []))
-                except Defer as e:
-                    print(f"DEFER {it['url']}: vision model unavailable ({e})"); deferred = True; break
-                except (Exception, SystemExit) as e:  # noqa: BLE001 - one model down must not stop the others
-                    print(f"  {tier}/{model} failed: {str(e)[:100]}"); continue
-                print(f"  {tier}/{model}: {'PASS ' + str(score) if w is None else 'rejected: ' + w[:120]}")
-                (cands if w is None else fails).append((score or 0, slug, spec, w))
-            if deferred:
+    while True:
+        ideas = json.loads(IDEAS.read_text()) if IDEAS.exists() else []
+        log = json.loads(LOG.read_text()) if LOG.exists() else {}
+        scores = json.loads(SCORES.read_text()) if SCORES.exists() else {}
+        todo = [i for i in ideas if log.get(i["url"], {}).get("status") != "built" and log.get(i["url"], {}).get("tries", 0) < 6][:n]
+        if not todo:
+            print("no ideas left to try"); break
+        got = 0
+        for it in todo:
+            if time.time() - t_start > budget:
+                print("deadline: stopping before the job timeout"); break
+            taken = ", ".join(sorted(hf_panel.custom_beats()) + ["keyword", "stat", "compare", "flow", "checklist", "quote",
+                                                                  "ranking", "timeline", "before_after", "icon", "annotate"])
+            idea = f'{it.get("format_name", "")}: {it.get("animation_idea", "")} Look: {it.get("look", "")}'
+            feedback, built, deferred, why, last_code, errs = "", False, False, "-", "", 0
+            for rnd in range(3):                          # each round = candidates from every route; the rejection reason + last code feed the next round
+                prompt = PROMPT.format(idea=idea, taken=taken, example=known_good())
+                if lessons():
+                    prompt += "\nLESSONS FROM EARLIER REJECTIONS:\n" + lessons()
+                if feedback:
+                    prompt += f"\nYour previous candidates were REJECTED: {feedback}\n" + (f"Last rejected code (fix it, do not start over):\n{last_code}\n" if last_code else "") + "Fix exactly that and keep everything else good."
+                if ROUTES[0][0] == "omniroute":
+                    prompt = prompt[:5800]              # OmniRoute rejects > 6000 chars
+                cands, fails = [], []
+                for tier, model in ROUTES:
+                    try:
+                        spec = ask_via(prompt, SCHEMA, tier, model)
+                        if not all(isinstance(spec.get(k), str) and spec[k].strip() for k in SCHEMA["required"]):
+                            raise ValueError("missing fields")
+                        slug = re.sub(r"[^a-z0-9_]", "", spec["slug"].lower().replace(" ", "_"))[:30] or "custom"
+                        if slug in taken:
+                            slug += "_v2"
+                        spec["source"], spec["model"] = it["url"], f"{tier}/{model}"
+                        w, score = validate(slug, spec, it.get("refs", []))
+                    except Defer as e:
+                        print(f"DEFER {it['url']}: vision model unavailable ({e})"); deferred = True; blocker("vision", str(e)); break
+                    except (Exception, SystemExit) as e:  # noqa: BLE001 - one model down must not stop the others
+                        errs += 1
+                        print(f"  {tier}/{model} failed: {str(e)[:100]}"); blocker("generate", f"{tier}/{model}: {e}"); continue
+                    print(f"  {tier}/{model}: {'PASS ' + str(score) if w is None else 'rejected: ' + w[:120]}")
+                    if w:
+                        learn(w); last_code = (spec.get("css", "")[:700] + "\n" + spec.get("js", "")[:1000])
+                    (cands if w is None else fails).append((score or 0, slug, spec, w))
+                if deferred:
+                    break
+                if cands:
+                    score, slug, spec, _ = max(cands, key=lambda c: c[0])
+                    spec["score"] = score
+                    spec.pop("_card", None)
+                    (OUT / f"{slug}.json").write_text(json.dumps(spec, indent=1))
+                    scores[slug] = score
+                    SCORES.write_text(json.dumps(scores, indent=1))
+                    log[it["url"]] = {"status": "built", "slug": slug, "score": score, "model": spec["model"]}
+                    print(f"built {slug} (score {score}, {spec['model']}, best of {len(cands)} passing) from {it['url']}")
+                    built = True; got += 1; new_beats += 1; clear_blocker()
+                    break
+                if not fails and errs:                    # every model overloaded/timed out: wait, then retry (rotation continues)
+                    print("all routes down: waiting 90 s"); time.sleep(90)
+                why = feedback = " | ".join(sorted({f[3] for f in fails})[:3]) or "no candidate produced"
+            if not built and not deferred:
+                log[it["url"]] = {"status": "failed", "why": why, "tries": log.get(it["url"], {}).get("tries", 0) + 1}
+                print(f"FAILED {it['url']}: {why}")
+            LOG.write_text(json.dumps(log, indent=1))     # saved after every idea: a killed run loses nothing
+            if a.target and new_beats >= a.target:
                 break
-            if cands:
-                score, slug, spec, _ = max(cands, key=lambda c: c[0])
-                spec["score"] = score
-                spec.pop("_card", None)
-                (OUT / f"{slug}.json").write_text(json.dumps(spec, indent=1))
-                scores[slug] = score
-                SCORES.write_text(json.dumps(scores, indent=1))
-                log[it["url"]] = {"status": "built", "slug": slug, "score": score, "model": spec["model"]}
-                print(f"built {slug} (score {score}, {spec['model']}, best of {len(cands)} passing) from {it['url']}")
-                built = True
-                break
-            why = feedback = " | ".join(sorted({f[3] for f in fails})[:3]) or "no candidate produced"
-        if not built and not deferred:
-            log[it["url"]] = {"status": "failed", "why": why, "tries": log.get(it["url"], {}).get("tries", 0) + 1}
-            print(f"FAILED {it['url']}: {why}")
-    LOG.write_text(json.dumps(log, indent=1))
-    print(f"beats in library: {len(hf_panel.custom_beats())} custom")
+        passes_dry = 0 if got else passes_dry + 1
+        if not a.target or new_beats >= a.target or time.time() - t_start > budget or passes_dry >= 4:
+            break
+    print(f"new beats this run: {new_beats}; beats in library: {len(hf_panel.custom_beats())} custom")
     return 0
 
 

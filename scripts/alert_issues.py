@@ -69,6 +69,12 @@ def problems() -> list[dict]:
                             "fix": f"Why: {'trending now (' + '; '.join(w for w in c.get('why', []) if 'rising' in w) + ')' if trending else 'strong niche fit'}, ${c.get('left', 0):,.0f} budget left. Open {c.get('url') or 'https://contentrewards.com/c/discover?section=all'} , read the terms, "
                                    f"tap Join Campaign. That's all: rules, clips, posting and submitting are automatic. "
                                    f"We join at most 4 at a time ({active} active now) so every campaign gets enough clips."})
+    bf = ROOT / "state" / "blockers.json"            # cloud jobs that keep failing: ONE issue each once the helper's retries (3) did not fix it
+    for name, b in (json.loads(bf.read_text()) if bf.exists() else {}).items():
+        if b.get("attempts", 0) >= 3:
+            out.append({"id": f"blocker-{name}", "title": f"Stuck: {name} ({b.get('step')})",
+                        "detail": f"{b.get('attempts')} failed attempts, last error: {b.get('last_error', '')[:200]} ({b.get('at')})",
+                        "fix": "Nothing to do unless it stays open: the weekly review reads this and the helper retries automatically. Details in state/blockers.json."})
     ym = ROOT / "state" / "youtube_manual.json"
     for y in (json.loads(ym.read_text()) if ym.exists() else []):
         if y.get("status") == "waiting":
