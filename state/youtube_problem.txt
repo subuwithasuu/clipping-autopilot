@@ -1,0 +1,8 @@
+2026-12-05T15:07:26.611636+00:00 boxabl_8JMrfSFQdpo_443: led and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <tp-yt-iron-overlay-backdrop opened="" class="opened">…</tp-yt-iron-overlay-backdrop> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
