@@ -28,6 +28,7 @@ import time
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 PY = str(ROOT / ".venv" / "bin" / "python")
@@ -135,8 +136,8 @@ def kick() -> str:
     return f"tick fresh ({age_h:.1f} h)"
 
 
-def fetch_sources() -> str:
-    r = sh([PY, "scripts/fetch_sources.py"], timeout=3 * 3600)
+def fetch_sources(n: int = 3) -> str:
+    r = sh([PY, "scripts/fetch_sources.py", "--max", str(n)], timeout=3 * 3600)
     return (r.stdout.strip().splitlines() or ["no output"])[-1]
 
 
@@ -188,6 +189,21 @@ def youtube_login() -> str:
     return status
 
 
+def mac_done(res: dict) -> str:
+    """Short-window mode: tell the owner they can close the lid (one needs-you issue per IST day; closes itself the next day)."""
+    day = datetime.now(ZoneInfo("Asia/Kolkata")).strftime("%Y-%m-%d")
+    bad = [k for k, v in res.items() if str(v).startswith("error")]
+    if bad:
+        return f"not done: {bad}"
+    tag = f"mac-done-{day}"
+    if sh(["gh", "issue", "list", "-R", REPO, "--state", "all", "--label", "needs-you", "--search", tag, "--json", "number", "-q", "length"]).stdout.strip() not in ("", "0"):
+        return "already told"
+    body = f"Sources fetched, Content Rewards batch done. You can close the lid.\n\nalert-id: {tag}"
+    sh(["gh", "issue", "create", "-R", REPO, "--title", f"[Clipping] Mac done {day}: you can close the lid", "--body", body,
+        "--label", "needs-you", "--assignee", "subuwithasuu"])
+    return "told owner"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-produce", action="store_true")
@@ -216,14 +232,15 @@ def main() -> int:
     on_ac, res["power"] = power.ok()        # heavy work only on charger or battery > 60%
     import window
     browser_ok = window.inside("browser_jobs_ist")    # account-touching jobs only 17:00-04:00 IST
+    short = bool(sw.get("mac_short"))      # owner 2026-12-05: Mac only fetches YouTube sources + does the Content Rewards batch; cloud does the rest
     if sw.get("cloud_production") and sw.get("production"):   # GitHub renders; the Mac only fetches sources (YouTube blocks GitHub IPs)
         if browser_ok:
-            step("fetch_sources", fetch_sources, res)
+            step("fetch_sources", lambda: fetch_sources(8 if short else 3), res)
         else:
             res["fetch_sources"] = "outside browser window"
     elif not a.no_produce and sw.get("production") and on_ac:
         step("produce", produce, res)
-    if sw.get("growth_build") and on_ac:
+    if sw.get("growth_build") and on_ac and not short:
         step("growth", growth, res)
     if sw.get("posting"):
         step("post_and_submit", post_and_submit, res)
@@ -233,10 +250,12 @@ def main() -> int:
         step("discover", discover_daily, res)
         step("new_campaign_rules", lambda: (sh([PY, "scripts/cr_helper.py", "rules"], timeout=1200).stdout.strip()
                                             .splitlines() or ["-"])[-1], res)
-    if browser_ok:                                                      # logged in -> full pass, otherwise guest mode (ig_trends.py decides)
+    if browser_ok and not short:                                        # logged in -> full pass, otherwise guest mode (ig_trends.py decides)
         step("ig_trends", lambda: (sh([PY, "scripts/ig_trends.py"], timeout=900).stdout.strip().splitlines() or ["-"])[-1], res)
     if browser_ok:
         step("keepalive", keepalive, res)
+    if short and browser_ok:
+        step("mac_done", lambda: mac_done(res), res)
     step("youtube_login", youtube_login, res)
     step("health", lambda: (sh([PY, "scripts/health.py", "--local"]).stdout.strip().splitlines() or ["-"])[0], res)
     step("daily_report", lambda: (sh([PY, "scripts/daily_report.py"]).stdout.strip() or "not yet"), res)

@@ -30,8 +30,8 @@ def gh(*a) -> subprocess.CompletedProcess:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(); ap.add_argument("--max", type=int, default=3)
-    n = ap.parse_args().max
+    ap = argparse.ArgumentParser(); ap.add_argument("--max", type=int, default=3); ap.add_argument("--per", type=int, default=2)
+    a = ap.parse_args(); n = a.max
     if gh("release", "view", "sources").returncode:
         gh("release", "create", "sources", "--title", "sources", "--notes", "campaign source videos for cloud production", "--prerelease")
     have = {a["name"] for a in json.loads(gh("release", "view", "sources", "--json", "assets").stdout or "{}").get("assets", [])}
@@ -40,10 +40,10 @@ def main() -> int:
     for name, rules in active_campaigns(None):
         srcs = [u for u in (rules.get("sources") or {}).get("video_list", []) + (rules.get("sources") or {}).get("provided_files", [])
                 if is_youtube(u)]                 # other hosts are downloaded by the cloud itself (scripts/sources.py)
-        got = 0                                         # round-robin: at most 1 new source per campaign per run
+        got = 0                                         # at most --per new sources per campaign per run
         for u in srcs:
             vid = video_id(u)
-            if done >= n or got or f"{name}__{vid}.mp4" in have:
+            if done >= n or got >= a.per or f"{name}__{vid}.mp4" in have:
                 continue
             if (prod.get(name, {}).get("sources", {}).get(vid, {}).get("status")) == "exhausted":
                 continue

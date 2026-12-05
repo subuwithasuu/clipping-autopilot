@@ -28,7 +28,31 @@ def video_id(u: str) -> str:
     return re.sub(r"\W+", "_", u)[-40:]
 
 
-def download(url: str, out: Path, seconds: int = 1800, height: int = 720) -> str | None:
+PROXY_CAP_BYTES = int(2.3e9 * 0.9)      # IPRoyal plan: ~2.3 GB left, stop at 90% and open a needs-you issue (health.py reads state/proxy_budget.json)
+
+
+def proxy_ok() -> bool:
+    """Proxy fallback only if the owner approved it (config youtube_proxy_fallback), the secret is set and the GB budget is left."""
+    import json, os, yaml
+    if not os.environ.get("IPROYAL_PROXY"):
+        return False
+    if not yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text()).get("youtube_proxy_fallback"):
+        return False
+    f = ROOT / "state" / "proxy_budget.json"
+    return (json.loads(f.read_text()).get("bytes", 0) if f.exists() else 0) < PROXY_CAP_BYTES
+
+
+def log_proxy_bytes(clip: str, n: int) -> None:
+    import json
+    f = ROOT / "state" / "proxy_budget.json"
+    d = json.loads(f.read_text()) if f.exists() else {"bytes": 0, "clips": {}}
+    d["bytes"] += n
+    d["clips"][clip] = n
+    d["capped"] = d["bytes"] >= PROXY_CAP_BYTES
+    f.write_text(json.dumps(d, indent=1))
+
+
+def download(url: str, out: Path, seconds: int = 1800, height: int = 720, section: tuple[int, int] | None = None) -> str | None:
     """Download url to out (mp4, <= height p, first `seconds`). Returns None on success, else a short error."""
     out.parent.mkdir(parents=True, exist_ok=True)
     if "drive.google.com/file/d/" in url:                 # public Drive file: direct download (no yt-dlp support)
@@ -47,7 +71,14 @@ def download(url: str, out: Path, seconds: int = 1800, height: int = 720) -> str
     yt = ROOT / ".venv" / "bin" / "yt-dlp"
     cmd = [str(yt) if yt.exists() else "yt-dlp", "-f", f"bv*[height<={height}]+ba/b[height<={height}]/b", "--merge-output-format", "mp4",
            "--download-sections", f"*0-{seconds}", "-o", str(out), url]
+    if section:                                           # only the picked range (+ padding the caller adds)
+        cmd[cmd.index("--download-sections") + 1] = f"*{section[0]}-{section[1]}"
     r = subprocess.run(cmd, capture_output=True, text=True, timeout=3000)
+    if r.returncode and is_youtube(url) and re.search(r"(?i)not a bot|sign in to confirm", r.stderr) and proxy_ok():
+        import os
+        r = subprocess.run([*cmd[:1], "--proxy", os.environ["IPROYAL_PROXY"], *cmd[1:]], capture_output=True, text=True, timeout=3000)
+        if out.exists():
+            log_proxy_bytes(out.name, out.stat().st_size)   # video bytes only; protocol overhead is not counted
     return None if r.returncode == 0 and out.exists() else (r.stderr[-200:] or "yt-dlp failed")
 
 
