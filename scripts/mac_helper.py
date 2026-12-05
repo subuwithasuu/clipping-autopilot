@@ -21,6 +21,7 @@ import argparse
 import fcntl
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -61,6 +62,23 @@ def network() -> bool:
                 return False
             time.sleep(delay)
             delay = min(delay * 2, 300)
+
+
+def log_gap() -> str:
+    """Why was there a gap since the last heartbeat? asleep (pmset shows a Sleep after it) vs offline/off. Logged at every run start."""
+    try:
+        last = datetime.fromisoformat(json.loads((ROOT / "state" / "mac_heartbeat.json").read_text())["at"])
+        mins = (datetime.now(timezone.utc) - (last if last.tzinfo else last.replace(tzinfo=timezone.utc))).total_seconds() / 60
+    except Exception:  # noqa: BLE001
+        return "no previous heartbeat"
+    if mins < 45:
+        return f"gap {mins:.0f} min (normal)"
+    out = sh(["pmset", "-g", "log"], timeout=60).stdout
+    since = last.astimezone().strftime("%Y-%m-%d %H:%M")
+    slept = [ln for ln in out.splitlines() if re.match(r"\d{4}-\d\d-\d\d \d\d:\d\d", ln) and ln[:16] >= since
+             and re.search(r"\bSleep\b|Clamshell Sleep", ln)]
+    why = f"asleep (pmset: {len(slept)} sleep event(s), first {slept[0][:19]})" if slept else "no sleep event: Mac was off or helper not triggered"
+    return f"gap {mins / 60:.1f} h since last heartbeat: {why}"
 
 
 def beat(res: dict, phase: str) -> None:
@@ -174,6 +192,7 @@ def main() -> int:
     awake = power.keep_awake(os.getpid())   # no idle sleep while this run works (produce/post/submit/...); ends with it
     log(f"caffeinate -i held (pid {awake.pid})" if awake else "caffeinate missing: Mac may sleep mid-run")
     log(f"bridge: {power.bridge_to_next_run()}")   # renew now too, so an early exit (no network, crash) can't let it sleep
+    log(f"gap: {log_gap()}")
     if not network():
         log("no network until the window ended"); return 0
     import yaml
