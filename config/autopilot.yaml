@@ -11,6 +11,7 @@ youtube_manual_fallback: false  # true = open a needs-you issue so the owner upl
 
 mac_short: true   # owner 2026-12-05: Mac only fetches YouTube sources (up to 8) + does the Content Rewards batch, posts due clips, then opens a 'Mac done' issue; no produce/growth/ig_trends there
 cr_on_arm: true    # true = Content Rewards drafts/submit run on the Oracle ARM server (scripts/arm_cr.sh); the Mac only exports fresh cookies. Needs the ARM git deploy key first.
+youtube_proxy_primary: false  # true = cloud goes straight to the proxy for YouTube sources (needs the owner's widened exception; same 2.3 GB budget)
 youtube_proxy_fallback: true  # owner approved 2026-12-05 (AGENTS.md exception): cloud YouTube download via the IPRoyal proxy (secret IPROYAL_PROXY, budget state/proxy_budget.json)
 
 # Mac availability (IST, set by owner 2026-12-04). ONE place for the window: read via scripts/window.py.

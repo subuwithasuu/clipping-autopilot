@@ -42,6 +42,13 @@ def proxy_ok() -> bool:
     return (json.loads(f.read_text()).get("bytes", 0) if f.exists() else 0) < PROXY_CAP_BYTES
 
 
+def proxy_primary() -> bool:
+    """Owner exception covers 'fallback after the bot check'. Going straight to the proxy (no direct try) needs config youtube_proxy_primary: true,
+    which only the owner's approval of a widened exception may set."""
+    import yaml
+    return bool(yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text()).get("youtube_proxy_primary"))
+
+
 def log_proxy_bytes(clip: str, n: int) -> None:
     import json
     f = ROOT / "state" / "proxy_budget.json"

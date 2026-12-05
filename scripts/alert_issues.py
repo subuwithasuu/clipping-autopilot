@@ -149,7 +149,7 @@ def main() -> int:
         ym.write_text(json.dumps(yq, indent=1))
     ids = {p["id"] for p in current}
     for tag, i in by_id.items():
-        if tag not in ids and not tag.startswith("watcher-"):      # watcher issues are closed by scripts/watcher.py
+        if tag not in ids and not tag.startswith(("watcher-", "ask-")):      # watcher issues are closed by scripts/watcher.py; ask-* are owner questions
             gh("issue", "close", str(i["number"]), "--comment", "Fixed: the autopilot no longer sees this problem.")
             print(f"closed: {i['title']}")
     print(f"{len(current)} owner alert(s) active")

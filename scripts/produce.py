@@ -64,7 +64,7 @@ def run(args: list[str], timeout: int = 3600) -> subprocess.CompletedProcess:
     return subprocess.run(args, capture_output=True, text=True, timeout=timeout, cwd=ROOT)
 
 
-from sources import download, fetchable, is_youtube, video_id, proxy_ok  # noqa: E402
+from sources import download, fetchable, is_youtube, video_id, proxy_ok, proxy_primary  # noqa: E402
 
 
 def active_campaigns(only: str | None) -> list[tuple[str, dict]]:
@@ -148,7 +148,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
         tr.unlink(missing_ok=True)                       # test: prove the proxy audio download, not the cached transcript
     if proxy_mode and not tr.exists():
         media = src_dir / f"{vid}.m4a"
-        err = download(url, media, 1800, via_proxy=True, audio=True)
+        err = download(url, media, 1800, via_proxy=proxy_primary(), audio=True)   # default: direct try first, proxy only after the bot check (owner exception)
         if err:
             st["status"] = "download_failed"; st["error"] = err; log(f"{name}: proxy audio download failed: {err}"); return 0
     if not tr.exists():
@@ -191,7 +191,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
         if proxy_mode:                                  # fetch only this clip (+3 s padding each side); shift all times to the section start
             off = max(0.0, m["start"] - 3)
             sec = src_dir / f"{vid}_{int(m['start'])}.mp4"
-            err = download(url, sec, section=(int(off), int(m["end"] + 3)), via_proxy=True)
+            err = download(url, sec, section=(int(off), int(m["end"] + 3)), via_proxy=proxy_primary())
             if err:
                 log(f"  proxy section download failed: {err}")
                 if not proxy_ok():
