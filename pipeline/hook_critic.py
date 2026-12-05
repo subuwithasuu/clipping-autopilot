@@ -91,7 +91,7 @@ specific detail, a contrast, or an unanswered question. Prefer rewrites that ope
         c = best_of(client, prompt, CRITIC_SCHEMA, "critique one short-form hook and write stronger, faithful rewrites",
                     valid=lambda r: all(k in r for k in CRITIC_SCHEMA["required"]), only_if=(rnd == 1))
         c["hook_text"] = best_text
-        history.append({k: c[k] for k in ("hook_text", "stop_scroll", "curiosity", "clarity", "payoff", "notes")})
+        history.append({k: c.get(k, "") for k in ("hook_text", "stop_scroll", "curiosity", "clarity", "payoff", "notes")})
         if best is None or total(c) > total(best):
             best = c
         log(f"    critic round {rnd}: \"{best_text}\" -> scroll {c['stop_scroll']} curiosity {c['curiosity']} "

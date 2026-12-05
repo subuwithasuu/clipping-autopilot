@@ -144,6 +144,8 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
             st["status"] = "download_failed"; st["error"] = r.stderr[-300:]; return 0
     tr = ROOT / "work" / f"{vid}.transcript.json"
     media = mp4
+    if force_px:
+        tr.unlink(missing_ok=True)                       # test: prove the proxy audio download, not the cached transcript
     if proxy_mode and not tr.exists():
         media = src_dir / f"{vid}.m4a"
         err = download(url, media, 1800, via_proxy=True, audio=True)
