@@ -1,20 +1,20 @@
 {
- "at": "2026-12-05T11:47+00:00",
+ "at": "2026-12-05T12:18+00:00",
  "results": {
   "pull": "ok",
-  "kick": "tick fresh (0.7 h)",
+  "kick": "tick fresh (0.3 h)",
   "blockers": "no blockers",
-  "power": "battery 81% (> 60%)",
+  "power": "charging (80%)",
   "fetch_sources": "fetch_sources: 0 new source(s)",
-  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 17:15:28 nothing to submit",
-  "drafts": "-",
+  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 17:47:30 nothing to submit",
+  "drafts": "17:47:30 no drafts to handle",
   "discover": "-",
-  "new_campaign_rules": "17:16:56 0 new campaign(s) set up",
+  "new_campaign_rules": "17:48:29 0 new campaign(s) set up",
   "keepalive": "done this week",
-  "mac_done": "told owner",
+  "mac_done": "already told",
   "youtube_login": "profile_present",
-  "health": "2 issue(s):",
+  "health": "3 issue(s):",
   "daily_report": "not yet",
-  "alerts": "0 owner alert(s) active"
+  "alerts": "1 owner alert(s) active"
  }
 }
