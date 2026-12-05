@@ -126,6 +126,7 @@ def segment_times(plan: list[dict], timeline: list[dict], dur: float) -> list[di
 def build(project: Path, speaker_mp4: str, timeline: list[dict], chunks: list[list[dict]], dur: float,
           segs: list[dict], cold_end: float = 0.0, hook_text: str = "", look: str = "clean_blue") -> Path:
     lk = LOOKS[look]
+    hf_panel.STYLE = hf_panel.pick_style(project)        # style recipe for this clip's custom beats (~40%, CLIP_STYLE forces/disables)
     if lk.get("face_first") and speaker_mp4 and segs and segs[0]["layout"] == "kinetic_text":
         segs = [{**segs[0], "layout": "speaker_full"}] + segs[1:]   # the speaker, not a text card, on frame 0
     project.mkdir(parents=True, exist_ok=True)
