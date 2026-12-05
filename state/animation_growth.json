@@ -62,12 +62,37 @@
  "registry:mk-line-graph": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 1
+  "tries": 2
  },
  "registry:mk-specs-list": {
   "status": "built",
   "slug": "checklist_reveal",
   "score": 7.7,
   "model": "omniroute/cfp/moonshotai/kimi-k2.7-code"
+ },
+ "registry:north-korea-locked-down": {
+  "status": "failed",
+  "why": "vision score 3.3 < 7.0: Remove placeholder text ('Item 0', 'Item 1') and replace the static low-contrast shape with dynamic, high-contrast geographic or graphical elements.",
+  "tries": 1
+ },
+ "registry:nyc-paris-flight": {
+  "status": "failed",
+  "why": "vision score 5.0 < 7.0: Refine the color palette contrast between the yellow panel and background, and ensure smoother continuity in the wave/bar transitions across frames.",
+  "tries": 1
+ },
+ "registry:oscilloscope-trace": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
+ },
+ "registry:reddit-post": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
+ },
+ "registry:spain-map": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
  }
 }
