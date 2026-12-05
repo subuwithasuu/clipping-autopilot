@@ -110,7 +110,7 @@ def _ask(client, prompt, schema):
                         continue
                     if attempt == 0 and ("validate JSON" in str(e) or "JSON" in type(e).__name__):   # model emitted bad JSON: one more try
                         continue
-                    if re.search(r"429|timed out|HTTP (401|403|404|413|5\d\d)", str(e)):
+                    if re.search(r"429|timed out|HTTP (401|402|403|404|413|5\d\d)", str(e)):
                         _DEAD_P[(name, model)] = time.time()   # skip it for the rest of this run
                     break
         try:
