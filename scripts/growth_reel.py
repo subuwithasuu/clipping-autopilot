@@ -57,7 +57,7 @@ def recent_topics(n=30) -> list[str]:
     return [x["topic"] for x in q[-n:]]
 
 
-def write_script(client, cfg: dict) -> dict:
+def write_script(client, cfg: dict, avoid: str = "") -> dict:
     from knowledge import digest
     from pick_moments import ask
     rising = []
@@ -77,7 +77,8 @@ lines = the voiceover, 5-9 short spoken sentences: hook, a precise open question
 example or number, the payoff, last line loops back to the hook. Plain spoken English, no jargon, no emojis.
 facts = every factual claim with a real, well-known source (study author+year, book, company filing). Use ONLY
 widely established facts; if unsure, leave it out. caption = 1-2 lines + the CTA "{cfg['cta']}".
-hashtags = {cfg['hashtags_max']} targeted ones (no #fyp/#viral)."""
+hashtags = {cfg['hashtags_max']} targeted ones (no #fyp/#viral).
+{avoid}"""
     return ask(client, prompt, SCRIPT_SCHEMA)
 
 
@@ -128,12 +129,15 @@ def main() -> int:
     work = OUT / stamp
     work.mkdir(parents=True, exist_ok=True)
 
+    avoid = ""
     for attempt in range(3):
-        sc = write_script(client, cfg)
+        sc = write_script(client, cfg, avoid)
         chk = fact_check(client, sc)
         print(f"script {attempt + 1}: {sc['hook_text']} -> {'OK' if chk['ok'] else chk['problems']}")
         if chk["ok"]:
             break
+        avoid = f"A previous draft ('{sc['hook_text']}') FAILED the fact check: {chk['problems']}. Pick a DIFFERENT topic and only claims you are certain of."
+
     else:
         print("no script passed the fact check; nothing queued")
         return 1
