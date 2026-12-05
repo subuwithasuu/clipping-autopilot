@@ -122,5 +122,65 @@
   "look": "clean_blue",
   "caption": "Control your own destiny.\nFollow @scalemindsetdaily for one business idea a day.\n\n#Apple #BusinessStrategy #Mindset #TechLeadership #Growth",
   "uploaded": true
+ },
+ {
+  "id": "growth_20261205-1459",
+  "topic": "Loss Aversion in Founder Pricing Strategy",
+  "hook": "Why losing ten dollars hurts twice as much.",
+  "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261205-1459/reel.mp4",
+  "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261205-1459/caption.txt",
+  "status": "ready",
+  "created": "20261205-1459",
+  "segments": [
+   {
+    "t": 0.0,
+    "end": 2.96,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 2.96,
+    "end": 5.22,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 5.22,
+    "end": 8.76,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 8.76,
+    "end": 9.88,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 9.88,
+    "end": 16.38,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 16.38,
+    "end": 19.54,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 19.54,
+    "end": 24.28,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 24.28,
+    "end": 27.68,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 27.68,
+    "end": 31.48,
+    "layout": "kinetic_text"
+   }
+  ],
+  "face_share": 0.0,
+  "look": "clean_blue",
+  "caption": "Flip your pricing narrative from gain to prevention today. Follow @scalemindsetdaily for one business idea a day.\n\nbusinessmindset founderstory pricingstrategy entrepreneurship behavioraleconomics",
+  "uploaded": true
  }
 ]
