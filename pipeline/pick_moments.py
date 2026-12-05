@@ -150,6 +150,8 @@ FREE_PROVIDERS = [
      os.environ.get("OPENROUTER_API_KEY_MODEL", "google/gemma-4-31b-it:free")),
     ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY",
      "nvidia/nemotron-3-ultra-550b-a55b:free"),
+    ("mistral", "https://api.mistral.ai/v1/chat/completions", "MISTRAL_API_KEY", os.environ.get("MISTRAL_API_KEY_MODEL", "mistral-small-latest")),
+    ("mistral", "https://api.mistral.ai/v1/chat/completions", "MISTRAL_API_KEY", "mistral-large-latest"),
     # GitHub Models: free with the workflow's GITHUB_TOKEN (needs `permissions: models: read`), last cloud tier
     ("github", "https://models.github.ai/inference/chat/completions", "GITHUB_TOKEN",
      os.environ.get("GITHUB_MODELS_MODEL", "openai/gpt-4.1-mini")),          # free model ids change often: list them with curl https://openrouter.ai/api/v1/models

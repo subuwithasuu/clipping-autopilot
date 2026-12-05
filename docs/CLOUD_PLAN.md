@@ -53,3 +53,4 @@ Mac window (owner): on + plugged in 16:30-04:30 IST; account-touching browser jo
 
 Only remaining owner tasks: join campaigns, and one-time logins (Content Rewards on the server if we move it; spare Google account for cookies).
 New failure modes and alert coverage: see health.py (cloud produce failing twice, QC reject-all, LLM tiers out, helper silent >6 h in the Mac window, cookie block, micro server) and scripts/weekly_review.py (Sunday needs-you summary). Source download failures set production.json status download_failed; if every source of a campaign is exhausted/failed, `produce.py` logs 'all sources used', which the scout replaces.
+- Mistral (free tier): MISTRAL_API_KEY (console.mistral.ai), models mistral-small-latest / mistral-large-latest; in pick_moments FREE_PROVIDERS and ~/tools/offload/offload.py (-p mistral). Cerebras is optional (empty secret is skipped). Check tiers from a runner: Actions > LLM ping.

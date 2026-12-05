@@ -1,0 +1,31 @@
+name: LLM ping
+# Manual: one real call per free provider with the repo secrets (shows which tiers work from a GitHub runner).
+on: workflow_dispatch
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements-ci.txt
+      - name: Ping
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+        run: |
+          cd pipeline && python - <<'PY'
+          import os, pick_moments as pm
+          S = {"type": "OBJECT", "properties": {"line": {"type": "STRING"}}, "required": ["line"]}
+          for name, url, key_env, model in pm.FREE_PROVIDERS:
+              if not os.environ.get(key_env):
+                  print(name, model, "NO KEY"); continue
+              try:
+                  print(name, model, "OK", pm.ask_openai_compat("Write a 6-word hook about saving money.", S, name, url, os.environ[key_env], model))
+              except BaseException as e:
+                  print(name, model, "FAIL", str(e)[:200])
+          PY
