@@ -42,6 +42,11 @@ def problems() -> list[dict]:
             out.append({"id": f"submit-{x['id']}", "title": f"Submit these links in Content Rewards NOW ({x['id']})",
                         "detail": f"Posted {x['posted_at']}; automatic submission failed.\n{links}",
                         "fix": "Open contentrewards.com > Drafts > Submit link for each URL (the 30-minute rule)."})
+    pb = ROOT / "state" / "proxy_budget.json"
+    if pb.exists() and json.loads(pb.read_text()).get("capped"):
+        out.append({"id": "proxy-budget", "title": "YouTube proxy budget 90% used: cloud fallback stopped",
+                    "detail": "state/proxy_budget.json shows the 2.3 GB IPRoyal budget is 90% used, so the cloud no longer downloads YouTube through the proxy.",
+                    "fix": "Mac source fetch still works. To continue via proxy you must approve more budget in chat (no auto top-up)."})
     if datetime.now(timezone.utc) >= datetime(2027, 5, 13, tzinfo=timezone.utc):
         out.append({"id": "pat-expiry", "title": "Renew the clip-tick GitHub token (expires about 2027-05-20)",
                     "detail": "The cron-job.org hourly tick uses a fine-grained token that expires about 2027-05-20.",

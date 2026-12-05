@@ -48,12 +48,16 @@ def log_proxy_bytes(clip: str, n: int) -> None:
     d = json.loads(f.read_text()) if f.exists() else {"bytes": 0, "clips": {}}
     d["bytes"] += n
     d["clips"][clip] = n
+    d["gb_left"] = round(2.3 - d["bytes"] / 1e9, 3)
     d["capped"] = d["bytes"] >= PROXY_CAP_BYTES
     f.write_text(json.dumps(d, indent=1))
 
 
-def download(url: str, out: Path, seconds: int = 1800, height: int = 720, section: tuple[int, int] | None = None) -> str | None:
-    """Download url to out (mp4, <= height p, first `seconds`). Returns None on success, else a short error."""
+def download(url: str, out: Path, seconds: int = 1800, height: int = 720, section: tuple[int, int] | None = None,
+             via_proxy: bool = False, audio: bool = False) -> str | None:
+    """Download url to out (mp4, <= height p, first `seconds` or only `section`). Returns None on success, else a short error.
+    YouTube bot check -> retry through the owner's proxy (IPROYAL_PROXY) only if proxy_ok(); via_proxy skips the direct try."""
+    import os
     out.parent.mkdir(parents=True, exist_ok=True)
     if "drive.google.com/file/d/" in url:                 # public Drive file: direct download (no yt-dlp support)
         import requests
@@ -69,16 +73,21 @@ def download(url: str, out: Path, seconds: int = 1800, height: int = 720, sectio
             return f"drive: {e}"[:200]
         return None if out.exists() and out.stat().st_size > 100_000 else "drive: empty file"
     yt = ROOT / ".venv" / "bin" / "yt-dlp"
-    cmd = [str(yt) if yt.exists() else "yt-dlp", "-f", f"bv*[height<={height}]+ba/b[height<={height}]/b", "--merge-output-format", "mp4",
-           "--download-sections", f"*0-{seconds}", "-o", str(out), url]
-    if section:                                           # only the picked range (+ padding the caller adds)
-        cmd[cmd.index("--download-sections") + 1] = f"*{section[0]}-{section[1]}"
-    r = subprocess.run(cmd, capture_output=True, text=True, timeout=3000)
-    if r.returncode and is_youtube(url) and re.search(r"(?i)not a bot|sign in to confirm", r.stderr) and proxy_ok():
-        import os
-        r = subprocess.run([*cmd[:1], "--proxy", os.environ["IPROYAL_PROXY"], *cmd[1:]], capture_output=True, text=True, timeout=3000)
-        if out.exists():
-            log_proxy_bytes(out.name, out.stat().st_size)   # video bytes only; protocol overhead is not counted
+    fmt = "ba[ext=m4a]/ba" if audio else f"bv*[height<={height}]+ba/b[height<={height}]/b"
+    sec = f"*{section[0]}-{section[1]}" if section else f"*0-{seconds}"
+    cmd = [str(yt) if yt.exists() else "yt-dlp", "-f", fmt, *([] if audio else ["--merge-output-format", "mp4"]),
+           "--download-sections", sec, "-o", str(out), url]
+    def go(c):
+        return subprocess.run(c, capture_output=True, text=True, timeout=3000)
+    proxied = via_proxy and is_youtube(url) and proxy_ok()
+    if via_proxy and not proxied:
+        return "proxy not available (flag off, secret missing or budget used)"
+    r = go([cmd[0], "--proxy", os.environ["IPROYAL_PROXY"], *cmd[1:]] if proxied else cmd)
+    if r.returncode and not proxied and is_youtube(url) and re.search(r"(?i)not a bot|sign in to confirm", r.stderr) and proxy_ok():
+        proxied = True
+        r = go([cmd[0], "--proxy", os.environ["IPROYAL_PROXY"], *cmd[1:]])
+    if proxied and out.exists():
+        log_proxy_bytes(out.name, out.stat().st_size)      # file bytes only; protocol overhead is not counted (cap is 90% for that)
     return None if r.returncode == 0 and out.exists() else (r.stderr[-200:] or "yt-dlp failed")
 
 

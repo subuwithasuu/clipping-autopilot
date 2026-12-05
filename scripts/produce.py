@@ -64,7 +64,7 @@ def run(args: list[str], timeout: int = 3600) -> subprocess.CompletedProcess:
     return subprocess.run(args, capture_output=True, text=True, timeout=timeout, cwd=ROOT)
 
 
-from sources import download, fetchable, is_youtube, video_id  # noqa: E402
+from sources import download, fetchable, is_youtube, video_id, proxy_ok  # noqa: E402
 
 
 def active_campaigns(only: str | None) -> list[tuple[str, dict]]:
@@ -120,6 +120,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     src_dir = ROOT / "campaigns" / name / "source"
     src_dir.mkdir(parents=True, exist_ok=True)
     mp4 = src_dir / f"{vid}.mp4"
+    proxy_mode = False
     if not mp4.exists() and CLOUD and not is_youtube(url):   # Twitch/Rumble/archive.org/Drive: the cloud fetches them itself (no cookies, no Mac)
         err = download(url, mp4, 1800)
         if err:
@@ -127,24 +128,34 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
     if not mp4.exists() and CLOUD:                       # YouTube blocks GitHub IPs: the Mac uploaded the file (fetch_sources.py)
         r = run(["gh", "release", "download", "sources", "--pattern", f"{name}__{vid}.mp4", "--dir", str(src_dir), "--clobber"])
         if r.returncode or not (src_dir / f"{name}__{vid}.mp4").exists():
-            log(f"{name}: source {vid} not uploaded yet (Mac fetch pending)"); return 0
-        (src_dir / f"{name}__{vid}.mp4").rename(mp4)
-    if not mp4.exists():
+            if not (is_youtube(url) and proxy_ok()):
+                log(f"{name}: source {vid} not uploaded yet (Mac fetch pending)"); return 0
+            proxy_mode = True                            # owner-approved proxy fallback: audio now, only the picked clip ranges later
+            log(f"{name}: source {vid} not uploaded: proxy mode")
+        else:
+            (src_dir / f"{name}__{vid}.mp4").rename(mp4)
+    if not mp4.exists() and not proxy_mode:
         r = run([str(ROOT / ".venv" / "bin" / "yt-dlp"), "-f", "bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[ext=mp4]/b",
                  "--merge-output-format", "mp4", "-o", str(mp4), url], timeout=3600)
         if r.returncode or not mp4.exists():
             st["status"] = "download_failed"; st["error"] = r.stderr[-300:]; return 0
     tr = ROOT / "work" / f"{vid}.transcript.json"
+    media = mp4
+    if proxy_mode and not tr.exists():
+        media = src_dir / f"{vid}.m4a"
+        err = download(url, media, 1800, via_proxy=True, audio=True)
+        if err:
+            st["status"] = "download_failed"; st["error"] = err; log(f"{name}: proxy audio download failed: {err}"); return 0
     if not tr.exists():
         hint = ", ".join((rules.get("creator") or {}).get("names", [])) or (rules.get("campaign") or {}).get("name", "")
-        dur = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)],
+        dur = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(media)],
                         timeout=60).stdout.strip() or 0)
         if CLOUD and dur > 2400:                         # a 1 h+ podcast does not transcribe inside the 40 min job limit
             st["status"] = "exhausted"; st["error"] = f"too long for cloud ({dur / 60:.0f} min)"
             log(f"  {vid}: {dur / 60:.0f} min, too long for cloud: skipped"); return 0
         model = "small.en" if (CLOUD or dur > 1800) else "medium.en"   # cloud: medium.en took 19 min per 15 min source on 4 CPUs   # long sources: ~3x faster, captions still good
         t0 = time.time()
-        r = run([PY, "pipeline/transcribe.py", str(mp4), str(tr), model, hint], timeout=7200)
+        r = run([PY, "pipeline/transcribe.py", str(media), str(tr), model, hint], timeout=7200)
         log(f"  transcribed {dur / 60:.0f} min with {model} in {time.time() - t0:.0f}s")
         if r.returncode:
             st["status"] = "transcribe_failed"; st["error"] = r.stderr[-300:]; return 0
@@ -171,6 +182,20 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
             break
         if time_left() < 900:                           # cloud: a render can take 11 min; stop cleanly so queues + caches are saved
             log("  not enough time left for another render: stopping"); break
+        src, mfile, idx = str(mp4), moments, i
+        if proxy_mode:                                  # fetch only this clip (+3 s padding each side); shift all times to the section start
+            off = max(0.0, m["start"] - 3)
+            sec = src_dir / f"{vid}_{int(m['start'])}.mp4"
+            err = download(url, sec, section=(int(off), int(m["end"] + 3)), via_proxy=True)
+            if err:
+                log(f"  proxy section download failed: {err}")
+                if not proxy_ok():
+                    break
+                continue
+            sh = {**m, **{k: m[k] - off for k in ("start", "end", "hook_start", "hook_end", "payoff_at") if k in m},
+                  "words": [{**w, "s": w["s"] - off, "e": w["e"] - off} for w in m["words"]]}
+            mfile = wdir / f"{vid}_{int(m['start'])}.shifted.json"
+            mfile.write_text(json.dumps([sh])); src, idx = str(sec), 0
         look = random.choices(list(lw), weights=list(lw.values()))[0]
         ok, why = (True, "") if CLOUD else power.ok()
         if not ok:                                      # battery dropped: stop between clips, resume later
@@ -181,7 +206,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
         ok = False
         for attempt, style in enumerate([m["hook_style"], "bold_line"][:2]):
             t0 = time.time()
-            r = run([PY, "pipeline/render.py", str(mp4), str(moments), str(i), str(out), "--style", style,
+            r = run([PY, "pipeline/render.py", src, str(mfile), str(idx), str(out), "--style", style,
                      "--look", look, "--rules", str(ROOT / "campaigns" / name / "rules.yaml")], timeout=3600)
             log(f"  rendered {cid} in {time.time() - t0:.0f}s")
             if r.returncode:
@@ -194,7 +219,7 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
                     sound.add_sound(str(out), str(out), sound_profile)
                 except Exception as e:  # noqa: BLE001 - sound is a bonus, never block a clip
                     log(f"  sound skipped: {str(e)[:120]}")
-            q = run([PY, "pipeline/frame_qc.py", str(out), "--moment", str(moments), "--index", str(i),
+            q = run([PY, "pipeline/frame_qc.py", str(out), "--moment", str(mfile), "--index", str(idx),
                      "--rules", str(ROOT / "campaigns" / name / "rules.yaml")], timeout=900)
             if q.returncode == 0:
                 ok = True; break
