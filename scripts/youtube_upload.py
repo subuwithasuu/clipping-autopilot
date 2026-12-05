@@ -109,6 +109,13 @@ def _upload(ctx, page, file: str, title: str, description: str) -> str:
         page.wait_for_timeout(4000)
         if "accounts.google" in page.url or "ServiceLogin" in page.url:
             mark(False); raise RuntimeError("LOGIN")
+        for _ in range(2):                                        # brand-account chooser can appear (account has 2 channels): pick ours, then reopen the upload page
+            if page.get_by_text("Select a channel").count() or CHANNEL not in page.url:
+                if page.get_by_text("Select a channel").count():
+                    page.get_by_text("Scale Mindset Daily").first.click()
+                    page.wait_for_timeout(4000)
+                page.goto(UPLOAD, wait_until="domcontentloaded")
+                page.wait_for_timeout(5000)
         page.set_input_files("input[type=file]", file)
         title_box = page.locator("#title-textarea #textbox, ytcp-social-suggestions-textbox#title-textarea #textbox").first
         title_box.wait_for(timeout=120000)
