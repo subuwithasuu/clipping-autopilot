@@ -122,6 +122,9 @@ def _ask(client, prompt, schema):
             json.dumps({"at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), "why": str(last)[:300]}))
     except OSError:
         pass
+    if os.environ.get("LLM_SOFT_FAIL") == "1":      # scheduled workflows: quota-only trouble ends 'success', no failure email (health.py still sees llm_exhausted.json)
+        print(f"skipped: every free LLM tier is out of quota/unavailable ({str(last)[:200]})", file=sys.stderr)
+        raise SystemExit(0)
     raise SystemExit(f"Gemini failed: {last}")
 
 

@@ -381,4 +381,9 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        sys.exit(main())
+    except Exception as e:  # noqa: BLE001 - Gemini (the only video-watching model) out of quota must not fail the scheduled run
+        if re.search(r"429|RESOURCE_EXHAUSTED|503|UNAVAILABLE|quota", str(e)):
+            print(f"skipped: Gemini quota/outage ({str(e)[:120]})"); sys.exit(0)
+        raise

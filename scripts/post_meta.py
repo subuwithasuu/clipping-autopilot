@@ -37,7 +37,31 @@ def form(d):
     return urllib.parse.urlencode(d).encode()
 
 
+def reencode(video):
+    """IG-safe copy: H.264 High yuv420p, <= 6 Mbps (cap 8), AAC 128k, 30 fps, faststart. Returns the new path."""
+    import subprocess
+    out = video.rsplit(".", 1)[0] + "_ig.mp4"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", video, "-c:v", "libx264", "-profile:v", "high", "-pix_fmt", "yuv420p",
+                    "-b:v", "6M", "-maxrate", "8M", "-bufsize", "12M", "-r", "30", "-c:a", "aac", "-b:a", "128k", "-ar", "44100",
+                    "-movflags", "+faststart", out], check=True)
+    return out
+
+
+def too_heavy(video):
+    import subprocess
+    br = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=bit_rate", "-of", "csv=p=0", video],
+                        capture_output=True, text=True).stdout.strip()
+    return os.path.getsize(video) > 40_000_000 or (br.isdigit() and int(br) > 8_000_000)   # 66 MB / 10.8 Mbps clip failed IG processing 2026-12-04
+
+
 def post_instagram(video, caption):
+    if too_heavy(video):
+        video = reencode(video)
+        print("re-encoded for Instagram:", os.path.getsize(video), "bytes", flush=True)
+    return _post_instagram(video, caption)
+
+
+def _post_instagram(video, caption):
     size = os.path.getsize(video)
     c = call("POST", f"{G}/{IG}/media", data=form({
         "media_type": "REELS", "upload_type": "resumable", "caption": caption,
@@ -97,8 +121,20 @@ def main():
     t0 = time.time()
     links = {}
     if a.only in (None, "ig"):
-        links["Instagram"] = post_instagram(a.video, caption)
-        print(f"Instagram: {links['Instagram']}  ({time.time() - t0:.0f}s)", flush=True)
+        try:
+            try:
+                links["Instagram"] = post_instagram(a.video, caption)
+            except SystemExit as e:                       # processing rejected: one retry with a clean re-encode
+                if "_ig.mp4" in a.video or too_heavy(a.video):
+                    raise
+                print(f"Instagram rejected the file ({e}); retrying with a re-encode", flush=True)
+                links["Instagram"] = _post_instagram(reencode(a.video), caption)
+            print(f"Instagram: {links['Instagram']}  ({time.time() - t0:.0f}s)", flush=True)
+        except (SystemExit, Exception) as e:  # noqa: BLE001 - non-retriable IG failure: say it once, keep Facebook going
+            msg = f"INSTAGRAM_FAILED: {str(e)[:300]}"
+            print(msg, flush=True)
+            if a.only == "ig":
+                sys.exit(msg)                             # the only job failed: the run fails (one email)
     if a.only in (None, "fb"):
         links["Facebook"] = post_facebook(a.video, caption)
         print(f"Facebook: {links['Facebook']}  ({time.time() - t0:.0f}s)", flush=True)

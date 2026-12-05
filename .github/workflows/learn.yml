@@ -11,6 +11,8 @@ permissions:
 concurrency:
   group: repo-write
   cancel-in-progress: false
+env:
+  LLM_SOFT_FAIL: "1"      # quota-only trouble => run ends success with "skipped:" (no failure email)
 jobs:
   learn:
     runs-on: ubuntu-latest

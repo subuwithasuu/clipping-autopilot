@@ -8,6 +8,8 @@ permissions:
   contents: read
   issues: write
   models: read
+env:
+  LLM_SOFT_FAIL: "1"      # quota-only trouble => run ends success with "skipped:" (no failure email)
 jobs:
   review:
     runs-on: ubuntu-latest
