@@ -30,7 +30,7 @@ def browser(p, headless=False):
         for c in st["cookies"]:                      # Playwright accepts only -1 or a positive unix second
             e = c.get("expires")
             c["expires"] = int(e) if isinstance(e, (int, float)) and 0 < e < 2e10 else -1
-        return p.chromium.launch(headless=True).new_context(storage_state=st, viewport={"width": 1400, "height": 950})
+        return p.chromium.launch(headless=True).new_context(storage_state=st, user_agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36", viewport={"width": 1400, "height": 950})
     PROFILE.mkdir(parents=True, exist_ok=True)
     return p.chromium.launch_persistent_context(str(PROFILE), channel="chrome", headless=headless,
                                                 viewport={"width": 1400, "height": 950})
