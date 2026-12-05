@@ -130,7 +130,7 @@ def main() -> int:
     work.mkdir(parents=True, exist_ok=True)
 
     avoid = ""
-    for attempt in range(3):
+    for attempt in range(5):
         sc = write_script(client, cfg, avoid)
         chk = fact_check(client, sc)
         print(f"script {attempt + 1}: {sc['hook_text']} -> {'OK' if chk['ok'] else chk['problems']}")
