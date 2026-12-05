@@ -48,7 +48,11 @@
   "start": 443.74,
   "end": 486.66,
   "created": "2026-11-29T11:39+00:00",
-  "status": "ready"
+  "status": "posted",
+  "posted_at": "2026-12-05T12:48:59Z",
+  "links": {
+   "facebook": "https://www.facebook.com/reel/2271682560356755"
+  }
  },
  {
   "id": "boxabl_0Cdqs2Q1Vis_545",
