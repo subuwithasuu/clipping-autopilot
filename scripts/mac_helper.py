@@ -215,7 +215,8 @@ def main() -> int:
         step("growth", growth, res)
     if sw.get("posting"):
         step("post_and_submit", post_and_submit, res)
-        step("drafts", drafts, res)
+        if browser_ok:                                  # Content Rewards browser job: only 17:00-04:00 IST
+            step("drafts", drafts, res)
     if sw.get("campaign_scout", True) and browser_ok:
         step("discover", discover_daily, res)
         step("new_campaign_rules", lambda: (sh([PY, "scripts/cr_helper.py", "rules"], timeout=1200).stdout.strip()

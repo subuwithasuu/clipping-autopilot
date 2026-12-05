@@ -25,6 +25,7 @@ import re
 import subprocess
 import sys
 import time
+import yaml
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -191,6 +192,30 @@ def cmd_discover(headless: bool) -> int:
     return 0
 
 
+CREATE_RE = re.compile(r"(new|create|add|submit|upload|start)\W+(a\W+)?(new\W+)?(draft|clip|video|post)|^(\+|upload|create draft|new draft)", re.I)
+
+
+def open_draft_form(page, campaign: str) -> None:
+    """Find the control that opens the draft upload form: Drafts page first, then the campaign page; text/aria/role fallbacks, one retry.
+    On failure the error lists every button/link text seen, so the next fix needs no guessing (the 2026-12-05 selector was never verified live)."""
+    rules = yaml.safe_load((ROOT / "campaigns" / campaign / "rules.yaml").read_text())
+    seen: list[str] = []
+    for attempt in range(2):
+        for url in (f"{BASE}/c/drafts", rules["campaign"]["url"]):
+            page.goto(url, wait_until="domcontentloaded")
+            page.wait_for_load_state("networkidle", timeout=15000) if attempt else None
+            page.wait_for_timeout(4000)
+            for loc in (page.get_by_role("button", name=CREATE_RE), page.get_by_role("link", name=CREATE_RE),
+                        page.get_by_text(CREATE_RE), page.locator("[aria-label*=raft i], [aria-label*=pload i]")):
+                if loc.count():
+                    loc.first.click(timeout=8000)
+                    human_pause()
+                    if page.locator("input[type=file]").count():
+                        return
+            seen += [t.strip()[:30] for t in page.locator("button, a[href]").all_inner_texts() if t.strip()]
+    raise RuntimeError("no draft-upload control found; controls seen: " + " | ".join(dict.fromkeys(seen))[:600])
+
+
 def cmd_drafts(headless: bool) -> int:
     """Read draft statuses on the Drafts page; approved drafts move to the post queue. Uploading new drafts
     (file upload form) is attempted; on any mismatch the item is flagged needs_fix with a debug snapshot."""
@@ -220,7 +245,7 @@ def cmd_drafts(headless: bool) -> int:
                     x["status"], x["feedback"] = ("rejected" if "rejected" in low else "changes_requested"), seg[:300]
                 continue
             try:                                     # status "ready": upload as a new draft
-                page.get_by_role("button", name=re.compile(r"(new|submit|upload).*(draft|clip)", re.I)).first.click()
+                open_draft_form(page, x["campaign"])
                 human_pause()
                 page.set_input_files("input[type=file]", x["file"])
                 human_pause(3, 6)
