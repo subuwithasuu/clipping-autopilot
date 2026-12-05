@@ -6,7 +6,7 @@ Selectors can change; on any failure the item stays queued with the error, healt
 posting task can do that one upload in the owner's normal Chrome instead (fallback), so nothing stalls.
 
   python scripts/youtube_upload.py FILE.mp4 "Title" "Description"     -> prints the Shorts URL
-  python scripts/youtube_upload.py --login                            -> one-time login window
+  --login is DEPRECATED (Google blocks automated browsers): log in in real Chrome, then scripts/export_yt_session.py
 """
 from __future__ import annotations
 
@@ -33,6 +33,10 @@ def browser(p, headless=False):
 
 
 def login() -> bool:
+    print("DEPRECATED: Google blocks this window. Log in to studio.youtube.com in real Chrome, then run scripts/export_yt_session.py"); return False
+
+
+def _old_login() -> bool:
     from playwright.sync_api import sync_playwright
     with sync_playwright() as p:
         ctx = browser(p)
