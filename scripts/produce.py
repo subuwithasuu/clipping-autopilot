@@ -125,7 +125,10 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
         err = download(url, mp4, 1800)
         if err:
             st["status"] = "download_failed"; st["error"] = err; log(f"{name}: direct download failed: {err}"); return 0
-    if not mp4.exists() and CLOUD:                       # YouTube blocks GitHub IPs: the Mac uploaded the file (fetch_sources.py)
+    force_px = bool(os.environ.get("FORCE_PROXY_TEST")) and is_youtube(url) and proxy_ok() and not mp4.exists()   # test switch: ignore the Mac-uploaded copy
+    if force_px:
+        proxy_mode = True; log(f"{name}: FORCE_PROXY_TEST: proxy mode for {vid}")
+    if not mp4.exists() and CLOUD and not force_px:                       # YouTube blocks GitHub IPs: the Mac uploaded the file (fetch_sources.py)
         r = run(["gh", "release", "download", "sources", "--pattern", f"{name}__{vid}.mp4", "--dir", str(src_dir), "--clobber"])
         if r.returncode or not (src_dir / f"{name}__{vid}.mp4").exists():
             if not (is_youtube(url) and proxy_ok()):

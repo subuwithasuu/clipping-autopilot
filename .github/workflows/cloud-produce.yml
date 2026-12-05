@@ -8,6 +8,10 @@ on:
         description: "Run even if cloud_production is false (test)"
         type: boolean
         default: false
+      proxy_test:
+        description: "Test: fetch the source through the proxy even if the Mac uploaded it"
+        type: boolean
+        default: false
 permissions:
   contents: write
   models: read
@@ -57,6 +61,7 @@ jobs:
         if: steps.sw.outputs.on
         env:
           CLOUD_PRODUCE: "1"
+          FORCE_PROXY_TEST: ${{ inputs.proxy_test && '1' || '' }}
           PRODUCE_DEADLINE_S: "2900"
           WHISPER_THREADS: "4"
           GH_TOKEN: ${{ github.token }}
