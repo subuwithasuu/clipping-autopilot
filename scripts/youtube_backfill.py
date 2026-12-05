@@ -24,7 +24,7 @@ STATE = ROOT / "state"
 sys.path.insert(0, str(ROOT / "scripts"))
 FIELDS = ["platform", "url", "posted_at", "clip_id", "source_video", "start_s", "end_s", "length_s", "hook_style", "hook_text", "ab_group",
           "music_track", "music_licence", "quality_gate"]
-PY = str(ROOT / ".venv" / "bin" / "python")
+PY = sys.executable
 MAX_PER_DAY = 3
 
 
