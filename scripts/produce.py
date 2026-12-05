@@ -262,6 +262,12 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
             pj.write(json.dumps({"campaign": name, "id": cid, "ts": time.time()}) + "\n")
         st["clips_made"] += 1
         log(f"  queued {cid} -> {qf.name}")
+    try:
+        sys.path.insert(0, str(ROOT / "scripts")); import brain
+        brain.close("produce")
+        brain.log("produce", f"{name}: made {made} clip(s) from {vid}", "measure retention at 6-48 h (early_signals)", to="early_signals")
+    except Exception:  # noqa: BLE001 - the conductor never blocks production
+        pass
     st["status"] = "in_use"
     (STATE / "produce_last.json").write_text(json.dumps(
         {"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "made": made, "qc_failed": qc_fails[0]}))

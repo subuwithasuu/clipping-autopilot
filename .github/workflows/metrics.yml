@@ -36,7 +36,7 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
-        run: python scripts/metrics.py
+        run: python scripts/metrics.py && python scripts/early_signals.py   # retention at 6-48 h -> look weights + brain.json
       - name: Save state
         run: |
           git config user.name "clip-bot"

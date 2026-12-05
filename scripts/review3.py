@@ -87,6 +87,9 @@ def main() -> int:
     if "SYSTEMATIC: yes" in summary:
         subprocess.run(["gh", "issue", "create", "--title", f"[Clipping] Reels share one visual defect ({day})", "--label", "needs-you", "--assignee", "subuwithasuu",
                         "--body", f"{summary[:900]}\n\nDetails: state/diagnosis.md\n\nalert-id: review3-{day}"], cwd=ROOT)
+    import brain
+    brain.close("diagnose")
+    brain.log("diagnose", f"{len(weak)} weak / {len(strong)} strong reels judged; {len(rules)} rule(s)", "picker + hook writer read state/review_rules.md", to="produce")
     print(f"review3: {len(weak)} weak / {len(strong)} strong judged; rules={len(rules)}")
     return 0
 
