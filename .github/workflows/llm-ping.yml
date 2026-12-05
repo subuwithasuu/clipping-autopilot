@@ -17,7 +17,9 @@ jobs:
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
         run: |
+          curl -s https://integrate.api.nvidia.com/v1/models -H "Authorization: Bearer $NVIDIA_API_KEY" | python3 -c "import json,sys; print('NVIDIA models:', [m['id'] for m in json.load(sys.stdin)['data']][:80])" || true
           cd pipeline && python - <<'PY'
           import os, pick_moments as pm
           S = {"type": "OBJECT", "properties": {"line": {"type": "STRING"}}, "required": ["line"]}
