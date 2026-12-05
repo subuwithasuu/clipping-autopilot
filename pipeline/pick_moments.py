@@ -110,7 +110,7 @@ def _ask(client, prompt, schema):
                         continue
                     if attempt == 0 and ("validate JSON" in str(e) or "JSON" in type(e).__name__):   # model emitted bad JSON: one more try
                         continue
-                    if re.search(r"429|timed out|HTTP (401|402|403|404|413|5\d\d)", str(e)):
+                    if re.search(r"429|timed out|HTTP (401|402|403|404|410|413|5\d\d)", str(e)):
                         _DEAD_P[(name, model)] = time.time()   # skip it for the rest of this run
                     break
         try:
@@ -153,7 +153,9 @@ FREE_PROVIDERS = [
      os.environ.get("OPENROUTER_API_KEY_MODEL", "google/gemma-4-31b-it:free")),
     ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY",
      "nvidia/nemotron-3-ultra-550b-a55b:free"),
-    ("nvidia", "https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY", os.environ.get("NVIDIA_API_KEY_MODEL", "meta/llama-3.3-70b-instruct")),   # NIM free tier ~40 req/min
+    ("nvidia", "https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY", os.environ.get("NVIDIA_API_KEY_MODEL", "moonshotai/kimi-k3.1-pro")),
+    ("nvidia", "https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY", "mistralai/mistral-large-4-1t-a52b"),
+    ("nvidia", "https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY", "nvidia/nemotron-3.5-lightning-30b-a3b"),   # NIM free tier ~40 req/min
     ("mistral", "https://api.mistral.ai/v1/chat/completions", "MISTRAL_API_KEY", os.environ.get("MISTRAL_API_KEY_MODEL", "mistral-small-latest")),
     ("mistral", "https://api.mistral.ai/v1/chat/completions", "MISTRAL_API_KEY", "mistral-large-latest"),
     # GitHub Models: free with the workflow's GITHUB_TOKEN (needs `permissions: models: read`), last cloud tier
