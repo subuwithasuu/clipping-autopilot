@@ -1,5 +1,8 @@
 # 2026-12-05 later: dopamine-loop line added to picker, edit-plan and hook-critic prompts; join alerts now only fit>=0.8 or rising-topic campaigns with a "Why:" line (state: no current campaign qualifies, so no issue). claude-mem wiring dropped and Obscura probe skipped per owner. Draft upload live check = tonight's first in-window helper run.
 
+**2026-12-05 Mac window gate:** mac_helper.py exits at once outside mac_on_ist (16:30-04:30 IST): no lock, no caffeinate, no jobs; it also drops a leftover keep-awake bridge and does not renew the bridge when the next tick falls outside. `--force` overrides for manual runs. Proof: tests/test_mac_window.py. health/alerts/pull outside the window = cloud health.yml only.
+
+
 **2026-12-05 proxy fallback PROVEN:** cloud run 47522844134 (cloud-produce, proxy_test=true) made boxabl_JbS_VhA0rRo_23 end to end via IPROYAL_PROXY: audio 5.3 MB (transcript) + clip section 2.4 MB (range +3 s), queued in post_queue.json. Budget state/proxy_budget.json (2.27 GB left, cap 90%, needs-you issue `proxy-budget`). Mac stays the primary YouTube downloader; proxy only after the bot check. Test switch: workflow input proxy_test. ARM Content Rewards move is coded (cr_on_arm: false) but needs the owner to `gh auth login` on the ARM + clone the repo. Open orders from the peer: 3-day review workflow, learning loop (brain.json), Mac helper window gate, claude-free 401.
 
 

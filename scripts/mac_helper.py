@@ -26,7 +26,7 @@ import subprocess
 import sys
 import time
 import urllib.request
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -207,7 +207,13 @@ def mac_done(res: dict) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-produce", action="store_true")
+    ap.add_argument("--force", action="store_true", help="run outside the Mac window (manual test)")
     a = ap.parse_args()
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import window
+    if not a.force and not window.inside("mac_on_ist"):   # owner 2026-12-05: the Mac does NOTHING outside mac_on_ist (no jobs, no keep-awake)
+        subprocess.run(["pkill", "-f", "caffeinate -i -t"], capture_output=True)   # drop a leftover bridge so the Mac can sleep
+        log("outside the Mac window (config mac_on_ist): skipped, nothing started"); return 0
     LOCK.parent.mkdir(parents=True, exist_ok=True)
     lock = open(LOCK, "w")
     try:
@@ -273,7 +279,11 @@ def main() -> int:
             "commit", "-q", "-m", "mac helper: state"])
         sh(["git", "pull", "-q", "--rebase", "--autostash"])
         sh(["git", "push", "-q"])
-    log(f"bridge: {power.bridge_to_next_run()}")
+    if window.inside("mac_on_ist", datetime.now(timezone.utc) + timedelta(minutes=40)):
+        log(f"bridge: {power.bridge_to_next_run()}")
+    else:
+        subprocess.run(["pkill", "-f", " ".join(power.BRIDGE)], capture_output=True)
+        log("bridge: not renewed, the next run falls outside the Mac window")
     if awake:
         awake.terminate()
     log("run done")
