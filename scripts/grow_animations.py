@@ -177,7 +177,7 @@ def validate(slug: str, spec: dict, refs: list[str]) -> tuple[str | None, float 
             if a == b:
                 return "nothing moves", None
             if cov < max(0.045, baseline() * 1.6):
-                return f"draws almost nothing beyond text (coverage {cov:.3f})", None
+                return f"draws almost nothing beyond text (coverage {cov:.3f}, need >= {max(0.045, baseline() * 1.6):.3f}): enlarge the main shapes 3x as solid filled blobs/bars (200+ px, fill #60a5fa/#fbbf24/#4ade80), not outlines or small icons", None
             if frame_stats(mp4, 0.0)[1] == frame_stats(mp4, 0.5)[1]:
                 return "dead start: nothing animates in the first 0.5 s", None
             if frame_stats(mp4, 1.8)[1] == frame_stats(mp4, 2.7)[1]:

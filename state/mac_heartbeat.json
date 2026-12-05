@@ -1,15 +1,14 @@
 {
- "at": "2026-12-05T04:45+00:00",
+ "at": "2026-12-05T05:32+00:00",
+ "phase": "youtube_login",
  "results": {
   "pull": "ok",
-  "kick": "tick fresh (0.7 h)",
+  "kick": "tick fresh (0.2 h)",
   "power": "charging (80%)",
   "fetch_sources": "outside browser window",
   "growth": "2 growth reels ready",
-  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 10:15:25 nothing to submit",
-  "youtube_login": "profile_present",
-  "health": "2 issue(s):",
-  "daily_report": "not yet",
-  "alerts": "1 owner alert(s) active"
+  "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 10:45:47 nothing to submit",
+  "grow_anim": "-",
+  "youtube_login": "profile_present"
  }
 }
