@@ -205,7 +205,7 @@ def ask_via(prompt, schema, tier, model=None):
         return out
     for name, url, key_env, m in FREE_PROVIDERS:
         if name == tier and os.environ.get(key_env) and (model is None or model == m):
-            return ask_openai_compat(prompt, schema, name, url, os.environ[key_env], m, timeout=240)   # explicit best-of/code generation: big models need minutes
+            return ask_openai_compat(prompt, schema, name, url, os.environ[key_env], m, timeout=150)   # explicit best-of/code generation: big models need minutes
     raise RuntimeError(f"tier {tier}/{model} not configured")
 
 

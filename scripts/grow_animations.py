@@ -22,6 +22,7 @@ import statistics
 import subprocess
 import sys
 import tempfile
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -206,7 +207,10 @@ def main() -> int:
     log = json.loads(LOG.read_text()) if LOG.exists() else {}
     scores = json.loads(SCORES.read_text()) if SCORES.exists() else {}
     todo = [i for i in ideas if log.get(i["url"], {}).get("status") != "built" and log.get(i["url"], {}).get("tries", 0) < 2][:n]
+    t_start = time.time()
     for it in todo:
+        if time.time() - t_start > 38 * 60:           # leave time for the commit step (job cap 55 min); the rest waits for the next run
+            print("deadline: stopping before the job timeout"); break
         taken = ", ".join(sorted(hf_panel.custom_beats()) + ["keyword", "stat", "compare", "flow", "checklist", "quote",
                                                               "ranking", "timeline", "before_after", "icon", "annotate"])
         idea = f'{it.get("format_name", "")}: {it.get("animation_idea", "")} Look: {it.get("look", "")}'
