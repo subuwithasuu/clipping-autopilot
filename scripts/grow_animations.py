@@ -202,6 +202,7 @@ def validate(slug: str, spec: dict, refs: list[str]) -> tuple[str | None, float 
         tmp.unlink(missing_ok=True)
 
 
+LAST_ERR: list = []
 LESSONS = ROOT / "state" / "animation_lessons.md"
 BLOCKERS = ROOT / "state" / "blockers.json"
 
@@ -278,10 +279,10 @@ def main() -> int:
                         spec["source"], spec["model"] = it["url"], f"{tier}/{model}"
                         w, score = validate(slug, spec, it.get("refs", []))
                     except Defer as e:
-                        print(f"DEFER {it['url']}: vision model unavailable ({e})"); deferred = True; blocker("vision", str(e)); break
+                        print(f"DEFER {it['url']}: vision model unavailable ({e})"); deferred = True; LAST_ERR[:] = ["vision", str(e)]; break
                     except (Exception, SystemExit) as e:  # noqa: BLE001 - one model down must not stop the others
                         errs += 1
-                        print(f"  {tier}/{model} failed: {str(e)[:100]}"); blocker("generate", f"{tier}/{model}: {e}"); continue
+                        print(f"  {tier}/{model} failed: {str(e)[:100]}"); LAST_ERR[:] = ["generate", f"{tier}/{model}: {e}"]; continue
                     print(f"  {tier}/{model}: {'PASS ' + str(score) if w is None else 'rejected: ' + w[:120]}")
                     if w:
                         learn(w); last_code = (spec.get("css", "")[:700] + "\n" + spec.get("js", "")[:1000])
@@ -297,7 +298,7 @@ def main() -> int:
                     SCORES.write_text(json.dumps(scores, indent=1))
                     log[it["url"]] = {"status": "built", "slug": slug, "score": score, "model": spec["model"]}
                     print(f"built {slug} (score {score}, {spec['model']}, best of {len(cands)} passing) from {it['url']}")
-                    built = True; got += 1; new_beats += 1; clear_blocker()
+                    built = True; got += 1; new_beats += 1
                     break
                 if not fails and errs:                    # every model overloaded/timed out: wait, then retry (rotation continues)
                     print("all routes down: waiting 90 s"); time.sleep(90)
@@ -311,6 +312,10 @@ def main() -> int:
         passes_dry = 0 if got else passes_dry + 1
         if not a.target or new_beats >= a.target or time.time() - t_start > budget or passes_dry >= 4:
             break
+    if new_beats:
+        clear_blocker()
+    elif LAST_ERR:                                    # one attempt per run (not per model call): 3 dead runs in a row => needs-you issue
+        blocker(*LAST_ERR)
     print(f"new beats this run: {new_beats}; beats in library: {len(hf_panel.custom_beats())} custom")
     return 0
 
