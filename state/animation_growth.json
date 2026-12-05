@@ -14,13 +14,14 @@
  },
  "registry:bar-chart-race": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "why": "vision score 6.0 < 7.0: Change Item 3's bar fill or value text color so the white '40' is readable against the white bar",
+  "tries": 3
  },
  "registry:data-chart": {
-  "status": "failed",
-  "why": "vision score 4.0 < 7.0: Fix the severe text overlapping and clipping at the bottom axis labels ('Item 0 Item 1 Item 2 Item 3' are mashed together) and ensure chart numbers are properly aligned above their corresponding bars.",
-  "tries": 2
+  "status": "built",
+  "slug": "growth_curve",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "registry:editorial-flash-overlay": {
   "status": "built",
@@ -35,19 +36,21 @@
   "model": "groq/None"
  },
  "registry:freeze-frame-dressing": {
-  "status": "failed",
-  "why": "vision score 3.7 < 7.0: Introduce meaningful motion or scaling changes across the frames, as the current animation is completely static and lacks visual feedback.",
-  "tries": 2
+  "status": "built",
+  "slug": "freeze_frame_dressing",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "registry:instagram-follow": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "status": "built",
+  "slug": "follow_pulse",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "registry:macos-notification": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "why": "vision score 6.3 < 7.0: Add a clear entry transition (like a slide-in or scale-up) for the inner card elements instead of just swapping the yellow dot placeholder to the plus icon instantly. | vision score 6.3 < 7.0: Add a clear entry transition (like scaling up or sliding in) for the inner card and its contents instead of popping them in statically.",
+  "tries": 3
  },
  "registry:mk-callout-highlight": {
   "status": "failed",

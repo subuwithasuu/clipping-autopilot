@@ -1,0 +1,2 @@
+- rejected before: vision score N < N
+- rejected before: no eased entrance found
