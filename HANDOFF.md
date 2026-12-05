@@ -46,6 +46,9 @@ Done today: NVIDIA tier (moonshotai/kimi-k3.1-pro, mistralai/mistral-large-4-1t-
 
 # START HERE (updated 2026-12-03, step 1 done) — read this block first, then the rest of the file
 
+## 2026-12-05 growth reels DROPPED
+- Owner dropped them: growth_build false, config/growth.yaml enabled false (comment replies still on), health no longer checks growth_queue. scripts/growth_upload.py + growth_reel.py kept, DISABLED; revisit after the ~Dec 20 checkpoint.
+
 ## 2026-12-05 YouTube Studio hands-off (BUILT, OFF, unproven)
 - ARM cron (arm_cr.sh) runs youtube_backfill.py with YT_STATE=~/yt_state.json (Studio cookies via scripts/export_yt_session.py, mode 600). Uploads <=3/day, posted clips of last 14 days without a YouTube link (incl. FB-only backlog); link -> post_queue.json + submit_queue.json -> arm submit. Logged out -> state/yt_status.json logged_in:false -> needs-you `yt-login`. Flag youtube_studio_upload is NOW TRUE (owner typed approval 2026-12-05, AGENTS.md exception added); ARM no-ops until ~/yt_state.json exists. Was off until owner logs in (real Chrome, studio.youtube.com), runs `export_yt_session.py --profile "Profile N"`, and types the approval sentence in the worker chat; then add the AGENTS.md exception. Risk: Google may reject cookies from the ARM datacenter IP.
 
