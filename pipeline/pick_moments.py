@@ -164,7 +164,7 @@ FREE_PROVIDERS = [
 ]
 
 
-def ask_openai_compat(prompt, schema, name, url, key, model):
+def ask_openai_compat(prompt, schema, name, url, key, model, timeout=60):
     """Any OpenAI-style chat API in JSON mode. The schema goes into the prompt (these APIs ignore Gemini schemas)."""
     import urllib.error
     import urllib.request
@@ -174,7 +174,7 @@ def ask_openai_compat(prompt, schema, name, url, key, model):
     req = urllib.request.Request(url, data=body, headers={"Content-Type": "application/json", "User-Agent": "clip-autopilot/1.0",
                                                          "Authorization": f"Bearer {key}"})
     try:
-        with urllib.request.urlopen(req, timeout=60) as r:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
             out = json.loads(json.loads(r.read())["choices"][0]["message"]["content"])
     except urllib.error.HTTPError as e:                  # the body says why (too large / bad JSON / limit)
         raise RuntimeError(f"HTTP {e.code}: {e.read()[:300]!r}") from None
@@ -205,7 +205,7 @@ def ask_via(prompt, schema, tier, model=None):
         return out
     for name, url, key_env, m in FREE_PROVIDERS:
         if name == tier and os.environ.get(key_env) and (model is None or model == m):
-            return ask_openai_compat(prompt, schema, name, url, os.environ[key_env], m)
+            return ask_openai_compat(prompt, schema, name, url, os.environ[key_env], m, timeout=240)   # explicit best-of/code generation: big models need minutes
     raise RuntimeError(f"tier {tier}/{model} not configured")
 
 
