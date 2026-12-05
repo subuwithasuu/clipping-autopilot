@@ -1,6 +1,5 @@
 {
- "at": "2026-12-05T05:32+00:00",
- "phase": "youtube_login",
+ "at": "2026-12-05T05:33+00:00",
  "results": {
   "pull": "ok",
   "kick": "tick fresh (0.2 h)",
@@ -9,6 +8,9 @@
   "growth": "2 growth reels ready",
   "post_and_submit": "post: {\"nothing_due\": true, \"why\": \"outside posting window\"} | submit: 10:45:47 nothing to submit",
   "grow_anim": "-",
-  "youtube_login": "profile_present"
+  "youtube_login": "profile_present",
+  "health": "2 issue(s):",
+  "daily_report": "not yet",
+  "alerts": "1 owner alert(s) active"
  }
 }
