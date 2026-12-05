@@ -379,7 +379,7 @@ Creator (the person we promote): {who}. {about}
 Campaign: {rules.get("campaign", {}).get("name", "")}. Banned: {banned or "misleading edits, fake quotes"}.
 Never hurt the creator's reputation. Audience: {audience}.
 
-Find the {nn} best standalone clips ({clip['min_seconds']}-60 seconds, ideally 30-50s) where {who.upper()} is
+Find the {nn} best standalone clips ({clip['min_seconds']}-60 seconds, ideally 18-35s: our 38 s clips kept only 4-21% of viewers, shorter ones hold better; end on a punchline or an opinion that invites a reply) where {who.upper()} is
 speaking (skip other speakers' monologues). They must not overlap. Score each 1-10 on: hook strength of its single strongest line, complete
 point/story, energy, quotable line, surprise (without being misleading).
 For each clip (ALL times as total seconds from the start, e.g. 12:30.50 -> 750.5):
