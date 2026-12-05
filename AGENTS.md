@@ -20,6 +20,8 @@ Hard rules (owner's, never break them):
   server (ubuntu@137.23.40.119) for Content Rewards browser steps (Drafts read-only checks, draft upload, link submit). Never copied elsewhere, never committed or printed.
   Owner-approved exception (2026-12-05, typed in chat): scripts/youtube_backfill.py may upload the owner's posted clips to YouTube Studio (channel scalemindsetdaily) from the Oracle ARM server
   using exported Studio cookies (Google + YouTube cookies only, from the owner's real Chrome via scripts/export_yt_session.py, ARM file ~/yt_state.json mode 600, never printed/committed), inside 16:30-04:30 IST, max 3 per day. Config youtube_studio_upload.
+  Owner-approved exception (2026-12-05, typed in chat): the ARM route for YouTube upload failed (Google 'Verify that it's you' on the datacenter IP), so scripts/youtube_backfill.py may instead run on the owner's Mac (residential IP)
+  with the same Studio cookies exported from the owner's real Chrome (Google + YouTube cookies only, ~/Library/Application Support/ClippingAutopilot/yt_state.json mode 600, never printed/committed), same limits: inside 16:30-04:30 IST, max 3 per day. The ARM no longer uploads.
 - Audit any GitHub tool (README, licence, scripts) before installing: scripts/tool_scout.py.
 - Talk to the owner in short, plain English; batch their steps; don't drop the plan when they ask a question.
 

@@ -46,6 +46,9 @@ Done today: NVIDIA tier (moonshotai/kimi-k3.1-pro, mistralai/mistral-large-4-1t-
 
 # START HERE (updated 2026-12-03, step 1 done) — read this block first, then the rest of the file
 
+## 2026-12-05 YouTube upload moved to the MAC (owner approved, flag ON)
+- Owner typed approval for the Mac route; AGENTS.md exception added. mac_helper exports Studio cookies from real Chrome 'Default' to ~/Library/Application Support/ClippingAutopilot/yt_state.json (refresh every 2 days) and runs youtube_backfill with YT_STATE. ARM no longer uploads. Google 'Verify that it's you' is detected -> yt-login issue. First real upload: see table below.
+
 ## 2026-12-05 YouTube ARM upload BLOCKED by Google (flag back OFF)
 - ARM got through login, UA, channel chooser and uploaded the file as a DRAFT (boxabl_8JMrfSFQdpo_443, wojo_clip_2 attempts: stray drafts may exist in Studio, owner can delete), then Google shows "Verify that it's you" (new datacenter IP). Cannot be automated or bypassed. Flag youtube_studio_upload set false so no more drafts. Options: owner approves a Mac-side upload (residential IP, same cookies, Playwright chromium + YT_STATE) as a new AGENTS.md exception, or give up on YouTube.
 

@@ -117,6 +117,9 @@ def _upload(ctx, page, file: str, title: str, description: str) -> str:
                 page.goto(UPLOAD, wait_until="domcontentloaded")
                 page.wait_for_timeout(5000)
         page.set_input_files("input[type=file]", file)
+        page.wait_for_timeout(8000)
+        if page.get_by_text("Verify that it's you").count():       # Google security challenge: never automated; the video stays a draft
+            mark(False); raise RuntimeError("LOGIN: Google asks to verify it's you")
         title_box = page.locator("#title-textarea #textbox, ytcp-social-suggestions-textbox#title-textarea #textbox").first
         title_box.wait_for(timeout=120000)
         title_box.click(); page.keyboard.press("ControlOrMeta+A"); page.keyboard.type(title[:100], delay=8)

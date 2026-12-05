@@ -10,6 +10,7 @@ HOST = os.environ.get("ARM_HOST", "ubuntu@137.23.40.119")
 KEY = str(Path.home() / ".ssh" / "oracle_free")
 CHROME = Path.home() / "Library" / "Application Support" / "Google" / "Chrome"
 KEEP = ("google.", "youtube.")
+LOCAL = Path.home() / "Library" / "Application Support" / "ClippingAutopilot" / "yt_state.json"
 
 
 def profiles():
@@ -22,7 +23,7 @@ def profiles():
 
 def main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--list", action="store_true"); ap.add_argument("--profile", default=os.environ.get("YT_PROFILE", "Default"))
+    ap.add_argument("--list", action="store_true"); ap.add_argument("--local", action="store_true", help="write the cookie file for the Mac helper instead of the ARM"); ap.add_argument("--profile", default=os.environ.get("YT_PROFILE", "Default"))
     a = ap.parse_args()
     if a.list:
         for n, name, em in profiles():
@@ -39,6 +40,9 @@ def main() -> int:
         f = Path(d) / "yt_state.json"
         os.umask(0o077)
         f.write_text(json.dumps({"cookies": ck, "origins": []}))
+        if a.local:
+            dst = LOCAL; dst.parent.mkdir(parents=True, exist_ok=True); dst.write_text(f.read_text()); dst.chmod(0o600)
+            print(f"exported {len(ck)} cookies from {a.profile} to {dst.name} (Mac)"); return 0
         r = subprocess.run(["scp", "-q", "-i", KEY, str(f), f"{HOST}:~/yt_state.json.new"], capture_output=True, text=True)
         if r.returncode:
             print(f"scp failed: {r.stderr[-150:]}"); return 1
