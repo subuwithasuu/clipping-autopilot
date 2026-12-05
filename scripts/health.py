@@ -257,6 +257,12 @@ def run_checks(local: bool) -> list[dict]:
         if ep.exists() and "must be granted" in ep.read_text() or (ep.exists() and "permission" in ep.read_text().lower()):
             add("engage-perms", "you", "Comment replies need 2 more permissions",
                 "instagram_manage_comments + pages_manage_engagement", "zsh scripts/owner_setup.zsh meta")
+        for qn in ("post_queue.json", "growth_queue.json"):
+            qq = json.loads((st / qn).read_text()) if (st / qn).exists() else []
+            bad = [x["id"] for x in qq if x.get("status") == "post_failed"]
+            if bad:
+                add("post-failed", "you", "A clip could not be posted (2 tries)", ", ".join(bad[:4]),
+                    "Open Actions > 'Post clip now' and read the failed run (Instagram/Facebook error). The clip stays queued as post_failed.")
         for qn in ("post_queue.json", "draft_queue.json"):
             q = json.loads((st / qn).read_text()) if (st / qn).exists() else []
             def created(x):

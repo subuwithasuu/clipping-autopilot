@@ -139,6 +139,16 @@ def main() -> int:
     if a.dry_run:
         print(json.dumps({"would_post": item["id"], "campaign": item["campaign"]})); return 0
     links = post_meta(item)
+    if not links:                           # the post workflow failed (e.g. Instagram rejected the file): NOT posted. Retry next tick, give up after 2.
+        qf = STATE / ("post_queue.json" if item["kind"] == "campaign" else "growth_queue.json")
+        q = load(qf, [])
+        for x in q:
+            if x["id"] == item["id"]:
+                x["post_fails"] = x.get("post_fails", 0) + 1
+                x["status"] = "post_failed" if x["post_fails"] >= 2 else x["status"]
+        qf.write_text(json.dumps(q, indent=1))
+        print(json.dumps({"id": item["id"], "post_failed": True, "note": "no links came back from the post workflow"}))
+        return 1
     yt_failed = False
     acfg = yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text())
     api = (ROOT / "secrets" / "youtube_token.json").exists() and acfg.get("youtube_api_upload")   # only after Google's audit
