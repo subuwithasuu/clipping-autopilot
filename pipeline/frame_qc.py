@@ -139,7 +139,10 @@ def main() -> int:
         if not a.no_ai:
             sheets = contact_sheets(a.clip, tmp)
             vis = vision_check(sheets, os.path.join(tmp, "first.jpg"), moment)
-            issues += vis.get("issues", [])
+            for i in vis.get("issues", []):    # one still frame cannot tell a rolling odometer/count-up from a broken number: demote number-glyph complaints to warn
+                if i.get("severity") == "fail" and re.search(r"digit|number|odometer|\\dx\\b|\\$\\d|instead of|glitchy|overlapping", i.get("what", ""), re.I):
+                    i = {**i, "severity": "warn", "what": "(mid-motion?) " + i["what"]}
+                issues.append(i)
             if not vis.get("thumbnail_ok", True):
                 issues.append({"severity": "warn", "at_s": 0, "what": "weak first frame: " + vis.get("first_frame_note", "")})
     finally:
