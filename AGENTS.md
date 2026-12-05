@@ -14,7 +14,7 @@ Hard rules (owner's, never break them):
   Owner-approved exception (2026-12-04): recurring READ-ONLY Instagram trend viewing from the owner's Mac via scripts/ig_trends.py: weekly,
   only inside 17:00-04:00 IST, >= 3 s between actions (it waits 8-15 s), never follow/like/save/comment/post, stop on any 429 and back off 24 h.
   Owner-approved exception (2026-12-05): the cloud may download YouTube SOURCE videos (never post, never log in to any account) through the owner's
-  IPRoyal residential proxy, only as a fallback after the bot check, only the needed clip range (--download-sections), secret IPROYAL_PROXY set by the owner,
+  IPRoyal residential proxy, as the PRIMARY route since the owner's widening on 2026-12-05 (typed in chat; config youtube_proxy_primary), only the needed clip range (--download-sections), secret IPROYAL_PROXY set by the owner,
   hard budget 2.3 GB total (stop at 90%, state/proxy_budget.json, needs-you issue). No reactivation, auto top-up or purchase of the plan.
   Owner-approved exception (2026-12-05, typed in chat): the Content Rewards login session (cookies for contentrewards.com only, mode 600) may live on the Oracle ARM
   server (ubuntu@137.23.40.119) for Content Rewards browser steps (Drafts read-only checks, draft upload, link submit). Never copied elsewhere, never committed or printed.
