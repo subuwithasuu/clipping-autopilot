@@ -93,9 +93,9 @@ def problems() -> list[dict]:
                                "autopilot submits it to Content Rewards and closes this issue."})
     cs = ROOT / "state" / "cr_status.json"
     if cs.exists() and not json.loads(cs.read_text()).get("logged_in", True):
-        out.append({"id": "cr-login", "title": "Content Rewards helper is logged out",
-                    "detail": "The helper Chrome window can't see your account, so link submitting is paused.",
-                    "fix": "On the Mac, Terminal: cd ~/pro\\ edit/clipping-autopilot && .venv/bin/python "
+        out.append({"id": "cr-login", "title": "Refresh the Content Rewards session on the Mac",
+                    "detail": "The Content Rewards login (on the ARM server) is logged out, so draft upload and link submitting are paused. The Mac helper copies fresh cookies to the ARM when it is next open IF the Mac profile is still logged in.",
+                    "fix": "Only if this stays open after the next Mac run: on the Mac, Terminal: cd ~/pro\\ edit/clipping-autopilot && .venv/bin/python "
                            "scripts/cr_helper.py --login  (log in in the window that opens)."})
     seen, uniq = set(), []
     for i in out:

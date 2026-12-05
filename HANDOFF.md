@@ -1,5 +1,8 @@
 # 2026-12-05 later: dopamine-loop line added to picker, edit-plan and hook-critic prompts; join alerts now only fit>=0.8 or rising-topic campaigns with a "Why:" line (state: no current campaign qualifies, so no issue). claude-mem wiring dropped and Obscura probe skipped per owner. Draft upload live check = tonight's first in-window helper run.
 
+**2026-12-05 ARM Content Rewards LIVE:** cr_on_arm: true. The ARM server (cron */30, scripts/arm_cr.sh, window 16:30-04:30 IST gate) runs drafts -> post_next -> submit with saved cookies (CR_STATE=~/cr_state.json), pushes state. PROVEN: real draft upload for jason-wojo_2B4NCIx-E18_1704 from the ARM (status draft_pending; picks IG+FB accounts in the dialog). NOT yet proven: link submit from the ARM (waits for the next posted clip). Mac now only: YouTube source fetch, post_next --growth-only (growth files live on the Mac), export_cr_session.py when cr_status says logged out. Expired cookies -> needs-you "Refresh the Content Rewards session on the Mac".
+
+
 **2026-12-05 3-day review PROVEN:** .github/workflows/review-3d.yml (cron every 3 days) -> scripts/review3.py: free VLM judges frames of weakest vs strongest reels by avg_watch_ms; writes state/diagnosis.md + state/review_rules.md (pick_moments.py reads it); one needs-you issue only if "SYSTEMATIC: yes". Run 47524871258 judged 2 weak / 2 strong, 4 rules. Still queued: learning loop (state/brain.json, templates, style recipes, variants, early signals), claude-free 401 debug, ARM CR go-live (needs owner `gh auth login` on ARM).
 
 
