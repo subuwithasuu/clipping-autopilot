@@ -87,6 +87,17 @@ def beat(res: dict, phase: str) -> None:
     f.write_text(json.dumps({"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "phase": phase, "results": res}, indent=1))
 
 
+def grow_anim() -> str:
+    """Once a day on the Mac: grow_animations best-of-3 through OmniRoute (kimi/glm/deepseek answer in seconds; the free cloud tiers were overloaded/429)."""
+    stamp = ROOT / "work" / "grow_anim.txt"
+    if stamp.exists() and time.time() - stamp.stat().st_mtime < 20 * 3600:
+        return "done today"
+    stamp.parent.mkdir(exist_ok=True); stamp.write_text("x")
+    r = sh([PY, "scripts/grow_animations.py", "--max", "3"], timeout=3600)
+    built = [ln for ln in r.stdout.splitlines() if ln.startswith("built ")]
+    return f"{len(built)} built: " + "; ".join(b[:60] for b in built) if built else (r.stdout.strip().splitlines() or ["-"])[-1][:150]
+
+
 def keepalive() -> str:
     """Weekly low-volume visit so the spare YouTube profile's cookies do not go stale (inside the browser window only).
     Opens ONE background tab in Chrome 'Profile 2'; no clicks, no typing, no login automation."""
@@ -223,6 +234,8 @@ def main() -> int:
                                             .splitlines() or ["-"])[-1], res)
     if browser_ok:                                                      # logged in -> full pass, otherwise guest mode (ig_trends.py decides)
         step("ig_trends", lambda: (sh([PY, "scripts/ig_trends.py"], timeout=900).stdout.strip().splitlines() or ["-"])[-1], res)
+    if on_ac:
+        step("grow_anim", grow_anim, res)
     if browser_ok:
         step("keepalive", keepalive, res)
     step("youtube_login", youtube_login, res)
