@@ -9,13 +9,14 @@
  },
  "registry:ai-answer-rank": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "why": "vision score 3.7 < 7.0: Add actual animation between the frames, as the current sequence is static and shows no movement.",
+  "tries": 4
  },
  "registry:bar-chart-race": {
-  "status": "failed",
-  "why": "vision score 6.0 < 7.0: Change Item 3's bar fill or value text color so the white '40' is readable against the white bar",
-  "tries": 3
+  "status": "built",
+  "slug": "overtake_race",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "registry:data-chart": {
   "status": "built",
@@ -49,23 +50,25 @@
  },
  "registry:macos-notification": {
   "status": "failed",
-  "why": "vision score 6.3 < 7.0: Add a clear entry transition (like a slide-in or scale-up) for the inner card elements instead of just swapping the yellow dot placeholder to the plus icon instantly. | vision score 6.3 < 7.0: Add a clear entry transition (like scaling up or sliding in) for the inner card and its contents instead of popping them in statically.",
-  "tries": 3
+  "why": "vision score 5.3 < 7.0: Remove the redundant 'Test headline' text at the top since it duplicates the animated text appearing inside the box.",
+  "tries": 6
  },
  "registry:mk-callout-highlight": {
-  "status": "failed",
-  "why": "vision score 4.7 < 7.0: Ensure elements stay within the bounded container instead of overflowing the edges, and maintain a consistent background card style across items.",
-  "tries": 2
+  "status": "built",
+  "slug": "word_sweep_scan",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "registry:mk-clone-wall-transition": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 4
  },
  "registry:mk-line-graph": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "status": "built",
+  "slug": "signal_rise",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "registry:mk-specs-list": {
   "status": "built",
@@ -75,8 +78,8 @@
  },
  "registry:north-korea-locked-down": {
   "status": "failed",
-  "why": "vision score 3.3 < 7.0: Remove placeholder text ('Item 0', 'Item 1') and replace the static low-contrast shape with dynamic, high-contrast geographic or graphical elements.",
-  "tries": 1
+  "why": "vision score 7.3 below the library median 7.7 (quality ratchet): Add an entrance animation and drop shadow to the 'Kicker' text in the final frame to match the polish and hierarchy of the rest of the graphic.",
+  "tries": 2
  },
  "registry:nyc-paris-flight": {
   "status": "failed",

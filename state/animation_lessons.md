@@ -1,2 +1,5 @@
 - rejected before: vision score N < N
 - rejected before: no eased entrance found
+- rejected before: forbidden construct (script/img/http/random/timer/rAF)
+- rejected before: nothing moves
+- rejected before: vision score N below the library median N (quality ratchet)
