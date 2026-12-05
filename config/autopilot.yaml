@@ -9,7 +9,7 @@ youtube_api_upload: false  # true only AFTER Google approves the YouTube API aud
 youtube_manual_fallback: false  # true = open a needs-you issue so the owner uploads each clip to YouTube from the phone. OFF: owner wants zero manual work (YouTube waits for the API audit)
 
 mac_short: true   # owner 2026-12-05: Mac only fetches YouTube sources (up to 8) + does the Content Rewards batch, posts due clips, then opens a 'Mac done' issue; no produce/growth/ig_trends there
-youtube_proxy_fallback: false  # BLOCKED until the owner approves in chat: cloud YouTube download via the IPRoyal proxy (secret IPROYAL_PROXY, budget state/proxy_budget.json)
+youtube_proxy_fallback: true  # owner approved 2026-12-05 (AGENTS.md exception): cloud YouTube download via the IPRoyal proxy (secret IPROYAL_PROXY, budget state/proxy_budget.json)
 
 # Mac availability (IST, set by owner 2026-12-04). ONE place for the window: read via scripts/window.py.
 mac_on_ist: "16:30-04:30"          # Mac is on + plugged in: "Mac helper not seen" alerts only inside this

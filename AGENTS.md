@@ -13,6 +13,9 @@ Hard rules (owner's, never break them):
 - No scraping/bots beyond what the owner approved (Content Rewards via cr_helper.py, slowly). Official APIs only.
   Owner-approved exception (2026-12-04): recurring READ-ONLY Instagram trend viewing from the owner's Mac via scripts/ig_trends.py: weekly,
   only inside 17:00-04:00 IST, >= 3 s between actions (it waits 8-15 s), never follow/like/save/comment/post, stop on any 429 and back off 24 h.
+  Owner-approved exception (2026-12-05): the cloud may download YouTube SOURCE videos (never post, never log in to any account) through the owner's
+  IPRoyal residential proxy, only as a fallback after the bot check, only the needed clip range (--download-sections), secret IPROYAL_PROXY set by the owner,
+  hard budget 2.3 GB total (stop at 90%, state/proxy_budget.json, needs-you issue). No reactivation, auto top-up or purchase of the plan.
 - Audit any GitHub tool (README, licence, scripts) before installing: scripts/tool_scout.py.
 - Talk to the owner in short, plain English; batch their steps; don't drop the plan when they ask a question.
 
