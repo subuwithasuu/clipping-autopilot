@@ -253,6 +253,8 @@ def main() -> int:
         cs = json.loads((ROOT / "state" / "cr_status.json").read_text()) if (ROOT / "state" / "cr_status.json").exists() else {}
         if cs.get("logged_in") is False:                # ARM cookies expired: export fresh ones (cookies only, no network)
             step("export_cr_session", lambda: (sh([PY, "scripts/export_cr_session.py"]).stdout.strip() or "failed")[:120], res)
+    if sw.get("posting") and arm:
+        step("post_growth", lambda: (sh([PY, "scripts/post_next.py", "--growth-only"], timeout=2400).stdout.strip().splitlines() or ["-"])[-1][:200], res)
     if sw.get("posting") and not arm:
         step("post_and_submit", post_and_submit, res)
         if browser_ok:                                  # Content Rewards browser job: only 17:00-04:00 IST

@@ -111,6 +111,7 @@ def post_meta(item: dict) -> dict:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--force", action="store_true")
+    ap.add_argument("--growth-only", action="store_true", help="Mac when Content Rewards runs on the ARM: only our own growth Reels (their files live on the Mac)")
     a = ap.parse_args()
     cfg = yaml.safe_load((ROOT / "config" / "posting.yaml").read_text())
     growth = yaml.safe_load((ROOT / "config" / "growth.yaml").read_text())
@@ -128,9 +129,9 @@ def main() -> int:
         posted_ids |= {r["clip_id"] for r in csv.DictReader(open(f, encoding="utf-8"))}
     pq = [x for x in load(STATE / "post_queue.json", []) if x["id"] not in posted_ids]
     gq = [x for x in load(STATE / "growth_queue.json", []) if x["id"] not in posted_ids]
-    item = next(({**x, "kind": "campaign"} for x in pq if x["status"] in ("ready", "approved")), None)
+    item = None if a.growth_only else next(({**x, "kind": "campaign"} for x in pq if x["status"] in ("ready", "approved")), None)
     if not item and growth.get("enabled"):
-        g = next((x for x in gq if x["status"] == "ready"), None)
+        g = next((x for x in gq if x["status"] == "ready" and ((ROOT / x["file"]).exists() or Path(x["file"]).exists() or x.get("uploaded"))), None)   # growth files live on the Mac: skip them elsewhere
         if g:
             item = {**g, "kind": "growth", "campaign": "_growth",
                     "caption": Path(g["caption_file"]).read_text() if Path(g["caption_file"]).exists() else g["hook"]}
