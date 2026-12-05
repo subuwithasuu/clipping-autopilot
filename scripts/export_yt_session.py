@@ -30,7 +30,7 @@ def main() -> int:
         return 0
     from yt_dlp.cookies import extract_cookies_from_browser
     jar = extract_cookies_from_browser("chrome", profile=a.profile)
-    ck = [{"name": c.name, "value": c.value, "domain": c.domain, "path": c.path or "/", "expires": c.expires if c.expires else -1,
+    ck = [{"name": c.name, "value": c.value, "domain": c.domain, "path": c.path or "/", "expires": int(c.expires) if c.expires and 0 < c.expires < 2e10 else -1,
            "httpOnly": bool(c.has_nonstandard_attr("HttpOnly")), "secure": bool(c.secure), "sameSite": "Lax"}
           for c in jar if any(k in c.domain for k in KEEP)]
     if not any(c["name"] in ("SID", "__Secure-1PSID") for c in ck):

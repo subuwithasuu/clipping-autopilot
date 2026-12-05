@@ -26,7 +26,11 @@ UPLOAD = f"https://studio.youtube.com/channel/{CHANNEL}/videos/upload?d=ud"
 
 def browser(p, headless=False):
     if os.environ.get("YT_STATE"):                  # Oracle ARM: saved Studio cookies (exported by export_yt_session.py), no Chrome profile
-        return p.chromium.launch(headless=True).new_context(storage_state=os.environ["YT_STATE"], viewport={"width": 1400, "height": 950})
+        st = json.loads(Path(os.environ["YT_STATE"]).read_text())
+        for c in st["cookies"]:                      # Playwright accepts only -1 or a positive unix second
+            e = c.get("expires")
+            c["expires"] = int(e) if isinstance(e, (int, float)) and 0 < e < 2e10 else -1
+        return p.chromium.launch(headless=True).new_context(storage_state=st, viewport={"width": 1400, "height": 950})
     PROFILE.mkdir(parents=True, exist_ok=True)
     return p.chromium.launch_persistent_context(str(PROFILE), channel="chrome", headless=headless,
                                                 viewport={"width": 1400, "height": 950})
