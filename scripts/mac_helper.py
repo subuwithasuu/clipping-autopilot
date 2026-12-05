@@ -244,7 +244,7 @@ def main() -> int:
     step("alerts", lambda: (sh([PY, "scripts/alert_issues.py"]).stdout.strip().splitlines() or ["-"])[-1], res)
     (ROOT / "state" / "mac_heartbeat.json").write_text(json.dumps(
         {"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "results": res}, indent=1))
-    sh(["git", "add", "state/", "campaigns/"])
+    sh(["git", "add", "state/", "campaigns/", "pipeline/custom_beats/"])
     if sh(["git", "diff", "--cached", "--quiet"]).returncode:
         sh(["git", "-c", "user.name=subuwithasuu", "-c", "user.email=subuwithasuu@users.noreply.github.com",
             "commit", "-q", "-m", "mac helper: state"])

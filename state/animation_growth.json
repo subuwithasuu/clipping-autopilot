@@ -47,6 +47,16 @@
  "registry:macos-notification": {
   "status": "failed",
   "why": "no candidate produced",
+  "tries": 2
+ },
+ "registry:mk-callout-highlight": {
+  "status": "failed",
+  "why": "vision score 4.0 < 7.0: Increase the contrast of the 'Kicker 10 20 30 40' text by using a darker color or white, as it is currently unreadable against the light blue banner.",
+  "tries": 1
+ },
+ "registry:mk-clone-wall-transition": {
+  "status": "failed",
+  "why": "no candidate produced",
   "tries": 1
  }
 }
