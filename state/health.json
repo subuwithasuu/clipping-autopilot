@@ -1,6 +1,21 @@
 {
- "checked": "2026-12-05T14:01+00:00",
+ "checked": "2026-12-05T20:22+00:00",
  "where": "github",
- "ok": true,
- "issues": []
+ "ok": false,
+ "issues": [
+  {
+   "id": "mac-helper-silent",
+   "who": "you",
+   "title": "Mac offline or asleep",
+   "detail": "Mac was offline or asleep since 21:01 IST (4.9 h of the 16:30-04:30 window with no sign of life)",
+   "fix": "Open the lid, plug in the charger and check Wi-Fi. Nothing to type: the helper restarts itself within 30 min and this issue closes itself."
+  },
+  {
+   "id": "youtube-upload",
+   "who": "auto",
+   "title": "YouTube helper upload failed",
+   "detail": "2026-12-05T15:07:26.611636+00:00 boxabl_8JMrfSFQdpo_443: led and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <tp-yt-i",
+   "fix": "If it says LOGIN: run .venv/bin/python scripts/youtube_upload.py --login once. Otherwise fix the selectors in scripts/youtube_upload.py (the posting task uploaded that clip by hand)"
+  }
+ ]
 }
