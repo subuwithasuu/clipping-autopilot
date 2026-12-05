@@ -10,22 +10,39 @@
 #   split          top graphic / bottom speaker (only when a campaign or the content needs both all the time)
 half_life_days: 21
 formats:
-- id: hook_kinetic_then_face
-  name: Kinetic hook, then face
-  trend_score: 0.701
-  source: seed
-  last_seen: 2026-11-29
-  when: any clip with a strong one-line hook
-  recipe: 0-1.8s kinetic_text of the hook line (works muted) -> speaker_full; every 5-8s a graphic_full or speaker_card
-    beat when a number, list or contrast is said; last 2s speaker_full on the loop line
 - id: explainer_cutaways
   name: Talking head with full-screen explainer cutaways
-  trend_score: 0.701
+  trend_score: 1.0
   source: seed
-  last_seen: 2026-11-29
+  last_seen: '2026-12-05'
   when: the speaker explains a mechanism, process, or numbers
   recipe: speaker_full most of the time; each concept gets a 1.5-3s graphic_full (flow, compare, stat) while the
     voice continues; never more than 8s without a visual change
+  evidence:
+  - https://www.youtube.com/shorts/k-vO0dfW1ic
+  - https://www.youtube.com/shorts/rGs_UyfJ5nA
+  - https://www.youtube.com/shorts/3FEL6T9ojhc
+- id: rapid_punchline_chain
+  name: Rapid-Fire Multi-Speaker Punchline Chain
+  trend_score: 0.65
+  source: trend_scout
+  added: '2026-12-05'
+  last_seen: '2026-12-05'
+  when: Use when cutting comedy or banter podcast clips that rely on fast comedic timing and multiple speakers.
+  recipe: speaker_full cuts every second matching punchlines with audio stings and centered kinetic captions.
+  evidence:
+  - https://www.youtube.com/shorts/8FXK3Rm_V1Y
+- id: animated_visual_metaphors
+  name: Podcast Interview with Animated Visual Metaphors
+  trend_score: 0.65
+  source: trend_scout
+  added: '2026-12-05'
+  last_seen: '2026-12-05'
+  when: Use when breaking down a list of tips, rules, or hiring criteria that benefit from visual illustrations.
+  recipe: speaker_full for intro hook, cut to graphic_full showing illustrated concepts during core explanation,
+    return to speaker_card with background props for emphasis, and speaker_full for conclusion.
+  evidence:
+  - https://www.youtube.com/shorts/zg-clhoO3HQ
 - id: pip_breakdown
   name: Graphic breakdown with speaker in picture-in-picture
   trend_score: 0.6
@@ -40,6 +57,25 @@ formats:
   when: the clip contains a surprising number or money figure
   recipe: open with graphic_full of the number (odometer) for 1.5s, then speaker_full saying it; repeat the number
     as a speaker_card when it is mentioned again
+- id: hook_kinetic_then_face
+  name: Kinetic hook, then face
+  trend_score: 0.575
+  source: seed
+  last_seen: 2026-11-29
+  when: any clip with a strong one-line hook
+  recipe: 0-1.8s kinetic_text of the hook line (works muted) -> speaker_full; every 5-8s a graphic_full or speaker_card
+    beat when a number, list or contrast is said; last 2s speaker_full on the loop line
+- id: headline_banner
+  name: Persistent headline banner
+  trend_score: 0.566
+  source: web
+  added: 2026-11-29
+  last_seen: '2026-12-05'
+  when: story or opinion clips where context helps a viewer who lands mid-clip
+  recipe: speaker_full for the whole clip with a speaker_card pinned at the top (below the top 12% safe zone) holding
+    one bold POV/headline line; captions as usual; graphic beats keep the banner visible
+  evidence:
+  - https://www.youtube.com/shorts/pIGDRClxS_w
 - id: split_info_panel
   name: Split screen info panel
   trend_score: 0.35
@@ -48,7 +84,7 @@ formats:
   recipe: split for the whole clip; panel beats every 2-3s
 - id: tiny_text_zoom_hook
   name: Small text zoom hook
-  trend_score: 0.263
+  trend_score: 0.216
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29
@@ -57,25 +93,16 @@ formats:
     then speaker_full; normal cutaways after
 - id: question_title_open
   name: Big question title open
-  trend_score: 0.263
+  trend_score: 0.216
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29
   when: the clip answers a clear why/how question (searchable keyword in the question)
   recipe: 0-2s graphic_full or kinetic_text with a huge "WHY ...?" question; cut to speaker_full answering; explainer
     graphic_full beats on each reason; end speaker_full on the answer line
-- id: headline_banner
-  name: Persistent headline banner
-  trend_score: 0.263
-  source: web
-  added: 2026-11-29
-  last_seen: 2026-11-29
-  when: story or opinion clips where context helps a viewer who lands mid-clip
-  recipe: speaker_full for the whole clip with a speaker_card pinned at the top (below the top 12% safe zone) holding
-    one bold POV/headline line; captions as usual; graphic beats keep the banner visible
 - id: score_meter
   name: Score meter that moves
-  trend_score: 0.263
+  trend_score: 0.216
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29
