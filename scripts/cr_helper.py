@@ -51,6 +51,8 @@ def load(p: Path, d):
 
 
 def browser(p, headless=False):
+    if os.environ.get("CR_STATE"):                 # Oracle ARM server: saved login cookies (owner-approved 2026-12-05), no persistent Chrome profile
+        return p.chromium.launch(headless=True).new_context(storage_state=os.environ["CR_STATE"], viewport={"width": 1400, "height": 950})
     PROFILE.mkdir(parents=True, exist_ok=True)
     ch = os.environ.get("CR_CHANNEL", "chrome")
     return p.chromium.launch_persistent_context(str(PROFILE), **({"channel": ch} if ch else {}), headless=headless or os.environ.get("CR_HEADLESS") == "1",

@@ -242,7 +242,12 @@ def main() -> int:
         step("produce", produce, res)
     if sw.get("growth_build") and on_ac and not short:
         step("growth", growth, res)
-    if sw.get("posting"):
+    arm = bool(sw.get("cr_on_arm"))                   # Content Rewards browser steps run on the Oracle ARM server (scripts/arm_cr.sh)
+    if arm and browser_ok:
+        cs = json.loads((ROOT / "state" / "cr_status.json").read_text()) if (ROOT / "state" / "cr_status.json").exists() else {}
+        if cs.get("logged_in") is False:                # ARM cookies expired: export fresh ones (cookies only, no network)
+            step("export_cr_session", lambda: (sh([PY, "scripts/export_cr_session.py"]).stdout.strip() or "failed")[:120], res)
+    if sw.get("posting") and not arm:
         step("post_and_submit", post_and_submit, res)
         if browser_ok:                                  # Content Rewards browser job: only 17:00-04:00 IST
             step("drafts", drafts, res)
