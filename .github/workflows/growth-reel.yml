@@ -2,7 +2,9 @@ name: Growth reel
 # Builds one faceless growth Reel in the cloud (no Mac): script (Gemini) + Kokoro voice + HyperFrames render + QC, uploads to release `growth`,
 # queues it in state/growth_queue.json. Posting stays in post_next.py (US windows, config/growth.yaml enabled). Daily; skips when 2 are already ready.
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      force: {description: "Build even if 2 reels are ready (test)", type: boolean, default: false}
   schedule: [{cron: "20 3 * * *"}]
 permissions:
   contents: write
@@ -20,7 +22,7 @@ jobs:
         run: |
           grep -qE '^growth_build: *true' config/autopilot.yaml || { echo "growth_build is off"; exit 0; }
           n=$(python3 -c "import json,os;q=json.load(open('state/growth_queue.json')) if os.path.exists('state/growth_queue.json') else [];print(sum(1 for x in q if x.get('status')=='ready'))")
-          [ "$n" -lt 2 ] && echo "on=1" >> $GITHUB_OUTPUT || echo "$n reels already ready"
+          { [ "$n" -lt 2 ] || [ "${{ inputs.force }}" = "true" ]; } && echo "on=1" >> $GITHUB_OUTPUT || echo "$n reels already ready"
       - uses: actions/setup-python@v5
         if: steps.sw.outputs.on
         with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements-cloud.txt}
