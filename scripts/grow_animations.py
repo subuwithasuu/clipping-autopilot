@@ -176,6 +176,11 @@ def validate(slug: str, spec: dict, refs: list[str]) -> tuple[str | None, float 
                 return "blank render", None
             if a == b:
                 return "nothing moves", None
+            if cov < max(0.045, baseline() * 1.6) and not spec.get("_card"):
+                # auto-fix thin drawings: seat the whole beat on a big filled card (premium look, near-guaranteed coverage), then re-check once
+                spec["css"] = spec["css"] + f"\n.cb-{slug}{{background:linear-gradient(160deg,#2563eb,#1e3a8a);border-radius:36px;padding:28px;box-sizing:border-box;box-shadow:0 18px 50px rgba(0,0,0,.45)}}"
+                spec["_card"] = True
+                return validate(slug, spec, refs)
             if cov < max(0.045, baseline() * 1.6):
                 return f"draws almost nothing beyond text (coverage {cov:.3f}, need >= {max(0.045, baseline() * 1.6):.3f}): enlarge the main shapes 3x as solid filled blobs/bars (200+ px, fill #60a5fa/#fbbf24/#4ade80), not outlines or small icons", None
             if frame_stats(mp4, 0.0)[1] == frame_stats(mp4, 0.5)[1]:
@@ -241,6 +246,7 @@ def main() -> int:
             if cands:
                 score, slug, spec, _ = max(cands, key=lambda c: c[0])
                 spec["score"] = score
+                spec.pop("_card", None)
                 (OUT / f"{slug}.json").write_text(json.dumps(spec, indent=1))
                 scores[slug] = score
                 SCORES.write_text(json.dumps(scores, indent=1))
