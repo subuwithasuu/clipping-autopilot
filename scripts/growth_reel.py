@@ -257,4 +257,14 @@ def main() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    # a failed 360p preview gate (e.g. wrong stat text) wastes only this topic: write a fresh script, up to 3 builds
+    for _try in range(3):
+        os.environ.pop("_GATE_RETRY", None)
+        if _try:
+            os.environ.pop("CLIP_STYLE", None)
+        try:
+            sys.exit(main())
+        except RuntimeError as e:
+            if "preview gate" not in str(e) or _try == 2:
+                raise
+            print(f"build {_try + 1} failed the preview gate, writing a new script")
