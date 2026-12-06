@@ -191,18 +191,37 @@ def youtube_login() -> str:
     return status
 
 
-def mac_done(res: dict) -> str:
-    """Short-window mode: tell the owner they can close the lid (one needs-you issue per IST day; closes itself the next day)."""
-    day = datetime.now(ZoneInfo("Asia/Kolkata")).strftime("%Y-%m-%d")
+def day_summary(day: str) -> str:
+    """3 lines for the owner: clips posted today, links submitted, open needs-you issues (all local files + one gh count)."""
+    ist = ZoneInfo("Asia/Kolkata")
+    pq = json.loads((ROOT / "state" / "post_queue.json").read_text()) if (ROOT / "state" / "post_queue.json").exists() else []
+    sq = json.loads((ROOT / "state" / "submit_queue.json").read_text()) if (ROOT / "state" / "submit_queue.json").exists() else []
+    posted = [x for x in pq if x.get("posted_at") and datetime.fromisoformat(x["posted_at"].replace("Z", "+00:00")).astimezone(ist).strftime("%Y-%m-%d") == day]
+    left = sum(1 for x in sq if x.get("status") == "pending")
+    need = sh(["gh", "issue", "list", "-R", REPO, "--label", "needs-you", "--state", "open", "--json", "number", "-q", "length"]).stdout.strip() or "?"
+    return f"Clips posted today: {len(posted)}\nLinks waiting to be submitted: {left}\nOpen needs-you issues: {need}"
+
+
+def mac_done(res: dict, dry: bool = False) -> str:
+    """Short-window mode: ONE mail per IST day. 'Mac done, you can close the lid' + 3-line summary; after 20:30 IST with steps still failing: 'Mac still needed: reason, expected time'.
+    The mail is a needs-you issue assigned to the owner (existing free channel). Logs MAC_DONE for launchd/pmset logic."""
+    now = datetime.now(ZoneInfo("Asia/Kolkata"))
+    day = now.strftime("%Y-%m-%d")
     bad = [k for k, v in res.items() if str(v).startswith("error")]
     if bad:
-        return f"not done: {bad}"
-    tag = f"mac-done-{day}"
+        if now.hour < 20 or (now.hour == 20 and now.minute < 30):
+            return f"not done: {bad}"
+        tag, title = f"mac-still-{day}", f"[Clipping] Mac still needed {day}: {', '.join(bad)[:60]}"
+        body = f"Mac still needed: {', '.join(bad)} failed this run. Expected: next run in ~30 min, inside the window until 04:30 IST.\n\n{day_summary(day)}\n\nalert-id: {tag}"
+    else:
+        tag, title = f"mac-done-{day}", f"[Clipping] Mac done {day}: you can close the lid"
+        body = f"Mac done, you can close the lid.\n\n{day_summary(day)}\n\nalert-id: {tag}"
+        log("MAC_DONE")
+    if dry:
+        return title + "\n" + body
     if sh(["gh", "issue", "list", "-R", REPO, "--state", "all", "--label", "needs-you", "--search", tag, "--json", "number", "-q", "length"]).stdout.strip() not in ("", "0"):
         return "already told"
-    body = f"Sources fetched, Content Rewards batch done. You can close the lid.\n\nalert-id: {tag}"
-    sh(["gh", "issue", "create", "-R", REPO, "--title", f"[Clipping] Mac done {day}: you can close the lid", "--body", body,
-        "--label", "needs-you", "--assignee", "subuwithasuu"])
+    sh(["gh", "issue", "create", "-R", REPO, "--title", title, "--body", body, "--label", "needs-you", "--assignee", "subuwithasuu"])
     return "told owner"
 
 
