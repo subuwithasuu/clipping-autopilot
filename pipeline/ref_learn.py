@@ -22,6 +22,9 @@ def read(tags: list[str], n: int = 1200) -> str:
 def playbook(n: int = 900) -> str:
     """Top rules of state/outlier_playbook.json (scripts/playbook.py, ranked by outlier evidence): every consumer of read() gets them."""
     import json
+    import os
+    if os.environ.get("PLAYBOOK_OFF"):
+        return ""                       # same-script A/B (scripts/playbook_ab.py)
     f = Path(__file__).resolve().parent.parent / "state" / "outlier_playbook.json"
     try:
         rules = json.loads(f.read_text()).get("rules", [])
