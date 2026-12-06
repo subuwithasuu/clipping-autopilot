@@ -1,14 +1,28 @@
 {
- "checked": "2026-12-06T14:01+00:00",
+ "checked": "2026-12-06T20:24+00:00",
  "where": "github",
  "ok": false,
  "issues": [
+  {
+   "id": "mac-helper-silent",
+   "who": "you",
+   "title": "Mac offline or asleep",
+   "detail": "Mac was offline or asleep since 22:53 IST (3.0 h of the 16:30-04:30 window with no sign of life)",
+   "fix": "Open the lid, plug in the charger and check Wi-Fi. Nothing to type: the helper restarts itself within 30 min and this issue closes itself."
+  },
   {
    "id": "youtube-upload",
    "who": "auto",
    "title": "YouTube helper upload failed",
    "detail": "2026-12-06T12:26:43.761294+00:00 boxabl_JbS_VhA0rRo_23: le, title, description)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/shubhamkandpal/pro edit/clipping-autopilot/script",
    "fix": "If it says LOGIN: run .venv/bin/python scripts/youtube_upload.py --login once. Otherwise fix the selectors in scripts/youtube_upload.py (the posting task uploaded that clip by hand)"
+  },
+  {
+   "id": "wf-grow.yml",
+   "who": "auto",
+   "title": "Workflow 'Grow animations' failed",
+   "detail": "run 47656668645 at 2026-12-06T13:43:47Z",
+   "fix": "gh run view 47656668645 --log-failed, then fix"
   }
  ]
 }
