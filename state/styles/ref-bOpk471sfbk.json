@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Empathy for tragedy to triumph",
+  "curiosity_gap": "What happens next in the story?",
+  "open_loop": "Unfolding paper reveals next scene",
+  "payoff_timing": "Final frame emotional resolution",
+  "retention_mechanics": "Continuous manual paper transformation",
+  "social_proof": "High view count validation",
+  "shareable_because": "Emotional storytelling appeals to universal themes"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Hands unfold a paper craft showing an ambulance crash with dramatic text overlay.",
+  "why": "Instantly establishes visual action and high emotional stakes."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "none"
+  ],
+  "speed_ramps": "Consistent manual pacing with steady unfolding motion",
+  "transitions": "Physical paper folding and sliding",
+  "kinetic_type": "Static banner text with high contrast"
+ },
+ "graphics": {
+  "layout": "Centered vertical papercraft in hands with top text box",
+  "type_treatment": "Rounded yellow pill container with bold black text",
+  "palette_mood": "Warm, emotional, handmade craft aesthetic"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Printed paper and cardstock",
+  "lighting": "Soft natural overhead studio lighting",
+  "stop_motion_feel": "Hand-manipulated stop motion fluid art",
+  "depth": "Layered sliding paper cutouts creating 3D perspective"
+ },
+ "sound": {
+  "music": "Melancholic piano melody building to uplifting strings",
+  "sfx": "Paper rustling and sliding friction sounds",
+  "voice": "None, visual narrative driven by text"
+ },
+ "script_structure": "hook > escalation > conflict > resolution > loop",
+ "camera": "Top-down static close-up framing hands and paper craft",
+ "caption_style": "Minimal top banner text with automatic sentence highlight",
+ "id": "ref-bOpk471sfbk",
+ "name": "Paper Craft Story",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#FF6B00",
+  "text": "#000000",
+  "extra": [
+   "#FFC107",
+   "#E91E63",
+   "#2196F3"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "none"
+ ],
+ "pace": "Steady rhythm synchronized with paper fold reveals",
+ "signature": [
+  "Handmade paper transformation",
+  "Emotional narrative arc",
+  "Tactile ASMR visuals"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/bOpk471sfbk"
+}

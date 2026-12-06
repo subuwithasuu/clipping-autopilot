@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and curiosity about hidden success stories",
+  "curiosity_gap": "Teasing an unbelievable origin story immediately",
+  "open_loop": "Will the subject overcome massive early obstacles?",
+  "payoff_timing": "Delivered at the final climax of the narrative",
+  "retention_mechanics": "Rapid visual shifts and dynamic character expressions",
+  "social_proof": "Leveraging famous billionaire brand recognition",
+  "shareable_because": "Relatable underdog theme with surprising twists"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Viewer sees bold text 'HE CRACKED HER' with red circle pointing at CEO character",
+  "why": "Combines visual pointing, high-contrast text, and intrigue to halt scrolling"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Subtle slow-downs on key emotional punchlines",
+  "transitions": "Snappy hard cuts matched to audio beats",
+  "kinetic_type": "Pop-in words with slight scale bounce"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 stick figure animation centered over backgrounds",
+  "type_treatment": "Bold yellow uppercase text with black drop shadow",
+  "palette_mood": "High contrast, energetic, vibrant storytelling"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector illustration",
+  "lighting": "Flat vector shading with rim highlights",
+  "stop_motion_feel": "Smooth digital puppet rigging",
+  "depth": "Layered 2.5D parallax backgrounds"
+ },
+ "sound": {
+  "music": "Upbeat mysterious lo-fi hip hop beat",
+  "sfx": "Whooshes, pops, and cash register dings on key beats",
+  "voice": "Fast-paced energetic AI narration voiceover"
+ },
+ "script_structure": "hook > backstory > conflict > turning_point > payoff",
+ "camera": "Subtle digital zoom-ins and panning shots",
+ "caption_style": "One to three words highlighted in bright yellow dynamically",
+ "id": "ref-6rNkFGbzBd4",
+ "name": "Stick Figure Bio Animation",
+ "colors": {
+  "bg": "#1A1A1A",
+  "accent": "#FFCC00",
+  "text": "#FFFFFF",
+  "extra": [
+   "#333333",
+   "#00FFCC",
+   "#FF3333"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast cut rhythm with zero dead air",
+ "signature": [
+  "Stick figure avatars",
+  "Dynamic red circles",
+  "Rapid text highlighting"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/6rNkFGbzBd4"
+}

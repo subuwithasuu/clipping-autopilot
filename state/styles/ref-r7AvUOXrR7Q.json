@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Wonder and mystery",
+  "curiosity_gap": "What is under the house?",
+  "open_loop": "How deep does it go?",
+  "payoff_timing": "Final floor reveal",
+  "retention_mechanics": "Progressive depth reveal",
+  "social_proof": "1M views on small channel",
+  "shareable_because": "Impossible engineering fantasy"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "House sits above dark hole",
+  "why": "Promises hidden massive structure"
+ },
+ "animation": {
+  "easing": "power3.inOut",
+  "speed_ramps": "fast zoom down",
+  "transitions": "vertical pan down",
+  "kinetic_type": "words appear floor by floor"
+ },
+ "graphics": {
+  "layout": "vertical cross-section",
+  "type_treatment": "centered white sans-serif",
+  "palette_mood": "earthy brown and sky blue"
+ },
+ "craft": {
+  "applies": false,
+  "material": "CGI dirt and concrete",
+  "lighting": "bright daylight",
+  "stop_motion_feel": false,
+  "depth": "deep z-axis perspective"
+ },
+ "sound": {
+  "music": "mysterious ambient drone",
+  "sfx": "digging and echo",
+  "voice": "calm narrator"
+ },
+ "script_structure": "hook > reveal > depth > payoff",
+ "camera": "static vertical cross-section",
+ "caption_style": "center white bold",
+ "id": "ref-r7AvUOXrR7Q",
+ "name": "Underground Building Reveal",
+ "colors": {
+  "bg": "#8B4513",
+  "accent": "#FFFFFF",
+  "text": "#000000",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Bebas Neue",
+  "body": "Roboto"
+ },
+ "easing": "power3.inOut",
+ "pace": "slow steady downward pan",
+ "signature": "Hidden worlds. Deep secrets. Engineering magic.",
+ "source": "reference reel https://www.youtube.com/shorts/r7AvUOXrR7Q"
+}
