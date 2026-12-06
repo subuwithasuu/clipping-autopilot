@@ -22,6 +22,8 @@ Hard rules (owner's, never break them):
   using exported Studio cookies (Google + YouTube cookies only, from the owner's real Chrome via scripts/export_yt_session.py, ARM file ~/yt_state.json mode 600, never printed/committed), inside 16:30-04:30 IST, max 3 per day. Config youtube_studio_upload.
   Owner-approved exception (2026-12-05, typed in chat): the ARM route for YouTube upload failed (Google 'Verify that it's you' on the datacenter IP), so scripts/youtube_backfill.py may instead run on the owner's Mac (residential IP)
   with the same Studio cookies exported from the owner's real Chrome (Google + YouTube cookies only, ~/Library/Application Support/ClippingAutopilot/yt_state.json mode 600, never printed/committed), same limits: inside 16:30-04:30 IST, max 3 per day. The ARM no longer uploads.
+  Owner-approved exception (2026-12-06, typed in chat): scripts/youtube_backfill.py may upload the owner's posted clips to YouTube Studio on the owner's Mac through a dedicated profile of the owner's real Google Chrome
+  (~/.cliphelper-chrome, logged in by the owner himself once), driven locally over a debugging port (127.0.0.1:9223), inside 16:30-04:30 IST, max 3 per day. No cookies copied anywhere; Google's 'Verify it's you' is never automated.
 - Audit any GitHub tool (README, licence, scripts) before installing: scripts/tool_scout.py.
 - Talk to the owner in short, plain English; batch their steps; don't drop the plan when they ask a question.
 
