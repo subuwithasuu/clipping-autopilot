@@ -46,6 +46,13 @@ Done today: NVIDIA tier (moonshotai/kimi-k3.1-pro, mistralai/mistral-large-4-1t-
 
 # START HERE (updated 2026-12-03, step 1 done) — read this block first, then the rest of the file
 
+## 2026-12-06 learning loop + Mac done mail
+- Ref intake: owner appends reel links to state/ref_reels.txt; workflow ref-intake.yml (daily + on push) -> state/styles/ref-*.json. Seeded 10 recipes from state/refs in the cloud (run 47602922716). Link download path UNPROVEN (needs a real owner link; yt-dlp on IG may need login; proxy not used for it).
+- Mixer: `scripts/styles.py mix A B [C]` -> house-* recipe (made house-synthw-3VMOZK-bauhau). A/B: queue items carry `style`; scripts/style_ab.py (metrics workflow) -> state/style_scores.json; hf_panel picks recipes weighted by lift. Winner data UNPROVEN until clips with styles get scored.
+- 3-5 day review in cloud = review-3d.yml (proven earlier, feeds brain.json + review_rules.md). Weekly Instagram trend look stays on the Mac: AGENTS.md exception is Mac-only and IG blocks datacenter IPs; moving it needs a new owner sentence and probably fails.
+- Checkpoint pack: scripts/checkpoint_pack.py -> docs/checkpoint-<date>.md (regenerate ~Dec 20). Key finding: 15-20 accounts do not fit the 2000 free Actions minutes (private repo).
+- Mac done mail: mac_done() sends one needs-you issue per IST day with a 3-line summary, 'Mac still needed' after 20:30 IST if steps fail, logs MAC_DONE. Dry output proven; real mail proven at the next in-window short run.
+
 ## PROVEN / UNPROVEN table (2026-12-06 08:50 IST, update)
 | item | status | evidence |
 |---|---|---|
