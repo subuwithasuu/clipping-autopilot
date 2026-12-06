@@ -164,37 +164,37 @@
  {
   "id": "ab_off",
   "style": "none",
-  "at": "2026-12-06T17:35+00:00",
+  "at": "2026-12-06T17:33+00:00",
   "motion": 4.0,
   "legibility": 8.0,
-  "composition": 5.0,
+  "composition": 4.0,
   "polish": 5.0,
-  "total": 5.5,
+  "total": 5.25,
   "reasons": {
-   "motion": "The reel relies mostly on static text cards and simple icon cuts with very little kinetic movement or dynamic scaling between frames.",
-   "legibility": "The text uses high-contrast bold sans-serif fonts against a dark background, ensuring it is very easy to read quickly.",
-   "composition": "Layouts are vertically centered but lack depth, dynamic framing, or environmental richness beyond a plain grid background.",
-   "polish": "The inclusion of duplicate caption tracks at the bottom and top simultaneously looks cluttered and unfinished, detracting from the professional finish."
+   "motion": "The animation is extremely minimal, consisting of static text cards changing frame-by-frame with slight text highlighting rather than dynamic movement or progressive depth.",
+   "legibility": "The bold sans-serif white text against a dark blue gridded background is very high contrast and easy to read quickly.",
+   "composition": "The layout is entirely repetitive, centering the text blocks in the middle with identical vertical placement and no background variation across frames.",
+   "polish": "The finish is clean and uses professional fonts, but lacks the visual interest, particles, or data-viz elements needed for top-tier viral retention."
   },
-  "fix": "Remove the redundant duplicate caption track at the bottom of the screen to eliminate clutter and improve visual polish.",
+  "fix": "Incorporate animated vector path lines or progressive 3D depth elements in the background to break up the static text-card feel.",
   "ref": "ref-sNnhc9MDX98"
  },
  {
   "id": "ab_on",
   "style": "none",
-  "at": "2026-12-06T17:44+00:00",
+  "at": "2026-12-06T17:45+00:00",
   "motion": 3.0,
   "legibility": 8.0,
-  "composition": 4.0,
-  "polish": 5.0,
-  "total": 5.0,
+  "composition": 6.0,
+  "polish": 7.0,
+  "total": 6.0,
   "reasons": {
-   "motion": "The reel relies entirely on static text replacements across frames with zero meaningful kinetic motion, camera movement, or animated graphics elements.",
-   "legibility": "The white sans-serif font is large, high contrast against the dark background, and positioned clearly in the readable central zone.",
-   "composition": "The background is a nearly empty dark grid with a simple vignette, leaving the upper and lower third dead with repetitive layout structures.",
-   "polish": "The aesthetic is functional but basic, featuring repetitive caption blocks, slight alignment jumps, and an amateur template look rather than a custom finish."
+   "motion": "Extremely limited; primarily static text cards with a single hand-drawn circle animation. Lacks the high-energy data viz or dynamic scaling required by the playbook.",
+   "legibility": "Text is large, high-contrast white on dark blue, and generally stays within safe areas.",
+   "composition": "Centered and balanced, but visually empty. The grid background is subtle, but there is no depth or progressive reveal.",
+   "polish": "Consistent color palette and clean typography, though the hand-drawn element feels slightly disconnected from the corporate aesthetic."
   },
-  "fix": "Add dynamic background depth elements and smooth kinetic typography transitions instead of static frame swaps.",
+  "fix": "Replace static text cards with dynamic, expanding 3D layouts or a neon count-up counter when mentioning the 'limit of three options' to create a visual anchor.",
   "ref": "ref-sNnhc9MDX98"
  }
 ]

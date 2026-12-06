@@ -115,31 +115,12 @@
   }
  },
  {
-  "at": "2026-12-06T17:44+00:00",
+  "at": "2026-12-06T17:45+00:00",
   "script": 4,
   "same_script_ab": {
    "off": {
-    "total": 5.5,
+    "total": 5.25,
     "motion": 4.0,
-    "legibility": 8.0,
-    "composition": 5.0,
-    "polish": 5.0,
-    "layouts": [
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "kinetic_text"
-    ],
-    "fix": "Remove the redundant duplicate caption track at the bottom of the screen to eliminate clutter and improve visual polish."
-   },
-   "on": {
-    "total": 5.0,
-    "motion": 3.0,
     "legibility": 8.0,
     "composition": 4.0,
     "polish": 5.0,
@@ -147,12 +128,32 @@
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text"
+    ],
+    "fix": "Incorporate animated vector path lines or progressive 3D depth elements in the background to break up the static text-card feel."
+   },
+   "on": {
+    "total": 6.0,
+    "motion": 3.0,
+    "legibility": 8.0,
+    "composition": 6.0,
+    "polish": 7.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
      "graphic_full"
     ],
-    "fix": "Add dynamic background depth elements and smooth kinetic typography transitions instead of static frame swaps."
+    "fix": "Replace static text cards with dynamic, expanding 3D layouts or a neon count-up counter when mentioning the 'limit of three options' to create a visual anchor."
    }
   }
  }
