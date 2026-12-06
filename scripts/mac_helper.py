@@ -262,11 +262,14 @@ def main() -> int:
         step("post_and_submit", post_and_submit, res)
         if browser_ok:                                  # Content Rewards browser job: only 17:00-04:00 IST
             step("drafts", drafts, res)
-    if sw.get("youtube_studio_upload") and browser_ok:        # owner-approved (AGENTS.md): Mac uploads with Studio cookies exported from the owner's real Chrome (Mac IP, Google trusts it)
-        yt = Path.home() / "Library" / "Application Support" / "ClippingAutopilot" / "yt_state.json"
-        if not yt.exists() or time.time() - yt.stat().st_mtime > 2 * 86400:      # refresh the cookie copy (reads Chrome cookies, no network)
-            step("export_yt_session", lambda: (sh([PY, "scripts/export_yt_session.py", "--local", "--profile", "Default"]).stdout.strip() or "failed")[:120], res)
-        step("youtube_backfill", lambda: (sh([PY, "scripts/youtube_backfill.py"], timeout=3 * 1800, env={**os.environ, "YT_STATE": str(yt)}).stdout.strip().splitlines() or ["-"])[-1][:200], res)
+    if sw.get("youtube_studio_upload") and browser_ok:        # owner-approved (AGENTS.md): dedicated real-Chrome profile ~/.cliphelper-chrome, logged in once by the owner
+        def yt_backfill():
+            import youtube_upload
+            try:
+                return (sh([PY, "scripts/youtube_backfill.py"], timeout=3 * 1800, env={**os.environ, "YT_REAL_CHROME": "1"}).stdout.strip().splitlines() or ["-"])[-1][:200]
+            finally:
+                youtube_upload.stop_chrome()
+        step("youtube_backfill", yt_backfill, res)
     if sw.get("campaign_scout", True) and browser_ok:
         step("discover", discover_daily, res)
         step("new_campaign_rules", lambda: (sh([PY, "scripts/cr_helper.py", "rules"], timeout=1200).stdout.strip()

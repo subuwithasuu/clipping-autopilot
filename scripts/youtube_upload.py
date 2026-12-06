@@ -24,7 +24,41 @@ CHANNEL = "UCPtFNvqOb65MjT-De6d18dA"
 UPLOAD = f"https://studio.youtube.com/channel/{CHANNEL}/videos/upload?d=ud"
 
 
+CDP = "http://127.0.0.1:9223"
+CLIP_CHROME = Path.home() / ".cliphelper-chrome"      # dedicated REAL Chrome profile: the owner logs in + passes Google's 'Verify it's you' ONCE by hand
+
+
+def chrome_up() -> bool:
+    import urllib.request
+    try:
+        urllib.request.urlopen(CDP + "/json/version", timeout=3); return True
+    except Exception:  # noqa: BLE001
+        return False
+
+
+def start_chrome() -> None:
+    """Open the dedicated profile in real Chrome (no automation flags; only a local debugging port) and wait for the port."""
+    import subprocess
+    if chrome_up():
+        return
+    subprocess.Popen(["open", "-g", "-na", "Google Chrome", "--args", f"--user-data-dir={CLIP_CHROME}", "--remote-debugging-port=9223",
+                      "--no-first-run", "--no-default-browser-check", "https://studio.youtube.com"])
+    for _ in range(30):
+        if chrome_up():
+            return
+        time.sleep(1)
+    raise RuntimeError("Chrome did not open the debugging port")
+
+
+def stop_chrome() -> None:
+    import subprocess
+    subprocess.run(["pkill", "-f", f"user-data-dir={CLIP_CHROME}"], capture_output=True)
+
+
 def browser(p, headless=False):
+    if os.environ.get("YT_REAL_CHROME"):             # Mac: drive the dedicated real Chrome over CDP (no Playwright-launched browser, no imported cookies)
+        start_chrome()
+        return p.chromium.connect_over_cdp(CDP).contexts[0]
     if os.environ.get("YT_STATE"):                  # Oracle ARM: saved Studio cookies (exported by export_yt_session.py), no Chrome profile
         st = json.loads(Path(os.environ["YT_STATE"]).read_text())
         for c in st["cookies"]:                      # Playwright accepts only -1 or a positive unix second
@@ -153,12 +187,14 @@ def _upload(ctx, page, file: str, title: str, description: str) -> str:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("file", nargs="?"); ap.add_argument("title", nargs="?"); ap.add_argument("description", nargs="?")
-    ap.add_argument("--login", action="store_true"); ap.add_argument("--headless", action="store_true")
+    ap.add_argument("--login", action="store_true"); ap.add_argument("--setup", action="store_true", help="open the dedicated real-Chrome profile for the owner's one-time login"); ap.add_argument("--headless", action="store_true")
     ap.add_argument("--check", action="store_true", help="read-only login/channel check, uploads nothing")
     a = ap.parse_args()
     import signal
     signal.signal(signal.SIGALRM, lambda *_: (_ for _ in ()).throw(TimeoutError("youtube_upload hard time limit (25 min)")))
     signal.alarm(1500)
+    if a.setup:
+        start_chrome(); print("Chrome opened (profile ~/.cliphelper-chrome). Log in to the Google account that owns Scale Mindset Daily, then upload any test video once and pass 'Verify it's you'. Then close the window."); return 0
     if a.check:
         print(check()); return 0
     if a.login:
