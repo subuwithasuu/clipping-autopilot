@@ -76,8 +76,10 @@
   "posted_at": "2026-12-04T22:50:31Z",
   "links": {
    "instagram": "https://www.instagram.com/reel/Dgi0XvOB2YG/",
-   "facebook": "https://www.facebook.com/reel/1628932955099449"
-  }
+   "facebook": "https://www.facebook.com/reel/1628932955099449",
+   "youtube": "https://youtube.com/shorts/Cgt7umKTnr8"
+  },
+  "yt_tries": 2
  },
  {
   "id": "boxabl_JbS_VhA0rRo_23",
@@ -107,8 +109,10 @@
   "posted_at": "2026-12-05T13:21:40Z",
   "links": {
    "facebook": "https://www.facebook.com/reel/1417091887162993",
-   "instagram": "https://www.instagram.com/reel/Dgk0jRkROku/"
+   "instagram": "https://www.instagram.com/reel/Dgk0jRkROku/",
+   "youtube": "https://youtube.com/shorts/w2Swihb1vD4"
   },
-  "ig_tries": 1
+  "ig_tries": 1,
+  "yt_tries": 2
  }
 ]

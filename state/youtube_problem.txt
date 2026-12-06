@@ -1,4 +1,5 @@
-2026-12-06T12:04:49.450947+00:00 boxabl_8JMrfSFQdpo_443: edit/clipping-autopilot/.venv/lib/python3.12/site-packages/playwright/_impl/utils/zones.py", line 58, in run_async
-    return await func()
-           ^^^^^^^^^^^^
-playwright._impl._errors.Error: Page.set_input_files: Cannot transfer files larger than 50Mb to a browser not co-located with the server
+2026-12-06T12:26:43.761294+00:00 boxabl_JbS_VhA0rRo_23: le, title, description)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/shubhamkandpal/pro edit/clipping-autopilot/scripts/youtube_upload.py", line 196, in _upload
+    raise RuntimeError(f"published but no link found ({link!r})")
+RuntimeError: published but no link found ('')

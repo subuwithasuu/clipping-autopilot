@@ -178,6 +178,7 @@ def _upload(ctx, page, file: str, title: str, description: str) -> str:
             page.wait_for_timeout(1500)
         page.locator("tp-yt-paper-radio-button[name='PUBLIC']").first.click()
         link = ""
+        html = ""
         for _ in range(60):                                       # the link appears once the id is assigned
             el = page.locator("a.ytcp-video-info, span.video-url-fadeable a").first
             if el.count():
@@ -191,6 +192,9 @@ def _upload(ctx, page, file: str, title: str, description: str) -> str:
             if page.locator("ytcp-video-share-dialog, #close-button").count():
                 break
             page.wait_for_timeout(2000)
+        html = page.content()
+    if not re.search(r"(?:youtu\.be/|shorts/|v=)([\w-]{11})", link or ""):      # the Done click can leave the id only in the share dialog
+        link = (re.findall(r"youtube\.com/shorts/([\w-]{11})", html) or [""])[0]
     m = re.search(r"(?:youtu\.be/|shorts/|v=)([\w-]{11})", link or "")
     if not m:
         raise RuntimeError(f"published but no link found ({link!r})")

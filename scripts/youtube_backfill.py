@@ -42,8 +42,21 @@ def uploaded_today() -> int:
     return n
 
 
+def record(x: dict, link: str) -> None:
+    stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    x["links"]["youtube"] = link
+    with open(ROOT / "campaigns" / x["campaign"] / "posted.csv", "a", newline="", encoding="utf-8") as f:
+        csv.DictWriter(f, fieldnames=FIELDS).writerow({"platform": "youtube", "url": link, "posted_at": stamp, "clip_id": x["id"], "source_video": x.get("source", ""),
+            "start_s": x.get("start", ""), "end_s": x.get("end", ""), "length_s": "", "hook_style": x.get("hook_style", ""), "hook_text": x.get("hook", ""),
+            "ab_group": "A", "music_track": "none", "music_licence": "none", "quality_gate": "pass"})
+    sq = load(STATE / "submit_queue.json", [])
+    sq.append({"id": x["id"] + "_yt", "campaign": x["campaign"], "hook": x.get("hook", ""), "caption": x["caption"], "links": {"youtube": link},
+               "posted_at": stamp, "status": "pending"})
+    (STATE / "submit_queue.json").write_text(json.dumps(sq, indent=1))
+
+
 def main() -> int:
-    ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true")
+    ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--record", nargs=2, metavar=("ID", "URL"))
     a = ap.parse_args()
     import window
     cfg = yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text())
@@ -57,6 +70,9 @@ def main() -> int:
     todo = [x for x in pq if x.get("status") == "posted" and "youtube" not in x.get("links", {}) and x.get("yt_tries", 0) < 2 and x.get("campaign")
             and datetime.fromisoformat(x.get("posted_at", "2000-01-01T00:00:00Z").replace("Z", "+00:00")) > cutoff]
     room = MAX_PER_DAY - uploaded_today()
+    if a.record:                       # recover a clip that was published but whose link was missed
+        x = next(y for y in pq if y["id"] == a.record[0]); record(x, a.record[1]); x["yt_tries"] = x.get("yt_tries", 0) + 1
+        (STATE / "post_queue.json").write_text(json.dumps(pq, indent=1)); print("recorded", a.record); return 0
     if a.dry_run:
         print(json.dumps({"would_upload": [x["id"] for x in todo[:max(room, 0)]], "room_today": room, "login_check": subprocess.run(
             [PY, "scripts/youtube_upload.py", "--check"], capture_output=True, text=True, timeout=180).stdout.strip()[-120:]})); return 0
@@ -78,16 +94,7 @@ def main() -> int:
             if not link:
                 (STATE / "youtube_problem.txt").write_text(f"{datetime.now(timezone.utc).isoformat()} {x['id']}: {(r.stderr or r.stdout)[-300:]}")
         if link:
-            stamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
-            x["links"]["youtube"] = link
-            with open(ROOT / "campaigns" / x["campaign"] / "posted.csv", "a", newline="", encoding="utf-8") as f:
-                csv.DictWriter(f, fieldnames=FIELDS).writerow({"platform": "youtube", "url": link, "posted_at": stamp, "clip_id": x["id"], "source_video": x.get("source", ""),
-                    "start_s": x.get("start", ""), "end_s": x.get("end", ""), "length_s": "", "hook_style": x.get("hook_style", ""), "hook_text": x.get("hook", ""),
-                    "ab_group": "A", "music_track": "none", "music_licence": "none", "quality_gate": "pass"})
-            sq = load(STATE / "submit_queue.json", [])
-            sq.append({"id": x["id"] + "_yt", "campaign": x["campaign"], "hook": x.get("hook", ""), "caption": x["caption"], "links": {"youtube": link},
-                       "posted_at": stamp, "status": "pending"})
-            (STATE / "submit_queue.json").write_text(json.dumps(sq, indent=1))
+            record(x, link)
             done += 1
         (STATE / "post_queue.json").write_text(json.dumps(pq, indent=1))
         time.sleep(random.uniform(60, 120))
