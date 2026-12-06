@@ -1,0 +1,17 @@
+{
+ "XmITshHJHZs": {
+  "outlier": 0,
+  "ok": false,
+  "err": "vision reply had no JSON"
+ },
+ "Jxy11TRiPdc": {
+  "outlier": 0,
+  "ok": false,
+  "err": "Expecting ',' delimiter: line 26 column 4 (char 912)"
+ },
+ "H-zjsL6Fe9E": {
+  "outlier": 0,
+  "ok": false,
+  "err": "Expecting ',' delimiter: line 12 column 4 (char 223)"
+ }
+}
