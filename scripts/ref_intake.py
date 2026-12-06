@@ -15,10 +15,19 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "pipeline")); sys.path.insert(0, str(ROOT / "scripts"))
 STYLES, DONE = ROOT / "state" / "styles", ROOT / "state" / "ref_done.json"
-PROMPT = """You are a motion designer studying a short vertical reel from these frames (in time order){tr}.
-Describe its LOOK so another editor can imitate it. JSON only, keys:
-name (2-4 words), colors {{bg, accent, text, extra [up to 3]}} as #RRGGBB, fonts {{head, body}} (closest Google font names), easing (list of GSAP ease names that fit),
-pace (cut rhythm, e.g. "cuts every 1.2 s"), caption_style, camera (framing/zoom/movement), hook (what the first 2 s do), sound (music/sfx feel), text (on-screen text rules), signature (3 short phrases)."""
+FORMULAS = ", ".join(f["id"] for f in __import__("yaml").safe_load((ROOT / "config" / "hook_formulas.yaml").read_text()).get("formulas", []))
+PROMPT = """You are a short-form video strategist and motion designer studying one vertical reel from these frames (time order){tr}.
+Extract what makes it work so an editor can imitate the MECHANISM (never the content). JSON only, keys:
+name (2-4 words),
+colors {{bg, accent, text, extra [<=3]}} as #RRGGBB, fonts {{head, body}} (closest Google font names),
+psychology {{emotional_trigger, curiosity_gap, open_loop, payoff_timing, retention_mechanics, social_proof, shareable_because}} (one short phrase each),
+hook {{formula (one of: """ + FORMULAS + """, or "other"), first_3s (what the viewer sees/hears second by second), why}},
+animation {{easing [GSAP ease names], speed_ramps, transitions, kinetic_type}},
+graphics {{layout, type_treatment, palette_mood}},
+craft {{applies (true only if it is paper-craft/clay/stop-motion/physical-material look), material, lighting, stop_motion_feel, depth}},
+sound {{music, sfx, voice}}, script_structure (beats in order, e.g. "hook > problem > proof > payoff > loop"),
+camera, pace (cut rhythm), caption_style, signature (3 short phrases).
+Keep every value under 25 words."""
 
 
 def vid(url: str) -> str:
@@ -42,20 +51,39 @@ def transcript(mp4: str) -> str:
         return ""
 
 
+def lessons(rid: str, j: dict) -> list[str]:
+    g = lambda *k: next((str(x) for x in [j.get(k[0], {}).get(k[1]) if isinstance(j.get(k[0]), dict) else None] if x), "")  # noqa: E731
+    ps, hk = j.get("psychology", {}) or {}, j.get("hook", {}) or {}
+    L = [("hook", f"formula {hk.get('formula', '?')}: {hk.get('first_3s', '')} ({hk.get('why', '')})"),
+         ("psychology", f"trigger {ps.get('emotional_trigger', '')}; curiosity gap {ps.get('curiosity_gap', '')}; open loop {ps.get('open_loop', '')}; payoff {ps.get('payoff_timing', '')}; retention {ps.get('retention_mechanics', '')}; shareable because {ps.get('shareable_because', '')}"),
+         ("script", str(j.get("script_structure", ""))),
+         ("animation", "; ".join(f"{k}: {v}" for k, v in (j.get("animation") or {}).items())),
+         ("graphics", "; ".join(f"{k}: {v}" for k, v in (j.get("graphics") or {}).items()) + f"; camera {j.get('camera', '')}; captions {j.get('caption_style', '')}"),
+         ("sound", "; ".join(f"{k}: {v}" for k, v in (j.get("sound") or {}).items()))]
+    cr = j.get("craft") or {}
+    if cr.get("applies") in (True, "true", "True"):
+        L.append(("craft", f"material {cr.get('material', '')}; lighting {cr.get('lighting', '')}; stop-motion {cr.get('stop_motion_feel', '')}; depth {cr.get('depth', '')}"))
+    return [f"- [{t}] (ref-{rid}) {x[:420]}" for t, x in L if x.strip(" ;:")]
+
+
 def analyse(rid: str, frames: list, tr: str, src: str) -> Path:
     from vlm import ask_vision_json
-    j = ask_vision_json(PROMPT.format(tr=f'; transcript: "{tr}"' if tr else ""), frames[:8])
+    j = ask_vision_json(PROMPT.format(tr=f'; transcript: "{tr}"' if tr else ""), frames[:8], max_tokens=1400)
     c = j.get("colors", {})
     for k in ("bg", "accent", "text"):
         if not re.fullmatch(r"#[0-9a-fA-F]{6}", str(c.get(k, ""))):
             raise RuntimeError(f"vision gave no valid {k} colour")
     c["extra"] = [x for x in c.get("extra", []) if re.fullmatch(r"#[0-9a-fA-F]{6}", str(x))][:3]
-    rec = {"id": f"ref-{rid}", "name": j.get("name", rid), "colors": c, "fonts": j.get("fonts", {}), "easing": j.get("easing", []), "pace": j.get("pace", ""),
-           "caption_style": j.get("caption_style", ""), "camera": j.get("camera", ""), "hook": j.get("hook", ""), "sound": j.get("sound", ""),
-           "text": j.get("text", ""), "signature": j.get("signature", []), "source": f"reference reel {src}"}
+    anim = j.get("animation") or {}
+    rec = {**{k: j.get(k) for k in ("psychology", "hook", "animation", "graphics", "craft", "sound", "script_structure", "camera", "caption_style")},
+           "id": f"ref-{rid}", "name": j.get("name", rid), "colors": c, "fonts": j.get("fonts", {}), "easing": anim.get("easing", []) if isinstance(anim, dict) else [],
+           "pace": j.get("pace", ""), "signature": j.get("signature", []), "source": f"reference reel {src}"}
     STYLES.mkdir(parents=True, exist_ok=True)
     out = STYLES / f"ref-{rid}.json"
     out.write_text(json.dumps(rec, indent=1))
+    lf = ROOT / "state" / "ref_learnings.md"                     # read by pick_moments / plan_edit / growth_reel via pipeline/ref_learn.py
+    old = [ln for ln in (lf.read_text().splitlines() if lf.exists() else []) if f"(ref-{rid})" not in ln]
+    lf.write_text("\n".join((old + lessons(rid, j))[-240:]) + "\n")
     return out
 
 
@@ -65,13 +93,20 @@ def run() -> int:
     urls = [ln.split("#")[0].strip() for ln in (f.read_text().splitlines() if f.exists() else [])]
     import sources
     n = 0
-    for u in filter(None, urls):
-        rid = vid(u)
+    inbox = ROOT / "state" / "ref_inbox"                         # fallback: owner drops mp4 files here (Mac helper commits state/ so the cloud sees them)
+    jobs = [(vid(u), u, None) for u in filter(None, urls)]
+    if inbox.exists():
+        jobs += [(f"f{re.sub(r'[^A-Za-z0-9]', '', f.stem)[-12:]}", f.name, f) for f in sorted(inbox.glob("*.mp4")) if f.stat().st_size < 40_000_000]
+    for rid, u, local in jobs:
         if rid in done:
             continue
         with tempfile.TemporaryDirectory() as d:
             mp4 = Path(d) / "r.mp4"
-            err = sources.download(u, mp4, seconds=75, height=720)
+            err = None
+            if local:
+                mp4.write_bytes(local.read_bytes())
+            else:
+                err = sources.download(u, mp4, seconds=75, height=720)
             if err or not mp4.exists():
                 done[rid] = f"download failed: {str(err)[:100]}"; continue
             dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)], capture_output=True, text=True).stdout or 20)

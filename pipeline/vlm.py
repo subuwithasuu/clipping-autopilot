@@ -53,9 +53,9 @@ def ask_vision(prompt: str, images: list, max_tokens: int = 700) -> str:
     raise RuntimeError("no vision model: " + "; ".join(errs))
 
 
-def ask_vision_json(prompt: str, images: list) -> dict:
+def ask_vision_json(prompt: str, images: list, max_tokens: int = 700) -> dict:
     import re
-    txt = ask_vision(prompt + "\nReply with ONLY one JSON object, no prose.", images)
+    txt = ask_vision(prompt + "\nReply with ONLY one JSON object, no prose.", images, max_tokens)
     m = re.search(r"\{.*\}", txt, re.S)
     if not m:
         raise RuntimeError("vision reply had no JSON")

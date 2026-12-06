@@ -123,6 +123,11 @@ def plan(moment: dict, timeline: list[dict], dur: float, rules: dict | None = No
     client = client or genai.Client(api_key=os.environ["GEMINI_API_KEY"])
     lf = ROOT / "state" / "learnings.md"
     learned = lf.read_text()[:2500] if lf.exists() else "(no results yet)"
+    try:
+        import ref_learn
+        learned += "\n" + ref_learn.read(["animation", "graphics", "craft", "sound", "hook"], 1500)     # owner's reference reels (scripts/ref_intake.py)
+    except Exception:  # noqa: BLE001
+        pass
     words = " ".join(f"[{x['i']}|{x['s']:.1f}s]{x['w']}" for x in timeline)
     fmts = "\n".join(f"- {f['id']} (trend {f.get('trend_score', 0):.2f}): {f['name']}. When: {f.get('when', '')}. "
                      f"Recipe: {f['recipe']}" for f in library())

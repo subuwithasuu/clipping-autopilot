@@ -59,6 +59,7 @@ def recent_topics(n=30) -> list[str]:
 
 def write_script(client, cfg: dict, avoid: str = "") -> dict:
     from knowledge import digest
+    import ref_learn
     from pick_moments import ask
     rising = []
     tf = ROOT / "state" / "topics.json"
@@ -71,6 +72,8 @@ If one of these rising topics gives a natural, non-forced angle, use it: {rising
 Do NOT repeat these recent topics: {recent_topics()}.
 
 {digest(1500)}
+
+{ref_learn.read(['hook', 'psychology', 'script'], 1200)}
 
 Rules: hook_text = the frame-0 on-screen line, 4-9 words, specific and surprising (no "Did you know").
 lines = the voiceover, 5-9 short spoken sentences: hook, a precise open question, the idea with ONE concrete

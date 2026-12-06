@@ -378,6 +378,11 @@ def main():
     learned = open(lf).read()[:3000] if os.path.exists(lf) else "(no results yet)"
     rf = os.path.join(ROOT, "state", "review_rules.md")             # scripts/review3.py: visual lessons from weak vs strong reels
     learned += ("\n" + open(rf).read()[:800]) if os.path.exists(rf) else ""
+    try:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__))); import ref_learn
+        learned += "\n" + ref_learn.read(["hook", "psychology", "script"], 1200)     # owner's reference reels (scripts/ref_intake.py)
+    except Exception:  # noqa: BLE001
+        pass
     hooks_cfg = yaml.safe_load(open(os.path.join(ROOT, "config", "hooks.yaml")))
     style_w = hooks_cfg.get("style_weights", {})
     cr = rules.get("creator") or {}
