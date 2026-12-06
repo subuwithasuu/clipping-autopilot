@@ -1,0 +1,6 @@
+- [hook] (ref-fxBqCZDzFmog) formula curiosity_gap: Multiple labeled stick figures start climbing ropes simultaneously from the bottom of a dark shaft. (instantly sets up a race dynamic with recognizable traits, forcing viewers to pick a favorite.)
+- [psychology] (ref-fxBqCZDzFmog) trigger competitive urgency; curiosity gap who reaches the top first; open loop which character survives the climb; payoff final second victor reveal; retention constant elimination visuals; shareable because relatable personal growth metaphor
+- [script] (ref-fxBqCZDzFmog) hook > race progression > eliminations > winner finish > moral takeaway
+- [animation] (ref-fxBqCZDzFmog) easing: power2.inOut; speed_ramps: steady vertical scroll with sudden drop animations; transitions: seamless vertical camera tracking; kinetic_type: static label tracking
+- [graphics] (ref-fxBqCZDzFmog) layout: vertical split track with multiple parallel climbing lanes; type_treatment: simple sans-serif character tags with glow effects; palette_mood: dark arcade neon; camera vertical tracking shot following the climbing progress; captions minimal top-aligned bold sans-serif
+- [sound] (ref-fxBqCZDzFmog) music: upbeat electronic tension beat; sfx: rope strain and failure drops; voice: none
