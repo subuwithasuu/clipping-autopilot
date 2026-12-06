@@ -46,6 +46,11 @@ Done today: NVIDIA tier (moonshotai/kimi-k3.1-pro, mistralai/mistral-large-4-1t-
 
 # START HERE (updated 2026-12-03, step 1 done) — read this block first, then the rest of the file
 
+## 2026-12-06 claude-free + Openverse
+- claude-free 401 FIXED: cause = inherited desktop-app env (CLAUDE_CODE_*, ANTHROPIC_BASE_URL) in the shell; ~/bin/claude-free now ends with `exec env -i ... claude` (backup ~/bin/claude-free.bak). With it auth passes; real answers blocked only by OmniRoute provider circuit_open (cloudflare-playground deepseek) at test time; kimi default hung. UNPROVEN until one headless run answers.
+- scripts/free_resume.sh + scripts/launchd/com.clipping.free-resume.plist BUILT, NOT LOADED (owner: `cp scripts/launchd/com.clipping.free-resume.plist ~/Library/LaunchAgents/ && launchctl load ~/Library/LaunchAgents/com.clipping.free-resume.plist`). Runs only inside 16:30-04:30 IST, only when ~/RESUME_FREE.txt is non-empty AND a tiny claude probe says the limit is hit; branch free/<date>, never pushes, limited allowedTools.
+- Openverse CC0 SFX: scripts/openverse_sfx.py (search proven, metadata only). `fetch whoosh` downloads one CC0 file (needs the owner's OK to download) -> state/sfx_cache + licence in state/sound_sources.json; sound.py uses it, else synthesized whoosh.
+
 ## PROVEN / UNPROVEN table (2026-12-06)
 | item | status | evidence |
 |---|---|---|
