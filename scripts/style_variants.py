@@ -19,7 +19,7 @@ def main() -> int:
     scores = json.loads(sc.read_text()) if sc.exists() else {}
     for rid, v in scores.items():                      # retire proven losers
         f = ROOT / "state" / "styles" / f"{rid}.json"
-        if rid.startswith("house-") and v["n"] >= 3 and v["lift"] < 0.8 and f.exists():
+        if rid.startswith(("house-", "ref-")) and v["n"] >= 3 and v["lift"] < 0.8 and f.exists():
             f.unlink(); print("retired", rid)
     r = styles.recipes()
     base = [i for i in r if not i.startswith("house-")]
