@@ -3,6 +3,7 @@ cloud copies its links into the file). For each new link: download (yt-dlp, no l
 free vision model (pipeline/vlm.py) -> state/styles/ref-<id>.json in the same schema as the mg-styles recipes (colours, fonts, easing, pace, caption style,
 signature) PLUS camera / hook / sound / text notes. Recipes are mixed and A/B tested by scripts/styles.py + pipeline/hf_panel.py.
   ref_intake.py run            process state/ref_reels.txt
+  ref_intake.py fetch          Mac: download new links into state/ref_inbox (cloud then analyses them)
   ref_intake.py seed           analyse the frames already in state/refs/<id>/ (the 10 researched reels), no download"""
 import json
 import os
@@ -125,6 +126,26 @@ def run() -> int:
     return 0
 
 
+def fetch() -> int:
+    """Mac (residential IP, inside the window): download each new link from state/ref_reels.txt into state/ref_inbox/<id>.mp4 (public videos only, no login, 75 s, 480p);
+    the cloud workflow then analyses the files (GitHub runners get YouTube bot checks). Marks the link done."""
+    done = json.loads(DONE.read_text()) if DONE.exists() else {}
+    f = ROOT / "state" / "ref_reels.txt"
+    import sources
+    inbox = ROOT / "state" / "ref_inbox"; inbox.mkdir(parents=True, exist_ok=True)
+    n = 0
+    for u in filter(None, [ln.split("#")[0].strip() for ln in (f.read_text().splitlines() if f.exists() else [])]):
+        rid = vid(u)
+        if rid in done and not str(done[rid]).startswith("download failed"):
+            continue
+        err = sources.download(u, inbox / f"{rid}.mp4", seconds=75, height=480)
+        done[rid] = f"fetched to ref_inbox/{rid}.mp4" if not err and (inbox / f"{rid}.mp4").exists() else f"download failed: {str(err)[:100]}"
+        n += done[rid].startswith("fetched")
+    DONE.write_text(json.dumps(done, indent=1))
+    print(f"ref_intake fetch: {n} file(s) into state/ref_inbox")
+    return 0
+
+
 def seed() -> int:
     n = 0
     for d in sorted((ROOT / "state" / "refs").iterdir()):
@@ -140,4 +161,4 @@ def seed() -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(seed() if sys.argv[1:] == ["seed"] else run() if sys.argv[1:] == ["run"] else print(__doc__) or 1)
+    sys.exit(seed() if sys.argv[1:] == ["seed"] else fetch() if sys.argv[1:] == ["fetch"] else run() if sys.argv[1:] == ["run"] else print(__doc__) or 1)

@@ -1,6 +1,0 @@
-- [hook] (ref-fprooftest) formula number_promise: Speaker drops revenue range while top graphic animates progress wheel and text display (Specific numbers instantly filter target audience and set clear expectations)
-- [psychology] (ref-fprooftest) trigger Status validation; curiosity gap What revenue level causes arrogance?; open loop Comparing two distinct income tiers; payoff Delivered at midpoint; retention Visual graphs matching spoken numbers; shareable because Relatable business psychology truth
-- [script] (ref-fprooftest) hook > bracket definition > behavior contrast > resolution
-- [animation] (ref-fprooftest) easing: ['power2.out', 'sine.inOut']; speed_ramps: Constant 1x with fast cut scene transitions; transitions: Hard cuts matched to speaker cadence; kinetic_type: Pop-in word highlight boxes on lower third
-- [graphics] (ref-fprooftest) layout: Split screen with top data dashboard and bottom talking head; type_treatment: Clean sans-serif with highlighted blue keyword boxes; palette_mood: Corporate tech authority; camera Locked tripod medium shot with alternating interview subjects; captions Centered dynamic chunks with blue pill background on active words
-- [sound] (ref-fprooftest) music: Subtle low-fi corporate beat; sfx: Whoosh on text pop, digital chime on graph fill; voice: Clear authoritative interview audio
