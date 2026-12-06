@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T07:24+00:00",
+ "checked": "2026-12-06T14:01+00:00",
  "where": "github",
  "ok": false,
  "issues": [
@@ -7,7 +7,7 @@
    "id": "youtube-upload",
    "who": "auto",
    "title": "YouTube helper upload failed",
-   "detail": "2026-12-05T15:07:26.611636+00:00 boxabl_8JMrfSFQdpo_443: led and stable\n       - element is visible, enabled and stable\n       - scrolling into view if needed\n       - done scrolling\n       - <tp-yt-i",
+   "detail": "2026-12-06T12:26:43.761294+00:00 boxabl_JbS_VhA0rRo_23: le, title, description)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/shubhamkandpal/pro edit/clipping-autopilot/script",
    "fix": "If it says LOGIN: run .venv/bin/python scripts/youtube_upload.py --login once. Otherwise fix the selectors in scripts/youtube_upload.py (the posting task uploaded that clip by hand)"
   }
  ]
