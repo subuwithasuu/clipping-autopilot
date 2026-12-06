@@ -142,6 +142,22 @@
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
    "done": false
+  },
+  {
+   "at": "2026-12-06T17:32+00:00",
+   "stage": "score",
+   "result": "ab_off animation score 7.75/10 (weakest: motion)",
+   "next_action": "animation: fix Add more dynamic particle or neon trailing effects to the progress bar growth to match top-tier motion graphics.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-06T17:39+00:00",
+   "stage": "score",
+   "result": "ab_on animation score 6.5/10 (weakest: motion)",
+   "next_action": "animation: fix Add dynamic neon count-up counters and expanding 3D vector graphics to replace static text blocks.",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {

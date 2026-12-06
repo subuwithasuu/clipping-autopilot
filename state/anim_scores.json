@@ -160,5 +160,41 @@
   },
   "fix": "Remove the redundant bottom caption box and animate the central text with dynamic scaling or vector paths.",
   "ref": "ref-sNnhc9MDX98"
+ },
+ {
+  "id": "ab_off",
+  "style": "none",
+  "at": "2026-12-06T17:32+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 7.75,
+  "reasons": {
+   "motion": "Good use of animated progress bars, glowing circular timer accents, and dynamic text scaling between frames.",
+   "legibility": "High contrast bold sans-serif text against dark grid background with color-coded word highlights.",
+   "composition": "Clean vertical centered layout with good negative space balance and consistent financial info-graphic hierarchy.",
+   "polish": "Cohesive dark neon blue aesthetic with professional UI cards and clean typography throughout."
+  },
+  "fix": "Add more dynamic particle or neon trailing effects to the progress bar growth to match top-tier motion graphics.",
+  "ref": "ref-sNnhc9MDX98"
+ },
+ {
+  "id": "ab_on",
+  "style": "none",
+  "at": "2026-12-06T17:39+00:00",
+  "motion": 5.0,
+  "legibility": 8.0,
+  "composition": 6.0,
+  "polish": 7.0,
+  "total": 6.5,
+  "reasons": {
+   "motion": "Limited movement mostly consisting of simple text transitions and static graphic slides without dynamic 3D depth or particle FX.",
+   "legibility": "Strong contrast between bold white/blue text and the dark grid background, positioned well within safe margins.",
+   "composition": "Centered text blocks are repetitive and lack dynamic focal point variation or layered foreground/background elements.",
+   "polish": "Clean typography and consistent dark aesthetic, though some frames feel empty and text overlap at the bottom is awkward."
+  },
+  "fix": "Add dynamic neon count-up counters and expanding 3D vector graphics to replace static text blocks.",
+  "ref": "ref-sNnhc9MDX98"
  }
 ]

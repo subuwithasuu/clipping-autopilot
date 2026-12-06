@@ -113,5 +113,49 @@
     "fix": "Remove the redundant bottom caption box and animate the central text with dynamic scaling or vector paths."
    }
   }
+ },
+ {
+  "at": "2026-12-06T17:39+00:00",
+  "script": 2,
+  "same_script_ab": {
+   "off": {
+    "total": 7.75,
+    "motion": 7.0,
+    "legibility": 8.0,
+    "composition": 8.0,
+    "polish": 8.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full"
+    ],
+    "fix": "Add more dynamic particle or neon trailing effects to the progress bar growth to match top-tier motion graphics."
+   },
+   "on": {
+    "total": 6.5,
+    "motion": 5.0,
+    "legibility": 8.0,
+    "composition": 6.0,
+    "polish": 7.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text"
+    ],
+    "fix": "Add dynamic neon count-up counters and expanding 3D vector graphics to replace static text blocks."
+   }
+  }
  }
 ]
