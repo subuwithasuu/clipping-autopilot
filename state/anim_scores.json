@@ -70,5 +70,59 @@
   },
   "fix": "Animate the main central text block to scale and shift dynamically with each narrative beat rather than keeping it static while only the bottom caption changes.",
   "ref": "ref-sNnhc9MDX98"
+ },
+ {
+  "id": "growth_20261205-1535",
+  "style": "none",
+  "at": "2026-12-06T13:32+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.0,
+  "reasons": {
+   "motion": "Uses standard static text swaps and basic circular progress indicators without dynamic 3D depth or complex particle effects.",
+   "legibility": "High-contrast white and blue typography on dark grid background makes text instantly readable.",
+   "composition": "Centered text and badge elements are cleanly aligned, though the vertical layout feels repetitive across frames.",
+   "polish": "Consistent styling and color palette, but lacks advanced visual polish like drop shadows or smooth camera moves."
+  },
+  "fix": "Add dynamic scaling and particle bursts to data callouts to boost motion and visual engagement.",
+  "ref": "ref-sNnhc9MDX98"
+ },
+ {
+  "id": "growth_20261205-1548",
+  "style": "none",
+  "at": "2026-12-06T13:32+00:00",
+  "motion": 4.0,
+  "legibility": 8.0,
+  "composition": 5.0,
+  "polish": 6.0,
+  "total": 5.75,
+  "reasons": {
+   "motion": "The reel relies entirely on static text cards swapping out with simple cuts, completely lacking dynamic elements like moving vectors, counting counters, or depth scaling.",
+   "legibility": "Text is bold, high contrast white sans-serif against a dark blue grid background with clear hierarchy, easily readable on mobile.",
+   "composition": "The layouts are very repetitive with centered text stacked uniformly on almost every frame, lacking visual variety, imagery, or graphical context.",
+   "polish": "Clean typography and consistent dark theme styling, though the redundant captions at the bottom and top make it feel somewhat templated and glitchy in pacing."
+  },
+  "fix": "Incorporate animated visual elements such as a dynamic timeline counter or vector illustrations of playing cards transforming into game consoles to replace the repetitive static text blocks.",
+  "ref": "ref-sNnhc9MDX98"
+ },
+ {
+  "id": "growth_20261206-1318",
+  "style": "hanazi",
+  "at": "2026-12-06T13:32+00:00",
+  "motion": 3.0,
+  "legibility": 8.0,
+  "composition": 4.0,
+  "polish": 5.0,
+  "total": 5.0,
+  "reasons": {
+   "motion": "The main text block is completely static across all frames; only the small caption line at the bottom changes words, resulting in minimal movement.",
+   "legibility": "Large, bold sans-serif font with strong contrast against the dark background makes the text instantly readable.",
+   "composition": "The layout relies entirely on centered text blocks over a generic grid background, lacking depth, focal point variety, or dynamic scaling.",
+   "polish": "Clean typography and consistent drop shadows give it a neat look, but the frozen main block makes it feel like a slideshow template."
+  },
+  "fix": "Animate the main headline text block with dynamic scaling or progressive word highlights instead of keeping it completely frozen.",
+  "ref": "ref-sNnhc9MDX98"
  }
 ]

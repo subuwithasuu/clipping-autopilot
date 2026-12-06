@@ -79,6 +79,30 @@
    "next_action": "animation: fix Animate the main central text block to scale and shift dynamically with each narrative beat rather than keeping it stati",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-06T13:32+00:00",
+   "stage": "score",
+   "result": "growth_20261205-1535 animation score 7.0/10 (weakest: motion)",
+   "next_action": "animation: fix Add dynamic scaling and particle bursts to data callouts to boost motion and visual engagement.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-06T13:32+00:00",
+   "stage": "score",
+   "result": "growth_20261205-1548 animation score 5.75/10 (weakest: motion)",
+   "next_action": "animation: fix Incorporate animated visual elements such as a dynamic timeline counter or vector illustrations of playing cards transfo",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-06T13:32+00:00",
+   "stage": "score",
+   "result": "growth_20261206-1318 animation score 5.0/10 (weakest: motion)",
+   "next_action": "animation: fix Animate the main headline text block with dynamic scaling or progressive word highlights instead of keeping it completel",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {}

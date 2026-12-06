@@ -34,5 +34,34 @@
   ],
   "mean_before": 6.12,
   "mean_after": null
+ },
+ {
+  "at": "2026-12-06T13:32+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261205-1535.mp4",
+    "phase": "before",
+    "total": 7.0,
+    "weakest": "motion",
+    "fix": "Add dynamic scaling and particle bursts to data callouts to boost motion and visual engagement."
+   },
+   {
+    "reel": "growth_20261205-1548.mp4",
+    "phase": "before",
+    "total": 5.75,
+    "weakest": "motion",
+    "fix": "Incorporate animated visual elements such as a dynamic timeline counter or vector illustrations of playing cards transforming into game consoles to replace the repetitive static text blocks."
+   },
+   {
+    "reel": "growth_20261206-1318.mp4",
+    "phase": "before",
+    "total": 5.0,
+    "weakest": "motion",
+    "fix": "Animate the main headline text block with dynamic scaling or progressive word highlights instead of keeping it completely frozen."
+   }
+  ],
+  "mean_before": 5.92,
+  "mean_after": null
  }
 ]
