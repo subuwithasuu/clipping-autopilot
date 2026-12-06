@@ -138,7 +138,7 @@ def run_checks(local: bool) -> list[dict]:
             add("arm-created", "you", "ARM server created, move jobs", "~/scripts/oracle_ip.txt exists on the micro server",
                 "Tell the autopilot agent: the free ARM server is ready, move the render jobs there")
         m = re.match(r"(\d{4}-\d\d-\d\d \d\d:\d\d:\d\d)", grab.strip())
-        if m and (now - datetime.fromisoformat(m.group(1)).replace(tzinfo=timezone.utc)).total_seconds() > 3 * 3600:
+        if m and not re.search(r"^cr_on_arm: *true", (ROOT / "config" / "autopilot.yaml").read_text(), re.M) and (now - datetime.fromisoformat(m.group(1)).replace(tzinfo=timezone.utc)).total_seconds() > 3 * 3600:
             add("oracle-grab-dead", "you", "Oracle ARM grab script stopped", f"last log line {m.group(1)} UTC",
                 "ssh to the micro server and restart ~/scripts/oracle_grab.py")
         if re.search(r"error|fail|denied|401|403", kick, re.I):
