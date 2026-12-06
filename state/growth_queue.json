@@ -139,7 +139,7 @@
   "hook": "Why losing ten dollars hurts twice as much.",
   "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261205-1459/reel.mp4",
   "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261205-1459/caption.txt",
-  "status": "ready",
+  "status": "posted",
   "created": "20261205-1459",
   "segments": [
    {
@@ -191,7 +191,12 @@
   "face_share": 0.0,
   "look": "clean_blue",
   "caption": "Flip your pricing narrative from gain to prevention today. Follow @scalemindsetdaily for one business idea a day.\n\nbusinessmindset founderstory pricingstrategy entrepreneurship behavioraleconomics",
-  "uploaded": true
+  "uploaded": true,
+  "posted_at": "2026-12-06T18:30:15Z",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DgngWXNuNwW/",
+   "facebook": "https://www.facebook.com/reel/1721562889642568"
+  }
  },
  {
   "id": "growth_20261205-1535",

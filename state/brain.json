@@ -158,6 +158,14 @@
    "next_action": "animation: fix Replace static text cards with dynamic, expanding 3D layouts or a neon count-up counter when mentioning the 'limit of th",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-06T18:33+00:00",
+   "stage": "publish",
+   "result": "posted growth_20261205-1459 (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {
