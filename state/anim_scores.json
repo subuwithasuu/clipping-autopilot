@@ -126,21 +126,39 @@
   "ref": "ref-sNnhc9MDX98"
  },
  {
-  "id": "growth_20261206-1349",
-  "style": "ref-r7AvUOXrR7Q",
-  "at": "2026-12-06T13:55+00:00",
-  "motion": 5.0,
+  "id": "ab_off",
+  "style": "none",
+  "at": "2026-12-06T14:01+00:00",
+  "motion": 4.0,
+  "legibility": 8.0,
+  "composition": 5.0,
+  "polish": 5.0,
+  "total": 5.5,
+  "reasons": {
+   "motion": "Very limited motion across frames, mostly static text replacement with minimal kinetic transitions.",
+   "legibility": "Clear, high-contrast white bold sans-serif text against dark blue background, easy to read.",
+   "composition": "Repetitive layout with centered text blocks and redundant captions duplicated at the bottom.",
+   "polish": "Inconsistent text styling with overlapping elements and typos visible in captions ('GALWITZER')."
+  },
+  "fix": "Remove the redundant subtitle line at the bottom to clean up composition and add smooth text entrance/exit keyframe animations.",
+  "ref": "ref-sNnhc9MDX98"
+ },
+ {
+  "id": "ab_on",
+  "style": "none",
+  "at": "2026-12-06T14:11+00:00",
+  "motion": 4.0,
   "legibility": 8.0,
   "composition": 4.0,
-  "polish": 6.0,
-  "total": 5.75,
+  "polish": 5.0,
+  "total": 5.25,
   "reasons": {
-   "motion": "Repetitive static text replacement with basic fade/pop transitions lacks the continuous dynamic flow of the benchmark.",
-   "legibility": "Clean white bold sans-serif type against a dark gridded background ensures high contrast and readability.",
-   "composition": "Monotonous vertical stacking with excessive dead space in the upper and middle frames; lacks structural depth.",
-   "polish": "Clean execution of captions and highlights, but feels template-driven rather than bespoke and polished."
+   "motion": "minimal movement restricted to text fading and font swaps between frames",
+   "legibility": "high contrast white sans-serif text on dark blue background with clear sizing",
+   "composition": "repetitive layout with centered text block and distracting duplicate captions at bottom",
+   "polish": "clean font choice but amateurish execution with overlapping duplicate subtitle layers"
   },
-  "fix": "Incorporate persistent animated data visualizations and smooth 3D spatial camera movement to replace the static center framing.",
-  "ref": "ref-r7AvUOXrR7Q"
+  "fix": "Remove the redundant bottom caption box and animate the central text with dynamic scaling or vector paths.",
+  "ref": "ref-sNnhc9MDX98"
  }
 ]

@@ -63,5 +63,55 @@
   ],
   "mean_before": 5.92,
   "mean_after": null
+ },
+ {
+  "at": "2026-12-06T14:11+00:00",
+  "same_script_ab": {
+   "off": {
+    "total": 5.5,
+    "motion": 4.0,
+    "legibility": 8.0,
+    "composition": 5.0,
+    "polish": 5.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
+     "kinetic_text",
+     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
+     "kinetic_text",
+     "kinetic_text",
+     "graphic_full"
+    ],
+    "fix": "Remove the redundant subtitle line at the bottom to clean up composition and add smooth text entrance/exit keyframe animations."
+   },
+   "on": {
+    "total": 5.25,
+    "motion": 4.0,
+    "legibility": 8.0,
+    "composition": 4.0,
+    "polish": 5.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "kinetic_text",
+     "graphic_full"
+    ],
+    "fix": "Remove the redundant bottom caption box and animate the central text with dynamic scaling or vector paths."
+   }
+  }
  }
 ]
