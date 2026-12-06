@@ -1,0 +1,36 @@
+name: Reference reel intake
+# Owner drops reel links into state/ref_reels.txt (one per line). Free vision models turn each into a style recipe in state/styles/ref-*.json.
+# Also seeds recipes from the already-researched frames in state/refs/. Daily + manual.
+on:
+  workflow_dispatch: {}
+  schedule: [{cron: "40 4 * * *"}]
+  push:
+    paths: ["state/ref_reels.txt"]
+permissions:
+  contents: write
+  models: read
+concurrency: {group: ref-intake, cancel-in-progress: false}
+jobs:
+  intake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements-cloud.txt}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -r requirements-cloud.txt
+      - name: Intake
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/ref_intake.py seed || echo "::warning::seed skipped"
+          python scripts/ref_intake.py run || echo "::warning::run skipped"
+      - name: Save
+        run: |
+          git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
+          git add state/styles state/ref_done.json
+          git diff --cached --quiet || { git commit -qm "Reference intake: style recipes"; git pull -q --rebase --autostash && git push -q; }
