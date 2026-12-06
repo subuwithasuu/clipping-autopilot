@@ -30,4 +30,4 @@ jobs:
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
           git add state/outlier_playbook.json state/playbook.md state/playbook_since.txt state/playbook_backtest.json state/anim_scores.json state/brain.json state/style_scores.json
-          git diff --cached --quiet || { git commit -qm "Outlier playbook + back-test"; git pull -q --rebase --autostash && git push -q; }
+          git diff --cached --quiet || { git commit -qm "Outlier playbook + back-test"; git pull -q --rebase -X theirs --autostash && git push -q; }

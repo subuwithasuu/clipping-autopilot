@@ -47,4 +47,4 @@ jobs:
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
           git add state/playbook_backtest.json; for f in anim_scores.json brain.json; do git add state/$f 2>/dev/null || true; done
-          git diff --cached --quiet || { git commit -qm "Playbook same-script A/B"; git pull -q --rebase --autostash && git push -q; }
+          git diff --cached --quiet || { git commit -qm "Playbook same-script A/B"; git pull -q --rebase -X theirs --autostash && git push -q; }
