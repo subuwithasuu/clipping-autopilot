@@ -12,5 +12,6 @@ export CR_STATE=$HOME/cr_state.json
 PY=$HOME/pw/bin/python
 $PY scripts/cr_helper.py drafts --headless
 $PY scripts/post_next.py            # dispatches the cloud post workflow (IG+FB) when a clip is due and inside the US posting window
+[ -f ~/yt_api.env ] && ( set -a; . ~/yt_api.env; set +a; $PY scripts/youtube_backfill.py )   # YouTube Data API upload (owner-pasted OAuth refresh token); no-op unless config youtube_api_backfill: true
 $PY scripts/cr_helper.py submit --headless
 git add state/ campaigns/ && { git diff --cached --quiet || { git -c user.name=arm-cr -c user.email=arm-cr@users.noreply.github.com commit -qm "ARM: Content Rewards state" && git pull -q --rebase --autostash && git push -q; }; }

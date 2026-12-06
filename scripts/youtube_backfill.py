@@ -47,7 +47,8 @@ def main() -> int:
     a = ap.parse_args()
     import window
     cfg = yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text())
-    if not a.dry_run and (not cfg.get("youtube_studio_upload") or not window.inside("browser_jobs_ist")):
+    api = bool(os.environ.get("YT_REFRESH_TOKEN") and cfg.get("youtube_api_backfill"))      # official API route: cloud/ARM, no browser (private until Google's audit passes)
+    if not a.dry_run and (not (cfg.get("youtube_studio_upload") or api) or not window.inside("browser_jobs_ist")):
         print("youtube_backfill: off or outside the window"); return 0
     if os.environ.get("YT_STATE") and not Path(os.environ["YT_STATE"]).exists():
         print("youtube_backfill: no ~/yt_state.json yet"); return 0
@@ -68,7 +69,7 @@ def main() -> int:
         link = ""
         if mp4.exists():
             title = (x["caption"].strip().split("\n")[0])[:95]
-            r = subprocess.run([PY, "scripts/youtube_upload.py", str(mp4), title, x["caption"]], capture_output=True, text=True, timeout=1600, cwd=ROOT)
+            r = subprocess.run([PY, "scripts/youtube_api_upload.py" if api else "scripts/youtube_upload.py", str(mp4), title, x["caption"]], capture_output=True, text=True, timeout=1600, cwd=ROOT)
             out = r.stdout.strip().splitlines()
             link = out[-1] if r.returncode == 0 and out and "youtube.com/shorts/" in out[-1] else ""
             if not link and "LOGIN" in (r.stderr + r.stdout):

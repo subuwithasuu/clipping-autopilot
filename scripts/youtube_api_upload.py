@@ -6,6 +6,8 @@ Needs secrets/youtube_client.json (OAuth client the owner downloads from Google 
 when config/autopilot.yaml has youtube_api_upload: true (owner flips it after approval).
 """
 import argparse
+import json
+import os
 import sys
 from pathlib import Path
 
@@ -17,6 +19,11 @@ SCOPES = ["https://www.googleapis.com/auth/youtube.upload"]
 def creds(login: bool):
     from google.auth.transport.requests import Request
     from google.oauth2.credentials import Credentials
+    if os.environ.get("YT_REFRESH_TOKEN"):          # ARM / GitHub: owner pasted YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN (never committed)
+        c = Credentials(None, refresh_token=os.environ["YT_REFRESH_TOKEN"], token_uri="https://oauth2.googleapis.com/token",
+                        client_id=os.environ["YT_CLIENT_ID"], client_secret=os.environ["YT_CLIENT_SECRET"], scopes=SCOPES)
+        c.refresh(Request())
+        return c
     c = Credentials.from_authorized_user_file(str(TOKEN), SCOPES) if TOKEN.exists() else None
     if c and c.expired and c.refresh_token:
         c.refresh(Request())
@@ -50,7 +57,10 @@ def main() -> int:
     ap.add_argument("file", nargs="?"); ap.add_argument("title", nargs="?"); ap.add_argument("description", nargs="?")
     a = ap.parse_args()
     if a.login:
-        creds(True); print("logged in"); return 0
+        creds(True)
+        t = json.loads(TOKEN.read_text()); cl = json.loads(CLIENT.read_text()); cl = cl.get("installed") or cl.get("web")
+        print("logged in. Put these 3 values in GitHub Secrets / ARM ~/yt_api.env (values are in secrets/youtube_token.json + youtube_client.json, never print them):\nYT_CLIENT_ID  YT_CLIENT_SECRET  YT_REFRESH_TOKEN")
+        return 0
     if not (a.file and a.title):
         ap.error("FILE and TITLE needed")
     print(upload(a.file, a.title, a.description or ""))
