@@ -37,7 +37,7 @@ def main() -> int:
     import trend_scout, ref_intake
     trend_scout.NICHES = ANIM_NICHES
     done = json.loads(DONE.read_text()) if DONE.exists() else {}
-    cands = [c for c in trend_scout.discover(21, 6) if c["id"] not in done and c["views"] >= 20000][:a.n]
+    cands = [c for c in trend_scout.discover(21, 6) if (c["id"] not in done or (not done[c["id"]].get("ok") and done[c["id"]].get("tries", 9) < 3)) and c["views"] >= 20000][:a.n]
     new = 0
     for c in cands:
         with tempfile.TemporaryDirectory() as d:
@@ -48,7 +48,11 @@ def main() -> int:
                 ref_intake.analyse(c["id"], fr, f"title: {c['title']}; niche: {c['niche']}; {c['views']} views on a {c['subs']}-sub channel in {c['age_days']} days", c["url"])
                 done[c["id"]] = {"outlier": c["outlier"], "views": c["views"], "title": c["title"], "niche": c["niche"], "ok": True}; new += 1
             except Exception as e:  # noqa: BLE001
-                done[c["id"]] = {"outlier": 0, "ok": False, "err": str(e)[:100]}
+                t = done.get(c["id"], {}).get("tries", 0) + 1
+                if t < 3:                      # retry tomorrow (free tiers are flaky), then give up
+                    done[c["id"]] = {"outlier": 0, "ok": False, "tries": t, "err": str(e)[:100]}
+                else:
+                    done[c["id"]] = {"outlier": 0, "ok": False, "tries": t, "err": str(e)[:100]}
     ok = sorted((k for k, v in done.items() if v.get("ok")), key=lambda k: -done[k]["outlier"])     # cap: drop the weakest outlier recipes
     for k in ok[MAX_REFS:]:
         (ROOT / "state" / "styles" / f"ref-{k}.json").unlink(missing_ok=True); done[k]["ok"] = False; done[k]["err"] = "pruned"

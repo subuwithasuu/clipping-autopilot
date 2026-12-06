@@ -55,8 +55,14 @@ def ask_vision(prompt: str, images: list, max_tokens: int = 700) -> str:
 
 def ask_vision_json(prompt: str, images: list, max_tokens: int = 700) -> dict:
     import re
-    txt = ask_vision(prompt + "\nReply with ONLY one JSON object, no prose.", images, max_tokens)
-    m = re.search(r"\{.*\}", txt, re.S)
-    if not m:
-        raise RuntimeError("vision reply had no JSON")
-    return json.loads(m.group(0))
+    err = None
+    for k in range(3):                   # malformed/truncated JSON from a free tier: retry with more room and a "compact" reminder
+        txt = ask_vision(prompt + "\nReply with ONLY one valid compact JSON object, no prose, no trailing commas." + (" Keep every value under 12 words." if k else ""), images, max_tokens * (k + 1))
+        m = re.search(r"\{.*\}", txt, re.S)
+        try:
+            if not m:
+                raise ValueError("vision reply had no JSON")
+            return json.loads(m.group(0))
+        except ValueError as e:
+            err = e
+    raise RuntimeError(f"vision JSON failed 3x: {err}")
