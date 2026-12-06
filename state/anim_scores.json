@@ -164,37 +164,37 @@
  {
   "id": "ab_off",
   "style": "none",
-  "at": "2026-12-06T17:32+00:00",
-  "motion": 5.0,
-  "legibility": 8.0,
-  "composition": 6.0,
-  "polish": 7.0,
-  "total": 6.5,
+  "at": "2026-12-06T17:34+00:00",
+  "motion": 4.0,
+  "legibility": 6.0,
+  "composition": 4.0,
+  "polish": 5.0,
+  "total": 4.75,
   "reasons": {
-   "motion": "The reel relies mostly on static text overlays with occasional simple chart shifts rather than dynamic vector paths or rich background animation.",
-   "legibility": "Large, bold sans-serif fonts with strong contrast and clean separation from the dark background make reading effortless.",
-   "composition": "Centered text blocks are functional and readable, but the overall layout is repetitive and lacks depth or visual hierarchy.",
-   "polish": "Clean typography, consistent color palette, and professional finish, though hindered by a generic template look."
+   "motion": "The reel relies mostly on static text swaps with minimal kinetic energy or dynamic graphical elements between cuts.",
+   "legibility": "The main text has decent contrast and size, though some frames suffer from awkward word wrapping and overlapping transcript lines at the bottom.",
+   "composition": "The layout is repetitive and centered around a dark grid background with a single blue gradient glow, lacking depth or visual variety.",
+   "polish": "The production feels like an automated template with visible subtitle clipping and inconsistent typography sizing across frames."
   },
-  "fix": "Incorporate animated neon count-up counters and expanding vector path lines to make data visualizations dynamically scale outward.",
+  "fix": "Add dynamic background motion graphics and standardized kinetic typography to eliminate static frames and text overlap.",
   "ref": "ref-sNnhc9MDX98"
  },
  {
   "id": "ab_on",
   "style": "none",
-  "at": "2026-12-06T17:39+00:00",
+  "at": "2026-12-06T17:41+00:00",
   "motion": 4.0,
   "legibility": 8.0,
-  "composition": 4.0,
+  "composition": 5.0,
   "polish": 5.0,
-  "total": 5.25,
+  "total": 5.5,
   "reasons": {
-   "motion": "The reel relies entirely on static text cards changing frame-by-frame with zero dynamic motion, particle effects, or animated data visualization elements.",
-   "legibility": "Large, bold sans-serif white text centered cleanly with good contrast against the dark background ensures high readability.",
-   "composition": "Very repetitive and monotonous layout featuring identical centered typography and a simple grid background across every frame with no depth or variation.",
-   "polish": "Clean typography and consistent styling, but looks like an amateur slideshow generator rather than a professional viral reel due to lack of visual dynamism."
+   "motion": "The reel relies entirely on static text replacements and sudden frame jumps with virtually no animated transitions, particle effects, or dynamic scaling to retain attention.",
+   "legibility": "The bold sans-serif font stands out clearly against the dark grid background, and the dual-caption layout (large top, smaller highlighted bottom) is easy to read.",
+   "composition": "Layouts feel repetitive and bare, featuring just centered text blocks on a flat gradient grid with minimal visual hierarchy or supportive graphical elements.",
+   "polish": "Clean execution of text formatting, but the abrupt cuts without transitions and redundant dual subtitle blocks give it an unpolished template-generated look."
   },
-  "fix": "Incorporate animated neon graphics, progressive 3D depth elements, or active visual pointers to break up the static slideshow feel.",
+  "fix": "Add dynamic kinetic typography and smooth scaling transitions between text cards instead of static cuts.",
   "ref": "ref-sNnhc9MDX98"
  }
 ]

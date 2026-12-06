@@ -115,32 +115,13 @@
   }
  },
  {
-  "at": "2026-12-06T17:39+00:00",
-  "script": 3,
+  "at": "2026-12-06T17:41+00:00",
+  "script": 0,
   "same_script_ab": {
    "off": {
-    "total": 6.5,
-    "motion": 5.0,
-    "legibility": 8.0,
-    "composition": 6.0,
-    "polish": 7.0,
-    "layouts": [
-     "kinetic_text",
-     "graphic_full",
-     "graphic_full",
-     "graphic_full",
-     "graphic_full",
-     "graphic_full",
-     "graphic_full",
-     "graphic_full",
-     "graphic_full"
-    ],
-    "fix": "Incorporate animated neon count-up counters and expanding vector path lines to make data visualizations dynamically scale outward."
-   },
-   "on": {
-    "total": 5.25,
+    "total": 4.75,
     "motion": 4.0,
-    "legibility": 8.0,
+    "legibility": 6.0,
     "composition": 4.0,
     "polish": 5.0,
     "layouts": [
@@ -151,10 +132,34 @@
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
+     "kinetic_text",
      "graphic_full",
-     "kinetic_text"
+     "kinetic_text",
+     "kinetic_text",
+     "graphic_full"
     ],
-    "fix": "Incorporate animated neon graphics, progressive 3D depth elements, or active visual pointers to break up the static slideshow feel."
+    "fix": "Add dynamic background motion graphics and standardized kinetic typography to eliminate static frames and text overlap."
+   },
+   "on": {
+    "total": 5.5,
+    "motion": 4.0,
+    "legibility": 8.0,
+    "composition": 5.0,
+    "polish": 5.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "kinetic_text",
+     "graphic_full"
+    ],
+    "fix": "Add dynamic kinetic typography and smooth scaling transitions between text cards instead of static cuts."
    }
   }
  }
