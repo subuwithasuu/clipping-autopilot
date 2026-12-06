@@ -1,0 +1,34 @@
+"""A/B result for style recipes: join the `style` tag on posted queue items with the clip score (state/clip_scores.csv) -> state/style_scores.json
+{style: {n, mean_score, lift}} where lift = mean / overall mean of clips with style 'none'. hf_panel.pick_style weights its random choice by lift (styles with n>=2).
+  python scripts/style_ab.py"""
+import csv
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def main() -> int:
+    score = {}
+    p = ROOT / "state" / "clip_scores.csv"
+    for r in (csv.DictReader(open(p, encoding="utf-8")) if p.exists() else []):
+        try:
+            score[r["clip_id"]] = float(r["score"])
+        except (ValueError, KeyError):
+            pass
+    by: dict[str, list[float]] = {}
+    for q in ("post_queue.json", "growth_queue.json"):
+        f = ROOT / "state" / q
+        for x in (json.loads(f.read_text()) if f.exists() else []):
+            if x.get("id") in score:
+                by.setdefault(x.get("style") or "none", []).append(score[x["id"]])
+    base = by.get("none") or [v for vs in by.values() for v in vs]
+    mean0 = sum(base) / len(base) if base else 0
+    out = {k: {"n": len(v), "mean_score": round(sum(v) / len(v), 3), "lift": round((sum(v) / len(v)) / mean0, 2) if mean0 else 1.0} for k, v in by.items()}
+    (ROOT / "state" / "style_scores.json").write_text(json.dumps(out, indent=1))
+    print(f"style_ab: {len(out)} style group(s): " + ", ".join(f"{k} n={v['n']} lift={v['lift']}" for k, v in out.items()))
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

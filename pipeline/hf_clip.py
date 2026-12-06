@@ -298,6 +298,7 @@ def render_clip(inter_mov: str, timeline, chunks, dur, segs_plan, out_mp4: str, 
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", silent, "-i", inter_mov, "-map", "0:v", "-map", "1:a",
                     "-c:v", "copy", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k",
                     "-ar", "48000", "-shortest", "-movflags", "+faststart", out_mp4], check=True)
+    Path(out_mp4 + ".style").write_text((hf_panel.STYLE or {}).get("id", "none"))      # which style recipe this clip used (produce.py/growth_reel.py tag the queue item)
     if not keep_project:
         shutil.rmtree(proj, ignore_errors=True)
     face = sum(s["end"] - s["t"] for s in segs if s["layout"] in FACE_LAYOUTS) / max(dur, 0.1)

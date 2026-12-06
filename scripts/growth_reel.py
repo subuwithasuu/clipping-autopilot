@@ -184,7 +184,7 @@ def main() -> int:
     (work / "caption.txt").write_text(caption)
     q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []
     q.append({"id": f"growth_{stamp}", "topic": sc["topic"], "hook": sc["hook_text"], "file": out_mp4,
-              "caption_file": str(work / "caption.txt"), "status": "ready", "created": stamp, **info})
+              "caption_file": str(work / "caption.txt"), "status": "ready", "created": stamp, "style": (Path(out_mp4 + ".style").read_text() if Path(out_mp4 + ".style").exists() else "none"), **info})
     QUEUE.write_text(json.dumps(q, indent=1))
     try:
         sys.path.insert(0, str(ROOT / "scripts")); import brain

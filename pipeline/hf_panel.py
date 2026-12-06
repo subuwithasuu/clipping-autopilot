@@ -37,6 +37,17 @@ FPS = 30
 STYLE = None   # style recipe (state/styles/*.json) applied to custom beats of the clip being built; chosen in build()
 
 
+def _weighted(r: dict) -> dict:
+    """Random recipe, weighted by A/B lift (state/style_scores.json, scripts/style_ab.py) for styles with >= 2 scored clips."""
+    import random
+    try:
+        sc = json.loads((ROOT / "state" / "style_scores.json").read_text())
+    except Exception:  # noqa: BLE001
+        sc = {}
+    ks = list(r)
+    return r[random.choices(ks, weights=[max(0.3, sc[k]["lift"]) if sc.get(k, {}).get("n", 0) >= 2 else 1.0 for k in ks])[0]]
+
+
 def pick_style(out_dir) -> dict | None:
     """~40% of clips get a random recipe (A/B vs the beat's own colours); CLIP_STYLE=<id> forces one, CLIP_STYLE=none disables. Logged to state/style_uses.json."""
     import random
@@ -52,7 +63,7 @@ def pick_style(out_dir) -> dict | None:
             brain.close("style")
     except Exception:  # noqa: BLE001
         pass
-    rec = None if force == "none" or not r else r.get(force) if force else (random.choice(list(r.values())) if random.random() < p_style else None)
+    rec = None if force == "none" or not r else r.get(force) if force else (_weighted(r) if random.random() < p_style else None)
     f = ROOT / "state" / "style_uses.json"
     try:
         log = json.loads(f.read_text()) if f.exists() else {}
