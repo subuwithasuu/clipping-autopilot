@@ -27,7 +27,9 @@ def main() -> int:
     for nm in names[-a.n:]:
         subprocess.run(["gh", "release", "download", "growth", "--pattern", nm, "--dir", str(d), "--clobber"], capture_output=True)
         try:
-            sc = anim_score.score(str(d / nm), "", nm[:-4])
+            q = json.loads((ROOT / "state" / "growth_queue.json").read_text()) if (ROOT / "state" / "growth_queue.json").exists() else []
+            sty = next((x.get("style", "") for x in q if x.get("id") == nm[:-4]), "")
+            sc = anim_score.score(str(d / nm), "" if sty == "none" else sty, nm[:-4])
             stamp = re.search(r"(\d{8}-\d{4})", nm).group(1)
             res.append({"reel": nm, "phase": "after" if stamp > since else "before", "total": sc["total"], "weakest": min(("motion", "legibility", "composition", "polish"), key=sc.get), "fix": sc["fix"]})
             print("scored", nm, sc["total"])
