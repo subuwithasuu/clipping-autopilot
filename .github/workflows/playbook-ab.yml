@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
   models: read
-concurrency: {group: growth-reel, cancel-in-progress: false}
+concurrency: {group: "playbook-ab-${{ inputs.index }}", cancel-in-progress: false}
 jobs:
   ab:
     runs-on: ubuntu-latest

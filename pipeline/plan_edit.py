@@ -168,7 +168,7 @@ HOOK TEXT: "{moment.get('hook_text', '')}"
 CLIP WORDS [index|time]word:
 {words}"""
     res = best_of(client, prompt, SCHEMA, "plan the edit (format + segments) of one viral clip",
-                  valid=lambda r: bool(r.get("segments")) and "format_id" in r)
+                  valid=lambda r: isinstance(r, dict) and bool(r.get("segments")) and "format_id" in r)
     segs = repair(res["segments"], timeline, dur, cf)
     return {"format_id": res["format_id"], "why": res["why"], "segments": segs}
 
