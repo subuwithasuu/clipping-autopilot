@@ -115,51 +115,47 @@
   }
  },
  {
-  "at": "2026-12-06T17:41+00:00",
-  "script": 0,
+  "at": "2026-12-06T17:42+00:00",
+  "script": 1,
   "same_script_ab": {
    "off": {
-    "total": 4.75,
-    "motion": 4.0,
-    "legibility": 6.0,
-    "composition": 4.0,
-    "polish": 5.0,
-    "layouts": [
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "kinetic_text",
-     "graphic_full"
-    ],
-    "fix": "Add dynamic background motion graphics and standardized kinetic typography to eliminate static frames and text overlap."
-   },
-   "on": {
-    "total": 5.5,
+    "total": 5.75,
     "motion": 4.0,
     "legibility": 8.0,
     "composition": 5.0,
-    "polish": 5.0,
+    "polish": 6.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full"
+    ],
+    "fix": "Incorporate animated neon count-up counters and dynamic data visuals to break up the static text cards."
+   },
+   "on": {
+    "total": 7.0,
+    "motion": 6.0,
+    "legibility": 8.0,
+    "composition": 7.0,
+    "polish": 7.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
-     "graphic_full",
      "kinetic_text",
      "graphic_full",
-     "kinetic_text",
      "kinetic_text",
      "graphic_full"
     ],
-    "fix": "Add dynamic kinetic typography and smooth scaling transitions between text cards instead of static cuts."
+    "fix": "Remove the redundant subtitle line at the bottom to clean up the composition and prevent visual clutter."
    }
   }
  }
