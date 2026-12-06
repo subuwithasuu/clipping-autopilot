@@ -1,0 +1,262 @@
+[
+ {
+  "slug": "checklist_reveal",
+  "when_to_use": "Use this beat when you need to present a set of criteria, project metrics, or team strengths where items are revealed one by one with a drawing motion.",
+  "slots": [
+   "label0",
+   "label1",
+   "label2",
+   "label3",
+   "text",
+   "value0",
+   "value1",
+   "value2",
+   "value3"
+  ],
+  "colors": [
+   "#0f1b3d",
+   "#1e3a8a",
+   "#2563eb",
+   "#60a5fa"
+  ],
+  "score": 7.7,
+  "variant_of": null,
+  "style": null,
+  "weight": null
+ },
+ {
+  "slug": "extruded_logo",
+  "when_to_use": "When you need a quick, eye\u2011catching reveal of a brand name or product title with a 3\u2011D extruded feel that fits a dark\u2011navy tech style.",
+  "slots": [
+   "text"
+  ],
+  "colors": [
+   "#0a0f2a",
+   "#60a5fa"
+  ],
+  "score": 7.7,
+  "variant_of": null,
+  "style": null,
+  "weight": null
+ },
+ {
+  "slug": "flash_reveal",
+  "when_to_use": "Use when you need a quick, eye\u2011catching \u201ccamera flash\u201d transition to highlight a key point or reveal a statistic in a dark\u2011navy themed video.",
+  "slots": [
+   "label0",
+   "label1",
+   "label2",
+   "text"
+  ],
+  "colors": [
+   "#0f1b3d",
+   "#60a5fa",
+   "#fbbf24"
+  ],
+  "score": 7.7,
+  "variant_of": null,
+  "style": null,
+  "weight": null
+ },
+ {
+  "slug": "flash_reveal__synthwave",
+  "when_to_use": "Use when you need a quick, eye\u2011catching \u201ccamera flash\u201d transition to highlight a key point or reveal a statistic in a dark\u2011navy themed video.",
+  "slots": [
+   "label0",
+   "label1",
+   "label2",
+   "text"
+  ],
+  "colors": [
+   "#00ffff",
+   "#1a0d3c",
+   "#ff00ff"
+  ],
+  "score": 7.7,
+  "variant_of": "flash_reveal",
+  "style": "synthwave",
+  "weight": null
+ },
+ {
+  "slug": "follow_pulse",
+  "when_to_use": "Use when the speaker asks the audience to follow, subscribe, or join the channel, and you want a bold, high-contrast profile card with a satisfying follow-button pulse.",
+  "slots": [
+   "kicker",
+   "label0",
+   "text",
+   "value0",
+   "value1",
+   "value2"
+  ],
+  "colors": [
+   "#0f172a",
+   "#1e293b",
+   "#1e3a8a",
+   "#2563eb",
+   "#4ade80",
+   "#60a5fa",
+   "#94a3b8",
+   "#ef4444"
+  ],
+  "score": 7.7,
+  "variant_of": null,
+  "style": null,
+  "weight": null
+ },
+ {
+  "slug": "freeze_frame_dressing",
+  "when_to_use": "Use when the speaker pauses to highlight a single moment, stat, or subject, and you want to visually 'pin' it like a photo on a board with tape, paper scraps, and a camera flash.",
+  "slots": [
+   "kicker",
+   "label0",
+   "label1",
+   "label2",
+   "label3",
+   "text",
+   "value0"
+  ],
+  "colors": [
+   "#0a192f",
+   "#60a5fa",
+   "#64748b",
+   "#fbbf24"
+  ],
+  "score": 7.7,
+  "variant_of": null,
+  "style": null,
+  "weight": null
+ },
+ {
+  "slug": "growth_curve",
+  "when_to_use": "When the speaker lists 4 rising numbers or milestones and wants a clean bar + line chart that builds left-to-right with value labels.",
+  "slots": [
+   "kicker",
+   "label0",
+   "label1",
+   "label2",
+   "label3",
+   "text",
+   "value0",
+   "value1",
+   "value2",
+   "value3"
+  ],
+  "colors": [
+   "#0b132b",
+   "#4ade80",
+   "#60a5fa",
+   "#fbbf24",
+   "#ffffff"
+  ],
+  "score": 7.7,
+  "variant_of": null,
+  "style": null,
+  "weight": null
+ },
+ {
+  "slug": "overtake_race",
+  "when_to_use": "When the speaker describes a ranked list where items grow and swap positions over time (e.g., 'A was first, but B overtook it by Q3').",
+  "slots": [
+   "kicker",
+   "label0",
+   "label1",
+   "label2",
+   "label3",
+   "text",
+   "value0",
+   "value1",
+   "value2",
+   "value3"
+  ],
+  "colors": [
+   "#0f1b3d",
+   "#60a5fa",
+   "#fbbf24"
+  ],
+  "score": 7.7,
+  "variant_of": null,
+  "style": null,
+  "weight": null
+ },
+ {
+  "slug": "oxygen_gauge",
+  "when_to_use": "a level draining or rising live while spoken (oxygen, battery, money, trust): items[0].value = start %, items[1].value = end %, label0 = caption",
+  "slots": [
+   "label0",
+   "text"
+  ],
+  "colors": [
+   "#4ade80",
+   "#cbd5e1",
+   "#ef4444",
+   "#fbbf24"
+  ],
+  "score": null,
+  "variant_of": null,
+  "style": null,
+  "weight": null
+ },
+ {
+  "slug": "signal_rise",
+  "when_to_use": "When the speaker describes a metric, trend, or signal that is climbing, accelerating, or breaking through a threshold.",
+  "slots": [
+   "label0",
+   "label1",
+   "text",
+   "value0"
+  ],
+  "colors": [
+   "#1e3a8a",
+   "#2563eb",
+   "#60a5fa"
+  ],
+  "score": 7.7,
+  "variant_of": null,
+  "style": null,
+  "weight": null
+ },
+ {
+  "slug": "survival_race",
+  "when_to_use": "who survives / who makes it: 2-4 named contenders, some fail, some reach the top (items[].label = names)",
+  "slots": [
+   "label0",
+   "label1",
+   "label2",
+   "label3",
+   "text"
+  ],
+  "colors": [
+   "#22d3ee",
+   "#4ade80",
+   "#60a5fa",
+   "#e0f2fe",
+   "#ef4444",
+   "#fbbf24"
+  ],
+  "score": null,
+  "variant_of": null,
+  "style": null,
+  "weight": null
+ },
+ {
+  "slug": "word_sweep_scan",
+  "when_to_use": "Use when a single spoken sentence must be emphasized word-by-word in sync with a voiceover, and a single scalar drives the highlight across the line.",
+  "slots": [
+   "label0",
+   "label1",
+   "label2",
+   "label3",
+   "text"
+  ],
+  "colors": [
+   "#0b1220",
+   "#60a5fa",
+   "#e2e8f0",
+   "#fbbf24"
+  ],
+  "score": 7.7,
+  "variant_of": null,
+  "style": null,
+  "weight": null
+ }
+]

@@ -46,6 +46,10 @@ Done today: NVIDIA tier (moonshotai/kimi-k3.1-pro, mistralai/mistral-large-4-1t-
 
 # START HERE (updated 2026-12-03, step 1 done) — read this block first, then the rest of the file
 
+## 2026-12-06 templates, variants, brain acting
+- scripts/templates.py: index of 11 beats -> state/templates.json (slots, colours, score); `variant <slug> <recipe|random>` writes pipeline/custom_beats/<slug>__<recipe>.json (rendered like any beat) and tags it in state/experiments.json (made flash_reveal__synthwave). Not done: low-res preview render, automatic weekly variant creation.
+- brain: trend->style (picker uses a recipe 80% instead of 40%), publish->early_signals, produce->publish are consumed + closed by their next stage (tested: open action closed by pick_style).
+
 ## 2026-12-06 YouTube Track 1 ON (owner typed approval; AGENTS.md exception added)
 - Profile ~/.cliphelper-chrome is logged in (--check: LOGGED_IN channel=True). Flag youtube_studio_upload true. First real upload happens in the next Mac helper run inside 16:30-04:30 IST; UNPROVEN until a link lands in post_queue (watch for Google 'Verify it's you' on first upload: if it appears the owner passes it once in that Chrome window, then it should stick). launchd free-resume job loaded; Openverse whoosh cached (CC0, state/sound_sources.json).
 

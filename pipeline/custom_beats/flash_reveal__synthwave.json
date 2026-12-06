@@ -1,0 +1,12 @@
+{
+ "slug": "flash_reveal__synthwave",
+ "when_to_use": "Use when you need a quick, eye\u2011catching \u201ccamera flash\u201d transition to highlight a key point or reveal a statistic in a dark\u2011navy themed video.",
+ "html": "<div class=\"cb-flash_reveal\"><div class=\"fr-head\">{{text}}</div><div class=\"fr-stage\"><div class=\"fr-flash\"></div><div class=\"fr-bar fr-bar0\"><div class=\"fr-label\">{{label0}}</div></div><div class=\"fr-bar fr-bar1\"><div class=\"fr-label\">{{label1}}</div></div><div class=\"fr-bar fr-bar2\"><div class=\"fr-label\">{{label2}}</div></div></div></div>",
+ "css": ".cb-flash_reveal{width:940px;height:700px;background:#1a0d3c;color:#fff;font-family:LatoBlack,Arial,sans-serif}.fr-head{font:64px Anton;text-align:center;padding:20px 0;color:#ff00ff}.fr-stage{position:relative;height:520px;overflow:hidden;background:rgba(15,27,61,.85);border:2px solid rgba(96,165,250,.45);border-radius:22px;display:flex;justify-content:space-around;align-items:flex-end;padding-bottom:30px;box-sizing:border-box}.fr-flash{position:absolute;left:50%;top:50%;width:0;height:0;background:#ff00ff;border-radius:50%;transform:translate(-50%,-50%)}.fr-bar{position:absolute;bottom:0;width:120px;height:0;background:#00ffff;display:flex;align-items:flex-end;justify-content:center;overflow:hidden}.fr-bar0{left:20%}.fr-bar1{left:45%}.fr-bar2{left:70%}.fr-label{font:34px Anton;color:#fff;margin-bottom:10px}",
+ "js": "const flash=s.querySelector('.fr-flash');tl.fromTo(flash,{scale:0,opacity:0},{scale:1,opacity:0.8,duration:0.6,ease:'expo.out'},t0);tl.to(flash,{scale:2,opacity:0,duration:1.2,ease:'power3.in'},t0+0.6);s.querySelectorAll('.fr-bar').forEach((bar,i)=>{tl.fromTo(bar,{height:0},{height:400,duration:2,ease:'power1.inOut'},t0+0.2+i*0.1);});",
+ "source": "registry:editorial-flash-overlay",
+ "model": "groq/None",
+ "score": 7.7,
+ "style": "synthwave",
+ "variant_of": "flash_reveal"
+}
