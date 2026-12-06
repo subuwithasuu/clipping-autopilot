@@ -46,6 +46,18 @@ Done today: NVIDIA tier (moonshotai/kimi-k3.1-pro, mistralai/mistral-large-4-1t-
 
 # START HERE (updated 2026-12-03, step 1 done) — read this block first, then the rest of the file
 
+## PROVEN / UNPROVEN table (2026-12-06)
+| item | status | evidence |
+|---|---|---|
+| Hook formulas (18) | PROVEN | 780a028, picker prompt lists them |
+| Growth reel built in the cloud | PROVEN | Actions runs 47533525150, 47536723744, 47537635432: QC PASS, queued, uploaded to release growth |
+| Style recipes in render | PROVEN | hf_clip.build, growth run with CLIP_STYLE=synthwave PASS, state/style_uses.json |
+| Instagram retry boxabl_8JMrfSFQdpo_443 / JbS_23 | PROVEN | post_queue: both have instagram links (15 MB re-encode) |
+| ARM link submit | PROVEN | submit_queue *_ig entries done, commits 'ARM: Content Rewards state' |
+| ARM draft upload, read-only checks | PROVEN | earlier today |
+| YouTube Studio automation | UNPROVEN, blocked | Google 'Verify that it's you' on ARM and on Mac with imported cookies; tracks 1+2 built, need owner steps (entry above) |
+| Templates + variants, Openverse SFX, claude-free 401, brain conductor | UNBUILT | next |
+
 ## 2026-12-06 YouTube: two hands-off tracks built (both OFF until the owner's one-time steps)
 - Track 1 (Mac, real Chrome): dedicated profile ~/.cliphelper-chrome, driven over local CDP port 9223 (YT_REAL_CHROME, scripts/youtube_upload.py start_chrome/--setup). Owner once: `.venv/bin/python scripts/youtube_upload.py --setup`, log in to the channel's Google account, upload any test video in Studio and pass "Verify it's you", close window. Then type the approval sentence; I turn youtube_studio_upload on. mac_helper runs backfill in-window and quits that Chrome afterwards.
 - Track 2 (cloud, official API): scripts/youtube_api_upload.py now reads YT_CLIENT_ID/YT_CLIENT_SECRET/YT_REFRESH_TOKEN env; arm_cr.sh sources ~/yt_api.env and runs youtube_backfill when config youtube_api_backfill is true. Owner once: Google Cloud (free project) > enable YouTube Data API v3 > OAuth consent (External, add self as test user) > OAuth client type Desktop > save JSON as secrets/youtube_client.json > `.venv/bin/python scripts/youtube_api_upload.py --login` > paste the 3 values into ARM ~/yt_api.env (mode 600). Unaudited projects force PRIVATE; submit docs/youtube-audit-application.md (needs a privacy-policy page) to unlock public. Private videos very likely do not count for Content Rewards (no public view link); the repo rules say nothing about it, unverified.
