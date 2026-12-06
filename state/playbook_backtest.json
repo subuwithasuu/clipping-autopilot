@@ -116,33 +116,33 @@
  },
  {
   "at": "2026-12-06T17:39+00:00",
-  "script": 2,
+  "script": 3,
   "same_script_ab": {
    "off": {
-    "total": 7.75,
-    "motion": 7.0,
-    "legibility": 8.0,
-    "composition": 8.0,
-    "polish": 8.0,
-    "layouts": [
-     "kinetic_text",
-     "graphic_full",
-     "graphic_full",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full"
-    ],
-    "fix": "Add more dynamic particle or neon trailing effects to the progress bar growth to match top-tier motion graphics."
-   },
-   "on": {
     "total": 6.5,
     "motion": 5.0,
     "legibility": 8.0,
     "composition": 6.0,
     "polish": 7.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full"
+    ],
+    "fix": "Incorporate animated neon count-up counters and expanding vector path lines to make data visualizations dynamically scale outward."
+   },
+   "on": {
+    "total": 5.25,
+    "motion": 4.0,
+    "legibility": 8.0,
+    "composition": 4.0,
+    "polish": 5.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
@@ -154,7 +154,7 @@
      "graphic_full",
      "kinetic_text"
     ],
-    "fix": "Add dynamic neon count-up counters and expanding 3D vector graphics to replace static text blocks."
+    "fix": "Incorporate animated neon graphics, progressive 3D depth elements, or active visual pointers to break up the static slideshow feel."
    }
   }
  }

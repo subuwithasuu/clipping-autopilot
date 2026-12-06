@@ -146,16 +146,16 @@
   {
    "at": "2026-12-06T17:32+00:00",
    "stage": "score",
-   "result": "ab_off animation score 7.75/10 (weakest: motion)",
-   "next_action": "animation: fix Add more dynamic particle or neon trailing effects to the progress bar growth to match top-tier motion graphics.",
+   "result": "ab_off animation score 6.5/10 (weakest: motion)",
+   "next_action": "animation: fix Incorporate animated neon count-up counters and expanding vector path lines to make data visualizations dynamically scal",
    "to": "produce",
    "done": false
   },
   {
    "at": "2026-12-06T17:39+00:00",
    "stage": "score",
-   "result": "ab_on animation score 6.5/10 (weakest: motion)",
-   "next_action": "animation: fix Add dynamic neon count-up counters and expanding 3D vector graphics to replace static text blocks.",
+   "result": "ab_on animation score 5.25/10 (weakest: motion)",
+   "next_action": "animation: fix Incorporate animated neon graphics, progressive 3D depth elements, or active visual pointers to break up the static slid",
    "to": "produce",
    "done": false
   }

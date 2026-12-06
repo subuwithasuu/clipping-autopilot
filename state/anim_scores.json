@@ -165,36 +165,36 @@
   "id": "ab_off",
   "style": "none",
   "at": "2026-12-06T17:32+00:00",
-  "motion": 7.0,
-  "legibility": 8.0,
-  "composition": 8.0,
-  "polish": 8.0,
-  "total": 7.75,
-  "reasons": {
-   "motion": "Good use of animated progress bars, glowing circular timer accents, and dynamic text scaling between frames.",
-   "legibility": "High contrast bold sans-serif text against dark grid background with color-coded word highlights.",
-   "composition": "Clean vertical centered layout with good negative space balance and consistent financial info-graphic hierarchy.",
-   "polish": "Cohesive dark neon blue aesthetic with professional UI cards and clean typography throughout."
-  },
-  "fix": "Add more dynamic particle or neon trailing effects to the progress bar growth to match top-tier motion graphics.",
-  "ref": "ref-sNnhc9MDX98"
- },
- {
-  "id": "ab_on",
-  "style": "none",
-  "at": "2026-12-06T17:39+00:00",
   "motion": 5.0,
   "legibility": 8.0,
   "composition": 6.0,
   "polish": 7.0,
   "total": 6.5,
   "reasons": {
-   "motion": "Limited movement mostly consisting of simple text transitions and static graphic slides without dynamic 3D depth or particle FX.",
-   "legibility": "Strong contrast between bold white/blue text and the dark grid background, positioned well within safe margins.",
-   "composition": "Centered text blocks are repetitive and lack dynamic focal point variation or layered foreground/background elements.",
-   "polish": "Clean typography and consistent dark aesthetic, though some frames feel empty and text overlap at the bottom is awkward."
+   "motion": "The reel relies mostly on static text overlays with occasional simple chart shifts rather than dynamic vector paths or rich background animation.",
+   "legibility": "Large, bold sans-serif fonts with strong contrast and clean separation from the dark background make reading effortless.",
+   "composition": "Centered text blocks are functional and readable, but the overall layout is repetitive and lacks depth or visual hierarchy.",
+   "polish": "Clean typography, consistent color palette, and professional finish, though hindered by a generic template look."
   },
-  "fix": "Add dynamic neon count-up counters and expanding 3D vector graphics to replace static text blocks.",
+  "fix": "Incorporate animated neon count-up counters and expanding vector path lines to make data visualizations dynamically scale outward.",
+  "ref": "ref-sNnhc9MDX98"
+ },
+ {
+  "id": "ab_on",
+  "style": "none",
+  "at": "2026-12-06T17:39+00:00",
+  "motion": 4.0,
+  "legibility": 8.0,
+  "composition": 4.0,
+  "polish": 5.0,
+  "total": 5.25,
+  "reasons": {
+   "motion": "The reel relies entirely on static text cards changing frame-by-frame with zero dynamic motion, particle effects, or animated data visualization elements.",
+   "legibility": "Large, bold sans-serif white text centered cleanly with good contrast against the dark background ensures high readability.",
+   "composition": "Very repetitive and monotonous layout featuring identical centered typography and a simple grid background across every frame with no depth or variation.",
+   "polish": "Clean typography and consistent styling, but looks like an amateur slideshow generator rather than a professional viral reel due to lack of visual dynamism."
+  },
+  "fix": "Incorporate animated neon graphics, progressive 3D depth elements, or active visual pointers to break up the static slideshow feel.",
   "ref": "ref-sNnhc9MDX98"
  }
 ]
