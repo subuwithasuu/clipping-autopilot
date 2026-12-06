@@ -119,6 +119,15 @@ def words_of(wav: Path) -> list[dict]:
     return out
 
 
+def summ(msg: str) -> None:
+    """One line into the Actions job summary (visible without opening the log) and the log."""
+    print(msg)
+    f = os.environ.get("GITHUB_STEP_SUMMARY")
+    if f:
+        with open(f, "a") as h:
+            h.write(msg + "\n\n")
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--build-only", action="store_true", help="stop after building + linting the project")
@@ -170,8 +179,17 @@ def main() -> int:
     (work / "plan.json").write_text(json.dumps(ed, indent=1))
     print(f"format {ed['format_id']}: " + ", ".join(s["layout"] for s in ed["segments"]))
     def render_and_check(out_mp4: str):
-        info = hf_clip.render_clip(str(wav), timeline, chunks, dur, ed["segments"], out_mp4,
-                                   keep_project=str(work / "project"), hook_text=sc["hook_text"], build_only=a.build_only, preview_gate=True)
+        try:
+            info = hf_clip.render_clip(str(wav), timeline, chunks, dur, ed["segments"], out_mp4,
+                                       keep_project=str(work / "project"), hook_text=sc["hook_text"], build_only=a.build_only, preview_gate=True)
+        except RuntimeError as e:
+            if "preview gate" not in str(e) or os.environ.get("_GATE_RETRY"):
+                summ(f"growth reel: {str(e)[:300]}"); raise
+            summ("preview gate failed on the first style; retrying once with another recipe: " + str(e)[:200])
+            import styles
+            os.environ["_GATE_RETRY"] = "1"; os.environ["CLIP_STYLE"] = random.choice(list(styles.recipes()))
+            info = hf_clip.render_clip(str(wav), timeline, chunks, dur, ed["segments"], out_mp4,
+                                       keep_project=str(work / "project"), hook_text=sc["hook_text"], build_only=a.build_only, preview_gate=True)
         if a.build_only:
             return info, None
         qc = subprocess.run([sys.executable, str(ROOT / "pipeline" / "frame_qc.py"), out_mp4], capture_output=True, text=True)
@@ -192,7 +210,7 @@ def main() -> int:
         import anim_score
         st = Path(out_mp4 + ".style").read_text() if Path(out_mp4 + ".style").exists() else ""
         sc1 = anim_score.score(out_mp4, st, f"growth_{stamp}")
-        print(f"animation score {sc1['total']}/10 (style {st or 'none'}): {sc1['fix']}")
+        summ(f"animation score {sc1['total']}/10 (style {st or 'none'}): {sc1['fix']}")
         if sc1["total"] < anim_score.THRESHOLD:
             log = [x for x in json.loads(anim_score.LOG.read_text()) if x["style"].startswith("ref-") and x["style"] != st]
             best = max(log, key=lambda x: x["total"])["style"] if log else ""
@@ -202,11 +220,11 @@ def main() -> int:
                 info2, qrc2 = render_and_check(out2)
                 if not qrc2:
                     sc2 = anim_score.score(out2, best, f"growth_{stamp}_v2")
-                    print(f"re-render with {best}: {sc2['total']}/10 (was {sc1['total']})")
+                    summ(f"animation re-render with {best}: {sc2['total']}/10 (was {sc1['total']})")
                     if sc2["total"] > sc1["total"]:
                         out_mp4, info = out2, info2
     except Exception as e:  # noqa: BLE001 - unscored, never a reason to drop a reel
-        print("animation score skipped:", str(e)[:150])
+        summ("animation score skipped: " + repr(e)[:300])
     caption = f"{sc['caption']}\n\n" + " ".join(sc["hashtags"][:cfg["hashtags_max"]])
     (work / "caption.txt").write_text(caption)
     q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []

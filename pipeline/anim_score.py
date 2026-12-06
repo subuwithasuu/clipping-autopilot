@@ -47,7 +47,7 @@ JSON: {{"motion":n,"legibility":n,"composition":n,"polish":n,"reasons":{{"motion
     LOG.write_text(json.dumps((log + [out])[-300:], indent=1))
     try:
         import brain
-        brain.log("score", f"{out['id']} animation {out['total']}/10 (weakest: {min(s, key=s.get)})", "animation: fix " + out["fix"][:120], to="produce")
+        brain.log("score", f"{out['id']} animation score {out['total']}/10 (weakest: {min(s, key=s.get)})", "animation: fix " + out["fix"][:120], to="produce")
     except Exception:  # noqa: BLE001
         pass
     return out
