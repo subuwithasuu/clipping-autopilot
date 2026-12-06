@@ -22,6 +22,7 @@ import json
 import os
 import shutil
 import subprocess
+import sys
 import tempfile
 from pathlib import Path
 
@@ -279,7 +280,7 @@ def video_has_picture(path: str) -> bool:
 
 def render_clip(inter_mov: str, timeline, chunks, dur, segs_plan, out_mp4: str, cold_end=0.0,
                 keep_project: str | None = None, quality: str = "looks", hook_text: str = "",
-                build_only: bool = False, look: str = "clean_blue") -> dict:
+                build_only: bool = False, look: str = "clean_blue", preview_gate: bool = False) -> dict:
     proj = Path(keep_project) if keep_project else Path(tempfile.mkdtemp(prefix="hfclip_"))
     proj.mkdir(parents=True, exist_ok=True)
     spk = None
@@ -293,6 +294,16 @@ def render_clip(inter_mov: str, timeline, chunks, dur, segs_plan, out_mp4: str, 
         spk.unlink()
     if build_only:
         return {"project": str(proj), "segments": [{k: s[k] for k in ("t", "end", "layout")} for s in segs]}
+    if preview_gate:                  # cheap 10 fps draft at 360p; frame QC on it can stop the reel before the 3x dearer full render
+        pv = str(proj / "preview.mp4")
+        raw = str(proj / "preview_raw.mp4")
+        subprocess.run(["npx", "-y", "hyperframes", "render", "--quality", "draft", "--fps", "10", "--output", raw],
+                       cwd=proj, capture_output=True, text=True, check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-vf", "scale=360:640", "-an", pv], check=True)
+        qc = subprocess.run([sys.executable, str(Path(__file__).parent / "frame_qc.py"), pv, "--preview"], capture_output=True, text=True)
+        print("preview gate:", qc.stdout.strip())
+        if qc.returncode:
+            raise RuntimeError("preview gate failed: " + qc.stdout.strip()[-800:])
     silent = str(proj / "video.mp4")
     hf_panel.render(proj, silent, quality)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", silent, "-i", inter_mov, "-map", "0:v", "-map", "1:a",

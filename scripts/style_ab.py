@@ -25,6 +25,13 @@ def main() -> int:
     base = by.get("none") or [v for vs in by.values() for v in vs]
     mean0 = sum(base) / len(base) if base else 0
     out = {k: {"n": len(v), "mean_score": round(sum(v) / len(v), 3), "lift": round((sum(v) / len(v)) / mean0, 2) if mean0 else 1.0} for k, v in by.items()}
+    for k, v in out.items():                # promote winning house variants (flag read from the recipe file by style_variants.py)
+        f = ROOT / "state" / "styles" / f"{k}.json"
+        if k.startswith("house-") and f.exists():
+            rec = json.loads(f.read_text()); win = v["n"] >= 3 and v["lift"] >= 1.2
+            if rec.get("promoted") != win:
+                rec["promoted"] = win; f.write_text(json.dumps(rec, indent=1))
+            v["promoted"] = win
     (ROOT / "state" / "style_scores.json").write_text(json.dumps(out, indent=1))
     print(f"style_ab: {len(out)} style group(s): " + ", ".join(f"{k} n={v['n']} lift={v['lift']}" for k, v in out.items()))
     return 0

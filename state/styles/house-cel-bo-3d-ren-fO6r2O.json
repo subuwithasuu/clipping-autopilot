@@ -1,0 +1,36 @@
+{
+ "id": "house-cel-bo-3d-ren-fO6r2O",
+ "name": "House: Cel Boil Handmade + 3D Render CGI Motion + Safe vs Not Safe",
+ "colors": {
+  "bg": "#FFF8E7",
+  "accent": "#C8A2C8",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FFD700",
+   "#E0E0E0",
+   "#FF9A8B"
+  ]
+ },
+ "fonts": {
+  "head": "Caveat",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)",
+  "expo.out",
+  "power3.out"
+ ],
+ "pace": "on 2s rhythm with 1s smear bursts",
+ "caption_style": "lowercase sans, semi\u2011transparent overlay",
+ "signature": [
+  "lines jitter every two frames",
+  "smear frames for fast action",
+  "paper grain multiply overlay",
+  "soft pastel PBR materials",
+  "cloner wave with squash\u2011stretch"
+ ],
+ "source": "mix of cel-boil, 3d-render, ref-fO6r2OzCnxQ",
+ "variant_week": "2026-W49",
+ "created": "2026-12-06T03:41:41+00:00"
+}

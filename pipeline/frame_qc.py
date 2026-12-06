@@ -44,12 +44,16 @@ def probe(path: str) -> dict:
     return json.loads(r.stdout or "{}")
 
 
-def hard_checks(path: str, rules: dict) -> tuple[list[dict], float]:
+def hard_checks(path: str, rules: dict, preview: bool = False) -> tuple[list[dict], float]:
     issues = []
     info = probe(path)
     streams = info.get("streams", [])
     dur = float(info.get("format", {}).get("duration", 0))
     v = next((s for s in streams if s["codec_type"] == "video"), None)
+    if preview:       # 360p silent draft: only black/frozen frames matter here (size, audio, length, loudness are checked on the full render)
+        for m in re.finditer(r"black_start:([\d.]+) black_end:([\d.]+)", ff(["-i", path, "-vf", "blackdetect=d=0.3:pix_th=0.08", "-an", "-f", "null", "-"])):
+            issues.append({"severity": "fail", "at_s": float(m.group(1)), "what": f"black frames until {m.group(2)}s"})
+        return issues, dur
     if not v or (v["width"], v["height"]) != (1080, 1920):
         issues.append({"severity": "fail", "at_s": 0, "what": f"video is {v and (v['width'], v['height'])}, needs 1080x1920"})
     if not any(s["codec_type"] == "audio" for s in streams):
@@ -128,11 +132,12 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("clip"); ap.add_argument("--moment"); ap.add_argument("--index", type=int, default=0)
     ap.add_argument("--rules"); ap.add_argument("--no-ai", action="store_true")
+    ap.add_argument("--preview", action="store_true", help="360p silent draft: black frames + the visual check only")
     a = ap.parse_args()
     import yaml
     rules = yaml.safe_load(open(a.rules)) if a.rules else {}
     moment = json.load(open(a.moment))[a.index] if a.moment else None
-    issues, dur = hard_checks(a.clip, rules)
+    issues, dur = hard_checks(a.clip, rules, a.preview)
     tmp = tempfile.mkdtemp(prefix="qc_")
     vis = {}
     try:

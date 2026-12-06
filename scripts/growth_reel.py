@@ -171,7 +171,7 @@ def main() -> int:
     print(f"format {ed['format_id']}: " + ", ".join(s["layout"] for s in ed["segments"]))
     out_mp4 = str(work / "reel.mp4")
     info = hf_clip.render_clip(str(wav), timeline, chunks, dur, ed["segments"], out_mp4,
-                               keep_project=str(work / "project"), hook_text=sc["hook_text"], build_only=a.build_only)
+                               keep_project=str(work / "project"), hook_text=sc["hook_text"], build_only=a.build_only, preview_gate=True)
     if a.build_only:
         r = subprocess.run(["npx", "-y", "hyperframes", "lint"], cwd=work / "project", capture_output=True, text=True)
         tail = [ln for ln in (r.stdout + r.stderr).splitlines() if "error(s)" in ln or "✗" in ln]
