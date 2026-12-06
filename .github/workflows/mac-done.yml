@@ -1,0 +1,24 @@
+name: Mac done mail
+# The Mac helper dispatches this so the needs-you issue is authored by github-actions[bot]; GitHub does not mail you about issues you create yourself.
+on:
+  workflow_dispatch:
+    inputs:
+      tag: {description: "alert-id tag", required: true}
+      title: {description: "issue title", required: true}
+      body: {description: "issue body", required: true}
+permissions:
+  issues: write
+jobs:
+  mail:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ inputs.tag }}
+          TITLE: ${{ inputs.title }}
+          BODY: ${{ inputs.body }}
+        run: |
+          n=$(gh issue list -R "$GITHUB_REPOSITORY" --state all --label needs-you --search "$TAG" --json number -q length)
+          [ "$n" = "0" ] || { echo "already told"; exit 0; }
+          gh issue create -R "$GITHUB_REPOSITORY" --title "$TITLE" --body "$BODY" --label needs-you --assignee subuwithasuu

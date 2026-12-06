@@ -224,8 +224,8 @@ def mac_done(res: dict, dry: bool = False, test: bool = False) -> str:
         return title + "\n" + body
     if sh(["gh", "issue", "list", "-R", REPO, "--state", "all", "--label", "needs-you", "--search", tag, "--json", "number", "-q", "length"]).stdout.strip() not in ("", "0"):
         return "already told"
-    sh(["gh", "issue", "create", "-R", REPO, "--title", title, "--body", body, "--label", "needs-you", "--assignee", "subuwithasuu"])
-    return "told owner"
+    r = sh(["gh", "workflow", "run", "mac-done.yml", "-R", REPO, "-f", f"tag={tag}", "-f", f"title={title}", "-f", f"body={body}"])   # bot-authored issue => GitHub mails the owner
+    return "told owner (workflow)" if not r.returncode else f"error: dispatch {r.stderr.strip()[:80]}"
 
 
 def main() -> int:
