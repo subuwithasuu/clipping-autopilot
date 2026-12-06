@@ -112,7 +112,10 @@
    "youtube": "https://youtube.com/shorts/Cgt7umKTnr8"
   },
   "posted_at": "2026-12-06T12:31:00Z",
-  "status": "pending"
+  "status": "urgent",
+  "submitted": {
+   "youtube": "error: Locator.click: Timeout 25000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=re.compile(r\"submit\", re.I /home/ubuntu/clipping-autopilot/state/cr_debug/20261206-130051_submit_youtube"
+  }
  },
  {
   "id": "boxabl_JbS_VhA0rRo_23_yt",
@@ -123,6 +126,9 @@
    "youtube": "https://youtube.com/shorts/w2Swihb1vD4"
   },
   "posted_at": "2026-12-06T12:31:17Z",
-  "status": "pending"
+  "status": "urgent",
+  "submitted": {
+   "youtube": "error: Locator.click: Timeout 25000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=re.compile(r\"submit\", re.I /home/ubuntu/clipping-autopilot/state/cr_debug/20261206-130121_submit_youtube"
+  }
  }
 ]
