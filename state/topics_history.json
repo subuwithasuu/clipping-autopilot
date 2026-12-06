@@ -135,7 +135,7 @@
  "minecraft": {
   "weeks": {
    "2026-11-29": 4,
-   "2026-12-06": 4
+   "2026-12-06": 5
   },
   "kind": "game",
   "keywords": [
@@ -144,12 +144,13 @@
    "minecraft aphmau",
    "minecraft hardcore",
    "minecraft mod",
+   "minecraft nether",
    "minecraft roleplay",
    "minecraft smp",
    "minecraft war",
    "nether"
   ],
-  "momentum": 1.0,
+  "momentum": 1.2,
   "weeks_seen": 2
  },
  "thanksgiving & holiday season": {
@@ -256,6 +257,7 @@
    "fortnite event",
    "fortnite live",
    "fortnite season",
+   "fortnite skin",
    "jonesy skin"
   ],
   "momentum": 2.0,
@@ -452,6 +454,7 @@
   "keywords": [
    "grand theft auto 6",
    "gta 6",
+   "gta 6 meme",
    "gta vi",
    "rockstar"
   ],
@@ -500,6 +503,115 @@
    "rtx 5090"
   ],
   "momentum": 5.0,
+  "weeks_seen": 1
+ },
+ "car accident lawyer services": {
+  "weeks": {
+   "2026-12-06": 3
+  },
+  "kind": "subject",
+  "keywords": [
+   "accident lawyer",
+   "automobile accident attorney",
+   "car wreck lawyer",
+   "injury attorney"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1
+ },
+ "getafe vs valencia": {
+  "weeks": {
+   "2026-12-06": 2
+  },
+  "kind": "event",
+  "keywords": [
+   "getafe",
+   "getafe vs valencia",
+   "la liga",
+   "valencia"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1
+ },
+ "nfl inactives": {
+  "weeks": {
+   "2026-12-06": 1
+  },
+  "kind": "subject",
+  "keywords": [
+   "fantasy football",
+   "inactives",
+   "nfl",
+   "nfl inactives"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "schalke vs borussia dortmund": {
+  "weeks": {
+   "2026-12-06": 1
+  },
+  "kind": "event",
+  "keywords": [
+   "borussia dortmund",
+   "bundesliga",
+   "revierderby",
+   "schalke"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "denzel boston": {
+  "weeks": {
+   "2026-12-06": 1
+  },
+  "kind": "person",
+  "keywords": [
+   "denzel boston",
+   "denzel boston stats",
+   "washington huskies"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "charissa thompson": {
+  "weeks": {
+   "2026-12-06": 1
+  },
+  "kind": "person",
+  "keywords": [
+   "charissa thompson",
+   "charissa thompson nfl",
+   "fox sports"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "kelsey grammer": {
+  "weeks": {
+   "2026-12-06": 1
+  },
+  "kind": "person",
+  "keywords": [
+   "frasier",
+   "kelsey grammer",
+   "kelsey grammer news"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "overwatch 2": {
+  "weeks": {
+   "2026-12-06": 1
+  },
+  "kind": "game",
+  "keywords": [
+   "hudson overwatch",
+   "overwatch",
+   "overwatch 2",
+   "overwatch hero"
+  ],
+  "momentum": 2.0,
   "weeks_seen": 1
  }
 }

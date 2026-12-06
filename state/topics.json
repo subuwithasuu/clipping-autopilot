@@ -33,6 +33,7 @@
   "keywords": [
    "grand theft auto 6",
    "gta 6",
+   "gta 6 meme",
    "gta vi",
    "rockstar"
   ],
@@ -54,6 +55,32 @@
   "this_week": 3
  },
  {
+  "name": "car accident lawyer services",
+  "kind": "subject",
+  "keywords": [
+   "accident lawyer",
+   "automobile accident attorney",
+   "car wreck lawyer",
+   "injury attorney"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1,
+  "this_week": 3
+ },
+ {
+  "name": "getafe vs valencia",
+  "kind": "event",
+  "keywords": [
+   "getafe",
+   "getafe vs valencia",
+   "la liga",
+   "valencia"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1,
+  "this_week": 2
+ },
+ {
   "name": "fortnite",
   "kind": "game",
   "keywords": [
@@ -64,11 +91,87 @@
    "fortnite event",
    "fortnite live",
    "fortnite season",
+   "fortnite skin",
    "jonesy skin"
   ],
   "momentum": 2.0,
   "weeks_seen": 2,
   "this_week": 5
+ },
+ {
+  "name": "nfl inactives",
+  "kind": "subject",
+  "keywords": [
+   "fantasy football",
+   "inactives",
+   "nfl",
+   "nfl inactives"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "schalke vs borussia dortmund",
+  "kind": "event",
+  "keywords": [
+   "borussia dortmund",
+   "bundesliga",
+   "revierderby",
+   "schalke"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "denzel boston",
+  "kind": "person",
+  "keywords": [
+   "denzel boston",
+   "denzel boston stats",
+   "washington huskies"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "charissa thompson",
+  "kind": "person",
+  "keywords": [
+   "charissa thompson",
+   "charissa thompson nfl",
+   "fox sports"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "kelsey grammer",
+  "kind": "person",
+  "keywords": [
+   "frasier",
+   "kelsey grammer",
+   "kelsey grammer news"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "overwatch 2",
+  "kind": "game",
+  "keywords": [
+   "hudson overwatch",
+   "overwatch",
+   "overwatch 2",
+   "overwatch hero"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
  },
  {
   "name": "minecraft",
@@ -79,14 +182,15 @@
    "minecraft aphmau",
    "minecraft hardcore",
    "minecraft mod",
+   "minecraft nether",
    "minecraft roleplay",
    "minecraft smp",
    "minecraft war",
    "nether"
   ],
-  "momentum": 1.0,
+  "momentum": 1.2,
   "weeks_seen": 2,
-  "this_week": 4
+  "this_week": 5
  },
  {
   "name": "roblox",
