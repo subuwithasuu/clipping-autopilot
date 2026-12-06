@@ -46,6 +46,16 @@ Done today: NVIDIA tier (moonshotai/kimi-k3.1-pro, mistralai/mistral-large-4-1t-
 
 # START HERE (updated 2026-12-03, step 1 done) — read this block first, then the rest of the file
 
+## PROVEN / UNPROVEN table (2026-12-06 08:50 IST, update)
+| item | status | evidence |
+|---|---|---|
+| claude-free live answer | PROVEN (text only) | `claude-free --bare --system-prompt .. --tools ""` with model auto/best-coding (scripts/free_model_pick.py) answered "ok", exit 0. Cause of 401 = inherited desktop env (fixed by env -i). OmniRoute free gateways cap prompts at ~6000 chars and do NOT pass real tool calls (models print them as text; tried auto/kimi, glm, qwen, coding, cfp glm-5.2): no file edits via free models. |
+| free_resume launchd auto-switch | PROVEN forced / UNPROVEN real limit | job loaded (com.clipping.free-resume); FREE_RESUME_FORCE=1 run wrote docs/free_resume/<date>.md on branch free/<date> (REPORT mode, no edits, never pushes). The Anthropic-limit probe (regex on `claude -p ok`) has not met a real limit yet. |
+| Openverse whoosh download | PROVEN | state/sfx_cache/whoosh_eab8a6e2.mp3, licence in state/sound_sources.json, sound.free_whoosh() decodes it |
+| brain stages acting | PROVEN | open trend->style action consumed+closed by hf_panel.pick_style (test) |
+| templates + variants | PROVEN | state/templates.json (12), flash_reveal__synthwave loads in hf_panel.custom_beats, tagged in experiments.json |
+| YouTube Mac real-Chrome upload | UNPROVEN | needs window 16:30-04:30 IST; --check LOGGED_IN channel=True |
+
 ## 2026-12-06 templates, variants, brain acting
 - scripts/templates.py: index of 11 beats -> state/templates.json (slots, colours, score); `variant <slug> <recipe|random>` writes pipeline/custom_beats/<slug>__<recipe>.json (rendered like any beat) and tags it in state/experiments.json (made flash_reveal__synthwave). Not done: low-res preview render, automatic weekly variant creation.
 - brain: trend->style (picker uses a recipe 80% instead of 40%), publish->early_signals, produce->publish are consumed + closed by their next stage (tested: open action closed by pick_style).
