@@ -147,6 +147,8 @@ def main() -> int:
             for i in vis.get("issues", []):    # one still frame cannot tell a rolling odometer/count-up from a broken number: demote number-glyph complaints to warn
                 if i.get("severity") == "fail" and re.search(r"digit|number|odometer|\\dx\\b|\\$\\d|instead of|glitchy|overlapping", i.get("what", ""), re.I):
                     i = {**i, "severity": "warn", "what": "(mid-motion?) " + i["what"]}
+                if a.preview and i.get("severity") == "fail" and re.search(r"typo|misspell|spelling|caption says|transcription|illegible|unreadable", i.get("what", ""), re.I):
+                    i = {**i, "severity": "warn", "what": "(360p cannot judge text) " + i["what"]}   # the full-res QC judges spelling
                 issues.append(i)
             if not vis.get("thumbnail_ok", True):
                 issues.append({"severity": "warn", "at_s": 0, "what": "weak first frame: " + vis.get("first_frame_note", "")})
