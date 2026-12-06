@@ -4,11 +4,11 @@
 set -u
 export PATH=$HOME/bin:$HOME/.local/bin:$HOME/.npm-global/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin
 BACKLOG=$HOME/RESUME_FREE.txt; LOG=$HOME/Library/Logs/free_resume.log; LOCK=/tmp/free_resume.lock
-H=$(TZ=Asia/Kolkata date +%H%M); [ -n "${FREE_RESUME_FORCE:-}" ] || { [ "$H" -ge 1630 ] || [ "$H" -lt 430 ]; } || exit 0   # FORCE = test only
+H=$(TZ=Asia/Kolkata date +%H%M); [ -n "${FREE_RESUME_FORCE:-}${FREE_RESUME_SIM:-}" ] || { [ "$H" -ge 1630 ] || [ "$H" -lt 430 ]; } || exit 0   # FORCE = test only
 [ -s "$BACKLOG" ] || exit 0
 mkdir "$LOCK" 2>/dev/null || exit 0; trap 'rmdir "$LOCK"' EXIT
 # limit probe: a failed call costs nothing; a call that works means the limit is NOT hit, so stay out of the way
-probe=$(timeout 90 claude -p "ok" --max-turns 1 2>&1 | head -c 400)
+probe=${FREE_RESUME_SIM:-$(timeout 90 claude -p "ok" --max-turns 1 2>&1 | head -c 400)}   # FREE_RESUME_SIM = test: a recorded limit message instead of the live probe
 [ -n "${FREE_RESUME_FORCE:-}" ] || echo "$probe" | grep -qiE "usage limit|rate limit|limit reached|out of (extra )?usage|quota" || { echo "$(date -u +%FT%TZ) limit not hit, skip" >> "$LOG"; exit 0; }
 cd "$HOME/pro edit/clipping-autopilot" || exit 1
 git checkout -q -B "free/$(date +%F)" || exit 1

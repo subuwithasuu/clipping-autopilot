@@ -202,7 +202,7 @@ def day_summary(day: str) -> str:
     return f"Clips posted today: {len(posted)}\nLinks waiting to be submitted: {left}\nOpen needs-you issues: {need}"
 
 
-def mac_done(res: dict, dry: bool = False) -> str:
+def mac_done(res: dict, dry: bool = False, test: bool = False) -> str:
     """Short-window mode: ONE mail per IST day. 'Mac done, you can close the lid' + 3-line summary; after 20:30 IST with steps still failing: 'Mac still needed: reason, expected time'.
     The mail is a needs-you issue assigned to the owner (existing free channel). Logs MAC_DONE for launchd/pmset logic."""
     now = datetime.now(ZoneInfo("Asia/Kolkata"))
@@ -217,6 +217,9 @@ def mac_done(res: dict, dry: bool = False) -> str:
         tag, title = f"mac-done-{day}", f"[Clipping] Mac done {day}: you can close the lid"
         body = f"Mac done, you can close the lid.\n\n{day_summary(day)}\n\nalert-id: {tag}"
         log("MAC_DONE")
+    if test:                       # labelled proof run of the real path: own tag, no effect on the daily mail
+        tag, title = "mac-done-TEST", "TEST " + title
+        body = "TEST ONLY (proof run of the mail path, nothing was posted). " + body.replace(f"alert-id: mac-done-{day}", f"alert-id: {tag}")
     if dry:
         return title + "\n" + body
     if sh(["gh", "issue", "list", "-R", REPO, "--state", "all", "--label", "needs-you", "--search", tag, "--json", "number", "-q", "length"]).stdout.strip() not in ("", "0"):
