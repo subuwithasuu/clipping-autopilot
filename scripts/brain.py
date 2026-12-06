@@ -32,11 +32,13 @@ def open_actions(to: str) -> list[dict]:
     return [e for e in _load()["log"] if e.get("to") == to and not e.get("done")]
 
 
-def close(stage_to: str) -> None:
+def close(stage_to: str, by: str = "") -> None:
     """The receiving stage marks everything addressed to it as handled."""
     b = _load()
     for e in b["log"]:
         if e.get("to") == stage_to:
+            if not e.get("done"):
+                e["closed_by"] = by or "unknown"
             e["done"] = True
     F.write_text(json.dumps(b, indent=1))
 

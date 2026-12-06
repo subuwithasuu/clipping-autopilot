@@ -127,7 +127,7 @@ def brain_fix() -> str:
         sys.path.insert(0, str(ROOT / "scripts")); import brain
         acts = [e["next_action"] for e in brain.open_actions("produce") if e["next_action"].startswith("animation:")]
         if acts:
-            brain.close("produce")
+            brain.close("produce", "growth run " + os.environ.get("GITHUB_RUN_ID", "local"))
             summ("brain: applying animation fix from the last score: " + acts[-1])
             return " Last reel's animation judge said: " + acts[-1][10:]
     except Exception:  # noqa: BLE001

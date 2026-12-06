@@ -45,7 +45,7 @@ def _weighted(r: dict) -> dict:
     except Exception:  # noqa: BLE001
         sc = {}
     ks = list(r)
-    return r[random.choices(ks, weights=[max(0.3, sc[k]["lift"]) if sc.get(k, {}).get("n", 0) >= 2 else 1.0 for k in ks])[0]]
+    return r[random.choices(ks, weights=[max(0.3, sc[k]["lift"]) if (sc.get(k, {}).get("n", 0) >= 2 or sc.get(k, {}).get("source") == "anim_proxy") else 1.0 for k in ks])[0]]
 
 
 def pick_style(out_dir) -> dict | None:

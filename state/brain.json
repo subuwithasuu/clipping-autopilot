@@ -105,5 +105,8 @@
    "done": false
   }
  ],
- "weights": {}
+ "weights": {
+  "none": 1.0,
+  "hanazi": 0.96
+ }
 }

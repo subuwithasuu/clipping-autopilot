@@ -3,5 +3,11 @@
   "n": 1,
   "mean_score": 1.186,
   "lift": 1.0
+ },
+ "hanazi": {
+  "n": 1,
+  "mean_score": 5.0,
+  "lift": 0.96,
+  "source": "anim_proxy"
  }
 }

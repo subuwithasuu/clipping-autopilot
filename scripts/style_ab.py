@@ -3,6 +3,7 @@
   python scripts/style_ab.py"""
 import csv
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -28,13 +29,18 @@ def main() -> int:
         proxy.setdefault(x["style"], []).append(x["total"])
     allp = [v for vs in proxy.values() for v in vs]
     pm = sum(allp) / len(allp) if allp else 0
-    no_views = not by
-    for k, v in proxy.items():
-        if no_views and len(v) >= 2 and pm:
-            by[k] = [x / pm * 1.0 for x in v]       # normalised so lift = style mean / overall mean (source: anim_proxy)
     base = by.get("none") or [v for vs in by.values() for v in vs]
     mean0 = sum(base) / len(base) if base else 0
     out = {k: {"n": len(v), "mean_score": round(sum(v) / len(v), 3), "lift": round((sum(v) / len(v)) / mean0, 2) if mean0 else 1.0} for k, v in by.items()}
+    for k, v in proxy.items():              # no view data for this style yet: shrunk VLM-score lift (n/(n+3) trust) so a single score cannot swing the picker
+        if k not in out and pm:
+            raw = (sum(v) / len(v)) / pm
+            out[k] = {"n": len(v), "mean_score": round(sum(v) / len(v), 3), "lift": round(1 + (raw - 1) * len(v) / (len(v) + 3), 2), "source": "anim_proxy"}
+    try:
+        sys.path.insert(0, str(ROOT / "scripts")); import brain
+        brain.set_weights({k: v["lift"] for k, v in out.items()})
+    except Exception:  # noqa: BLE001
+        pass
     for k, v in out.items():                # promote winning house variants (flag read from the recipe file by style_variants.py)
         f = ROOT / "state" / "styles" / f"{k}.json"
         if k.startswith(("house-", "ref-")) and f.exists():
