@@ -134,6 +134,14 @@
    "next_action": "animation: fix Remove the redundant bottom caption box and animate the central text with dynamic scaling or vector paths.",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-06T17:01+00:00",
+   "stage": "publish",
+   "result": "posted growth_20261203-1632 (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {

@@ -84,7 +84,7 @@
   "hook": "Apple's chip gamble paid off big time.",
   "file": "/Users/shubhamkandpal/pro edit/clipping-autopilot/work/growth/20261203-1632/reel.mp4",
   "caption_file": "/Users/shubhamkandpal/pro edit/clipping-autopilot/work/growth/20261203-1632/caption.txt",
-  "status": "ready",
+  "status": "posted",
   "created": "20261203-1632",
   "segments": [
    {
@@ -126,7 +126,12 @@
   "face_share": 0.0,
   "look": "clean_blue",
   "caption": "Control your own destiny.\nFollow @scalemindsetdaily for one business idea a day.\n\n#Apple #BusinessStrategy #Mindset #TechLeadership #Growth",
-  "uploaded": true
+  "uploaded": true,
+  "posted_at": "2026-12-06T17:00:14Z",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DgnV4N6RgM7/",
+   "facebook": "https://www.facebook.com/reel/2191857648205491"
+  }
  },
  {
   "id": "growth_20261205-1459",
