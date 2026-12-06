@@ -121,6 +121,20 @@ def words_of(wav: Path) -> list[dict]:
     return out
 
 
+def brain_fix() -> str:
+    """Animation fixes the score stage left for `produce` (state/brain.json): fold them into the edit-plan notes, then mark them handled."""
+    try:
+        sys.path.insert(0, str(ROOT / "scripts")); import brain
+        acts = [e["next_action"] for e in brain.open_actions("produce") if e["next_action"].startswith("animation:")]
+        if acts:
+            brain.close("produce")
+            summ("brain: applying animation fix from the last score: " + acts[-1])
+            return " Last reel's animation judge said: " + acts[-1][10:]
+    except Exception:  # noqa: BLE001
+        pass
+    return ""
+
+
 def summ(msg: str) -> None:
     """One line into the Actions job summary (visible without opening the log) and the log."""
     print(msg)
@@ -176,7 +190,7 @@ def main() -> int:
     moment = {"hook_text": sc["hook_text"], "words": words}
     rules = {"format": {"allowed_layouts": ["kinetic_text", "graphic_full"], "face_min_share": 0, "faceless": True,
                         "notes": "Faceless original Reel: alternate kinetic_text and graphic_full; a graphic for every "
-                                 "number or named concept."}}
+                                 "number or named concept." + brain_fix()}}
     ed = plan_edit.plan(moment, timeline, dur, rules, client)
     (work / "plan.json").write_text(json.dumps(ed, indent=1))
     print(f"format {ed['format_id']}: " + ", ".join(s["layout"] for s in ed["segments"]))

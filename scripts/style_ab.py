@@ -22,6 +22,16 @@ def main() -> int:
         for x in (json.loads(f.read_text()) if f.exists() else []):
             if x.get("id") in score:
                 by.setdefault(x.get("style") or "none", []).append(score[x["id"]])
+    asf = ROOT / "state" / "anim_scores.json"        # no views yet: the VLM animation score (1-10) stands in until clip_scores.csv has >=2 per style
+    proxy = {}
+    for x in (json.loads(asf.read_text()) if asf.exists() else []):
+        proxy.setdefault(x["style"], []).append(x["total"])
+    allp = [v for vs in proxy.values() for v in vs]
+    pm = sum(allp) / len(allp) if allp else 0
+    no_views = not by
+    for k, v in proxy.items():
+        if no_views and len(v) >= 2 and pm:
+            by[k] = [x / pm * 1.0 for x in v]       # normalised so lift = style mean / overall mean (source: anim_proxy)
     base = by.get("none") or [v for vs in by.values() for v in vs]
     mean0 = sum(base) / len(base) if base else 0
     out = {k: {"n": len(v), "mean_score": round(sum(v) / len(v), 3), "lift": round((sum(v) / len(v)) / mean0, 2) if mean0 else 1.0} for k, v in by.items()}

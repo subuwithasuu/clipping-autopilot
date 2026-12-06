@@ -25,7 +25,7 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
-        run: python scripts/beat_needs.py || echo "::warning::beat_needs skipped"
+        run: python scripts/beat_needs.py || { echo "::warning::beat_needs skipped"; echo "SKIPPED (not a real success): beat_needs skipped" >> "$GITHUB_STEP_SUMMARY"; }
       - name: Save state
         run: |
           git config user.name "clip-bot"

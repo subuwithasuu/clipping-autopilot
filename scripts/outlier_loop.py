@@ -57,6 +57,9 @@ def main() -> int:
     for k in ok[MAX_REFS:]:
         (ROOT / "state" / "styles" / f"ref-{k}.json").unlink(missing_ok=True); done[k]["ok"] = False; done[k]["err"] = "pruned"
     DONE.write_text(json.dumps(done, indent=1))
+    if new:
+        import brain
+        brain.log("outlier", f"{new} new outlier recipe(s)", "style: favour the fresh ref recipes", to="style")      # consumed by hf_panel.pick_style
     print(f"outlier_loop: {len(cands)} candidates, {new} new outlier recipes, {len(ok[:MAX_REFS])} kept")
     return 0 if new or not cands else 1
 
