@@ -1,0 +1,33 @@
+name: Outlier playbook
+# Daily after the outlier search: mine every outlier/trend/reference recipe into state/outlier_playbook.json (+ playbook.md) with free models, then back-test recent reels against it.
+on:
+  workflow_dispatch: {}
+  schedule: [{cron: "40 5 * * *"}]
+permissions:
+  contents: write
+  models: read
+concurrency: {group: ref-intake, cancel-in-progress: false}
+jobs:
+  playbook:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements-cloud.txt}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -r requirements-cloud.txt
+      - env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python scripts/playbook.py | tee -a "$GITHUB_STEP_SUMMARY"
+          python scripts/playbook_backtest.py --n 4 || { echo "::warning::back-test scored nothing"; echo "SKIPPED (not a real success): back-test scored nothing" >> "$GITHUB_STEP_SUMMARY"; }
+          python scripts/style_ab.py
+      - name: Save
+        run: |
+          git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
+          git add state/outlier_playbook.json state/playbook.md state/playbook_since.txt state/playbook_backtest.json state/anim_scores.json state/brain.json state/style_scores.json
+          git diff --cached --quiet || { git commit -qm "Outlier playbook + back-test"; git pull -q --rebase --autostash && git push -q; }

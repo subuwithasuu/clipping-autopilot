@@ -15,4 +15,21 @@ def read(tags: list[str], n: int = 1200) -> str:
         if size + len(ln) > n:
             break
         out.append(ln); size += len(ln) + 1
-    return ("LESSONS FROM REFERENCE REELS (imitate the mechanism, never the content):\n" + "\n".join(out)) if out else ""
+    base = ("LESSONS FROM REFERENCE REELS (imitate the mechanism, never the content):\n" + "\n".join(out)) if out else ""
+    return base + playbook()
+
+
+def playbook(n: int = 900) -> str:
+    """Top rules of state/outlier_playbook.json (scripts/playbook.py, ranked by outlier evidence): every consumer of read() gets them."""
+    import json
+    f = Path(__file__).resolve().parent.parent / "state" / "outlier_playbook.json"
+    try:
+        rules = json.loads(f.read_text()).get("rules", [])
+    except Exception:  # noqa: BLE001
+        return ""
+    txt = ""
+    for r in rules:
+        if len(txt) + len(r) > n:
+            break
+        txt += f"- {r}\n"
+    return ("\nOUTLIER PLAYBOOK (rules ranked by evidence from viral animated Shorts; apply them):\n" + txt) if txt else ""

@@ -1,0 +1,233 @@
+{
+ "generated": "2026-12-06T13:25+00:00",
+ "n_recipes": 14,
+ "outliers_ranked": 3,
+ "hooks": [
+  {
+   "item": "curiosity_gap",
+   "weight": 5.37,
+   "example": "Viewer sees bold text 'HE CRACKED HER' with red circle pointing at CEO character"
+  },
+  {
+   "item": "secret_reveal",
+   "weight": 4.43,
+   "example": "House sits above dark hole"
+  },
+  {
+   "item": "story_open_loop",
+   "weight": 4.27,
+   "example": "Hands unfold a paper craft showing an ambulance crash with dramatic text overlay."
+  },
+  {
+   "item": "WAIT... WHAT[eyes emoji][crying emoji] positioned at the very top center, remaining on screen for the duration of the hook.",
+   "weight": 2.72,
+   "example": ""
+  },
+  {
+   "item": "Single-word thematic title cards in uppercase bold font appearing mid-sentence ('JAIL', 'WATCHTOWER', 'BACKLIGHTING', 'PARANOIA', 'SOLITARY ",
+   "weight": 2.69,
+   "example": ""
+  },
+  {
+   "item": "No headline present.",
+   "weight": 2.61,
+   "example": ""
+  }
+ ],
+ "script_structures": [
+  {
+   "item": "hook > reveal > depth > payoff",
+   "weight": 4.43
+  },
+  {
+   "item": "hook > backstory > conflict > turning_point > payoff",
+   "weight": 4.37
+  },
+  {
+   "item": "hook > escalation > conflict > resolution > loop",
+   "weight": 4.27
+  },
+  {
+   "item": "hook > race progression > eliminations > winner finish > moral takeaway",
+   "weight": 1.0
+  }
+ ],
+ "animation": [
+  {
+   "item": "A count-up counter of numbers ticking aggressively from 1 to 35 in neon red with glitch animation when the number 35 is spoken.",
+   "weight": 5.44
+  },
+  {
+   "item": "A 3D circular prison layout scaling outward from a single cell to a full watchtower complex triggered by the narration about inmate surveill",
+   "weight": 5.37
+  },
+  {
+   "item": "An animated pink bubble that expands on screen and pops dynamically with particle effects triggered by sound.",
+   "weight": 5.23
+  },
+  {
+   "item": "A 2D vector map where a red dotted line traces a 1,600-mile path across illustrated terrain as counter widgets tick up miles, stations, and ",
+   "weight": 5.09
+  },
+  {
+   "item": "A realistic cat face with a growing digital bubblegum bubble that inflates to giant size and pops with colorful confetti particles.",
+   "weight": 5.02
+  },
+  {
+   "item": "A microscopic cross-section of an artery that widens as a yellow nerve signal pulse hits it, flooding red blood cells into sponge-like chamb",
+   "weight": 4.75
+  }
+ ],
+ "format": [
+  {
+   "item": "Rapid-Fire Multi-Speaker Punchline Chain",
+   "weight": 5.44
+  },
+  {
+   "item": "3D Explainer Animation with Voiceover",
+   "weight": 5.37
+  },
+  {
+   "item": "AI Cat Bubble Gum Skit",
+   "weight": 5.23
+  },
+  {
+   "item": "AI Cat AR Skit",
+   "weight": 5.18
+  },
+  {
+   "item": "animated_history_storytelling",
+   "weight": 5.09
+  },
+  {
+   "item": "animated history storytelling",
+   "weight": 5.06
+  }
+ ],
+ "pace": [
+  {
+   "item": "cuts every 1.5 s",
+   "weight": 5.0
+  },
+  {
+   "item": "slow steady downward pan",
+   "weight": 4.43
+  },
+  {
+   "item": "Fast cut rhythm with zero dead air",
+   "weight": 4.37
+  },
+  {
+   "item": "Steady rhythm synchronized with paper fold reveals",
+   "weight": 4.27
+  }
+ ],
+ "craft": [
+  {
+   "item": "Printed paper and cardstock",
+   "weight": 4.27
+  }
+ ],
+ "psychology": {
+  "emotional_trigger": [
+   {
+    "item": "Wonder and mystery",
+    "weight": 4.43
+   },
+   {
+    "item": "Awe and curiosity about hidden success stories",
+    "weight": 4.37
+   },
+   {
+    "item": "Empathy for tragedy to triumph",
+    "weight": 4.27
+   }
+  ],
+  "curiosity_gap": [
+   {
+    "item": "What is under the house?",
+    "weight": 4.43
+   },
+   {
+    "item": "Teasing an unbelievable origin story immediately",
+    "weight": 4.37
+   },
+   {
+    "item": "What happens next in the story?",
+    "weight": 4.27
+   }
+  ],
+  "open_loop": [
+   {
+    "item": "How deep does it go?",
+    "weight": 4.43
+   },
+   {
+    "item": "Will the subject overcome massive early obstacles?",
+    "weight": 4.37
+   },
+   {
+    "item": "Unfolding paper reveals next scene",
+    "weight": 4.27
+   }
+  ],
+  "payoff_timing": [
+   {
+    "item": "Final floor reveal",
+    "weight": 4.43
+   },
+   {
+    "item": "Delivered at the final climax of the narrative",
+    "weight": 4.37
+   },
+   {
+    "item": "Final frame emotional resolution",
+    "weight": 4.27
+   }
+  ],
+  "retention_mechanics": [
+   {
+    "item": "Progressive depth reveal",
+    "weight": 4.43
+   },
+   {
+    "item": "Rapid visual shifts and dynamic character expressions",
+    "weight": 4.37
+   },
+   {
+    "item": "Continuous manual paper transformation",
+    "weight": 4.27
+   }
+  ],
+  "social_proof": [
+   {
+    "item": "1M views on small channel",
+    "weight": 4.43
+   },
+   {
+    "item": "Leveraging famous billionaire brand recognition",
+    "weight": 4.37
+   },
+   {
+    "item": "High view count validation",
+    "weight": 4.27
+   }
+  ],
+  "shareable_because": [
+   {
+    "item": "Impossible engineering fantasy",
+    "weight": 4.43
+   },
+   {
+    "item": "Relatable underdog theme with surprising twists",
+    "weight": 4.37
+   },
+   {
+    "item": "Emotional storytelling appeals to universal themes",
+    "weight": 4.27
+   }
+  ]
+ },
+ "rules": [],
+ "rules_error": "no vision model: omniroute: HTTP Error 502: Bad Gateway"
+}
