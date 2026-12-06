@@ -124,5 +124,23 @@
   },
   "fix": "Animate the main headline text block with dynamic scaling or progressive word highlights instead of keeping it completely frozen.",
   "ref": "ref-sNnhc9MDX98"
+ },
+ {
+  "id": "growth_20261206-1349",
+  "style": "ref-r7AvUOXrR7Q",
+  "at": "2026-12-06T13:55+00:00",
+  "motion": 5.0,
+  "legibility": 8.0,
+  "composition": 4.0,
+  "polish": 6.0,
+  "total": 5.75,
+  "reasons": {
+   "motion": "Repetitive static text replacement with basic fade/pop transitions lacks the continuous dynamic flow of the benchmark.",
+   "legibility": "Clean white bold sans-serif type against a dark gridded background ensures high contrast and readability.",
+   "composition": "Monotonous vertical stacking with excessive dead space in the upper and middle frames; lacks structural depth.",
+   "polish": "Clean execution of captions and highlights, but feels template-driven rather than bespoke and polished."
+  },
+  "fix": "Incorporate persistent animated data visualizations and smooth 3D spatial camera movement to replace the static center framing.",
+  "ref": "ref-r7AvUOXrR7Q"
  }
 ]

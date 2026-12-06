@@ -54,7 +54,8 @@
    "result": "growth_20261205-1459 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Add continuous dynamic camera movement or fluid scaling to the central text and graphics to eliminate static frames and ",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 47655788003"
   },
   {
    "at": "2026-12-06T13:27+00:00",
@@ -62,7 +63,8 @@
    "result": "growth_20261205-1535 animation score 5.75/10 (weakest: motion)",
    "next_action": "animation: fix Add dynamic scaling and moving vector pathway animations to illustrate the data points rather than relying on static tex",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 47655788003"
   },
   {
    "at": "2026-12-06T13:28+00:00",
@@ -70,7 +72,8 @@
    "result": "growth_20261205-1548 animation score 5.75/10 (weakest: motion)",
    "next_action": "animation: fix Add continuous kinetic typography scaling and smooth vector background animations to increase motion and visual engageme",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 47655788003"
   },
   {
    "at": "2026-12-06T13:29+00:00",
@@ -78,7 +81,8 @@
    "result": "growth_20261206-1318 animation score 5.0/10 (weakest: motion)",
    "next_action": "animation: fix Animate the main central text block to scale and shift dynamically with each narrative beat rather than keeping it stati",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 47655788003"
   },
   {
    "at": "2026-12-06T13:32+00:00",
@@ -86,7 +90,8 @@
    "result": "growth_20261205-1535 animation score 7.0/10 (weakest: motion)",
    "next_action": "animation: fix Add dynamic scaling and particle bursts to data callouts to boost motion and visual engagement.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 47655788003"
   },
   {
    "at": "2026-12-06T13:32+00:00",
@@ -94,7 +99,8 @@
    "result": "growth_20261205-1548 animation score 5.75/10 (weakest: motion)",
    "next_action": "animation: fix Incorporate animated visual elements such as a dynamic timeline counter or vector illustrations of playing cards transfo",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 47655788003"
   },
   {
    "at": "2026-12-06T13:32+00:00",
@@ -102,6 +108,23 @@
    "result": "growth_20261206-1318 animation score 5.0/10 (weakest: motion)",
    "next_action": "animation: fix Animate the main headline text block with dynamic scaling or progressive word highlights instead of keeping it completel",
    "to": "produce",
+   "done": true,
+   "closed_by": "growth run 47655788003"
+  },
+  {
+   "at": "2026-12-06T13:55+00:00",
+   "stage": "score",
+   "result": "growth_20261206-1349 animation score 5.75/10 (weakest: composition)",
+   "next_action": "animation: fix Incorporate persistent animated data visualizations and smooth 3D spatial camera movement to replace the static center f",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-06T13:55+00:00",
+   "stage": "produce",
+   "result": "growth reel growth_20261206-1349",
+   "next_action": "publish: post in a US window",
+   "to": "publish",
    "done": false
   }
  ],
