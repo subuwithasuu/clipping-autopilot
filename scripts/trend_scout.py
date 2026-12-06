@@ -376,6 +376,11 @@ def main() -> int:
                   f"{(r['analysis'] or {}).get('first_2s', '')[:70]} | {(r['analysis'] or {}).get('caption_style', '')[:60]} | {r['url']} |"
                   for r in rivals]
     (OUT / f"{today}.md").write_text("\n".join(lines) + "\n")
+    try:
+        sys.path.insert(0, str(ROOT / "scripts")); import brain
+        brain.log("trend", f"scouted {len(cands)} candidates", "picker: use trending formats/hooks", to="style")
+    except Exception:  # noqa: BLE001 - the conductor must never break a stage
+        pass
     print(f"saved state/trends/{today}.md")
     return 0
 

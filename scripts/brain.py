@@ -47,3 +47,11 @@ def weights() -> dict:
 
 def set_weights(w: dict) -> None:
     b = _load(); b["weights"] = w; F.write_text(json.dumps(b, indent=1))
+
+
+if __name__ == "__main__":      # python scripts/brain.py  -> last result per stage + open actions
+    seen = {}
+    for e in _load()["log"]:
+        seen[e["stage"]] = e
+    for st, e in seen.items():
+        print(f"{st:14} {e['at']}  {e['result'][:70]}  -> {e['to'] or '-'}{'' if e['done'] else ' (open)'}")

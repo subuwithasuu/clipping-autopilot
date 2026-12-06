@@ -186,6 +186,11 @@ def main() -> int:
     q.append({"id": f"growth_{stamp}", "topic": sc["topic"], "hook": sc["hook_text"], "file": out_mp4,
               "caption_file": str(work / "caption.txt"), "status": "ready", "created": stamp, **info})
     QUEUE.write_text(json.dumps(q, indent=1))
+    try:
+        sys.path.insert(0, str(ROOT / "scripts")); import brain
+        brain.log("produce", f"growth reel growth_{stamp}", "publish: post in a US window", to="publish")
+    except Exception:  # noqa: BLE001 - the conductor must never break a stage
+        pass
     print(f"queued growth_{stamp}")
     return 0
 

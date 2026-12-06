@@ -228,6 +228,11 @@ def main() -> int:
         if x["id"] == item["id"]:
             x["status"], x["posted_at"], x["links"] = "posted", stamp, links
     qf.write_text(json.dumps(q, indent=1))
+    try:
+        sys.path.insert(0, str(ROOT / "scripts")); import brain
+        brain.log("publish", f"posted {item['id']} ({','.join(links)})", "early_signals: measure retention at 6-48 h", to="early_signals")
+    except Exception:  # noqa: BLE001 - the conductor must never break a stage
+        pass
     print(json.dumps({"id": item["id"], "campaign": item["campaign"], "kind": item["kind"], "links": links,
                       "youtube": "failed" if yt_failed else ("uploaded" if "youtube" in links else "skipped: not enabled"), "youtube_failed": yt_failed, "file": item["file"], "caption": item["caption"],
                       "submit_by": (now + timedelta(minutes=30)).isoformat(timespec="minutes")}))
