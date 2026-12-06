@@ -30,6 +30,21 @@ def whoosh(dur=0.35) -> np.ndarray:
     return (x * 0.5 + sweep * 3) * env * np.linspace(0.6, 1, n)
 
 
+def free_whoosh() -> np.ndarray | None:
+    """A cached CC0 whoosh from Openverse (scripts/openverse_sfx.py, licence logged in state/sound_sources.json), else None -> synthesized whoosh."""
+    try:
+        sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
+        import openverse_sfx
+        f = openverse_sfx.cached("whoosh")
+        if not f:
+            return None
+        raw = subprocess.run(["ffmpeg", "-v", "error", "-i", str(f), "-ac", "1", "-ar", str(SR), "-t", "1.2", "-f", "f32le", "-"], capture_output=True, check=True).stdout
+        x = np.frombuffer(raw, dtype=np.float32).astype(np.float64)
+        return x / max(1e-6, np.abs(x).max()) * 0.8 if len(x) > SR // 20 else None
+    except Exception:  # noqa: BLE001 - any trouble: fall back to the synthesized whoosh
+        return None
+
+
 def pop(freq=520.0, dur=0.12) -> np.ndarray:
     t = np.arange(int(SR * dur)) / SR
     return np.sin(2 * np.pi * (freq + 900 * np.exp(-t * 40)) * t) * np.exp(-t * 35)
@@ -69,7 +84,8 @@ def add_sound(src: str, dst: str, profile: str = "bed_soft") -> None:
     buf = np.zeros(int(SR * dur) + SR)
     m = music(dur)
     buf[:len(m)] += m * bed                                   # bed well under the voice
-    w = whoosh()
+    w = free_whoosh()
+    w = whoosh() if w is None else w
     for t in cuts(src):
         i = int(t * SR)
         buf[i:i + len(w)] += w[:len(buf) - i] * wh
