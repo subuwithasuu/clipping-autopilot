@@ -7,5 +7,7 @@
  "freeze_frame_dressing": 7.7,
  "overtake_race": 7.7,
  "signal_rise": 7.7,
- "word_sweep_scan": 7.7
+ "word_sweep_scan": 7.7,
+ "phosphor_decay": 7.7,
+ "answer_slot_jump": 7.7
 }
