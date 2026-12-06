@@ -46,6 +46,11 @@ Done today: NVIDIA tier (moonshotai/kimi-k3.1-pro, mistralai/mistral-large-4-1t-
 
 # START HERE (updated 2026-12-03, step 1 done) — read this block first, then the rest of the file
 
+## 2026-12-06 reference reels: where the owner drops them
+- LINKS: append one URL per line to state/ref_reels.txt (a `# note` after the URL is fine). The Mac helper (window) downloads new links (public, no login, 75 s) into state/ref_inbox/; the cloud (ref-intake.yml, on push + daily) analyses them. FILES: drop .mp4 (<40 MB) into state/ref_inbox/ (the Mac helper commits state/).
+- Each reel -> state/styles/ref-<id>.json (psychology, hook formula + first 3 s, animation, graphics, craft/paper-craft, sound, script structure, colours/fonts) and 4-6 lines in state/ref_learnings.md, which pick_moments (hook/psychology/script), plan_edit (animation/graphics/craft/sound/hook) and growth_reel (script) read via pipeline/ref_learn.py.
+- PROVEN 2026-12-06: link xBqCZDzFmog -> Mac fetch -> inbox -> cloud recipe -> 6 learnings lines. Cloud cannot download YouTube (bot check); Instagram links untested (may need the owner to drop the mp4).
+
 ## 2026-12-06 learning loop + Mac done mail
 - Ref intake: owner appends reel links to state/ref_reels.txt; workflow ref-intake.yml (daily + on push) -> state/styles/ref-*.json. Seeded 10 recipes from state/refs in the cloud (run 47602922716). Link download path UNPROVEN (needs a real owner link; yt-dlp on IG may need login; proxy not used for it).
 - Mixer: `scripts/styles.py mix A B [C]` -> house-* recipe (made house-synthw-3VMOZK-bauhau). A/B: queue items carry `style`; scripts/style_ab.py (metrics workflow) -> state/style_scores.json; hf_panel picks recipes weighted by lift. Winner data UNPROVEN until clips with styles get scored.
