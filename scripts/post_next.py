@@ -109,6 +109,10 @@ def post_meta(item: dict) -> dict:
 
 
 def main() -> int:
+    try:
+        sys.path.insert(0, str(ROOT / "scripts")); import brain; brain.close("publish")    # produce said a reel is ready to post: this stage has seen it
+    except Exception:  # noqa: BLE001
+        pass
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--force", action="store_true")
     ap.add_argument("--growth-only", action="store_true", help="Mac when Content Rewards runs on the ARM: only our own growth Reels (their files live on the Mac)")

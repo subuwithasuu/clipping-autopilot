@@ -44,7 +44,15 @@ def pick_style(out_dir) -> dict | None:
     sys.path.insert(0, str(ROOT / "scripts"))
     import styles
     r, force = styles.recipes(), os.environ.get("CLIP_STYLE", "")
-    rec = None if force == "none" or not r else r.get(force) if force else (random.choice(list(r.values())) if random.random() < 0.4 else None)
+    p_style = 0.4
+    try:
+        import brain
+        if brain.open_actions("style"):          # the trend stage asked for fresh looks: use a recipe far more often, then mark it handled
+            p_style = 0.8
+            brain.close("style")
+    except Exception:  # noqa: BLE001
+        pass
+    rec = None if force == "none" or not r else r.get(force) if force else (random.choice(list(r.values())) if random.random() < p_style else None)
     f = ROOT / "state" / "style_uses.json"
     try:
         log = json.loads(f.read_text()) if f.exists() else {}

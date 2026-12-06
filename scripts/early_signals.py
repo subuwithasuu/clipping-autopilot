@@ -17,6 +17,9 @@ import brain  # noqa: E402
 
 
 def main() -> int:
+    todo = brain.open_actions("early_signals")      # the publish stage said what to measure
+    print(f"brain: {len(todo)} open action(s) from publish")
+    brain.close("early_signals")
     attrs = {}
     for f in ("post_queue.json", "draft_queue.json"):
         p = ROOT / "state" / f
