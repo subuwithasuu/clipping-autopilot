@@ -74,5 +74,5 @@ jobs:
         if: steps.sw.outputs.on
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
-          git add state/growth_queue.json state/llm_exhausted.json state/style_uses.json 2>/dev/null || git add state/growth_queue.json
+          git add state/growth_queue.json state/llm_exhausted.json state/style_uses.json state/anim_scores.json state/brain.json 2>/dev/null || git add state/growth_queue.json
           git diff --cached --quiet || { git commit -qm "Growth reel: queue"; git pull -q --rebase --autostash && git push -q; }

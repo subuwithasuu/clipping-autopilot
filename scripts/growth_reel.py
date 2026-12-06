@@ -169,20 +169,44 @@ def main() -> int:
     ed = plan_edit.plan(moment, timeline, dur, rules, client)
     (work / "plan.json").write_text(json.dumps(ed, indent=1))
     print(f"format {ed['format_id']}: " + ", ".join(s["layout"] for s in ed["segments"]))
+    def render_and_check(out_mp4: str):
+        info = hf_clip.render_clip(str(wav), timeline, chunks, dur, ed["segments"], out_mp4,
+                                   keep_project=str(work / "project"), hook_text=sc["hook_text"], build_only=a.build_only, preview_gate=True)
+        if a.build_only:
+            return info, None
+        qc = subprocess.run([sys.executable, str(ROOT / "pipeline" / "frame_qc.py"), out_mp4], capture_output=True, text=True)
+        print(qc.stdout.strip())
+        return info, qc.returncode
     out_mp4 = str(work / "reel.mp4")
-    info = hf_clip.render_clip(str(wav), timeline, chunks, dur, ed["segments"], out_mp4,
-                               keep_project=str(work / "project"), hook_text=sc["hook_text"], build_only=a.build_only, preview_gate=True)
+    info, qrc = render_and_check(out_mp4)
     if a.build_only:
         r = subprocess.run(["npx", "-y", "hyperframes", "lint"], cwd=work / "project", capture_output=True, text=True)
         tail = [ln for ln in (r.stdout + r.stderr).splitlines() if "error(s)" in ln or "✗" in ln]
         print("lint:", "; ".join(tail) or "ok")
         print(f"built (no video): {work}")
         return 0
-    qc = subprocess.run([sys.executable, str(ROOT / "pipeline" / "frame_qc.py"), out_mp4], capture_output=True, text=True)
-    print(qc.stdout.strip())
-    if qc.returncode:
+    if qrc:
         print("QC failed; not queued")
         return 1
+    try:                                   # animation score vs a matched outlier recipe (free VLM); below threshold -> one re-render with the best-scoring ref style
+        import anim_score
+        st = Path(out_mp4 + ".style").read_text() if Path(out_mp4 + ".style").exists() else ""
+        sc1 = anim_score.score(out_mp4, st, f"growth_{stamp}")
+        print(f"animation score {sc1['total']}/10 (style {st or 'none'}): {sc1['fix']}")
+        if sc1["total"] < anim_score.THRESHOLD:
+            log = [x for x in json.loads(anim_score.LOG.read_text()) if x["style"].startswith("ref-") and x["style"] != st]
+            best = max(log, key=lambda x: x["total"])["style"] if log else ""
+            if best:
+                os.environ["CLIP_STYLE"] = best
+                out2 = str(work / "reel_v2.mp4")
+                info2, qrc2 = render_and_check(out2)
+                if not qrc2:
+                    sc2 = anim_score.score(out2, best, f"growth_{stamp}_v2")
+                    print(f"re-render with {best}: {sc2['total']}/10 (was {sc1['total']})")
+                    if sc2["total"] > sc1["total"]:
+                        out_mp4, info = out2, info2
+    except Exception as e:  # noqa: BLE001 - unscored, never a reason to drop a reel
+        print("animation score skipped:", str(e)[:150])
     caption = f"{sc['caption']}\n\n" + " ".join(sc["hashtags"][:cfg["hashtags_max"]])
     (work / "caption.txt").write_text(caption)
     q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []
