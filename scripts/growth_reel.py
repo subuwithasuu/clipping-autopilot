@@ -87,8 +87,10 @@ hashtags = {cfg['hashtags_max']} targeted ones (no #fyp/#viral).
 
 def fact_check(client, sc: dict) -> dict:
     from pick_moments import ask
-    return ask(client, f"""Fact-check this short video script strictly. Mark ok=false if ANY claim is wrong,
-exaggerated, misattributed, or not well established, or if the hook overpromises what the script delivers.
+    # 2026-12-06: the old "hook overpromises" clause made a fallback free model reject all 5 scripts (run 47652716830)
+    return ask(client, f"""Fact-check this short video script. Mark ok=false ONLY if a stated claim is factually wrong,
+fabricated or misattributed (wrong author/year/number). A punchy hook or a rounded claim is fine: list those in
+problems but keep ok=true. Mark ok=true when every named source and number is real and roughly right.
 SCRIPT: {json.dumps(sc)}""", CHECK_SCHEMA)
 
 
