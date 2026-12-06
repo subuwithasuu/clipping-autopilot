@@ -19,6 +19,6 @@ jobs:
           TITLE: ${{ inputs.title }}
           BODY: ${{ inputs.body }}
         run: |
-          n=$(gh issue list -R "$GITHUB_REPOSITORY" --state all --label needs-you --search "$TAG" --json number -q length)
+          n=$(gh issue list -R "$GITHUB_REPOSITORY" --state all --label needs-you --search "\"alert-id: $TAG\" in:body" --json number -q length)
           [ "$n" = "0" ] || { echo "already told"; exit 0; }
           gh issue create -R "$GITHUB_REPOSITORY" --title "$TITLE" --body "$BODY" --label needs-you --assignee subuwithasuu

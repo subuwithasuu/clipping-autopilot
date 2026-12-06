@@ -28,6 +28,19 @@ CDP = "http://127.0.0.1:9223"
 CLIP_CHROME = Path.home() / ".cliphelper-chrome"      # dedicated REAL Chrome profile: the owner logs in + passes Google's 'Verify it's you' ONCE by hand
 
 
+def set_file(page, sel, file):
+    """Playwright refuses >50 MB over CDP; same-machine Chrome can take the path through DOM.setFileInputFiles instead."""
+    try:
+        page.set_input_files(sel, file)
+    except Exception as e:  # noqa: BLE001
+        if "50Mb" not in str(e):
+            raise
+        cdp = page.context.new_cdp_session(page)
+        root = cdp.send("DOM.getDocument", {"depth": 0})["root"]["nodeId"]
+        node = cdp.send("DOM.querySelector", {"nodeId": root, "selector": sel})["nodeId"]
+        cdp.send("DOM.setFileInputFiles", {"files": [os.path.abspath(file)], "nodeId": node})
+
+
 def chrome_up() -> bool:
     import urllib.request
     try:
@@ -150,7 +163,7 @@ def _upload(ctx, page, file: str, title: str, description: str) -> str:
                     page.wait_for_timeout(4000)
                 page.goto(UPLOAD, wait_until="domcontentloaded")
                 page.wait_for_timeout(5000)
-        page.set_input_files("input[type=file]", file)
+        set_file(page, "input[type=file]", file)
         page.wait_for_timeout(8000)
         if page.get_by_text("Verify that it's you").count():       # Google security challenge: never automated; the video stays a draft
             mark(False); raise RuntimeError("LOGIN: Google asks to verify it's you")

@@ -222,7 +222,7 @@ def mac_done(res: dict, dry: bool = False, test: bool = False) -> str:
         body = "TEST ONLY (proof run of the mail path, nothing was posted). " + body.replace(f"alert-id: mac-done-{day}", f"alert-id: {tag}")
     if dry:
         return title + "\n" + body
-    if sh(["gh", "issue", "list", "-R", REPO, "--state", "all", "--label", "needs-you", "--search", tag, "--json", "number", "-q", "length"]).stdout.strip() not in ("", "0"):
+    if sh(["gh", "issue", "list", "-R", REPO, "--state", "all", "--label", "needs-you", "--search", f'"alert-id: {tag}" in:body', "--json", "number", "-q", "length"]).stdout.strip() not in ("", "0"):
         return "already told"
     r = sh(["gh", "workflow", "run", "mac-done.yml", "-R", REPO, "-f", f"tag={tag}", "-f", f"title={title}", "-f", f"body={body}"])   # bot-authored issue => GitHub mails the owner
     return "told owner (workflow)" if not r.returncode else f"error: dispatch {r.stderr.strip()[:80]}"
