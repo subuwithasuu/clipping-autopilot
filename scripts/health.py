@@ -258,6 +258,10 @@ def run_checks(local: bool) -> list[dict]:
         if ep.exists() and "must be granted" in ep.read_text() or (ep.exists() and "permission" in ep.read_text().lower()):
             add("engage-perms", "you", "Comment replies need 2 more permissions",
                 "instagram_manage_comments + pages_manage_engagement", "zsh scripts/owner_setup.zsh meta")
+        gq = json.loads((st / "growth_queue.json").read_text()) if (st / "growth_queue.json").exists() else []
+        if gq and (now - datetime.strptime(max(x["created"] for x in gq)[:13], "%Y%m%d-%H%M").replace(tzinfo=timezone.utc)).days >= 3:
+            add("growth-stalled", "you", "No new growth Reel for 3 days", "the cloud workflow growth-reel.yml keeps skipping (LLM quota, fact check or QC)",
+                "Open Actions > Growth reel and read the last run's warning; usually free LLM quota, it recovers by itself.")
         for qn in ("post_queue.json", "growth_queue.json"):
             qq = json.loads((st / qn).read_text()) if (st / qn).exists() else []
             bad = [x["id"] for x in qq if x.get("status") == "post_failed"]

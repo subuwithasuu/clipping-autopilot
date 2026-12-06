@@ -9,6 +9,7 @@ on:
   schedule: [{cron: "20 3 * * *"}]
 permissions:
   contents: write
+  models: read
 concurrency:
   group: growth-reel
   cancel-in-progress: false
@@ -53,12 +54,18 @@ jobs:
         if: steps.sw.outputs.on
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+          LLM_SOFT_FAIL: "1"          # every free LLM tier out -> 'skipped, retry next cycle', exit 0, no failure mail (health.py opens the needs-you issue from llm_exhausted.json)
           GH_TOKEN: ${{ github.token }}
           WHISPER_THREADS: "4"
           CLIP_STYLE: ${{ inputs.style }}
         run: |
-          for i in 1 2 3; do python scripts/growth_reel.py && ok=1 && break; echo "attempt $i failed (Gemini quota/503?), waiting"; sleep 120; done
-          [ -n "$ok" ] || exit 1
+          python scripts/growth_reel.py || echo "::warning::growth reel skipped this cycle (script/QC/LLM); health.py opens a needs-you issue after 3 days without a new reel"
           python scripts/growth_upload.py
       - uses: actions/upload-artifact@v4
         if: failure() && steps.sw.outputs.on
@@ -67,5 +74,5 @@ jobs:
         if: steps.sw.outputs.on
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
-          git add state/growth_queue.json state/style_uses.json 2>/dev/null || git add state/growth_queue.json
+          git add state/growth_queue.json state/llm_exhausted.json state/style_uses.json 2>/dev/null || git add state/growth_queue.json
           git diff --cached --quiet || { git commit -qm "Growth reel: queue"; git pull -q --rebase --autostash && git push -q; }

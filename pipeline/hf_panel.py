@@ -48,7 +48,7 @@ def pick_style(out_dir) -> dict | None:
     f = ROOT / "state" / "style_uses.json"
     try:
         log = json.loads(f.read_text()) if f.exists() else {}
-        log[Path(out_dir).name] = rec["id"] if rec else "none"
+        log[f"{Path(out_dir).parent.name}/{Path(out_dir).name}"] = rec["id"] if rec else "none"
         f.write_text(json.dumps(dict(list(log.items())[-300:]), indent=1))
     except Exception:  # noqa: BLE001
         pass
