@@ -1,0 +1,35 @@
+{
+ "id": "ref-VMcyP5tyq_k",
+ "name": "Historical Battle Simulation",
+ "colors": {
+  "bg": "#E8D8B8",
+  "accent": "#FFC107",
+  "text": "#FFFFFF",
+  "extra": [
+   "#C0392B",
+   "#2980B9",
+   "#34495E"
+  ]
+ },
+ "fonts": {
+  "head": "Cinzel",
+  "body": "Montserrat"
+ },
+ "easing": [
+  "power2.out",
+  "power3.inOut",
+  "back.out(1.7)"
+ ],
+ "pace": "cuts every 2.0 s, dynamic camera pans matching battle narration",
+ "caption_style": "bold sans-serif white text with gold emphasis words, centered in lower third, high contrast stroke",
+ "camera": "cinematic game engine footage, low-angle tracking shots transitioning to top-down tactical bird's-eye views",
+ "hook": "dramatic ground-level tracking shot of phalanx advancing with bold statement text appearing immediately",
+ "sound": "epic orchestral battle music with heavy percussive hits, metallic spear clangs, and clear voiceover narration",
+ "text": "short punchy lines, center-aligned, key terms highlighted in bright yellow, fast word-by-word reveal",
+ "signature": [
+  "historical game footage",
+  "tactical overview UI",
+  "epic battle narrative"
+ ],
+ "source": "reference reel state/refs/VMcyP5tyq_k"
+}

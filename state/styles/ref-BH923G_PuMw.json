@@ -1,0 +1,35 @@
+{
+ "id": "ref-BH923G_PuMw",
+ "name": "Cartoon History Storytelling",
+ "colors": {
+  "bg": "#E8DEC5",
+  "accent": "#C4302B",
+  "text": "#FFFFFF",
+  "extra": [
+   "#332211",
+   "#F5EEF0",
+   "#3E8A42"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Montserrat"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)",
+  "power1.inOut"
+ ],
+ "pace": "cuts every 1.5 s",
+ "caption_style": "bold white sans-serif with black outline, centered near the bottom with active word highlight in yellow",
+ "camera": "dynamic vertical framing with sudden close-ups, pans across 2D cartoon scenes, and slight zoom pulses on punchlines",
+ "hook": "a comical 2D character popping up with bold text and a sound effect within the first second",
+ "sound": "upbeat quirky comedy background music paired with cartoony sound effects (pops, boings, swooshes)",
+ "text": "chunky readable titles in rounded boxes, narrative subtitles appearing word-by-word with color pop on keywords",
+ "signature": [
+  "2D cartoon storytelling",
+  "quirky character animation",
+  "fast-paced historical sketch"
+ ],
+ "source": "reference reel state/refs/BH923G_PuMw"
+}

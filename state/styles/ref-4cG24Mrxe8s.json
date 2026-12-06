@@ -1,0 +1,35 @@
+{
+ "id": "ref-4cG24Mrxe8s",
+ "name": "Podcast Clip Style",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#2D2D2D",
+   "#F4F4F4",
+   "#00FF00"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Poppins"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)",
+  "power4.inOut"
+ ],
+ "pace": "cuts every 1.5 s",
+ "caption_style": "animated dynamic word highlight in lowercase sans-serif with yellow italic highlight on active words",
+ "camera": "medium portrait framing with subtle push-in and frequent speaker-to-speaker jump cuts",
+ "hook": "starts with an engaging conversation snippet accompanied by fast animated captions and punchy audio",
+ "sound": "crisp vocal recording with ambient room tone and subtle pop music underbed",
+ "text": "centered dual-line captions with bold white font and yellow italicized highlight on the spoken word",
+ "signature": [
+  "dynamic word highlighting",
+  "tight podcast jump cuts",
+  "clean modern typography"
+ ],
+ "source": "reference reel state/refs/4cG24Mrxe8s"
+}

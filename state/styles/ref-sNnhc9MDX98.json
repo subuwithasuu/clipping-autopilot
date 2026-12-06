@@ -1,0 +1,35 @@
+{
+ "id": "ref-sNnhc9MDX98",
+ "name": "Cat Bubble Magic",
+ "colors": {
+  "bg": "#EAE3D9",
+  "accent": "#FF69B4",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4A90E2",
+   "#8B5A2B",
+   "#2C2C2C"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.inOut",
+  "back.out(1.7)",
+  "elastic.out(1, 0.3)"
+ ],
+ "pace": "cuts every 1.5 s",
+ "caption_style": "minimal white sans-serif centered at bottom with soft drop shadow",
+ "camera": "vertical 9x16 framing with blurred side panels, static tripod shots with centered subjects",
+ "hook": "two Siamese cats blowing and popping colourful bubblegum right at the camera lens",
+ "sound": "upbeat quirky pet montage music with bubbly pop and squeak sfx",
+ "text": "clean bold sans-serif headlines appearing with bouncy scale-up animation",
+ "signature": [
+  "cute cat antics",
+  "satisfying bubble pop",
+  "whimsical pet reels"
+ ],
+ "source": "reference reel state/refs/sNnhc9MDX98"
+}

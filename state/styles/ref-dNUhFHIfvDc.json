@@ -1,0 +1,35 @@
+{
+ "id": "ref-dNUhFHIfvDc",
+ "name": "Podcast Interview Reel",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#00FF66",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF3366",
+   "#00FFFF",
+   "#333333"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)",
+  "power4.inOut"
+ ],
+ "pace": "cuts every 1.5 s",
+ "caption_style": "Bold sans-serif with active word highlighting in accent color, centered in lower third, drop shadow.",
+ "camera": "Medium close-up interview framing with slight push-in zooms and smooth cuts between speakers.",
+ "hook": "Opens with an intriguing question and dynamic kinetic typography synced to dialogue.",
+ "sound": "Warm interview audio with crisp vocal voiceover and subtle pop sfx on word changes.",
+ "text": "Uppercase bold captions, key words highlighted in green or outlined, tracking slightly wide.",
+ "signature": [
+  "Clean interview style",
+  "Active word highlight",
+  "Punchy podcast edit"
+ ],
+ "source": "reference reel state/refs/dNUhFHIfvDc"
+}

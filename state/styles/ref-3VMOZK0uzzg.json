@@ -1,0 +1,34 @@
+{
+ "id": "ref-3VMOZK0uzzg",
+ "name": "MCP Server Explainer",
+ "colors": {
+  "bg": "#111111",
+  "accent": "#4285F4",
+  "text": "#FFFFFF",
+  "extra": [
+   "#EA4335",
+   "#FBBC05",
+   "#34A853"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto Mono"
+ },
+ "easing": [
+  "power2.out",
+  "power3.inOut"
+ ],
+ "pace": "dynamic cuts every 1.5s synced with voiceover",
+ "caption_style": "minimal white sans-serif centered at top with animated keyword highlights",
+ "camera": "isometric 3D perspective with smooth slow pan across connected nodes",
+ "hook": "zooms directly into 3D MCP server nodes while text highlights Google's new terms",
+ "sound": "tech ambient background with subtle UI click sfx on card switches",
+ "text": "short punchy lines centered above 3D models with key terms highlighted in blue or brand colors",
+ "signature": [
+  "3D isometric node animation",
+  "Google workspace integration theme",
+  "Minimal clean tech UI captions"
+ ],
+ "source": "reference reel state/refs/3VMOZK0uzzg"
+}

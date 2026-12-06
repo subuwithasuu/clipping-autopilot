@@ -1,0 +1,35 @@
+{
+ "id": "ref-ZAKjdyVaYLQ",
+ "name": "Historical Cartoon Explainer",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#DC3545",
+  "text": "#212529",
+  "extra": [
+   "#2E7D32",
+   "#D4AF37",
+   "#8D6E63"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Comic Neue"
+ },
+ "easing": [
+  "power1.inOut",
+  "bounce.out",
+  "back.out(1.7)"
+ ],
+ "pace": "cuts every 1.5 s with animated narrative transitions",
+ "caption_style": "Pop-up comic text with thick black stroke, white fill, and subtle drop shadow, centered dynamically near speakers",
+ "camera": "Fixed vertical framing with occasional subtle 2D pan across illustrated maps and interior court scenes",
+ "hook": "Presents a simplified character comparison question right at 0:00 with bold graphic pop-up titles to instantly grab attention",
+ "sound": "Upbeat historical documentary music with comical cartoon sound effects for character movements and dialogue pops",
+ "text": "Bold, rounded, uppercase titles with heavy outlines; subtitles appear word-by-word or in short punchy phrases",
+ "signature": [
+  "Animated historical cartoon figures",
+  "Map overlays with timeline stats",
+  "Playful comic book typography"
+ ],
+ "source": "reference reel state/refs/ZAKjdyVaYLQ"
+}

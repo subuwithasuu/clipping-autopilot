@@ -1,0 +1,34 @@
+{
+ "id": "ref-fO6r2OzCnxQ",
+ "name": "Safe vs Not Safe",
+ "colors": {
+  "bg": "#1A1A1A",
+  "accent": "#E53935",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4CAF50",
+   "#212121",
+   "#D32F2F"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power3.inOut"
+ ],
+ "pace": "steady speaking with graphic overlays appearing every 1.5 s",
+ "caption_style": "minimal white sans-serif centered above graphics",
+ "camera": "static medium shot, vertical 9:16 framing",
+ "hook": "speaker introducing safe and unsafe categories with a split graphic comparison",
+ "sound": "clean voiceover with subtle background ambience and interface pops",
+ "text": "white clean sans-serif typography labeling columns 'Safe' and 'Not Safe' with image cards",
+ "signature": [
+  "split comparison graphics",
+  "clean minimalist layout",
+  "structured educational reel"
+ ],
+ "source": "reference reel state/refs/fO6r2OzCnxQ"
+}

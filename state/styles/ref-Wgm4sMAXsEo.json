@@ -1,0 +1,35 @@
+{
+ "id": "ref-Wgm4sMAXsEo",
+ "name": "Dark Minimalist Motivation",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#E53935",
+  "text": "#FFFFFF",
+  "extra": [
+   "#B0B0B0",
+   "#212121",
+   "#757575"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.inOut",
+  "back.out(1.7)",
+  "power4.out"
+ ],
+ "pace": "cuts every 1.5 s",
+ "caption_style": "Large bold sans-serif text centered vertically, highlighting key action words in accent color with scale pop animation.",
+ "camera": "Vertical 9:16 framing with subtle vertical pan and periodic zoom-in on central stick figure animations.",
+ "hook": "Opens with an eye-catching stick figure classroom scene followed by bold punchy text 'ITS YOU VS YOU' within the first 2 seconds.",
+ "sound": "Deep cinematic bass drops paired with ambient dark drone music and crisp mechanical click sfx.",
+ "text": "Uppercase bold sans-serif, high contrast white and red on dark background, tracking slightly condensed.",
+ "signature": [
+  "It's you vs you",
+  "Prove them wrong",
+  "Master your ego"
+ ],
+ "source": "reference reel state/refs/Wgm4sMAXsEo"
+}
