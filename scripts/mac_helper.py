@@ -218,7 +218,7 @@ def mac_done(res: dict, dry: bool = False, test: bool = False) -> str:
         body = f"Mac done, you can close the lid.\n\n{day_summary(day)}\n\nalert-id: {tag}"
         log("MAC_DONE")
     if test:                       # labelled proof run of the real path: own tag, no effect on the daily mail
-        tag, title = "mac-done-TEST", "TEST " + title
+        tag, title = "mac-done-TEST-" + now.strftime("%H%M%S"), "TEST " + title
         body = "TEST ONLY (proof run of the mail path, nothing was posted). " + body.replace(f"alert-id: mac-done-{day}", f"alert-id: {tag}")
     if dry:
         return title + "\n" + body
