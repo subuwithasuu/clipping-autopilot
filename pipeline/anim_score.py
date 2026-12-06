@@ -12,7 +12,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "pipeline")); sys.path.insert(0, str(ROOT / "scripts"))
 LOG = ROOT / "state" / "anim_scores.json"
-THRESHOLD = 6.0
+import os
+THRESHOLD = float(os.environ.get("ANIM_THRESHOLD") or 6.0)       # test runs set 10 to force the re-render comparison
 
 
 def reference(style_id: str = "") -> dict:

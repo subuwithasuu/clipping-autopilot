@@ -5,6 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       style: {description: "Force a style recipe id (test), or none", type: string, default: ""}
+      anim_threshold: {description: "Animation score gate (test: 10 forces the before/after re-render)", type: string, default: ""}
       force: {description: "Build even if 2 reels are ready (test)", type: boolean, default: false}
   schedule: [{cron: "20 3 * * *"}]
 permissions:
@@ -60,6 +61,7 @@ jobs:
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
+          ANIM_THRESHOLD: ${{ inputs.anim_threshold }}
           LLM_SOFT_FAIL: "1"          # every free LLM tier out -> 'skipped, retry next cycle', exit 0, no failure mail (health.py opens the needs-you issue from llm_exhausted.json)
           GH_TOKEN: ${{ github.token }}
           WHISPER_THREADS: "4"
