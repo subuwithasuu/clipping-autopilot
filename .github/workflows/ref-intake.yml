@@ -27,8 +27,8 @@ jobs:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
         run: |
-          python scripts/ref_intake.py seed || { echo "::warning::seed skipped"; echo "SKIPPED (not a real success): seed skipped" >> "$GITHUB_STEP_SUMMARY"; }
-          python scripts/ref_intake.py run || { echo "::warning::run skipped"; echo "SKIPPED (not a real success): run skipped" >> "$GITHUB_STEP_SUMMARY"; }
+          python scripts/ref_intake.py seed || { echo "::warning::seed skipped"; echo "SKIPPED - not a real success - seed skipped" >> "$GITHUB_STEP_SUMMARY"; }
+          python scripts/ref_intake.py run || { echo "::warning::run skipped"; echo "SKIPPED - not a real success - run skipped" >> "$GITHUB_STEP_SUMMARY"; }
       - name: Save
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"

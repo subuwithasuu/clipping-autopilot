@@ -24,7 +24,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python scripts/playbook.py | tee -a "$GITHUB_STEP_SUMMARY"
-          python scripts/playbook_backtest.py --n 4 || { echo "::warning::back-test scored nothing"; echo "SKIPPED (not a real success): back-test scored nothing" >> "$GITHUB_STEP_SUMMARY"; }
+          python scripts/playbook_backtest.py --n 4 || { echo "::warning::back-test scored nothing"; echo "SKIPPED - not a real success - back-test scored nothing" >> "$GITHUB_STEP_SUMMARY"; }
           python scripts/style_ab.py
       - name: Save
         run: |
