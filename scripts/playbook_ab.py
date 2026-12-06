@@ -19,7 +19,8 @@ def main() -> int:
     import hf_clip, plan_edit, anim_score
     cfg = yaml.safe_load((ROOT / "config" / "growth.yaml").read_text())
     client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-    sc = json.loads((ROOT / "state" / "ab_script.json").read_text())
+    idx = int(os.environ.get("AB_INDEX") or 0)
+    sc = json.loads((ROOT / "state" / "ab_scripts.json").read_text())[idx]
     work = ROOT / "work" / "ab"; work.mkdir(parents=True, exist_ok=True)
     wav = work / "voice.wav"; gr.voice(sc["lines"], wav, cfg); words = gr.words_of(wav); dur = words[-1]["e"] + 0.6
     key = {i for i, w in enumerate(words) if re.search(r"\d|%|\$", w["w"])}
@@ -49,10 +50,10 @@ def main() -> int:
         s = anim_score.score(out, "", f"ab_{arm}")
         res[arm] = {"total": s["total"], "motion": s["motion"], "legibility": s["legibility"], "composition": s["composition"], "polish": s["polish"],
                     "layouts": [x["layout"] for x in ed["segments"]], "fix": s["fix"]}
-    line = f"same-script A/B: playbook OFF {res['off']['total']}/10 vs ON {res['on']['total']}/10 (layouts off {res['off']['layouts']} / on {res['on']['layouts']})"
+    line = f"same-script A/B script {idx}: playbook OFF {res['off']['total']}/10 vs ON {res['on']['total']}/10 (layouts off {res['off']['layouts']} / on {res['on']['layouts']})"
     f = ROOT / "state" / "playbook_backtest.json"
     hist = json.loads(f.read_text()) if f.exists() else []
-    f.write_text(json.dumps((hist + [{"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "same_script_ab": res}])[-30:], indent=1))
+    f.write_text(json.dumps((hist + [{"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "script": idx, "same_script_ab": res}])[-30:], indent=1))
     print(line)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(line + "\n\n" + json.dumps(res, indent=1) + "\n")

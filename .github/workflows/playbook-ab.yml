@@ -1,7 +1,9 @@
 name: Playbook same-script A/B
 # One fixed script rendered twice (playbook rules off vs on), both scored by the free VLM. Manual only.
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      index: {description: "script index in state/ab_scripts.json (0-4)", type: string, default: "0"}
 permissions:
   contents: write
   models: read
@@ -41,6 +43,7 @@ jobs:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
+          AB_INDEX: ${{ inputs.index }}
           WHISPER_THREADS: "4"
         run: python scripts/playbook_ab.py
       - name: Save
