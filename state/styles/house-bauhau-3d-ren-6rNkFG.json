@@ -1,0 +1,36 @@
+{
+ "id": "house-bauhau-3d-ren-6rNkFG",
+ "name": "House: Geometric Bauhaus Motion + 3D Render CGI Motion + Stick Figure Bio Animation",
+ "colors": {
+  "bg": "#F1E9DA",
+  "accent": "#C8A2C8",
+  "text": "#FFFFFF",
+  "extra": [
+   "#F2B705",
+   "#1E4FA3",
+   "#FF9A8B"
+  ]
+ },
+ "fonts": {
+  "head": "Archivo Black",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.inOut",
+  "none",
+  "power3.out",
+  "expo.out"
+ ],
+ "pace": "strict 120 BPM, one module move per beat",
+ "caption_style": "lowercase sans, semi\u2011transparent overlay",
+ "signature": [
+  "Shapes snap to strict modular grid lines",
+  "Limited palette of red, yellow, blue, black",
+  "Mechanical rotation pivots on geometric centers",
+  "soft pastel PBR materials",
+  "cloner wave with squash\u2011stretch"
+ ],
+ "source": "mix of bauhaus, 3d-render, ref-6rNkFGbzBd4",
+ "variant_week": "2026-W49",
+ "created": "2026-12-06T12:38:15+00:00"
+}

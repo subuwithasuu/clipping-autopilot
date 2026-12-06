@@ -871,5 +871,44 @@
    "state/refs/fO6r2OzCnxQ/hq3.jpg",
    "state/refs/fO6r2OzCnxQ/hqdefault.jpg"
   ]
+ },
+ {
+  "date": "2026-12-06",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "paper_craft_layer_unfold",
+  "animation_idea": "Layered paper cutouts slide and unfold on key narrative escalation points using GSAP power2.out easing. Hands gently drop or slide new physical cardstock sections into frame matching stop-motion aesthetics.",
+  "look": "Warm kraft paper browns, cream whites, and handwritten dark ink typography with soft drop shadows",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Matches the Paper Craft Story outlier's handmade physical folding and sliding transition style"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "vertical_climbing_race_track",
+  "animation_idea": "Multiple parallel vertical character lanes scroll downward smoothly with sudden drop elimination animations triggered by conflict script beats. Easing uses power2.inOut for fluid arcade tracking.",
+  "look": "Dark neon palette with glowing sans-serif character tags and high-contrast vertical lane dividers",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Replicates the Stickman Rope Race outlier's vertical tracking and elimination race structure"
+ },
+ {
+  "date": "2026-12-06",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "underground_cross_section_reveal",
+  "animation_idea": "A fast zoom down a vertical cross-section reveals floors one by one as text labels appear floor by floor using power3.inOut easing. Triggered immediately after the hook script beat.",
+  "look": "Earthy brown soil textures, concrete grey, and sky blue accents with centered clean sans-serif typography",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Directly copies the Underground Building Reveal outlier's fast vertical depth pan and floor-by-floor layout"
  }
 ]
