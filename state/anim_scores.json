@@ -1,0 +1,74 @@
+[
+ {
+  "id": "growth_20261205-1459",
+  "style": "none",
+  "at": "2026-12-06T13:26+00:00",
+  "motion": 7.0,
+  "legibility": 9.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Good pace with frequent cuts and clear typographic reveals, but relies heavily on static text blocks with only minor scaling.",
+   "legibility": "Large, bold sans-serif fonts with high contrast against the dark background make the text extremely easy to read, though having double captioning lines is redundant.",
+   "composition": "Clean vertical layout with a consistent focal point and structured data/graphics in the center, though the background grid is a bit plain.",
+   "polish": "Professional finish with consistent color grading, neat UI elements, and clean font choices matching top viral formats."
+  },
+  "fix": "Add continuous dynamic camera movement or fluid scaling to the central text and graphics to eliminate static frames and increase visual engagement.",
+  "ref": "ref-sNnhc9MDX98"
+ },
+ {
+  "id": "growth_20261205-1535",
+  "style": "none",
+  "at": "2026-12-06T13:27+00:00",
+  "motion": 4.0,
+  "legibility": 8.0,
+  "composition": 5.0,
+  "polish": 6.0,
+  "total": 5.75,
+  "reasons": {
+   "motion": "The reel relies mostly on static text overlays with occasional simple number counters, lacking rich dynamic movement or visual transformations between cuts.",
+   "legibility": "Text is bold, high-contrast, and large enough to read easily against the dark background, following standard safe zones.",
+   "composition": "The layouts are repetitive with centered text over a plain grid background, lacking depth and variation in focal points across frames.",
+   "polish": "Clean typography and consistent styling give it a neat appearance, but the lack of advanced visual elements or engaging graphics keeps it basic."
+  },
+  "fix": "Add dynamic scaling and moving vector pathway animations to illustrate the data points rather than relying on static text cards.",
+  "ref": "ref-sNnhc9MDX98"
+ },
+ {
+  "id": "growth_20261205-1548",
+  "style": "none",
+  "at": "2026-12-06T13:28+00:00",
+  "motion": 4.0,
+  "legibility": 8.0,
+  "composition": 5.0,
+  "polish": 6.0,
+  "total": 5.75,
+  "reasons": {
+   "motion": "The reel relies entirely on static text cards changing every few frames with no dynamic motion graphics, character animation, or visual scaling elements.",
+   "legibility": "The bold white sans-serif typography stands out clearly against the dark blue grid background and follows standard safe zones, though bottom caption overlaps can feel cluttered.",
+   "composition": "Layouts are centered and legible, but suffer from repetitive text blocks against a generic background without any depth or graphical focal points.",
+   "polish": "Clean typography and consistent color grading, but lacks advanced 3D elements, smooth transitions, or engaging visual effects."
+  },
+  "fix": "Add continuous kinetic typography scaling and smooth vector background animations to increase motion and visual engagement across frames.",
+  "ref": "ref-sNnhc9MDX98"
+ },
+ {
+  "id": "growth_20261206-1318",
+  "style": "none",
+  "at": "2026-12-06T13:29+00:00",
+  "motion": 3.0,
+  "legibility": 8.0,
+  "composition": 4.0,
+  "polish": 5.0,
+  "total": 5.0,
+  "reasons": {
+   "motion": "The central text and background remain completely static across all frames; only the bottom caption updates word by word, lacking dynamic motion or visual progression.",
+   "legibility": "The bold white and highlighted blue text is crisp and stands out cleanly against the dark blue grid background, ensuring high readability.",
+   "composition": "Composition is heavily unbalanced with a static block of text dominating the upper-middle frame and varying single lines floating awkwardly at the bottom.",
+   "polish": "The static main block creates an amateur slideshow feel, though the text formatting and highlight boxes are cleanly rendered."
+  },
+  "fix": "Animate the main central text block to scale and shift dynamically with each narrative beat rather than keeping it static while only the bottom caption changes.",
+  "ref": "ref-sNnhc9MDX98"
+ }
+]

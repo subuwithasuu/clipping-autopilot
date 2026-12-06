@@ -1,7 +1,15 @@
 # Outlier playbook (auto, ranked by outlier evidence)
-14 recipes, 3 outliers. Updated 2026-12-06T13:25+00:00
+14 recipes, 3 outliers. Updated 2026-12-06T13:26+00:00
 
 ## Rules
+- Trigger an aggressive neon red count-up counter with glitch animation tied to spoken numbers during the opening seconds to lock viewer atten
+- Structure the script using a hook to reveal to depth to payoff progression backed by continuous visual scaling or progressive depth reveals.
+- Execute rapid cuts every 1.5 seconds with zero dead air, synchronizing visual shifts with dynamic character expressions or mechanical transf
+- Open the reel with a curiosity gap hook featuring bold overlay text and a red indicator circle pointing to a central character or focal poin
+- Implement a 3D explainer or vector map animation style featuring expanding layout scaling or dotted line path progression tracked by real-ti
+- Incorporate mid-sentence uppercase bold single-word thematic title cards to punctuate high-tension narrative beats.
+- Design retention mechanics around a progressive depth reveal or continuous manual transformation where each visual element uncovers the next
+- Capitalize on wonder and mystery through impossible engineering fantasies or hidden origin stories that drive immediate open loops and viewe
 
 ## hooks
 - (5.37) curiosity_gap

@@ -47,6 +47,38 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": true
+  },
+  {
+   "at": "2026-12-06T13:26+00:00",
+   "stage": "score",
+   "result": "growth_20261205-1459 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix Add continuous dynamic camera movement or fluid scaling to the central text and graphics to eliminate static frames and ",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-06T13:27+00:00",
+   "stage": "score",
+   "result": "growth_20261205-1535 animation score 5.75/10 (weakest: motion)",
+   "next_action": "animation: fix Add dynamic scaling and moving vector pathway animations to illustrate the data points rather than relying on static tex",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-06T13:28+00:00",
+   "stage": "score",
+   "result": "growth_20261205-1548 animation score 5.75/10 (weakest: motion)",
+   "next_action": "animation: fix Add continuous kinetic typography scaling and smooth vector background animations to increase motion and visual engageme",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-06T13:29+00:00",
+   "stage": "score",
+   "result": "growth_20261206-1318 animation score 5.0/10 (weakest: motion)",
+   "next_action": "animation: fix Animate the main central text block to scale and shift dynamically with each narrative beat rather than keeping it stati",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {}
