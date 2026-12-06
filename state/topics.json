@@ -1,171 +1,53 @@
 [
  {
-  "name": "thanksgiving & holiday season",
-  "kind": "event",
+  "name": "vlogmas",
+  "kind": "format",
   "keywords": [
-   "christmas lights",
-   "holiday season",
-   "thanksgiving",
-   "thanksgiving chaos",
-   "thanksgiving dinner",
-   "thanksgiving vlog"
+   "christmas vlog",
+   "holiday vlog",
+   "vlogmas",
+   "vlogmas 2026",
+   "vlogmas day"
   ],
-  "momentum": 9.0,
+  "momentum": 7.0,
   "weeks_seen": 1,
-  "this_week": 8
+  "this_week": 6
  },
  {
-  "name": "gta 6",
+  "name": "custom pc building & hardware",
+  "kind": "subject",
+  "keywords": [
+   "gaming pc",
+   "pc build mistakes",
+   "pc building",
+   "rtx 3090",
+   "rtx 5090"
+  ],
+  "momentum": 5.0,
+  "weeks_seen": 1,
+  "this_week": 4
+ },
+ {
+  "name": "grand theft auto vi",
   "kind": "game",
   "keywords": [
    "grand theft auto 6",
    "gta 6",
-   "gta 6 cheats",
-   "gta 6 secrets",
    "gta vi",
-   "gta6 pc",
-   "rockstar games"
+   "rockstar"
   ],
-  "momentum": 6.0,
+  "momentum": 4.0,
   "weeks_seen": 1,
-  "this_week": 5
+  "this_week": 3
  },
  {
-  "name": "roblox",
-  "kind": "game",
-  "keywords": [
-   "brookhaven",
-   "brookhaven roblox",
-   "dress to impress",
-   "dress to impress roblox",
-   "roblox",
-   "roblox funny",
-   "roblox funny moments",
-   "roblox simulator"
-  ],
-  "momentum": 6.0,
-  "weeks_seen": 1,
-  "this_week": 5
- },
- {
-  "name": "playstation & xbox hardware",
+  "name": "playstation 5",
   "kind": "product",
   "keywords": [
-   "gaming accessories",
-   "playstation portal",
-   "ps5",
-   "switch 2",
-   "xbox controller"
-  ],
-  "momentum": 6.0,
-  "weeks_seen": 1,
-  "this_week": 5
- },
- {
-  "name": "gaming consoles & hardware",
-  "kind": "product",
-  "keywords": [
-   "gaming controller",
-   "nintendo switch",
    "playstation",
+   "playstation 5",
    "ps5",
-   "xbox"
-  ],
-  "momentum": 6.0,
-  "weeks_seen": 1,
-  "this_week": 5
- },
- {
-  "name": "minecraft",
-  "kind": "game",
-  "keywords": [
-   "grian minecraft",
-   "minecraft",
-   "minecraft aphmau",
-   "minecraft hardcore",
-   "minecraft smp",
-   "minecraft war"
-  ],
-  "momentum": 5.0,
-  "weeks_seen": 1,
-  "this_week": 4
- },
- {
-  "name": "black friday deals & hauls",
-  "kind": "event",
-  "keywords": [
-   "amazon black friday",
-   "black friday",
-   "black friday deals",
-   "black friday haul",
-   "shopping vlog"
-  ],
-  "momentum": 5.0,
-  "weeks_seen": 1,
-  "this_week": 4
- },
- {
-  "name": "iphone & smartphone tech",
-  "kind": "product",
-  "keywords": [
-   "iphone",
-   "iphone 18 pro",
-   "iphone 19",
-   "microwaved iphone",
-   "samsung s26 ultra"
-  ],
-  "momentum": 5.0,
-  "weeks_seen": 1,
-  "this_week": 4
- },
- {
-  "name": "thanksgiving celebrations",
-  "kind": "event",
-  "keywords": [
-   "holiday vlog",
-   "thanksgiving",
-   "thanksgiving chaos",
-   "thanksgiving dinner"
-  ],
-  "momentum": 5.0,
-  "weeks_seen": 1,
-  "this_week": 4
- },
- {
-  "name": "adhd sensory hoodie",
-  "kind": "product",
-  "keywords": [
-   "adhd clothing",
-   "adhd hoodie",
-   "fidget hoodie",
-   "hoodie secret",
-   "sensory hoodie"
-  ],
-  "momentum": 4.0,
-  "weeks_seen": 1,
-  "this_week": 3
- },
- {
-  "name": "diy & home room makeovers",
-  "kind": "subject",
-  "keywords": [
-   "dining room makeover",
-   "diy makeover",
-   "home decor",
-   "room makeover"
-  ],
-  "momentum": 4.0,
-  "weeks_seen": 1,
-  "this_week": 3
- },
- {
-  "name": "iphone & apple hardware",
-  "kind": "product",
-  "keywords": [
-   "apple iphone",
-   "ios",
-   "iphone",
-   "iphone rumors"
+   "ps5 pro"
   ],
   "momentum": 4.0,
   "weeks_seen": 1,
@@ -179,140 +61,50 @@
    "fortnite 2",
    "fortnite chapter",
    "fortnite end event",
-   "fortnite event"
-  ],
-  "momentum": 3.0,
-  "weeks_seen": 1,
-  "this_week": 2
- },
- {
-  "name": "winter storm & el ni\u00f1o weather",
-  "kind": "subject",
-  "keywords": [
-   "el nino",
-   "weather alert",
-   "winter storm",
-   "winter storm warning"
-  ],
-  "momentum": 3.0,
-  "weeks_seen": 1,
-  "this_week": 2
- },
- {
-  "name": "nfl football",
-  "kind": "event",
-  "keywords": [
-   "american football",
-   "nfl",
-   "nfl games",
-   "nfl inactives"
-  ],
-  "momentum": 3.0,
-  "weeks_seen": 1,
-  "this_week": 2
- },
- {
-  "name": "college football rivalries",
-  "kind": "event",
-  "keywords": [
-   "alabama vs auburn",
-   "college football",
-   "iron bowl",
-   "michigan vs ohio state"
-  ],
-  "momentum": 3.0,
-  "weeks_seen": 1,
-  "this_week": 2
- },
- {
-  "name": "celta de vigo vs villarreal",
-  "kind": "event",
-  "keywords": [
-   "celta de vigo",
-   "celta vs villarreal",
-   "la liga",
-   "villarreal"
-  ],
-  "momentum": 3.0,
-  "weeks_seen": 1,
-  "this_week": 2
- },
- {
-  "name": "gender reveal celebrations",
-  "kind": "format",
-  "keywords": [
-   "baby reveal",
-   "gender reveal",
-   "gender reveal party",
-   "unique gender reveal"
-  ],
-  "momentum": 3.0,
-  "weeks_seen": 1,
-  "this_week": 2
- },
- {
-  "name": "diy room makeovers",
-  "kind": "format",
-  "keywords": [
-   "bedroom makeover",
-   "dining room makeover",
-   "diy decor",
-   "room makeover"
-  ],
-  "momentum": 3.0,
-  "weeks_seen": 1,
-  "this_week": 2
- },
- {
-  "name": "costco grocery hauls",
-  "kind": "format",
-  "keywords": [
-   "costco grocery",
-   "costco haul",
-   "costco shopping",
-   "grocery haul"
-  ],
-  "momentum": 3.0,
-  "weeks_seen": 1,
-  "this_week": 2
- },
- {
-  "name": "avengers: doomsday",
-  "kind": "event",
-  "keywords": [
-   "avengers doomsday",
-   "avengers trailer",
-   "marvel",
-   "mcu"
+   "fortnite event",
+   "fortnite live",
+   "fortnite season",
+   "jonesy skin"
   ],
   "momentum": 2.0,
-  "weeks_seen": 1,
-  "this_week": 1
+  "weeks_seen": 2,
+  "this_week": 5
  },
  {
-  "name": "ufc 335",
-  "kind": "event",
+  "name": "minecraft",
+  "kind": "game",
   "keywords": [
-   "mma fight",
-   "ufc 335",
-   "ufc changes",
-   "ufc fight card"
+   "grian minecraft",
+   "minecraft",
+   "minecraft aphmau",
+   "minecraft hardcore",
+   "minecraft mod",
+   "minecraft roleplay",
+   "minecraft smp",
+   "minecraft war",
+   "nether"
   ],
-  "momentum": 2.0,
-  "weeks_seen": 1,
-  "this_week": 1
+  "momentum": 1.0,
+  "weeks_seen": 2,
+  "this_week": 4
  },
  {
-  "name": "australia vs england cricket",
-  "kind": "event",
+  "name": "roblox",
+  "kind": "game",
   "keywords": [
-   "ashes",
-   "aus vs eng",
-   "australia vs england",
-   "cricket"
+   "brookhaven",
+   "brookhaven roblox",
+   "dress to impress",
+   "dress to impress roblox",
+   "foltyn roblox",
+   "roblox",
+   "roblox funny",
+   "roblox funny moments",
+   "roblox ragdoll",
+   "roblox simulator"
   ],
-  "momentum": 2.0,
-  "weeks_seen": 1,
-  "this_week": 1
+  "momentum": 0.5,
+  "weeks_seen": 2,
+  "this_week": 2
  }
 ]

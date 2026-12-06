@@ -108,12 +108,13 @@
    "gta6 pc",
    "rockstar games"
   ],
-  "momentum": 6.0,
+  "momentum": 0.17,
   "weeks_seen": 1
  },
  "roblox": {
   "weeks": {
-   "2026-11-29": 5
+   "2026-11-29": 5,
+   "2026-12-06": 2
   },
   "kind": "game",
   "keywords": [
@@ -121,17 +122,20 @@
    "brookhaven roblox",
    "dress to impress",
    "dress to impress roblox",
+   "foltyn roblox",
    "roblox",
    "roblox funny",
    "roblox funny moments",
+   "roblox ragdoll",
    "roblox simulator"
   ],
-  "momentum": 6.0,
-  "weeks_seen": 1
+  "momentum": 0.5,
+  "weeks_seen": 2
  },
  "minecraft": {
   "weeks": {
-   "2026-11-29": 4
+   "2026-11-29": 4,
+   "2026-12-06": 4
   },
   "kind": "game",
   "keywords": [
@@ -139,11 +143,14 @@
    "minecraft",
    "minecraft aphmau",
    "minecraft hardcore",
+   "minecraft mod",
+   "minecraft roleplay",
    "minecraft smp",
-   "minecraft war"
+   "minecraft war",
+   "nether"
   ],
-  "momentum": 5.0,
-  "weeks_seen": 1
+  "momentum": 1.0,
+  "weeks_seen": 2
  },
  "thanksgiving & holiday season": {
   "weeks": {
@@ -158,7 +165,7 @@
    "thanksgiving dinner",
    "thanksgiving vlog"
   ],
-  "momentum": 9.0,
+  "momentum": 0.11,
   "weeks_seen": 1
  },
  "black friday deals & hauls": {
@@ -173,7 +180,7 @@
    "black friday haul",
    "shopping vlog"
   ],
-  "momentum": 5.0,
+  "momentum": 0.2,
   "weeks_seen": 1
  },
  "playstation & xbox hardware": {
@@ -188,7 +195,7 @@
    "switch 2",
    "xbox controller"
   ],
-  "momentum": 6.0,
+  "momentum": 0.17,
   "weeks_seen": 1
  },
  "iphone & smartphone tech": {
@@ -203,7 +210,7 @@
    "microwaved iphone",
    "samsung s26 ultra"
   ],
-  "momentum": 5.0,
+  "momentum": 0.2,
   "weeks_seen": 1
  },
  "adhd sensory hoodie": {
@@ -218,7 +225,7 @@
    "hoodie secret",
    "sensory hoodie"
   ],
-  "momentum": 4.0,
+  "momentum": 0.25,
   "weeks_seen": 1
  },
  "diy & home room makeovers": {
@@ -232,12 +239,13 @@
    "home decor",
    "room makeover"
   ],
-  "momentum": 4.0,
+  "momentum": 0.25,
   "weeks_seen": 1
  },
  "fortnite": {
   "weeks": {
-   "2026-11-29": 2
+   "2026-11-29": 2,
+   "2026-12-06": 5
   },
   "kind": "game",
   "keywords": [
@@ -245,10 +253,13 @@
    "fortnite 2",
    "fortnite chapter",
    "fortnite end event",
-   "fortnite event"
+   "fortnite event",
+   "fortnite live",
+   "fortnite season",
+   "jonesy skin"
   ],
-  "momentum": 3.0,
-  "weeks_seen": 1
+  "momentum": 2.0,
+  "weeks_seen": 2
  },
  "winter storm & el ni\u00f1o weather": {
   "weeks": {
@@ -261,7 +272,7 @@
    "winter storm",
    "winter storm warning"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "avengers: doomsday": {
@@ -275,7 +286,7 @@
    "marvel",
    "mcu"
   ],
-  "momentum": 2.0,
+  "momentum": 0.5,
   "weeks_seen": 1
  },
  "ufc 335": {
@@ -289,7 +300,7 @@
    "ufc changes",
    "ufc fight card"
   ],
-  "momentum": 2.0,
+  "momentum": 0.5,
   "weeks_seen": 1
  },
  "australia vs england cricket": {
@@ -303,7 +314,7 @@
    "australia vs england",
    "cricket"
   ],
-  "momentum": 2.0,
+  "momentum": 0.5,
   "weeks_seen": 1
  },
  "gaming consoles & hardware": {
@@ -318,7 +329,7 @@
    "ps5",
    "xbox"
   ],
-  "momentum": 6.0,
+  "momentum": 0.17,
   "weeks_seen": 1
  },
  "thanksgiving celebrations": {
@@ -332,7 +343,7 @@
    "thanksgiving chaos",
    "thanksgiving dinner"
   ],
-  "momentum": 5.0,
+  "momentum": 0.2,
   "weeks_seen": 1
  },
  "iphone & apple hardware": {
@@ -346,7 +357,7 @@
    "iphone",
    "iphone rumors"
   ],
-  "momentum": 4.0,
+  "momentum": 0.25,
   "weeks_seen": 1
  },
  "nfl football": {
@@ -360,7 +371,7 @@
    "nfl games",
    "nfl inactives"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "college football rivalries": {
@@ -374,7 +385,7 @@
    "iron bowl",
    "michigan vs ohio state"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "celta de vigo vs villarreal": {
@@ -388,7 +399,7 @@
    "la liga",
    "villarreal"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "gender reveal celebrations": {
@@ -402,7 +413,7 @@
    "gender reveal party",
    "unique gender reveal"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "diy room makeovers": {
@@ -416,7 +427,7 @@
    "diy decor",
    "room makeover"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "costco grocery hauls": {
@@ -430,7 +441,65 @@
    "costco shopping",
    "grocery haul"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
+  "weeks_seen": 1
+ },
+ "grand theft auto vi": {
+  "weeks": {
+   "2026-12-06": 3
+  },
+  "kind": "game",
+  "keywords": [
+   "grand theft auto 6",
+   "gta 6",
+   "gta vi",
+   "rockstar"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1
+ },
+ "playstation 5": {
+  "weeks": {
+   "2026-12-06": 3
+  },
+  "kind": "product",
+  "keywords": [
+   "playstation",
+   "playstation 5",
+   "ps5",
+   "ps5 pro"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1
+ },
+ "vlogmas": {
+  "weeks": {
+   "2026-12-06": 6
+  },
+  "kind": "format",
+  "keywords": [
+   "christmas vlog",
+   "holiday vlog",
+   "vlogmas",
+   "vlogmas 2026",
+   "vlogmas day"
+  ],
+  "momentum": 7.0,
+  "weeks_seen": 1
+ },
+ "custom pc building & hardware": {
+  "weeks": {
+   "2026-12-06": 4
+  },
+  "kind": "subject",
+  "keywords": [
+   "gaming pc",
+   "pc build mistakes",
+   "pc building",
+   "rtx 3090",
+   "rtx 5090"
+  ],
+  "momentum": 5.0,
   "weeks_seen": 1
  }
 }
