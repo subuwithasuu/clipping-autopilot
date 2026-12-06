@@ -115,38 +115,35 @@
   }
  },
  {
-  "at": "2026-12-06T17:42+00:00",
-  "script": 1,
+  "at": "2026-12-06T17:44+00:00",
+  "script": 4,
   "same_script_ab": {
    "off": {
-    "total": 5.75,
+    "total": 5.5,
     "motion": 4.0,
     "legibility": 8.0,
     "composition": 5.0,
-    "polish": 6.0,
+    "polish": 5.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
-     "graphic_full",
-     "graphic_full",
      "kinetic_text",
      "graphic_full",
-     "graphic_full",
+     "kinetic_text",
+     "kinetic_text",
      "graphic_full",
      "kinetic_text",
-     "graphic_full"
+     "kinetic_text"
     ],
-    "fix": "Incorporate animated neon count-up counters and dynamic data visuals to break up the static text cards."
+    "fix": "Remove the redundant duplicate caption track at the bottom of the screen to eliminate clutter and improve visual polish."
    },
    "on": {
-    "total": 7.0,
-    "motion": 6.0,
+    "total": 5.0,
+    "motion": 3.0,
     "legibility": 8.0,
-    "composition": 7.0,
-    "polish": 7.0,
+    "composition": 4.0,
+    "polish": 5.0,
     "layouts": [
-     "kinetic_text",
-     "graphic_full",
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
@@ -155,7 +152,7 @@
      "kinetic_text",
      "graphic_full"
     ],
-    "fix": "Remove the redundant subtitle line at the bottom to clean up the composition and prevent visual clutter."
+    "fix": "Add dynamic background depth elements and smooth kinetic typography transitions instead of static frame swaps."
    }
   }
  }
