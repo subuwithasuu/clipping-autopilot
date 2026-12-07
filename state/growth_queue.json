@@ -341,7 +341,7 @@
   "hook": "Writing goals as if-then statements doubles execution.",
   "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261206-1318/reel.mp4",
   "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261206-1318/caption.txt",
-  "status": "ready",
+  "status": "post_failed",
   "created": "20261206-1318",
   "style": "hanazi",
   "segments": [
@@ -355,7 +355,7 @@
   "look": "clean_blue",
   "caption": "Structure your daily habits with conditional rules to eliminate friction. Follow @scalemindsetdaily for one business idea a day.\n\n#productivity #mindset #scalemindset #highperformance #businessgoals",
   "uploaded": true,
-  "post_fails": 1
+  "post_fails": 2
  },
  {
   "id": "growth_20261206-1349",
