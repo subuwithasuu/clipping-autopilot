@@ -1,20 +1,14 @@
 {
- "at": "2026-12-06T17:23+00:00",
+ "at": "2026-12-07T11:08+00:00",
  "results": {
   "pull": "Applied autostash.",
-  "kick": "tick fresh (0.3 h)",
+  "kick": "tick fresh (0.1 h)",
   "blockers": "no blockers",
-  "power": "battery 65% (> 60%)",
-  "fetch_sources": "fetch_sources: 0 new source(s)",
-  "youtube_backfill": "youtube_backfill: 0 uploaded",
-  "ref_fetch": "ref_intake fetch: 0 file(s) into state/ref_inbox",
-  "discover": "-",
-  "new_campaign_rules": "22:53:09 0 new campaign(s) set up",
-  "keepalive": "done this week",
-  "mac_done": "already told",
+  "power": "charging (55%)",
+  "fetch_sources": "outside browser window",
   "youtube_login": "profile_present",
-  "health": "2 issue(s):",
+  "health": "3 issue(s):",
   "daily_report": "not yet",
-  "alerts": "2 owner alert(s) active"
+  "alerts": "3 owner alert(s) active"
  }
 }
