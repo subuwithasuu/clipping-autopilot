@@ -3,3 +3,4 @@
 - rejected before: forbidden construct (script/img/http/random/timer/rAF)
 - rejected before: nothing moves
 - rejected before: vision score N below the library median N (quality ratchet)
+- rejected before: infinite repeats are not seek-safe

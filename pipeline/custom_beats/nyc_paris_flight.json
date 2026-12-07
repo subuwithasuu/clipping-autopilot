@@ -1,0 +1,10 @@
+{
+ "slug": "nyc_paris_flight",
+ "when_to_use": "When illustrating a quick transatlantic connection or highlighting a route between two cities in a dark\u2011navy themed presentation.",
+ "html": "<div class=\"cb-nyc_paris_flight\"><div class=\"cb-nyc_paris_flight-title\">{{text}}</div><div class=\"cb-nyc_paris_flight-stage\"><svg class=\"map-bg\" viewBox=\"0 0 1080 700\" preserveAspectRatio=\"none\"><rect x=\"0\" y=\"0\" width=\"1080\" height=\"700\" fill=\"#60a5fa\"/><path class=\"flight-path\" d=\"M200,500 C400,300 680,300 880,150\" stroke=\"#fff\" stroke-width=\"6\" fill=\"none\"/><circle class=\"dest-marker\" cx=\"880\" cy=\"150\" r=\"12\" fill=\"#fbbf24\"/><polygon class=\"plane\" points=\"0,-10 20,0 0,10\" fill=\"#fff\"/></svg></div></div>",
+ "css": ".cb-nyc_paris_flight{width:940px;font-family:LatoBlack;color:#fff}.cb-nyc_paris_flight-title{font:64px Anton;text-align:center;margin-bottom:20px}.cb-nyc_paris_flight-stage{position:relative;height:560px;overflow:hidden;background:rgba(15,27,61,.85);border-radius:22px;border:2px solid rgba(96,165,250,.45);display:flex;justify-content:center;align-items:center}.cb-nyc_paris_flight-stage svg{width:100%;height:100%}.flight-path{stroke:#fff;stroke-width:6;fill:none}.plane{transform-origin:center}.dest-marker{transform-origin:center}",
+ "js": "const plane=s.querySelector('.plane');const path=s.querySelector('.flight-path');const marker=s.querySelector('.dest-marker');tl.fromTo(path,{strokeDasharray:'0 1000',strokeDashoffset:0},{strokeDasharray:'1000 0',strokeDashoffset:0,duration:2,ease:'expo.out'},t0+0.2);tl.fromTo(plane,{x:200,y:500,scale:0,opacity:0,rotation:0},{x:880,y:150,scale:1,opacity:1,rotation:45,duration:2,ease:'back.out(2)'},t0+0.2);tl.fromTo(marker,{scale:0,opacity:0},{scale:1,opacity:1,duration:0.4,ease:'back.out(3)'},t0+2.0);tl.to(plane,{opacity:0,duration:0.3,ease:'power3.in'},t0+2.5);",
+ "source": "registry:nyc-paris-flight",
+ "model": "groq/None",
+ "score": 8.3
+}

@@ -9,5 +9,8 @@
  "signal_rise": 7.7,
  "word_sweep_scan": 7.7,
  "phosphor_decay": 7.7,
- "answer_slot_jump": 7.7
+ "answer_slot_jump": 7.7,
+ "nyc_paris_flight": 8.3,
+ "split_flap_board": 7.7,
+ "audio_wave_pulse": 7.7
 }

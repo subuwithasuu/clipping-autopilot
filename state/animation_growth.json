@@ -79,13 +79,14 @@
  },
  "registry:north-korea-locked-down": {
   "status": "failed",
-  "why": "vision score 4.3 < 7.0: Add meaningful motion between frames (e.g., animate the red circle drawing on or the shield pulsing) since current frames are nearly identical.",
-  "tries": 5
+  "why": "vision score 3.7 < 7.0: Add actual motion to the shapes since all four frames are currently identical.",
+  "tries": 6
  },
  "registry:nyc-paris-flight": {
-  "status": "failed",
-  "why": "vision score 7.0 below the library median 7.7 (quality ratchet): Darken the header background or change the headline text color to dark navy to improve contrast against the pale panel.",
-  "tries": 4
+  "status": "built",
+  "slug": "nyc_paris_flight",
+  "score": 8.3,
+  "model": "groq/None"
  },
  "registry:oscilloscope-trace": {
   "status": "built",
@@ -95,12 +96,24 @@
  },
  "registry:reddit-post": {
   "status": "failed",
-  "why": "vision score 4.3 < 7.0: Add visible translation or scaling animation to the inner red card across frames instead of keeping it static.",
-  "tries": 4
+  "why": "no candidate produced",
+  "tries": 6
  },
  "registry:spain-map": {
   "status": "failed",
-  "why": "vision score 4.3 < 7.0: Introduce noticeable movement or transition between frames since all four currently look identical, indicating lack of animation.",
-  "tries": 3
+  "why": "no candidate produced",
+  "tries": 5
+ },
+ "registry:split-flap-board": {
+  "status": "built",
+  "slug": "split_flap_board",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "registry:spotify-card": {
+  "status": "built",
+  "slug": "audio_wave_pulse",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  }
 }
