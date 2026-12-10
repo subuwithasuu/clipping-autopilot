@@ -434,7 +434,8 @@
    "result": "posted growth_20261205-1535 (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-10T13:14+00:00",
@@ -460,16 +461,29 @@
    "result": "posted growth_20261205-1548 (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
+   "done": true,
+   "closed_by": "unknown"
+  },
+  {
+   "at": "2026-12-10T16:58+00:00",
+   "stage": "early_signals",
+   "result": "6 clips, median watch 16%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
    "done": false
   }
  ],
  "weights": {
   "none": 1.0,
-  "hanazi": 0.91,
-  "ref-fDa0DayIpsie": 1.07,
-  "ref-fDedej7cjpIf": 1.01,
-  "ref-6rNkFGbzBd4": 1.03,
-  "ref-fDcvVpQof2x": 1.04,
-  "ref-fDgINKMTxm68": 1.04
+  "hanazi": 0.89,
+  "ref-fDa0DayIpsie": 1.06,
+  "ref-fDedej7cjpIf": 1.0,
+  "ref-6rNkFGbzBd4": 1.02,
+  "ref-fDcvVpQof2x": 1.03,
+  "ref-fDgINKMTxm68": 1.03,
+  "ref-fDYoJ7h4RXct": 1.09,
+  "ref-fDXdtUc2D77x": 1.06,
+  "ref-Df7WCLIhioY": 1.05,
+  "ref-fDetbkyuOUL8": 1.06
  }
 }
