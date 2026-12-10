@@ -36,7 +36,7 @@ JSON: {{"hook":n,"open_loop":n,"rehook":n,"specificity":n,"payoff":n,"loopback":
 SCRIPT: {json.dumps({k: sc.get(k) for k in ("hook_text", "lines")})}""", SCHEMA)
     s = {d: float(j[d]) for d in DIMS}
     s["pacing"] = pacing(sc["lines"])
-    out = {"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "tag": tag, "hook_text": sc["hook_text"], **s, "total": round(sum(s.values()) / len(s), 2), "fix": j.get("weakest_fix", "")}
+    out = {"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "tag": tag, "hook_text": sc["hook_text"], **s, "total": round(sum(v for k, v in s.items() if k != "loopback") / max(len(s) - 1, 1), 2), "fix": j.get("weakest_fix", "")}
     try:
         log = json.loads(LOG.read_text()) if LOG.exists() else []
         LOG.write_text(json.dumps((log + [out])[-300:], indent=1))
