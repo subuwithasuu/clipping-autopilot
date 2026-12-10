@@ -69,5 +69,8 @@
  "fDgH9MTICph": "ref-fDgH9MTICph.json",
  "fDgKaZmro7dQ": "ref-fDgKaZmro7dQ.json",
  "fDgardeNItBY": "ref-fDgardeNItBY.json",
- "fDgbHJy7gvIx": "ref-fDgbHJy7gvIx.json"
+ "fDgbHJy7gvIx": "ref-fDgbHJy7gvIx.json",
+ "fDacN1xSBL3K": "analysis failed: no vision model: omniroute: HTTP Error 400: Bad Request",
+ "fDfHJCo1C3": "analysis failed: no vision model: omniroute: HTTP Error 429: Too Many Requests",
+ "fDfc5IWPEyoc": "analysis failed: no vision model: omniroute: HTTP Error 429: Too Many Requests"
 }
