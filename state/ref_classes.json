@@ -1,0 +1,594 @@
+{
+ "DNX-yxnI2OL": {
+  "dur": 12.8,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.8,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DNX3ljlTiNn": {
+  "dur": 50.5,
+  "face_share": 0.02,
+  "face_area": 0.156,
+  "cuts_per_10s": 1.6,
+  "face_graphic_switches": 2,
+  "class": "faceless/graphic"
+ },
+ "DNsGU-xZvwN": {
+  "dur": 7.5,
+  "face_share": 0.14,
+  "face_area": 0.07,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 2,
+  "class": "mixed (face+graphic)"
+ },
+ "DOKrf8qiEF3": {
+  "dur": 8.0,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DSsXQXbiJNo": {
+  "dur": 9.3,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 4.3,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DUCQSlhD_83": {
+  "dur": 75,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.1,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DXB-_QLCAEs": {
+  "dur": 13.9,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 41.1,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DXdtUc2D77x": {
+  "dur": 13.2,
+  "face_share": 0.54,
+  "face_area": 0.016,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 5,
+  "class": "speaker-led"
+ },
+ "DXtv0xbEcFD": {
+  "dur": 18.7,
+  "face_share": 0.21,
+  "face_area": 0.029,
+  "cuts_per_10s": 3.8,
+  "face_graphic_switches": 4,
+  "class": "mixed (face+graphic)"
+ },
+ "DYSC48Xo9Dy": {
+  "dur": 16.6,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 1.2,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DYoJ7h4RXct": {
+  "dur": 16.9,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 2.4,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "Da0DayIpsie": {
+  "dur": 26.4,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DacN1xSBL3K": {
+  "dur": 28.9,
+  "face_share": 0.34,
+  "face_area": 0.103,
+  "cuts_per_10s": 14.9,
+  "face_graphic_switches": 13,
+  "class": "mixed (face+graphic)"
+ },
+ "DafS1lPu18x": {
+  "dur": 32.5,
+  "face_share": 0.56,
+  "face_area": 0.023,
+  "cuts_per_10s": 4.0,
+  "face_graphic_switches": 6,
+  "class": "speaker-led"
+ },
+ "DapqX6_OP5f": {
+  "dur": 19.9,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 3.0,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DausEm8OxlC": {
+  "dur": 14.7,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 25.9,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DbSrtDFgti9": {
+  "dur": 29.4,
+  "face_share": 0.45,
+  "face_area": 0.02,
+  "cuts_per_10s": 3.1,
+  "face_graphic_switches": 9,
+  "class": "mixed (face+graphic)"
+ },
+ "DbTClamSiPW": {
+  "dur": 61.1,
+  "face_share": 0.03,
+  "face_area": 0.019,
+  "cuts_per_10s": 0.2,
+  "face_graphic_switches": 2,
+  "class": "faceless/graphic"
+ },
+ "DbqvQrPTPIS": {
+  "dur": 31.1,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 8.7,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DcGix92TYxH": {
+  "dur": 59.7,
+  "face_share": 0.08,
+  "face_area": 0.013,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 3,
+  "class": "faceless/graphic"
+ },
+ "Dcs-MiOpO2V": {
+  "dur": 6.7,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 23.9,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DcvVp-Qof2x": {
+  "dur": 26.3,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 3.8,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "Dd08TpPONpx": {
+  "dur": 42.2,
+  "face_share": 0.1,
+  "face_area": 0.011,
+  "cuts_per_10s": 1.7,
+  "face_graphic_switches": 5,
+  "class": "faceless/graphic"
+ },
+ "Dd5k6mwToFt": {
+  "dur": 56.7,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.7,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DdJiMetSQ1t": {
+  "dur": 17.8,
+  "face_share": 0.11,
+  "face_area": 0.067,
+  "cuts_per_10s": 0.6,
+  "face_graphic_switches": 4,
+  "class": "faceless/graphic"
+ },
+ "DdhRC8bsfM8": {
+  "dur": 13.2,
+  "face_share": 0.69,
+  "face_area": 0.02,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 4,
+  "class": "speaker-led"
+ },
+ "De7YYegNA8s": {
+  "dur": 60.1,
+  "face_share": 0.02,
+  "face_area": 0.147,
+  "cuts_per_10s": 0.8,
+  "face_graphic_switches": 2,
+  "class": "faceless/graphic"
+ },
+ "DeB2BnjOvHp": {
+  "dur": 27.1,
+  "face_share": 0.41,
+  "face_area": 0.163,
+  "cuts_per_10s": 3.7,
+  "face_graphic_switches": 5,
+  "class": "mixed (face+graphic)"
+ },
+ "DeMgv6HNFxa": {
+  "dur": 45.6,
+  "face_share": 0.04,
+  "face_area": 0.022,
+  "cuts_per_10s": 0.7,
+  "face_graphic_switches": 4,
+  "class": "faceless/graphic"
+ },
+ "DeOCrrTqbw6": {
+  "dur": 75,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 2.5,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DeTi33ICNIC": {
+  "dur": 68.8,
+  "face_share": 0.12,
+  "face_area": 0.03,
+  "cuts_per_10s": 8.3,
+  "face_graphic_switches": 6,
+  "class": "faceless/graphic"
+ },
+ "DeW3kuNM2v5": {
+  "dur": 75,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.1,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DecOLvTsuFH": {
+  "dur": 75,
+  "face_share": 0.91,
+  "face_area": 0.013,
+  "cuts_per_10s": 0.7,
+  "face_graphic_switches": 7,
+  "class": "speaker-led"
+ },
+ "Dedej7cjpIf": {
+  "dur": 30.0,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DeesWDsBy3w": {
+  "dur": 56.7,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.9,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "Deiz38JJvmv": {
+  "dur": 75.0,
+  "face_share": 0.01,
+  "face_area": 0.012,
+  "cuts_per_10s": 4.3,
+  "face_graphic_switches": 2,
+  "class": "faceless/graphic"
+ },
+ "DekGW1-tCoi": {
+  "dur": 18.6,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DemLdStNh_P": {
+  "dur": 75,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 1.6,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DeojUYxzGDj": {
+  "dur": 75,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 1.3,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DetbkyuOUL8": {
+  "dur": 39.7,
+  "face_share": 0.15,
+  "face_area": 0.054,
+  "cuts_per_10s": 2.8,
+  "face_graphic_switches": 8,
+  "class": "mixed (face+graphic)"
+ },
+ "DexMjAOAEDj": {
+  "dur": 60.3,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.7,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "Df13tH0RMU2": {
+  "dur": 34.1,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.6,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "Df7WCLIhioY": {
+  "dur": 24.4,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.4,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "Df7XLnBjv7C": {
+  "dur": 75,
+  "face_share": 0.69,
+  "face_area": 0.013,
+  "cuts_per_10s": 0.1,
+  "face_graphic_switches": 19,
+  "class": "speaker-led"
+ },
+ "DfH-_JCo1C3": {
+  "dur": 59.9,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 1.5,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DfHpJwkDd7S": {
+  "dur": 64.8,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DfIJjwfuKGL": {
+  "dur": 41.9,
+  "face_share": 0.02,
+  "face_area": 0.018,
+  "cuts_per_10s": 2.1,
+  "face_graphic_switches": 2,
+  "class": "faceless/graphic"
+ },
+ "DfJNCN_TN3w": {
+  "dur": 75,
+  "face_share": 0.04,
+  "face_area": 0.1,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 4,
+  "class": "faceless/graphic"
+ },
+ "DfPbRFWu-JU": {
+  "dur": 43.5,
+  "face_share": 0.33,
+  "face_area": 0.015,
+  "cuts_per_10s": 3.0,
+  "face_graphic_switches": 11,
+  "class": "mixed (face+graphic)"
+ },
+ "DfXWSw-B7du": {
+  "dur": 35.6,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.3,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DfXaWfLBk1b": {
+  "dur": 38.0,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 1.1,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "Df_uQLnnOg9": {
+  "dur": 75,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "Dfc5IWPEyoc": {
+  "dur": 59.1,
+  "face_share": 0.22,
+  "face_area": 0.04,
+  "cuts_per_10s": 0.3,
+  "face_graphic_switches": 12,
+  "class": "mixed (face+graphic)"
+ },
+ "DfjmUJHo0-W": {
+  "dur": 25.3,
+  "face_share": 0.16,
+  "face_area": 0.062,
+  "cuts_per_10s": 6.3,
+  "face_graphic_switches": 1,
+  "class": "mixed (face+graphic)"
+ },
+ "DflKYeSNsID": {
+  "dur": 75,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.8,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DfmwSTxhQ_T": {
+  "dur": 34.7,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.3,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DfpxqUHDDAw": {
+  "dur": 75,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.9,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "Dfr5Q73BsNS": {
+  "dur": 35.6,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.3,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DfvMBHrGYal": {
+  "dur": 75,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DfxJR7IBY3-": {
+  "dur": 75,
+  "face_share": 0.16,
+  "face_area": 0.027,
+  "cuts_per_10s": 0.5,
+  "face_graphic_switches": 12,
+  "class": "mixed (face+graphic)"
+ },
+ "DfzheUtT7i7": {
+  "dur": 24.6,
+  "face_share": 0.08,
+  "face_area": 0.007,
+  "cuts_per_10s": 5.3,
+  "face_graphic_switches": 4,
+  "class": "faceless/graphic"
+ },
+ "DgAfo1sBCfU": {
+  "dur": 30.0,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.3,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DgH9MT_ICph": {
+  "dur": 47.5,
+  "face_share": 0.19,
+  "face_area": 0.013,
+  "cuts_per_10s": 1.9,
+  "face_graphic_switches": 10,
+  "class": "mixed (face+graphic)"
+ },
+ "DgINKMTxm68": {
+  "dur": 31.9,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.3,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DgKaZmro7dQ": {
+  "dur": 45.9,
+  "face_share": 0.24,
+  "face_area": 0.05,
+  "cuts_per_10s": 1.1,
+  "face_graphic_switches": 8,
+  "class": "mixed (face+graphic)"
+ },
+ "DgQArXFtNaC": {
+  "dur": 63.2,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DgSLa9rh9Y3": {
+  "dur": 75,
+  "face_share": 0.76,
+  "face_area": 0.013,
+  "cuts_per_10s": 0.0,
+  "face_graphic_switches": 15,
+  "class": "speaker-led"
+ },
+ "DgW4Uvxze0p": {
+  "dur": 75,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.4,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DgardeNItBY": {
+  "dur": 12.1,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 8.3,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DgbHJy7gvIx": {
+  "dur": 75,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.1,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "DginT7SI0eT": {
+  "dur": 35.5,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 0.6,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ },
+ "ISV9R4fYWik": {
+  "dur": 10.0,
+  "face_share": 0.5,
+  "face_area": 0.029,
+  "cuts_per_10s": 3.0,
+  "face_graphic_switches": 2,
+  "class": "speaker-led"
+ },
+ "aH3MgVv1jn8": {
+  "dur": 20.0,
+  "face_share": 0.2,
+  "face_area": 0.014,
+  "cuts_per_10s": 0.5,
+  "face_graphic_switches": 2,
+  "class": "mixed (face+graphic)"
+ },
+ "xBqCZDzFmog": {
+  "dur": 44.8,
+  "face_share": 0.0,
+  "face_area": 0,
+  "cuts_per_10s": 1.3,
+  "face_graphic_switches": 0,
+  "class": "faceless/graphic"
+ }
+}
