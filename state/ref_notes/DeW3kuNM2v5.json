@@ -1,21 +1,54 @@
 {
  "src": "https://www.instagram.com/reel/DeW3kuNM2v5/",
- "name": "Capacitive Touch Explainer",
+ "name": "Technical Explainer Breakdown",
  "notes": {
-  "hook_by_second": "0: Finger vs pen. 1: Grid wires. 2: Gloves on phone. 3: Rows columns. 4: Numbers changing.",
-  "script_lines": "Your phone screen reacts to the lightest brush of your finger and ignores a pen pressed as hard as you can. So what is it actually feeling? It isn't really feeling pressure, it's measuring the electricity in your body. Imagine it's winter and you're trying to answer a call with your gloves on. Under the glass of your phone, there's a grid of wires you can't see, rows going one way and columns going the other. Everywhere a row crosses a column, the phone holds a tiny electric charge and it checks every one of those crossings over and over. Your body is mostly salty water, so it conducts electr",
-  "cut_times": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10",
-  "palette_hexes": "#0A0A0A, #FFD700, #FFFFFF, #4B0082, #333333",
-  "motion_types": "Zoom punch, parallax, morph, bounce",
-  "kinetic_text": "Words appear with box highlight",
-  "sfx_and_music": "Ambient synth, subtle clicks",
-  "why_viral": "Satisfying visual explanation of common mystery"
+  "hook_by_second": [
+   "finger vs pen touch comparison",
+   "zoom into glass layer",
+   "electricity flow visualization",
+   "grid wire explanation",
+   "number grid readout"
+  ],
+  "script_lines": [
+   "Light finger touch works while hard pen press fails",
+   "How does the screen actually feel touch?",
+   "It measures electricity instead of pressure",
+   "Gloves block this electric charge completely",
+   "Invisible grid of wires tracks your touch",
+   "Tiny electrical charges sit at every crossing",
+   "Your salty body conducts electricity through the glass"
+  ],
+  "cut_times": [
+   0,
+   3,
+   7,
+   11,
+   15,
+   19,
+   23
+  ],
+  "palette_hexes": [
+   "#121214",
+   "#E5A93B",
+   "#FFFFFF",
+   "#333333",
+   "#4A90E2"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax pan",
+   "number counter tick",
+   "grid highlight"
+  ],
+  "kinetic_text": "words highlight individually with animated blue bounding box",
+  "sfx_and_music": "crisp UI clicks paired with a continuous tech underscore",
+  "why_viral": "combines high-end 3D motion design with a counterintuitive everyday science secret"
  },
  "hook": {
   "formula": "contrarian",
-  "first_3s": "Finger touches screen, pen fails.",
-  "why": "Contradicts physical intuition."
+  "first_3s": "Finger touches screen lightly while pen presses hard with text overlay",
+  "why": "challenges common user assumption about how touchscreens work"
  },
- "script_structure": "Hook > Problem > Mechanism > Payoff",
- "transcript": " Your phone screen reacts to the lightest brush of your finger and ignores a pen pressed as hard as you can. So what is it actually feeling? It isn't really feeling pressure, it's measuring the electricity in your body. Imagine it's winter and you're trying to answer a call with your gloves on. Under the glass of your phone, there's a grid of wires you can't see, rows going one way and columns going the other. Everywhere a row crosses a column, the phone holds a tiny electric charge and it checks every one of those crossings over and over. Your body is mostly salty water, so it conducts electr"
+ "script_structure": "hook > problem > mechanism > proof > loop",
+ "transcript": ""
 }

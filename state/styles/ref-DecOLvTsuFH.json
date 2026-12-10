@@ -1,72 +1,74 @@
 {
  "psychology": {
-  "emotional_trigger": "Urgency and loss aversion",
-  "curiosity_gap": "Challenging common charging habits",
-  "open_loop": "How does chemical wear actually happen?",
-  "payoff_timing": "Mid-video mechanism reveal",
-  "retention_mechanics": "Fast visual transitions and animated diagrams",
-  "social_proof": "Expert explainer persona",
-  "shareable_because": "Actionable life-hack backed by science"
+  "emotional_trigger": "Urgent fear of ruining expensive gear",
+  "curiosity_gap": "Why common charging advice is wrong",
+  "open_loop": "How chemical side reactions destroy capacity",
+  "payoff_timing": "Mid-video explanation of ion flow",
+  "retention_mechanics": "Fast 3D micro-animations of lithium ions",
+  "social_proof": "Relatable laptop owner archetype",
+  "shareable_because": "Debunks a universally accepted daily habit"
  },
  "hook": {
-  "formula": "contrarian",
-  "first_3s": "Laptop graphic shatters while bold text claims charging ruins batteries, followed by immediate contradiction",
-  "why": "Immediate pattern interrupt challenging everyday habits drives high initial retention"
+  "formula": "myth_bust",
+  "first_3s": "Laptop exploding visual with bold text challenging charging habits",
+  "why": "Instantly challenges a widespread daily routine with shocking imagery"
  },
  "animation": {
   "easing": [
    "power2.out",
-   "power4.inOut"
+   "elastic.out",
+   "expo.inOut"
   ],
-  "speed_ramps": "Variable pacing matching voiceover emphasis",
-  "transitions": "Quick cuts and seamless graphic zooms",
-  "kinetic_type": "Word-by-word highlight synced to audio"
+  "speed_ramps": "Fast 1.5x zoom cuts on action beats",
+  "transitions": "Seamless 3D camera pans between macro and micro views",
+  "kinetic_type": "Word-by-word highlight bounce matching voiceover"
  },
  "graphics": {
-  "layout": "Split-screen with top text, center vector animation, bottom explainer character",
-  "type_treatment": "Clean sans-serif with active word highlighting",
-  "palette_mood": "High contrast technical explainer"
+  "layout": "Split vertical screen with 3D animation top, host character bottom",
+  "type_treatment": "Centered clean sans-serif with active keyword highlighting",
+  "palette_mood": "Dark mode tech explainer with vibrant energy accents"
  },
  "craft": {
   "applies": false,
-  "material": "Digital vector illustration",
-  "lighting": "Studio diffused with glowing UI elements",
-  "stop_motion_feel": "Smooth digital motion graphics",
-  "depth": "Multi-plane parallax layering"
+  "material": "Clean 3D render surfaces and glowing particles",
+  "lighting": "Studio rim lighting with warm particle glows",
+  "stop_motion_feel": false,
+  "depth": "Multi-layer parallax 3D particle simulation"
  },
  "sound": {
-  "music": "Upbeat tech background rhythm",
-  "sfx": "Whooshes, clicks, and electrical hums",
-  "voice": "Clear energetic American male voiceover"
+  "music": "Lo-fi electronic tech beat with rising tension",
+  "sfx": "Whooshes on transitions, electronic zaps on ion movement",
+  "voice": "Clear, fast-paced explanatory male voiceover"
  },
- "script_structure": "hook > myth_bust > mechanism > breakdown > solution",
- "camera": "Fixed framing with programmatic zooms and pans",
- "caption_style": "Centered dynamic kinetic subtitles",
+ "script_structure": "hook > myth_bust > mechanism > side_effects > payoff",
+ "camera": "Dynamic 3D macro orbits moving inside battery structures",
+ "caption_style": "Minimal white bold sans-serif with yellow active word highlight",
  "id": "ref-DecOLvTsuFH",
- "name": "Explainer Tech Breakdown",
+ "name": "Battery Tech Explainer",
  "colors": {
-  "bg": "#121212",
-  "accent": "#00FFCC",
+  "bg": "#111111",
+  "accent": "#F5A623",
   "text": "#FFFFFF",
   "extra": [
-   "#FF3366",
-   "#FFAA00",
-   "#333333"
+   "#E74C3C",
+   "#3498DB",
+   "#2ECC71"
   ]
  },
  "fonts": {
-  "head": "Montserrat",
-  "body": "Inter"
+  "head": "Inter",
+  "body": "Roboto"
  },
  "easing": [
   "power2.out",
-  "power4.inOut"
+  "elastic.out",
+  "expo.inOut"
  ],
- "pace": "Fast-paced rhythmic cutting under two seconds per shot",
+ "pace": "Rapid cuts every 1.5 to 2.5 seconds",
  "signature": [
-  "Animated vector breakdown",
-  "Contrarian tech hook",
-  "Split layout presentation"
+  "Animated 3D cutaways",
+  "Myth-busting intro",
+  "Presenting host avatar"
  ],
  "source": "reference reel https://www.instagram.com/reel/DecOLvTsuFH/"
 }

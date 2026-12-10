@@ -1,21 +1,29 @@
 {
  "src": "https://www.instagram.com/reel/Df7XLnBjv7C/",
- "name": "Quantum Explainer Reel",
+ "name": "Quantum Myth Buster",
  "notes": {
-  "hook_by_second": "0: Hardware, 1: \"trying every answer\", 2: Character intro, 3: Suitcase lock, 4: Number grid",
-  "script_lines": "Everyone says a quantum computer tries every answer at once. If it did, it would be useless. So what does it actually do? The trick isn't trying every answer. It's making the wrong ones shrink. Imagine you're at the airport, and you forgot the code to your suitcase. It has three wheels from 0 to 9, so that's 1,000 possible codes. You try them one by one, and on average, it takes you 500 tries. A normal computer does exactly the same, just faster. A quantum computer uses qubits instead. A normal bit is either 0 or 1, but a qubit, as long as nothing looks at it, is a mix of both, and that mix b",
-  "cut_times": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
-  "palette_hexes": "#000000, #FF0055, #FFFFFF, #8A2BE2, #FFD700",
-  "motion_types": "zoom punch, parallax, morph, bounce, wipe",
-  "kinetic_text": "Words appear in highlighted boxes sequentially",
-  "sfx_and_music": "Electronic beat, voiceover, UI clicks",
-  "why_viral": "Simplifies quantum computing via relatable analogy"
+  "hook_by_second": "0: Myth. 1: Grid. 2: Host. 3: Lock. 4: Average.",
+  "script_lines": [
+   "Quantum tries all answers",
+   "It would be useless",
+   "Wrong ones shrink",
+   "Suitcase code analogy",
+   "1000 codes, 500 tries",
+   "Normal computer same faster",
+   "Qubits mix 0 and 1"
+  ],
+  "cut_times": "0,1,2,3,4,5,6,7,8,9,10,11",
+  "palette_hexes": "#000000,#FF00FF,#FFFFFF,#FF0000,#4CAF50",
+  "motion_types": "Zoom punch, grid pan, text pop",
+  "kinetic_text": "Words appear sequentially",
+  "sfx_and_music": "Tech beat, clicks, voiceover",
+  "why_viral": "Simplifies hard concept visually"
  },
  "hook": {
   "formula": "myth_bust",
-  "first_3s": "Quantum hardware, text \"at once\", character appears",
-  "why": "Challenges common misconception immediately"
+  "first_3s": "Myth text, grid visual, host shrug",
+  "why": "Challenges common misconception"
  },
- "script_structure": "hook > myth > analogy > explanation > payoff",
- "transcript": " Everyone says a quantum computer tries every answer at once. If it did, it would be useless. So what does it actually do? The trick isn't trying every answer. It's making the wrong ones shrink. Imagine you're at the airport, and you forgot the code to your suitcase. It has three wheels from 0 to 9, so that's 1,000 possible codes. You try them one by one, and on average, it takes you 500 tries. A normal computer does exactly the same, just faster. A quantum computer uses qubits instead. A normal bit is either 0 or 1, but a qubit, as long as nothing looks at it, is a mix of both, and that mix b"
+ "script_structure": "Hook > Problem > Analogy > Payoff",
+ "transcript": ""
 }

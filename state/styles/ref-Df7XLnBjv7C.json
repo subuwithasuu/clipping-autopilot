@@ -1,58 +1,62 @@
 {
  "psychology": {
-  "emotional_trigger": "Curiosity",
-  "curiosity_gap": "Myth busting intro",
-  "open_loop": "How quantum works",
-  "payoff_timing": "Mid-video analogy",
-  "retention_mechanics": "Visual number grids",
+  "emotional_trigger": "Curiosity and surprise",
+  "curiosity_gap": "Wrong answers shrink",
+  "open_loop": "What does it actually do",
+  "payoff_timing": "End of clip",
+  "retention_mechanics": "Fast cuts and host",
   "social_proof": "None visible",
-  "shareable_because": "Explains complex topic simply"
+  "shareable_because": "Simple complex explanation"
  },
  "hook": {
   "formula": "myth_bust",
-  "first_3s": "Quantum hardware, text \"at once\", character appears",
-  "why": "Challenges common misconception immediately"
+  "first_3s": "Myth text, grid visual, host shrug",
+  "why": "Challenges common misconception"
  },
  "animation": {
-  "easing": "easeOutBack, easeInOutQuad",
-  "speed_ramps": "Fast cuts on beats",
-  "transitions": "Cut, zoom punch",
-  "kinetic_type": "Words pop in blue/white boxes"
+  "easing": "Power4.easeInOut",
+  "speed_ramps": "Fast zoom, slow hold",
+  "transitions": "Wipe, cut, fade",
+  "kinetic_type": "Words pop with voice"
  },
  "graphics": {
-  "layout": "Vertical split, character bottom, visuals top",
-  "type_treatment": "Highlighted keywords in boxes",
+  "layout": "Centered host, full B-roll",
+  "type_treatment": "Bold white, blue highlight",
   "palette_mood": "Dark tech neon"
  },
  "craft": {
   "applies": false,
-  "material": "N/A",
-  "lighting": "N/A",
+  "material": "Digital illustration",
+  "lighting": "Studio flat",
   "stop_motion_feel": false,
-  "depth": "2.5D parallax"
+  "depth": "2D parallax"
  },
  "sound": {
   "music": "Upbeat electronic",
-  "sfx": "Pop, whoosh, click",
-  "voice": "Energetic male narrator"
+  "sfx": "Click, pop, whoosh",
+  "voice": "Energetic narrator"
  },
- "script_structure": "hook > myth > analogy > explanation > payoff",
- "camera": "Static shots with digital zooms",
- "caption_style": "Centered, highlighted keywords in boxes",
+ "script_structure": "Hook > Problem > Analogy > Payoff",
+ "camera": "Static host, dynamic pans",
+ "caption_style": "Centered word highlight",
  "id": "ref-Df7XLnBjv7C",
- "name": "Quantum Explainer Reel",
+ "name": "Quantum Myth Buster",
  "colors": {
   "bg": "#000000",
-  "accent": "#FF0055",
+  "accent": "#FF00FF",
   "text": "#FFFFFF",
-  "extra": []
+  "extra": [
+   "#FF0000",
+   "#4CAF50",
+   "#2196F3"
+  ]
  },
  "fonts": {
   "head": "Montserrat",
-  "body": "Inter"
+  "body": "Roboto"
  },
- "easing": "easeOutBack, easeInOutQuad",
- "pace": "Fast cut rhythm 1-2 seconds per beat",
- "signature": "Myth busting, visual analogy, kinetic text",
+ "easing": "Power4.easeInOut",
+ "pace": "Rapid cuts 1-2 seconds",
+ "signature": "Red shirt, green glasses, bold text",
  "source": "reference reel https://www.instagram.com/reel/Df7XLnBjv7C/"
 }

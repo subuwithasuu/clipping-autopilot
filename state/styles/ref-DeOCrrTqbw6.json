@@ -1,58 +1,72 @@
 {
  "psychology": {
-  "emotional_trigger": "Curiosity",
-  "curiosity_gap": "Hidden mechanism",
-  "open_loop": "How does it know",
-  "payoff_timing": "End segment",
-  "retention_mechanics": "Visual proof",
-  "social_proof": "Hundreds of phones",
-  "shareable_because": "Useful fact"
+  "emotional_trigger": "Curiosity about everyday tech",
+  "curiosity_gap": "How maps knows traffic without sensors",
+  "open_loop": "How aggregate GPS data forms speed",
+  "payoff_timing": "Middle-video technical reveal",
+  "retention_mechanics": "Fast 3D animation sync with voice",
+  "social_proof": "Universal familiarity with Google Maps",
+  "shareable_because": "Fascinating behind-the-scenes algorithm explanation"
  },
  "hook": {
   "formula": "curiosity_gap",
-  "first_3s": "Map dots, speed text",
-  "why": "Asks hidden tech question"
+  "first_3s": "3D map view zooming over highway with floating callout text",
+  "why": "Instantly poses an impossible-sounding mystery about a common app"
  },
  "animation": {
-  "easing": "easeOutQuad",
-  "speed_ramps": "None",
-  "transitions": "Camera pan",
-  "kinetic_type": "Pop in"
+  "easing": [
+   "power2.out",
+   "power1.inOut"
+  ],
+  "speed_ramps": "Subtle push-ins matching speech rhythm",
+  "transitions": "Smooth 3D camera glides and pans",
+  "kinetic_type": "Clean bottom-aligned text boxes sliding in"
  },
  "graphics": {
-  "layout": "Isometric highway",
-  "type_treatment": "Dark pills",
-  "palette_mood": "Clean tech"
+  "layout": "Isometric 3D map simulation with minimal UI overlays",
+  "type_treatment": "Rounded pill callouts and dark caption boxes",
+  "palette_mood": "Clean, analytical, modern tech aesthetic"
  },
  "craft": {
   "applies": false,
-  "material": "Digital 3D",
-  "lighting": "Flat",
+  "material": "Digital 3D vectors",
+  "lighting": "Flat ambient daylight",
   "stop_motion_feel": false,
-  "depth": "Isometric"
+  "depth": "Layered isometric perspective"
  },
  "sound": {
-  "music": "Upbeat electronic",
-  "sfx": "Whoosh pop",
-  "voice": "Calm narrator"
+  "music": "Lo-fi tech ambient beat",
+  "sfx": "Subtle whooshes and UI pops",
+  "voice": "Clear, fast-paced explanatory voiceover"
  },
- "script_structure": "Hook > Problem > Proof > Payoff",
- "camera": "Isometric pan",
- "caption_style": "Dark pills centered",
+ "script_structure": "hook > problem > proof > payoff > loop",
+ "camera": "Continuous smooth 3D drone-style tracking shots",
+ "caption_style": "Bottom center dark pill with white text",
  "id": "ref-DeOCrrTqbw6",
- "name": "Isometric Tech Explainer",
+ "name": "Traffic Jam Mechanics",
  "colors": {
-  "bg": "#F5F5F5",
+  "bg": "#212529",
   "accent": "#4285F4",
   "text": "#FFFFFF",
-  "extra": []
+  "extra": [
+   "#34A853",
+   "#EA4335",
+   "#FBBC05"
+  ]
  },
  "fonts": {
-  "head": "Roboto",
+  "head": "Inter",
   "body": "Roboto"
  },
- "easing": "easeOutQuad",
- "pace": "Steady cuts",
- "signature": "Tech explained simply",
+ "easing": [
+  "power2.out",
+  "power1.inOut"
+ ],
+ "pace": "Brisk, matching rapid conceptual reveals",
+ "signature": [
+  "Isometric 3D visuals",
+  "Callout line pointers",
+  "Speedometer metric badges"
+ ],
  "source": "reference reel https://www.instagram.com/reel/DeOCrrTqbw6/"
 }

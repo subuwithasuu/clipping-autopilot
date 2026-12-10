@@ -1,71 +1,61 @@
 {
  "psychology": {
-  "emotional_trigger": "Awe of complex machinery",
-  "curiosity_gap": "How do overlapping blades not hit?",
-  "open_loop": "Explained mechanics of dual rotors",
-  "payoff_timing": "Mid-video mechanism reveal",
-  "retention_mechanics": "Fast 3D animation and callouts",
-  "social_proof": "Military specifications shown",
-  "shareable_because": "Fascinating engineering breakdown"
+  "emotional_trigger": "awe at engineering",
+  "curiosity_gap": "how rotors avoid collision",
+  "open_loop": "engine failure scenario",
+  "payoff_timing": "end of explanation",
+  "retention_mechanics": "visual diagrams",
+  "social_proof": "military spec text",
+  "shareable_because": "cool physics fact"
  },
  "hook": {
   "formula": "curiosity_gap",
-  "first_3s": "Helicopter top view with dimension line, text pops: 'These two rotors overlap by more than six meters'",
-  "why": "Visual impossibility creates immediate cognitive dissonance and forces the viewer to stay."
+  "first_3s": "Top-down view of overlapping rotors with measurement line.",
+  "why": "Immediate visual puzzle about collision avoidance."
  },
  "animation": {
-  "easing": [
-   "power2.out",
-   "back.out(1.7)"
-  ],
-  "speed_ramps": "Subtle slow-motion on action beats",
-  "transitions": "Match cut and whip pan",
-  "kinetic_type": "Word by word pop-in with stroke"
+  "easing": "Power4.easeInOut",
+  "speed_ramps": "Slow motion to real-time",
+  "transitions": "Wireframe morph, cut",
+  "kinetic_type": "Pop-in with highlight color"
  },
  "graphics": {
-  "layout": "Centered 3D model with HUD overlays",
-  "type_treatment": "Bold sans-serif with yellow accents",
-  "palette_mood": "Tactical and technical"
+  "layout": "Centered subject, overlay text bottom",
+  "type_treatment": "Bold white with yellow accent words",
+  "palette_mood": "Military desert and dark tech"
  },
  "craft": {
   "applies": false,
-  "material": "Digital 3D render",
-  "lighting": "Studio rim lighting",
+  "material": "CGI render",
+  "lighting": "Studio and natural sun",
   "stop_motion_feel": false,
-  "depth": "High depth of field with radar grid"
+  "depth": "Parallax layers"
  },
  "sound": {
-  "music": "Low bass drone building tension",
-  "sfx": "Whooshes, mechanical whirs, clicks",
-  "voice": "Deep authoritative narrator"
+  "music": "Tense orchestral drone",
+  "sfx": "Rotor whoosh, mechanical clunk",
+  "voice": "Deep male narrator"
  },
  "script_structure": "hook > problem > mechanism > proof > payoff",
- "camera": "Orbiting 3D shot with zoom punches",
- "caption_style": "Centered bottom white text with highlighted yellow keywords",
+ "camera": "Top-down, side profile, wireframe orbit",
+ "caption_style": "Center bottom, bold, word-by-word highlight",
  "id": "ref-DfvMBHrGYal",
- "name": "Engineering Explainer Reel",
+ "name": "Chinook Rotor Mechanics",
  "colors": {
-  "bg": "#111811",
-  "accent": "#FACC15",
-  "text": "#FFFFFF",
+  "bg": "#1a1a1a",
+  "accent": "#ffd700",
+  "text": "#ffffff",
   "extra": [
-   "#4ADE80",
-   "#1E293B"
+   "#8b4513",
+   "#4a4a4a"
   ]
  },
  "fonts": {
-  "head": "Outfit",
-  "body": "Inter"
+  "head": "Bebas Neue",
+  "body": "Montserrat"
  },
- "easing": [
-  "power2.out",
-  "back.out(1.7)"
- ],
- "pace": "Fast cuts every 2 to 3 seconds",
- "signature": [
-  "HUD callout boxes",
-  "Technical 3D cutaways",
-  "Yellow keyword highlights"
- ],
+ "easing": "Power4.easeInOut",
+ "pace": "Fast cuts, sync with narration",
+ "signature": "Engineering explained, visual proof, physics magic",
  "source": "reference reel https://www.instagram.com/reel/DfvMBHrGYal/"
 }

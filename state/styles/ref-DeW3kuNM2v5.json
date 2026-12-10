@@ -1,58 +1,72 @@
 {
  "psychology": {
-  "emotional_trigger": "Curiosity about everyday tech",
-  "curiosity_gap": "How screens ignore pens",
-  "open_loop": "Why gloves fail",
-  "payoff_timing": "End of explanation",
-  "retention_mechanics": "Visual grid animation",
-  "social_proof": "None visible",
-  "shareable_because": "Satisfying tech fact"
+  "emotional_trigger": "curiosity",
+  "curiosity_gap": "how screens actually sense touch",
+  "open_loop": "what happens when gloves block electricity",
+  "payoff_timing": "midpoint reveal at 15s",
+  "retention_mechanics": "smooth 3D zoom transitions",
+  "social_proof": "none",
+  "shareable_because": "mind-blowing everyday physics fact"
  },
  "hook": {
   "formula": "contrarian",
-  "first_3s": "Finger touches screen, pen fails.",
-  "why": "Contradicts physical intuition."
+  "first_3s": "Finger touches screen lightly while pen presses hard with text overlay",
+  "why": "challenges common user assumption about how touchscreens work"
  },
  "animation": {
-  "easing": "power3.out",
-  "speed_ramps": "Fast zoom on grid",
-  "transitions": "Cut, fade",
-  "kinetic_type": "Words pop in sync"
+  "easing": [
+   "power2.out",
+   "power3.inOut"
+  ],
+  "speed_ramps": "subtle slow-mo on impact",
+  "transitions": "seamless 3D camera plunges into UI",
+  "kinetic_type": "word-by-word reveal with highlight box"
  },
  "graphics": {
-  "layout": "Vertical split screen",
-  "type_treatment": "Boxed highlights",
-  "palette_mood": "Dark tech noir"
+  "layout": "vertical centered 3D vector explainer",
+  "type_treatment": "rounded sans-serif with bounding box highlights",
+  "palette_mood": "dark tech aesthetic with warm highlights"
  },
  "craft": {
   "applies": false,
-  "material": "Digital 3D render",
-  "lighting": "Studio rim light",
+  "material": "digital 3D vectors",
+  "lighting": "soft ambient studio lighting with rim lights",
   "stop_motion_feel": false,
-  "depth": "Parallax layers"
+  "depth": "high z-space parallax layering"
  },
  "sound": {
-  "music": "Ambient electronic",
-  "sfx": "Click, zap",
-  "voice": "Calm narrator"
+  "music": "subtle ambient tech chord",
+  "sfx": "soft digital clicks and electrical hums",
+  "voice": "clear professional narration"
  },
- "script_structure": "Hook > Problem > Mechanism > Payoff",
- "camera": "Macro zoom into grid",
- "caption_style": "White box highlight",
+ "script_structure": "hook > problem > mechanism > proof > loop",
+ "camera": "smooth continuous macro zoom into micro scale",
+ "caption_style": "centered highlighted focus words",
  "id": "ref-DeW3kuNM2v5",
- "name": "Capacitive Touch Explainer",
+ "name": "Technical Explainer Breakdown",
  "colors": {
-  "bg": "#0A0A0A",
-  "accent": "#FFD700",
+  "bg": "#121214",
+  "accent": "#E5A93B",
   "text": "#FFFFFF",
-  "extra": []
+  "extra": [
+   "#333333",
+   "#4A90E2",
+   "#00FFCC"
+  ]
  },
  "fonts": {
-  "head": "Montserrat",
+  "head": "Plus Jakarta Sans",
   "body": "Inter"
  },
- "easing": "power3.out",
- "pace": "Fast cuts, rhythmic",
- "signature": "Dark background, gold wires, boxed text",
+ "easing": [
+  "power2.out",
+  "power3.inOut"
+ ],
+ "pace": "fast cuts synchronized with voice cadence",
+ "signature": [
+  "clean 3D cross-section",
+  "macro zoom transition",
+  "highlighted key terms"
+ ],
  "source": "reference reel https://www.instagram.com/reel/DeW3kuNM2v5/"
 }

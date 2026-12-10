@@ -1,62 +1,58 @@
 {
  "src": "https://www.instagram.com/reel/DecOLvTsuFH/",
- "name": "Explainer Tech Breakdown",
+ "name": "Battery Tech Explainer",
  "notes": {
   "hook_by_second": [
-   "0s: Stop keeping your laptop...",
-   "1s: ...on the charger all day.",
-   "2s: You're destroying its battery.",
-   "3s: Nope, that's completely outdated.",
-   "4s: To know what really wears it out..."
+   "0s: Laptop crack animation, text 'Stop keeping your laptop...'",
+   "1s: Text 'on the charger all day.'",
+   "2s: Text 'You're destroying its battery.'",
+   "3s: Host reacts, text 'Nope, that's completely outdated.'",
+   "4s: 3D battery core visualization appears"
   ],
   "script_lines": [
-   "Stop keeping your laptop on the charger all day. You're destroying its battery.",
-   "Nope, that's completely outdated.",
-   "To know what really wears a battery out, you need to see how it works.",
-   "Inside, lithium ions travel from one side, the anode, to the other, the cathode.",
-   "Their electrons can't go through the inside, so they take a detour through your laptop.",
-   "That detour is your electric current.",
-   "Once nearly every ion has made the trip, the battery is at zero.",
-   "Plug it in, and they all go back.",
-   "In practice, it's messier.",
-   "Small chemical side reactions grab some of the lithium on the anode side and lock"
+   "Stop leaving your laptop on the charger all day.",
+   "That common advice is completely outdated.",
+   "Inside, lithium ions travel from anode to cathode.",
+   "Their electrons take a detour through your laptop.",
+   "That detour creates your electric current.",
+   "Chemical side reactions trap lithium over time.",
+   "Heat accelerates this permanent capacity loss.",
+   "Here is how to properly manage your charge."
   ],
   "cut_times": [
    "0.0",
-   "1.5",
-   "3.0",
-   "4.5",
-   "6.2",
-   "8.0",
-   "9.5",
-   "11.0",
-   "12.5",
-   "14.0"
+   "1.8",
+   "3.5",
+   "5.2",
+   "7.0",
+   "9.1",
+   "11.4",
+   "13.0"
   ],
   "palette_hexes": [
-   "#121212",
+   "#111111",
    "#FFFFFF",
-   "#00FFCC",
-   "#FF3366",
-   "#FFAA00",
-   "#333333"
+   "#F5A623",
+   "#E74C3C",
+   "#3498DB",
+   "#7F8C8D"
   ],
   "motion_types": [
    "zoom punch",
-   "whip pan",
-   "parallax",
+   "parallax pan",
+   "particle flow",
    "morph",
-   "wipe"
+   "bounce highlight"
   ],
-  "kinetic_text": "White words with active word glowing cyan on spoken beat",
-  "sfx_and_music": "Subtle low-fi tech beat with crisp UI interface clicks",
-  "why_viral": "Combines high-value educational animation with strong counter-intuitive hook"
+  "kinetic_text": "Centered words pop in sequentially with active keyword color change",
+  "sfx_and_music": "Subtle low bass hum under music with crisp UI click sfx",
+  "why_viral": "Combines high-value 3D animation with counterintuitive tech advice"
  },
  "hook": {
-  "formula": "contrarian",
-  "first_3s": "Laptop graphic shatters while bold text claims charging ruins batteries, followed by immediate contradiction",
-  "why": "Immediate pattern interrupt challenging everyday habits drives high initial retention"
+  "formula": "myth_bust",
+  "first_3s": "Laptop exploding visual with bold text challenging charging habits",
+  "why": "Instantly challenges a widespread daily routine with shocking imagery"
  },
- "script_structure": "hook > myth_bust > mechanism > breakdown > solution",
- "transcript": " Stop keeping your laptop on the charger all day. You're destroying its battery. Nope, that's completely outdated. To know what really wears a battery out, you need to see how it works. Inside, lithium ions travel from one side, the anode, to the other, the cathode. Their electrons can't go through the inside, so they take a detour through your laptop. That detour is your electric current. Once nearly every ion has made the trip, the battery is at zero. Plug it in, and they all go back. In practice, it's messier. Small chemical side reactions grab some of the lithium on the anode side and lock"
+ "script_structure": "hook > myth_bust > mechanism > side_effects > payoff",
+ "transcript": ""
 }

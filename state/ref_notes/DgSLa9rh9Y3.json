@@ -1,58 +1,63 @@
 {
  "src": "https://www.instagram.com/reel/DgSLa9rh9Y3/",
- "name": "Massive Scale Explainer",
+ "name": "Massive Scale Hook",
  "notes": {
   "hook_by_second": [
-   "0s: 'Elon Musk wants to build...' over horizon",
-   "1s: Camera dives down to Texas grid",
-   "2s: 'the craziest part isn't its size'",
-   "3s: Reveal of sprawling layout bounds",
-   "4s: 'Look closely' zoom pulse"
+   "1: Intro text",
+   "2: Building reveal",
+   "3: 'Craziest' text",
+   "4: Avatar appears",
+   "5: 'Nobody' text"
   ],
   "script_lines": [
-   "Elon Musk wants to build the biggest building in human history, but the craziest part isn't its size.",
-   "Look closely. This building is Elon Musk's future TerraFab in Texas.",
-   "Nobody realizes what's being prepared out there.",
-   "100 million square feet of floor space once it's fully built.",
-   "Almost three times Central Park, 15 times the Pentagon, and the first phase alone is budgeted at $16.8 billion.",
-   "Why build something like that? Because, he says, he has no choice.",
-   "He's promised to buy every chip TSMC, Samsung, and Micron can make.",
-   "Except, by his count, the whole industry makes about 20 gigawatts of compute."
+   "Elon wants biggest building ever",
+   "Craziest part is not size",
+   "100 million square feet planned",
+   "Phase one costs 16.8 billion",
+   "Buying all chips from TSMC",
+   "Industry makes 20 gigawatts",
+   "He wants 281 gigawatts",
+   "Power isn't the issue",
+   "Solar in orbit solves it",
+   "Design joined project"
   ],
   "cut_times": [
-   "0.0",
-   "2.1",
-   "4.5",
-   "7.2",
-   "10.8",
-   "14.2",
-   "17.5",
-   "20.1"
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18
   ],
   "palette_hexes": [
-   "#121420",
-   "#F5A623",
-   "#3B82F6",
+   "#2D1B4E",
+   "#FFD700",
    "#FFFFFF",
-   "#8B5CF6",
-   "#10B981"
+   "#FF0000",
+   "#00FFFF",
+   "#8B0000",
+   "#FFA500"
   ],
   "motion_types": [
-   "isometric zoom",
-   "parallax pan",
-   "stat bar growth",
-   "object spawn",
-   "word highlight box"
+   "zoom punch",
+   "parallax",
+   "morph",
+   "bounce",
+   "wipe"
   ],
-  "kinetic_text": "One to three words highlighted with a blue bounding box in sequence",
-  "sfx_and_music": "Subtle futuristic bass hum with crisp UI click pops",
-  "why_viral": "Leverages hyper-visual scale comparisons that human brains struggle to comprehend, driving comments and shares."
+  "kinetic_text": "Words pop in sequentially with highlight underline",
+  "sfx_and_music": "Upbeat tech music with text pop sound effects",
+  "why_viral": "Combines shocking scale with mystery and futuristic solution"
  },
  "hook": {
   "formula": "curiosity_gap",
-  "first_3s": "Zooming into a massive Texas blueprint with bold text 'Elon Musk wants to build...'",
-  "why": "Combines a famous personality with an unbelievable physical claim to force retention."
+  "first_3s": "Aerial view of massive grid, text 'But the craziest'",
+  "why": "Promises hidden info beyond physical size"
  },
- "script_structure": "hook > scale comparison > financial proof > industry context > cliffhanger loop",
- "transcript": " Elon Musk wants to build the biggest building in human history, but the craziest part isn't its size. Look closely. This building is Elon Musk's future TerraFab in Texas. Nobody realizes what's being prepared out there. 100 million square feet of floor space once it's fully built. Almost three times Central Park, 15 times the Pentagon, and the first phase alone is budgeted at $16.8 billion. Why build something like that? Because, he says, he has no choice. He's promised to buy every chip TSMC, Samsung, and Micron can make. Except, by his count, the whole industry makes about 20 gigawatts of c"
+ "script_structure": "hook > scale > cost > problem > solution > loop",
+ "transcript": ""
 }

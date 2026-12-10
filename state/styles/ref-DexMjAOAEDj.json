@@ -1,72 +1,78 @@
 {
  "psychology": {
-  "emotional_trigger": "Curiosity and mild bewilderment about everyday logistics",
-  "curiosity_gap": "Why do cross-country flights make unnecessary detours?",
-  "open_loop": "Waiting for the exact mathematical reason behind hub-and-spoke routing",
-  "payoff_timing": "Delivered at the midpoint before a purposeful mid-video pause",
-  "retention_mechanics": "Fast 3D motion graphics paired with continuous zoom-ins",
-  "social_proof": "Humble student framing requesting likes for cat food",
-  "shareable_because": "Fascinating insider geographic trivia viewers want to teach others"
+  "emotional_trigger": "Curiosity about hidden logistics",
+  "curiosity_gap": "Why fly cross-country packages via Memphis?",
+  "open_loop": "The hub-and-spoke routing logic reveal",
+  "payoff_timing": "Mid-video logistics breakdown",
+  "retention_mechanics": "Fast 3D camera sweeps and dynamic stats",
+  "social_proof": "Relatable student cat-feeding plea",
+  "shareable_because": "Fascinating insider knowledge about daily shipping"
  },
  "hook": {
   "formula": "curiosity_gap",
-  "first_3s": "Planes descending over a dark city grid with moonlit sky while bold white text asks why all flights land in one place.",
-  "why": "Instantly poses an intriguing geographical mystery that defies common sense routing."
+  "first_3s": "Dark night map with planes converging, bold text asking why planes land in Memphis",
+  "why": "Instantly poses an intriguing geographical mystery viewers want solved"
  },
  "animation": {
   "easing": [
-   "power2.out",
-   "back.out(1.7)"
+   "power2.inOut",
+   "back.out"
   ],
-  "speed_ramps": "Quick camera swoops matching spoken statistics",
-  "transitions": "Smooth 3D vector map zooms and pan-throughs",
-  "kinetic_type": "Word-by-word highlight scaling in white and gold"
+  "speed_ramps": [
+   "Fast zoom-ins on map",
+   "smooth conveyor belt pans"
+  ],
+  "transitions": [
+   "3D camera fly-throughs",
+   "seamless vector morphs"
+  ],
+  "kinetic_type": "Word-by-word highlight fade-in"
  },
  "graphics": {
-  "layout": "Centered vertical 9:16 with 3D isometric graphics and map overlays",
-  "type_treatment": "Clean sans-serif with highlighted keywords in bounding boxes",
-  "palette_mood": "Midnight blue tech aesthetic with warm golden data highlights"
+  "layout": "Centered 3D isometric graphics with minimal HUD overlays",
+  "type_treatment": "Clean sans-serif with highlighted accent words in rounded boxes",
+  "palette_mood": "Midnight tech, mysterious, high-contrast"
  },
  "craft": {
   "applies": false,
-  "material": "Digital 3D vectors and UI glassmorphism panels",
-  "lighting": "Cinematic volumetric spotlights and neon node glow",
-  "stop_motion_feel": "Fluid digital motion graphics",
-  "depth": "Multi-plane parallax with isometric buildings and routes"
+  "material": "Digital 3D render",
+  "lighting": "Cinematic moonlight and warm warehouse beacons",
+  "stop_motion_feel": false,
+  "depth": "Multi-layer parallax 3D space"
  },
  "sound": {
-  "music": "Subtle pulsing electronic ambient background track",
-  "sfx": "Whooshes on camera moves, subtle dings on numerical reveals",
-  "voice": "Clear, engaging male voiceover with steady, upbeat cadence"
+  "music": "Lo-fi rhythmic electronic beat with ticking clock tension",
+  "sfx": "Whooshes, airplane rumbles, scanner beeps, cat meow",
+  "voice": "Calm, narrative male voiceover with steady cadence"
  },
- "script_structure": "hook > problem > proof > payoff > loop",
- "camera": "Continuous forward dolly and zoom through 3D scenes",
- "caption_style": "Minimal bottom-middle floating captions with active word highlighting",
+ "script_structure": "hook > scale_proof > warehouse_stats > mystery > relatable_pause > answer",
+ "camera": "Dynamic 3D drone shots and isometric tracking pans",
+ "caption_style": "Bottom-center highlighted captions with active word pop",
  "id": "ref-DexMjAOAEDj",
- "name": "Logistics Hub Explainer",
+ "name": "Midnight Cargo Hub",
  "colors": {
-  "bg": "#0D1117",
-  "accent": "#FFC107",
+  "bg": "#0B0E14",
+  "accent": "#FFD166",
   "text": "#FFFFFF",
   "extra": [
-   "#FF5722",
-   "#4CAF50",
-   "#2196F3"
+   "#EF476F",
+   "#118AB2",
+   "#06D6A0"
   ]
  },
  "fonts": {
-  "head": "Montserrat",
+  "head": "Outfit",
   "body": "Inter"
  },
  "easing": [
-  "power2.out",
-  "back.out(1.7)"
+  "power2.inOut",
+  "back.out"
  ],
- "pace": "Brisk and punchy, averaging a cut or camera shift every 2 seconds",
+ "pace": "Fast cuts every 2-3 seconds, perfectly synced to audio beats",
  "signature": [
-  "3D map zoom-ins",
-  "Mid-video cat pause",
-  "Exact stat callouts"
+  "Clean 3D maps",
+  "relatable student humor",
+  "stat popups"
  ],
  "source": "reference reel https://www.instagram.com/reel/DexMjAOAEDj/"
 }

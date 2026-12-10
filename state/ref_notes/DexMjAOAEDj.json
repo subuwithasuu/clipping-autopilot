@@ -1,60 +1,56 @@
 {
  "src": "https://www.instagram.com/reel/DexMjAOAEDj/",
- "name": "Logistics Hub Explainer",
+ "name": "Midnight Cargo Hub",
  "notes": {
   "hook_by_second": [
-   "0s: Dark US map, planes converging, text 'Why do FedEx planes'",
-   "1s: Planes landing in city, text 'from all over America land'",
-   "2s: Zoom into night skyline, text 'in the same city'",
-   "3s: Text 'in the middle of the night?'",
-   "4s: Reveal Memphis and package graphic"
+   "0s: Planes flying over US map at night",
+   "1s: Text zooms on Memphis mystery",
+   "2s: Warehouse interior with packages",
+   "3s: 140 planes landing stat pop"
   ],
   "script_lines": [
-   "Why do FedEx planes from all over America land in the same city in the middle of the night?",
-   "That city is Memphis, and your package might be on board.",
-   "In just two and a half hours, about 140 planes touch down.",
-   "Their boxes pour onto 84 miles of conveyor belts, more than three marathons long.",
-   "Each box gets scanned and sent to the plane flying to its city, and by 4.30, they're all gone.",
-   "But why would a box from Los Angeles to Boston take a detour through Memphis?",
-   "Wait, quick pause before the best part.",
-   "I'm just a student trying to feed my two hungry cats, so a like and a follow really help.",
-   "Okay,"
+   "Why do planes land in Memphis nightly?",
+   "Your package might be on board.",
+   "140 planes touch down quickly.",
+   "Boxes pour onto 84 miles of belts.",
+   "Scanned and sorted by 4:30 AM.",
+   "Why take a detour through Memphis?",
+   "Quick pause, feed my cats, please.",
+   "Hub and spoke routing explained."
   ],
   "cut_times": [
-   "0.0",
-   "2.2",
-   "4.5",
-   "7.1",
-   "10.3",
-   "14.0",
-   "16.5",
-   "18.2",
-   "21.0"
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   13,
+   16
   ],
   "palette_hexes": [
-   "#0D1117",
-   "#1F2937",
-   "#FFC107",
+   "#0B0E14",
+   "#FFD166",
    "#FFFFFF",
-   "#FF5722",
-   "#2196F3"
+   "#EF476F",
+   "#118AB2",
+   "#06D6A0"
   ],
   "motion_types": [
-   "zoom punch",
-   "whip pan",
-   "parallax",
-   "morph",
-   "bounce"
+   "3D zoom punch",
+   "isometric pan",
+   "map node pulse",
+   "route line draw"
   ],
-  "kinetic_text": "Words animate in sequentially with active color inversion on spoken syllables",
-  "sfx_and_music": "Ambient tech beat with swoosh transitions on each map node expansion",
-  "why_viral": "Combines a mind-bending real-world trivia fact with high-end 3D visual storytelling and a humorous organic creator pause."
+  "kinetic_text": "White text with active yellow background pill highlights",
+  "sfx_and_music": "Subtle low hum building into rhythmic beats with airplane and scanner sfx",
+  "why_viral": "Combines bizarre logistical trivia with high-end 3D motion design and self-aware humor"
  },
  "hook": {
   "formula": "curiosity_gap",
-  "first_3s": "Planes descending over a dark city grid with moonlit sky while bold white text asks why all flights land in one place.",
-  "why": "Instantly poses an intriguing geographical mystery that defies common sense routing."
+  "first_3s": "Dark night map with planes converging, bold text asking why planes land in Memphis",
+  "why": "Instantly poses an intriguing geographical mystery viewers want solved"
  },
- "script_structure": "hook > problem > proof > payoff > loop",
- "transcript": " Why do FedEx planes from all over America land in the same city in the middle of the night? That city is Memphis, and your package might be on board. In just two and a half hours, about 140 planes touch down. Their boxes pour onto 84 miles of conveyor belts, more than three marathons long. Each box gets scanned and sent to the plane flying to its city, and by 4.30, they're all gone. But why would a box from Los Angeles to Boston take a detour through Memphis? Wait, quick pause before the best part. I'm just a student trying to feed my two hungry cats, so a like and a follow really help. Okay,"
+ "script_structure": "hook > scale_proof > warehouse_stats > mystery > relatable_pause > answer",
+ "transcript": ""
 }
