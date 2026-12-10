@@ -323,7 +323,8 @@
    "result": "growth_20261210-0546 animation score 7.25/10 (weakest: motion)",
    "next_action": "animation: fix Enhance the 3D models with smoother lighting, soft drop shadows, and continuous camera movement (pans/zooms) instead of ",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 48501074924"
   },
   {
    "at": "2026-12-10T06:01+00:00",
@@ -334,35 +335,19 @@
    "done": false
   },
   {
-   "at": "2026-12-10T08:21+00:00",
+   "at": "2026-12-10T08:24+00:00",
    "stage": "score",
-   "result": "growth_20261210-0442 animation score 8.25/10 (weakest: motion)",
-   "next_action": "animation: fix Add subtle scaling or parallax depth to the background grid elements to enhance immersion and dynamic visual motion.",
+   "result": "growth_20261210-0809 animation score 7.25/10 (weakest: motion)",
+   "next_action": "animation: fix Integrate dynamic lighting or particles into the background grid to enhance visual depth and contrast.",
    "to": "produce",
    "done": false
   },
   {
-   "at": "2026-12-10T08:21+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0524 animation score 8.5/10 (weakest: motion)",
-   "next_action": "animation: fix Add smooth easing transitions between text card swaps to elevate motion quality further.",
-   "to": "produce",
-   "done": false
-  },
-  {
-   "at": "2026-12-10T08:21+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0530 animation score 7.0/10 (weakest: motion)",
-   "next_action": "animation: fix Add subtle scale or slide-in transitions to secondary subtitle lines to maintain continuous motion.",
-   "to": "produce",
-   "done": false
-  },
-  {
-   "at": "2026-12-10T08:22+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0546 animation score 8.0/10 (weakest: motion)",
-   "next_action": "animation: fix add subtle ambient lighting effects to the 3D assets to increase visual depth",
-   "to": "produce",
+   "at": "2026-12-10T08:24+00:00",
+   "stage": "produce",
+   "result": "growth reel growth_20261210-0809",
+   "next_action": "publish: post in a US window",
+   "to": "publish",
    "done": false
   }
  ],

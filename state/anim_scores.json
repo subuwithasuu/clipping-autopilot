@@ -360,75 +360,21 @@
   "ref": "ref-fDcvVpQof2x"
  },
  {
-  "id": "growth_20261210-0442",
-  "style": "ref-fDa0DayIpsie",
-  "at": "2026-12-10T08:21+00:00",
-  "motion": 8.0,
-  "legibility": 9.0,
-  "composition": 8.0,
-  "polish": 8.0,
-  "total": 8.25,
-  "reasons": {
-   "motion": "Good pace with dynamic text reveals and floating widget elements, though some frames rely heavily on static typographic layouts.",
-   "legibility": "High-contrast bold sans-serif text against a clean dark grid background ensures effortless reading within safe areas.",
-   "composition": "Centered minimalist typographic grid with consistent focal points, though background lighting gradient could add more depth.",
-   "polish": "Clean execution matching the high-end minimalist recipe with pill badge highlights and crisp typography, free of artifacts."
-  },
-  "fix": "Add subtle scaling or parallax depth to the background grid elements to enhance immersion and dynamic visual motion.",
-  "ref": "ref-fDa0DayIpsie"
- },
- {
-  "id": "growth_20261210-0524",
-  "style": "ref-fDedej7cjpIf",
-  "at": "2026-12-10T08:21+00:00",
-  "motion": 8.0,
-  "legibility": 9.0,
-  "composition": 8.0,
-  "polish": 9.0,
-  "total": 8.5,
-  "reasons": {
-   "motion": "Consistent rapid cuts every 1-1.5s with engaging kinetic text highlights and neon widget pop-ins.",
-   "legibility": "High-contrast white sans-serif typography with red highlighted focus words makes captions extremely readable.",
-   "composition": "Centered vertical stack layout provides a clean focal point, though backgrounds could use slightly more depth.",
-   "polish": "Professional finish with unified color grading and crisp vector icons."
-  },
-  "fix": "Add smooth easing transitions between text card swaps to elevate motion quality further.",
-  "ref": "ref-fDedej7cjpIf"
- },
- {
-  "id": "growth_20261210-0530",
-  "style": "ref-6rNkFGbzBd4",
-  "at": "2026-12-10T08:21+00:00",
-  "motion": 6.0,
+  "id": "growth_20261210-0809",
+  "style": "ref-fDgINKMTxm68",
+  "at": "2026-12-10T08:24+00:00",
+  "motion": 7.0,
   "legibility": 8.0,
   "composition": 7.0,
   "polish": 7.0,
-  "total": 7.0,
+  "total": 7.25,
   "reasons": {
-   "motion": "Good use of rapid scene changes and animated circular widgets, but some text elements remain static between cuts.",
-   "legibility": "Bold white and yellow typography with strong contrast against the dark background, maintaining clarity.",
-   "composition": "Centered text blocks and graphics are balanced vertically, though the bottom subtitle row feels slightly cluttered.",
-   "polish": "Clean execution with consistent styling, minimal aliasing, and professional typography hierarchy."
+   "motion": "Smooth 3D element transitions and kinetic text appearance, though some static frames lack dynamic depth.",
+   "legibility": "Clear high-contrast bold typography with consistent placement, though dual caption layers create slight visual clutter.",
+   "composition": "Decent balance between 3D assets and text, but background grid is undifferentiated and slightly monotone.",
+   "polish": "Clean execution with professional look, though minor overlapping text artifacts appear during rapid cuts."
   },
-  "fix": "Add subtle scale or slide-in transitions to secondary subtitle lines to maintain continuous motion.",
-  "ref": "ref-6rNkFGbzBd4"
- },
- {
-  "id": "growth_20261210-0546",
-  "style": "ref-fDcvVpQof2x",
-  "at": "2026-12-10T08:22+00:00",
-  "motion": 8.0,
-  "legibility": 8.0,
-  "composition": 8.0,
-  "polish": 8.0,
-  "total": 8.0,
-  "reasons": {
-   "motion": "smooth 3D object transitions and rapid text card sequencing maintain high engagement",
-   "legibility": "bold high-contrast sans-serif type is exceptionally clear against the dark grid background",
-   "composition": "clean center-weighted layout with good vertical hierarchy between headers and captions",
-   "polish": "consistent pastel studio aesthetic with polished 3D assets and matching caption highlights"
-  },
-  "fix": "add subtle ambient lighting effects to the 3D assets to increase visual depth",
-  "ref": "ref-fDcvVpQof2x"
+  "fix": "Integrate dynamic lighting or particles into the background grid to enhance visual depth and contrast.",
+  "ref": "ref-fDgINKMTxm68"
  }
 ]
