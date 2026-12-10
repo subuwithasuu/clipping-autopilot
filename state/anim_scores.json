@@ -250,5 +250,23 @@
   },
   "fix": "Consolidate text layers into a single centered kinetic typography track using bold white caps with power2.out easing.",
   "ref": "ref-wbp2XtRSSZk"
+ },
+ {
+  "id": "growth_20261210-0432",
+  "style": "ref-DecOLvTsuFH",
+  "at": "2026-12-10T04:41+00:00",
+  "motion": 6.0,
+  "legibility": 5.0,
+  "composition": 5.0,
+  "polish": 5.0,
+  "total": 5.25,
+  "reasons": {
+   "motion": "Decent variety of graphics like warning icons, pie charts, and data bars across frames, but movements feel standard and lack high-end easing or spring dynamics.",
+   "legibility": "Severe overlapping caption text at the bottom creates unreadable artifacts (e.g. duplicating numbers awkwardly like ',000 PER CLICK').",
+   "composition": "Layouts are generally centered and repetitive, relying heavily on a single focal text box with unaligned floating caption subtitles below.",
+   "polish": "Basic auto-generated caption glitches and weird number spacing ('$1 ,000', ',000.') lower professional finish."
+  },
+  "fix": "Fix the subtitle rendering engine to remove duplicate overlapping caption lines and correct number spacing.",
+  "ref": "ref-DecOLvTsuFH"
  }
 ]

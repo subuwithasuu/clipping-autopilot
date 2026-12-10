@@ -555,5 +555,56 @@
   "look": "clean_blue",
   "caption": "Epic Games proved that removing friction to scale your user base unlocks massive long-term monetization. Focus on audience capture before extraction. Follow @scalemindsetdaily for one business idea a day.\n\n#businessstrategy #monetization #entrepreneurship #scalemindset #freemium",
   "uploaded": true
+ },
+ {
+  "id": "growth_20261210-0432",
+  "topic": "Unit Economics of High-Ticket Google Search Ads",
+  "hook": "Why Lawyers Pay $1,000 Per Click",
+  "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261210-0432/reel.mp4",
+  "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261210-0432/caption.txt",
+  "status": "ready",
+  "created": "20261210-0432",
+  "style": "ref-DecOLvTsuFH",
+  "segments": [
+   {
+    "t": 0.0,
+    "end": 2.84,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 2.84,
+    "end": 5.32,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 5.32,
+    "end": 7.78,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 7.78,
+    "end": 10.78,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 10.78,
+    "end": 14.36,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 14.36,
+    "end": 16.8,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 16.8,
+    "end": 20.42,
+    "layout": "kinetic_text"
+   }
+  ],
+  "face_share": 0.0,
+  "look": "clean_blue",
+  "caption": "High customer acquisition cost is profitable if your average payout scale matches it. Follow @scalemindsetdaily for one business idea a day.\n\n#businessmath #uniteconomics #marketingstrategy #scalemindset #entrepreneurship",
+  "uploaded": true
  }
 ]

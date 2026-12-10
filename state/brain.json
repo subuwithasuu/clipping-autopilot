@@ -231,6 +231,22 @@
    "next_action": "diagnose read the job summary",
    "to": "diagnose",
    "done": false
+  },
+  {
+   "at": "2026-12-10T04:41+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0432 animation score 5.25/10 (weakest: legibility)",
+   "next_action": "animation: fix Fix the subtitle rendering engine to remove duplicate overlapping caption lines and correct number spacing.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T04:41+00:00",
+   "stage": "produce",
+   "result": "growth reel growth_20261210-0432",
+   "next_action": "publish: post in a US window",
+   "to": "publish",
+   "done": false
   }
  ],
  "weights": {
