@@ -1,0 +1,1899 @@
+{
+ "candidates": [
+  {
+   "id": "FU2Gkq_dDVI",
+   "url": "https://www.youtube.com/shorts/FU2Gkq_dDVI",
+   "title": "Mindset Is Everything#mindset#selfimprovement#motivation",
+   "channel": "Story ka Safar 5959",
+   "niche": "self improvement",
+   "views": 1985750,
+   "subs": 727,
+   "age_days": 1.3,
+   "duration": 13,
+   "outlier": 49048.3,
+   "analysis": {
+    "format_name": "Cinematic Dialogue with Motivational Overlay",
+    "one_line": "A cinematic movie scene split with a motivational quote poster on top while a man repeats positive affirmations and a woman reacts.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 12.0,
+      "layout": "split",
+      "what": "Top half shows a static poster with motivational lines and Dr. A.P.J. Abdul Kalam's picture. Bottom half shows a man closing his eyes and reciting affirmations, with a woman watching him."
+     }
+    ],
+    "first_2s": "A split screen showing a poster reading 'SPEAK 5 LINES TO YOURSELF EVERY MORNING' on top and a man saying 'I'm the best' on bottom with animated captions.",
+    "hook_mechanic": "Visual juxtaposition of an earnest morning affirmation poster with a dramatic cinematic scene, creating immediate intrigue about the interaction.",
+    "graphics_style": "Real-world poster graphic on top half with yellow background, red and black text, and a portrait photo.",
+    "caption_style": "White bold sans-serif text with black outline centered on screen, word-by-word highlight animation in yellow, accompanied by matching emojis like \ud83d\udcaa and \ud83d\udd25.",
+    "cuts_per_10s": 0.0,
+    "sound": "Cinematic dramatic background music with gentle breathing or ambient tone, paired with a male voiceover delivering affirmations.",
+    "why_it_holds": "The combination of cinematic storytelling, relatable morning ritual humor, and emotional music keeps viewers engaged until the punchline or interaction resolves.",
+    "fits_podcast_clips": false,
+    "animation_idea": "A digital pointer box highlights each line on the poster one by one in sync with the spoken affirmations, glowing in yellow (#FFD700).",
+    "headline_pattern": "Morning assembly.... centered in black pill background with white text, staying on screen for the first 3 seconds.",
+    "look": "Font: Montserrat. Colors: White (#FFFFFF), Yellow (#FFD700), Black (#000000), Red (#FF0000). Emojis used for visual emphasis.",
+    "recipe": "split"
+   }
+  },
+  {
+   "id": "4F-XwPa0FQQ",
+   "url": "https://www.youtube.com/shorts/4F-XwPa0FQQ",
+   "title": "What Happens When a Train Travels at 320 km/h? \ud83d\ude84 | Explained",
+   "channel": "Explainary",
+   "niche": "science explained",
+   "views": 4300337,
+   "subs": 6110,
+   "age_days": 5.0,
+   "duration": 151,
+   "outlier": 10980.0,
+   "analysis": {
+    "format_name": "Animated Educational Explainer",
+    "one_line": "An engaging 3D animated explainer detailing the engineering marvels and safety mechanics of bullet trains.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 8,
+      "layout": "graphic_full",
+      "what": "Introduction to bullet train speed and travel time comparison against normal trains."
+     },
+     {
+      "from_s": 8,
+      "to_s": 52,
+      "layout": "graphic_full",
+      "what": "Engineering solutions for high-speed tracks: removing stones, welding rails, elevated pillars, and gentle turns."
+     },
+     {
+      "from_s": 52,
+      "to_s": 102,
+      "layout": "graphic_full",
+      "what": "Cabin signaling, automatic brakes, tunnels, and tunnel boom aerodynamic solutions."
+     },
+     {
+      "from_s": 102,
+      "to_s": 165,
+      "layout": "graphic_full",
+      "what": "Kingfisher inspired nose design, pantograph comb teeth, and airtight coach construction."
+     },
+     {
+      "from_s": 165,
+      "to_s": 231,
+      "layout": "graphic_full",
+      "what": "Earthquake safety measures with seismometers, automated power cuts, and conclusion."
+     }
+    ],
+    "first_2s": "A 3D green bullet train speeds across tracks with lime green text reading A train at 320 km/h...",
+    "hook_mechanic": "Posing a fast-paced speed comparison challenge that immediately highlights the extreme nature of bullet trains.",
+    "graphics_style": "Minimalist low-poly 3D style with vibrant green, blue, and white tones, clean vector interface overlays, and grid lines.",
+    "caption_style": "Large yellow highlighted key words appearing dynamically in sync with the Hindi voiceover narration.",
+    "cuts_per_10s": 3,
+    "sound": "Engaging Hindi voiceover with smooth sound effects matching train movement, wind rushes, and subtle background audio.",
+    "why_it_holds": "Fast progression of counter-intuitive engineering problems and elegant biological metaphors like kingfisher beaks keeps curiosity high.",
+    "fits_podcast_clips": false,
+    "animation_idea": "A 3D kingfisher bird diving into blue water with zero splash transitioning directly into a 15-meter aerodynamic bullet train nose smoothly cutting through air in a tunnel.",
+    "headline_pattern": "Top left small category indicator like THE LINE followed by a bold central yellow/white statement staying on screen for 2 to 4 seconds.",
+    "look": "Sans-serif geometric font similar to Montserrat or Roboto, color palette of electric lime #B4F8C4, dark navy #1A2B4C, and crisp white text with no heavy drop shadows.",
+    "recipe": "graphic_full throughout with continuous 3D animated problem-solution demonstrations narrated at a snappy pace."
+   }
+  },
+  {
+   "id": "4DUW_0CCQy4",
+   "url": "https://www.youtube.com/shorts/4DUW_0CCQy4",
+   "title": "Is nuclear the only way to save AI? \u2622\ufe0f #ai #nuclear #tech",
+   "channel": "LarkyMotion",
+   "niche": "AI tools",
+   "views": 1753280,
+   "subs": 3630,
+   "age_days": 2.9,
+   "duration": 73,
+   "outlier": 10012.4,
+   "analysis": {
+    "format_name": "Animated Explainer Short",
+    "one_line": "A fast-paced animated explainer revealing how tech giants are reviving abandoned nuclear power plants to fuel AI datacenters.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.0,
+      "layout": "graphic_full",
+      "what": "An animated cartoon character plugging a massive cable into a power substation with bold captions."
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 13.0,
+      "layout": "graphic_full",
+      "what": "3D animated aerial views of cooling towers, data centers, and a glowing Earth highlighting energy consumption."
+     },
+     {
+      "from_s": 13.0,
+      "to_s": 34.0,
+      "layout": "graphic_full",
+      "what": "Animated cartoon characters in a living room and office setting discussing nuclear keys and tech acquisitions."
+     },
+     {
+      "from_s": 34.0,
+      "to_s": 54.0,
+      "layout": "graphic_full",
+      "what": "Animated scenes showing phone calls, town reactions, and green energy fields contrasted with nuclear reactors."
+     },
+     {
+      "from_s": 54.0,
+      "to_s": 72.0,
+      "layout": "graphic_full",
+      "what": "Final sequence showing Three Mile Island coming back to life with characters smiling in front of the plant."
+     }
+    ],
+    "first_2s": "An animated cartoon character in a blue blazer plugs an oversized black cable into a high-voltage transformer while bold green text flashes 'TECH GIANTS ARE'.",
+    "hook_mechanic": "Presents a high-stakes paradox (AI needing massive power supplied by America's most feared nuclear disaster site) backed by high-production 3D animated visual metaphors.",
+    "graphics_style": "Vibrant 3D low-poly and cartoon vector animations with smooth camera pans, zoom-ins, and dynamic graphical overlays.",
+    "caption_style": "Dynamic word-by-word green kinetic typography with black outlines centered at the bottom of the screen.",
+    "cuts_per_10s": 4.5,
+    "sound": "Punchy sound effects (electricity buzz, explosions, ringing phone) layered beneath a driving, curious electronic background beat and crisp voiceover.",
+    "why_it_holds": "Rapid visual pacing, intriguing storytelling, smooth transitions between character scenes and macro data visualizations, and high production value keep viewers hooked.",
+    "fits_podcast_clips": false,
+    "animation_idea": "A 3D planet Earth spinning in space with North America lighting up in glowing orange dots that rapidly multiply until the whole continent glows as data centers demand power.",
+    "headline_pattern": "No headline card used; opens immediately with the core narrative hook in captions.",
+    "look": "Font is Montserrat ExtraBold, colors include electric green (#00FF66), dark charcoal (#1A1A1A), and vibrant sky blue (#3399FF), with clean drop shadows on text.",
+    "recipe": "graphic_full animation illustrating the voiceover narrative with rapid scene transitions and kinetic word-by-word captions."
+   }
+  },
+  {
+   "id": "BH923G_PuMw",
+   "url": "https://www.youtube.com/shorts/BH923G_PuMw",
+   "title": "He Walked 1,600 Miles for a Haircut \ud83d\ude2e\ud83d\udc87 #animation #history",
+   "channel": "Wobble Works",
+   "niche": "history animation",
+   "views": 3829150,
+   "subs": 758,
+   "age_days": 12.7,
+   "duration": 60,
+   "outlier": 9529.7,
+   "analysis": null
+  },
+  {
+   "id": "3kEIknpaAgM",
+   "url": "https://www.youtube.com/shorts/3kEIknpaAgM",
+   "title": "job vs business boss  #mindset #discipline #selfimprovement #motivation",
+   "channel": "Red Cap Mindset",
+   "niche": "self improvement",
+   "views": 3178525,
+   "subs": 5110,
+   "age_days": 5.4,
+   "duration": 10,
+   "outlier": 8180.0,
+   "analysis": {
+    "format_name": "Visual Metaphor Comparison Animation",
+    "one_line": "An animated split-screen comparing working a job versus owning a business using coin-sucking tubes.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 10.0,
+      "layout": "split",
+      "what": "Top panel shows a worker on a bicycle pumping coins into a boss who sucks them up; bottom panel shows the worker pumping coins into his own accumulating glass box."
+     }
+    ],
+    "first_2s": "A split screen showing two animated scenarios: 'JOB' with a boss absorbing a worker's coins, and 'BUSINESS' with the worker keeping the coins.",
+    "hook_mechanic": "Visual juxtaposition of two relatable financial concepts (Job vs Business) with dynamic animated money flow instantly creating curiosity.",
+    "graphics_style": "2D vector cartoon animation with smooth motion loops. Colors: dark teal background (#102030), gold coins (#FFD700), red cap (#FF0000).",
+    "caption_style": "No captions used; relies purely on visual storytelling and clear headline labels.",
+    "cuts_per_10s": 0,
+    "sound": "Upbeat electronic rhythm beat with sound effects matching the coin suction and bike movement.",
+    "why_it_holds": "The stark contrast between working for someone else versus working for yourself is instantly communicated through a satisfying, looping visual metaphor.",
+    "fits_podcast_clips": false,
+    "animation_idea": "Two parallel conveyor tubes connected to bicycle pedals; the top tube feeds an angry boss who swallows coins, while the bottom tube fills a transparent treasure chest that overflows with glowing gold coins.",
+    "headline_pattern": "JOB at the top left and BUSINESS below, bold white sans-serif uppercase text statically anchored.",
+    "look": "Font: Montserrat (Bold, Sans-Serif). Colors: Dark Teal (#0B192C), Gold (#FFD700), White (#FFFFFF), Red (#E63946). Clean vector style with subtle shadows.",
+    "recipe": "split"
+   }
+  },
+  {
+   "id": "OVVzBuYccLI",
+   "url": "https://www.youtube.com/shorts/OVVzBuYccLI",
+   "title": "Your Mistakes Are Making You Better#shortsX#mindset\u2764\ud83d\udd25 #success#selfimprovement#psychology",
+   "channel": "Abhishek editor ",
+   "niche": "self improvement",
+   "views": 1310869,
+   "subs": 10500,
+   "age_days": 1.9,
+   "duration": 28,
+   "outlier": 6866.3,
+   "analysis": {
+    "format_name": "Inspirational Metaphoric Montage",
+    "one_line": "A motivational montage comparing spoiled food items like cheese and wine becoming more valuable to human mistakes leading to perfection.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 1.5,
+      "layout": "graphic_full",
+      "what": "Foamy milk churning in a metal bucket"
+     },
+     {
+      "from_s": 1.5,
+      "to_s": 5.0,
+      "layout": "graphic_full",
+      "what": "A block of paneer cheese being sliced and pressed"
+     },
+     {
+      "from_s": 5.0,
+      "to_s": 9.5,
+      "layout": "graphic_full",
+      "what": "Large round cheese wheels being cut with a knife"
+     },
+     {
+      "from_s": 9.5,
+      "to_s": 12.0,
+      "layout": "graphic_full",
+      "what": "Yellow creamy paste poured into a baking tin"
+     },
+     {
+      "from_s": 12.0,
+      "to_s": 16.5,
+      "layout": "graphic_full",
+      "what": "Grape stomping in a giant tub and red wine poured into a glass"
+     },
+     {
+      "from_s": 16.5,
+      "to_s": 19.0,
+      "layout": "graphic_full",
+      "what": "A hand pointing at liquor bottles on a shelf"
+     },
+     {
+      "from_s": 19.0,
+      "to_s": 27.0,
+      "layout": "graphic_full",
+      "what": "Cinematic slow-motion cuts of confident men walking and a masked character graphic"
+     }
+    ],
+    "first_2s": "A foamy bucket of milk churning rapidly while text overlays read MISTEKS MAKE YOU BETTER.",
+    "hook_mechanic": "Visual curiosity hook showing everyday food transformation (milk to cheese) paired with a bold philosophical claim.",
+    "graphics_style": "High-contrast cinematic stock footage compilation with persistent header banner and glowing red text highlights.",
+    "caption_style": "Hindi voiceover with no active subtitles on screen, only a fixed red headline banner at the top and watermark at the bottom.",
+    "cuts_per_10s": 7.5,
+    "sound": "Dramatic Hindi voiceover with ambient pouring and liquid sounds, backed by an intense motivational cinematic beat.",
+    "why_it_holds": "Rapid pacing and satisfying macro food-processing visuals combined with a progressive metaphor keep the viewer guessing the final message.",
+    "fits_podcast_clips": false,
+    "animation_idea": "An animated SVG progress bar shaped like a milk bottle filling up and turning golden as it transforms into cheese, triggered by the line jab doodh phad jata hai.",
+    "headline_pattern": "MISTEKS MAKE YOU BETTER (White text with 'YOU' in bright red inside a red-bordered box at the top center, persistent throughout the video).",
+    "look": "Font: Montserrat Bold, Colors: #FFFFFF (White) and #FF3B30 (Red), Outline: Thin black drop shadow, Sticker: Bottom watermark ABHISHEK EDITOR.",
+    "recipe": "graphic_full cinematic stock footage clips showing step-by-step physical transformations matching a philosophical narrative voiceover, ending with alpha male motivational clips."
+   }
+  },
+  {
+   "id": "OhkN-53BS_4",
+   "url": "https://www.youtube.com/shorts/OhkN-53BS_4",
+   "title": "Aura Of Salman Khan \ud83d\udd25\u2620\ufe0f #misfithumans #podcast #trending #shorts",
+   "channel": "Reel stube",
+   "niche": "entrepreneur podcast",
+   "views": 152276,
+   "subs": 837,
+   "age_days": 0.7,
+   "duration": 37,
+   "outlier": 6754.2,
+   "analysis": {
+    "format_name": "Podcast Conspiracy Rant with B-Roll Intercut",
+    "one_line": "A fast-paced podcast discussion analyzing Bollywood star aura with intercut celebrity video clips and dynamic kinetic captions.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 4.0,
+      "layout": "speaker_full",
+      "what": "Host talking passionately with hand gestures while captions appear word-by-word."
+     },
+     {
+      "from_s": 4.0,
+      "to_s": 5.0,
+      "layout": "speaker_full",
+      "what": "Cut to guest nodding and listening in reaction."
+     },
+     {
+      "from_s": 5.0,
+      "to_s": 31.0,
+      "layout": "speaker_full",
+      "what": "Host continuing the conspiracy theory about celebrity careers being ruined."
+     },
+     {
+      "from_s": 31.0,
+      "to_s": 36.0,
+      "layout": "graphic_full",
+      "what": "Archival footage of Salman Khan walking with dramatic background music."
+     }
+    ],
+    "first_2s": "The host is mid-gesture speaking excitedly with a bold headline 'AURA OF SALMAN KHAN' and skull emojis pinned at the top.",
+    "hook_mechanic": "Bold sensationalist claim about famous actors losing their careers because of dating the same person, creating instant curiosity.",
+    "graphics_style": "Minimalistic upper title bar with fire and skull emojis, occasional archival video cutaways.",
+    "caption_style": "Large yellow and white text centered on screen, highlighted keyword animations synced to speech rhythm.",
+    "cuts_per_10s": 2.5,
+    "sound": "Punchy vocal delivery, engaging podcast studio audio with dramatic background trap music kicking in during the B-roll.",
+    "why_it_holds": "Constant motion through animated captions, quick speaker switches, and the anticipation of a celebrity gossip reveal.",
+    "fits_podcast_clips": true,
+    "animation_idea": "An animated timeline or domino effect graphic connecting actors falling down one by one as their names are mentioned.",
+    "headline_pattern": "AURA OF SALMAN KHAN \ud83d\udd25\u2620\ufe0f",
+    "look": "Font: Montserrat Bold, Colors: Yellow (#FFD700) and White (#FFFFFF) on dark blurred background, strong drop shadow.",
+    "recipe": "speaker_full for 4s, speaker_full reaction shot for 1s, speaker_full monologue for 25s, graphic_full b-roll for 5s."
+   }
+  },
+  {
+   "id": "QU7iAcUF2Ko",
+   "url": "https://www.youtube.com/shorts/QU7iAcUF2Ko",
+   "title": "Honey Singh Reveals His Real Dubai Daily Routine",
+   "channel": "PODOTIC",
+   "niche": "podcast clips",
+   "views": 1979091,
+   "subs": 1600,
+   "age_days": 7.5,
+   "duration": 139,
+   "outlier": 6576.5,
+   "analysis": {
+    "format_name": "Multi-Grid Podcast Interview with Visual B-Roll Mix",
+    "one_line": "A four-panel multi-camera podcast interview split screen with dynamic B-roll clips illustrating the speaker's stories.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.1,
+      "layout": "split",
+      "what": "Four-panel podcast split screen showing host and guest reacting and speaking."
+     },
+     {
+      "from_s": 2.1,
+      "to_s": 42.0,
+      "layout": "split",
+      "what": "Multi-angle podcast view featuring B-roll photos of Dubai cityscapes, luxury lifestyle, and studio sessions."
+     },
+     {
+      "from_s": 42.0,
+      "to_s": 128.0,
+      "layout": "split",
+      "what": "Fast-paced conversation continuing across the four grid panels with intermittent cutaways to music videos and throwback photos."
+     },
+     {
+      "from_s": 128.0,
+      "to_s": 218.0,
+      "layout": "split",
+      "what": "Storytelling segment about shooting a music video in Thailand with dynamic photo cutaways in the panels."
+     }
+    ],
+    "first_2s": "A multi-panel podcast grid view with dynamic animated captions highlighting conversation in Hindi.",
+    "hook_mechanic": "Curiosity gap created by asking about daily routines without work in Dubai, paired with rapid multi-angle visual cuts.",
+    "graphics_style": "High-contrast color grading, neon accents, rapid photo and video cutaways inside the grid panels.",
+    "caption_style": "Bold, centered, yellow and white word-by-word highlighted subtitles with a black drop shadow using a sans-serif typeface.",
+    "cuts_per_10s": 6.5,
+    "sound": "Interview voiceover in Hindi with upbeat background rhythm and sound effect swooshes on cuts.",
+    "why_it_holds": "Constant visual change across four panels keeps the viewer's eyes scanning, preventing drop-off.",
+    "fits_podcast_clips": true,
+    "animation_idea": "A 3D animated map showing a flight path from Delhi to Bangkok, zooming in with neon markers when specific locations and numbers of models are mentioned.",
+    "headline_pattern": "CREDIT: RHEA CHAKRABORTY in small white uppercase at the top center throughout the video.",
+    "look": "Proxima Nova font, white and yellow text #FFD700 on dark desaturated background, bold black outlines.",
+    "recipe": "split for 218 seconds with alternating guest closeups and B-roll cutaways."
+   }
+  },
+  {
+   "id": "9zUBfQpFAAY",
+   "url": "https://www.youtube.com/shorts/9zUBfQpFAAY",
+   "title": "Motivation, self-improvement, inspiration, knowledge,  youngsters ..#motivation #shorts",
+   "channel": "Digital Jungle King",
+   "niche": "self improvement",
+   "views": 2183783,
+   "subs": 3650,
+   "age_days": 5.7,
+   "duration": 49,
+   "outlier": 6357.7,
+   "analysis": {
+    "format_name": "Split-Screen Storyteller with Animated Parable",
+    "one_line": "An inspiring parable about an eagle raised by chickens, delivered in a split-screen layout with classic anime-style illustrations on top and the narrator on bottom.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 49.0,
+      "layout": "split",
+      "what": "Top half shows animated story illustrations with Hindi subtitles. Bottom half shows the narrator wearing headphones speaking directly to camera."
+     }
+    ],
+    "first_2s": "An eagle's egg falls into a chicken coop, hatches among chicks, and grows up acting like a chicken while the narrator speaks.",
+    "hook_mechanic": "Visual curiosity of an eagle egg among chicken eggs combined with the dramatic storytelling voice of the narrator.",
+    "graphics_style": "Vintage comic book/anime aesthetic, hand-drawn look, earthy warm color palette with muted browns, oranges, and yellows.",
+    "caption_style": "Classic burnt yellow sans-serif font centered on screen, displaying one or two words at a time with subtle bounce animation.",
+    "cuts_per_10s": 2.5,
+    "sound": "Warm narrative voiceover with ambient background music building emotional tension.",
+    "why_it_holds": "The emotional parable format combined with split-screen engagement keeps viewers watching to see the moral lesson.",
+    "fits_podcast_clips": false,
+    "animation_idea": "An egg sliding from a cliff edge into a chicken coop, illustrating the premise of environment shaping destiny.",
+    "headline_pattern": "No text headline used; narrative voice sets the hook immediately.",
+    "look": "Font: Montserrat (Bold Sans-Serif). Colors: #F5DEB3 (Yellow text), #333333 (Dark background). No emojis used.",
+    "recipe": "split top: animated illustration video; bottom: speaker_full"
+   }
+  },
+  {
+   "id": "_ihghltSrZc",
+   "url": "https://www.youtube.com/shorts/_ihghltSrZc",
+   "title": "The Psychological Horror Hidden Inside The Panopticon \ud83d\ude33\ud83d\udd12 #shorts",
+   "channel": "Ak Facts Yt",
+   "niche": "psychology facts",
+   "views": 6064154,
+   "subs": 27600,
+   "age_days": 5.8,
+   "duration": 97,
+   "outlier": 6298.5,
+   "analysis": {
+    "format_name": "Educational 3D Animation Breakdown",
+    "one_line": "A fast-paced 3D animated explainer detailing the architecture of a panopticon prison.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.0,
+      "layout": "graphic_full",
+      "what": "3D prison scene with inmates in orange jumpsuits milling around"
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 8.0,
+      "layout": "graphic_full",
+      "what": "Animation showing cells multiplying into rows and a title card appearing"
+     },
+     {
+      "from_s": 8.0,
+      "to_s": 13.0,
+      "layout": "graphic_full",
+      "what": "Guards appearing outside each cell in a long corridor"
+     },
+     {
+      "from_s": 13.0,
+      "to_s": 22.0,
+      "layout": "graphic_full",
+      "what": "Cells forming a circle around a central watchtower"
+     },
+     {
+      "from_s": 22.0,
+      "to_s": 32.0,
+      "layout": "graphic_full",
+      "what": "Close-up of cell windows with backlighting effect"
+     },
+     {
+      "from_s": 32.0,
+      "to_s": 47.0,
+      "layout": "graphic_full",
+      "what": "Blinds closing on tower windows and guards walking"
+     },
+     {
+      "from_s": 47.0,
+      "to_s": 55.0,
+      "layout": "graphic_full",
+      "what": "Guard drinking coffee and walking out to face inmates"
+     },
+     {
+      "from_s": 55.0,
+      "to_s": 103.0,
+      "layout": "graphic_full",
+      "what": "Metal pipes extending from tower to cells as intercoms"
+     },
+     {
+      "from_s": 103.0,
+      "to_s": 115.0,
+      "layout": "graphic_full",
+      "what": "Walls extending to create solitary confinement"
+     },
+     {
+      "from_s": 115.0,
+      "to_s": 130.0,
+      "layout": "graphic_full",
+      "what": "Inmate running through double security gates (Sally Port)"
+     },
+     {
+      "from_s": 130.0,
+      "to_s": 136.0,
+      "layout": "graphic_full",
+      "what": "Real historical photo of model prison and final zoom-out"
+     }
+    ],
+    "first_2s": "A crowded 3D prison floor with hundreds of inmates in orange jumpsuits pacing inside a massive hall.",
+    "hook_mechanic": "Poses a hypothetical engineering problem (how to watch 1,000 prisoners with 1 guard) with immediate 3D visualization.",
+    "graphics_style": "Clean 3D isometric and perspective animation in Blender style, featuring realistic textures like concrete, steel bars, and orange jumpsuits, with vibrant natural lighting and shadows.",
+    "caption_style": "Minimalist Hindi captions displayed centrally with high contrast, bold white and yellow lettering, and clean sans-serif font.",
+    "cuts_per_10s": 3.5,
+    "sound": "Enigmatic documentary background track with crisp mechanical sound effects for cell doors, footsteps, and pipe intercoms, paired with an engaging Hindi voiceover.",
+    "why_it_holds": "Constant visual transformation keeps the viewer hooked as every new problem introduces a clever architectural solution.",
+    "fits_podcast_clips": false,
+    "animation_idea": "A circular array of cells sprouting outward from a central rotating watchtower as animated laser sight lines sweep across every doorway simultaneously.",
+    "headline_pattern": "Single bold words appearing on screen in uppercase serif font for emphasis (e.g., JAIL, WATCHTOWER, PARANOIA).",
+    "look": "Font: Montserrat Bold, Colors: #FFA500 (orange), #333333 (dark gray), #D2B48C (tan), crisp drop shadows, no emojis.",
+    "recipe": "graphic_full (problem setup) -> graphic_full (architectural solution) -> graphic_full (zoom-out reveal)."
+   }
+  },
+  {
+   "id": "7W_8hXdY0Wo",
+   "url": "https://www.youtube.com/shorts/7W_8hXdY0Wo",
+   "title": "Could the Worst Squad Rob a Bank?",
+   "channel": "Story Fuel",
+   "niche": "history animation",
+   "views": 1206810,
+   "subs": 13900,
+   "age_days": 1.6,
+   "duration": 63,
+   "outlier": 6249.0
+  },
+  {
+   "id": "M0v05PZ9dsg",
+   "url": "https://www.youtube.com/shorts/M0v05PZ9dsg",
+   "title": "Never Run From A Fallen Power Line",
+   "channel": "Jim's Survival Guide",
+   "niche": "science explained",
+   "views": 5980437,
+   "subs": 6450,
+   "age_days": 13.5,
+   "duration": 44,
+   "outlier": 5502.0
+  },
+  {
+   "id": "ZD8_pQQb0wQ",
+   "url": "https://www.youtube.com/shorts/ZD8_pQQb0wQ",
+   "title": "Business Vs Job \ud83d\ude33\ud83d\udcaa\ud83c\udffb #selfimprovement #lifeisbutadream #nothingimposibleinthisworld #shorts #ytshorts",
+   "channel": "TaIk-Motivation",
+   "niche": "self improvement",
+   "views": 1384376,
+   "subs": 1580,
+   "age_days": 7.2,
+   "duration": 27,
+   "outlier": 4853.5
+  },
+  {
+   "id": "H6hyrQUXMkU",
+   "url": "https://www.youtube.com/shorts/H6hyrQUXMkU",
+   "title": "Obsession vs Motivation vs Discipline vs Talent vs Ego: 500 Push-Up Challenge \ud83d\udcaa #shorts",
+   "channel": "Shadow of the Self",
+   "niche": "self improvement",
+   "views": 2277147,
+   "subs": 2790,
+   "age_days": 9.0,
+   "duration": 35,
+   "outlier": 4805.5
+  },
+  {
+   "id": "DABxbg428sA",
+   "url": "https://www.youtube.com/shorts/DABxbg428sA",
+   "title": "\ud83d\udd25 Belly Fat & Thigh Workout | Easy Exercises at Home | Daily Fitness RoutineBellyWorkout",
+   "channel": "Meenu Fit Life Official\u2665\ufe0f",
+   "niche": "fitness tips",
+   "views": 3754186,
+   "subs": 8500,
+   "age_days": 8.7,
+   "duration": 24,
+   "outlier": 4705.2
+  },
+  {
+   "id": "OdXSUNqKkn4",
+   "url": "https://www.youtube.com/shorts/OdXSUNqKkn4",
+   "title": "Never Give Up \ud83d\udcaf\ud83d\udd25 |#nevergiveup #ssccgl #motivation #hardwork #shorts #viral #upsc #upscaspirants",
+   "channel": "Amit CGL Mission",
+   "niche": "motivation speech",
+   "views": 4412585,
+   "subs": 25600,
+   "age_days": 5.9,
+   "duration": 24,
+   "outlier": 4659.1
+  },
+  {
+   "id": "v7Lhfu1VMNI",
+   "url": "https://www.youtube.com/shorts/v7Lhfu1VMNI",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "SINA Funny ",
+   "niche": "fitness tips",
+   "views": 2537161,
+   "subs": 16400,
+   "age_days": 4.3,
+   "duration": 10,
+   "outlier": 4558.4
+  },
+  {
+   "id": "4cG24Mrxe8s",
+   "url": "https://www.youtube.com/shorts/4cG24Mrxe8s",
+   "title": "Kitne Ghante Gamer Khelte hai #rajshamani #podcastclips #scout #gamers  #billgates",
+   "channel": "Podcast Peak",
+   "niche": "podcast clips",
+   "views": 1715473,
+   "subs": 234,
+   "age_days": 12.0,
+   "duration": 67,
+   "outlier": 4506.8
+  },
+  {
+   "id": "UjXxWtYbz3c",
+   "url": "https://www.youtube.com/shorts/UjXxWtYbz3c",
+   "title": "Are AI powered toys safe for kids?",
+   "channel": "The AI Race",
+   "niche": "AI tools",
+   "views": 1071088,
+   "subs": 5260,
+   "age_days": 3.5,
+   "duration": 171,
+   "outlier": 4276.8
+  },
+  {
+   "id": "iqnj432fVk8",
+   "url": "https://www.youtube.com/shorts/iqnj432fVk8",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 1855919,
+   "subs": 12100,
+   "age_days": 4.3,
+   "duration": 10,
+   "outlier": 3919.2
+  },
+  {
+   "id": "f1ud5yFOYHw",
+   "url": "https://www.youtube.com/shorts/f1ud5yFOYHw",
+   "title": "Subah Uthte Hi Aisa Kyun Hota Hai? \ud83e\udd14 Science Explained in 3D #shorts",
+   "channel": "The Fizay",
+   "niche": "science explained",
+   "views": 1553165,
+   "subs": 1340,
+   "age_days": 11.1,
+   "duration": 62,
+   "outlier": 3825.2
+  },
+  {
+   "id": "66035ifcta4",
+   "url": "https://www.youtube.com/shorts/66035ifcta4",
+   "title": "Iphone Ai's Created Their Own Language!? ft. Jumpers Jump",
+   "channel": "MadHubz",
+   "niche": "AI tools",
+   "views": 2695791,
+   "subs": 30900,
+   "age_days": 4.4,
+   "duration": 30,
+   "outlier": 3455.7
+  },
+  {
+   "id": "pnFEbprEXvo",
+   "url": "https://www.youtube.com/shorts/pnFEbprEXvo",
+   "title": "Jaldi se aajao \ud83d\ude05#shorts #typography #shyari #shortsfeed #youtubeshorts",
+   "channel": "typography shyari",
+   "niche": "kinetic typography shorts",
+   "views": 212700,
+   "subs": 1000,
+   "age_days": 2.2,
+   "duration": 12,
+   "outlier": 3003.5
+  },
+  {
+   "id": "1u_Kv9cJeI8",
+   "url": "https://www.youtube.com/shorts/1u_Kv9cJeI8",
+   "title": "Bro has A Golden Heart \ud83e\udd79 #mindset #selfimprovement #motivation #discipline",
+   "channel": "Zaxkai Remix",
+   "niche": "self improvement",
+   "views": 8783837,
+   "subs": 50700,
+   "age_days": 13.2,
+   "duration": 56,
+   "outlier": 2954.5
+  },
+  {
+   "id": "a_0yAIenuNE",
+   "url": "https://www.youtube.com/shorts/a_0yAIenuNE",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "Sina Survival",
+   "niche": "fitness tips",
+   "views": 4305513,
+   "subs": 12100,
+   "age_days": 13.6,
+   "duration": 9,
+   "outlier": 2869.9
+  },
+  {
+   "id": "G8_HVLtYpxw",
+   "url": "https://www.youtube.com/shorts/G8_HVLtYpxw",
+   "title": "Motivation vs Discipline vs Obsession vs Self-Belief \ud83d\udd25 | 365 Days of Progress #motivation",
+   "channel": "\ud835\udc14\ud835\udc27\ud835\udc10\ud835\udc2e\ud835\udc22\ud835\udc2d",
+   "niche": "self improvement",
+   "views": 1629959,
+   "subs": 3880,
+   "age_days": 9.4,
+   "duration": 51,
+   "outlier": 2777.1
+  },
+  {
+   "id": "CzoTLNTc8I4",
+   "url": "https://www.youtube.com/shorts/CzoTLNTc8I4",
+   "title": "Shane Gillis Set Up Matt McCusker \ud83d\ude2d\ud83e\udd23",
+   "channel": "DOG SQUAD COMEDY",
+   "niche": "podcast clips",
+   "views": 2194062,
+   "subs": 27600,
+   "age_days": 4.8,
+   "duration": 14,
+   "outlier": 2772.7
+  },
+  {
+   "id": "9niWCbkxluc",
+   "url": "https://www.youtube.com/shorts/9niWCbkxluc",
+   "title": "Napoleon's impossible war \u2694\ufe0f #france #history #shorts",
+   "channel": "NoTCountryballTF ",
+   "niche": "history animation",
+   "views": 3910123,
+   "subs": 12000,
+   "age_days": 13.6,
+   "duration": 21,
+   "outlier": 2617.5
+  },
+  {
+   "id": "-E4GodLqPa4",
+   "url": "https://www.youtube.com/shorts/-E4GodLqPa4",
+   "title": "Shah Rukh Khan Rejected Lungi Dance? Honey Singh Tells the Full Story",
+   "channel": "PODOTIC",
+   "niche": "podcast clips",
+   "views": 904051,
+   "subs": 1600,
+   "age_days": 8.8,
+   "duration": 149,
+   "outlier": 2565.0
+  },
+  {
+   "id": "sNnhc9MDX98",
+   "url": "https://www.youtube.com/shorts/sNnhc9MDX98",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "SINA Funny ",
+   "niche": "fitness tips",
+   "views": 2057920,
+   "subs": 16400,
+   "age_days": 6.3,
+   "duration": 9,
+   "outlier": 2532.1
+  },
+  {
+   "id": "ZAKjdyVaYLQ",
+   "url": "https://www.youtube.com/shorts/ZAKjdyVaYLQ",
+   "title": "Why the Mongols Never Conquered India\uff1f #animation #history #americanhistory",
+   "channel": "Empire Snacks",
+   "niche": "history animation",
+   "views": 1980077,
+   "subs": 3720,
+   "age_days": 12.9,
+   "duration": 142,
+   "outlier": 2521.5
+  },
+  {
+   "id": "A6ZFWOFwgTo",
+   "url": "https://www.youtube.com/shorts/A6ZFWOFwgTo",
+   "title": "The Progress of the Bugatti tower in #dubai #realestate",
+   "channel": "Muller & Co. Real Estate Brokers in Dubai",
+   "niche": "real estate",
+   "views": 837186,
+   "subs": 2350,
+   "age_days": 7.4,
+   "duration": 14,
+   "outlier": 2329.7
+  },
+  {
+   "id": "fO6r2OzCnxQ",
+   "url": "https://www.youtube.com/shorts/fO6r2OzCnxQ",
+   "title": "Safe or not safe?",
+   "channel": "Natalia Nasonova",
+   "niche": "real estate",
+   "views": 2818537,
+   "subs": 9310,
+   "age_days": 12.7,
+   "duration": 65,
+   "outlier": 2307.2
+  },
+  {
+   "id": "-FVLwbKGs4A",
+   "url": "https://www.youtube.com/shorts/-FVLwbKGs4A",
+   "title": "Bad, Good, Great. AI tools edition\u2728\ud83c\udf89\ud83d\udd25",
+   "channel": "Market Smart With Sahil",
+   "niche": "AI tools",
+   "views": 1223273,
+   "subs": 1540,
+   "age_days": 13.9,
+   "duration": 17,
+   "outlier": 2249.9
+  },
+  {
+   "id": "d2rfykydnAk",
+   "url": "https://www.youtube.com/shorts/d2rfykydnAk",
+   "title": "Feline Fitness Tips #cat #meowbroisnewbie #petshub#pets #cute #cutecat #funny",
+   "channel": "SINA Funny ",
+   "niche": "fitness tips",
+   "views": 1536955,
+   "subs": 16400,
+   "age_days": 5.3,
+   "duration": 10,
+   "outlier": 2244.8
+  },
+  {
+   "id": "YvAFncPRNwA",
+   "url": "https://www.youtube.com/shorts/YvAFncPRNwA",
+   "title": "Bro Is On Another Level \ud83d\udc80 #mindset #selfimprovement #motivation #discipline",
+   "channel": "Zaxkai Remix",
+   "niche": "self improvement",
+   "views": 3923309,
+   "subs": 50700,
+   "age_days": 8.2,
+   "duration": 14,
+   "outlier": 2124.7
+  },
+  {
+   "id": "W9waeXugdAw",
+   "url": "https://www.youtube.com/shorts/W9waeXugdAw",
+   "title": "#KCR \u0c1a\u0c46\u0c2a\u0c4d\u0c2a\u0c3f\u0c28 \u0c1c\u0c40\u0c35\u0c3f\u0c24 \u0c38\u0c24\u0c4d\u0c2f\u0c02 | KCR Inspirational Speech | #telugushorts",
+   "channel": "bobby nalla",
+   "niche": "motivation speech",
+   "views": 2289458,
+   "subs": 6770,
+   "age_days": 13.8,
+   "duration": 119,
+   "outlier": 2010.0
+  },
+  {
+   "id": "quJsALsgJvk",
+   "url": "https://www.youtube.com/shorts/quJsALsgJvk",
+   "title": "3 Crazy Money Saving Painting Tips \ud83d\ude31 #shorts",
+   "channel": "Artsy Fiza",
+   "niche": "money tips",
+   "views": 1029355,
+   "subs": 13400,
+   "age_days": 4.9,
+   "duration": 38,
+   "outlier": 1816.7
+  },
+  {
+   "id": "jhV3ID6pdOk",
+   "url": "https://www.youtube.com/shorts/jhV3ID6pdOk",
+   "title": "If youre the youngest daughter how accurate was this Comment BABY GIRL.",
+   "channel": "Sibling Mind",
+   "niche": "psychology facts",
+   "views": 1136212,
+   "subs": 3770,
+   "age_days": 10.2,
+   "duration": 69,
+   "outlier": 1805.9
+  },
+  {
+   "id": "pY9aembZoo8",
+   "url": "https://www.youtube.com/shorts/pY9aembZoo8",
+   "title": "Could the Worst Squad Cross the Mexican Border?",
+   "channel": "Story Fuel",
+   "niche": "history animation",
+   "views": 1141656,
+   "subs": 13900,
+   "age_days": 5.6,
+   "duration": 66,
+   "outlier": 1717.5
+  }
+ ],
+ "watched": [
+  {
+   "id": "FU2Gkq_dDVI",
+   "url": "https://www.youtube.com/shorts/FU2Gkq_dDVI",
+   "title": "Mindset Is Everything#mindset#selfimprovement#motivation",
+   "channel": "Story ka Safar 5959",
+   "niche": "self improvement",
+   "views": 1985750,
+   "subs": 727,
+   "age_days": 1.3,
+   "duration": 13,
+   "outlier": 49048.3,
+   "analysis": {
+    "format_name": "Cinematic Dialogue with Motivational Overlay",
+    "one_line": "A cinematic movie scene split with a motivational quote poster on top while a man repeats positive affirmations and a woman reacts.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 12.0,
+      "layout": "split",
+      "what": "Top half shows a static poster with motivational lines and Dr. A.P.J. Abdul Kalam's picture. Bottom half shows a man closing his eyes and reciting affirmations, with a woman watching him."
+     }
+    ],
+    "first_2s": "A split screen showing a poster reading 'SPEAK 5 LINES TO YOURSELF EVERY MORNING' on top and a man saying 'I'm the best' on bottom with animated captions.",
+    "hook_mechanic": "Visual juxtaposition of an earnest morning affirmation poster with a dramatic cinematic scene, creating immediate intrigue about the interaction.",
+    "graphics_style": "Real-world poster graphic on top half with yellow background, red and black text, and a portrait photo.",
+    "caption_style": "White bold sans-serif text with black outline centered on screen, word-by-word highlight animation in yellow, accompanied by matching emojis like \ud83d\udcaa and \ud83d\udd25.",
+    "cuts_per_10s": 0.0,
+    "sound": "Cinematic dramatic background music with gentle breathing or ambient tone, paired with a male voiceover delivering affirmations.",
+    "why_it_holds": "The combination of cinematic storytelling, relatable morning ritual humor, and emotional music keeps viewers engaged until the punchline or interaction resolves.",
+    "fits_podcast_clips": false,
+    "animation_idea": "A digital pointer box highlights each line on the poster one by one in sync with the spoken affirmations, glowing in yellow (#FFD700).",
+    "headline_pattern": "Morning assembly.... centered in black pill background with white text, staying on screen for the first 3 seconds.",
+    "look": "Font: Montserrat. Colors: White (#FFFFFF), Yellow (#FFD700), Black (#000000), Red (#FF0000). Emojis used for visual emphasis.",
+    "recipe": "split"
+   }
+  },
+  {
+   "id": "4F-XwPa0FQQ",
+   "url": "https://www.youtube.com/shorts/4F-XwPa0FQQ",
+   "title": "What Happens When a Train Travels at 320 km/h? \ud83d\ude84 | Explained",
+   "channel": "Explainary",
+   "niche": "science explained",
+   "views": 4300337,
+   "subs": 6110,
+   "age_days": 5.0,
+   "duration": 151,
+   "outlier": 10980.0,
+   "analysis": {
+    "format_name": "Animated Educational Explainer",
+    "one_line": "An engaging 3D animated explainer detailing the engineering marvels and safety mechanics of bullet trains.",
+    "segments": [
+     {
+      "from_s": 0,
+      "to_s": 8,
+      "layout": "graphic_full",
+      "what": "Introduction to bullet train speed and travel time comparison against normal trains."
+     },
+     {
+      "from_s": 8,
+      "to_s": 52,
+      "layout": "graphic_full",
+      "what": "Engineering solutions for high-speed tracks: removing stones, welding rails, elevated pillars, and gentle turns."
+     },
+     {
+      "from_s": 52,
+      "to_s": 102,
+      "layout": "graphic_full",
+      "what": "Cabin signaling, automatic brakes, tunnels, and tunnel boom aerodynamic solutions."
+     },
+     {
+      "from_s": 102,
+      "to_s": 165,
+      "layout": "graphic_full",
+      "what": "Kingfisher inspired nose design, pantograph comb teeth, and airtight coach construction."
+     },
+     {
+      "from_s": 165,
+      "to_s": 231,
+      "layout": "graphic_full",
+      "what": "Earthquake safety measures with seismometers, automated power cuts, and conclusion."
+     }
+    ],
+    "first_2s": "A 3D green bullet train speeds across tracks with lime green text reading A train at 320 km/h...",
+    "hook_mechanic": "Posing a fast-paced speed comparison challenge that immediately highlights the extreme nature of bullet trains.",
+    "graphics_style": "Minimalist low-poly 3D style with vibrant green, blue, and white tones, clean vector interface overlays, and grid lines.",
+    "caption_style": "Large yellow highlighted key words appearing dynamically in sync with the Hindi voiceover narration.",
+    "cuts_per_10s": 3,
+    "sound": "Engaging Hindi voiceover with smooth sound effects matching train movement, wind rushes, and subtle background audio.",
+    "why_it_holds": "Fast progression of counter-intuitive engineering problems and elegant biological metaphors like kingfisher beaks keeps curiosity high.",
+    "fits_podcast_clips": false,
+    "animation_idea": "A 3D kingfisher bird diving into blue water with zero splash transitioning directly into a 15-meter aerodynamic bullet train nose smoothly cutting through air in a tunnel.",
+    "headline_pattern": "Top left small category indicator like THE LINE followed by a bold central yellow/white statement staying on screen for 2 to 4 seconds.",
+    "look": "Sans-serif geometric font similar to Montserrat or Roboto, color palette of electric lime #B4F8C4, dark navy #1A2B4C, and crisp white text with no heavy drop shadows.",
+    "recipe": "graphic_full throughout with continuous 3D animated problem-solution demonstrations narrated at a snappy pace."
+   }
+  },
+  {
+   "id": "4DUW_0CCQy4",
+   "url": "https://www.youtube.com/shorts/4DUW_0CCQy4",
+   "title": "Is nuclear the only way to save AI? \u2622\ufe0f #ai #nuclear #tech",
+   "channel": "LarkyMotion",
+   "niche": "AI tools",
+   "views": 1753280,
+   "subs": 3630,
+   "age_days": 2.9,
+   "duration": 73,
+   "outlier": 10012.4,
+   "analysis": {
+    "format_name": "Animated Explainer Short",
+    "one_line": "A fast-paced animated explainer revealing how tech giants are reviving abandoned nuclear power plants to fuel AI datacenters.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.0,
+      "layout": "graphic_full",
+      "what": "An animated cartoon character plugging a massive cable into a power substation with bold captions."
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 13.0,
+      "layout": "graphic_full",
+      "what": "3D animated aerial views of cooling towers, data centers, and a glowing Earth highlighting energy consumption."
+     },
+     {
+      "from_s": 13.0,
+      "to_s": 34.0,
+      "layout": "graphic_full",
+      "what": "Animated cartoon characters in a living room and office setting discussing nuclear keys and tech acquisitions."
+     },
+     {
+      "from_s": 34.0,
+      "to_s": 54.0,
+      "layout": "graphic_full",
+      "what": "Animated scenes showing phone calls, town reactions, and green energy fields contrasted with nuclear reactors."
+     },
+     {
+      "from_s": 54.0,
+      "to_s": 72.0,
+      "layout": "graphic_full",
+      "what": "Final sequence showing Three Mile Island coming back to life with characters smiling in front of the plant."
+     }
+    ],
+    "first_2s": "An animated cartoon character in a blue blazer plugs an oversized black cable into a high-voltage transformer while bold green text flashes 'TECH GIANTS ARE'.",
+    "hook_mechanic": "Presents a high-stakes paradox (AI needing massive power supplied by America's most feared nuclear disaster site) backed by high-production 3D animated visual metaphors.",
+    "graphics_style": "Vibrant 3D low-poly and cartoon vector animations with smooth camera pans, zoom-ins, and dynamic graphical overlays.",
+    "caption_style": "Dynamic word-by-word green kinetic typography with black outlines centered at the bottom of the screen.",
+    "cuts_per_10s": 4.5,
+    "sound": "Punchy sound effects (electricity buzz, explosions, ringing phone) layered beneath a driving, curious electronic background beat and crisp voiceover.",
+    "why_it_holds": "Rapid visual pacing, intriguing storytelling, smooth transitions between character scenes and macro data visualizations, and high production value keep viewers hooked.",
+    "fits_podcast_clips": false,
+    "animation_idea": "A 3D planet Earth spinning in space with North America lighting up in glowing orange dots that rapidly multiply until the whole continent glows as data centers demand power.",
+    "headline_pattern": "No headline card used; opens immediately with the core narrative hook in captions.",
+    "look": "Font is Montserrat ExtraBold, colors include electric green (#00FF66), dark charcoal (#1A1A1A), and vibrant sky blue (#3399FF), with clean drop shadows on text.",
+    "recipe": "graphic_full animation illustrating the voiceover narrative with rapid scene transitions and kinetic word-by-word captions."
+   }
+  },
+  {
+   "id": "BH923G_PuMw",
+   "url": "https://www.youtube.com/shorts/BH923G_PuMw",
+   "title": "He Walked 1,600 Miles for a Haircut \ud83d\ude2e\ud83d\udc87 #animation #history",
+   "channel": "Wobble Works",
+   "niche": "history animation",
+   "views": 3829150,
+   "subs": 758,
+   "age_days": 12.7,
+   "duration": 60,
+   "outlier": 9529.7,
+   "analysis": null
+  },
+  {
+   "id": "3kEIknpaAgM",
+   "url": "https://www.youtube.com/shorts/3kEIknpaAgM",
+   "title": "job vs business boss  #mindset #discipline #selfimprovement #motivation",
+   "channel": "Red Cap Mindset",
+   "niche": "self improvement",
+   "views": 3178525,
+   "subs": 5110,
+   "age_days": 5.4,
+   "duration": 10,
+   "outlier": 8180.0,
+   "analysis": {
+    "format_name": "Visual Metaphor Comparison Animation",
+    "one_line": "An animated split-screen comparing working a job versus owning a business using coin-sucking tubes.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 10.0,
+      "layout": "split",
+      "what": "Top panel shows a worker on a bicycle pumping coins into a boss who sucks them up; bottom panel shows the worker pumping coins into his own accumulating glass box."
+     }
+    ],
+    "first_2s": "A split screen showing two animated scenarios: 'JOB' with a boss absorbing a worker's coins, and 'BUSINESS' with the worker keeping the coins.",
+    "hook_mechanic": "Visual juxtaposition of two relatable financial concepts (Job vs Business) with dynamic animated money flow instantly creating curiosity.",
+    "graphics_style": "2D vector cartoon animation with smooth motion loops. Colors: dark teal background (#102030), gold coins (#FFD700), red cap (#FF0000).",
+    "caption_style": "No captions used; relies purely on visual storytelling and clear headline labels.",
+    "cuts_per_10s": 0,
+    "sound": "Upbeat electronic rhythm beat with sound effects matching the coin suction and bike movement.",
+    "why_it_holds": "The stark contrast between working for someone else versus working for yourself is instantly communicated through a satisfying, looping visual metaphor.",
+    "fits_podcast_clips": false,
+    "animation_idea": "Two parallel conveyor tubes connected to bicycle pedals; the top tube feeds an angry boss who swallows coins, while the bottom tube fills a transparent treasure chest that overflows with glowing gold coins.",
+    "headline_pattern": "JOB at the top left and BUSINESS below, bold white sans-serif uppercase text statically anchored.",
+    "look": "Font: Montserrat (Bold, Sans-Serif). Colors: Dark Teal (#0B192C), Gold (#FFD700), White (#FFFFFF), Red (#E63946). Clean vector style with subtle shadows.",
+    "recipe": "split"
+   }
+  },
+  {
+   "id": "OVVzBuYccLI",
+   "url": "https://www.youtube.com/shorts/OVVzBuYccLI",
+   "title": "Your Mistakes Are Making You Better#shortsX#mindset\u2764\ud83d\udd25 #success#selfimprovement#psychology",
+   "channel": "Abhishek editor ",
+   "niche": "self improvement",
+   "views": 1310869,
+   "subs": 10500,
+   "age_days": 1.9,
+   "duration": 28,
+   "outlier": 6866.3,
+   "analysis": {
+    "format_name": "Inspirational Metaphoric Montage",
+    "one_line": "A motivational montage comparing spoiled food items like cheese and wine becoming more valuable to human mistakes leading to perfection.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 1.5,
+      "layout": "graphic_full",
+      "what": "Foamy milk churning in a metal bucket"
+     },
+     {
+      "from_s": 1.5,
+      "to_s": 5.0,
+      "layout": "graphic_full",
+      "what": "A block of paneer cheese being sliced and pressed"
+     },
+     {
+      "from_s": 5.0,
+      "to_s": 9.5,
+      "layout": "graphic_full",
+      "what": "Large round cheese wheels being cut with a knife"
+     },
+     {
+      "from_s": 9.5,
+      "to_s": 12.0,
+      "layout": "graphic_full",
+      "what": "Yellow creamy paste poured into a baking tin"
+     },
+     {
+      "from_s": 12.0,
+      "to_s": 16.5,
+      "layout": "graphic_full",
+      "what": "Grape stomping in a giant tub and red wine poured into a glass"
+     },
+     {
+      "from_s": 16.5,
+      "to_s": 19.0,
+      "layout": "graphic_full",
+      "what": "A hand pointing at liquor bottles on a shelf"
+     },
+     {
+      "from_s": 19.0,
+      "to_s": 27.0,
+      "layout": "graphic_full",
+      "what": "Cinematic slow-motion cuts of confident men walking and a masked character graphic"
+     }
+    ],
+    "first_2s": "A foamy bucket of milk churning rapidly while text overlays read MISTEKS MAKE YOU BETTER.",
+    "hook_mechanic": "Visual curiosity hook showing everyday food transformation (milk to cheese) paired with a bold philosophical claim.",
+    "graphics_style": "High-contrast cinematic stock footage compilation with persistent header banner and glowing red text highlights.",
+    "caption_style": "Hindi voiceover with no active subtitles on screen, only a fixed red headline banner at the top and watermark at the bottom.",
+    "cuts_per_10s": 7.5,
+    "sound": "Dramatic Hindi voiceover with ambient pouring and liquid sounds, backed by an intense motivational cinematic beat.",
+    "why_it_holds": "Rapid pacing and satisfying macro food-processing visuals combined with a progressive metaphor keep the viewer guessing the final message.",
+    "fits_podcast_clips": false,
+    "animation_idea": "An animated SVG progress bar shaped like a milk bottle filling up and turning golden as it transforms into cheese, triggered by the line jab doodh phad jata hai.",
+    "headline_pattern": "MISTEKS MAKE YOU BETTER (White text with 'YOU' in bright red inside a red-bordered box at the top center, persistent throughout the video).",
+    "look": "Font: Montserrat Bold, Colors: #FFFFFF (White) and #FF3B30 (Red), Outline: Thin black drop shadow, Sticker: Bottom watermark ABHISHEK EDITOR.",
+    "recipe": "graphic_full cinematic stock footage clips showing step-by-step physical transformations matching a philosophical narrative voiceover, ending with alpha male motivational clips."
+   }
+  },
+  {
+   "id": "OhkN-53BS_4",
+   "url": "https://www.youtube.com/shorts/OhkN-53BS_4",
+   "title": "Aura Of Salman Khan \ud83d\udd25\u2620\ufe0f #misfithumans #podcast #trending #shorts",
+   "channel": "Reel stube",
+   "niche": "entrepreneur podcast",
+   "views": 152276,
+   "subs": 837,
+   "age_days": 0.7,
+   "duration": 37,
+   "outlier": 6754.2,
+   "analysis": {
+    "format_name": "Podcast Conspiracy Rant with B-Roll Intercut",
+    "one_line": "A fast-paced podcast discussion analyzing Bollywood star aura with intercut celebrity video clips and dynamic kinetic captions.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 4.0,
+      "layout": "speaker_full",
+      "what": "Host talking passionately with hand gestures while captions appear word-by-word."
+     },
+     {
+      "from_s": 4.0,
+      "to_s": 5.0,
+      "layout": "speaker_full",
+      "what": "Cut to guest nodding and listening in reaction."
+     },
+     {
+      "from_s": 5.0,
+      "to_s": 31.0,
+      "layout": "speaker_full",
+      "what": "Host continuing the conspiracy theory about celebrity careers being ruined."
+     },
+     {
+      "from_s": 31.0,
+      "to_s": 36.0,
+      "layout": "graphic_full",
+      "what": "Archival footage of Salman Khan walking with dramatic background music."
+     }
+    ],
+    "first_2s": "The host is mid-gesture speaking excitedly with a bold headline 'AURA OF SALMAN KHAN' and skull emojis pinned at the top.",
+    "hook_mechanic": "Bold sensationalist claim about famous actors losing their careers because of dating the same person, creating instant curiosity.",
+    "graphics_style": "Minimalistic upper title bar with fire and skull emojis, occasional archival video cutaways.",
+    "caption_style": "Large yellow and white text centered on screen, highlighted keyword animations synced to speech rhythm.",
+    "cuts_per_10s": 2.5,
+    "sound": "Punchy vocal delivery, engaging podcast studio audio with dramatic background trap music kicking in during the B-roll.",
+    "why_it_holds": "Constant motion through animated captions, quick speaker switches, and the anticipation of a celebrity gossip reveal.",
+    "fits_podcast_clips": true,
+    "animation_idea": "An animated timeline or domino effect graphic connecting actors falling down one by one as their names are mentioned.",
+    "headline_pattern": "AURA OF SALMAN KHAN \ud83d\udd25\u2620\ufe0f",
+    "look": "Font: Montserrat Bold, Colors: Yellow (#FFD700) and White (#FFFFFF) on dark blurred background, strong drop shadow.",
+    "recipe": "speaker_full for 4s, speaker_full reaction shot for 1s, speaker_full monologue for 25s, graphic_full b-roll for 5s."
+   }
+  },
+  {
+   "id": "QU7iAcUF2Ko",
+   "url": "https://www.youtube.com/shorts/QU7iAcUF2Ko",
+   "title": "Honey Singh Reveals His Real Dubai Daily Routine",
+   "channel": "PODOTIC",
+   "niche": "podcast clips",
+   "views": 1979091,
+   "subs": 1600,
+   "age_days": 7.5,
+   "duration": 139,
+   "outlier": 6576.5,
+   "analysis": {
+    "format_name": "Multi-Grid Podcast Interview with Visual B-Roll Mix",
+    "one_line": "A four-panel multi-camera podcast interview split screen with dynamic B-roll clips illustrating the speaker's stories.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.1,
+      "layout": "split",
+      "what": "Four-panel podcast split screen showing host and guest reacting and speaking."
+     },
+     {
+      "from_s": 2.1,
+      "to_s": 42.0,
+      "layout": "split",
+      "what": "Multi-angle podcast view featuring B-roll photos of Dubai cityscapes, luxury lifestyle, and studio sessions."
+     },
+     {
+      "from_s": 42.0,
+      "to_s": 128.0,
+      "layout": "split",
+      "what": "Fast-paced conversation continuing across the four grid panels with intermittent cutaways to music videos and throwback photos."
+     },
+     {
+      "from_s": 128.0,
+      "to_s": 218.0,
+      "layout": "split",
+      "what": "Storytelling segment about shooting a music video in Thailand with dynamic photo cutaways in the panels."
+     }
+    ],
+    "first_2s": "A multi-panel podcast grid view with dynamic animated captions highlighting conversation in Hindi.",
+    "hook_mechanic": "Curiosity gap created by asking about daily routines without work in Dubai, paired with rapid multi-angle visual cuts.",
+    "graphics_style": "High-contrast color grading, neon accents, rapid photo and video cutaways inside the grid panels.",
+    "caption_style": "Bold, centered, yellow and white word-by-word highlighted subtitles with a black drop shadow using a sans-serif typeface.",
+    "cuts_per_10s": 6.5,
+    "sound": "Interview voiceover in Hindi with upbeat background rhythm and sound effect swooshes on cuts.",
+    "why_it_holds": "Constant visual change across four panels keeps the viewer's eyes scanning, preventing drop-off.",
+    "fits_podcast_clips": true,
+    "animation_idea": "A 3D animated map showing a flight path from Delhi to Bangkok, zooming in with neon markers when specific locations and numbers of models are mentioned.",
+    "headline_pattern": "CREDIT: RHEA CHAKRABORTY in small white uppercase at the top center throughout the video.",
+    "look": "Proxima Nova font, white and yellow text #FFD700 on dark desaturated background, bold black outlines.",
+    "recipe": "split for 218 seconds with alternating guest closeups and B-roll cutaways."
+   }
+  },
+  {
+   "id": "9zUBfQpFAAY",
+   "url": "https://www.youtube.com/shorts/9zUBfQpFAAY",
+   "title": "Motivation, self-improvement, inspiration, knowledge,  youngsters ..#motivation #shorts",
+   "channel": "Digital Jungle King",
+   "niche": "self improvement",
+   "views": 2183783,
+   "subs": 3650,
+   "age_days": 5.7,
+   "duration": 49,
+   "outlier": 6357.7,
+   "analysis": {
+    "format_name": "Split-Screen Storyteller with Animated Parable",
+    "one_line": "An inspiring parable about an eagle raised by chickens, delivered in a split-screen layout with classic anime-style illustrations on top and the narrator on bottom.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 49.0,
+      "layout": "split",
+      "what": "Top half shows animated story illustrations with Hindi subtitles. Bottom half shows the narrator wearing headphones speaking directly to camera."
+     }
+    ],
+    "first_2s": "An eagle's egg falls into a chicken coop, hatches among chicks, and grows up acting like a chicken while the narrator speaks.",
+    "hook_mechanic": "Visual curiosity of an eagle egg among chicken eggs combined with the dramatic storytelling voice of the narrator.",
+    "graphics_style": "Vintage comic book/anime aesthetic, hand-drawn look, earthy warm color palette with muted browns, oranges, and yellows.",
+    "caption_style": "Classic burnt yellow sans-serif font centered on screen, displaying one or two words at a time with subtle bounce animation.",
+    "cuts_per_10s": 2.5,
+    "sound": "Warm narrative voiceover with ambient background music building emotional tension.",
+    "why_it_holds": "The emotional parable format combined with split-screen engagement keeps viewers watching to see the moral lesson.",
+    "fits_podcast_clips": false,
+    "animation_idea": "An egg sliding from a cliff edge into a chicken coop, illustrating the premise of environment shaping destiny.",
+    "headline_pattern": "No text headline used; narrative voice sets the hook immediately.",
+    "look": "Font: Montserrat (Bold Sans-Serif). Colors: #F5DEB3 (Yellow text), #333333 (Dark background). No emojis used.",
+    "recipe": "split top: animated illustration video; bottom: speaker_full"
+   }
+  },
+  {
+   "id": "_ihghltSrZc",
+   "url": "https://www.youtube.com/shorts/_ihghltSrZc",
+   "title": "The Psychological Horror Hidden Inside The Panopticon \ud83d\ude33\ud83d\udd12 #shorts",
+   "channel": "Ak Facts Yt",
+   "niche": "psychology facts",
+   "views": 6064154,
+   "subs": 27600,
+   "age_days": 5.8,
+   "duration": 97,
+   "outlier": 6298.5,
+   "analysis": {
+    "format_name": "Educational 3D Animation Breakdown",
+    "one_line": "A fast-paced 3D animated explainer detailing the architecture of a panopticon prison.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.0,
+      "layout": "graphic_full",
+      "what": "3D prison scene with inmates in orange jumpsuits milling around"
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 8.0,
+      "layout": "graphic_full",
+      "what": "Animation showing cells multiplying into rows and a title card appearing"
+     },
+     {
+      "from_s": 8.0,
+      "to_s": 13.0,
+      "layout": "graphic_full",
+      "what": "Guards appearing outside each cell in a long corridor"
+     },
+     {
+      "from_s": 13.0,
+      "to_s": 22.0,
+      "layout": "graphic_full",
+      "what": "Cells forming a circle around a central watchtower"
+     },
+     {
+      "from_s": 22.0,
+      "to_s": 32.0,
+      "layout": "graphic_full",
+      "what": "Close-up of cell windows with backlighting effect"
+     },
+     {
+      "from_s": 32.0,
+      "to_s": 47.0,
+      "layout": "graphic_full",
+      "what": "Blinds closing on tower windows and guards walking"
+     },
+     {
+      "from_s": 47.0,
+      "to_s": 55.0,
+      "layout": "graphic_full",
+      "what": "Guard drinking coffee and walking out to face inmates"
+     },
+     {
+      "from_s": 55.0,
+      "to_s": 103.0,
+      "layout": "graphic_full",
+      "what": "Metal pipes extending from tower to cells as intercoms"
+     },
+     {
+      "from_s": 103.0,
+      "to_s": 115.0,
+      "layout": "graphic_full",
+      "what": "Walls extending to create solitary confinement"
+     },
+     {
+      "from_s": 115.0,
+      "to_s": 130.0,
+      "layout": "graphic_full",
+      "what": "Inmate running through double security gates (Sally Port)"
+     },
+     {
+      "from_s": 130.0,
+      "to_s": 136.0,
+      "layout": "graphic_full",
+      "what": "Real historical photo of model prison and final zoom-out"
+     }
+    ],
+    "first_2s": "A crowded 3D prison floor with hundreds of inmates in orange jumpsuits pacing inside a massive hall.",
+    "hook_mechanic": "Poses a hypothetical engineering problem (how to watch 1,000 prisoners with 1 guard) with immediate 3D visualization.",
+    "graphics_style": "Clean 3D isometric and perspective animation in Blender style, featuring realistic textures like concrete, steel bars, and orange jumpsuits, with vibrant natural lighting and shadows.",
+    "caption_style": "Minimalist Hindi captions displayed centrally with high contrast, bold white and yellow lettering, and clean sans-serif font.",
+    "cuts_per_10s": 3.5,
+    "sound": "Enigmatic documentary background track with crisp mechanical sound effects for cell doors, footsteps, and pipe intercoms, paired with an engaging Hindi voiceover.",
+    "why_it_holds": "Constant visual transformation keeps the viewer hooked as every new problem introduces a clever architectural solution.",
+    "fits_podcast_clips": false,
+    "animation_idea": "A circular array of cells sprouting outward from a central rotating watchtower as animated laser sight lines sweep across every doorway simultaneously.",
+    "headline_pattern": "Single bold words appearing on screen in uppercase serif font for emphasis (e.g., JAIL, WATCHTOWER, PARANOIA).",
+    "look": "Font: Montserrat Bold, Colors: #FFA500 (orange), #333333 (dark gray), #D2B48C (tan), crisp drop shadows, no emojis.",
+    "recipe": "graphic_full (problem setup) -> graphic_full (architectural solution) -> graphic_full (zoom-out reveal)."
+   }
+  }
+ ],
+ "contrasts": [
+  {
+   "hit": "https://www.youtube.com/shorts/FU2Gkq_dDVI",
+   "hit_views": 1985750,
+   "flop": "https://www.youtube.com/shorts/rawWbjl698I",
+   "flop_views": 9,
+   "niche": "self improvement",
+   "hit_does": "The hit starts with high-energy movie footage, bold text overlays, and an immediate visual story about self-motivation.",
+   "flop_does": "The flop starts with a still, low-quality talking head shot of a man talking slowly in the dark.",
+   "difference_that_matters": "Visual dynamism and relatable narrative hook in the opening seconds versus a static, low-energy monologue.",
+   "rule": "Start every video with dynamic, high-engagement visual hooks and relatable content rather than a static talking head."
+  },
+  {
+   "hit": "https://www.youtube.com/shorts/4F-XwPa0FQQ",
+   "hit_views": 4300337,
+   "flop": "https://www.youtube.com/shorts/gv5ZRuT75J4",
+   "flop_views": 2315,
+   "niche": "science explained",
+   "hit_does": "Hooks the audience instantly with an aspirational speed benchmark (320 km/h) and turns the video into an interactive, fast-paced 'build-a-bullet-train' problem-solving challenge with visually dynamic engineering fixes.",
+   "flop_does": "Starts with a mundane waiting scenario at a railway crossing and structures the content like a static, text-heavy educational lecture featuring system design interview concepts and safety warnings.",
+   "difference_that_matters": "The hit frames complex engineering as an immersive, step-by-step gamified build journey, whereas the flop presents technical information as a slow, preachy procedural explanation.",
+   "rule": "Frame educational breakdowns as active, problem-solving build journeys rather than passive informational lectures."
+  },
+  {
+   "hit": "https://www.youtube.com/shorts/4DUW_0CCQy4",
+   "hit_views": 1753280,
+   "flop": "https://www.youtube.com/shorts/4IK4gblmvUw",
+   "flop_views": 1500,
+   "niche": "AI tools",
+   "hit_does": "The hit video starts with a dynamic, relatable hook (\"Tech giants are running out of power for AI\") and immediately introduces a high-stakes, controversial topic (restarting a nuclear plant tied to America's worst meltdown). It uses fast-paced, high-concept 3D visual storytelling to simplify complex geopolitical and industrial trends within the first few seconds.",
+   "flop_does": "The flop video starts with a niche corporate investigation premise (\"Nvidia's board is investigating whether its CEO was targeted by a Chinese spy\") that requires a lot of context and doesn't immediately hook a broad audience.",
+   "difference_that_matters": "The hit video tackles a universally understood looming crisis (AI power demand) with a dramatic hook (restarting the Three Mile Island nuclear disaster), whereas the flop focuses on a corporate espionage rumor about a specific chip company that lacks immediate, everyday relevance.",
+   "rule": "Frame your topic around a massive, universally recognized trend with high-stakes human or societal impact in the first 2 seconds, rather than leading with niche corporate intrigue."
+  }
+ ],
+ "rivals": [
+  {
+   "campaign": "boxabl",
+   "id": "k-vO0dfW1ic",
+   "url": "https://www.youtube.com/shorts/k-vO0dfW1ic",
+   "title": "Joe Rogan couldn't believe WHAT HE JUST HEARD \ud83d\ude28 @BOXABL",
+   "channel": "Vancent",
+   "views": 104927,
+   "duration": 22,
+   "published": "2026-12-02",
+   "analysis": {
+    "format_name": "Podcast B-Roll Intercut with Reaction Stock",
+    "one_line": "A podcast clip featuring a billionaire talking about an innovative company, intercut with B-roll of the product and reaction memes to boost engagement.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 1.0,
+      "layout": "speaker_full",
+      "what": "Joe Rogan on his podcast talking."
+     },
+     {
+      "from_s": 1.0,
+      "to_s": 2.0,
+      "layout": "other",
+      "what": "Meme reaction video of a shocked person."
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 6.0,
+      "layout": "speaker_full",
+      "what": "Guest speaking about Boxable."
+     },
+     {
+      "from_s": 6.0,
+      "to_s": 9.0,
+      "layout": "graphic_full",
+      "what": "B-roll of the interior of a tiny home."
+     },
+     {
+      "from_s": 9.0,
+      "to_s": 10.0,
+      "layout": "speaker_full",
+      "what": "Guest continuing the story."
+     },
+     {
+      "from_s": 10.0,
+      "to_s": 13.0,
+      "layout": "graphic_full",
+      "what": "B-roll of factory assembly line."
+     },
+     {
+      "from_s": 13.0,
+      "to_s": 18.0,
+      "layout": "speaker_full",
+      "what": "Guest explaining the production line negotiation."
+     },
+     {
+      "from_s": 18.0,
+      "to_s": 22.0,
+      "layout": "graphic_full",
+      "what": "B-roll of modular homes being installed outdoors."
+     }
+    ],
+    "first_2s": "Joe Rogan talking in studio, followed instantly by a viral shock-meme reaction clip to create immediate intrigue.",
+    "hook_mechanic": "Curiosity gap created by the headline text combined with a sudden shocking reaction clip in the first second.",
+    "graphics_style": "Minimalistic and contextual stock footage/images matching the spoken words.",
+    "caption_style": "Centralized single-word/phrase kinetic captions with bright green and white colors, black stroke, bouncing in as spoken.",
+    "cuts_per_10s": 7.0,
+    "sound": "Dynamic podcast audio with subtle sound effects on text pop-ins and transitions.",
+    "why_it_holds": "Rapid intercuts between the main speaker, B-roll visuals, and meme reactions prevent viewer fatigue.",
+    "fits_podcast_clips": true,
+    "animation_idea": "A 3D house model folding out like origami right when the modular home is mentioned, scaling up smoothly with CSS transitions.",
+    "headline_pattern": "Joe Rogan couldn't believe WHAT HE JUST HEARD \ud83d\ude32 (Top third, white and green text with emoji, stays on screen throughout the video)",
+    "look": "Font: Montserrat (Bold). Colors: #FFFFFF (White), #2ECC71 (Green), #000000 (Stroke). Heavy black drop shadow and outline on text.",
+    "recipe": "speaker_full -> other -> speaker_full -> graphic_full -> speaker_full"
+   }
+  },
+  {
+   "campaign": "boxabl",
+   "id": "PHjFvM5KtQw",
+   "url": "https://www.youtube.com/shorts/PHjFvM5KtQw",
+   "title": "Built Like a Tesla, Unfolds in Hours: Elon Musk\u2019s $50k Home \ud83e\udd2f @BOXABL",
+   "channel": "CompactHaven",
+   "views": 40398,
+   "duration": 46,
+   "published": "2026-12-05",
+   "analysis": {
+    "format_name": "product_profile",
+    "one_line": "Fast-paced, B-roll heavy breakdown of a viral product backed by a billionaire, pairing narrative hooks with rapid-fire visual proof.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 1.5,
+      "layout": "graphic_full",
+      "what": "Exterior shot of a crane lifting a white modular home container with bold yellow text overlay reading 'DUMB' blinking on screen."
+     },
+     {
+      "from_s": 1.5,
+      "to_s": 4.5,
+      "layout": "other",
+      "what": "Video clip of Elon Musk walking a red carpet in a tuxedo, transitioning to close-up gestures."
+     },
+     {
+      "from_s": 4.5,
+      "to_s": 10.5,
+      "layout": "split",
+      "what": "Top half shows modular home unfolding on-site; bottom half shows Elon Musk speaking in a podcast setup with microphone."
+     },
+     {
+      "from_s": 10.5,
+      "to_s": 14.0,
+      "layout": "graphic_full",
+      "what": "Aerial drone shot of Boxabl factory building, zooming in on manufacturing line and assembly processes."
+     },
+     {
+      "from_s": 14.0,
+      "to_s": 19.5,
+      "layout": "split",
+      "what": "Top half displays fully decorated cozy living room interior; bottom half shows factory assembly floor with American flag in background."
+     },
+     {
+      "from_s": 19.5,
+      "to_s": 30.5,
+      "layout": "graphic_full",
+      "what": "Sequence of B-roll clips: truck transporting wrapped Boxabl home, crane dropping foundation, and interior shots of kitchen, bathroom, and bedroom."
+     },
+     {
+      "from_s": 30.5,
+      "to_s": 45.0,
+      "layout": "graphic_full",
+      "what": "Diverse exterior and interior shots of Boxabl units installed at SpaceX, ending with a futuristic sci-fi rendering of a Mars base."
+     }
+    ],
+    "first_2s": "A crane lowers a modular home container while flashing text on screen reads 'DUMB' as the narrator poses a provocative question.",
+    "hook_mechanic": "Contrasting an extreme negative statement ('only a dumb person would buy this') with a high-status counter-example (Elon Musk) to immediately trigger curiosity and cognitive dissonance.",
+    "graphics_style": "Minimalistic motion graphics with solid yellow, green, and white color blocks highlighting key keywords, featuring subtle pulsing animations on action verbs.",
+    "caption_style": "Large, bold, centered single-word captions flashing in bright green and yellow with thick black outlines, synchronized precisely with each spoken syllable.",
+    "cuts_per_10s": 5.0,
+    "sound": "Upbeat, driving electronic background beat layered with crisp mechanical sound effects on every cut and keyword highlight.",
+    "why_it_holds": "Constant visual novelty, rapid pacing with over 5 cuts per 10 seconds, and seamless blending of relatable B-roll with celebrity fascination keep viewers hooked.",
+    "fits_podcast_clips": true,
+    "animation_idea": "An animated blueprint grid overlaying the screen where a flat 2D box unfolds instantly into a 3D isometric house with glowing green lights when the narrator says 'unfolds in a few hours'.",
+    "headline_pattern": "Only a [adjective] person would buy this... but [celebrity] is not [adjective].",
+    "look": "Font is Montserrat Black, colors are bright green (#00FF66), yellow (#FFCC00), and white (#FFFFFF), with heavy black drop shadow and stroke outlines, zero emojis used.",
+    "recipe": "graphic_full -> other -> split -> graphic_full -> split -> graphic_full"
+   }
+  },
+  {
+   "campaign": "boxabl",
+   "id": "TnHIbQcJals",
+   "url": "https://www.youtube.com/shorts/TnHIbQcJals",
+   "title": "Bro Found A House In A Tornado \ud83d\udc80\ud83e\udd40 @BOXABL",
+   "channel": "Boxetine",
+   "views": 34786,
+   "duration": 10,
+   "published": "2026-12-08",
+   "analysis": {
+    "format_name": "Meme-storytelling edit",
+    "one_line": "A fast-paced dramatic tornado survival narrative ending in meme punchlines.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 2.0,
+      "layout": "graphic_full",
+      "what": "Tornado footage with headline text at top"
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 4.0,
+      "layout": "graphic_full",
+      "what": "POV running toward a house in the storm"
+     },
+     {
+      "from_s": 4.0,
+      "to_s": 5.0,
+      "layout": "graphic_full",
+      "what": "Cat meme face"
+     },
+     {
+      "from_s": 5.0,
+      "to_s": 7.0,
+      "layout": "graphic_full",
+      "what": "Reaching the Boxable house safely"
+     },
+     {
+      "from_s": 7.0,
+      "to_s": 9.0,
+      "layout": "graphic_full",
+      "what": "Patrick Star screaming meme"
+     }
+    ],
+    "first_2s": "A wide shot of a massive tornado with bold headline text: 'Bro Found A House In A Tornado \ud83d\udc80\ud83e\udd40'.",
+    "hook_mechanic": "High-stakes survival scenario paired with Gen Z internet humor creates immediate curiosity.",
+    "graphics_style": "Fast meme inserts, stock tornado footage, brand callout overlay.",
+    "caption_style": "Bold white center-aligned words popping up one by one with a black outline.",
+    "cuts_per_10s": 5.0,
+    "sound": "Dramatic wind sound effects transitioning into meme audio clips.",
+    "why_it_holds": "Rapid pacing and unexpected comedic cuts keep viewers guessing.",
+    "fits_podcast_clips": false,
+    "animation_idea": "A 3D house model shrinking away from a rotating tornado SVG icon when the word shelter is spoken.",
+    "headline_pattern": "Bro [Action] In [Situation] + emojis, placed at the top center for the entire video.",
+    "look": "Font: Montserrat. Colors: White #FFFFFF, Black #000000. Emojis used as stylistic punctuation.",
+    "recipe": "graphic_full (tornado storyline with kinetic captions) alternating with other (meme inserts)."
+   }
+  },
+  {
+   "campaign": "gorka-studio-stylit-ai",
+   "id": "UeKKEjaZKCE",
+   "url": "https://www.youtube.com/shorts/UeKKEjaZKCE",
+   "title": "\u0421\u0432\u044f\u0442\u043e\u0439 \u041f\u0440\u0435\u043f\u043e\u0434\u043e\u0431\u043d\u044b\u0439 \u0410\u043b\u0438\u043f\u0438\u0439 \u0421\u0442\u043e\u043b\u043f\u043d\u0438\u043a \u2626\ufe0f #",
+   "channel": "Ionbon",
+   "views": 1462,
+   "duration": 57,
+   "published": "2026-12-08",
+   "analysis": {
+    "format_name": "Iconography Slide Story",
+    "one_line": "A narrator recounts the spiritual journey of a saint accompanied by sequential historical religious icons.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 57.0,
+      "layout": "graphic_full",
+      "what": "Sequential transition of various Orthodox icons depicting a saint standing on a pillar, accompanied by voiceover narration in Russian."
+     }
+    ],
+    "first_2s": "An Orthodox Christian icon of an ascetic saint with a halo holding a cross is displayed full screen.",
+    "hook_mechanic": "Intriguing story opening about a saint's miraculous dream vision and instruction.",
+    "graphics_style": "High-resolution historical Orthodox icons and frescoes with golden backgrounds and detailed religious imagery.",
+    "caption_style": "No subtitles displayed on screen.",
+    "cuts_per_10s": 0.5,
+    "sound": "Calm, deep male voiceover narration with clean, dry audio quality.",
+    "why_it_holds": "The steady sequence of detailed historical art combined with an engaging narrative voice keeps viewers visually and auditorily absorbed.",
+    "fits_podcast_clips": false,
+    "animation_idea": "A 3D stone pillar emerging from the ground with ivy wrapping around it as the narrator mentions the pagan cemetery.",
+    "headline_pattern": "No headline on screen.",
+    "look": "Traditional Byzantine icon aesthetics with gold (#FFD700), dark reds (#800020), and earthy browns (#8B4513).",
+    "recipe": "graphic_full (historical artwork narration sequence)"
+   }
+  },
+  {
+   "campaign": "gorka-studio-stylit-ai",
+   "id": "YNKNeq_qkp0",
+   "url": "https://www.youtube.com/shorts/YNKNeq_qkp0",
+   "title": "stylit lookzinho pra passear #Stylit #Shorts #Moda #Estilo #LookDoDia",
+   "channel": "Melquisedeque_V",
+   "views": 1252,
+   "duration": 10,
+   "published": "2026-12-04",
+   "analysis": {
+    "format_name": "Fashion OOTD Cinematic Reveal",
+    "one_line": "A fast-paced AI-generated fashion lookbook video showing outfit transitions on a stylish model walking outdoors.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 1.5,
+      "layout": "other",
+      "what": "Model posing in a beige cardigan and white tee on a city sidewalk with stylized title on top."
+     },
+     {
+      "from_s": 1.5,
+      "to_s": 9.0,
+      "layout": "other",
+      "what": "Smooth transition to all-black business casual suit and sunglasses, model walking toward the camera."
+     }
+    ],
+    "first_2s": "A model standing on a sunny city sidewalk wearing a beige cardigan, snapping her fingers as a bold yellow outlined title appears.",
+    "hook_mechanic": "Visual transformation paired with dynamic outfit change on finger snap to instantly grab attention.",
+    "graphics_style": "Minimalist static channel branding at the top with a heavy yellow sticker look and dark outline.",
+    "caption_style": "Large prominent yellow bubble text with thick black outline positioned near the top center.",
+    "cuts_per_10s": 1.0,
+    "sound": "Upbeat electronic rhythmic lounge beat with subtle city ambient sounds.",
+    "why_it_holds": "High aesthetic quality of AI-generated visuals and smooth wardrobe transformation keeping viewers hooked.",
+    "fits_podcast_clips": false,
+    "animation_idea": "A glowing neon outline of a clothing hanger dropping from the top border and expanding around the model on the first beat.",
+    "headline_pattern": "Single stylized brand name sticker fixed at the top center throughout the video.",
+    "look": "Font: Fredoka One (Google Fonts), Colours: #FFD700 yellow and #000000 black, heavy black outline and drop shadow.",
+    "recipe": "other (cinematic AI character model walk and fashion reveal)"
+   }
+  },
+  {
+   "campaign": "gorka-studio-stylit-ai",
+   "id": "Y7m6W5PPQoU",
+   "url": "https://www.youtube.com/shorts/Y7m6W5PPQoU",
+   "title": "POV: you text your mom about the outfit you \"had to\" buy #ad #Stylit #Shorts",
+   "channel": "\u0639\u0644\u0649 \u0646\u0627\u0631 \u0647\u0627\u062f\u064a\u0629",
+   "views": 1147,
+   "duration": 27,
+   "published": "2026-12-05",
+   "analysis": {
+    "format_name": "Text Message Conversation Ad",
+    "one_line": "A simulated text message conversation between a child and their mom revealing an expensive outfit purchase, resolved by revealing the app Stylit.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 20.0,
+      "layout": "other",
+      "what": "Simulated iOS text message thread on white background showing chat bubbles appearing progressively between Mom and the user, ending with an ad card for Stylit."
+     }
+    ],
+    "first_2s": "A clean white phone interface with an iMessage header '#ad | Sponsored by Stylit' and the first blue message 'mom don't be mad'.",
+    "hook_mechanic": "Creating immediate curiosity and tension by confessing a large, unjustified purchase ('mom don't be mad... i spent $1,840 on one outfit').",
+    "graphics_style": "Minimalist iOS text message UI, clean white background, standard blue and grey chat bubbles, smooth typing indicator animation.",
+    "caption_style": "Standard iOS system font for chat messages, clean black and white contrast.",
+    "cuts_per_10s": 0.0,
+    "sound": "Subtle typing and pop sounds accompanying text bubble appearances.",
+    "why_it_holds": "Viewers are conditioned to watch text message stories until the punchline or resolution, especially when dramatic high-dollar figures are involved.",
+    "fits_podcast_clips": false,
+    "animation_idea": "An animated chat bubble sequence where typing dots appear and pop into new text messages one by one synced to dialogue beats.",
+    "headline_pattern": "Mom don't be mad (top of conversation thread, persistent)",
+    "look": "Inter - #FFFFFF background, #007AFF blue message bubbles, #E9E9EB grey message bubbles, #000000 text.",
+    "recipe": "Show a simulated phone messaging interface with dynamic typing bubbles and text reveals building up to a surprising revelation."
+   }
+  },
+  {
+   "campaign": "jason-wojo",
+   "id": "oXDRgJ-Yne8",
+   "url": "https://www.youtube.com/shorts/oXDRgJ-Yne8",
+   "title": "Jason Wojo explains why this matters @JasonWojoOfficial",
+   "channel": "Wojo Mindset",
+   "views": 10420,
+   "duration": 27,
+   "published": "2026-12-08",
+   "analysis": {
+    "format_name": "Talking head podcast clip with dynamic captions",
+    "one_line": "A fast-paced interview clip featuring a tech warning, enhanced by bold captions and subtle guest reactions.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 7.0,
+      "layout": "speaker_full",
+      "what": "Main speaker talking about Google Chrome and multi-login risk."
+     },
+     {
+      "from_s": 7.0,
+      "to_s": 9.0,
+      "layout": "speaker_full",
+      "what": "Cutaway reaction shot of the second host listening attentively."
+     },
+     {
+      "from_s": 9.0,
+      "to_s": 27.0,
+      "layout": "speaker_full",
+      "what": "Speaker continuing the warning about Facebook restrictions and ID checks."
+     }
+    ],
+    "first_2s": "The speaker starts talking mid-sentence with large yellow and white animated captions centered on screen, under a persistent top headline.",
+    "hook_mechanic": "Bold on-screen warning headline 'IF YOU'RE USING CHROME WATCH THIS' combined with an immediate revelation of a common security risk.",
+    "graphics_style": "Minimalistic and clean with occasional pop-up icons or simple background gradient.",
+    "caption_style": "Karaoke-style word-by-word highlighting in bright yellow and white, bold sans-serif typeface, center-aligned.",
+    "cuts_per_10s": 1.5,
+    "sound": "Crisp podcast vocal audio with subtle rhythmic click sound effects on caption transitions.",
+    "why_it_holds": "High information density delivered rapidly, clear warnings about personal data, and regular engagement through dynamic captions and cutaways.",
+    "fits_podcast_clips": true,
+    "animation_idea": "An animated web browser window that locks out and displays a digital ID verification prompt when the speaker mentions uploading a driver's license.",
+    "headline_pattern": "IF YOU'RE USING [TOOL] WATCH THIS",
+    "look": "Montserrat font in bright yellow (#FFD700) and white (#FFFFFF) against a dark podcast studio background with blue lighting.",
+    "recipe": "speaker_full with kinetic_text captions and a cutaway reaction shot."
+   }
+  },
+  {
+   "campaign": "jason-wojo",
+   "id": "zg-clhoO3HQ",
+   "url": "https://www.youtube.com/shorts/zg-clhoO3HQ",
+   "title": "This is how he hires Salespeople  \ud83d\udc40 | Jason Wojo",
+   "channel": "Future Minds",
+   "views": 7958,
+   "duration": 28,
+   "published": "2026-11-29",
+   "analysis": {
+    "format_name": "Podcast Explainer with Graphic cutaways",
+    "one_line": "A podcast guest shares two unconventional sales hiring criteria using dynamic cutaway graphics and captions.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 3.9,
+      "layout": "speaker_full",
+      "what": "Speaker talking about sales hiring questions"
+     },
+     {
+      "from_s": 3.9,
+      "to_s": 7.7,
+      "layout": "graphic_full",
+      "what": "Minimalist graphic showing two interview questions"
+     },
+     {
+      "from_s": 7.7,
+      "to_s": 12.3,
+      "layout": "speaker_full",
+      "what": "Speaker explaining the rent criteria"
+     },
+     {
+      "from_s": 12.3,
+      "to_s": 16.5,
+      "layout": "speaker_full",
+      "what": "Speaker explaining the car criteria"
+     },
+     {
+      "from_s": 16.5,
+      "to_s": 27.5,
+      "layout": "speaker_full",
+      "what": "Speaker concluding with personal sales team experience"
+     }
+    ],
+    "first_2s": "Medium shot of podcast guest speaking, with a yellow and white title card at the top reading 'THE 2 QUESTION HE ASK BEFORE HIRING SALES TEAM'.",
+    "hook_mechanic": "Presents a surprising, counterintuitive screening method for sales candidates within the first 3 seconds.",
+    "graphics_style": "Minimalist studio background graphics, clean sans-serif typography, subtle props appearing during storytelling.",
+    "caption_style": "Bold sans-serif yellow and white captions centered on screen, highlighted word-by-word as spoken.",
+    "cuts_per_10s": 1.5,
+    "sound": "Clean studio voiceover with a subtle upbeat background track.",
+    "why_it_holds": "Combines a strong curiosity gap in the hook with clean visual aids and rapid cuts that maintain engagement.",
+    "fits_podcast_clips": true,
+    "animation_idea": "A 3D house graphic with rent numbers escalating and a car driving across screen as dollar amounts increase.",
+    "headline_pattern": "THE 2 QUESTION HE ASK BEFORE HIRING SALES TEAM",
+    "look": "Montserrat font in bright yellow (#FFCC00) and white (#FFFFFF) with black outline and drop shadow.",
+    "recipe": "speaker_full -> graphic_full -> speaker_full"
+   }
+  },
+  {
+   "campaign": "jason-wojo",
+   "id": "KcOT-86gw-U",
+   "url": "https://www.youtube.com/shorts/KcOT-86gw-U",
+   "title": "The Rules Jason Wojo Follows When Hiring #podcast #jasonwojo #mindset  #business",
+   "channel": "podcaster",
+   "views": 4938,
+   "duration": 16,
+   "published": "2026-12-04",
+   "analysis": {
+    "format_name": "Podcast Clip with B-roll Intercut",
+    "one_line": "A podcast clip featuring a conversation about hiring practices, interspersed with brief B-roll footage and fast-paced cuts, held together by dynamic captions and constant visual motion.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 1.7,
+      "layout": "speaker_card",
+      "what": "Host or guest asking a question about employee degrees, with rounded frame and header text."
+     },
+     {
+      "from_s": 1.7,
+      "to_s": 2.5,
+      "layout": "other",
+      "what": "B-roll footage of a graduate in front of a large building."
+     },
+     {
+      "from_s": 2.5,
+      "to_s": 15.0,
+      "layout": "speaker_card",
+      "what": "Guest explaining hiring indicators and job tenure, alternating with quick speaker cuts."
+     }
+    ],
+    "first_2s": "The video starts with a close-up of a podcast guest framed in a rounded card with a blue background, top headline text, and kinetic captions highlighting the speech.",
+    "hook_mechanic": "Curiosity gap created by asking about hiring criteria, immediately followed by an abrupt switch to B-roll and a counterintuitive statement.",
+    "graphics_style": "Minimalist podcast card container with rounded corners, dark blue textured studio backdrop, occasional red accent elements.",
+    "caption_style": "Centered multi-color kinetic typography, highlighting active words in bright cyan/yellow/red against dark shadows.",
+    "cuts_per_10s": 7.0,
+    "sound": "Crisp podcast vocal audio with subtle rhythmic backing beats and transition whooshes.",
+    "why_it_holds": "High cut frequency, constant word-by-word text animation, and sudden B-roll insertions prevent viewer fatigue.",
+    "fits_podcast_clips": true,
+    "animation_idea": "A timeline progress bar at the top of the video that fills up as job tenure years are mentioned, turning red if tenure is under three years.",
+    "headline_pattern": "How [Name] Hires People at the top in white with red emphasis on the name.",
+    "look": "Intertight font, colors #FFFFFF white, #FF3333 red, #00FFFF cyan, with drop shadows.",
+    "recipe": "speaker_card with intermittent other B-roll clips and kinetic_text overlays."
+   }
+  }
+ ]
+}
