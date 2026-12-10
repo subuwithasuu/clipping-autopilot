@@ -158,36 +158,41 @@
   }
  },
  {
-  "at": "2026-12-10T03:46+00:00",
-  "script": 2,
+  "at": "2026-12-10T03:48+00:00",
+  "script": 0,
   "same_script_ab": {
    "off": {
-    "total": 6.25,
-    "motion": 5.0,
+    "total": 7.0,
+    "motion": 6.0,
     "legibility": 8.0,
-    "composition": 6.0,
-    "polish": 6.0,
+    "composition": 7.0,
+    "polish": 7.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
      "graphic_full",
-     "graphic_full",
-     "graphic_full",
      "kinetic_text",
      "graphic_full",
      "graphic_full",
      "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
      "kinetic_text"
     ],
-    "fix": "Add dynamic zoom cuts and expanding 3D vector graphics to increase motion variety across frames."
+    "fix": "Incorporate animated background data elements or expanding vector path lines to add visual depth and break the repetitive static grid layout."
    },
    "on": {
-    "total": 5.25,
-    "motion": 5.0,
-    "legibility": 6.0,
-    "composition": 5.0,
-    "polish": 5.0,
+    "total": 7.75,
+    "motion": 8.0,
+    "legibility": 8.0,
+    "composition": 7.0,
+    "polish": 8.0,
     "layouts": [
+     "kinetic_text",
+     "graphic_full",
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
@@ -198,7 +203,7 @@
      "graphic_full",
      "kinetic_text"
     ],
-    "fix": "Remove the redundant bottom caption ticker boxes to eliminate visual clutter and text overlap."
+    "fix": "Remove the duplicate redundant ticker text in the lower third to clean up composition and eliminate visual clutter."
    }
   }
  }
