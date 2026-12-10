@@ -268,6 +268,7 @@ window.__timelines["clip"] = tl;
 </div>
 <script>{beat_js}{clip_js}</script>
 </body></html>"""
+    doc = hf_panel.apply_palette(doc, len(beats_meta), dur, project, "clip")
     (project / "index.html").write_text(doc, encoding="utf-8")
     return project / "index.html"
 

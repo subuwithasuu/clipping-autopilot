@@ -437,6 +437,21 @@ def js_for(meta: list[dict], duration: float) -> str:
     return JS.replace("__CUSTOM__", custom).replace("__BEATS__", json.dumps(meta)).replace("__DUR__", f"{duration:.3f}")
 
 
+def apply_palette(doc: str, nbeats: int, duration: float, out_dir: Path, tl: str) -> str:
+    """Colour engine (pipeline/palette.py): blue family -> OKLCH harmony palette, multi-stop gradient bg, per-scene hue rotation, slow bg hue drift. PALETTE=off disables."""
+    if os.environ.get("PALETTE") == "off":
+        return doc
+    import palette
+    th = palette.theme(STYLE, Path(out_dir).name + str(nbeats))
+    doc = palette.retheme(doc, th)
+    doc = re.sub(r"(\.bg2? \{ position: absolute; inset: 0; )background:[^;]*;", lambda m: m.group(1) + palette.gradient_css(th), doc)
+    fl = palette.scene_filters(th, max(nbeats, 1))
+    doc = re.sub(r'<section id="s(\d+)" class="clip (scene|layer)"', lambda m: f'<section id="s{m.group(1)}" class="clip {m.group(2)}" style="filter:hue-rotate({fl[int(m.group(1)) % len(fl)]}deg)"', doc)
+    doc = doc.replace(f'window.__timelines["{tl}"] = tl;', 'tl.fromTo(".bg, .bg2", {filter: "hue-rotate(0deg)"}, {filter: "hue-rotate(50deg)", duration: %.3f, ease: "none"}, 0);\nwindow.__timelines["%s"] = tl;' % (duration, tl), 1)
+    (Path(out_dir) / "theme.json").write_text(json.dumps(th))
+    return doc
+
+
 def build(beats: list[dict], times: list[float], duration: float, out_dir: Path) -> Path:
     global STYLE
     STYLE = pick_style(out_dir)
@@ -465,6 +480,7 @@ def build(beats: list[dict], times: list[float], duration: float, out_dir: Path)
 </div>
 <script>{js_for(meta, duration)}</script>
 </body></html>"""
+    doc = apply_palette(doc, len(beats), duration, out_dir, "panel")
     (out_dir / "index.html").write_text(doc, encoding="utf-8")
     return out_dir / "index.html"
 

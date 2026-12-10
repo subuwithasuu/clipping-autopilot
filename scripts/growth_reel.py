@@ -222,6 +222,14 @@ def main() -> int:
     if qrc:
         print("QC failed; not queued")
         return 1
+    try:                                   # colour gate (pipeline/palette.py): a single-hue render is rejected
+        import palette
+        nh, frac = palette.hue_spread(out_mp4)
+        summ(f"colour spread: {nh} hue families, {frac:.1%} saturated pixels")
+        if nh < 2:
+            summ("colour gate FAILED (single hue); not queued"); return 1
+    except Exception as e:  # noqa: BLE001
+        print("colour gate skipped:", str(e)[:100])
     try:                                   # animation score vs a matched outlier recipe (free VLM); below threshold -> one re-render with the best-scoring ref style
         import anim_score
         st = Path(out_mp4 + ".style").read_text() if Path(out_mp4 + ".style").exists() else ""
