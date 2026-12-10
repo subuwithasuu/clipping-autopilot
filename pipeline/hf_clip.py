@@ -38,6 +38,17 @@ FACE_LAYOUTS = {"speaker_full", "speaker_card", "pip", "split"}
 BOX = {   # beat graphic box: top-left x, y, scale of the 1080x864 panel
     "graphic_full": (-108, 290, 1.2), "pip": (0, 200, 0.86), "split": (0, 0, 1.0), "speaker_card": (238, 990, 0.56),
 }
+KT_SCENES = ["skyline", "city", "space", "stage", "office", "factory"]
+
+
+def kt_env(k: int, hook: bool) -> str:
+    """Hook/CTA/kinetic cards are full photographic scenes (Poly Haven backdrops), not plain text cards: dimmed for legibility, drifting camera; the hook gets a duotone look."""
+    sc = KT_SCENES[k % len(KT_SCENES)]
+    if not (hf_panel.ROOT / "assets" / "scenes" / f"{sc}_far.jpg").exists():
+        return ""
+    return hf_panel.env_html({"type": "obj3d", "scene": sc, "camera": ("push", "pan", "drift")[k % 3], "look": "duotone" if hook else "none"}) + '<div class="ktdim"></div>'
+
+
 SPK = {   # speaker frame: x, y, scale, radius, opacity
     "speaker_full": (0, 0, 1, 0, 1), "speaker_card": (0, 0, 1, 0, 1), "graphic_full": (0, 0, 1, 0, 0),
     "kinetic_text": (0, 0, 1, 0, 0), "pip": (735, 985, 0.29, 120, 1), "split": (0, 534, 1, 0, 1),
@@ -68,6 +79,8 @@ CLIP_CSS = """
   line-height: 1.05; text-transform: uppercase; text-align: center; }
 .kt .kw { display: inline-block; color: #f5f7fc; }
 .kt .kw.key { color: #60a5fa; }
+.ktdim { position: absolute; inset: 0; z-index: 4; background: linear-gradient(180deg, rgba(0,0,12,.55), rgba(0,0,12,.35) 50%, rgba(0,0,12,.6)); }
+.kt { position: relative; z-index: 6; }
 #caps { position: absolute; left: 0; top: 0; width: 1080px; transform-origin: 50% 0; }
 .o3 .big { display: none; }   /* clips already show the spoken word captions: no duplicate caption on 3D beats */
 .cap { position: absolute; left: 0; top: 0; width: 1080px; display: flex; justify-content: center; }
@@ -158,13 +171,13 @@ def build(project: Path, speaker_mp4: str, timeline: list[dict], chunks: list[li
             spans = "".join(f'<span class="kw hk{" key" if j == len(hw) - 1 else ""}" data-t="{0.06 * j:.3f}">'
                             f'{esc(w)}</span>' for j, w in enumerate(hw))
             ktsecs.append(f'<section id="kt{k}" class="clip layer" data-start="{s["t"]}" data-duration="{ln:.3f}" '
-                          f'data-track-index="4"><div class="kt">{spans}</div></section>')
+                          f'data-track-index="4">{kt_env(k, True)}<div class="kt">{spans}</div></section>')
         elif lay == "kinetic_text":
             ws = [x for x in timeline if s["t"] <= x["s"] < s["end"]][:12]
             spans = "".join(f'<span class="kw{" key" if x["key"] else ""}" data-t="{x["s"]:.3f}">{esc(x["w"])}</span>'
                             for x in ws)
             ktsecs.append(f'<section id="kt{k}" class="clip layer" data-start="{s["t"]}" data-duration="{ln:.3f}" '
-                          f'data-track-index="4"><div class="kt">{spans}</div></section>')
+                          f'data-track-index="4">{kt_env(k, False)}<div class="kt">{spans}</div></section>')
     for c, chunk in enumerate(chunks):
         st = chunk[0]["s"]
         en = chunk[-1].get("chunk_end", chunk[-1]["e"] + 0.3)

@@ -520,6 +520,8 @@ def apply_palette(doc: str, nbeats: int, duration: float, out_dir: Path, tl: str
     for m in re.finditer(r'<section id="([a-z]+\d+)" class="clip (?:scene|layer)"[^>]*?data-start="([\d.]+)" data-duration="([\d.]+)"', doc):
         sid, t0, ln = m.group(1), float(m.group(2)), float(m.group(3))
         tw.append(f'tl.fromTo("#{sid}", {{scale: 1.10}}, {{scale: 1, duration: 0.35, ease: "expo.out", immediateRender: false}}, {t0});')
+        if sid.startswith("kt"):                                                # camera drift on the scene behind kinetic text
+            tw.append(f'tl.fromTo("#{sid} .envf", {{scale: 1.06, x: -30}}, {{scale: 1.2, x: 30, duration: {max(ln, 0.6):.3f}, ease: "none"}}, {t0});')
         if ln > 0.6:
             tw.append(f'tl.to("#{sid}", {{scale: 1.05, duration: {ln - 0.35:.3f}, ease: "none"}}, {t0 + 0.35:.3f});')
     first = min(((float(m.group(2)), m.group(1)) for m in re.finditer(r'<section id="([a-z]+\d+)" class="clip (?:scene|layer)"[^>]*?data-start="([\d.]+)"', doc)), default=None)   # earliest section of any kind (kt0 = kinetic hook)
