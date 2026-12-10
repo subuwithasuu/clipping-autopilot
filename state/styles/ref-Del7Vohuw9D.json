@@ -1,0 +1,60 @@
+{
+ "psychology": {
+  "emotional_trigger": "fear of death",
+  "curiosity_gap": "simple habit saves lives",
+  "open_loop": "doctors rejected idea",
+  "payoff_timing": "germ theory proof",
+  "retention_mechanics": "fast cuts story",
+  "social_proof": "scientific evidence",
+  "shareable_because": "life saving tip"
+ },
+ "hook": {
+  "formula": "stakes",
+  "first_3s": "red hospital voiceover danger",
+  "why": "immediate danger urgency"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "true",
+  "transitions": "cut wipe",
+  "kinetic_type": "bold red pop"
+ },
+ "graphics": {
+  "layout": "vertical collage",
+  "type_treatment": "bold caps red",
+  "palette_mood": "clinical red sterile"
+ },
+ "craft": {
+  "applies": "false",
+  "material": "digital",
+  "lighting": "dramatic",
+  "stop_motion_feel": "false",
+  "depth": "flat collage"
+ },
+ "sound": {
+  "music": "tense orchestral",
+  "sfx": "whoosh tape",
+  "voice": "deep narrator"
+ },
+ "script_structure": "hook problem solution conflict proof payoff",
+ "camera": "static zoom punch",
+ "caption_style": "bold centered word by word",
+ "id": "ref-Del7Vohuw9D",
+ "name": "Medical History Hook",
+ "colors": {
+  "bg": "#1a1a1a",
+  "accent": "#ff0000",
+  "text": "#ffffff",
+  "extra": [
+   "#00ff00"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Playfair Display"
+ },
+ "easing": "power2.out",
+ "pace": "fast cut rhythm",
+ "signature": "clean hands save lives history repeats simple habit",
+ "source": "reference reel https://www.instagram.com/reel/Del7Vohuw9D/"
+}

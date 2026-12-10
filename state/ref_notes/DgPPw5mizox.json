@@ -1,0 +1,59 @@
+{
+ "src": "https://www.instagram.com/reel/DgPPw5mizox/",
+ "name": "Luxury History Narrative",
+ "notes": {
+  "hook_by_second": [
+   "0s: Driving a Mercedes sounds macho",
+   "1s: But named after a little girl",
+   "2s: Archival photo reveal of March 1900",
+   "3s: Introduction of Emil Jelinek",
+   "4s: Selling cars to millionaires on Riviera"
+  ],
+  "script_lines": [
+   "Driving a Mercedes sounds like the most macho thing you can do.",
+   "But what if I told you it was named after a little girl?",
+   "It starts with a crash. March 1900.",
+   "Emil Jelinek loves two things. Money and his daughter.",
+   "He sells cars to millionaires on the French Riviera and races them.",
+   "He thinks her daughter's name is good luck.",
+   "So every race car carries the word Mercedes.",
+   "One day, a driver crashes fatally in one of them.",
+   "The company wants out of racing, but Jelinek refuses."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.8",
+   "3.2",
+   "4.5",
+   "6.1",
+   "7.8",
+   "9.5",
+   "11.2",
+   "13.0"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#F5C518",
+   "#FFFFFF",
+   "#8C8C8C",
+   "#E0E0E0"
+  ],
+  "motion_types": [
+   "parallax slide",
+   "zoom punch",
+   "whip pan",
+   "marker highlight",
+   "frame jitter"
+  ],
+  "kinetic_text": "Words scale up with a yellow highlight backdrop appearing underneath key phrases dynamically",
+  "sfx_and_music": "Subtle vintage vinyl crackle under cinematic low-end drones with sharp car engine accents",
+  "why_viral": "Combines high-status brand familiarity with obscure, counterintuitive historical trivia presented through relentless pacing"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Vintage car driving across screen with bold text contrasting macho image and little girl naming",
+  "why": "Challenges preconceived notions instantly, forcing the viewer to stay for the explanation"
+ },
+ "script_structure": "hook > setup > escalation > climax > cliffhanger",
+ "transcript": ""
+}

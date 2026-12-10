@@ -1,0 +1,60 @@
+{
+ "psychology": {
+  "emotional_trigger": "nostalgia",
+  "curiosity_gap": "one site started web",
+  "open_loop": "what was it?",
+  "payoff_timing": "final seconds",
+  "retention_mechanics": "fast cuts",
+  "social_proof": "billions of sites",
+  "shareable_because": "tech trivia"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "XP wallpaper, YouTube logo, 1990 text",
+  "why": "contrasts giants vs origin"
+ },
+ "animation": {
+  "easing": "Power3.easeInOut",
+  "speed_ramps": "yes",
+  "transitions": "cut, wipe",
+  "kinetic_type": "pop in"
+ },
+ "graphics": {
+  "layout": "centered media",
+  "type_treatment": "bold white",
+  "palette_mood": "retro blue"
+ },
+ "craft": {
+  "applies": "false",
+  "material": "digital",
+  "lighting": "screen glow",
+  "stop_motion_feel": "false",
+  "depth": "flat"
+ },
+ "sound": {
+  "music": "lo-fi synth",
+  "sfx": "keyboard clicks",
+  "voice": "calm narrator"
+ },
+ "script_structure": "hook > history > proof > payoff > cta",
+ "camera": "static digital zoom",
+ "caption_style": "center bold white",
+ "id": "ref-DgujeppoY3a",
+ "name": "First Website Reel",
+ "colors": {
+  "bg": "#0000FF",
+  "accent": "#FF0000",
+  "text": "#FFFFFF",
+  "extra": [
+   "#008000"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Roboto"
+ },
+ "easing": "Power3.easeInOut",
+ "pace": "fast cut rhythm",
+ "signature": "earnedits.com, better edits",
+ "source": "reference reel https://www.instagram.com/reel/DgujeppoY3a/"
+}

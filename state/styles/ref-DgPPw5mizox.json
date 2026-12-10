@@ -1,0 +1,84 @@
+{
+ "psychology": {
+  "emotional_trigger": "Surprise at unexpected origins",
+  "curiosity_gap": "Contrasting macho reputation with a little girl's name",
+  "open_loop": "Will the company agree to continue racing?",
+  "payoff_timing": "Delivered at the mid-point climax of the conflict",
+  "retention_mechanics": "Rapid archival image panning and dynamic text placement",
+  "social_proof": "Historical narrative authority",
+  "shareable_because": "Fascinating trivia about a ubiquitous luxury brand"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Vintage car driving across screen with bold text contrasting macho image and little girl naming",
+  "why": "Challenges preconceived notions instantly, forcing the viewer to stay for the explanation"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power1.inOut"
+  ],
+  "speed_ramps": [
+   "1x to 1.5x on action beats"
+  ],
+  "transitions": [
+   "Whip pan",
+   "Hard cut",
+   "Parallax slide"
+  ],
+  "kinetic_type": [
+   "Highlight marker effect",
+   "Fade up word by word"
+  ]
+ },
+ "graphics": {
+  "layout": "Vertical split with archival cutout collages and kinetic typography",
+  "type_treatment": "High contrast serif headings with yellow highlight boxes",
+  "palette_mood": "Sophisticated vintage noir with stark accent highlights"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital archival photo collage",
+  "lighting": "High contrast dramatic black and white shadows",
+  "stop_motion_feel": "Subtle frame jitter on vintage cutouts",
+  "depth": "Multi-plane parallax layering of foreground cutouts and background plates"
+ },
+ "sound": {
+  "music": "Low cinematic suspense drone with ticking clock",
+  "sfx": "Car engine rev, screeching tires, shutter click",
+  "voice": "Deep confident narrator with intimate cadence"
+ },
+ "script_structure": "hook > setup > escalation > climax > cliffhanger",
+ "camera": {
+  "movement": "Subtle push-ins, dynamic pans across photo collages",
+  "angle": "Mixed archival straight-on and dynamic side profiles"
+ },
+ "caption_style": "Centered dynamic highlight box with clean serif font",
+ "id": "ref-DgPPw5mizox",
+ "name": "Luxury History Narrative",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#F5C518",
+  "text": "#FFFFFF",
+  "extra": [
+   "#8C8C8C",
+   "#2C2C2C",
+   "#E0E0E0"
+  ]
+ },
+ "fonts": {
+  "head": "Playfair Display",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power1.inOut"
+ ],
+ "pace": "Fast rhythm with cuts every 1.5 to 2.5 seconds",
+ "signature": [
+  "Archival cutout aesthetic",
+  "Yellow text highlight boxes",
+  "Suspenseful historical narrative"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DgPPw5mizox/"
+}

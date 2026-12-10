@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Intellectual curiosity",
+  "curiosity_gap": "Why did Einstein play violin at 2 AM?",
+  "open_loop": "What is the terrifying future of art?",
+  "payoff_timing": "Final 3 seconds",
+  "retention_mechanics": "Fast visual collage cuts",
+  "social_proof": "Historical genius reference",
+  "shareable_because": "Provocative take on AI shortcuts"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "In 1915, Albert Einstein was losing a war against gravity with collapsing equations.",
+  "why": "Opens with a high-stakes historical paradox immediately grabbing attention."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Variable 0.5s to 1.2s per visual card",
+  "transitions": "Hard cuts matched to audio beats",
+  "kinetic_type": "Pop-in word reveal with drop shadow"
+ },
+ "graphics": {
+  "layout": "Centered cutout collage with kinetic typography above and below",
+  "type_treatment": "High contrast bold sans-serif header with italicized subtext",
+  "palette_mood": "Vintage editorial illustration style"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Textured paper collage and miniature photography",
+  "lighting": "Studio spotlight vignette",
+  "stop_motion_feel": "Subtle frame-by-frame jitter",
+  "depth": "Layered 2.5D drop shadow cutouts"
+ },
+ "sound": {
+  "music": "Lo-fi melancholic classical violin loop",
+  "sfx": "Clock ticks, chalk scratching, heavy bass drops",
+  "voice": "Deep, authoritative British narration"
+ },
+ "script_structure": "hook > context > philosophical pivot > analogy > warning > loop",
+ "camera": "Locked off overhead macro shot with digital zoom pulses",
+ "caption_style": "Centered dynamic kinetic typography highlighting key nouns in bold uppercase",
+ "id": "ref-DcL6By1z4QE",
+ "name": "Einstein Flow State Essay",
+ "colors": {
+  "bg": "#8B95C9",
+  "accent": "#2B2D42",
+  "text": "#1A1B2F",
+  "extra": [
+   "#D8DEE9",
+   "#4C566A",
+   "#ECEFF4"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast, exactly one visual asset per clause",
+ "signature": [
+  "Historical cutout aesthetic",
+  "Philosophical AI warning",
+  "Rapid conceptual metaphors"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DcL6By1z4QE/"
+}

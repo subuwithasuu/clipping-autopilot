@@ -1,0 +1,54 @@
+{
+ "src": "https://www.instagram.com/reel/DcL6By1z4QE/",
+ "name": "Einstein Flow State Essay",
+ "notes": {
+  "hook_by_second": [
+   "Text 1915 appears with chalk hand graphic",
+   "Einstein figurine writing equations",
+   "Clock striking 2 AM graphic transition",
+   "Violin playing cutout illustration",
+   "Neighbors pounding on walls graphic"
+  ],
+  "script_lines": [
+   "Einstein was losing a war against gravity in 1915.",
+   "He stopped at 2am to play Mozart by candlelight.",
+   "He wasn't escaping math, he was entering flow state.",
+   "We are actively killing flow state with AI shortcuts.",
+   "Cars let us travel fast, but we still sprint.",
+   "If the engine does all the work, muscles rot.",
+   "When shortcuts replace the climb, creative inflation happens."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.2",
+   "5.0",
+   "6.8",
+   "8.5",
+   "10.2"
+  ],
+  "palette_hexes": [
+   "#8B95C9",
+   "#2B2D42",
+   "#1A1B2F",
+   "#D8DEE9",
+   "#ECEFF4"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "cut collage",
+   "drop shadow float",
+   "kinetic pop"
+  ],
+  "kinetic_text": "Words scale up and snap into position on every emphasized syllable",
+  "sfx_and_music": "Crisp paper rustling sfx paired with ticking clock and steady violin underbed",
+  "why_viral": "Combines high-status historical figures with a contrarian warning about modern technology using stunning tactile visuals."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "In 1915, Albert Einstein was losing a war against gravity with collapsing equations.",
+  "why": "Opens with a high-stakes historical paradox immediately grabbing attention."
+ },
+ "script_structure": "hook > context > philosophical pivot > analogy > warning > loop",
+ "transcript": ""
+}

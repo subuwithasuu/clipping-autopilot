@@ -1,0 +1,30 @@
+{
+ "src": "https://www.instagram.com/reel/Del7Vohuw9D/",
+ "name": "Medical History Hook",
+ "notes": {
+  "hook_by_second": "1 hospital 2 text 3 man 4 photo 5 graph",
+  "script_lines": [
+   "Doctors unknowingly killed patients until one man found habit",
+   "His name was Ignaz Semmelweis",
+   "1840s women dying childbirth fever alarming rates",
+   "Doctors autopsies to patients no hand washing",
+   "Introduced hand disinfection",
+   "Death rate dropped doctors rejected idea",
+   "Germ theory proved he was right",
+   "Clean hands save lives"
+  ],
+  "cut_times": "0 1 2 3 4 5 6 7 8",
+  "palette_hexes": "#ff0000 #0000ff #00ff00 #000000 #ffffff",
+  "motion_types": "zoom punch slide fade",
+  "kinetic_text": "bold red pop in",
+  "sfx_and_music": "tense music paper tape",
+  "why_viral": "high stakes simple solution twist"
+ },
+ "hook": {
+  "formula": "stakes",
+  "first_3s": "red hospital voiceover danger",
+  "why": "immediate danger urgency"
+ },
+ "script_structure": "hook problem solution conflict proof payoff",
+ "transcript": ""
+}

@@ -1,0 +1,40 @@
+{
+ "src": "https://www.instagram.com/reel/DgujeppoY3a/",
+ "name": "First Website Reel",
+ "notes": {
+  "hook_by_second": "1: XP+YouTube, 2: 1990, 3: typing, 4: website, 5: SITE",
+  "script_lines": [
+   "One site before Google.",
+   "Tim made it at CERN.",
+   "Called info.cern.ch.",
+   "Text only, no ads.",
+   "Started the modern web.",
+   "Billions exist now.",
+   "Ideas start somewhere.",
+   "Try earnedits.com."
+  ],
+  "cut_times": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9",
+  "palette_hexes": [
+   "#0000FF",
+   "#FFFFFF",
+   "#FF0000",
+   "#008000",
+   "#808080"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "text pop",
+   "wipe"
+  ],
+  "kinetic_text": "scale and fade in",
+  "sfx_and_music": "synth beat, typing",
+  "why_viral": "nostalgia + fast pace"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "XP wallpaper, YouTube logo, 1990 text",
+  "why": "contrasts giants vs origin"
+ },
+ "script_structure": "hook > history > proof > payoff > cta",
+ "transcript": ""
+}
