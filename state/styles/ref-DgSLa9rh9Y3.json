@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe at gargantuan scale",
+  "curiosity_gap": "Why build something so massive?",
+  "open_loop": "What powers this monstrous facility?",
+  "payoff_timing": "Delivered every 10 seconds",
+  "retention_mechanics": "Rapid 3D comparative visualizations",
+  "social_proof": "References to known giants like TSMC",
+  "shareable_because": "Mind-blowing industrial scale facts"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zooming into a massive Texas blueprint with bold text 'Elon Musk wants to build...'",
+  "why": "Combines a famous personality with an unbelievable physical claim to force retention."
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Fast zoom punches on every metric reveal",
+  "transitions": "Smooth 3D camera fly-throughs and pans",
+  "kinetic_type": "Word-by-word highlight pop-in with bounding boxes"
+ },
+ "graphics": {
+  "layout": "Isometric 3D composite with lower character overlay",
+  "type_treatment": "Clean sans-serif with active word highlight boxes",
+  "palette_mood": "Tech-noir twilight with vibrant gold accents"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital 3d vectors",
+  "lighting": "sunset ambient with neon highlights",
+  "stop_motion_feel": "none",
+  "depth": "multi-layer isometric parallax"
+ },
+ "sound": {
+  "music": "low pulsing tech ambient drone",
+  "sfx": "whooshes, digital clicks, and bass drops on stats",
+  "voice": "confident male narrator, crisp pacing"
+ },
+ "script_structure": "hook > scale comparison > financial proof > industry context > cliffhanger loop",
+ "camera": "continuous slow isometric drift with rapid zoom punches",
+ "caption_style": "centered top-screen kinetic subtitles with blue highlight boxes",
+ "id": "ref-DgSLa9rh9Y3",
+ "name": "Massive Scale Explainer",
+ "colors": {
+  "bg": "#121420",
+  "accent": "#F5A623",
+  "text": "#FFFFFF",
+  "extra": [
+   "#3B82F6",
+   "#EF4444",
+   "#10B981"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": "power2.out",
+ "pace": "rapid-fire cuts every 2-3 seconds",
+ "signature": [
+  "Isometric 3D world-building",
+  "Animated comparative stat bars",
+  "Persistent lower-third animated host"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DgSLa9rh9Y3/"
+}

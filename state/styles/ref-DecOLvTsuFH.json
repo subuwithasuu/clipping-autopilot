@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Urgency and loss aversion",
+  "curiosity_gap": "Challenging common charging habits",
+  "open_loop": "How does chemical wear actually happen?",
+  "payoff_timing": "Mid-video mechanism reveal",
+  "retention_mechanics": "Fast visual transitions and animated diagrams",
+  "social_proof": "Expert explainer persona",
+  "shareable_because": "Actionable life-hack backed by science"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Laptop graphic shatters while bold text claims charging ruins batteries, followed by immediate contradiction",
+  "why": "Immediate pattern interrupt challenging everyday habits drives high initial retention"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power4.inOut"
+  ],
+  "speed_ramps": "Variable pacing matching voiceover emphasis",
+  "transitions": "Quick cuts and seamless graphic zooms",
+  "kinetic_type": "Word-by-word highlight synced to audio"
+ },
+ "graphics": {
+  "layout": "Split-screen with top text, center vector animation, bottom explainer character",
+  "type_treatment": "Clean sans-serif with active word highlighting",
+  "palette_mood": "High contrast technical explainer"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector illustration",
+  "lighting": "Studio diffused with glowing UI elements",
+  "stop_motion_feel": "Smooth digital motion graphics",
+  "depth": "Multi-plane parallax layering"
+ },
+ "sound": {
+  "music": "Upbeat tech background rhythm",
+  "sfx": "Whooshes, clicks, and electrical hums",
+  "voice": "Clear energetic American male voiceover"
+ },
+ "script_structure": "hook > myth_bust > mechanism > breakdown > solution",
+ "camera": "Fixed framing with programmatic zooms and pans",
+ "caption_style": "Centered dynamic kinetic subtitles",
+ "id": "ref-DecOLvTsuFH",
+ "name": "Explainer Tech Breakdown",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#00FFCC",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF3366",
+   "#FFAA00",
+   "#333333"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power4.inOut"
+ ],
+ "pace": "Fast-paced rhythmic cutting under two seconds per shot",
+ "signature": [
+  "Animated vector breakdown",
+  "Contrarian tech hook",
+  "Split layout presentation"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DecOLvTsuFH/"
+}

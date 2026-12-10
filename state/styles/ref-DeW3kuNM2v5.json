@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity about everyday tech",
+  "curiosity_gap": "How screens ignore pens",
+  "open_loop": "Why gloves fail",
+  "payoff_timing": "End of explanation",
+  "retention_mechanics": "Visual grid animation",
+  "social_proof": "None visible",
+  "shareable_because": "Satisfying tech fact"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Finger touches screen, pen fails.",
+  "why": "Contradicts physical intuition."
+ },
+ "animation": {
+  "easing": "power3.out",
+  "speed_ramps": "Fast zoom on grid",
+  "transitions": "Cut, fade",
+  "kinetic_type": "Words pop in sync"
+ },
+ "graphics": {
+  "layout": "Vertical split screen",
+  "type_treatment": "Boxed highlights",
+  "palette_mood": "Dark tech noir"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Studio rim light",
+  "stop_motion_feel": false,
+  "depth": "Parallax layers"
+ },
+ "sound": {
+  "music": "Ambient electronic",
+  "sfx": "Click, zap",
+  "voice": "Calm narrator"
+ },
+ "script_structure": "Hook > Problem > Mechanism > Payoff",
+ "camera": "Macro zoom into grid",
+ "caption_style": "White box highlight",
+ "id": "ref-DeW3kuNM2v5",
+ "name": "Capacitive Touch Explainer",
+ "colors": {
+  "bg": "#0A0A0A",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power3.out",
+ "pace": "Fast cuts, rhythmic",
+ "signature": "Dark background, gold wires, boxed text",
+ "source": "reference reel https://www.instagram.com/reel/DeW3kuNM2v5/"
+}

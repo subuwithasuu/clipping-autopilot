@@ -1,0 +1,60 @@
+{
+ "src": "https://www.instagram.com/reel/DfvMBHrGYal/",
+ "name": "Engineering Explainer Reel",
+ "notes": {
+  "hook_by_second": [
+   "0s: Aerial view of helicopter over desert, dimension line appears",
+   "1s: Text 'more than 6 meters' animates in",
+   "2s: Helicopter tilts revealing overlapping rotors",
+   "3s: Cut to side profile with title card",
+   "4s: Explanation of anti-torque mechanics"
+  ],
+  "script_lines": [
+   "These two rotors overlap by more than six meters, yet somehow their blades slice through the same air and never touch.",
+   "This is the CH-47 Chinook.",
+   "Spin one giant rotor, and the body tries to spin the other way.",
+   "Most helicopters need a tail rotor to stop that. The Chinook does not have one.",
+   "Its second rotor turns the opposite way, and the twist cancels out.",
+   "So, all the power goes into lift.",
+   "That power comes from two turbine engines at the back, but they do not turn one rotor each.",
+   "Both feed a single gearbox.",
+   "From there, one long shaft runs along the roof to the front rotor, and a shorter one connects the back."
+  ],
+  "cut_times": [
+   0.0,
+   2.5,
+   4.8,
+   7.1,
+   9.4,
+   11.6,
+   13.8,
+   16.0,
+   18.2
+  ],
+  "palette_hexes": [
+   "#111811",
+   "#FACC15",
+   "#FFFFFF",
+   "#4ADE80",
+   "#1E293B",
+   "#854D0E"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "hud callout",
+   "3d rotation",
+   "word pop"
+  ],
+  "kinetic_text": "Single line tracking center with active yellow highlight on key nouns.",
+  "sfx_and_music": "Deep sub bass drone with mechanical servo swooshes on text pops.",
+  "why_viral": "Combines impossible visual physics with clear 3D mechanical explanations."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Helicopter top view with dimension line, text pops: 'These two rotors overlap by more than six meters'",
+  "why": "Visual impossibility creates immediate cognitive dissonance and forces the viewer to stay."
+ },
+ "script_structure": "hook > problem > mechanism > proof > payoff",
+ "transcript": " These two rotors overlap by more than six meters, yet somehow their blades slice through the same air and never touch. This is the CH-47 Chinook. Spin one giant rotor, and the body tries to spin the other way. Most helicopters need a tail rotor to stop that. The Chinook does not have one. Its second rotor turns the opposite way, and the twist cancels out. So, all the power goes into lift. That power comes from two turbine engines at the back, but they do not turn one rotor each. Both feed a single gearbox. From there, one long shaft runs along the roof to the front rotor, and a shorter one cl"
+}

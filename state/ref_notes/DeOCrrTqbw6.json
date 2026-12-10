@@ -1,0 +1,21 @@
+{
+ "src": "https://www.instagram.com/reel/DeOCrrTqbw6/",
+ "name": "Isometric Tech Explainer",
+ "notes": {
+  "hook_by_second": "0: Map. 1: Dots. 2: Speed. 3: Text. 4: Phone.",
+  "script_lines": "Google Maps can see a traffic jam miles ahead of you, without cameras, road sensors, or anyone reporting it. So how does it know? Your phone is already estimating where it is using GPS. And as you move, Google Maps can see something even more useful than your location, how fast that location is changing. One phone slowing down doesn't mean much. Maybe someone pulled over. Maybe they're in a parking lot. Maybe their GPS position is just a little off. But now, imagine hundreds of phones traveling along the same road. Google can group those location updates onto specific road segments and estima",
+  "cut_times": "0, 3, 6, 9, 12 seconds",
+  "palette_hexes": "#F5F5F5 #4285F4 #FFFFFF #4CAF50 #333333",
+  "motion_types": "Pan, zoom, dot pulse",
+  "kinetic_text": "Words appear sequentially",
+  "sfx_and_music": "Tech whoosh, ambient beat",
+  "why_viral": "Explains invisible tech visually"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Map dots, speed text",
+  "why": "Asks hidden tech question"
+ },
+ "script_structure": "Hook > Problem > Proof > Payoff",
+ "transcript": " Google Maps can see a traffic jam miles ahead of you, without cameras, road sensors, or anyone reporting it. So how does it know? Your phone is already estimating where it is using GPS. And as you move, Google Maps can see something even more useful than your location, how fast that location is changing. One phone slowing down doesn't mean much. Maybe someone pulled over. Maybe they're in a parking lot. Maybe their GPS position is just a little off. But now, imagine hundreds of phones traveling along the same road. Google can group those location updates onto specific road segments and estima"
+}

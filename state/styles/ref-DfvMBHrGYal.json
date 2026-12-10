@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe of complex machinery",
+  "curiosity_gap": "How do overlapping blades not hit?",
+  "open_loop": "Explained mechanics of dual rotors",
+  "payoff_timing": "Mid-video mechanism reveal",
+  "retention_mechanics": "Fast 3D animation and callouts",
+  "social_proof": "Military specifications shown",
+  "shareable_because": "Fascinating engineering breakdown"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Helicopter top view with dimension line, text pops: 'These two rotors overlap by more than six meters'",
+  "why": "Visual impossibility creates immediate cognitive dissonance and forces the viewer to stay."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Subtle slow-motion on action beats",
+  "transitions": "Match cut and whip pan",
+  "kinetic_type": "Word by word pop-in with stroke"
+ },
+ "graphics": {
+  "layout": "Centered 3D model with HUD overlays",
+  "type_treatment": "Bold sans-serif with yellow accents",
+  "palette_mood": "Tactical and technical"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Studio rim lighting",
+  "stop_motion_feel": false,
+  "depth": "High depth of field with radar grid"
+ },
+ "sound": {
+  "music": "Low bass drone building tension",
+  "sfx": "Whooshes, mechanical whirs, clicks",
+  "voice": "Deep authoritative narrator"
+ },
+ "script_structure": "hook > problem > mechanism > proof > payoff",
+ "camera": "Orbiting 3D shot with zoom punches",
+ "caption_style": "Centered bottom white text with highlighted yellow keywords",
+ "id": "ref-DfvMBHrGYal",
+ "name": "Engineering Explainer Reel",
+ "colors": {
+  "bg": "#111811",
+  "accent": "#FACC15",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4ADE80",
+   "#1E293B"
+  ]
+ },
+ "fonts": {
+  "head": "Outfit",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast cuts every 2 to 3 seconds",
+ "signature": [
+  "HUD callout boxes",
+  "Technical 3D cutaways",
+  "Yellow keyword highlights"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DfvMBHrGYal/"
+}

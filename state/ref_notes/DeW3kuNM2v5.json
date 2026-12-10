@@ -1,0 +1,21 @@
+{
+ "src": "https://www.instagram.com/reel/DeW3kuNM2v5/",
+ "name": "Capacitive Touch Explainer",
+ "notes": {
+  "hook_by_second": "0: Finger vs pen. 1: Grid wires. 2: Gloves on phone. 3: Rows columns. 4: Numbers changing.",
+  "script_lines": "Your phone screen reacts to the lightest brush of your finger and ignores a pen pressed as hard as you can. So what is it actually feeling? It isn't really feeling pressure, it's measuring the electricity in your body. Imagine it's winter and you're trying to answer a call with your gloves on. Under the glass of your phone, there's a grid of wires you can't see, rows going one way and columns going the other. Everywhere a row crosses a column, the phone holds a tiny electric charge and it checks every one of those crossings over and over. Your body is mostly salty water, so it conducts electr",
+  "cut_times": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10",
+  "palette_hexes": "#0A0A0A, #FFD700, #FFFFFF, #4B0082, #333333",
+  "motion_types": "Zoom punch, parallax, morph, bounce",
+  "kinetic_text": "Words appear with box highlight",
+  "sfx_and_music": "Ambient synth, subtle clicks",
+  "why_viral": "Satisfying visual explanation of common mystery"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Finger touches screen, pen fails.",
+  "why": "Contradicts physical intuition."
+ },
+ "script_structure": "Hook > Problem > Mechanism > Payoff",
+ "transcript": " Your phone screen reacts to the lightest brush of your finger and ignores a pen pressed as hard as you can. So what is it actually feeling? It isn't really feeling pressure, it's measuring the electricity in your body. Imagine it's winter and you're trying to answer a call with your gloves on. Under the glass of your phone, there's a grid of wires you can't see, rows going one way and columns going the other. Everywhere a row crosses a column, the phone holds a tiny electric charge and it checks every one of those crossings over and over. Your body is mostly salty water, so it conducts electr"
+}

@@ -1,0 +1,52 @@
+{
+ "src": "https://www.instagram.com/reel/Dd5k6mwToFt/",
+ "name": "Atomic Precision Explainer",
+ "notes": {
+  "hook_by_second": [
+   "0s: Macro surface shot + question",
+   "1s: Transition to EUV machine cutaway",
+   "2s: Laser path visualization",
+   "3s: Microchip layer zoom",
+   "4s: Transistor grid graphic"
+  ],
+  "script_lines": [
+   "Is it possible to make a surface so perfectly flat that there isn't a single misplaced atom?",
+   "Well, this is an EUV lithography system, and it's used to project and focus light to copy and build microchips across a silicon wafer.",
+   "Essentially, it's a microchip printer.",
+   "Microchips contain an intricate pattern of billions of nanoscopic transistors, and therefore each of these reflective mirrors needs to have surfaces so perfect that there isn't a single misplaced atom.",
+   "Otherwise, the copied image wouldn't project correctly.",
+   "This mirror has a height deviation of less than 0.2 billionths of a meter."
+  ],
+  "cut_times": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "palette_hexes": [
+   "#0D0D12",
+   "#9B51E0",
+   "#FFFFFF",
+   "#333344",
+   "#C4C4C4"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "3d orbital sweep",
+   "parallax layers",
+   "macro magnify"
+  ],
+  "kinetic_text": "Single words pop center-bottom with high contrast background pill",
+  "sfx_and_music": "Deep atmospheric drone with crisp UI clicks and whooshes",
+  "why_viral": "Translates incomprehensible scientific scale into an easy-to-grasp visual metaphor"
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Extreme macro close-up of a metallic curve with bold question text overlay",
+  "why": "Immediate visual intrigue paired with an impossible-sounding question halts scrolling"
+ },
+ "script_structure": "hook > explanation > mechanism > proof > scale_analogy",
+ "transcript": " Is it possible to make a surface so perfectly flat that there isn't a single misplaced atom? Well, this is an EUV lithography system, and it's used to project and focus light to copy and build microchips across a silicon wafer. Essentially, it's a microchip printer. Microchips contain an intricate pattern of billions of nanoscopic transistors, and therefore each of these reflective mirrors needs to have surfaces so perfect that there isn't a single misplaced atom. Otherwise, the copied image wouldn't project correctly. This mirror has a height deviation of less than 0.2 billionths of a meter."
+}

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity and mild bewilderment about everyday logistics",
+  "curiosity_gap": "Why do cross-country flights make unnecessary detours?",
+  "open_loop": "Waiting for the exact mathematical reason behind hub-and-spoke routing",
+  "payoff_timing": "Delivered at the midpoint before a purposeful mid-video pause",
+  "retention_mechanics": "Fast 3D motion graphics paired with continuous zoom-ins",
+  "social_proof": "Humble student framing requesting likes for cat food",
+  "shareable_because": "Fascinating insider geographic trivia viewers want to teach others"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Planes descending over a dark city grid with moonlit sky while bold white text asks why all flights land in one place.",
+  "why": "Instantly poses an intriguing geographical mystery that defies common sense routing."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Quick camera swoops matching spoken statistics",
+  "transitions": "Smooth 3D vector map zooms and pan-throughs",
+  "kinetic_type": "Word-by-word highlight scaling in white and gold"
+ },
+ "graphics": {
+  "layout": "Centered vertical 9:16 with 3D isometric graphics and map overlays",
+  "type_treatment": "Clean sans-serif with highlighted keywords in bounding boxes",
+  "palette_mood": "Midnight blue tech aesthetic with warm golden data highlights"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D vectors and UI glassmorphism panels",
+  "lighting": "Cinematic volumetric spotlights and neon node glow",
+  "stop_motion_feel": "Fluid digital motion graphics",
+  "depth": "Multi-plane parallax with isometric buildings and routes"
+ },
+ "sound": {
+  "music": "Subtle pulsing electronic ambient background track",
+  "sfx": "Whooshes on camera moves, subtle dings on numerical reveals",
+  "voice": "Clear, engaging male voiceover with steady, upbeat cadence"
+ },
+ "script_structure": "hook > problem > proof > payoff > loop",
+ "camera": "Continuous forward dolly and zoom through 3D scenes",
+ "caption_style": "Minimal bottom-middle floating captions with active word highlighting",
+ "id": "ref-DexMjAOAEDj",
+ "name": "Logistics Hub Explainer",
+ "colors": {
+  "bg": "#0D1117",
+  "accent": "#FFC107",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF5722",
+   "#4CAF50",
+   "#2196F3"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Brisk and punchy, averaging a cut or camera shift every 2 seconds",
+ "signature": [
+  "3D map zoom-ins",
+  "Mid-video cat pause",
+  "Exact stat callouts"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DexMjAOAEDj/"
+}

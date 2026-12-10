@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity",
+  "curiosity_gap": "Myth busting intro",
+  "open_loop": "How quantum works",
+  "payoff_timing": "Mid-video analogy",
+  "retention_mechanics": "Visual number grids",
+  "social_proof": "None visible",
+  "shareable_because": "Explains complex topic simply"
+ },
+ "hook": {
+  "formula": "myth_bust",
+  "first_3s": "Quantum hardware, text \"at once\", character appears",
+  "why": "Challenges common misconception immediately"
+ },
+ "animation": {
+  "easing": "easeOutBack, easeInOutQuad",
+  "speed_ramps": "Fast cuts on beats",
+  "transitions": "Cut, zoom punch",
+  "kinetic_type": "Words pop in blue/white boxes"
+ },
+ "graphics": {
+  "layout": "Vertical split, character bottom, visuals top",
+  "type_treatment": "Highlighted keywords in boxes",
+  "palette_mood": "Dark tech neon"
+ },
+ "craft": {
+  "applies": false,
+  "material": "N/A",
+  "lighting": "N/A",
+  "stop_motion_feel": false,
+  "depth": "2.5D parallax"
+ },
+ "sound": {
+  "music": "Upbeat electronic",
+  "sfx": "Pop, whoosh, click",
+  "voice": "Energetic male narrator"
+ },
+ "script_structure": "hook > myth > analogy > explanation > payoff",
+ "camera": "Static shots with digital zooms",
+ "caption_style": "Centered, highlighted keywords in boxes",
+ "id": "ref-Df7XLnBjv7C",
+ "name": "Quantum Explainer Reel",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FF0055",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "easeOutBack, easeInOutQuad",
+ "pace": "Fast cut rhythm 1-2 seconds per beat",
+ "signature": "Myth busting, visual analogy, kinetic text",
+ "source": "reference reel https://www.instagram.com/reel/Df7XLnBjv7C/"
+}

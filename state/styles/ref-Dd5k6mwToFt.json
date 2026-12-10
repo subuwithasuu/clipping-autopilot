@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe at extreme engineering scale",
+  "curiosity_gap": "How flat can a man-made surface actually be?",
+  "open_loop": "What happens if a single atom is misplaced?",
+  "payoff_timing": "Delivered at the final stat comparison",
+  "retention_mechanics": "Fast 3D animations paired with macro zooms",
+  "social_proof": "High-end tech visualization style",
+  "shareable_because": "Mind-boggling scale comparison fascinates viewers"
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Extreme macro close-up of a metallic curve with bold question text overlay",
+  "why": "Immediate visual intrigue paired with an impossible-sounding question halts scrolling"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "elastic.out"
+  ],
+  "speed_ramps": "Subtle slow-mo on key metric reveals",
+  "transitions": "Match cuts on 3D camera sweeps",
+  "kinetic_type": "Bottom-anchored punchy word highlights"
+ },
+ "graphics": {
+  "layout": "Centered 3D cutaway with lower-third subtitles",
+  "type_treatment": "Clean sans-serif with pill-shaped background tags",
+  "palette_mood": "High-tech industrial dark mode"
+ },
+ "craft": {
+  "applies": false,
+  "material": "3D rendered metal and glass",
+  "lighting": "Studio rim lighting with neon purple laser FX",
+  "stop_motion_feel": false,
+  "depth": "Deep multi-layer parallax Z-space"
+ },
+ "sound": {
+  "music": "Low bass drone building tension",
+  "sfx": "Whooshes on cuts, high-tech digital chimes",
+  "voice": "Clear authoritative crisp narration"
+ },
+ "script_structure": "hook > explanation > mechanism > proof > scale_analogy",
+ "camera": "Dynamic orbital 3D camera moves with macro zoom-ins",
+ "caption_style": "Minimal white text on dark pill with active word highlight",
+ "id": "ref-Dd5k6mwToFt",
+ "name": "Atomic Precision Explainer",
+ "colors": {
+  "bg": "#0D0D12",
+  "accent": "#9B51E0",
+  "text": "#FFFFFF",
+  "extra": [
+   "#333344",
+   "#4E9F3D",
+   "#A364FF"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out",
+  "elastic.out"
+ ],
+ "pace": "Fast-paced punchy cuts every 2-3 seconds",
+ "signature": [
+  "Atomic precision",
+  "Scale comparison",
+  "Visual breakdown"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/Dd5k6mwToFt/"
+}

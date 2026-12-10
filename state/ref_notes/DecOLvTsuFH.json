@@ -1,0 +1,62 @@
+{
+ "src": "https://www.instagram.com/reel/DecOLvTsuFH/",
+ "name": "Explainer Tech Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "0s: Stop keeping your laptop...",
+   "1s: ...on the charger all day.",
+   "2s: You're destroying its battery.",
+   "3s: Nope, that's completely outdated.",
+   "4s: To know what really wears it out..."
+  ],
+  "script_lines": [
+   "Stop keeping your laptop on the charger all day. You're destroying its battery.",
+   "Nope, that's completely outdated.",
+   "To know what really wears a battery out, you need to see how it works.",
+   "Inside, lithium ions travel from one side, the anode, to the other, the cathode.",
+   "Their electrons can't go through the inside, so they take a detour through your laptop.",
+   "That detour is your electric current.",
+   "Once nearly every ion has made the trip, the battery is at zero.",
+   "Plug it in, and they all go back.",
+   "In practice, it's messier.",
+   "Small chemical side reactions grab some of the lithium on the anode side and lock"
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0",
+   "4.5",
+   "6.2",
+   "8.0",
+   "9.5",
+   "11.0",
+   "12.5",
+   "14.0"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFFFFF",
+   "#00FFCC",
+   "#FF3366",
+   "#FFAA00",
+   "#333333"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax",
+   "morph",
+   "wipe"
+  ],
+  "kinetic_text": "White words with active word glowing cyan on spoken beat",
+  "sfx_and_music": "Subtle low-fi tech beat with crisp UI interface clicks",
+  "why_viral": "Combines high-value educational animation with strong counter-intuitive hook"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Laptop graphic shatters while bold text claims charging ruins batteries, followed by immediate contradiction",
+  "why": "Immediate pattern interrupt challenging everyday habits drives high initial retention"
+ },
+ "script_structure": "hook > myth_bust > mechanism > breakdown > solution",
+ "transcript": " Stop keeping your laptop on the charger all day. You're destroying its battery. Nope, that's completely outdated. To know what really wears a battery out, you need to see how it works. Inside, lithium ions travel from one side, the anode, to the other, the cathode. Their electrons can't go through the inside, so they take a detour through your laptop. That detour is your electric current. Once nearly every ion has made the trip, the battery is at zero. Plug it in, and they all go back. In practice, it's messier. Small chemical side reactions grab some of the lithium on the anode side and lock"
+}

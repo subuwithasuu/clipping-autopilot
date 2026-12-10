@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity",
+  "curiosity_gap": "Hidden mechanism",
+  "open_loop": "How does it know",
+  "payoff_timing": "End segment",
+  "retention_mechanics": "Visual proof",
+  "social_proof": "Hundreds of phones",
+  "shareable_because": "Useful fact"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Map dots, speed text",
+  "why": "Asks hidden tech question"
+ },
+ "animation": {
+  "easing": "easeOutQuad",
+  "speed_ramps": "None",
+  "transitions": "Camera pan",
+  "kinetic_type": "Pop in"
+ },
+ "graphics": {
+  "layout": "Isometric highway",
+  "type_treatment": "Dark pills",
+  "palette_mood": "Clean tech"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D",
+  "lighting": "Flat",
+  "stop_motion_feel": false,
+  "depth": "Isometric"
+ },
+ "sound": {
+  "music": "Upbeat electronic",
+  "sfx": "Whoosh pop",
+  "voice": "Calm narrator"
+ },
+ "script_structure": "Hook > Problem > Proof > Payoff",
+ "camera": "Isometric pan",
+ "caption_style": "Dark pills centered",
+ "id": "ref-DeOCrrTqbw6",
+ "name": "Isometric Tech Explainer",
+ "colors": {
+  "bg": "#F5F5F5",
+  "accent": "#4285F4",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Roboto",
+  "body": "Roboto"
+ },
+ "easing": "easeOutQuad",
+ "pace": "Steady cuts",
+ "signature": "Tech explained simply",
+ "source": "reference reel https://www.instagram.com/reel/DeOCrrTqbw6/"
+}
