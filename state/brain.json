@@ -117,7 +117,8 @@
    "result": "growth_20261206-1349 animation score 5.75/10 (weakest: composition)",
    "next_action": "animation: fix Incorporate persistent animated data visualizations and smooth 3D spatial camera movement to replace the static center f",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 48465473577"
   },
   {
    "at": "2026-12-06T14:01+00:00",
@@ -125,7 +126,8 @@
    "result": "ab_off animation score 5.5/10 (weakest: motion)",
    "next_action": "animation: fix Remove the redundant subtitle line at the bottom to clean up composition and add smooth text entrance/exit keyframe anim",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 48465473577"
   },
   {
    "at": "2026-12-06T14:11+00:00",
@@ -133,7 +135,8 @@
    "result": "ab_on animation score 5.25/10 (weakest: motion)",
    "next_action": "animation: fix Remove the redundant bottom caption box and animate the central text with dynamic scaling or vector paths.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 48465473577"
   },
   {
    "at": "2026-12-06T17:01+00:00",
@@ -149,7 +152,8 @@
    "result": "ab_off animation score 5.25/10 (weakest: motion)",
    "next_action": "animation: fix Incorporate animated vector path lines or progressive 3D depth elements in the background to break up the static text-ca",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 48465473577"
   },
   {
    "at": "2026-12-06T17:45+00:00",
@@ -157,7 +161,8 @@
    "result": "ab_on animation score 6.0/10 (weakest: motion)",
    "next_action": "animation: fix Replace static text cards with dynamic, expanding 3D layouts or a neon count-up counter when mentioning the 'limit of th",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 48465473577"
   },
   {
    "at": "2026-12-06T18:33+00:00",
@@ -173,6 +178,23 @@
    "result": "3 new outlier recipe(s)",
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
+   "done": true,
+   "closed_by": "unknown"
+  },
+  {
+   "at": "2026-12-10T03:42+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0335 animation score 8.5/10 (weakest: motion)",
+   "next_action": "animation: fix Integrate more dynamic 3D camera zoom cuts or particle effects to further enhance the kinetic depth.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T03:42+00:00",
+   "stage": "produce",
+   "result": "growth reel growth_20261210-0335",
+   "next_action": "publish: post in a US window",
+   "to": "publish",
    "done": false
   },
   {

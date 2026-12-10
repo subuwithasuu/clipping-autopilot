@@ -422,6 +422,72 @@
   "look": "clean_blue",
   "caption": "When customers help build the solution, perceived value skyrockets. Here is how top brands use the IKEA Effect to lift margins. Follow @scalemindsetdaily for one business idea a day.\n\n#businessmindset #pricingstrategy #ikeaeffect #psychologyofsales #entrepreneurship",
   "uploaded": true,
-  "post_fails": 0
+  "post_fails": 2
+ },
+ {
+  "id": "growth_20261210-0335",
+  "topic": "The Decoy Effect in PlayStation 5 Pricing Strategy",
+  "hook": "Why Sony wants you to skip the cheaper PS5",
+  "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261210-0335/reel.mp4",
+  "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261210-0335/caption.txt",
+  "status": "ready",
+  "created": "20261210-0335",
+  "style": "bauhaus",
+  "segments": [
+   {
+    "t": 0.0,
+    "end": 4.56,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 4.56,
+    "end": 8.2,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 8.2,
+    "end": 11.12,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 11.12,
+    "end": 17.76,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 17.76,
+    "end": 19.7,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 19.7,
+    "end": 27.5,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 27.5,
+    "end": 31.42,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 31.42,
+    "end": 35.46,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 35.46,
+    "end": 41.3,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 41.3,
+    "end": 45.34,
+    "layout": "kinetic_text"
+   }
+  ],
+  "face_share": 0.0,
+  "look": "clean_blue",
+  "caption": "The Decoy Effect shows how introducing a strategic third option subtly controls customer decisions without lowering prices. Follow @scalemindsetdaily for one business idea a day.\n\n#pricingstrategy #decoyeffect #playstation5 #businesspsychology #growthmindset",
+  "uploaded": true
  }
 ]
