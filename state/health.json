@@ -1,15 +1,8 @@
 {
- "checked": "2026-12-06T20:25+00:00",
+ "checked": "2026-12-10T03:24+00:00",
  "where": "github",
  "ok": false,
  "issues": [
-  {
-   "id": "mac-helper-silent",
-   "who": "you",
-   "title": "Mac offline or asleep",
-   "detail": "Mac was offline or asleep since 22:53 IST (3.0 h of the 16:30-04:30 window with no sign of life)",
-   "fix": "Open the lid, plug in the charger and check Wi-Fi. Nothing to type: the helper restarts itself within 30 min and this issue closes itself."
-  },
   {
    "id": "youtube-upload",
    "who": "auto",
@@ -18,11 +11,60 @@
    "fix": "If it says LOGIN: run .venv/bin/python scripts/youtube_upload.py --login once. Otherwise fix the selectors in scripts/youtube_upload.py (the posting task uploaded that clip by hand)"
   },
   {
+   "id": "growth-stalled",
+   "who": "you",
+   "title": "No new growth Reel for 3 days",
+   "detail": "the cloud workflow growth-reel.yml keeps skipping (LLM quota, fact check or QC)",
+   "fix": "Open Actions > Growth reel and read the last run's warning; usually free LLM quota, it recovers by itself."
+  },
+  {
+   "id": "post-failed",
+   "who": "you",
+   "title": "A clip could not be posted (2 tries)",
+   "detail": "growth_20261205-1535, growth_20261205-1548, growth_20261206-1318, growth_20261206-1349",
+   "fix": "Open Actions > 'Post clip now' and read the failed run (Instagram/Facebook error). The clip stays queued as post_failed."
+  },
+  {
+   "id": "stuck-draft_queue.json",
+   "who": "auto",
+   "title": "1 item(s) waiting 4+ days in draft_queue.json",
+   "detail": "jason-wojo_2B4NCIx-E18_1704",
+   "fix": "Check the posting task runs (Scheduled > clipping-post-approved) and Content Rewards draft status"
+  },
+  {
+   "id": "wf-post-clip.yml",
+   "who": "auto",
+   "title": "Workflow 'Post clip now' failed",
+   "detail": "run 47891421352 at 2026-12-07T18:30:25Z",
+   "fix": "gh run view 47891421352 --log-failed, then fix"
+  },
+  {
+   "id": "wf-metrics.yml",
+   "who": "auto",
+   "title": "Workflow 'Daily views' failed",
+   "detail": "run 48331629339 at 2026-12-09T15:04:14Z",
+   "fix": "gh run view 48331629339 --log-failed, then fix"
+  },
+  {
+   "id": "wf-learn.yml",
+   "who": "auto",
+   "title": "Workflow 'Weekly learning' failed",
+   "detail": "run 47837397038 at 2026-12-07T14:03:36Z",
+   "fix": "gh run view 47837397038 --log-failed, then fix"
+  },
+  {
+   "id": "wf-trends.yml",
+   "who": "auto",
+   "title": "Workflow 'Weekly trend scout' failed",
+   "detail": "run 47879792047 at 2026-12-07T17:31:27Z",
+   "fix": "gh run view 47879792047 --log-failed, then fix"
+  },
+  {
    "id": "wf-grow.yml",
    "who": "auto",
    "title": "Workflow 'Grow animations' failed",
-   "detail": "run 47656668645 at 2026-12-06T13:43:47Z",
-   "fix": "gh run view 47656668645 --log-failed, then fix"
+   "detail": "run 48369445723 at 2026-12-09T18:04:51Z",
+   "fix": "gh run view 48369445723 --log-failed, then fix"
   }
  ]
 }
