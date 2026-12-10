@@ -435,6 +435,22 @@
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
    "done": false
+  },
+  {
+   "at": "2026-12-10T13:14+00:00",
+   "stage": "score",
+   "result": "growth_20261210-1307 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix Increase the contrast and scale of the background grid lines to add more visual depth to the 3D environments.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T13:14+00:00",
+   "stage": "produce",
+   "result": "growth reel growth_20261210-1307",
+   "next_action": "publish: post in a US window",
+   "to": "publish",
+   "done": false
   }
  ],
  "weights": {
