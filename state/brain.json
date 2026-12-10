@@ -344,6 +344,14 @@
    "next_action": "diagnose read the job summary",
    "to": "diagnose",
    "done": false
+  },
+  {
+   "at": "2026-12-10T08:54+00:00",
+   "stage": "skip",
+   "result": "growth reel built nothing (run 48506918373)",
+   "next_action": "diagnose read the job summary",
+   "to": "diagnose",
+   "done": false
   }
  ],
  "weights": {
