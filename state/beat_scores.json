@@ -12,5 +12,8 @@
  "answer_slot_jump": 7.7,
  "nyc_paris_flight": 8.3,
  "split_flap_board": 7.7,
- "audio_wave_pulse": 7.7
+ "audio_wave_pulse": 7.7,
+ "perspective_ui_flip": 7.7,
+ "follow_card_pop": 7.7,
+ "city_flow_arcs": 7.7
 }

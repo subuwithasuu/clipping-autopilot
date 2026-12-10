@@ -101,8 +101,8 @@
  },
  "registry:spain-map": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "why": "vision score 6.3 < 7.0: Increase contrast between the inner grid cells and the dark panel background so the unfolding motion reads clearly",
+  "tries": 6
  },
  "registry:split-flap-board": {
   "status": "built",
@@ -113,6 +113,39 @@
  "registry:spotify-card": {
   "status": "built",
   "slug": "audio_wave_pulse",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "registry:thread-message-stack": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "registry:tiktok-follow": {
+  "status": "built",
+  "slug": "follow_card_pop",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "registry:ui-3d-reveal": {
+  "status": "built",
+  "slug": "perspective_ui_flip",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "registry:us-map": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "registry:us-map-bubble": {
+  "status": "failed",
+  "why": "vision score 6.7 < 7.0: Add depth and drop shadows to the floating nodes so they don't merge visually with the background polygon surface.",
+  "tries": 2
+ },
+ "registry:us-map-flow": {
+  "status": "built",
+  "slug": "city_flow_arcs",
   "score": 7.7,
   "model": "groq/qwen/qwen3.8-27b"
  }
