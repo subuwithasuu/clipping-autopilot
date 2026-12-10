@@ -153,7 +153,7 @@ def env_html(b: dict) -> str:
         return ""
     sc = esc(b["scene"]); lk = b.get("look") if b.get("look") in ("halftone", "glitch", "thermal", "duotone") else ""
     return (f'<div class="envf" data-cam="{esc(b.get("camera") or "push")}" style="background-image:url(scenes/{sc}_far.jpg)"></div><div class="envn" style="background-image:url(scenes/{sc}_near.png)"></div>'
-            + '<div class="vig"></div>' + (f'<div class="lk lk-{lk}"></div>' if lk else ""))
+            + '<div class="fxr"></div><div class="fxp"></div><div class="vig"></div>' + (f'<div class="lk lk-{lk}"></div>' if lk else ""))
 
 
 def beat_html(b: dict, k: int) -> str:
@@ -248,7 +248,9 @@ html, body { margin: 0; background: #070b18; }
 .kicker { font-size: 34px; letter-spacing: 6px; color: #93c5fd; text-transform: uppercase; margin-bottom: 18px; }
 .envf, .envn { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background-size: cover; background-position: center; }
 .envn { z-index: 1; }
-.envf { filter: contrast(1.22) saturate(1.25) brightness(1.05); }
+.envf { filter: contrast(1.22) saturate(1.25) brightness(1.05) blur(2.5px); }   /* depth of field: far layer soft */
+.fxp { position: absolute; inset: -10% 0; z-index: 3; pointer-events: none; opacity: .75; background: radial-gradient(circle, rgba(255,255,255,.9) 0 2px, transparent 3px) 0 0 / 130px 170px, radial-gradient(circle, rgba(255,230,160,.8) 0 3px, transparent 4px) 60px 80px / 210px 250px; }
+.fxr { position: absolute; inset: 0; z-index: 3; pointer-events: none; mix-blend-mode: screen; opacity: .5; background: conic-gradient(from 200deg at 15% -10%, transparent 0deg, rgba(255,240,200,.55) 8deg, transparent 18deg, rgba(255,240,200,.35) 30deg, transparent 42deg); }
 .envn { filter: contrast(1.15) saturate(1.2); }
 .vig { position: absolute; inset: 0; z-index: 4; pointer-events: none; background: radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(0,0,10,.55) 100%); }
 .lk { position: absolute; inset: 0; z-index: 5; pointer-events: none; }
@@ -259,7 +261,7 @@ html, body { margin: 0; background: #070b18; }
 .o3 { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; margin-top: -420px; }       /* keep the caption above the bottom 20% safe zone */
 .o3obj { width: 540px; height: 540px; background-size: 2160px 2160px; background-repeat: no-repeat; filter: hue-rotate(calc(-1 * var(--hr, 0deg))) drop-shadow(0 30px 40px rgba(0,0,0,.45)); }   /* the scene hue-rotate must not recolour the 3D object */
 .o3b { position: absolute; width: 300px; height: 300px; background-size: 1200px 1200px; right: -90px; bottom: 90px; }
-.o3m { position: absolute; left: -330px; bottom: -60px; width: 440px; height: 440px; background-size: 1760px 1760px; z-index: 3; filter: hue-rotate(calc(-1 * var(--hr, 0deg))) drop-shadow(0 24px 30px rgba(0,0,0,.5)); }
+.o3m { position: absolute; left: -400px; bottom: -80px; width: 560px; height: 560px; background-size: 2240px 2240px; z-index: 3; filter: hue-rotate(calc(-1 * var(--hr, 0deg))) drop-shadow(0 24px 30px rgba(0,0,0,.5)); }
 .o3tag { font: 700 26px LatoBlack, sans-serif; letter-spacing: 4px; color: #bfe9ff; text-transform: uppercase; margin-top: 14px; padding: 4px 14px; border: 2px solid rgba(191,233,255,.6); border-radius: 6px; }
 .o3sh { width: 380px; height: 36px; margin-top: -30px; border-radius: 50%; background: radial-gradient(ellipse, rgba(0,0,0,.5), transparent 70%); }
 .o3 .big { font-family: Anton; font-size: 58px; line-height: 1.05; text-transform: uppercase; max-width: 860px; margin-top: -10px; padding: 14px 30px; border-radius: 20px; border-left: 10px solid #fbbf24; margin-top: 8px; background: rgba(8,10,26,.68); text-shadow: 0 3px 10px rgba(0,0,0,.6); text-align: center; }
@@ -379,6 +381,8 @@ B.forEach((b, k) => {
     const cam = ef ? ef.dataset.cam : "push", L = Math.max(len, 0.6);
     if (ef) tl.fromTo(ef, cam === "pan" ? { scale: 1.2, x: -50 } : cam === "drift" ? { scale: 1.1, rotation: -1.2 } : { scale: 1.04, y: 0 },
       cam === "pan" ? { scale: 1.2, x: 50, duration: L, ease: "none" } : cam === "drift" ? { scale: 1.16, rotation: 1.2, y: -20, duration: L, ease: "none" } : { scale: 1.16, y: -26, duration: L, ease: "none" }, t0);   // continuous camera: push-in / pan / drift
+    const fp = s.querySelector(".fxp"); if (fp) tl.fromTo(fp, { y: 0 }, { y: -170, duration: L, ease: "none" }, t0);   // drifting dust = depth cue
+    const fr = s.querySelector(".fxr"); if (fr) tl.fromTo(fr, { rotation: -3, opacity: 0.35 }, { rotation: 3, opacity: 0.6, duration: L, ease: "sine.inOut" }, t0);
     const lkEl = s.querySelector(".lk-glitch"); if (lkEl) tl.fromTo(lkEl, { x: -14 }, { x: 14, duration: 0.12, ease: "steps(3)", yoyo: true, repeat: Math.ceil(L / 0.12) }, t0);      // far layer: slow push-in
     if (en) tl.fromTo(en, { scale: 1.0, y: 0, x: 18 }, { scale: 1.3, y: 60, x: -30, duration: Math.max(len, 0.6), ease: "none" }, t0);   // near layer: faster = parallax depth
     const ob = s.querySelector(".o3obj"), sh = s.querySelector(".o3sh"), st = {f: 0}, turns = Math.max(1, len / 1.8);
@@ -386,7 +390,7 @@ B.forEach((b, k) => {
     tl.to(st, { f: 6.28 * turns, duration: Math.max(len, 0.6), ease: "none", onUpdate: () => {   // sway +-45 deg around face-on (frame 0), never edge-on
       const i = (16 + Math.round(Math.sin(st.f) * 2)) % 16, sz = 540;
       ob.style.backgroundPosition = (-(i % 4) * sz) + "px " + (-Math.floor(i / 4) * sz) + "px";
-      const mo = s.querySelector(".o3m"); if (mo) { const k = (16 + Math.round(Math.sin(st.f * 0.8) * 2)) % 16; mo.style.backgroundPosition = (-(k % 4) * 440) + "px " + (-Math.floor(k / 4) * 440) + "px"; }
+      const mo = s.querySelector(".o3m"); if (mo) { const k = (16 + Math.round(Math.sin(st.f * 0.8) * 2)) % 16; mo.style.backgroundPosition = (-(k % 4) * 560) + "px " + (-Math.floor(k / 4) * 560) + "px"; }
       const o2 = s.querySelector(".o3b"); if (o2) { const j = (16 - Math.round(Math.sin(st.f) * 2)) % 16; o2.style.backgroundPosition = (-(j % 4) * 300) + "px " + (-Math.floor(j / 4) * 300) + "px"; } } }, t0);
     tl.fromTo(ob, { y: -6 }, { y: 18, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: Math.ceil(len / 1.1) }, t0 + 0.55);
     const mm = s.querySelector(".o3m");
