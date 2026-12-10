@@ -210,46 +210,46 @@
   }
  },
  {
-  "at": "2026-12-10T04:44+00:00",
-  "script": 4,
+  "at": "2026-12-10T04:46+00:00",
+  "script": 2,
   "same_script_ab": {
    "off": {
-    "total": 7.75,
-    "motion": 7.0,
+    "total": 6.5,
+    "motion": 5.0,
     "legibility": 8.0,
-    "composition": 8.0,
-    "polish": 8.0,
+    "composition": 7.0,
+    "polish": 6.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
-     "kinetic_text",
      "graphic_full",
-     "kinetic_text",
      "graphic_full",
-     "kinetic_text",
-     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
      "graphic_full"
     ],
-    "fix": "Incorporate expanding 3D vector graphics or camera depth shifts between frames to enhance visual depth and dynamic scaling."
+    "fix": ""
    },
    "on": {
-    "total": 6.0,
-    "motion": 5.0,
-    "legibility": 8.0,
+    "total": 5.5,
+    "motion": 6.0,
+    "legibility": 5.0,
     "composition": 5.0,
     "polish": 6.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
-     "kinetic_text",
      "graphic_full",
-     "kinetic_text",
      "graphic_full",
-     "kinetic_text",
      "graphic_full",
-     "kinetic_text"
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full"
     ],
-    "fix": "add dynamic 3D depth scaling and remove the redundant bottom subtitle text layer to clean up the frame"
+    "fix": "Increase text contrast and opacity on low-visibility frames (like frames 3, 5, and 6) so titles stand out clearly against the background grid."
    }
   }
  }
