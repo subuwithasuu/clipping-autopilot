@@ -1,0 +1,28 @@
+[
+ {
+  "at": "2026-12-10T05:01+00:00",
+  "tag": "test",
+  "hook_text": "One sentence rule beats willpower.",
+  "hook": 4.0,
+  "open_loop": 5.0,
+  "specificity": 6.0,
+  "payoff": 6.0,
+  "originality": 3.0,
+  "pacing": 6.0,
+  "total": 5.0,
+  "fix": "Replace the generic hook with a counter-intuitive scenario: 'I failed every diet until I stopped trying to be disciplined. Here is the 3-word sentence that fixed it.'"
+ },
+ {
+  "at": "2026-12-10T05:02+00:00",
+  "tag": "test",
+  "hook_text": "Twenty five minutes can beat a whole day.",
+  "hook": 8.0,
+  "open_loop": 8.0,
+  "specificity": 6.0,
+  "payoff": 7.0,
+  "originality": 4.0,
+  "pacing": 9.1,
+  "total": 7.02,
+  "fix": "Replace the generic Pomodoro explanation with a hyper-specific 'Cyberpunk' visual metaphor: Show a digital clock glitching at 25:00, then cut to a 'System Overload' error screen, then reveal the 'Focus Patch' (25 min) as a glowing green data block that fixes the system."
+ }
+]

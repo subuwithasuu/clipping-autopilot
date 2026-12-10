@@ -167,16 +167,33 @@ def main() -> int:
     work = OUT / stamp
     work.mkdir(parents=True, exist_ok=True)
 
-    avoid = ""
-    for attempt in range(5):
-        sc = write_script(client, cfg, avoid)
-        chk = fact_check(client, sc)
-        print(f"script {attempt + 1}: {sc['hook_text']} -> {'OK' if chk['ok'] else chk['problems']}")
-        if chk["ok"]:
+    import script_score
+    avoid, sc, best = "", None, []
+    for rnd in range(2):                       # best-of-N: 5 candidates, judge each; if the best is < 8, one more round fed with the judge's fix
+        cands = []
+        for i in range(5):
+            try:
+                c = write_script(client, cfg, avoid)
+                r = script_score.score(client, c, f"{work.name}-r{rnd}-{i}")
+            except Exception as e:  # noqa: BLE001
+                print(f"script candidate failed: {str(e)[:100]}"); continue
+            cands.append((r["total"], c, r))
+            print(f"candidate {rnd}.{i}: {r['total']}/10 {c['hook_text']} (weakest fix: {r['fix'][:80]})")
+        cands.sort(key=lambda x: -x[0])
+        best = best + cands
+        best.sort(key=lambda x: -x[0])
+        if best and best[0][0] >= script_score.THRESHOLD:
             break
-        avoid = f"A previous draft ('{sc['hook_text']}') FAILED the fact check: {chk['problems']}. Pick a DIFFERENT topic and only claims you are certain of."
-
-    else:
+        if best:
+            avoid = f"The best draft so far scored {best[0][0]}/10 ('{best[0][1]['hook_text']}'). Editor's instruction: {best[0][2]['fix']} Write 5 clearly STRONGER drafts."
+    for tot, c, r in best:                     # highest first; the first that passes the fact check wins
+        chk = fact_check(client, c)
+        print(f"script {tot}/10: {c['hook_text']} -> {'OK' if chk['ok'] else chk['problems']}")
+        if chk["ok"]:
+            sc = c
+            summ(f"script score {tot}/10 (hook {r['hook']}, loop {r['open_loop']}, specific {r['specificity']}, payoff {r['payoff']}, original {r['originality']}, pacing {r['pacing']}): {r['fix'][:140]}")
+            break
+    if sc is None:
         print("no script passed the fact check; nothing queued")
         return 1
     (work / "script.json").write_text(json.dumps(sc, indent=1))
