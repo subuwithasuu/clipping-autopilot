@@ -1,0 +1,54 @@
+{
+ "src": "DbSrtDFgti9.mp4",
+ "name": "Corporate Real Estate Explainer",
+ "notes": {
+  "hook_by_second": [
+   "Host appears, text says McDonald's isn't a restaurant",
+   "Cut to building facade, text says one of biggest landlords",
+   "Cut to construction site, explaining the land buying process"
+  ],
+  "script_lines": [
+   "McDonald's isn't one of the world's biggest restaurant companies.",
+   "It's one of the world's biggest landlords.",
+   "Every time a new franchise opens, McDonald's buys the land.",
+   "Then rents it back to the franchise owner.",
+   "That's why the company made over 7 billion from rent.",
+   "The burgers aren't the real product.",
+   "They keep the real estate business running.",
+   "Editors, grab the project file on earnedits.com."
+  ],
+  "cut_times": [
+   0.0,
+   1.8,
+   3.5,
+   5.2,
+   7.0,
+   9.1,
+   11.0,
+   12.5
+  ],
+  "palette_hexes": [
+   "#E5E5E5",
+   "#1A1A1A",
+   "#CCFF00",
+   "#8C8C8C",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax",
+   "fade scale"
+  ],
+  "kinetic_text": "Centered serif lines fading in with slight upward drift",
+  "sfx_and_music": "Subtle sub-bass drops on cuts with crisp text whooshes",
+  "why_viral": "Combines a shocking trivia fact about a household brand with high-end documentary editing."
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Host in suit stands in front of McDonald's, text reads McDonald's isn't a restaurant.",
+  "why": "Instantly challenges a universally accepted belief, forcing viewers to stay."
+ },
+ "script_structure": "hook > mechanism > proof > pivot > loop",
+ "transcript": ""
+}

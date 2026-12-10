@@ -1,0 +1,55 @@
+{
+ "src": "DgW4Uvxze0p.mp4",
+ "name": "Animated Wildlife Documentary Explainer",
+ "notes": {
+  "hook_by_second": [
+   "Vulture flock flying over sunset hills",
+   "Text pop 1980s 4 CRORE",
+   "Zoom into vulture wing close-up",
+   "Cut to text ONLY 10 YEARS",
+   "Reveal vast landscape illustration"
+  ],
+  "script_lines": [
+   "In the 1980s, India had four crore vultures.",
+   "Within just ten years, they almost completely vanished.",
+   "What caused this massive ecological disaster?",
+   "It all traces back to a common pharmaceutical drug.",
+   "Vultures consumed livestock treated with the medication.",
+   "Their stomach acid failed to process the drug residue.",
+   "This single chemical wiped out an entire ecosystem cleaner species."
+  ],
+  "cut_times": [
+   "0.0",
+   "2.2",
+   "4.5",
+   "7.1",
+   "9.4",
+   "12.0",
+   "14.5"
+  ],
+  "palette_hexes": [
+   "#E5EBE8",
+   "#C83E36",
+   "#222222",
+   "#E2B352",
+   "#8CA681",
+   "#4A403A"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax vector pan",
+   "text reveal box",
+   "slide up"
+  ],
+  "kinetic_text": "Clean sans-serif tracking in with red accent highlight bars",
+  "sfx_and_music": "Ambient tension drone with crisp transition whooshes",
+  "why_viral": "Combines striking minimalist vector art with an unbelievable untold historical tragedy."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zoom into giant vulture flock with bold text pop 4 CRORE VULTURES",
+  "why": "Massive scale numbers combined with dramatic wildlife imagery instantly captures attention"
+ },
+ "script_structure": "hook > problem > science > impact > loop",
+ "transcript": ""
+}

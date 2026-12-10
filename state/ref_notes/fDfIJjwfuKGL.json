@@ -1,0 +1,54 @@
+{
+ "src": "DfIJjwfuKGL.mp4",
+ "name": "Spooky History Doc",
+ "notes": {
+  "hook_by_second": [
+   "Candy graphic drops",
+   "Text flashes warning",
+   "Voiceover begins myth bust"
+  ],
+  "script_lines": [
+   "Halloween wasn't always about candy and costumes.",
+   "It began as a night of fear.",
+   "Celts celebrated Samhain 2,000 years ago.",
+   "The veil between worlds grew thin.",
+   "People wore disguises to hide from spirits.",
+   "Christian customs blended with ancient traditions.",
+   "A dark tradition born from ancient fears.",
+   "Editors learn faster with proper templates."
+  ],
+  "cut_times": [
+   0,
+   1.2,
+   2.5,
+   4.1,
+   6.0,
+   8.2,
+   10.5,
+   12.8
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#E63946",
+   "#FFB703",
+   "#F1FAEE",
+   "#1D3557"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax slide",
+   "polaroid drop",
+   "glitch wipe"
+  ],
+  "kinetic_text": "Words bounce in sequentially with glowing outlines",
+  "sfx_and_music": "Low bass drop on cuts, eerie wind in background",
+  "why_viral": "Combines high-production historical visuals with rapid pacing and nostalgic Halloween themes."
+ },
+ "hook": {
+  "formula": "myth_bust",
+  "first_3s": "Spooky candy graphic drops with bold text overlay challenging common assumptions about Halloween.",
+  "why": "Instantly disrupts viewer expectations using contrasting nostalgic imagery."
+ },
+ "script_structure": "hook > origin > evolution > modern twist > call to action",
+ "transcript": ""
+}

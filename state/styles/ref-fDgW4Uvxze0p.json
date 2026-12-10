@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Urgent environmental alarm",
+  "curiosity_gap": "Why did millions vanish overnight?",
+  "open_loop": "Connecting medicine to vulture extinction",
+  "payoff_timing": "Mid-video ecosystem collapse reveal",
+  "retention_mechanics": "Fast motion graphics & zoom cuts",
+  "social_proof": "Historical population census stats",
+  "shareable_because": "Shocking untold ecological mystery"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zoom into giant vulture flock with bold text pop 4 CRORE VULTURES",
+  "why": "Massive scale numbers combined with dramatic wildlife imagery instantly captures attention"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power1.inOut"
+  ],
+  "speed_ramps": "Subtle zoom pulse on key statistic reveals",
+  "transitions": "Hard cuts matched with audio stingers",
+  "kinetic_type": "Static headline with sequential highlight boxes"
+ },
+ "graphics": {
+  "layout": "Centered editorial typography over flat vector illustration",
+  "type_treatment": "Bold sans-serif header with highlight colored badge",
+  "palette_mood": "Vintage documentary warm earth tones"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector illustration",
+  "lighting": "Flat vector shading with warm gradient sun",
+  "stop_motion_feel": "Smooth vector tweening",
+  "depth": "Layered parallax vector scenery"
+ },
+ "sound": {
+  "music": "Low cinematic tension drone",
+  "sfx": "Subtle whooshes on text pop",
+  "voice": "Deep authoritative narrator"
+ },
+ "script_structure": "hook > problem > science > impact > loop",
+ "camera": "Subtle push-in zoom on illustrations",
+ "caption_style": "Minimalist bold caps centered top",
+ "id": "ref-fDgW4Uvxze0p",
+ "name": "Animated Wildlife Documentary Explainer",
+ "colors": {
+  "bg": "#E5EBE8",
+  "accent": "#C83E36",
+  "text": "#222222",
+  "extra": [
+   "#E2B352",
+   "#8CA681",
+   "#4A403A"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power1.inOut"
+ ],
+ "pace": "Fast cut rhythm every 2 to 3 seconds",
+ "signature": [
+  "Animated infographic style",
+  "Bold data highlights",
+  "Warm sunset palette"
+ ],
+ "source": "reference reel DgW4Uvxze0p.mp4"
+}

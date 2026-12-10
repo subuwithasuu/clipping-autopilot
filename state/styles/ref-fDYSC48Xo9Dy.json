@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Fear of losing revenue from missed calls",
+  "curiosity_gap": "How to never miss a client again",
+  "open_loop": "What happens when calls go unanswered?",
+  "payoff_timing": "Delivered at the 4-second mark",
+  "retention_mechanics": "Rapid 3D product mockup rotation and kinetic typography",
+  "social_proof": "Simulated incoming notifications and caller ID",
+  "shareable_because": "Relatable business pain point with a clean solution"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "3D smartphone mockup on a clean white plane with incoming call notification",
+  "why": "Visualizes an immediate, highly relatable business anxiety instantly"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power3.inOut"
+  ],
+  "speed_ramps": "Subtle slow-motion on 3D rotation with quick text pops",
+  "transitions": "Smooth cross-dissolves and 3D camera sweeps",
+  "kinetic_type": "Springy word-by-word reveal centered on screen"
+ },
+ "graphics": {
+  "layout": "Centered 3D mockup with floating UI notification bubbles",
+  "type_treatment": "Bold sans-serif typography with accent color highlights",
+  "palette_mood": "Clean, modern, trustworthy tech aesthetic"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Glassmorphism UI overlays and 3D rendered smartphone",
+  "lighting": "Soft studio lighting with subtle drop shadows",
+  "stop_motion_feel": false,
+  "depth": "High depth of field with floating UI layers in 3D space"
+ },
+ "sound": {
+  "music": "Lo-fi ambient electronic beat with rising tension",
+  "sfx": "Phone ringtone, subtle whooshes, UI pop sounds",
+  "voice": "Clear, confident professional voiceover narration"
+ },
+ "script_structure": "hook > problem > agitation > solution > benefit > loop",
+ "camera": "Subtle push-in orbiting around a 3D smartphone model",
+ "caption_style": "Centered dynamic kinetic typography highlighting key action words",
+ "id": "ref-fDYSC48Xo9Dy",
+ "name": "Missed Call Solution",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#0066FF",
+  "text": "#000000",
+  "extra": [
+   "#E2E8F0",
+   "#0F172A",
+   "#1E293B"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power3.inOut"
+ ],
+ "pace": "Fast-paced cuts timed precisely to voiceover beats",
+ "signature": [
+  "Clean 3D UI",
+  "Kinetic pop typography",
+  "Problem-solution framing"
+ ],
+ "source": "reference reel DYSC48Xo9Dy.mp4"
+}

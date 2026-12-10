@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe at massive scale",
+  "curiosity_gap": "Why build something this big if nobody realizes it?",
+  "open_loop": "What is the hidden catch behind the massive energy requirement?",
+  "payoff_timing": "Mid-video scale reveal followed by the core dilemma",
+  "retention_mechanics": "Fast visual scaling comparisons and rotating 3D graphics",
+  "social_proof": "Mentioning industry giants like TSMC, Samsung, and Micron",
+  "shareable_because": "Mind-blowing industrial scale facts people want to share"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Aerial view zooming down onto a massive complex while bold text reveals a shocking massive building claim.",
+  "why": "Combines a recognizable celebrity figure with an impossible-sounding physical scale."
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Fast zoom cuts every 2 seconds",
+  "transitions": "Whip pans and 3D camera pushes",
+  "kinetic_type": "Pop-in word-by-word with highlight boxes"
+ },
+ "graphics": {
+  "layout": "Isometric 3D maps with floating UI overlays and avatar watermark",
+  "type_treatment": "Bold sans-serif with blue selection box highlights",
+  "palette_mood": "Dark tech sci-fi with vibrant blue and gold accents"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D vectors",
+  "lighting": "Cinematic directional sunset lighting",
+  "stop_motion_feel": "Smooth digital motion graphics",
+  "depth": "Multi-layer parallax with foreground avatar and background map"
+ },
+ "sound": {
+  "music": "Deep atmospheric synth drone with ticking clock tension",
+  "sfx": "Whooshes, digital clicks, and heavy bass drops on reveals",
+  "voice": "Authoritative male narrator with crisp compression"
+ },
+ "script_structure": "hook > scale_proof > budget_reveal > supplier_conflict > cliffhanger",
+ "camera": "Continuous slow push-in with periodic whip pans to new diagrams",
+ "caption_style": "Centered multi-line white text with active word highlighting in blue boxes",
+ "id": "ref-fDgSLa9rh9Y3",
+ "name": "Tech Megaproject Breakdown",
+ "colors": {
+  "bg": "#121218",
+  "accent": "#0066FF",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FFCC00",
+   "#1E1E24",
+   "#33333D"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Rapid-fire cuts averaging 2.5 seconds per shot",
+ "signature": [
+  "Isometric scale visuals",
+  "Blue UI selection boxes",
+  "Animated lower-third avatar"
+ ],
+ "source": "reference reel DgSLa9rh9Y3.mp4"
+}

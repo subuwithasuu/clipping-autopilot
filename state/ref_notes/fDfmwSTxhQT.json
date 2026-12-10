@@ -1,0 +1,57 @@
+{
+ "src": "DfmwSTxhQ_T.mp4",
+ "name": "Pixelated Tech Explainer",
+ "notes": {
+  "hook_by_second": [
+   "title card",
+   "rocket takeoff",
+   "separating stage",
+   "deploying wings",
+   "engine ignition"
+  ],
+  "script_lines": [
+   "How a Tomahawk missile works",
+   "The rocket drops off",
+   "Wings snap out",
+   "A tiny jet engine takes over",
+   "It flies low for hours",
+   "Matches hills to stored map",
+   "Camera matches photo near target",
+   "Pops up and dives",
+   "Explosion payoff"
+  ],
+  "cut_times": [
+   0,
+   2,
+   4,
+   7,
+   10,
+   14,
+   18,
+   21,
+   24
+  ],
+  "palette_hexes": [
+   "#0D0E1A",
+   "#FF8C42",
+   "#4CC9F0",
+   "#FFFFFF",
+   "#22253A"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "pan across map",
+   "explosion particles"
+  ],
+  "kinetic_text": "instant pop-in inside dialogue box",
+  "sfx_and_music": "chiptune beat with rocket rumble",
+  "why_viral": "combines complex military engineering with nostalgic retro video game aesthetics"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "rocket launch with retro title",
+  "why": "establishes style and premise instantly"
+ },
+ "script_structure": "hook > mechanism > features > climax > CTA",
+ "transcript": ""
+}

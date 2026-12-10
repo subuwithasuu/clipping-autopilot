@@ -1,0 +1,52 @@
+{
+ "src": "DgQArXFtNaC.mp4",
+ "name": "Retail Store Secret",
+ "notes": {
+  "hook_by_second": [
+   "All laptops were tilted",
+   "Set to 70 degrees",
+   "Revealed in 2012",
+   "Goal is to make you touch",
+   "Researchers proved touching"
+  ],
+  "script_lines": [
+   "All the laptops in an Apple store used to be tilted, on purpose.",
+   "Employees set each screen to the exact same angle, 70 degrees.",
+   "An author revealed this trick back in 2012.",
+   "The goal is to force you to touch the laptop.",
+   "Researchers proved touching an object creates psychological ownership."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0",
+   "4.5",
+   "6.0",
+   "7.5",
+   "9.0"
+  ],
+  "palette_hexes": [
+   "#EFECE6",
+   "#D33F49",
+   "#1A1A1A",
+   "#FFFFFF",
+   "#D6C0B3"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "paper slide",
+   "pan",
+   "3D tilt"
+  ],
+  "kinetic_text": "words appear stamped on paper cards",
+  "sfx_and_music": "paper rustle and soft lo-fi beats",
+  "why_viral": "combines nostalgia, high-end 3D visuals, and surprising psychological secrets"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "Camera moves across laptop screens as narrator states they were intentionally tilted",
+  "why": "Exploits immediate curiosity about a familiar retail environment"
+ },
+ "script_structure": "hook > mechanism > proof > implication > loop",
+ "transcript": ""
+}

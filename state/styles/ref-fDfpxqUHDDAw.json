@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement and urgency",
+  "curiosity_gap": "What is the secret master plan?",
+  "open_loop": "Will the AI starve of data?",
+  "payoff_timing": "Delivered at climax of escalation",
+  "retention_mechanics": "Rapid 3D world transitions",
+  "social_proof": "References to giant tech titans",
+  "shareable_because": "Relatable meme-style tech storytelling"
+ },
+ "hook": {
+  "formula": "you_address",
+  "first_3s": "Viewer sees cash stacks, hears 'You're a trillionaire losing the AI race'",
+  "why": "Direct second-person immersion grabs instant attention"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": "Fast cuts every 2-3 seconds",
+  "transitions": "Whip pan and 3D camera zoom",
+  "kinetic_type": "Pop-in words with highlight colors"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 low-poly 3D world",
+  "type_treatment": "Bold outline captions centered",
+  "palette_mood": "Playful corporate tech"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D low-poly assets",
+  "lighting": "Studio soft directional lighting",
+  "stop_motion_feel": false,
+  "depth": "Multi-plane parallax camera movement"
+ },
+ "sound": {
+  "music": "Upbeat quirky synth-pop loop",
+  "sfx": "Whooshes, clicks, and dings",
+  "voice": "Fast energetic male voiceover"
+ },
+ "script_structure": "hook > problem > escalation > twist > cliffhanger",
+ "camera": "Dynamic orbital and dolly zoom",
+ "caption_style": "Word-by-word highlight ticker",
+ "id": "ref-fDfpxqUHDDAw",
+ "name": "Tech Tycoon Masterplan",
+ "colors": {
+  "bg": "#12121A",
+  "accent": "#00FFCC",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FFCC00",
+   "#FF3366",
+   "#333344"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "Hyper-fast rhythmic cutting",
+ "signature": [
+  "Quick 3D dioramas",
+  "Direct viewer address",
+  "Escalating stakes narrative"
+ ],
+ "source": "reference reel DfpxqUHDDAw.mp4"
+}

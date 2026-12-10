@@ -1,0 +1,85 @@
+{
+ "psychology": {
+  "emotional_trigger": "Paranoia and ambition",
+  "curiosity_gap": "Who can you trust?",
+  "open_loop": "Will they sabotage me?",
+  "payoff_timing": "Climax at final line",
+  "retention_mechanics": "Non-stop scene changes",
+  "social_proof": "Relatable universal warning",
+  "shareable_because": "Validates protective instincts"
+ },
+ "hook": {
+  "formula": "confession",
+  "first_3s": "Blindfolded figure in suit with bold text slamming on screen",
+  "why": "Visually striking imagery creates immediate intrigue"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "back.out"
+  ],
+  "speed_ramps": [
+   "1.5x fast cut"
+  ],
+  "transitions": [
+   "whip pan",
+   "paper tear",
+   "zoom punch"
+  ],
+  "kinetic_type": [
+   "bouncing words",
+   "stamp reveal"
+  ]
+ },
+ "graphics": {
+  "layout": "Mixed media collage with graphic frames",
+  "type_treatment": "Heavy bold sans-serif with drop shadows",
+  "palette_mood": "Moody contrasty thriller aesthetic"
+ },
+ "craft": {
+  "applies": true,
+  "material": "paper cutouts and polaroids",
+  "lighting": "harsh spotlight noir",
+  "stop_motion_feel": "high jitter frame rate",
+  "depth": "multi-plane parallax collage"
+ },
+ "sound": {
+  "music": "Dark atmospheric phonk beat",
+  "sfx": [
+   "paper rip",
+   "whoosh",
+   "deep bass hit"
+  ],
+  "voice": "Deep gritty narrator"
+ },
+ "script_structure": "hook > warning > reveal > payoff > loop",
+ "camera": "Handheld push-in with rapid whip pans",
+ "caption_style": "Pop-up single word highlight",
+ "id": "ref-fDausEm8OxlC",
+ "name": "Kinetic Collage Motivation",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#E53935",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FFC107",
+   "#4CAF50",
+   "#1E88E5"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "back.out"
+ ],
+ "pace": "Fast-cut relentless rhythm",
+ "signature": [
+  "dark collage style",
+  "heavy bass sfx",
+  "rapid kinetic typography"
+ ],
+ "source": "reference reel DausEm8OxlC.mp4"
+}

@@ -1,0 +1,58 @@
+{
+ "src": "DgSLa9rh9Y3.mp4",
+ "name": "Tech Megaproject Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "0s: Aerial view with text 'Elon Musk wants to build...'",
+   "1s: Zoom in on Texas map layout graphic",
+   "2s: Text changes to 'biggest building in human history'",
+   "3s: Avatar appears at bottom pointing upward",
+   "4s: Cut to wider conceptual render of TerraFab"
+  ],
+  "script_lines": [
+   "Elon Musk wants to build the biggest building in human history.",
+   "Look closely at this future TerraFab in Texas.",
+   "It features 100 million square feet of floor space.",
+   "That is three times Central Park and 15 times the Pentagon.",
+   "The first phase alone is budgeted at 16.8 billion dollars.",
+   "Why build something this massive? Because he has no choice.",
+   "He promised to buy every chip major suppliers can make.",
+   "Except the whole industry only makes a fraction of needed power."
+  ],
+  "cut_times": [
+   "0.0",
+   "2.2",
+   "4.5",
+   "7.1",
+   "9.8",
+   "12.4",
+   "15.0",
+   "17.5"
+  ],
+  "palette_hexes": [
+   "#121218",
+   "#0066FF",
+   "#FFFFFF",
+   "#FFCC00",
+   "#8B4513",
+   "#2E8B57"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax",
+   "bounce",
+   "wipe"
+  ],
+  "kinetic_text": "Words scale up and pop into place with a blue bounding box highlight.",
+  "sfx_and_music": "Subtle low bass hum underneath with crisp digital interface pops.",
+  "why_viral": "Leverages extreme scale comparisons and Elon Musk's brand to drive instant curiosity."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Aerial view zooming down onto a massive complex while bold text reveals a shocking massive building claim.",
+  "why": "Combines a recognizable celebrity figure with an impossible-sounding physical scale."
+ },
+ "script_structure": "hook > scale_proof > budget_reveal > supplier_conflict > cliffhanger",
+ "transcript": ""
+}

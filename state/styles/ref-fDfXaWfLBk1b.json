@@ -1,0 +1,77 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and cosmic scale",
+  "curiosity_gap": "How does a star instantly collapse and explode?",
+  "open_loop": "What triggers the core to turn into iron?",
+  "payoff_timing": "Explosion reveal at 75% mark",
+  "retention_mechanics": "Layer-by-layer visual nesting and progression bar",
+  "social_proof": "Brand handle integrated seamlessly",
+  "shareable_because": "Complex astrophysics explained in nostalgic retro pixel art"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Retro pixel star pulsating with text asking what causes a supernova",
+  "why": "Instantly triggers curiosity using familiar retro aesthetic and high-stakes space event"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "elastic.out"
+  ],
+  "speed_ramps": [
+   "Normal speed to 0.2s slow-mo collapse"
+  ],
+  "transitions": [
+   "Instant hard cuts synced to beat"
+  ],
+  "kinetic_type": [
+   "Typewriter reveal inside retro UI boxes"
+  ]
+ },
+ "graphics": {
+  "layout": "Centered vertical retro game UI with top title box and bottom progress bar",
+  "type_treatment": "White monospace pixel font inside black boxed borders with yellow accents",
+  "palette_mood": "Nostalgic 8-bit arcade space adventure"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Digital pixel art / retro game assets",
+  "lighting": "High contrast glowing core effects",
+  "stop_motion_feel": "Low frame-rate pixel animation style",
+  "depth": "Multi-layered parallax starfield and expanding shockwaves"
+ },
+ "sound": {
+  "music": "Lo-fi 8-bit chiptune ambient track",
+  "sfx": "Retro arcade bleeps, expansion whooshes, and low impact thuds",
+  "voice": "Crisp clear voiceover with moderate pacing"
+ },
+ "script_structure": "hook > mechanism > layers > collapse > explosion > payoff > loop",
+ "camera": "Fixed overhead star-system view with dynamic zoom pulses",
+ "caption_style": "Centered boxed top titles with bottom persistent progress bar",
+ "id": "ref-fDfXaWfLBk1b",
+ "name": "Pixelated Space Science Explainer",
+ "colors": {
+  "bg": "#121019",
+  "accent": "#f3c551",
+  "text": "#ffffff",
+  "extra": [
+   "#ea5c2b",
+   "#3b82f6"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Silkscreen"
+ },
+ "easing": [
+  "power2.out",
+  "elastic.out"
+ ],
+ "pace": "Fast snappy cuts every 1.5 to 2 seconds",
+ "signature": [
+  "Retro UI boxes",
+  "Progress bar indicator",
+  "Pixel art style"
+ ],
+ "source": "reference reel DfXaWfLBk1b.mp4"
+}

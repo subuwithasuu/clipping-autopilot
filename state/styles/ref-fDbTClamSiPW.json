@@ -1,0 +1,78 @@
+{
+ "psychology": {
+  "emotional_trigger": "Urgent shock over hidden global scale",
+  "curiosity_gap": "What makes these specific routes so deadly?",
+  "open_loop": "How do billions flow through these hidden networks?",
+  "payoff_timing": "Delivered in rapid sequence every 5 seconds",
+  "retention_mechanics": "Pacing keeps eye fixed on moving map graphics",
+  "social_proof": "Referencing real BBC reporting data snippets",
+  "shareable_because": "Fascinating dark data visualization people want others to see"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Title card 'THE WORLD'S DEADLIEST ROUTES' flashes over 3D dark globe map with a pulsing red tracer line.",
+  "why": "Immediate high-production dark-mode aesthetic signals high-stakes documentary content."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "expo.inOut"
+  ],
+  "speed_ramps": [
+   "1.2x zoom punch on stat reveals"
+  ],
+  "transitions": [
+   "smooth whip pans across global coordinates"
+  ],
+  "kinetic_type": [
+   "glitch fade and slide in from left"
+  ]
+ },
+ "graphics": {
+  "layout": "Centered 3D dark mode map with pop-up UI callouts and photo cards",
+  "type_treatment": "White bold sans-serif titles with crimson highlight boxes and red numbers",
+  "palette_mood": "Dark, cinematic, investigative thriller"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital 3D render",
+  "lighting": "low-key vignette with glowing red focal points",
+  "stop_motion_feel": "none",
+  "depth": "multi-plane camera movement with floating UI panels"
+ },
+ "sound": {
+  "music": "low tense ambient drone with ticking clock undertone",
+  "sfx": "whooshes on map transitions, digital glitch hits on numbers",
+  "voice": "deep, authoritative male documentary narrator"
+ },
+ "script_structure": "hook > scale_reveal > case_study_1 > case_study_2 > case_study_3 > emotional_climax",
+ "camera": "continuous slow zoom into 3D globe with lateral tracking shots",
+ "caption_style": "minimalist white subtitles bottom-left with red highlight background blocks",
+ "id": "ref-fDbTClamSiPW",
+ "name": "Global Investigation Map",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FF0033",
+  "text": "#FFFFFF",
+  "extra": [
+   "#0B2E26",
+   "#4A154B",
+   "#1A1A2E"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "expo.inOut"
+ ],
+ "pace": "fast, relentless cuts every 3 to 4 seconds",
+ "signature": [
+  "dark mode 3D map",
+  "red pulse location pins",
+  "cinematic documentary framing"
+ ],
+ "source": "reference reel DbTClamSiPW.mp4"
+}

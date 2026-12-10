@@ -1,0 +1,56 @@
+{
+ "src": "DfjmUJHo0-W.mp4",
+ "name": "Animated Music Video Reel",
+ "notes": {
+  "hook_by_second": [
+   "Character holds photo",
+   "Falling through clouds",
+   "Riding motorcycle in rain",
+   "Standing on rooftop",
+   "Train passing by"
+  ],
+  "script_lines": [
+   "I am not sure what I am doing",
+   "Falling through endless skies",
+   "Lost in memories",
+   "Where do I go from here",
+   "Looking for answers in the dark"
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   3.8,
+   5.0,
+   6.2,
+   7.5,
+   8.8,
+   10.0
+  ],
+  "palette_hexes": [
+   "#1c1224",
+   "#4a2e6b",
+   "#704899",
+   "#b84578",
+   "#d483a8",
+   "#ffffff"
+  ],
+  "motion_types": [
+   "parallax",
+   "zoom punch",
+   "whip pan",
+   "fade",
+   "smooth slide"
+  ],
+  "kinetic_text": "Simple fade-in bottom captions",
+  "sfx_and_music": "Soft rain ambient with melodic vocal track",
+  "why_viral": "High production value combined with universal emotional themes"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Character holding a framed photo in a vintage room",
+  "why": "Establishes immediate personal mystery and emotional depth"
+ },
+ "script_structure": "hook > escalation > climax > resolution > loop",
+ "transcript": ""
+}

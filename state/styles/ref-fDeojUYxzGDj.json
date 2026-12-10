@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Morbid fascination",
+  "curiosity_gap": "How does a tiny wasp zombie-fy a massive cockroach?",
+  "open_loop": "What happens after the wasp takes control?",
+  "payoff_timing": "Mid-video scale reveal at 4 seconds",
+  "retention_mechanics": "Rapid anatomical diagram reveals and checklis ticks",
+  "social_proof": "True crime/scientific documentary aesthetic",
+  "shareable_because": "Bizarre nature fact delivered like a thriller movie"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Viewers see a vintage notebook page with a crossed-out title 'IT WON'T KILL' next to a cockroach and jewel wasp, accompanied by an eerie film ticket graphic.",
+  "why": "Frames a real-life biological horror story as an unexpected movie trailer, forcing immediate attention."
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Fast cuts on every two beats",
+  "transitions": "Hard cuts with occasional slide wipes",
+  "kinetic_type": "Typewriter stamp and scale punches"
+ },
+ "graphics": {
+  "layout": "Scrapbook scientific journal split-screen with specimen illustrations",
+  "type_treatment": "Bold condensed sans headings with typewriter subtext",
+  "palette_mood": "Vintage entomology lab mixed with true crime documentary"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Aged paper, cardboard notes, ink stamps, scientific illustrations",
+  "lighting": "Warm overhead desk lamp with soft vignette shadows",
+  "stop_motion_feel": "Handmade paper layers and physical ticket stubs",
+  "depth": "Multi-layer parallax with paper fold lines and drop shadows"
+ },
+ "sound": {
+  "music": "Low cinematic drone with ticking clock tension",
+  "sfx": "Paper rustle, typewriter clack, stamp thud, microscope focus",
+  "voice": "Casual, slightly conspiratorial documentary narration"
+ },
+ "script_structure": "hook > scale contrast > problem setup > mechanism breakdown > radioactive tracking > status update",
+ "camera": "Static macro shots with simulated magnifying glass push-ins and pan tracking",
+ "caption_style": "Minimalist typewriter font pinned to notebook cards with checkmarks",
+ "id": "ref-fDeojUYxzGDj",
+ "name": "Zombie Wasp Explainer",
+ "colors": {
+  "bg": "#C8B99A",
+  "accent": "#C93B2B",
+  "text": "#2C221E",
+  "extra": [
+   "#1A1A1A",
+   "#E8DEC9",
+   "#4A6B5D"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Courier Prime"
+ },
+ "easing": "power2.out",
+ "pace": "Rhythmic, punchy 1-second cuts synced to typewriter sound effects",
+ "signature": [
+  "Biological horror theme",
+  "Journal scrapbook style",
+  "Miniature scale comparison"
+ ],
+ "source": "reference reel DeojUYxzGDj.mp4"
+}

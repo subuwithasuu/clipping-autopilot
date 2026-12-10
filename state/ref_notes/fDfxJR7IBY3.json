@@ -1,0 +1,61 @@
+{
+ "src": "DfxJR7IBY3-.mp4",
+ "name": "Investigative Case File",
+ "notes": {
+  "hook_by_second": [
+   "Newspaper drops on wooden desk about Nvidia CEO spy plot",
+   "Text highlights infidelity scandal with dramatic audio hit",
+   "Redacted files slide in questioning foreign intelligence involvement",
+   "Shipping crates appear showing billion-dollar chip movements",
+   "Typewriter prints intercept logs from intelligence agencies"
+  ],
+  "script_lines": [
+   "Jensen Huang co-founded NVIDIA 33 years ago.",
+   "Thirteen days after one story, he was out.",
+   "Yes, he cheated on his wife.",
+   "The woman was called a Chinese spy.",
+   "So who wrote that word?",
+   "Her company bought billions in NVIDIA chips.",
+   "American intelligence listened in on her.",
+   "Officials briefed the president, but nothing happened.",
+   "The hidden name was Jensen Huang.",
+   "The memo made the spy accusation stronger."
+  ],
+  "cut_times": [
+   "0.0",
+   "2.5",
+   "4.2",
+   "6.1",
+   "8.0",
+   "10.2",
+   "12.0",
+   "14.5",
+   "16.8",
+   "19.0"
+  ],
+  "palette_hexes": [
+   "#2b221e",
+   "#f5f2eb",
+   "#d94338",
+   "#d9c3a3",
+   "#1a1412"
+  ],
+  "motion_types": [
+   "slide down",
+   "typewriter print",
+   "stamp impact",
+   "folder open",
+   "map pan"
+  ],
+  "kinetic_text": "Centered serif font with key verbs highlighted in solid red blocks",
+  "sfx_and_music": "Subtle pulsing synth bed layered with crisp paper handling sfx",
+  "why_viral": "Leverages recognizable tech royalty in a high-stakes geopolitical thriller format"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Newspaper clipping slams down showing Nvidia chief targeted in spy plot, voiceover asks who wanted it public",
+  "why": "Combines a massive household tech name with international espionage and personal scandal immediately"
+ },
+ "script_structure": "hook > scandal reveal > intelligence plot > corporate shipping > cover-up payoff > loop",
+ "transcript": ""
+}

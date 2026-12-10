@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "fascination",
+  "curiosity_gap": "how does it work",
+  "open_loop": "missile flight path",
+  "payoff_timing": "every 3 seconds",
+  "retention_mechanics": "constant visual reveals",
+  "social_proof": "high view counts",
+  "shareable_because": "educational and visually unique"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "rocket launch with retro title",
+  "why": "establishes style and premise instantly"
+ },
+ "animation": {
+  "easing": "power2.inOut",
+  "speed_ramps": "constant",
+  "transitions": "hard cuts",
+  "kinetic_type": "typewriter effect"
+ },
+ "graphics": {
+  "layout": "top text box, center 3D model",
+  "type_treatment": "pixel font inside black box",
+  "palette_mood": "retro tech arcade"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital voxel",
+  "lighting": "flat retro",
+  "stop_motion_feel": "pixelated simulation",
+  "depth": "isometric 3D"
+ },
+ "sound": {
+  "music": "8-bit synth",
+  "sfx": "retro whooshes and explosions",
+  "voice": "authoritative narrator"
+ },
+ "script_structure": "hook > mechanism > features > climax > CTA",
+ "camera": "isometric follow shot",
+ "caption_style": "centered retro box subtitles",
+ "id": "ref-fDfmwSTxhQT",
+ "name": "Pixelated Tech Explainer",
+ "colors": {
+  "bg": "#0D0E1A",
+  "accent": "#FF8C42",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4CC9F0",
+   "#3A86FF",
+   "#22253A"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Silkscreen"
+ },
+ "easing": "power2.inOut",
+ "pace": "fast, snappy cuts every 2 seconds",
+ "signature": [
+  "retro pixel style",
+  "fast-paced engineering breakdown",
+  "clear UI overlays"
+ ],
+ "source": "reference reel DfmwSTxhQ_T.mp4"
+}

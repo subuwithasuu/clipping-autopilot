@@ -1,0 +1,54 @@
+{
+ "src": "DeTi33ICNIC.mp4",
+ "name": "Historical Daredevil Hook",
+ "notes": {
+  "hook_by_second": [
+   "Man climbs platform",
+   "Axe cuts cable",
+   "Platform holds",
+   "Skyscraper reveal",
+   "1854 title card"
+  ],
+  "script_lines": [
+   "He climbed onto a platform and had a man cut the cable.",
+   "That three-second moment built every skyscraper today.",
+   "It is 1854 and nobody trusts elevators.",
+   "Cables snap and people die.",
+   "So buildings never exceed six floors.",
+   "Otis invented a brake, but nobody believed him.",
+   "He wrote to PT Barnum."
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   4.0,
+   5.5,
+   7.0,
+   8.5
+  ],
+  "palette_hexes": [
+   "#1E1E1E",
+   "#0D4A5E",
+   "#8B4513",
+   "#D2B48C",
+   "#F5F5F5"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "hard cut",
+   "parallax slide",
+   "fade reveal"
+  ],
+  "kinetic_text": "Words slide in horizontally inside a solid colored background badge",
+  "sfx_and_music": "Tension drone building to a sharp mechanical snap",
+  "why_viral": "Combines mortal danger with surprising everyday trivia about elevators"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Man on platform, cable cut, dramatic drop anticipation",
+  "why": "Immediate mortal peril forces total attention"
+ },
+ "script_structure": "hook > problem > historical context > climax > payoff > loop",
+ "transcript": ""
+}

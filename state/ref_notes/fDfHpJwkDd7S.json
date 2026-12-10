@@ -1,0 +1,49 @@
+{
+ "src": "DfHpJwkDd7S.mp4",
+ "name": "Pixelated Dolphin Facts",
+ "notes": {
+  "hook_by_second": [
+   "text dolphins have names appears",
+   "dolphin swims across screen",
+   "sound wave graphic triggers",
+   "fact about calf names reveals",
+   "long term memory fact shows"
+  ],
+  "script_lines": [
+   "dolphins have names",
+   "calves invent their own whistle",
+   "the shape is the name",
+   "copy her whistle to connect",
+   "they remember names for decades"
+  ],
+  "cut_times": [
+   0,
+   1.5,
+   3.0,
+   4.5,
+   6.0
+  ],
+  "palette_hexes": [
+   "#3c92b8",
+   "#68b9d8",
+   "#2a6280",
+   "#1b3e54",
+   "#ffffff"
+  ],
+  "motion_types": [
+   "parallax loop",
+   "sound wave pulse",
+   "text fade"
+  ],
+  "kinetic_text": "instant hard cut on each word block",
+  "sfx_and_music": "retro synth background with subtle water fx",
+  "why_viral": "combines nostalgic 8-bit art style with surprising biology facts"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "pixel dolphins swimming with text saying dolphins have names",
+  "why": "challenges common knowledge instantly"
+ },
+ "script_structure": "hook > explanation > detail > payoff > loop",
+ "transcript": ""
+}

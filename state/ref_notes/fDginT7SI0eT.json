@@ -1,0 +1,56 @@
+{
+ "src": "DginT7SI0eT.mp4",
+ "name": "3D Explainer Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "0s: 3D warehouse map view with 'Paid to drive in circles'",
+   "1s: Truck highlights on road",
+   "2s: Camera zooms into loading bay",
+   "3s: Counter badge pops up on screen",
+   "4s: Explanatory text overlays appear"
+  ],
+  "script_lines": [
+   "Warehouses paid trucks to loop endlessly.",
+   "This forced rivals to wait and pay daily rent.",
+   "Exits were capped by daily limits.",
+   "Looping trucks clogged the single exit line.",
+   "Rent charges piled up for months.",
+   "Total duration stretched to nearly two years.",
+   "One fund billed millions for the scheme.",
+   "Was this fair play or loophole exploitation?"
+  ],
+  "cut_times": [
+   0.0,
+   3.2,
+   6.5,
+   9.1,
+   12.4,
+   15.0,
+   18.3,
+   21.1
+  ],
+  "palette_hexes": [
+   "#2A3439",
+   "#E5C158",
+   "#FFFFFF",
+   "#4A90E2",
+   "#111111"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "isometric pan",
+   "line draw",
+   "badge popup"
+  ],
+  "kinetic_text": "White bold font with yellow highlight boxes framing active keywords",
+  "sfx_and_music": "Subtle mechanical hums under a ticking investigative synth beat",
+  "why_viral": "Translates complex financial fraud into a simple, visually engaging 3D game-like simulation."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zoom into 3D warehouse map with highlighted truck driving in circles and text 'Paid to drive in circles'",
+  "why": "Immediate visual absurdity combined with a provocative statement creates instant hook."
+ },
+ "script_structure": "hook > mechanism > problem > escalation > payout > twist > loop",
+ "transcript": ""
+}

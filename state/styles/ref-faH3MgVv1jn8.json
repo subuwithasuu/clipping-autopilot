@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and disbelief",
+  "curiosity_gap": "How did they plan to pull this off?",
+  "open_loop": "What happened to the project?",
+  "payoff_timing": "Mid-video nuclear flash climax",
+  "retention_mechanics": "Fast archival-style pacing",
+  "social_proof": "Historical document framing",
+  "shareable_because": "Mind-blowing untold historical fact"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "Text 'Destroying the moon' hits screen over cinematic moon shot with retro sound effect",
+  "why": "It directly challenges reality and triggers immediate curiosity"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power4.inOut"
+  ],
+  "speed_ramps": "Subtle slow-motion on impact moments",
+  "transitions": "Whip pan and archival slide reveals",
+  "kinetic_type": "Typewriter stamping effect"
+ },
+ "graphics": {
+  "layout": "Cinematic vertical 9:16 documentary frame",
+  "type_treatment": "Distressed archival typewriter font with red accent underlines",
+  "palette_mood": "Cold War espionage documentary"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D rendering with vintage film grain",
+  "lighting": "High-contrast chiaroscuro desk lamp lighting",
+  "stop_motion_feel": "Digital archival jitter",
+  "depth": "Multi-plane parallax with floating newspaper cutouts"
+ },
+ "sound": {
+  "music": "Low sub-bass drone with ticking clock",
+  "sfx": "Geiger counter clicks, projector hum, heavy explosion boom",
+  "voice": "Authoritative deep documentary narration"
+ },
+ "script_structure": "hook > context > mechanism > payoff > loop",
+ "camera": "Handheld archival simulation with aggressive zoom punches",
+ "caption_style": "Centered bold yellow/white words highlighting key nouns",
+ "id": "ref-faH3MgVv1jn8",
+ "name": "Declassified Lunar Blast",
+ "colors": {
+  "bg": "#0B0C10",
+  "accent": "#C5A880",
+  "text": "#FFFFFF",
+  "extra": [
+   "#E63946",
+   "#1F2833",
+   "#C5C6C7"
+  ]
+ },
+ "fonts": {
+  "head": "Special Elite",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power4.inOut"
+ ],
+ "pace": "Rapid-fire cuts under 1.5 seconds each",
+ "signature": [
+  "Archival documentary style",
+  "Kinetic historical reveals",
+  "Cold War thriller pacing"
+ ],
+ "source": "reference reel aH3MgVv1jn8.mp4"
+}

@@ -1,0 +1,53 @@
+{
+ "src": "DausEm8OxlC.mp4",
+ "name": "Kinetic Collage Motivation",
+ "notes": {
+  "hook_by_second": [
+   "0s: Don't tell your dreams",
+   "1s: To everybody around",
+   "2s: Some people smile",
+   "3s: But wanna see you down",
+   "4s: Keep it quiet"
+  ],
+  "script_lines": [
+   "Conceal your ambitions from those near you",
+   "Faux supporters secretly root for your downfall",
+   "Remain silent and avoid broadcasting plans",
+   "Let massive achievements speak for themselves"
+  ],
+  "cut_times": [
+   "0.0s",
+   "0.6s",
+   "1.2s",
+   "1.8s",
+   "2.4s",
+   "3.0s",
+   "3.6s",
+   "4.2s"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFFFFF",
+   "#E53935",
+   "#FFC107",
+   "#4CAF50"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax",
+   "paper tear",
+   "bounce"
+  ],
+  "kinetic_text": "Stomping bold sans-serif words dropping with heavy bass impact",
+  "sfx_and_music": "Aggressive phonk beat synced to text pops and paper tear FX",
+  "why_viral": "High visual stimulation combined with universally relatable cautionary advice"
+ },
+ "hook": {
+  "formula": "confession",
+  "first_3s": "Blindfolded figure in suit with bold text slamming on screen",
+  "why": "Visually striking imagery creates immediate intrigue"
+ },
+ "script_structure": "hook > warning > reveal > payoff > loop",
+ "transcript": ""
+}

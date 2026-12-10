@@ -1,0 +1,61 @@
+{
+ "src": "DflKYeSNsID.mp4",
+ "name": "Technical Breakdown Reel",
+ "notes": {
+  "hook_by_second": [
+   "Blade in fire",
+   "Melting point comparison",
+   "Engine reveal",
+   "Fan blades count",
+   "Air intake volume"
+  ],
+  "script_lines": [
+   "Blade in impossibly hot fire",
+   "This creates your lift",
+   "Breaking down the engine",
+   "Massive front fan blades",
+   "Most air bypasses core",
+   "Compressor squeezes air",
+   "Combustor adds fuel and spark",
+   "Extreme temperatures reached",
+   "Cooling film trick explained",
+   "Complete cycle overview"
+  ],
+  "cut_times": [
+   0,
+   2,
+   5,
+   8,
+   11,
+   14,
+   18,
+   22,
+   26,
+   30
+  ],
+  "palette_hexes": [
+   "#0B111E",
+   "#1E293B",
+   "#3B82F6",
+   "#F59E0B",
+   "#FFFFFF",
+   "#EF4444"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax 3D orbit",
+   "badge pop-in"
+  ],
+  "kinetic_text": "Instant scale up with slight bounce",
+  "sfx_and_music": "Sub-bass riser with mechanical clanks on cuts",
+  "why_viral": "Combines extreme visual scale with satisfying mechanical explanation"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Extreme close-up of glowing metal blade inside a fiery chamber with dramatic sound design",
+  "why": "Immediate high-stakes visual contradiction captures attention"
+ },
+ "script_structure": "hook > problem > component breakdown > mechanism > payoff > loop",
+ "transcript": ""
+}

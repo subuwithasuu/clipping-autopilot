@@ -1,0 +1,56 @@
+{
+ "src": "DeMgv6HNFxa.mp4",
+ "name": "Banking Fraud Explainer",
+ "notes": {
+  "hook_by_second": [
+   "Desk calendar showing 2018 with dramatic lighting",
+   "Exterior shot of Punjab National Bank headquarters",
+   "Newspaper headline revealing 11,400 crore fraud",
+   "Close up of accused individuals in black and white",
+   "Graphic animation of money bag over bank building"
+  ],
+  "script_lines": [
+   "In 2018, India faced a massive banking scandal.",
+   "A staggering eleven thousand four hundred crore fraud occurred.",
+   "How did this massive loophole bypass the entire system?",
+   "The vulnerability lay within the SWIFT messaging network.",
+   "Fraudulent Letters of Undertaking created phantom credit.",
+   "This systemic gap went completely unnoticed by auditors.",
+   "It remains one of the biggest banking lessons in history."
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   3.8,
+   5.0,
+   6.3,
+   7.8,
+   9.0
+  ],
+  "palette_hexes": [
+   "#2b2b2b",
+   "#d32f2f",
+   "#f5f5f5",
+   "#388e3c",
+   "#fbc02d"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "paper tear wipe",
+   "parallax scroll",
+   "whip pan",
+   "typewriter text"
+  ],
+  "kinetic_text": "Words stamp onto screen with subtle drop shadows",
+  "sfx_and_music": "Sub bass rumble synced with major visual transitions",
+  "why_viral": "Combines high-stakes true crime storytelling with mesmerizing mixed-media aesthetics."
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "Calendar zooms to 2018, sharp cut to PNB building, then breaking news headline with 11,400 CR.",
+  "why": "Massive monetary figure combined with national scandal immediately anchors attention."
+ },
+ "script_structure": "hook > problem > technical breakdown > proof > loop",
+ "transcript": ""
+}

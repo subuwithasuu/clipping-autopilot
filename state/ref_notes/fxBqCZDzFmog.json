@@ -1,0 +1,54 @@
+{
+ "src": "xBqCZDzFmog.mp4",
+ "name": "Vertical Race Animation",
+ "notes": {
+  "hook_by_second": [
+   "Multiple characters start climbing",
+   "Characters progress upward",
+   "First character falls behind",
+   "Obstacles appear on tracks",
+   "Characters navigate hurdles"
+  ],
+  "script_lines": [
+   "I'm sorry.",
+   "Outro Music"
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.2s",
+   "2.5s",
+   "4.0s",
+   "6.0s",
+   "8.0s",
+   "10.0s",
+   "12.0s",
+   "14.0s",
+   "16.0s",
+   "18.0s"
+  ],
+  "palette_hexes": [
+   "#0a0a0a",
+   "#ffffff",
+   "#ff0055",
+   "#0055ff",
+   "#00ff55",
+   "#555555"
+  ],
+  "motion_types": [
+   "Vertical scroll",
+   "Character fall",
+   "Glow pulse",
+   "Flag wave"
+  ],
+  "kinetic_text": "Static labels tracking character vertical position",
+  "sfx_and_music": "Lo-fi beat with ambient hum",
+  "why_viral": "Visualizing abstract concepts as a competitive race keeps retention high through narrative tension."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Multiple characters climbing simultaneously with labels above them against a dark background",
+  "why": "Immediate visual competition creates instant stakes and viewer investment"
+ },
+ "script_structure": "hook > race > elimination > winner > outro",
+ "transcript": ""
+}

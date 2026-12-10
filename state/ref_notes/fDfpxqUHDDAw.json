@@ -1,0 +1,52 @@
+{
+ "src": "DfpxqUHDDAw.mp4",
+ "name": "Tech Tycoon Masterplan",
+ "notes": {
+  "hook_by_second": [
+   "0s: Trillionaire cash stack visual",
+   "1s: Racing against competitors",
+   "2s: Mentioning secret master plan",
+   "3s: Building XAI company",
+   "4s: Launching Colossus data center"
+  ],
+  "script_lines": [
+   "You are losing the AI race to your own creation.",
+   "Google and others are beating you, but you have a secret plan.",
+   "First, you build an AI company named XAI.",
+   "Then you build Colossus in just 122 days for GPUs.",
+   "When suppliers fail, you announce your own chip factory."
+  ],
+  "cut_times": [
+   0,
+   2.5,
+   5,
+   7.5,
+   10,
+   12,
+   15
+  ],
+  "palette_hexes": [
+   "#12121A",
+   "#00FFCC",
+   "#FFCC00",
+   "#FF3366",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax dolly",
+   "pop-in text"
+  ],
+  "kinetic_text": "Centered bold white with yellow highlights",
+  "sfx_and_music": "Pounding bass with playful synth melody",
+  "why_viral": "Combines high-stakes billionaire drama with playful low-poly meme animation."
+ },
+ "hook": {
+  "formula": "you_address",
+  "first_3s": "Viewer sees cash stacks, hears 'You're a trillionaire losing the AI race'",
+  "why": "Direct second-person immersion grabs instant attention"
+ },
+ "script_structure": "hook > problem > escalation > twist > cliffhanger",
+ "transcript": ""
+}

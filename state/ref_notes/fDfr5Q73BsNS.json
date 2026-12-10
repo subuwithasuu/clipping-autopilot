@@ -1,0 +1,58 @@
+{
+ "src": "Dfr5Q73BsNS.mp4",
+ "name": "Pixel Engine Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "Engine fires at 9,000 RPM with text asking how it works",
+   "Cut to slow-mo showing piston movement and fuel particles",
+   "Explanation of port mechanism without valves",
+   "Visualizing fuel and air intake in the crankcase",
+   "Compression stroke animation with glowing particles"
+  ],
+  "script_lines": [
+   "How does a 2-stroke engine work at 9,000 RPM?",
+   "No valves: the piston opens and shuts the ports.",
+   "Fuel and air in, crank spins in the mix.",
+   "Squeezed on top for maximum combustion power.",
+   "Exhaust out, creating the signature 2-stroke scream.",
+   "Rev it yourself in 2-stroke lab, link in bio."
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   3.8,
+   5.0,
+   6.5,
+   8.0,
+   9.5,
+   11.0
+  ],
+  "palette_hexes": [
+   "#0D1B1E",
+   "#FFC53D",
+   "#FFFFFF",
+   "#D94338",
+   "#38B6FF",
+   "#1D3539",
+   "#2A9D8F"
+  ],
+  "motion_types": [
+   "particle emission",
+   "piston vertical oscillation",
+   "crank rotation",
+   "speed ramp slow-mo",
+   "ui box pop"
+  ],
+  "kinetic_text": "Instant appear inside outlined pixel frames with high-contrast backing.",
+  "sfx_and_music": "Pulsing chiptune rhythm layered with high-frequency engine sputtering and revs.",
+  "why_viral": "Combines nostalgic 8-bit aesthetics with deeply satisfying mechanical visualization and pacing."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Engine fires rapidly at 9,000 RPM while bold retro text asks how it works.",
+  "why": "Immediate visual spectacle combined with a clear mechanical question forces viewer to stay."
+ },
+ "script_structure": "hook > mechanism breakdown > slow-mo analysis > interactive lab demo > call to action",
+ "transcript": ""
+}

@@ -1,0 +1,50 @@
+{
+ "src": "De7YYegNA8s.mp4",
+ "name": "Extreme Printer Macro",
+ "notes": {
+  "hook_by_second": [
+   "Printer operating overhead view",
+   "Transition to extreme macro paper surface",
+   "Ink droplets hitting paper fibers",
+   "Letters forming up close",
+   "Inside the printer carriage mechanism"
+  ],
+  "script_lines": [
+   "Let's look at an old inkjet printer head in macro.",
+   "Watch the microscopic ink drops deploy.",
+   "Look at thousands of nozzles spraying tiny droplets.",
+   "And that is how printing actually works."
+  ],
+  "cut_times": [
+   0.0,
+   0.8,
+   1.5,
+   2.3,
+   3.1,
+   4.0,
+   5.0
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFFFFF",
+   "#1A1A1A",
+   "#888888",
+   "#222222"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "macro pan",
+   "static shot"
+  ],
+  "kinetic_text": "none",
+  "sfx_and_music": "heavy mechanical printer sounds paired with crisp ASMR drops",
+  "why_viral": "Leverages the curiosity gap by revealing the invisible microscopic mechanics of a mundane everyday device."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Hands pulling printed paper from an inkjet printer, immediately cutting to an extreme macro lens on the paper texture.",
+  "why": "Starts with a relatable everyday object and instantly drops into an alien microscopic view, forcing viewers to watch."
+ },
+ "script_structure": "hook > macro reveal > microscopic process > printer output > resolution",
+ "transcript": ""
+}

@@ -1,0 +1,52 @@
+{
+ "src": "DcGix92TYxH.mp4",
+ "name": "Creative Inflation Essay",
+ "notes": {
+  "hook_by_second": [
+   "Director photo with bold year text",
+   "Sheet metal prop reveal",
+   "Hand woven basket visual",
+   "Monitor screen AI generation",
+   "Economics money stack visual"
+  ],
+  "script_lines": [
+   "In 1955, Satyajit Ray made a masterpiece without computers.",
+   "Using literal sheet metal and baskets for lighting.",
+   "Today we replicate that exact frame in five seconds with AI.",
+   "The output is identical, but something vital is missing.",
+   "Like printing infinite money causing currency inflation, we face creative inflation.",
+   "The gold is not the reward, the journey is."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.5",
+   "4.1",
+   "5.8",
+   "7.4"
+  ],
+  "palette_hexes": [
+   "#8A8BC2",
+   "#262340",
+   "#FFFFFF",
+   "#D1D3F2",
+   "#1A182E"
+  ],
+  "motion_types": [
+   "scale pop",
+   "paper fold wipe",
+   "parallax collage",
+   "zoom punch"
+  ],
+  "kinetic_text": "words drop in word-by-word with drop shadow and highlight fill",
+  "sfx_and_music": "lo-fi vinyl hum with paper swish transitions",
+  "why_viral": "combines high-end collage aesthetics with a deeply philosophical take on AI shortcuts."
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Historical photo collage pops with bold text introduction about 1955 master filmmaker.",
+  "why": "Establishes immediate contrast between vintage human grit and modern speed."
+ },
+ "script_structure": "hook > contrast > metaphor > thesis > cliffhanger",
+ "transcript": ""
+}

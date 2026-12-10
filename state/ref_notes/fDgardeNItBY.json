@@ -1,0 +1,51 @@
+{
+ "src": "DgardeNItBY.mp4",
+ "name": "Historical Brand Origin",
+ "notes": {
+  "hook_by_second": [
+   "0s: May 1946 text stamp",
+   "1s: Workshop background visible",
+   "2s: Founder polaroid photos drop",
+   "3s: Blueprint roll open",
+   "4s: Product sketches appear"
+  ],
+  "script_lines": [
+   "In May 1946, two engineers started a massive company.",
+   "They named it Sony, now found everywhere.",
+   "They produce almost everything, from music devices to cameras."
+  ],
+  "cut_times": [
+   0.0,
+   0.8,
+   1.5,
+   2.4,
+   3.2,
+   4.1,
+   5.0
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#E53935",
+   "#FFEB3B",
+   "#1E88E5",
+   "#D7CCC8",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "snap drop",
+   "paper slide",
+   "zoom punch",
+   "whip pan"
+  ],
+  "kinetic_text": "Words stamp onto screen one by one with yellow highlight boxes",
+  "sfx_and_music": "Thud sfx on text drops, lo-fi beat underneath",
+  "why_viral": "Combines high-production stop motion aesthetic with snappy storytelling pacing"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Date stamp drops on screen, photos of founders slap down with sound effects",
+  "why": "Establishes a precise timeline and personal human element immediately"
+ },
+ "script_structure": "hook > origin > expansion > product showcase > loop",
+ "transcript": ""
+}

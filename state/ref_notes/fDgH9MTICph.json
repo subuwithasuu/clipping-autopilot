@@ -1,0 +1,64 @@
+{
+ "src": "DgH9MT_ICph.mp4",
+ "name": "Nokia Fall Mini Doc",
+ "notes": {
+  "hook_by_second": [
+   "0:00 - Nokia building with text overlay",
+   "0:01 - Red building zoom with price tag",
+   "0:02 - Chart comparing market share",
+   "0:03 - Paper press release peeling open",
+   "0:04 - Steve Jobs revealing the iPhone"
+  ],
+  "script_lines": [
+   "The world's biggest phone company sold its entire phone business for cheap.",
+   "In 1998, Nokia overtook Motorola to become number one.",
+   "By 2007, it was selling 40% of all phones.",
+   "Then Apple launched the iPhone.",
+   "Google followed up with free Android.",
+   "Nokia stayed stuck on a slow operating system.",
+   "They partnered with Microsoft and launched the Lumia.",
+   "It still failed miserably.",
+   "Microsoft bought the phone business for pennies.",
+   "The king fell because it refused to adapt.",
+   "Get every project file at the link below."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.5",
+   "4.0",
+   "5.2",
+   "6.8",
+   "8.1",
+   "9.5",
+   "11.0",
+   "12.5",
+   "14.2"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FACC15",
+   "#EF4444",
+   "#3B82F6",
+   "#E5E7EB",
+   "#D4D4D4"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "paper peel",
+   "parallax scroll",
+   "whip pan",
+   "tilt shift"
+  ],
+  "kinetic_text": "words pop in one by one with yellow highlight glow",
+  "sfx_and_music": "heavy low end hum with snappy transition swooshes",
+  "why_viral": "high visual novelty combining miniature physical models with compelling business failure lore"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zoom on Nokia building graphic with bold headline: sold phone business for $7.2 billion",
+  "why": "States an unbelievable financial loss immediately to arrest scroll"
+ },
+ "script_structure": "hook > rise > peak > disruption > decline > acquisition > promotion",
+ "transcript": ""
+}

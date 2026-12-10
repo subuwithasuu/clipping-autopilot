@@ -1,0 +1,53 @@
+{
+ "src": "DbqvQrPTPIS.mp4",
+ "name": "Vintage Historical Montage",
+ "notes": {
+  "hook_by_second": [
+   "0s: Vintage city view with voiceover intro",
+   "1s: Zoom into skyline with floating leaves",
+   "2s: Transition to street level tram scene",
+   "3s: Close up on tram window passenger",
+   "4s: Cut to cafe scene with men talking"
+  ],
+  "script_lines": [
+   "Imagine stepping back in time to Cairo in the 1940s.",
+   "Trams glide through the streets. Men wear tarbooshes.",
+   "Cafes buzz with conversation, radio sound fills homes.",
+   "Newspapers are part of every morning routine.",
+   "A city living its day, unaware it is history."
+  ],
+  "cut_times": [
+   0.0,
+   1.5,
+   3.0,
+   4.5,
+   6.0,
+   7.5,
+   9.0
+  ],
+  "palette_hexes": [
+   "#E5DEC9",
+   "#C4302B",
+   "#2C2A29",
+   "#4A6B43",
+   "#8C7A5B",
+   "#333333"
+  ],
+  "motion_types": [
+   "parallax push-in",
+   "crossfade",
+   "slide wipe",
+   "slow pan"
+  ],
+  "kinetic_text": "Fade in word by word with subtle letter spacing",
+  "sfx_and_music": "Vinyl crackle background with warm nostalgic jazz",
+  "why_viral": "Combines aesthetic ASMR collage visuals with powerful historical nostalgia"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Vintage city skyline with floating leaves and text reveal",
+  "why": "Transports viewer instantly to another era using sensory storytelling"
+ },
+ "script_structure": "hook > scene build > daily life > philosophical climax > loop",
+ "transcript": ""
+}

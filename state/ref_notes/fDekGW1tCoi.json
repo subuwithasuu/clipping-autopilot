@@ -1,0 +1,50 @@
+{
+ "src": "DekGW1-tCoi.mp4",
+ "name": "Content Strategy Blueprint",
+ "notes": {
+  "hook_by_second": [
+   "Your content is invisible",
+   "not an editing problem",
+   "its a structure problem",
+   "if your script is weak",
+   "motion design is useless"
+  ],
+  "script_lines": [
+   "Your content is invisible, and it's not an editing problem.",
+   "It's a structure problem.",
+   "If your script is weak, motion design is useless.",
+   "Over-editing hides the problem. Structure solves it.",
+   "Want my script framework? Comment structure."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.5",
+   "3.8",
+   "5.0"
+  ],
+  "palette_hexes": [
+   "#F5F5F5",
+   "#1A1A1A",
+   "#8B0000",
+   "#FFFFFF",
+   "#CCCCCC"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax",
+   "pan",
+   "fade"
+  ],
+  "kinetic_text": "words pop in with scale and color change",
+  "sfx_and_music": "whoosh on text entry, steady drone",
+  "why_viral": "high value low friction CTA"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Glasses graphic appears with text Your content is invisible",
+  "why": "challenges common belief about editing"
+ },
+ "script_structure": "hook > problem > proof > payoff > loop",
+ "transcript": ""
+}

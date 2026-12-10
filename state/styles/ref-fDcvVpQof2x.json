@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "curiosity and aesthetic awe",
+  "curiosity_gap": "what happens next in the workflow",
+  "open_loop": "unfolding desk items and screens",
+  "payoff_timing": "rapid cuts matching beat drops",
+  "retention_mechanics": "fast 3D camera sweeps and object morphs",
+  "social_proof": "professional portfolio quality look",
+  "shareable_because": "satisfying motion design aesthetics"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "overhead shot of purple desk with floating notification bubbles and phone",
+  "why": "establishes high-end 3D world instantly"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "fast acceleration into slow pans",
+  "transitions": "match cuts and camera fly-throughs",
+  "kinetic_type": "bouncing scale-up words"
+ },
+ "graphics": {
+  "layout": "isometric 3D desk composition",
+  "type_treatment": "bold sans-serif with soft drop shadows",
+  "palette_mood": "pastel purple studio aesthetic"
+ },
+ "craft": {
+  "applies": true,
+  "material": "clay and paper mockup style",
+  "lighting": "soft studio volumetric key light",
+  "stop_motion_feel": "claymation physical weight",
+  "depth": "multi-plane 3D camera depth of field"
+ },
+ "sound": {
+  "music": "upbeat lo-fi electronic beat",
+  "sfx": "whooshes, paper rustling, notification pops",
+  "voice": "clean professional voiceover"
+ },
+ "script_structure": "hook > process > reveal > CTA",
+ "camera": "orbital drone shots and macro push-ins",
+ "caption_style": "minimalist center aligned bottom text",
+ "id": "ref-fDcvVpQof2x",
+ "name": "3d desk studio reel",
+ "colors": {
+  "bg": "#d4b3ff",
+  "accent": "#ff2a85",
+  "text": "#ffffff",
+  "extra": [
+   "#a8c5ff",
+   "#fff2b3",
+   "#ff80aa"
+  ]
+ },
+ "fonts": {
+  "head": "Outfit",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "back.out(1.7)"
+ ],
+ "pace": "hyper-fast cuts under one second",
+ "signature": [
+  "3D desk world",
+  "smooth camera moves",
+  "satisfying morphs"
+ ],
+ "source": "reference reel DcvVp-Qof2x.mp4"
+}

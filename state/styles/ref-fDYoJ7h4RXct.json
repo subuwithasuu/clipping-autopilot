@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity about creative success",
+  "curiosity_gap": "Why did the high effort video get rejected?",
+  "open_loop": "What are the 4 mysterious pillars?",
+  "payoff_timing": "At the final reveal of the 4 pillars",
+  "retention_mechanics": "Fast 3D scene transitions and dynamic typography",
+  "social_proof": "Client rejection scenario creates relatable tension",
+  "shareable_because": "Teaches valuable video editing philosophy quickly"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Rotating 3D brain in a glass capsule with pulsing purple lighting and floating puzzle pieces",
+  "why": "Visually striking 3D animation immediately captures attention and poses an intriguing creative mystery"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Fast 3D camera sweeps matching dialogue emphasis",
+  "transitions": "Whip pans and 3D zoom through geometric portals",
+  "kinetic_type": "3D extruded letters scaling up with drop shadows"
+ },
+ "graphics": {
+  "layout": "Centered 3D elements with dynamic floating typography overlay",
+  "type_treatment": "Extruded 3D sans-serif headers with script subtitle overlays",
+  "palette_mood": "Mysterious, creative, high-end cyberpunk purple"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Glossy 3D rendered plastic and stone",
+  "lighting": "Volumetric purple rim lighting with particle dust",
+  "stop_motion_feel": false,
+  "depth": "Multi-layer parallax with floating foreground and background elements"
+ },
+ "sound": {
+  "music": "Lo-fi ambient electronic beat with deep bass drops",
+  "sfx": "Whooshes, 3D thuds, and UI clicks on text popups",
+  "voice": "Clear, slightly processed AI narration with engaging cadence"
+ },
+ "script_structure": "hook > problem > comparison > question > payoff",
+ "camera": "Continuous 3D orbit and push-in through geometric environments",
+ "caption_style": "Large 3D bold white titles with script accent words below",
+ "id": "ref-fDYoJ7h4RXct",
+ "name": "Purple 3D Motion Reel",
+ "colors": {
+  "bg": "#120A2A",
+  "accent": "#B042FF",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4A154B",
+   "#D8B4FE",
+   "#240E4A"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Montserrat"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast cuts every 1.5 to 2 seconds synchronized with beat",
+ "signature": [
+  "3D purple aesthetic",
+  "Extruded typography",
+  "Fast conceptual pacing"
+ ],
+ "source": "reference reel DYoJ7h4RXct.mp4"
+}

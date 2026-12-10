@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Skepticism toward mainstream tech",
+  "curiosity_gap": "Why is an AI legend betting against LLMs?",
+  "open_loop": "What is his $1 billion alternative?",
+  "payoff_timing": "Delivered at the final frame",
+  "retention_mechanics": "Fast 3D visual metaphors matching spoken data",
+  "social_proof": "Turing award and Meta research credibility",
+  "shareable_because": "Challenging popular AI narratives sparks debate"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Bold text pops on dark bg: LLMs are a dead end. Voiceover introduces AI founding father.",
+  "why": "Directly attacks the dominant industry consensus to instantly grab tech-focused viewers."
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Subtle slow-mo on key metric reveals",
+  "transitions": "Smooth 3D camera pans and object morphs",
+  "kinetic_type": "Word-by-word highlight with bounding box"
+ },
+ "graphics": {
+  "layout": "Centered 3D minimalist composition with dynamic overlay text",
+  "type_treatment": "Clean sans-serif with active word highlighting",
+  "palette_mood": "Sleek, futuristic, dark mode tech essay"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render glass and metal",
+  "lighting": "Dramatic studio rim lighting on 3D assets",
+  "stop_motion_feel": "Smooth digital motion with tactile snapping",
+  "depth": "Layered multi-plane 3D parallax environment"
+ },
+ "sound": {
+  "music": "Lo-fi ambient synth underscore with rising tension",
+  "sfx": "Whooshes, mechanical clicks, data ticks on numbers",
+  "voice": "Deep, authoritative, fast-paced narration"
+ },
+ "script_structure": "hook > problem > proof > payoff > loop",
+ "camera": "Dynamic orbital 3D camera moves with smooth push-ins",
+ "caption_style": "Centered multi-line with active word tracking in blue",
+ "id": "ref-fDfJNCNTN3w",
+ "name": "AI Dead End Breakdown",
+ "colors": {
+  "bg": "#0D0D0D",
+  "accent": "#3B82F6",
+  "text": "#F9FAFB",
+  "extra": [
+   "#1F2937",
+   "#EF4444",
+   "#10B981"
+  ]
+ },
+ "fonts": {
+  "head": "Plus Jakarta Sans",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast, averaging one cut or major motion every 1.5 seconds",
+ "signature": [
+  "Contrarian tech hook",
+  "3D data visualization",
+  "Fast narrative pacing"
+ ],
+ "source": "reference reel DfJNCN_TN3w.mp4"
+}

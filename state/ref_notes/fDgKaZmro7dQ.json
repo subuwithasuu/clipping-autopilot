@@ -1,0 +1,55 @@
+{
+ "src": "DgKaZmro7dQ.mp4",
+ "name": "Cinematic Hacker Story",
+ "notes": {
+  "hook_by_second": [
+   "Teenager hacked GTA using hotel TV",
+   "Part of notorious hacking group",
+   "Arrested and moved to hotel"
+  ],
+  "script_lines": [
+   "One teenager hacked GTA 6 using only a hotel TV",
+   "He was part of a notorious hacking group",
+   "Police arrested him and put him in a hotel",
+   "He plugged a fire stick into the room TV",
+   "Hacked Rockstar's internal systems from his room",
+   "Leaked 90 clips exposing the game",
+   "Police arrested him again days later",
+   "His sentencing is coming up soon"
+  ],
+  "cut_times": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16
+  ],
+  "palette_hexes": [
+   "#0B0F19",
+   "#E50914",
+   "#FFFFFF",
+   "#1A2130",
+   "#374151"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax",
+   "whip pan",
+   "hard cut"
+  ],
+  "kinetic_text": "Centered words scaling up dynamically",
+  "sfx_and_music": "Deep bass drone with rhythmic keyboard clicks",
+  "why_viral": "Combines massive gaming IP with unbelievable true crime"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Teenager hacking setup shown with bold red text overlay",
+  "why": "Instantly hooks viewer with impossible-sounding premise"
+ },
+ "script_structure": "hook > backstory > arrest > twist > payoff > CTA",
+ "transcript": ""
+}

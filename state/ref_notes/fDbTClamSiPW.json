@@ -1,0 +1,52 @@
+{
+ "src": "DbTClamSiPW.mp4",
+ "name": "Global Investigation Map",
+ "notes": {
+  "hook_by_second": [
+   "0s: Dark 3D map appears with title text overlay",
+   "1s: Red laser tracer line moves across map",
+   "2s: Zoom into North America region",
+   "3s: Pop-up stat card for Canada temperature drops",
+   "4s: BBC news document snippet overlay appears"
+  ],
+  "script_lines": [
+   "Thousands cross borders every day globally.",
+   "This is a massive ten billion dollar industry.",
+   "Thousands face deadly mediterranean sea crossings.",
+   "The Darien Gap jungle hides lethal hazards.",
+   "Balkans route costs families thousands in smuggling fees."
+  ],
+  "cut_times": [
+   "0s",
+   "3s",
+   "6s",
+   "9s",
+   "12s",
+   "15s",
+   "18s"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FF0033",
+   "#FFFFFF",
+   "#0B2E26",
+   "#4A154B"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax map drift",
+   "glitch text reveal"
+  ],
+  "kinetic_text": "words slide in from red background tags with subtle scale bounce",
+  "sfx_and_music": "heavy bass drop on title, continuous tense ambient pulse",
+  "why_viral": "combines high-end BBC aesthetic with fast TikTok data-viz pacing"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Title card 'THE WORLD'S DEADLIEST ROUTES' flashes over 3D dark globe map with a pulsing red tracer line.",
+  "why": "Immediate high-production dark-mode aesthetic signals high-stakes documentary content."
+ },
+ "script_structure": "hook > scale_reveal > case_study_1 > case_study_2 > case_study_3 > emotional_climax",
+ "transcript": ""
+}

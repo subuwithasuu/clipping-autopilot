@@ -1,0 +1,54 @@
+{
+ "src": "DYoJ7h4RXct.mp4",
+ "name": "Purple 3D Motion Reel",
+ "notes": {
+  "hook_by_second": [
+   "3D brain in glass orb with floating puzzle pieces",
+   "Camera pushes down vertical purple tunnel",
+   "Mascot character appears with effort text",
+   "Text shifts to show rejection concept"
+  ],
+  "script_lines": [
+   "What do you think about this video?",
+   "One creator puts massive effort into making the video",
+   "Yet the client rejects it completely",
+   "Another creator keeps editing simple",
+   "Focusing heavily on the core message line",
+   "Why does this happen?",
+   "Do you know the four pillars?"
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   3.8,
+   5.1,
+   6.5,
+   8.0
+  ],
+  "palette_hexes": [
+   "#120A2A",
+   "#B042FF",
+   "#FFFFFF",
+   "#4A154B",
+   "#D8B4FE",
+   "#240E4A"
+  ],
+  "motion_types": [
+   "3D zoom punch",
+   "orbit camera",
+   "parallax float",
+   "kinetic pop"
+  ],
+  "kinetic_text": "Words scale up in 3D space with subtle bounce and glow",
+  "sfx_and_music": "Sub bass drone with sharp transition whooshes",
+  "why_viral": "High production value 3D visuals combined with a relatable creator dilemma"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Rotating 3D brain in a glass capsule with pulsing purple lighting and floating puzzle pieces",
+  "why": "Visually striking 3D animation immediately captures attention and poses an intriguing creative mystery"
+ },
+ "script_structure": "hook > problem > comparison > question > payoff",
+ "transcript": ""
+}

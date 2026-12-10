@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Astonishment at absurd wealth scale",
+  "curiosity_gap": "Why would someone hoard this much cash?",
+  "open_loop": "What is he planning to do with it?",
+  "payoff_timing": "Delivered at the final frame",
+  "retention_mechanics": "Paced jump cuts paired with tactile tactile graphic elements",
+  "social_proof": "Familiar billionaire figure as anchor",
+  "shareable_because": "Mind-blowing stat comparing individual to entire nation"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "Zoom into caricature character with bold text flashing massive dollar figure",
+  "why": "Immediate visual shock paired with an unbelievable numerical scale"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Fast aggressive cuts on every syllable",
+  "transitions": "Hard cuts with tactile collage layer shifts",
+  "kinetic_type": "Pop-in stamp style lettering"
+ },
+ "graphics": {
+  "layout": "Mixed media tactile collage",
+  "type_treatment": "Bold heavy sans-serif cutout paper aesthetic",
+  "palette_mood": "High contrast energetic documentary style"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Paper cutouts, grid notebooks, physical currency",
+  "lighting": "Studio directional top-down flat lay",
+  "stop_motion_feel": "Slight jitter on cutout elements",
+  "depth": "Multi-layer paper shadow depth"
+ },
+ "sound": {
+  "music": "Subtle rhythmic hip-hop beat with suspenseful pads",
+  "sfx": "Paper tearing, cash counting, sharp whooshes",
+  "voice": "Deep authoritative energetic narrator"
+ },
+ "script_structure": "hook > scale comparison > mystery reveal > loop",
+ "camera": "Handheld slight push-in with macro focus",
+ "caption_style": "Large center-screen uppercase dynamic word highlight",
+ "id": "ref-fISV9R4fYWik",
+ "name": "Billionaire Wealth Paradox",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#FF2A2A",
+  "text": "#000000",
+  "extra": [
+   "#1C3F94",
+   "#FFD700",
+   "#111111"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Rapid-fire 0.4s average cut duration",
+ "signature": [
+  "Tactile paper collage",
+  "Mind-blowing stats",
+  "Aggressive text pop"
+ ],
+ "source": "reference reel ISV9R4fYWik.mp4"
+}

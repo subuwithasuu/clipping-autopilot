@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Surprise at hidden corporate strategies",
+  "curiosity_gap": "Challenging what McDonald's actually sells",
+  "open_loop": "Revealing the massive real estate revenue",
+  "payoff_timing": "Mid-video revenue drop and final punchline",
+  "retention_mechanics": "Dynamic background swaps and prop transitions",
+  "social_proof": "Hard financial figures from 2024",
+  "shareable_because": "Shares a fascinating lesser-known business fact"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Host in suit stands in front of McDonald's, text reads McDonald's isn't a restaurant.",
+  "why": "Instantly challenges a universally accepted belief, forcing viewers to stay."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power3.inOut"
+  ],
+  "speed_ramps": "Subtle slow-mo on talking head with whip pans between cuts",
+  "transitions": "Hard cuts matched with whip pan motion blur",
+  "kinetic_type": "Fade in with subtle scale up and tracked-out serif font"
+ },
+ "graphics": {
+  "layout": "Centered character with floating serif typography overlays",
+  "type_treatment": "Italicized elegant serif with occasional highlight boxes",
+  "palette_mood": "Monochrome corporate documentary style"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital composite",
+  "lighting": "Studio diffuse lighting matching stock footage",
+  "stop_motion_feel": false,
+  "depth": "Multi-plane parallax with blurred background plates"
+ },
+ "sound": {
+  "music": "Lo-fi dramatic documentary underscore",
+  "sfx": "Whooshes on text appearance and cash register rings",
+  "voice": "Deep, authoritative narrative voiceover"
+ },
+ "script_structure": "hook > mechanism > proof > pivot > loop",
+ "camera": "Locked tripod shot with digital zoom punches",
+ "caption_style": "Minimalist centered serif appearing word by word",
+ "id": "ref-fDbSrtDFgti9",
+ "name": "Corporate Real Estate Explainer",
+ "colors": {
+  "bg": "#E5E5E5",
+  "accent": "#CCFF00",
+  "text": "#1A1A1A",
+  "extra": [
+   "#8C8C8C",
+   "#333333",
+   "#FFFFFF"
+  ]
+ },
+ "fonts": {
+  "head": "Cinzel",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power3.inOut"
+ ],
+ "pace": "Fast-paced cuts every 1.5 to 2 seconds",
+ "signature": [
+  "Monochrome documentary look",
+  "Serif kinetic text",
+  "Suit-wearing host with props"
+ ],
+ "source": "reference reel DbSrtDFgti9.mp4"
+}

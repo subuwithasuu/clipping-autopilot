@@ -1,0 +1,63 @@
+{
+ "src": "Deiz38JJvmv.mp4",
+ "name": "3D AI Direction Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "0s: 3D character appears with text 'This video went viral'",
+   "1s: Zoom in on text 'And everyone is asking'",
+   "2s: Text shifts to 'What is the prompt?'",
+   "3s: Character shakes head with text 'Wrong question'"
+  ],
+  "script_lines": [
+   "This video went viral and everyone is asking the same thing.",
+   "What is the prompt? Wrong question.",
+   "Because Claude didn't make this. Not alone.",
+   "Ask for a cool motion video and you get slop.",
+   "The difference? A director named Mifthihul.",
+   "He wrote his directing down as a skill file.",
+   "Same AI. Different director.",
+   "This video you are watching is made with that same skill.",
+   "Which means you can make videos at this exact level too.",
+   "Over 500 people already have it.",
+   "This video is already the tutorial, so let's cook."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.4",
+   "3.8",
+   "5.1",
+   "6.5",
+   "7.9",
+   "9.2",
+   "10.6",
+   "12.0",
+   "13.5"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FF3B30",
+   "#FFFFFF",
+   "#FF9500",
+   "#34C759",
+   "#8E8E93"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax scroll",
+   "voxel bounce",
+   "orbit camera"
+  ],
+  "kinetic_text": "Words pop up sequentially in the center with red accent fills on punchwords.",
+  "sfx_and_music": "Lo-fi background beat paired with crisp digital whooshes and interface clicks.",
+  "why_viral": "Combines high-end 3D visual novelty with a counterintuitive secret about AI workflows."
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "Dynamic 3D pixel character pointing at screen with bold text: This video went viral.",
+  "why": "Instantly captures attention by addressing a successful piece of content and promising the hidden method."
+ },
+ "script_structure": "hook > problem > secret_reveal > proof > tutorial_offer > retention_loop",
+ "transcript": ""
+}

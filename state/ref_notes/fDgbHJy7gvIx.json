@@ -1,0 +1,54 @@
+{
+ "src": "DgbHJy7gvIx.mp4",
+ "name": "Hamster Baby Survival Guide",
+ "notes": {
+  "hook_by_second": [
+   "Peek into hamster cage seeing baby pink blobs",
+   "Realize hamster just had babies",
+   "Pick one up for a closer look",
+   "Big mistake warning appears",
+   "Smells like you and mom abandons"
+  ],
+  "script_lines": [
+   "If you see tiny pink blobs in the cage, congrats!",
+   "Your hamster just had babies.",
+   "So you pick one up. Big mistake.",
+   "Now it smells like you and mom might abandon it.",
+   "Never touch them for the first two weeks.",
+   "Don't clean the cage either, or mom gets stressed."
+  ],
+  "cut_times": [
+   0.0,
+   2.1,
+   4.2,
+   6.5,
+   8.8,
+   11.0,
+   13.5
+  ],
+  "palette_hexes": [
+   "#E8D5B5",
+   "#FF6B6B",
+   "#4A3B5C",
+   "#D4A373",
+   "#88D498",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "pan across cage",
+   "pop-up warning icon",
+   "calendar flip"
+  ],
+  "kinetic_text": "Bottom aligned words appearing sequentially with slight bounce",
+  "sfx_and_music": "Quirky upbeat background track with contextual animal and UI sfx",
+  "why_viral": "Combines cute animated animals with high-stakes anxiety and surprising counterintuitive facts."
+ },
+ "hook": {
+  "formula": "mistake_warning",
+  "first_3s": "Zoom into hamster nest with wiggly pink babies, text says 'tiny pink blobs'.",
+  "why": "Triggers immediate curiosity and high emotional stakes regarding newborn animals."
+ },
+ "script_structure": "hook > warning > rule 1 > rule 2 > payoff > loop",
+ "transcript": ""
+}

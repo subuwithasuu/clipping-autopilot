@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Urgent pet anxiety",
+  "curiosity_gap": "What happens if you touch them?",
+  "open_loop": "Will mom eat them?",
+  "payoff_timing": "Mid-video warning resolution",
+  "retention_mechanics": "Fast visual updates and stakes",
+  "social_proof": "Relatable pet owner mistakes",
+  "shareable_because": "Shocking unexpected pet facts"
+ },
+ "hook": {
+  "formula": "mistake_warning",
+  "first_3s": "Zoom into hamster nest with wiggly pink babies, text says 'tiny pink blobs'.",
+  "why": "Triggers immediate curiosity and high emotional stakes regarding newborn animals."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Fast cuts on action verbs",
+  "transitions": "Quick pans and smooth zooms",
+  "kinetic_type": "Pop-in word by word with bounce"
+ },
+ "graphics": {
+  "layout": "Centered animated scene with bottom kinetic captions",
+  "type_treatment": "Thick black outline, white fill, bold sans-serif",
+  "palette_mood": "Warm, cozy, illustrated animation style"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 2D vector animation",
+  "lighting": "Flat soft interior lighting",
+  "stop_motion_feel": false,
+  "depth": "Layered parallax background and foreground"
+ },
+ "sound": {
+  "music": "Upbeat quirky comedic instrumental",
+  "sfx": "Pop, squeak, warning chime, whoosh",
+  "voice": "Clear energetic male voiceover"
+ },
+ "script_structure": "hook > warning > rule 1 > rule 2 > payoff > loop",
+ "camera": "Dynamic push-ins and panning across cage",
+ "caption_style": "Centered bottom, single words highlighted in yellow/white",
+ "id": "ref-fDgbHJy7gvIx",
+ "name": "Hamster Baby Survival Guide",
+ "colors": {
+  "bg": "#E8D5B5",
+  "accent": "#FF6B6B",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4A3B5C",
+   "#D4A373",
+   "#88D498"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Nunito"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Rapid-fire cuts every 1.5 to 2 seconds",
+ "signature": [
+  "Animated animal guides",
+  "High stakes warnings",
+  "Fast kinetic subtitles"
+ ],
+ "source": "reference reel DgbHJy7gvIx.mp4"
+}

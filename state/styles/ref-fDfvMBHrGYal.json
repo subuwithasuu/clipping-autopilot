@@ -1,0 +1,81 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe of complex mechanics",
+  "curiosity_gap": "How do overlapping blades not crash?",
+  "open_loop": "Explain unusual dual-engine shaft setup",
+  "payoff_timing": "Mid-video mechanical animation reveal",
+  "retention_mechanics": "Fast cuts of 3D X-ray graphics",
+  "social_proof": "Detailed specs and military data",
+  "shareable_because": "Fascinating niche engineering trivia"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Aerial shot of overlapping helicopter blades with measurement callout",
+  "why": "Starts with an impossible-sounding physical paradox"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power1.inOut"
+  ],
+  "speed_ramps": [
+   "1x to 0.05x slow-mo on blades"
+  ],
+  "transitions": [
+   "match cut",
+   "whip pan"
+  ],
+  "kinetic_type": "word-by-word highlight pop"
+ },
+ "graphics": {
+  "layout": "centered 3D model with HUD callouts",
+  "type_treatment": "bold sans-serif with yellow accent pill boxes",
+  "palette_mood": "tactical technical dark UI"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital 3D render",
+  "lighting": "studio dark rim lighting",
+  "stop_motion_feel": false,
+  "depth": "multi-layer parallax"
+ },
+ "sound": {
+  "music": "low tense atmospheric synth drone",
+  "sfx": [
+   "whoosh",
+   "mechanical click",
+   "blade chop hum"
+  ],
+  "voice": "deep authoritative narrator"
+ },
+ "script_structure": "hook > problem > mechanism > backup system > payoff > loop",
+ "camera": "orbiting 3D camera with zoom punches",
+ "caption_style": "centered bottom kinetic captions with highlighted keywords",
+ "id": "ref-fDfvMBHrGYal",
+ "name": "Engineering Explainer Reel",
+ "colors": {
+  "bg": "#111811",
+  "accent": "#FACC15",
+  "text": "#FFFFFF",
+  "extra": [
+   "#365314",
+   "#84CC16",
+   "#1C1917"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power1.inOut"
+ ],
+ "pace": "fast cuts every 1.5 to 2.5 seconds",
+ "signature": [
+  "Technical HUD overlays",
+  "0.05x slow-mo callouts",
+  "3D X-ray cutaways"
+ ],
+ "source": "reference reel DfvMBHrGYal.mp4"
+}

@@ -1,0 +1,53 @@
+{
+ "src": "DcvVp-Qof2x.mp4",
+ "name": "3d desk studio reel",
+ "notes": {
+  "hook_by_second": [
+   "overhead purple desk view",
+   "phone notification pops",
+   "screen zoom transition",
+   "laptop mockup reveal",
+   "text popup animation"
+  ],
+  "script_lines": [
+   "Welcome.",
+   "Look at this.",
+   "Check the workflow.",
+   "Everything connects.",
+   "Thank you."
+  ],
+  "cut_times": [
+   "0.0",
+   "0.8",
+   "1.5",
+   "2.2",
+   "3.1",
+   "4.0",
+   "5.0"
+  ],
+  "palette_hexes": [
+   "#d4b3ff",
+   "#ff2a85",
+   "#ffffff",
+   "#a8c5ff",
+   "#fff2b3"
+  ],
+  "motion_types": [
+   "orbit pan",
+   "zoom punch",
+   "object morph",
+   "float physics",
+   "slide wipe"
+  ],
+  "kinetic_text": "pop-in with slight elastic overshoot",
+  "sfx_and_music": "heavy bass drops with crisp paper sfx",
+  "why_viral": "hyper-satisfying 3D looping visuals and pristine pacing"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "overhead shot of purple desk with floating notification bubbles and phone",
+  "why": "establishes high-end 3D world instantly"
+ },
+ "script_structure": "hook > process > reveal > CTA",
+ "transcript": ""
+}

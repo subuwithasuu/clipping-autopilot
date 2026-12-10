@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "fascinating curiosity",
+  "curiosity_gap": "how triangular pistons function",
+  "open_loop": "what happens at max RPM",
+  "payoff_timing": "at final acceleration drop",
+  "retention_mechanics": "speed ramps and visual tags",
+  "social_proof": "engineering accuracy appeal",
+  "shareable_because": "complex mechanics made simple"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zoom into retro pixel engine with flashing RPM counter and bold question text",
+  "why": "Immediate visual engagement with retro style and a complex mechanical mystery"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "expo.out"
+  ],
+  "speed_ramps": "frequent shifts from extreme slow-mo to real-time high RPM",
+  "transitions": "hard cuts matched to audio beats",
+  "kinetic_type": "typewriter pop-in with black bounding boxes"
+ },
+ "graphics": {
+  "layout": "centered mechanical cutout with HUD overlays",
+  "type_treatment": "pixelated uppercase text in high-contrast boxes",
+  "palette_mood": "retro 8-bit industrial"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital pixel art",
+  "lighting": "flat retro shading",
+  "stop_motion_feel": "pixel grid snapping",
+  "depth": "layered 2D parallax"
+ },
+ "sound": {
+  "music": "lo-fi chiptune synth beat",
+  "sfx": "mechanical whirs, high-pitch explosions, RPM revs",
+  "voice": "deep clear narrator with crisp pacing"
+ },
+ "script_structure": "hook > mechanism > slowmo breakdown > acceleration payoff > loop",
+ "camera": "static wide shot with occasional smooth zoom punches on active chambers",
+ "caption_style": "retro HUD boxes tracking top-center of frame",
+ "id": "ref-fDfXWSwB7du",
+ "name": "Pixel Engine Explainer",
+ "colors": {
+  "bg": "#121424",
+  "accent": "#F7D84B",
+  "text": "#FFFFFF",
+  "extra": [
+   "#E86A58",
+   "#63C580",
+   "#C879FF"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Silkscreen"
+ },
+ "easing": [
+  "power2.inOut",
+  "expo.out"
+ ],
+ "pace": "fast-paced rhythm alternating slow explanatory phases with rapid bursts",
+ "signature": [
+  "pixel mechanical cutaways",
+  "extreme slow-mo speed ramps",
+  "retro HUD data overlays"
+ ],
+ "source": "reference reel DfXWSw-B7du.mp4"
+}

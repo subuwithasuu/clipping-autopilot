@@ -1,0 +1,48 @@
+{
+ "src": "DXB-_QLCAEs.mp4",
+ "name": "Minimalist Kinetic Motion",
+ "notes": {
+  "hook_by_second": [
+   "Green arc glowing on black",
+   "Silhouette falling through white space",
+   "Figures floating in glowing aura",
+   "Blueprint schematic diagrams",
+   "Typing on laptop with title text"
+  ],
+  "script_lines": [
+   "We don't have to."
+  ],
+  "cut_times": [
+   "0.0",
+   "0.8",
+   "1.6",
+   "2.4",
+   "3.2",
+   "4.0",
+   "4.8"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFFFFF",
+   "#00FF66",
+   "#111111",
+   "#CCCCCC"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "fade",
+   "parallax",
+   "wipe"
+  ],
+  "kinetic_text": "Fades in smoothly from center",
+  "sfx_and_music": "Ambient hum with rhythmic whoosh on cuts",
+  "why_viral": "High aesthetic production value and relentless visual pacing"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Glowing green arc animates on solid black, dissolving into stark minimalist imagery",
+  "why": "High contrast and mysterious abstract visuals immediately demand attention"
+ },
+ "script_structure": "hook > visual progression > resolution > loop",
+ "transcript": ""
+}

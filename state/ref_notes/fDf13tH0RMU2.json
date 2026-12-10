@@ -1,0 +1,59 @@
+{
+ "src": "Df13tH0RMU2.mp4",
+ "name": "Pixel Mechanics Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "Clipper cutting hair with retro UI overlays",
+   "Macro shot of two blades sliding",
+   "Extreme close-up on scissor gaps",
+   "Interior view of motor and pin",
+   "Full circuit reveal from battery"
+  ],
+  "script_lines": [
+   "How does a hair clipper work?",
+   "Two blades slide over each other.",
+   "Every gap acts like scissors.",
+   "A small motor drives the pin.",
+   "Magnets spin the copper coil.",
+   "Power flows straight from battery to blade.",
+   "Safe by design against skin.",
+   "Running at full real speed."
+  ],
+  "cut_times": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18
+  ],
+  "palette_hexes": [
+   "#222538",
+   "#E74C3C",
+   "#FDFEFE",
+   "#F1C40F",
+   "#2ECC71",
+   "#3498DB"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax pan",
+   "mechanical rotation",
+   "slow-mo ramp"
+  ],
+  "kinetic_text": "Banners slide down from top with drop shadow",
+  "sfx_and_music": "Constant electric buzz with mechanical snip transients",
+  "why_viral": "Combines nostalgic pixel art aesthetic with satisfying educational micro-mechanics"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Pixelated clipper cutting hair with RPM counter ticking up rapidly",
+  "why": "Immediate visual action paired with an implicit engineering mystery"
+ },
+ "script_structure": "hook > macro breakdown > motor mechanics > power flow > speed ramp payoff > loop",
+ "transcript": ""
+}

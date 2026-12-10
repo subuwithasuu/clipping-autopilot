@@ -1,0 +1,80 @@
+{
+ "src": "DfzheUtT7i7.mp4",
+ "name": "Retro Filter Showcase",
+ "notes": {
+  "hook_by_second": [
+   "Depth map display with 1/20 counter",
+   "X-ray filter switch",
+   "Night vision green glow",
+   "Thermal map infrared",
+   "Threshold black and white"
+  ],
+  "script_lines": [
+   "Depth map",
+   "X-ray",
+   "Night vision",
+   "Thermal map",
+   "Threshold",
+   "ASCII",
+   "Tracking",
+   "CCTV",
+   "Nokia",
+   "Posterize",
+   "Solarize",
+   "Hopton",
+   "Edge detection",
+   "Risograph",
+   "Dither",
+   "Data mod",
+   "Pixel sort",
+   "Teletext",
+   "Mosaic tiles",
+   "Dot matrix"
+  ],
+  "cut_times": [
+   0.0,
+   1.0,
+   2.0,
+   3.0,
+   4.0,
+   5.0,
+   6.0,
+   7.0,
+   8.0,
+   9.0,
+   10.0,
+   11.0,
+   12.0,
+   13.0,
+   14.0,
+   15.0,
+   16.0,
+   17.0,
+   18.0,
+   19.0
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFFFFF",
+   "#00FF66",
+   "#FF0033",
+   "#0088FF",
+   "#00FFFF"
+  ],
+  "motion_types": [
+   "hard cut",
+   "glitch filter swap",
+   "static HUD overlay"
+  ],
+  "kinetic_text": "Instant appearance with retro scanline flicker",
+  "sfx_and_music": "Lo-fi synth background with digital glitch bleeps on every cut",
+  "why_viral": "High information density and mesmerizing retro aesthetics drive replays and shares."
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "Fast-paced cycling through depth map, x-ray, and night vision filters with numbering overlay.",
+  "why": "Immediate visual variety triggers instant retention before the user scrolls."
+ },
+ "script_structure": "hook > rapid showcase > loop",
+ "transcript": ""
+}

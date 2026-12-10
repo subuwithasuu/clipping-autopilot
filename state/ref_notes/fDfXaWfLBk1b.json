@@ -1,0 +1,57 @@
+{
+ "src": "DfXaWfLBk1b.mp4",
+ "name": "Pixelated Space Science Explainer",
+ "notes": {
+  "hook_by_second": [
+   "Title card appears over pulsating star",
+   "Gravity vs fusion explanation",
+   "Layer breakdown animation starts",
+   "Core timeline revealed"
+  ],
+  "script_lines": [
+   "What causes a supernova?",
+   "Gravity crushes it, fusion pushes back",
+   "It burns heavier fuel layer by layer",
+   "Until the core is iron",
+   "Iron cannot burn, the push stops",
+   "The core collapses in 0.2 seconds",
+   "It rebounds as a shockwave",
+   "Brighter than a whole galaxy",
+   "The oxygen you breathe came from this"
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0",
+   "4.5",
+   "6.0",
+   "7.5",
+   "9.0",
+   "10.5",
+   "12.0"
+  ],
+  "palette_hexes": [
+   "#121019",
+   "#f3c551",
+   "#ea5c2b",
+   "#ffffff",
+   "#3b82f6"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "pulse",
+   "expansion",
+   "progress fill"
+  ],
+  "kinetic_text": "Instant appearance inside framed pixel boxes",
+  "sfx_and_music": "Chiptune beats with muffled explosion bass hits",
+  "why_viral": "Combines nostalgic 8-bit gaming nostalgia with mind-blowing cosmic facts"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Retro pixel star pulsating with text asking what causes a supernova",
+  "why": "Instantly triggers curiosity using familiar retro aesthetic and high-stakes space event"
+ },
+ "script_structure": "hook > mechanism > layers > collapse > explosion > payoff > loop",
+ "transcript": ""
+}

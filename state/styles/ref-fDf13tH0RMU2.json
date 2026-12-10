@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity satisfaction",
+  "curiosity_gap": "How does hidden internal machinery actually operate?",
+  "open_loop": "Will it reveal the entire power chain from battery to blade?",
+  "payoff_timing": "Every 2 seconds via macro mechanism reveals",
+  "retention_mechanics": "Progressive slow-mo zoom-ins with countdown indicators",
+  "social_proof": "High engagement through satisfying educational animation",
+  "shareable_because": "Complex engineering made visually simple and nostalgic"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Pixelated clipper cutting hair with RPM counter ticking up rapidly",
+  "why": "Immediate visual action paired with an implicit engineering mystery"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "none"
+  ],
+  "speed_ramps": "Constant slow-mo steps (128x down to 1x real speed)",
+  "transitions": "Hard cuts matched with camera push-ins",
+  "kinetic_type": "Static banner cards with typewriter reveal"
+ },
+ "graphics": {
+  "layout": "Vertical pixel-art cross-section with UI data overlays",
+  "type_treatment": "Retro arcade banner frames with striped borders",
+  "palette_mood": "Nostalgic 16-bit technical blueprint"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital pixel art",
+  "lighting": "Flat retro shading with highlight flickers",
+  "stop_motion_feel": "Low frame-rate pixel animation style",
+  "depth": "Layered 2.5D parallax cross-section"
+ },
+ "sound": {
+  "music": "Chiptune lo-fi beat",
+  "sfx": "Retro mechanical clicks, buzzes, and snips",
+  "voice": "Clear neutral voiceover explaining mechanics"
+ },
+ "script_structure": "hook > macro breakdown > motor mechanics > power flow > speed ramp payoff > loop",
+ "camera": "Macro zoom-in following mechanical power transfer",
+ "caption_style": "Retro arcade banner text boxes at top center",
+ "id": "ref-fDf13tH0RMU2",
+ "name": "Pixel Mechanics Breakdown",
+ "colors": {
+  "bg": "#222538",
+  "accent": "#E74C3C",
+  "text": "#FDFEFE",
+  "extra": [
+   "#F1C40F",
+   "#2ECC71",
+   "#3498DB"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "VT323"
+ },
+ "easing": [
+  "power2.out",
+  "none"
+ ],
+ "pace": "Fast snappy cuts every 2 seconds matching the beat",
+ "signature": [
+  "Pixel blueprints",
+  "Engineered clearly",
+  "Satisfying mechanics"
+ ],
+ "source": "reference reel Df13tH0RMU2.mp4"
+}

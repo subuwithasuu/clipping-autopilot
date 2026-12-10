@@ -1,0 +1,54 @@
+{
+ "src": "Da0DayIpsie.mp4",
+ "name": "Minimalist Attention Reel",
+ "notes": {
+  "hook_by_second": [
+   "0s: 'Attention is expensive' text appears with green glow",
+   "1s: Audience icons animate with target framing",
+   "2s: Review cards drop in showing confusion",
+   "3s: Hexagon diagram expands with loss metrics",
+   "4s: Multi-node flowchart connects downward"
+  ],
+  "script_lines": [
+   "Attention is expensive because understanding takes time.",
+   "Audience members spend seconds deciding if you matter.",
+   "Top brands are clearer, sharper, and more intentional.",
+   "They remove friction and accelerate understanding.",
+   "Clarity isn't just an advantage, it is leverage."
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   3.8,
+   5.0,
+   6.5,
+   7.8,
+   9.0
+  ],
+  "palette_hexes": [
+   "#FFFFFF",
+   "#000000",
+   "#00C800",
+   "#E5FEE5",
+   "#F5F5F5"
+  ],
+  "motion_types": [
+   "scale pop",
+   "slide in",
+   "node connect",
+   "pill highlight",
+   "fade out"
+  ],
+  "kinetic_text": "words pop in sequentially with selective green pill backgrounds",
+  "sfx_and_music": "ambient drone underneath crisp UI click sfx",
+  "why_viral": "clean minimalist aesthetic combined with undeniable business truth"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Attention is expensive text scaling up with green ambient glow",
+  "why": "Immediate high-stakes statement commands instant attention"
+ },
+ "script_structure": "hook > problem > escalation > solution > payoff > loop",
+ "transcript": ""
+}

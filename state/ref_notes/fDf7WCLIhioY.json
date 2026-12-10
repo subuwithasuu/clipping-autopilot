@@ -1,0 +1,53 @@
+{
+ "src": "Df7WCLIhioY.mp4",
+ "name": "Pixel Engine Mechanics",
+ "notes": {
+  "hook_by_second": [
+   "Real speed spinning radial engine view",
+   "Question text overlay appears on screen",
+   "Transition into slow-mo breakdown view",
+   "First labeled piston firing sequence",
+   "Historical context text box appears"
+  ],
+  "script_lines": [
+   "How does a radial engine work?",
+   "At two thousand RPM, one fifty bangs a second.",
+   "WWI: The engine spun with the prop.",
+   "1927: A nine-cylinder flew Lindbergh to Paris.",
+   "WWII: 18 cylinders, 2000 horsepower.",
+   "Jets took over, radials still fly today."
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   4.0,
+   5.5,
+   7.0,
+   8.5
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FCD116",
+   "#FFFFFF",
+   "#333333",
+   "#D4AF37"
+  ],
+  "motion_types": [
+   "speed ramp",
+   "zoom punch",
+   "rotational spin",
+   "typewriter text"
+  ],
+  "kinetic_text": "instant frame-by-frame pop in with black box backgrounds",
+  "sfx_and_music": "heavy engine rumble layered with crisp mechanical clicks",
+  "why_viral": "combines nostalgic 8-bit art style with hyper-satisfying engineering visualization"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Fast spinning pixelated airplane engine with bold text asking how it works, immediately cutting to slow-motion.",
+  "why": "instantly contrasts chaotic high speed with clear, satisfying slow-motion visualization"
+ },
+ "script_structure": "hook > slow_mo_breakdown > historical_fact > real_speed_outro > loop",
+ "transcript": ""
+}

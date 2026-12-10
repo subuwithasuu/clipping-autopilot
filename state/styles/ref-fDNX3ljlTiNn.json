@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Desire for design mastery",
+  "curiosity_gap": "How static images become dynamic",
+  "open_loop": "Will the final animation look professional?",
+  "payoff_timing": "Delivered in under 15 seconds",
+  "retention_mechanics": "Fast software tutorial progression",
+  "social_proof": "Expert software screencast workflow",
+  "shareable_because": "Provides actionable After Effects workflow"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Speaker shows a Pinterest board, then jumps straight into After Effects software interface",
+  "why": "Challenges common advice and immediately shows the solution"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "expo.inOut"
+  ],
+  "speed_ramps": "Fast cuts between software panels",
+  "transitions": "Direct screen recording cuts",
+  "kinetic_type": "Word-by-word highlight in accent color"
+ },
+ "graphics": {
+  "layout": "Screen recording overlay on minimalist studio background",
+  "type_treatment": "Clean sans-serif with highlighted keywords",
+  "palette_mood": "Professional tech tutorial aesthetic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital screen capture",
+  "lighting": "Studio daylight simulation",
+  "stop_motion_feel": "Digital precision",
+  "depth": "Layered 3D plugin UI"
+ },
+ "sound": {
+  "music": "Lo-fi instructional beat",
+  "sfx": "Mouse clicks and swooshes",
+  "voice": "Clear instructional voiceover"
+ },
+ "script_structure": "hook > problem > software breakdown > steps > CTA",
+ "camera": "Fixed screen recording with software zooms",
+ "caption_style": "Centered dynamic text with color-coded key words",
+ "id": "ref-fDNX3ljlTiNn",
+ "name": "Static To Motion",
+ "colors": {
+  "bg": "#EAEAEA",
+  "accent": "#00FF66",
+  "text": "#1A1A1A",
+  "extra": [
+   "#FF0055",
+   "#00B4D8"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "expo.inOut"
+ ],
+ "pace": "Rapid-fire tutorial cuts",
+ "signature": [
+  "Software breakdown",
+  "Step-by-step UI",
+  "Quick motion tips"
+ ],
+ "source": "reference reel DNX3ljlTiNn.mp4"
+}

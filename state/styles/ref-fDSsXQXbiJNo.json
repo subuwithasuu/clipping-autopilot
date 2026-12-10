@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and mystery",
+  "curiosity_gap": "What happens next in the visual narrative",
+  "open_loop": "Unresolved symbol sequences",
+  "payoff_timing": "Every 2 seconds",
+  "retention_mechanics": "Fast 3D object transformations",
+  "social_proof": "None",
+  "shareable_because": "Hypnotic motion design aesthetics"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Glowing house with star floating above against dark backdrop",
+  "why": "Striking 3D lighting immediately grabs visual attention"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "back.out"
+  ],
+  "speed_ramps": "Subtle slow-mo on impact frames",
+  "transitions": "Match cut and smooth 3D morphs",
+  "kinetic_type": "None"
+ },
+ "graphics": {
+  "layout": "Centered 3D minimalist compositions",
+  "type_treatment": "Clean sans-serif typography",
+  "palette_mood": "Moody neon cyberpunk"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render with specular highlights",
+  "lighting": "Dramatic rim lighting and volumetric glows",
+  "stop_motion_feel": false,
+  "depth": "High depth of field with atmospheric fog"
+ },
+ "sound": {
+  "music": "Phonk beat with heavy bass drops",
+  "sfx": "Whooshes, impacts, magical chimes",
+  "voice": "None"
+ },
+ "script_structure": "hook > visual build > peak transformation > loop",
+ "camera": "Subtle dolly zoom and orbital pan",
+ "caption_style": "Minimalist centered overlay",
+ "id": "ref-fDSsXQXbiJNo",
+ "name": "Cinematic 3D Motion Reel",
+ "colors": {
+  "bg": "#0a0c14",
+  "accent": "#00ffcc",
+  "text": "#ffffff",
+  "extra": [
+   "#ff3366",
+   "#3b82f6",
+   "#f59e0b"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "back.out"
+ ],
+ "pace": "Fast, exactly synced to beat drops",
+ "signature": [
+  "Clean 3D loops",
+  "Beat-synced cuts",
+  "Vibrant glows"
+ ],
+ "source": "reference reel DSsXQXbiJNo.mp4"
+}

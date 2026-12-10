@@ -1,0 +1,82 @@
+{
+ "psychology": {
+  "emotional_trigger": "fascination",
+  "curiosity_gap": "how 2-stroke engines work",
+  "open_loop": "interactive lab revving demo",
+  "payoff_timing": "slow-mo engine explosion at midpoint",
+  "retention_mechanics": "dynamic speed ramping and particle flow",
+  "social_proof": "high engagement engineering simulations",
+  "shareable_because": "satisfying retro visual explanation"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Engine fires rapidly at 9,000 RPM while bold retro text asks how it works.",
+  "why": "Immediate visual spectacle combined with a clear mechanical question forces viewer to stay."
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "linear"
+  ],
+  "speed_ramps": [
+   "real speed to extreme slow-mo 1/90"
+  ],
+  "transitions": [
+   "hard cuts synced to engine beats"
+  ],
+  "kinetic_type": [
+   "retro typewriter pop-in boxes"
+  ]
+ },
+ "graphics": {
+  "layout": "vertical split with cross-section engine top and interactive dashboard bottom",
+  "type_treatment": "bordered pixel text boxes with drop shadows",
+  "palette_mood": "retro 8-bit industrial simulation"
+ },
+ "craft": {
+  "applies": false,
+  "material": "pixel art digital animation",
+  "lighting": "flat retro game lighting with glowing particle effects",
+  "stop_motion_feel": false,
+  "depth": "layered 2D parallax pixel planes"
+ },
+ "sound": {
+  "music": "chiptune industrial synthwave",
+  "sfx": [
+   "engine revving",
+   "explosive pops",
+   "mechanical clicks"
+  ],
+  "voice": "none"
+ },
+ "script_structure": "hook > mechanism breakdown > slow-mo analysis > interactive lab demo > call to action",
+ "camera": "static vertical crop with simulated UI overlays",
+ "caption_style": "embedded retro pixel UI text boxes",
+ "id": "ref-fDfr5Q73BsNS",
+ "name": "Pixel Engine Breakdown",
+ "colors": {
+  "bg": "#0D1B1E",
+  "accent": "#FFC53D",
+  "text": "#FFFFFF",
+  "extra": [
+   "#D94338",
+   "#38B6FF",
+   "#1D3539"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Share Tech Mono"
+ },
+ "easing": [
+  "power2.inOut",
+  "linear"
+ ],
+ "pace": "fast initial hook, slow methodical breakdown, interactive climax",
+ "signature": [
+  "pixel engine cross-section",
+  "speed-ramped slow-mo",
+  "interactive lab teaser"
+ ],
+ "source": "reference reel Dfr5Q73BsNS.mp4"
+}

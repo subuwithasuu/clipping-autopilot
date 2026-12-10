@@ -1,0 +1,77 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity & realization",
+  "curiosity_gap": "What are the three currencies?",
+  "open_loop": "How to balance the three currencies?",
+  "payoff_timing": "At 75% video duration",
+  "retention_mechanics": "Sequential visual card stacking",
+  "social_proof": "None",
+  "shareable_because": "Actionable mental framework"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Confused man graphic appears with text 'if you're still confused'",
+  "why": "Targets viewer confusion immediately and promises clarity"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": [
+   "1x to 1.5x on card pops"
+  ],
+  "transitions": [
+   "slide-up",
+   "scale-in"
+  ],
+  "kinetic_type": "word-by-word highlight"
+ },
+ "graphics": {
+  "layout": "Minimalist centered cards on dark gradient",
+  "type_treatment": "Clean sans-serif with glow effect",
+  "palette_mood": "Sleek, educational, authoritative"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D glassmorphism icons",
+  "lighting": "Soft rim lighting on cards",
+  "stop_motion_feel": false,
+  "depth": "Layered drop shadows with dark backdrop"
+ },
+ "sound": {
+  "music": "Lo-fi subtle beat",
+  "sfx": "Whooshes and digital pops on card appearance",
+  "voice": "Clear, direct male voiceover"
+ },
+ "script_structure": "hook > premise > enumeration > application > loop",
+ "camera": "Static locked-off shot with internal element motion",
+ "caption_style": "Centered bold keywords appearing progressively",
+ "id": "ref-fDNsGUxZvwN",
+ "name": "Three Currencies Concept",
+ "colors": {
+  "bg": "#0B1622",
+  "accent": "#4ADE80",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1E293B",
+   "#38BDF8",
+   "#F43F5E"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast cuts aligned with voiceover beats",
+ "signature": [
+  "Minimalist 3D UI",
+  "Sequential card builds",
+  "Clean typographic pacing"
+ ],
+ "source": "reference reel DNsGU-xZvwN.mp4"
+}

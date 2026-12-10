@@ -1,0 +1,65 @@
+{
+ "psychology": {
+  "emotional_trigger": "Spite and revenge motivation",
+  "curiosity_gap": "What insult created a superpower?",
+  "open_loop": "How a simple insult built a rival",
+  "payoff_timing": "Second 11",
+  "retention_mechanics": "Fast 1-second cuts with stop-motion style",
+  "social_proof": "Historical fact verification",
+  "shareable_because": "Relatable underdog revenge story"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Text 'One insult created one of the greatest supercar brands' over a red car graphic with stop-motion aesthetic.",
+  "why": "Instantly promises a high-stakes, dramatic origin story involving luxury brands."
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Constant beat cuts every 1 second",
+  "transitions": "Hard cuts with paper-tearing and stamp effects",
+  "kinetic_type": "Letters stamping onto screen individually"
+ },
+ "graphics": {
+  "layout": "Mixed media scrapbook collage with central framing",
+  "type_treatment": "Cutout magazine letters and typewriter serif",
+  "palette_mood": "Vintage archival paper texture with bold primary accents"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Cut paper, cardboard, and textured paper background",
+  "lighting": "Flat editorial lighting with subtle drop shadows",
+  "stop_motion_feel": "High jitter frame rate and cutout jitter",
+  "depth": "Multi-plane cutout paper shadow layering"
+ },
+ "sound": {
+  "music": "Lo-fi vintage detective beat with snappy percussion",
+  "sfx": "Paper tearing, typewriter clicks, projector hum",
+  "voice": "Deep, smooth male narrator with punchy cadence"
+ },
+ "script_structure": "hook > problem > confrontation > retaliation > payoff > cta > loop",
+ "camera": "Locked off with simulated stop-motion jitter and subtle punch-ins",
+ "caption_style": "Centered serif typewriter words appearing on beat with yellow highlights",
+ "id": "ref-fDafS1lPu18x",
+ "name": "Supercar Insult History",
+ "colors": {
+  "bg": "#F4F1EA",
+  "accent": "#FFDE00",
+  "text": "#1A1A1A",
+  "extra": [
+   "#C8102E",
+   "#222222"
+  ]
+ },
+ "fonts": {
+  "head": "Playfair Display",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Hyper-fast 1-second cuts matching audio beats exactly",
+ "signature": [
+  "Scrapbook mixed-media style",
+  "Rapid punchy 1s cuts",
+  "Paper cutout text overlays"
+ ],
+ "source": "reference reel DafS1lPu18x.mp4"
+}

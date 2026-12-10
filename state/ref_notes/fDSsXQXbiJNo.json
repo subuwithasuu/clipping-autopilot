@@ -1,0 +1,47 @@
+{
+ "src": "DSsXQXbiJNo.mp4",
+ "name": "Cinematic 3D Motion Reel",
+ "notes": {
+  "hook_by_second": [
+   "Glowing house under star",
+   "Camera pans down",
+   "Transition to bleeding eye",
+   "Eye glows red",
+   "Cut to glowing sword"
+  ],
+  "script_lines": [
+   "Music"
+  ],
+  "cut_times": [
+   "0.0",
+   "2.0",
+   "4.0",
+   "6.0",
+   "8.0",
+   "10.0"
+  ],
+  "palette_hexes": [
+   "#0a0c14",
+   "#00ffcc",
+   "#ff3366",
+   "#3b82f6",
+   "#ffffff"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "morph",
+   "bounce"
+  ],
+  "kinetic_text": "None",
+  "sfx_and_music": "Heavy bass synced to 3D object changes",
+  "why_viral": "Mesmerizing 3D visuals combined with heavy beat sync"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Glowing house with star floating above against dark backdrop",
+  "why": "Striking 3D lighting immediately grabs visual attention"
+ },
+ "script_structure": "hook > visual build > peak transformation > loop",
+ "transcript": ""
+}

@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Intrigue",
+  "curiosity_gap": "Where did he vanish?",
+  "open_loop": "Unsolved mystery unresolved",
+  "payoff_timing": "Final frame reveal",
+  "retention_mechanics": "Fast pacing and punchy text",
+  "social_proof": "Smart editors reference",
+  "shareable_because": "Fascinating historical mystery"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Plane hijacking action shot with bold yellow text pop",
+  "why": "Immediate high-stakes action captures attention instantly"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Fast cuts every 1-2 seconds",
+  "transitions": "Whip pans and hard cuts",
+  "kinetic_type": "Pop-in word-by-word with highlight boxes"
+ },
+ "graphics": {
+  "layout": "Centered vertical storytelling",
+  "type_treatment": "Bold sans-serif with neon highlight bars",
+  "palette_mood": "Dark moody cinematic crime documentary"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Aged paper, newspaper, vintage photos",
+  "lighting": "Dramatic film noir lighting",
+  "stop_motion_feel": "Subtle grain and frame jitter",
+  "depth": "Layered parallax with foreground elements"
+ },
+ "sound": {
+  "music": "Suspenseful cinematic ambient drone",
+  "sfx": "Whooshes, typewriter clicks, thunder",
+  "voice": "Deep authoritative narrator"
+ },
+ "script_structure": "hook > escalation > climax > mystery > CTA",
+ "camera": "Subtle push-in and panning across static images",
+ "caption_style": "Dynamic center-screen keyword highlights",
+ "id": "ref-fDfPbRFWuJU",
+ "name": "Cinematic True Crime Reel",
+ "colors": {
+  "bg": "#121A1D",
+  "accent": "#D4AF37",
+  "text": "#FFFFFF",
+  "extra": [
+   "#2C3E50",
+   "#8B0000",
+   "#A9A9A9"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Rapid-fire visual progression synced to voiceover",
+ "signature": [
+  "Cinematic documentary style",
+  "Keyword highlight boxes",
+  "High-retention pacing"
+ ],
+ "source": "reference reel DfPbRFWu-JU.mp4"
+}

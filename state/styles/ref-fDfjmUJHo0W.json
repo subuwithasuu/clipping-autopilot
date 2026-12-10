@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Melancholy and heartbreak",
+  "curiosity_gap": "What happens next in the story?",
+  "open_loop": "Unresolved emotional tension",
+  "payoff_timing": "Mid-video camera shifts",
+  "retention_mechanics": "Dynamic scene transitions",
+  "social_proof": "Relatable heartbreak theme",
+  "shareable_because": "Deep emotional resonance"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Character holding a framed photo in a vintage room",
+  "why": "Establishes immediate personal mystery and emotional depth"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "expo.out"
+  ],
+  "speed_ramps": "Variable 0.5x to 2x",
+  "transitions": "Whip pans and smooth fades",
+  "kinetic_type": "Clean bottom-aligned subtitles"
+ },
+ "graphics": {
+  "layout": "Centered character focus with atmospheric elements",
+  "type_treatment": "Minimalist lowercase subtitles",
+  "palette_mood": "Moody purple cinematic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital illustration",
+  "lighting": "Moody neon and ambient",
+  "stop_motion_feel": "Fluid 2D animation",
+  "depth": "Multi-plane parallax"
+ },
+ "sound": {
+  "music": "Melodic emotional pop",
+  "sfx": "Rain and wind ambiance",
+  "voice": "Expressive male vocal"
+ },
+ "script_structure": "hook > escalation > climax > resolution > loop",
+ "camera": "Dynamic perspective shifts",
+ "caption_style": "Bottom centered clean white sans-serif",
+ "id": "ref-fDfjmUJHo0W",
+ "name": "Animated Music Video Reel",
+ "colors": {
+  "bg": "#1c1224",
+  "accent": "#b84578",
+  "text": "#ffffff",
+  "extra": [
+   "#4a2e6b",
+   "#704899",
+   "#d483a8"
+  ]
+ },
+ "fonts": {
+  "head": "Poppins",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "expo.out"
+ ],
+ "pace": "Medium rhythmic cuts",
+ "signature": [
+  "Animated cinematic style",
+  "Moody purple aesthetic",
+  "Emotional storytelling"
+ ],
+ "source": "reference reel DfjmUJHo0-W.mp4"
+}

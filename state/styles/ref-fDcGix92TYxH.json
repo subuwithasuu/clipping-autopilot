@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "nostalgic awe",
+  "curiosity_gap": "comparing old human effort to instant AI",
+  "open_loop": "what happens to human creativity long term",
+  "payoff_timing": "midpoint paradigm shift at 'creative inflation'",
+  "retention_mechanics": "fast collage reveals and looping metaphor visuals",
+  "social_proof": "literary and historical references",
+  "shareable_because": "striking philosophical critique of modern tools"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Historical photo collage pops with bold text introduction about 1955 master filmmaker.",
+  "why": "Establishes immediate contrast between vintage human grit and modern speed."
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "subtle snap cuts on every spoken noun",
+  "transitions": "quick scale pops and wipe reveals",
+  "kinetic_type": "bouncing scale-in with drop shadow"
+ },
+ "graphics": {
+  "layout": "centered collage focal point with top/bottom kinetic text",
+  "type_treatment": "mixed case sans-serif with bold condensed headers",
+  "palette_mood": "vintage editorial essay"
+ },
+ "craft": {
+  "applies": true,
+  "material": "paper cutouts and mixed media collage",
+  "lighting": "soft directional studio rim light",
+  "stop_motion_feel": "hand-crafted frame-by-frame collage look",
+  "depth": "multi-plane layered shadows"
+ },
+ "sound": {
+  "music": "lo-fi vinyl crackle atmospheric ambient beat",
+  "sfx": "paper tearing and camera shutter pops",
+  "voice": "smooth authoritative male narrator"
+ },
+ "script_structure": "hook > contrast > metaphor > thesis > cliffhanger",
+ "camera": "static framing with subtle digital push-in on cut",
+ "caption_style": "minimalist center aligned multi-line punchy cards",
+ "id": "ref-fDcGix92TYxH",
+ "name": "Creative Inflation Essay",
+ "colors": {
+  "bg": "#8A8BC2",
+  "accent": "#262340",
+  "text": "#1A182E",
+  "extra": [
+   "#FFFFFF",
+   "#D1D3F2",
+   "#48466D"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "fast-paced sync with beat cuts every 1-2 seconds",
+ "signature": [
+  "analog vs AI",
+  "philosophical essay format",
+  "collage cutout art"
+ ],
+ "source": "reference reel DcGix92TYxH.mp4"
+}

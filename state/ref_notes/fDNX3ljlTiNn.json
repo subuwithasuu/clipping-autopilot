@@ -1,0 +1,56 @@
+{
+ "src": "DNX3ljlTiNn.mp4",
+ "name": "Static To Motion",
+ "notes": {
+  "hook_by_second": [
+   "People saying get inspiration",
+   "No one shows you how",
+   "Today taking static design",
+   "Bringing it to life",
+   "Quick software breakdown"
+  ],
+  "script_lines": [
+   "People keep saying get inspiration from Pinterest",
+   "No one shows you how to animate",
+   "Taking this static design into After Effects",
+   "Started with a solid layer and gradient",
+   "Used pen tool to draw curved lines",
+   "Added small dots along the lines",
+   "Dropped in shape with 3D extruder",
+   "Enhanced with layer styles and shadows"
+  ],
+  "cut_times": [
+   "0.0",
+   "2.1",
+   "4.5",
+   "6.2",
+   "8.0",
+   "10.5",
+   "12.3",
+   "14.1"
+  ],
+  "palette_hexes": [
+   "#EAEAEA",
+   "#1A1A1A",
+   "#00FF66",
+   "#FF0055",
+   "#00B4D8"
+  ],
+  "motion_types": [
+   "screen zoom",
+   "ui click",
+   "layer stack",
+   "gradient pan"
+  ],
+  "kinetic_text": "Words highlight sequentially in blue or red",
+  "sfx_and_music": "Subtle UI clicks matching actions",
+  "why_viral": "Solves a specific design bottleneck with clear software steps"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Speaker shows a Pinterest board, then jumps straight into After Effects software interface",
+  "why": "Challenges common advice and immediately shows the solution"
+ },
+ "script_structure": "hook > problem > software breakdown > steps > CTA",
+ "transcript": ""
+}

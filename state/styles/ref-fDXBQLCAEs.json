@@ -1,0 +1,65 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity and intrigue",
+  "curiosity_gap": "What happens next in this visual montage?",
+  "open_loop": "Will the abstract narrative resolve?",
+  "payoff_timing": "Rapid micro-payoffs every second",
+  "retention_mechanics": "Fast motion graphics and visual variety",
+  "social_proof": "Aesthetic design quality signals authority",
+  "shareable_because": "Visually striking artistic editing style"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Glowing green arc animates on solid black, dissolving into stark minimalist imagery",
+  "why": "High contrast and mysterious abstract visuals immediately demand attention"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Subtle slow-mo paired with fast cuts",
+  "transitions": "Whip pan and fade",
+  "kinetic_type": "Clean fade and scale"
+ },
+ "graphics": {
+  "layout": "Minimalist centered with technical HUD overlays",
+  "type_treatment": "Clean sans-serif alongside elegant script",
+  "palette_mood": "Monochromatic high contrast with neon accents"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vectors and video grain",
+  "lighting": "High contrast studio lighting",
+  "stop_motion_feel": "Smooth digital motion",
+  "depth": "Layered parallax blur"
+ },
+ "sound": {
+  "music": "Lo-fi ambient electronic beat",
+  "sfx": "Whooshes and digital hums",
+  "voice": "Whispered spoken phrase"
+ },
+ "script_structure": "hook > visual progression > resolution > loop",
+ "camera": "Fixed tripod mixed with simulated handheld drift",
+ "caption_style": "Minimal bottom watermark text",
+ "id": "ref-fDXBQLCAEs",
+ "name": "Minimalist Kinetic Motion",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#00FF66",
+  "text": "#FFFFFF",
+  "extra": [
+   "#111111",
+   "#CCCCCC"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Fast rhythmic cutting matched to audio transients",
+ "signature": [
+  "Clean black-and-white aesthetic",
+  "Technical schematic overlays",
+  "Subtle glowing accents"
+ ],
+ "source": "reference reel DXB-_QLCAEs.mp4"
+}

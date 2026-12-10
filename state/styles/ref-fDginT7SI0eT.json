@@ -1,0 +1,70 @@
+{
+ "psychology": {
+  "emotional_trigger": "Outrage at corporate loopholes",
+  "curiosity_gap": "Why drive trucks in circles?",
+  "open_loop": "Is this legal or exploitation?",
+  "payoff_timing": "Mid-video cost reveal",
+  "retention_mechanics": "Visual tracking of trucks",
+  "social_proof": "Court documents and data",
+  "shareable_because": "Exposes hidden corporate greed"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zoom into 3D warehouse map with highlighted truck driving in circles and text 'Paid to drive in circles'",
+  "why": "Immediate visual absurdity combined with a provocative statement creates instant hook."
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut"
+  ],
+  "speed_ramps": "Constant smooth velocity with periodic zoom punches",
+  "transitions": "Seamless 3D camera glides and pans",
+  "kinetic_type": "Highlight word rotation with color pop"
+ },
+ "graphics": {
+  "layout": "9:16 vertical 3D isometric simulation",
+  "type_treatment": "Bold sans-serif with highlighted keywords in warm yellow background boxes",
+  "palette_mood": "Corporate investigative documentary style"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Soft overhead ambient lighting",
+  "stop_motion_feel": false,
+  "depth": "Layered isometric depth with parallax"
+ },
+ "sound": {
+  "music": "Low bass synth tension drone",
+  "sfx": "Subtle WHOOSH and truck engine hums",
+  "voice": "Authoritative documentary voiceover"
+ },
+ "script_structure": "hook > mechanism > problem > escalation > payout > twist > loop",
+ "camera": "Isometric 3D drone orbit and push-in",
+ "caption_style": "Centered bottom two-line highlight captions",
+ "id": "ref-fDginT7SI0eT",
+ "name": "3D Explainer Breakdown",
+ "colors": {
+  "bg": "#2A3439",
+  "accent": "#E5C158",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4A90E2",
+   "#E74C3C",
+   "#34495E"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.inOut"
+ ],
+ "pace": "Medium-fast rhythmic cuts aligned with voiceover beats",
+ "signature": [
+  "Visual 3D simulation",
+  "Data overlay badges",
+  "Open-ended moral question"
+ ],
+ "source": "reference reel DginT7SI0eT.mp4"
+}

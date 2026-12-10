@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Hypnotic awe and sensory overload",
+  "curiosity_gap": "Where is this impossible camera movement going?",
+  "open_loop": "Waiting for the final brand reveal",
+  "payoff_timing": "Climactic smash cut at final second",
+  "retention_mechanics": "Rhythmic whipping motions and morphing visuals",
+  "social_proof": "High-production CGI aesthetic mimics viral renders",
+  "shareable_because": "Visually stunning loopable edit art"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Hand holding glowing energy can against a shifting psychedelic fluid sky, camera tilting rapidly downward",
+  "why": "Instant visual spectacle stops the scroll immediately with surreal colors and impossible physics"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "expo.out"
+  ],
+  "speed_ramps": "Fast whip pans blending into smooth slow-mo CGI reveals",
+  "transitions": "Whip pan blur matching cut points",
+  "kinetic_type": "3D embossed metallic text pulsing with particle effects"
+ },
+ "graphics": {
+  "layout": "Centered hero product with dynamic distorted perspective framing",
+  "type_treatment": "Heavy 3D extruded lettering with neon outer glow",
+  "palette_mood": "Cyberpunk psychedelic dreamscape"
+ },
+ "craft": {
+  "applies": false,
+  "material": "CGI digital composite",
+  "lighting": "Volumetric neon rim lighting with lens flare",
+  "stop_motion_feel": false,
+  "depth": "Multi-plane parallax with atmospheric fog and particles"
+ },
+ "sound": {
+  "music": "Phonk beat with heavy sub-bass drops",
+  "sfx": "Whooshes, electrical zaps, and impact thuds on every cut",
+  "voice": "None"
+ },
+ "script_structure": "hook > transition > product showcase > climax > loop",
+ "camera": "Whip pan, handheld POV, dizzying vertical zoom spin",
+ "caption_style": "Minimalist centered text flashing briefly",
+ "id": "ref-fDapqX6OP5f",
+ "name": "Hyper Surreal Energy Transition",
+ "colors": {
+  "bg": "#0D0D15",
+  "accent": "#00FFCC",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF007F",
+   "#9900FF",
+   "#00FF66"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "expo.out"
+ ],
+ "pace": "Hyper-fast rhythmic cuts matched to transient beats",
+ "signature": [
+  "Psychedelic color grading",
+  "Whip pan transitions",
+  "Volumetric neon glow"
+ ],
+ "source": "reference reel DapqX6_OP5f.mp4"
+}

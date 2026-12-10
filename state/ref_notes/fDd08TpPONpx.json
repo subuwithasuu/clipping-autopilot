@@ -1,0 +1,55 @@
+{
+ "src": "Dd08TpPONpx.mp4",
+ "name": "Art History Mystery Reel",
+ "notes": {
+  "hook_by_second": [
+   "0-1: Text 'What if Fear' over moody painter scene",
+   "1-2: Text 'could be turned into a Painting?'",
+   "2-3: Cut to historical portrait with name badge",
+   "3-4: Zoom in on museum wall display",
+   "4-5: Spotlight graphic shifting across frame"
+  ],
+  "script_lines": [
+   "What if fear could be turned into a painting?",
+   "In 1892 Edvard Munch created The Scream.",
+   "It became famous for capturing deep human anxiety.",
+   "Munch actually made four different versions.",
+   "One contains a hidden pencil inscription.",
+   "It could only have been painted by a madman.",
+   "Editors learn faster inside a real project file."
+  ],
+  "cut_times": [
+   "0.0",
+   "2.2",
+   "4.5",
+   "7.1",
+   "9.8",
+   "12.4",
+   "15.0"
+  ],
+  "palette_hexes": [
+   "#1A1614",
+   "#E63946",
+   "#F1FAEE",
+   "#457B9D",
+   "#F4A261",
+   "#2A9D8F"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax",
+   "bounce"
+  ],
+  "kinetic_text": "words fade and scale up individually to match voiceover rhythm",
+  "sfx_and_music": "ambient dark drone with sharp whoosh transitions",
+  "why_viral": "combines high-end historical aesthetics with rapid curiosity loops and actionable value"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zooming onto a moody painting while bold text asks if fear can be painted.",
+  "why": "It combines a striking visual with a philosophical question that immediately engages the viewer."
+ },
+ "script_structure": "hook > context > twist > trivia > payoff > cta",
+ "transcript": ""
+}

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Shock and conspiracy",
+  "curiosity_gap": "Who wanted the world to read that specific word?",
+  "open_loop": "Will the spy allegations ruin the tech empire?",
+  "payoff_timing": "Delivered across rapid investigative reveals every 3 seconds",
+  "retention_mechanics": "Paper documents sliding into view with typewriter sound effects",
+  "social_proof": "References to New York Times and CIA documents",
+  "shareable_because": "Exposes high-level geopolitical corporate espionage drama"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Newspaper clipping slams down showing Nvidia chief targeted in spy plot, voiceover asks who wanted it public",
+  "why": "Combines a massive household tech name with international espionage and personal scandal immediately"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Snappy 0.2s slide-ins for documents",
+  "transitions": "Hard cuts matched with paper rustling sound effects",
+  "kinetic_type": "Static centered subtitle block with alternating red word highlights"
+ },
+ "graphics": {
+  "layout": "Overhead desk tabletop perspective with layered documents",
+  "type_treatment": "Typewriter stamps, highlighted text, and redacted lines",
+  "palette_mood": "Dark wooden desk noir detective aesthetic"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Paper, cardboard, typewriter ribbon, wood grain",
+  "lighting": "Top-down warm desk lamp lighting with soft shadows",
+  "stop_motion_feel": "Slight jitter on document placement like physical stop-motion animation",
+  "depth": "Multi-plane parallax with stacked folders and floating date tags"
+ },
+ "sound": {
+  "music": "Low sub-bass investigative drone building tension",
+  "sfx": "Paper slide, typewriter clicks, heavy stamp thud",
+  "voice": "Deep, deadpan narrator delivery with dramatic pauses"
+ },
+ "script_structure": "hook > scandal reveal > intelligence plot > corporate shipping > cover-up payoff > loop",
+ "camera": "Locked-off top-down 2D vector camera with simulated slight handheld drift",
+ "caption_style": "Centered dual-line serif captions with red keyword popouts",
+ "id": "ref-fDfxJR7IBY3",
+ "name": "Investigative Case File",
+ "colors": {
+  "bg": "#2b221e",
+  "accent": "#d94338",
+  "text": "#f5f2eb",
+  "extra": [
+   "#d9c3a3",
+   "#3b4a3f",
+   "#d9b43a"
+  ]
+ },
+ "fonts": {
+  "head": "Special Elite",
+  "body": "Lora"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Frenetic 1.5-second cuts matching rapid documentary narrative beats",
+ "signature": [
+  "Documentary desk aesthetic",
+  "Typewriter date stamps",
+  "Red keyword highlights"
+ ],
+ "source": "reference reel DfxJR7IBY3-.mp4"
+}

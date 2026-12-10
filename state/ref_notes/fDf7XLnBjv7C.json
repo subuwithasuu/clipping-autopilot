@@ -1,0 +1,56 @@
+{
+ "src": "Df7XLnBjv7C.mp4",
+ "name": "Quantum Computing Mechanics",
+ "notes": {
+  "hook_by_second": [
+   "0s: Speaker appears, text 'Everyone says' appears above",
+   "1s: Text 'a quantum computer tries' appears with zoom",
+   "2s: Text 'every answer at once' highlights in blue box",
+   "3s: Camera pans down to 3D grid of numbers",
+   "4s: Voiceover challenges the premise"
+  ],
+  "script_lines": [
+   "Everyone says a quantum computer tries every answer at once.",
+   "If it did, it would be useless. So what does it actually do?",
+   "The trick isn't trying every answer. It's making the wrong ones shrink.",
+   "Imagine you're at the airport, and you forgot your suitcase code.",
+   "It has three wheels, 1,000 possible codes, taking 500 tries on average.",
+   "A normal computer does the same, just faster.",
+   "A quantum computer uses qubits instead, mixing 0 and 1."
+  ],
+  "cut_times": [
+   0.0,
+   1.8,
+   3.2,
+   5.0,
+   7.5,
+   9.8,
+   12.0
+  ],
+  "palette_hexes": [
+   "#0B0B0E",
+   "#FFFFFF",
+   "#9A48D0",
+   "#30B0C0",
+   "#E50914",
+   "#202025"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "pan down",
+   "parallax scroll",
+   "word highlight pop",
+   "3d rotation"
+  ],
+  "kinetic_text": "Words animate centrally with active search-box style highlights on key terms.",
+  "sfx_and_music": "Ambient tech drone underneath crisp UI clicks and transition whooshes.",
+  "why_viral": "Combines high-end 3D motion design with a counter-intuitive scientific myth-bust."
+ },
+ "hook": {
+  "formula": "myth_bust",
+  "first_3s": "Voiceover states everyone is wrong about quantum computers while 3D grid visual animates rapidly.",
+  "why": "Challenges established beliefs immediately to grab attention"
+ },
+ "script_structure": "hook > myth_bust > analogy > explanation > loop",
+ "transcript": ""
+}

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and authority",
+  "curiosity_gap": "What made him so powerful?",
+  "open_loop": "Waiting for the iconic name reveal",
+  "payoff_timing": "Final second name drop",
+  "retention_mechanics": "Rapid card transitions and zooming imagery",
+  "social_proof": "Cultural icon status of the character",
+  "shareable_because": "Cinematic aesthetic appeals to film lovers"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Text types on screen about a quiet yet commanding figure",
+  "why": "Starts with an intriguing psychological trait rather than a name"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power3.inOut"
+  ],
+  "speed_ramps": "Fast card swaps with smooth scale interpolation",
+  "transitions": "Slide up and paper curl flip",
+  "kinetic_type": "Word by word highlight fade"
+ },
+ "graphics": {
+  "layout": "Centered framed mockups on textured background",
+  "type_treatment": "Serif headers with purple accent highlights",
+  "palette_mood": "Minimalist noir with purple accent"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Frosted glass card on textured wall",
+  "lighting": "Soft natural top light with leaf shadows",
+  "stop_motion_feel": "Subtle tactile paper layers",
+  "depth": "High depth with layered drop shadows"
+ },
+ "sound": {
+  "music": "Dark atmospheric cinematic orchestral",
+  "sfx": "Paper rustle and soft whooshes",
+  "voice": "Deep dramatic male voiceover"
+ },
+ "script_structure": "hook > escalation > expansion > climax > loop",
+ "camera": "Subtle zoom and pan across mockups",
+ "caption_style": "Centered elegant serif with word highlights",
+ "id": "ref-fDdhRC8bsfM8",
+ "name": "Mafia Cinematic Tribute",
+ "colors": {
+  "bg": "#EAEAEA",
+  "accent": "#7B1FA2",
+  "text": "#212121",
+  "extra": [
+   "#FFFFFF",
+   "#000000",
+   "#B0BEC5"
+  ]
+ },
+ "fonts": {
+  "head": "Cinzel",
+  "body": "Montserrat"
+ },
+ "easing": [
+  "power2.out",
+  "power3.inOut"
+ ],
+ "pace": "Fast rhythm, cut every 1-2 seconds",
+ "signature": [
+  "Minimal mockup frame",
+  "Purple word highlights",
+  "Comment callout footer"
+ ],
+ "source": "reference reel DdhRC8bsfM8.mp4"
+}

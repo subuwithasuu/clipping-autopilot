@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Nostalgia and romantic longing",
+  "curiosity_gap": "What was life really like back then?",
+  "open_loop": "Unfolding daily life in a bygone era",
+  "payoff_timing": "Final sentence at 9 seconds",
+  "retention_mechanics": "Rapid scene changes with archival photo collages",
+  "social_proof": "Historical relatability across generations",
+  "shareable_because": "Evokes deep cultural and historical appreciation"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Vintage city skyline with floating leaves and text reveal",
+  "why": "Transports viewer instantly to another era using sensory storytelling"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "sine.inOut"
+  ],
+  "speed_ramps": "Constant slow pans with rhythmic cuts",
+  "transitions": "Cross-fades and slide wipes",
+  "kinetic_type": "Fade-in word by word"
+ },
+ "graphics": {
+  "layout": "Centered archival photo framing with minimalist captions",
+  "type_treatment": "Small serif italics centered at bottom",
+  "palette_mood": "Sepia-toned nostalgic historical warmth"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Aged paper, textured photographs, newspaper prints",
+  "lighting": "Warm sepia sun glare and soft shadows",
+  "stop_motion_feel": "Layered cut-out collage effect with floating elements",
+  "depth": "Multiplane parallax with foreground leaves and distant skyline"
+ },
+ "sound": {
+  "music": "Muffled vintage radio jazz with vinyl crackle",
+  "sfx": "Subtle wind rustle and tram bells",
+  "voice": "Warm, deep narrative voiceover"
+ },
+ "script_structure": "hook > scene build > daily life > philosophical climax > loop",
+ "camera": "Slow cinematic push-ins and horizontal pans",
+ "caption_style": "Minimalist italic serif centered at the bottom",
+ "id": "ref-fDbqvQrPTPIS",
+ "name": "Vintage Historical Montage",
+ "colors": {
+  "bg": "#E5DEC9",
+  "accent": "#C4302B",
+  "text": "#2C2A29",
+  "extra": [
+   "#4A6B43",
+   "#8C7A5B",
+   "#1C2E1C"
+  ]
+ },
+ "fonts": {
+  "head": "Playfair Display",
+  "body": "Cormorant Garamond"
+ },
+ "easing": [
+  "power2.out",
+  "sine.inOut"
+ ],
+ "pace": "Steady, deliberate cuts timed to voiceover cadence",
+ "signature": [
+  "Vintage archival aesthetic",
+  "Poetic narrative pacing",
+  "Multiplane paper cutouts"
+ ],
+ "source": "reference reel DbqvQrPTPIS.mp4"
+}

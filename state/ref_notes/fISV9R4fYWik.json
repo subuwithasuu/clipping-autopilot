@@ -1,0 +1,48 @@
+{
+ "src": "ISV9R4fYWik.mp4",
+ "name": "Billionaire Wealth Paradox",
+ "notes": {
+  "hook_by_second": [
+   "0s: Caricature character on grid notebook background with massive cash stack",
+   "1s: Zoom into red-white tunnel graphic showing 381",
+   "2s: Billion text overlay with tactile paper flip",
+   "3s: Black and white fan of hundred dollar bills"
+  ],
+  "script_lines": [
+   "Warren Buffett has 381 billion dollars in cash.",
+   "That is more money than the entire country of Greece makes.",
+   "But he is not spending it."
+  ],
+  "cut_times": [
+   "0.0s",
+   "0.8s",
+   "1.5s",
+   "2.2s",
+   "3.0s",
+   "4.1s"
+  ],
+  "palette_hexes": [
+   "#FFFFFF",
+   "#FF2A2A",
+   "#000000",
+   "#1C3F94",
+   "#FFD700"
+  ],
+  "motion_types": [
+   "Zoom punch",
+   "Paper flip",
+   "Hard cut",
+   "Scale pulse"
+  ],
+  "kinetic_text": "One to three words stamped on screen matching speech rhythm",
+  "sfx_and_music": "Heavy paper rustle sfx on every word appearance",
+  "why_viral": "Combines absurd financial numbers with highly satisfying tactile mixed-media aesthetics"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "Zoom into caricature character with bold text flashing massive dollar figure",
+  "why": "Immediate visual shock paired with an unbelievable numerical scale"
+ },
+ "script_structure": "hook > scale comparison > mystery reveal > loop",
+ "transcript": ""
+}

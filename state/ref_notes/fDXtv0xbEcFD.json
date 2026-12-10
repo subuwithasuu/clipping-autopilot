@@ -1,0 +1,53 @@
+{
+ "src": "DXtv0xbEcFD.mp4",
+ "name": "Editor Aura Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "0s: Barcode icon drops, text reads 'you know what real'",
+   "1s: Character switches to camera-headed robot, text reads 'when an editor opens'",
+   "2s: Bold orange highlight hits on 'THE TIMELINE'",
+   "3s: Spartan warrior appears, text introduces control",
+   "4s: Grid overlay appears with floating UI elements"
+  ],
+  "script_lines": [
+   "Define true editing aura",
+   "The chaotic timeline suddenly aligns",
+   "Music finds its perfect emotional beat",
+   "Chaos transforms into intentional structure",
+   "Quiet editors shape the entire story"
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.2s",
+   "2.5s",
+   "4.0s",
+   "5.2s",
+   "6.8s",
+   "8.1s"
+  ],
+  "palette_hexes": [
+   "#F7EFE5",
+   "#D9531E",
+   "#1A1A1A",
+   "#2C2C2C",
+   "#E8D8C8"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "hard cut",
+   "parallax slide",
+   "scale pop",
+   "color gradient shift"
+  ],
+  "kinetic_text": "Words highlight in orange gradient sequentially as spoken",
+  "sfx_and_music": "Heavy atmospheric phonk with mechanical transition clicks",
+  "why_viral": "Combines hyper-niche creator validation with cinematic mythic visuals and flawless audio-visual sync."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "A barcode graphic appears above serif text reading 'you know what real aura is' over a warm neutral backdrop",
+  "why": "Directly challenges viewer understanding with an intriguing philosophical question about a niche identity"
+ },
+ "script_structure": "hook > problem > escalation > climax > CTA",
+ "transcript": ""
+}

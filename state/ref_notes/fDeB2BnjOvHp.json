@@ -1,0 +1,54 @@
+{
+ "src": "DeB2BnjOvHp.mp4",
+ "name": "Vintage Essay Video",
+ "notes": {
+  "hook_by_second": [
+   "0s: 'What if aging was never the problem?' with senior portrait",
+   "1s: '...but the fear of it was?' transitioning to skull graphic",
+   "2s: 'For decades, the beauty industry...' showing vintage ads",
+   "3s: '...turned wrinkles into flaws.' flashing red accent dots",
+   "4s: 'And once you feared getting older...' displaying coins and products"
+  ],
+  "script_lines": [
+   "Is aging actually the real problem here?",
+   "The beauty industry built a profitable empire on fear.",
+   "Skincare helps your skin, but time keeps moving.",
+   "They didn't create aging, just your anxiety about it.",
+   "Editors can download the project file on our site."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.5",
+   "3.8",
+   "5.0",
+   "6.2",
+   "7.5",
+   "8.8",
+   "10.0"
+  ],
+  "palette_hexes": [
+   "#4A0E17",
+   "#E8E1D5",
+   "#C25953",
+   "#1A1A1A",
+   "#8C8275"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "halftone dissolve",
+   "paper cutout parallax",
+   "vignette pulse"
+  ],
+  "kinetic_text": "Bold serif typography locked to center grid with scale punches",
+  "sfx_and_music": "Low vinyl rumble with periodic paper tear sound effects",
+  "why_viral": "Combines high-end documentary aesthetics with a contrarian psychological hook"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Portrait of older woman with bold serif text asking 'What if aging was never the problem?'",
+  "why": "Challenges conventional beliefs instantly using a provocative hypothetical question"
+ },
+ "script_structure": "hook > problem > industry reveal > nuance > conclusion > cta",
+ "transcript": ""
+}

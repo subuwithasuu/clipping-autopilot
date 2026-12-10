@@ -1,0 +1,83 @@
+{
+ "psychology": {
+  "emotional_trigger": "Intellectual curiosity",
+  "curiosity_gap": "Debunking common misconceptions about quantum speed",
+  "open_loop": "How does shrinking wrong answers actually work?",
+  "payoff_timing": "Delivered at the midpoint explanation of qubits",
+  "retention_mechanics": "Dynamic 3D visual metaphors and rapid pacing",
+  "social_proof": "Expert-led explainer format",
+  "shareable_because": "Simplifies complex physics into relatable analogies"
+ },
+ "hook": {
+  "formula": "myth_bust",
+  "first_3s": "Voiceover states everyone is wrong about quantum computers while 3D grid visual animates rapidly.",
+  "why": "Challenges established beliefs immediately to grab attention"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": [
+   "1x to 2x on transitions"
+  ],
+  "transitions": [
+   "Fast cuts",
+   "Smooth 3D camera pans"
+  ],
+  "kinetic_type": [
+   "Word-by-word highlight pop"
+  ]
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 with 3D central model and animated avatar at bottom",
+  "type_treatment": "Clean sans-serif with highlighted keywords in boxes",
+  "palette_mood": "Dark tech sci-fi with vibrant accent highlights"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Clean 3D render with metallic and glass textures",
+  "lighting": "Dramatic rim lighting with magenta glow",
+  "stop_motion_feel": false,
+  "depth": "Multi-layer parallax with foreground, mid-ground, and background"
+ },
+ "sound": {
+  "music": "Subtle futuristic ambient synth pad",
+  "sfx": [
+   "Whooshes",
+   "Digital clicks",
+   "Mechanical whirs"
+  ],
+  "voice": "Clear, confident male voiceover with brisk cadence"
+ },
+ "script_structure": "hook > myth_bust > analogy > explanation > loop",
+ "camera": "Continuous slow push-in with dynamic 3D rotation on key beats",
+ "caption_style": "Centered uppercase/lowercase with active word highlighting in blue boxes",
+ "id": "ref-fDf7XLnBjv7C",
+ "name": "Quantum Computing Mechanics",
+ "colors": {
+  "bg": "#0B0B0E",
+  "accent": "#E50914",
+  "text": "#FFFFFF",
+  "extra": [
+   "#9A48D0",
+   "#30B0C0",
+   "#E0E0E0"
+  ]
+ },
+ "fonts": {
+  "head": "Outfit",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast cut rhythm, average 1.5 seconds per shot",
+ "signature": [
+  "Expert explainer avatar",
+  "3D infographic world",
+  "Highlighted kinetic text"
+ ],
+ "source": "reference reel Df7XLnBjv7C.mp4"
+}

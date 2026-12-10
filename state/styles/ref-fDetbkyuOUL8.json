@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity about everyday origins",
+  "curiosity_gap": "Invention from jail instead of lab",
+  "open_loop": "How a toothbrush started in prison",
+  "payoff_timing": "Mid-video historical reveal",
+  "retention_mechanics": "Fast visual metaphors and text pacing",
+  "social_proof": "Billions use every day",
+  "shareable_because": "Surprising trivia about a common object"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Lab inventions text fading into a gritty prison cell visual with dramatic voiceover.",
+  "why": "Contrasts the expected origin of inventions with an unexpected criminal setting."
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Subtle slow-mo on historical visuals",
+  "transitions": "Match cut and slide wipe",
+  "kinetic_type": "Word-by-word highlight and vertical stack"
+ },
+ "graphics": {
+  "layout": "Centered vertical text with AI historical B-roll",
+  "type_treatment": "Serif header with colorful sans-serif emphasis blocks",
+  "palette_mood": "Dark vintage historical documentary"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital composite and AI art",
+  "lighting": "Cinematic chiaroscuro",
+  "stop_motion_feel": false,
+  "depth": "Layered parallax with drop shadows"
+ },
+ "sound": {
+  "music": "Lo-fi historical ambient beat",
+  "sfx": "Whooshes, typewriter clicks, prison gate clank",
+  "voice": "Deep authoritative male narrator"
+ },
+ "script_structure": "hook > setup > origin > evolution > payoff > loop",
+ "camera": "Subtle push-ins and vertical pan",
+ "caption_style": "Pop-up kinetic words with color cycling",
+ "id": "ref-fDetbkyuOUL8",
+ "name": "Prison Invention History Reel",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#00FFFF",
+   "#FF4500",
+   "#32CD32"
+  ]
+ },
+ "fonts": {
+  "head": "Playfair Display",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Fast cuts every 1.5 to 2 seconds",
+ "signature": [
+  "Unexpected origin stories",
+  "Kinetic historical typography",
+  "Seamless looping narrative"
+ ],
+ "source": "reference reel DetbkyuOUL8.mp4"
+}

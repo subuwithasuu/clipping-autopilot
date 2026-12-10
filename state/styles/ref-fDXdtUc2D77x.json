@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity and intrigue about historical lives",
+  "curiosity_gap": "What happened to Harry after 1884?",
+  "open_loop": "Unresolved storyline about a rural childhood",
+  "payoff_timing": "Mid-video shift from sepia farm to red war zone",
+  "retention_mechanics": "Fast 3D camera movement and depth shifts",
+  "social_proof": "High engagement motion design tutorial aesthetic",
+  "shareable_because": "Visually impressive After Effects parallax breakdown style"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Massive 3D text '1884' flies past camera revealing a family portrait in a farm setting",
+  "why": "Combines bold kinetic typography with deep spatial 3D movement to instantly grab attention"
+ },
+ "animation": {
+  "easing": "power2.inOut",
+  "speed_ramps": "Constant slow push-in with fast cut transitions",
+  "transitions": "Whip pan and 3D layer depth push",
+  "kinetic_type": "3D extruded numbers scaling past camera lens"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 with layered 3D depth planes",
+  "type_treatment": "Extruded 3D white text with red glow",
+  "palette_mood": "Sepia historical transitioning to grim red war"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D layers",
+  "lighting": "Directional warm sunlight and dramatic red ambient",
+  "stop_motion_feel": false,
+  "depth": "Multi-plane 3D camera parallax setup"
+ },
+ "sound": {
+  "music": "Lo-fi ambient historical drone with rising tension",
+  "sfx": "Whooshes, camera clicks, and low cinematic hits",
+  "voice": "Deep narrative voiceover with vintage radio filter"
+ },
+ "script_structure": "hook > backstory > transition > escalation > cliffhanger",
+ "camera": "Smooth 3D camera push-ins and multi-plane depth shifts",
+ "caption_style": "Minimalist centered sans-serif subtitles highlighting key words",
+ "id": "ref-fDXdtUc2D77x",
+ "name": "Historical 3D Parallax Story",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FF4500",
+  "text": "#FFFFFF",
+  "extra": [
+   "#C8B193",
+   "#8A1C1C",
+   "#333333"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Inter"
+ },
+ "easing": "power2.inOut",
+ "pace": "Brisk cutting every 2 to 3 seconds synced with VO",
+ "signature": [
+  "3D Camera Parallax",
+  "Historical Photo Depth",
+  "Dynamic Text Intro"
+ ],
+ "source": "reference reel DXdtUc2D77x.mp4"
+}

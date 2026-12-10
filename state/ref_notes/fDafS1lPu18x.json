@@ -1,0 +1,58 @@
+{
+ "src": "DafS1lPu18x.mp4",
+ "name": "Supercar Insult History",
+ "notes": {
+  "hook_by_second": [
+   "0s: 'One insult created...' text stamping in",
+   "1s: Red supercar graphic on textured road",
+   "2s: '...one of the greatest' with archival car",
+   "3s: '...supercar brands' title card transition",
+   "4s: Archival key image with cutout text"
+  ],
+  "script_lines": [
+   "One insult created one of the greatest supercar brands in history.",
+   "Ferruccio Lamborghini owned a Ferrari, but he kept having problems with its clutch.",
+   "So he went straight to Enzo Ferrari.",
+   "Enzo's response? Stick to making tractors.",
+   "So Lamborghini did exactly the opposite.",
+   "He built a car to beat Ferrari.",
+   "And that's how one insult started one of the biggest rivalries in automotive history.",
+   "Editors, grab the After Effects project file on earnedits.com"
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.3",
+   "3.5",
+   "4.8",
+   "6.1",
+   "7.4",
+   "9.0",
+   "11.5"
+  ],
+  "palette_hexes": [
+   "#F4F1EA",
+   "#1A1A1A",
+   "#FFDE00",
+   "#C8102E",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "paper stamp",
+   "zoom punch",
+   "cutout slide",
+   "stop-motion jitter",
+   "text highlight"
+  ],
+  "kinetic_text": "Words stamp onto screen one by one with paper cutout texture",
+  "sfx_and_music": "Lo-fi beat with crisp paper tearing and typewriter click sfx",
+  "why_viral": "High information density, strong narrative conflict, and tactile retro aesthetic."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Text 'One insult created one of the greatest supercar brands' over a red car graphic with stop-motion aesthetic.",
+  "why": "Instantly promises a high-stakes, dramatic origin story involving luxury brands."
+ },
+ "script_structure": "hook > problem > confrontation > retaliation > payoff > cta > loop",
+ "transcript": ""
+}

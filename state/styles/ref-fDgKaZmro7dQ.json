@@ -1,0 +1,83 @@
+{
+ "psychology": {
+  "emotional_trigger": "Astonishment at audacious criminal acts",
+  "curiosity_gap": "How did he hack using only a hotel TV?",
+  "open_loop": "Will he get away with it?",
+  "payoff_timing": "Delivered at the final sentencing reveal",
+  "retention_mechanics": "Rapid narrative beats and visual changes",
+  "social_proof": "Reference to real news and court documents",
+  "shareable_because": "Inbelievable true crime gaming story"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Teenager hacking setup shown with bold red text overlay",
+  "why": "Instantly hooks viewer with impossible-sounding premise"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power4.inOut"
+  ],
+  "speed_ramps": [
+   "subtle slow motion on arrests"
+  ],
+  "transitions": [
+   "hard cuts",
+   "whip pans"
+  ],
+  "kinetic_type": [
+   "word by word pop-in",
+   "center aligned stack"
+  ]
+ },
+ "graphics": {
+  "layout": "Centered text over cinematic AI-generated visuals",
+  "type_treatment": "Clean sans-serif with center alignment",
+  "palette_mood": "Dark gritty cinematic cyber thriller"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "moody neon and shadow",
+  "stop_motion_feel": false,
+  "depth": "cinematic shallow depth of field"
+ },
+ "sound": {
+  "music": "dark ambient synthwave building tension",
+  "sfx": [
+   "keyboard clicks",
+   "police sirens",
+   "glitch hits"
+  ],
+  "voice": "deep authoritative narrative voiceover"
+ },
+ "script_structure": "hook > backstory > arrest > twist > payoff > CTA",
+ "camera": "push-ins and static cinematic framing",
+ "caption_style": "minimalist centered subtitles highlighting key nouns",
+ "id": "ref-fDgKaZmro7dQ",
+ "name": "Cinematic Hacker Story",
+ "colors": {
+  "bg": "#0B0F19",
+  "accent": "#E50914",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1A2130",
+   "#374151"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power4.inOut"
+ ],
+ "pace": "fast-paced rhythmic cutting every two seconds",
+ "signature": [
+  "cinematic crime storytelling",
+  "fast pacing",
+  "AI generated visuals"
+ ],
+ "source": "reference reel DgKaZmro7dQ.mp4"
+}

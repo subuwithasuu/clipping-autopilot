@@ -1,0 +1,83 @@
+{
+ "psychology": {
+  "emotional_trigger": "Schadenfreude over corporate failure",
+  "curiosity_gap": "How did a giant collapse?",
+  "open_loop": "Will they survive this mistake?",
+  "payoff_timing": "At 0:14 with the Microsoft acquisition",
+  "retention_mechanics": "Rapid archival footage cuts every second",
+  "social_proof": "Historical market share dominance stats",
+  "shareable_because": "Fascinating business trivia about tech downfall"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zoom on Nokia building graphic with bold headline: sold phone business for $7.2 billion",
+  "why": "States an unbelievable financial loss immediately to arrest scroll"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "back.out"
+  ],
+  "speed_ramps": [
+   "1.2x to 0.8x on dramatic reveals"
+  ],
+  "transitions": [
+   "whip pans",
+   "hard cuts",
+   "paper peel wipe"
+  ],
+  "kinetic_type": "pop-up word highlights with drop shadows"
+ },
+ "graphics": {
+  "layout": "centered 3D miniature assets with overhead graphs",
+  "type_treatment": "bold sans-serif outline text badges",
+  "palette_mood": "vintage corporate documentary aesthetic"
+ },
+ "craft": {
+  "applies": true,
+  "material": "paper cutouts and miniature 3D models",
+  "lighting": "cinematic studio key light with soft shadows",
+  "stop_motion_feel": "stop-motion stutter on physical objects",
+  "depth": "multi-plane parallax with macro tilt-shift focus"
+ },
+ "sound": {
+  "music": "low tense ambient drone building to a synth beat",
+  "sfx": [
+   "whooshes",
+   "paper tearing",
+   "camera shutter clicks",
+   "typewriter dings"
+  ],
+  "voice": "deep authoritative narrator with crisp close mic"
+ },
+ "script_structure": "hook > rise > peak > disruption > decline > acquisition > promotion",
+ "camera": "macro zoom punches and simulated handheld pan",
+ "caption_style": "dynamic center-screen punchy highlight words",
+ "id": "ref-fDgH9MTICph",
+ "name": "Nokia Fall Mini Doc",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FACC15",
+  "text": "#FFFFFF",
+  "extra": [
+   "#EF4444",
+   "#3B82F6",
+   "#E5E7EB"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "back.out"
+ ],
+ "pace": "rapid-fire cuts averaging 1.5 seconds per shot",
+ "signature": [
+  "miniature 3D visuals",
+  "rapid historical timeline",
+  "hard hitting trivia"
+ ],
+ "source": "reference reel DgH9MT_ICph.mp4"
+}

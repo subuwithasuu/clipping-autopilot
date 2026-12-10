@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Fear of losing customers",
+  "curiosity_gap": "Why clarity beats volume",
+  "open_loop": "How leaders reduce friction",
+  "payoff_timing": "Final punchline at end",
+  "retention_mechanics": "Rapid icon morphs and line animations",
+  "social_proof": "Mock testimonials showing confusion",
+  "shareable_because": "Highly quotable business insight"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Attention is expensive text scaling up with green ambient glow",
+  "why": "Immediate high-stakes statement commands instant attention"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "subtle fast cuts on key noun triggers",
+  "transitions": "quick scale and position slides",
+  "kinetic_type": "word by word appearance with color fills"
+ },
+ "graphics": {
+  "layout": "centered minimalist typographic grid",
+  "type_treatment": "clean sans-serif with pill shape badge highlights",
+  "palette_mood": "clean corporate high-end minimalist"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital flat vector UI",
+  "lighting": "none",
+  "stop_motion_feel": false,
+  "depth": "flat 2D layering"
+ },
+ "sound": {
+  "music": "low ambient pulsing synth drone",
+  "sfx": "subtle digital pops and whooshes on text appearance",
+  "voice": "deep calm confident professional male VO"
+ },
+ "script_structure": "hook > problem > escalation > solution > payoff > loop",
+ "camera": "static locked-off digital canvas",
+ "caption_style": "minimal center-aligned dynamic sans-serif",
+ "id": "ref-fDa0DayIpsie",
+ "name": "Minimalist Attention Reel",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#00C800",
+  "text": "#000000",
+  "extra": [
+   "#E5FEE5",
+   "#F5F5F5",
+   "#222222"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "moderate snappy pacing matching voice tempo",
+ "signature": [
+  "clean minimalist layout",
+  "pill badge highlights",
+  "icon-driven bullet points"
+ ],
+ "source": "reference reel Da0DayIpsie.mp4"
+}

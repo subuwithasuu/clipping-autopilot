@@ -1,0 +1,62 @@
+{
+ "src": "DeojUYxzGDj.mp4",
+ "name": "Zombie Wasp Explainer",
+ "notes": {
+  "hook_by_second": [
+   "0s: 'It won't kill' title card stamps on aged paper.",
+   "1s: Horror night show ticket graphic slides in.",
+   "2s: 2cm scale measurement appears over the jewel wasp.",
+   "3s: Cockroach appears next to wasp for dramatic size comparison.",
+   "4s: Options list appears asking 'Kill it?'"
+  ],
+  "script_lines": [
+   "This isn't a horror movie, it's real life.",
+   "Meet the jewel wasp, just 2 centimeters long.",
+   "It targets cockroaches many times its own size.",
+   "The wasp approaches and delivers a precise sting.",
+   "Front legs go off, turning the host into a zombie.",
+   "Radioactive tracking shows the precise brain control.",
+   "The escape signal is hijacked completely.",
+   "Current status: alive, walking, but fully controlled."
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.2s",
+   "2.5s",
+   "3.8s",
+   "5.1s",
+   "6.4s",
+   "7.7s",
+   "9.0s",
+   "10.3s",
+   "11.6s",
+   "13.0s"
+  ],
+  "palette_hexes": [
+   "#C8B99A",
+   "#C93B2B",
+   "#2C221E",
+   "#1A1A1A",
+   "#E8DEC9",
+   "#D4C5A9",
+   "#4A6B5D"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "paper slide",
+   "typewriter reveal",
+   "stamp thud",
+   "magnifying pan"
+  ],
+  "kinetic_text": "Words stamp onto the screen letter by letter with typewriter sounds.",
+  "sfx_and_music": "Sub-bass drone with crisp paper handling and mechanical clicks.",
+  "why_viral": "Combines visceral bug horror with clean, satisfying infographic design and rapid pacing."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Viewers see a vintage notebook page with a crossed-out title 'IT WON'T KILL' next to a cockroach and jewel wasp, accompanied by an eerie film ticket graphic.",
+  "why": "Frames a real-life biological horror story as an unexpected movie trailer, forcing immediate attention."
+ },
+ "script_structure": "hook > scale contrast > problem setup > mechanism breakdown > radioactive tracking > status update",
+ "transcript": ""
+}

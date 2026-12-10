@@ -1,0 +1,49 @@
+{
+ "src": "DXdtUc2D77x.mp4",
+ "name": "Historical 3D Parallax Story",
+ "notes": {
+  "hook_by_second": [
+   "0s: 3D numbers 1884 fly toward camera",
+   "1s: Reveal family farm photo with depth separation",
+   "2s: Camera pushes past family members into background",
+   "3s: Cut to young boy with axe in sepia",
+   "4s: Lateral pan across tree to boy reading book"
+  ],
+  "script_lines": [
+   "Harry's death was in Missouri in 1884.",
+   "He was a small piece of food, and worked in the fields.",
+   "School was not working on the school.",
+   "But in the first time of the time..."
+  ],
+  "cut_times": [
+   0.0,
+   1.5,
+   3.2,
+   5.0,
+   7.1
+  ],
+  "palette_hexes": [
+   "#FFFFFF",
+   "#FF4500",
+   "#C8B193",
+   "#8A1C1C",
+   "#121212"
+  ],
+  "motion_types": [
+   "3D camera push",
+   "parallax layer shift",
+   "whip pan",
+   "scale zoom"
+  ],
+  "kinetic_text": "Extruded 3D numbers rushing past camera lens",
+  "sfx_and_music": "Cinematic whooshes paired with ambient drone",
+  "why_viral": "Advanced After Effects 3D parallax technique creates hyper-engaging visual depth for history stories"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Massive 3D text '1884' flies past camera revealing a family portrait in a farm setting",
+  "why": "Combines bold kinetic typography with deep spatial 3D movement to instantly grab attention"
+ },
+ "script_structure": "hook > backstory > transition > escalation > cliffhanger",
+ "transcript": ""
+}

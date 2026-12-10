@@ -1,0 +1,48 @@
+{
+ "src": "DapqX6_OP5f.mp4",
+ "name": "Hyper Surreal Energy Transition",
+ "notes": {
+  "hook_by_second": [
+   "POV hand holding energy can against psychedelic sky",
+   "Camera tilts down through distorted dreamscape",
+   "Energy can drops onto magical glowing rune circle",
+   "Lightning arcs around product in mystical realm",
+   "Whip pan transition into dark starry particle void"
+  ],
+  "script_lines": [
+   "No spoken dialogue, purely visual rhythm"
+  ],
+  "cut_times": [
+   "0.0",
+   "0.8",
+   "1.6",
+   "2.4",
+   "3.2",
+   "4.1"
+  ],
+  "palette_hexes": [
+   "#0D0D15",
+   "#00FFCC",
+   "#FF007F",
+   "#9900FF",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "whip pan",
+   "zoom punch",
+   "parallax",
+   "morph",
+   "spin"
+  ],
+  "kinetic_text": "3D letters dropping from above with shockwave dust",
+  "sfx_and_music": "Heavy phonk bassline synced with whip pan whooshes",
+  "why_viral": "Unrelenting visual velocity and high-end CGI look creates hypnotic rewatch value"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Hand holding glowing energy can against a shifting psychedelic fluid sky, camera tilting rapidly downward",
+  "why": "Instant visual spectacle stops the scroll immediately with surreal colors and impossible physics"
+ },
+ "script_structure": "hook > transition > product showcase > climax > loop",
+ "transcript": ""
+}

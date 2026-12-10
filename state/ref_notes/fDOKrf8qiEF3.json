@@ -1,0 +1,45 @@
+{
+ "src": "DOKrf8qiEF3.mp4",
+ "name": "Brain Is Cooked",
+ "notes": {
+  "hook_by_second": [
+   "My appears",
+   "Brain is added",
+   "Is appears",
+   "Cooked appears with frying pan sound",
+   "Silver platter enters into frame"
+  ],
+  "script_lines": [
+   "My brain is cooked"
+  ],
+  "cut_times": [
+   "0.0s",
+   "0.5s",
+   "1.0s",
+   "1.5s",
+   "3.0s"
+  ],
+  "palette_hexes": [
+   "#F5F5F5",
+   "#E63946",
+   "#FFD166",
+   "#FFFFFF",
+   "#C0C0C0"
+  ],
+  "motion_types": [
+   "pop in",
+   "bounce",
+   "slide up"
+  ],
+  "kinetic_text": "Words scale up and bounce into place one by one",
+  "sfx_and_music": "Subtle whooshes per word, soft lo-fi beat underneath",
+  "why_viral": "Combines highly relatable burnout sentiment with clean, satisfying visual execution and an unexpected reveal"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Bold red text pops up line by line against a stark white background saying My Brain Is Cooked",
+  "why": "Immediate bold typography and dramatic text build instant curiosity before the main visual reveal"
+ },
+ "script_structure": "hook > visual setup > reveal > loop",
+ "transcript": ""
+}

@@ -1,0 +1,55 @@
+{
+ "src": "DemLdStNh_P.mp4",
+ "name": "Cinematic Investigative Essay",
+ "notes": {
+  "hook_by_second": [
+   "0s: explosion graphic with text 'So you want money from war?'",
+   "1s: cut to corporate phone and stock certificate",
+   "2s: document scroll showing CEO transcript quote",
+   "3s: zoom into highlighted text about international sales",
+   "4s: step 2 indicator with Vuhledar stock chart"
+  ],
+  "script_lines": [
+   "So you want money from war?",
+   "Step 1: Get on the call before it starts.",
+   "Step 2: Buy the shares the night before.",
+   "Step 3: Don't back one maker, own them all.",
+   "Step 4: Send aid, billions, make it flow.",
+   "Step 5: Let the war set the price.",
+   "Buy what they drop at half price."
+  ],
+  "cut_times": [
+   0.0,
+   3.2,
+   7.5,
+   11.0,
+   15.2,
+   19.8,
+   24.1
+  ],
+  "palette_hexes": [
+   "#E5E1D8",
+   "#C84B31",
+   "#1A1A1A",
+   "#FFFFFF",
+   "#2B2B2B"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "paper slide",
+   "parallax scroll",
+   "stamp thud",
+   "typewriter reveal"
+  ],
+  "kinetic_text": "serif words pop on center screen with key terms highlighted in coral red",
+  "sfx_and_music": "heavy atmospheric drone with crisp paper handling sfx",
+  "why_viral": "combines high-end motion design with taboo investigative expos\u00e9 content"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Explosion animation with bold serif text asking 'So you want money from war?'",
+  "why": "instantly subverts expectations with a provocative, forbidden question"
+ },
+ "script_structure": "hook > step 1 > step 2 > step 3 > step 4 > step 5 > payoff",
+ "transcript": ""
+}

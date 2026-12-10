@@ -1,0 +1,50 @@
+{
+ "src": "DNsGU-xZvwN.mp4",
+ "name": "Three Currencies Concept",
+ "notes": {
+  "hook_by_second": [
+   "0s: Text 'if you're still' appears",
+   "1s: Confused character cutout slides in with 'confused'",
+   "2s: Transition to dark gradient background",
+   "3s: Text 'you have three' types on screen",
+   "4s: First icon card 'Time' pops into center"
+  ],
+  "script_lines": [
+   "If you're still confused, think of it this way.",
+   "You have three currencies: time, money, and knowledge.",
+   "Lacking one? Use the other two to acquire it."
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   3.8,
+   5.0,
+   6.2,
+   7.5
+  ],
+  "palette_hexes": [
+   "#0B1622",
+   "#1E293B",
+   "#FFFFFF",
+   "#4ADE80",
+   "#38BDF8"
+  ],
+  "motion_types": [
+   "scale-in",
+   "slide-up",
+   "glow pulse",
+   "card pop"
+  ],
+  "kinetic_text": "Applies word-by-word highlight in white and green",
+  "sfx_and_music": "Subtle low-fi background track with crisp UI pop sfx",
+  "why_viral": "Breaks down a complex life concept into clean, digestible visual icons"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Confused man graphic appears with text 'if you're still confused'",
+  "why": "Targets viewer confusion immediately and promises clarity"
+ },
+ "script_structure": "hook > premise > enumeration > application > loop",
+ "transcript": ""
+}

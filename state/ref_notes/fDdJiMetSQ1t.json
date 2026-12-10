@@ -1,0 +1,55 @@
+{
+ "src": "DdJiMetSQ1t.mp4",
+ "name": "Mindful Editing Explainer",
+ "notes": {
+  "hook_by_second": [
+   "0s: Question text appears over compass",
+   "1s: Brain graphic transitions in",
+   "2s: Text shifts to talking about memory",
+   "3s: Transition to feeling emotion",
+   "4s: Explaining editing mechanics"
+  ],
+  "script_lines": [
+   "Why do some moments stay in our minds forever?",
+   "Because our brain remembers what makes us feel something.",
+   "That's exactly what great editing does.",
+   "It uses cuts, music, sound, and timing.",
+   "To turn ordinary moments into memorable ones.",
+   "So editing isn't just about making things look better.",
+   "It's about making people remember."
+  ],
+  "cut_times": [
+   0.0,
+   1.8,
+   3.2,
+   5.0,
+   7.1,
+   9.2,
+   11.0
+  ],
+  "palette_hexes": [
+   "#F5EBE1",
+   "#D47A43",
+   "#3A2E2B",
+   "#B85C37",
+   "#E3A889"
+  ],
+  "motion_types": [
+   "scale punch",
+   "wipe",
+   "collage pop",
+   "path trace",
+   "fade up"
+  ],
+  "kinetic_text": "Centered words fading in with emphasized accent lines",
+  "sfx_and_music": "Lo-fi beat with subtle paper rustle sfx",
+  "why_viral": "Combines high aesthetic collage visuals with deep psychological insights about storytelling."
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Viewer sees a compass graphic and bold text asking why some moments stay forever",
+  "why": "Asks a relatable universal question that immediately halts scrolling"
+ },
+ "script_structure": "hook > mechanism > payoff > loop",
+ "transcript": ""
+}

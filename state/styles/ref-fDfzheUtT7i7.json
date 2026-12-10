@@ -1,0 +1,82 @@
+{
+ "psychology": {
+  "emotional_trigger": "nostalgia",
+  "curiosity_gap": "how many styles exist",
+  "open_loop": "waiting for the final filter",
+  "payoff_timing": "rapid succession every second",
+  "retention_mechanics": "high-speed visual transitions",
+  "social_proof": "expert compilation format",
+  "shareable_because": "satisfying aesthetic evolution"
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "Fast-paced cycling through depth map, x-ray, and night vision filters with numbering overlay.",
+  "why": "Immediate visual variety triggers instant retention before the user scrolls."
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut"
+  ],
+  "speed_ramps": [
+   "constant fast cuts"
+  ],
+  "transitions": [
+   "hard cut",
+   "glitch transition"
+  ],
+  "kinetic_type": [
+   "typewriter",
+   "static scale punch"
+  ]
+ },
+ "graphics": {
+  "layout": "HUD overlay with bottom counter",
+  "type_treatment": "monospaced retro digital text",
+  "palette_mood": "cyberpunk archival"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital CRT scanlines",
+  "lighting": "ambient indoor",
+  "stop_motion_feel": false,
+  "depth": "flat retro raster"
+ },
+ "sound": {
+  "music": "lo-fi synthwave beat",
+  "sfx": [
+   "glitch bleep",
+   "camera shutter",
+   "tape hiss"
+  ],
+  "voice": "none"
+ },
+ "script_structure": "hook > rapid showcase > loop",
+ "camera": "locked tripod medium shot",
+ "caption_style": "centered retro HUD overlay",
+ "id": "ref-fDfzheUtT7i7",
+ "name": "Retro Filter Showcase",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#00FF66",
+  "text": "#FFFFFF",
+  "extra": [
+   "#000000",
+   "#FF0033",
+   "#0088FF"
+  ]
+ },
+ "fonts": {
+  "head": "Share Tech Mono",
+  "body": "VT323"
+ },
+ "easing": [
+  "power2.inOut"
+ ],
+ "pace": "rapid-fire 1 second cuts",
+ "signature": [
+  "retro filter HUD",
+  "monospaced counter",
+  "CRT scanlines"
+ ],
+ "source": "reference reel DfzheUtT7i7.mp4"
+}

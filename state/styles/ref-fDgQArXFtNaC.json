@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Surprise at hidden manipulation",
+  "curiosity_gap": "Why were laptops specifically tilted?",
+  "open_loop": "How does touching change buying behavior?",
+  "payoff_timing": "Mid-video and final conclusion",
+  "retention_mechanics": "Pacing with 3D models and diagrams",
+  "social_proof": "Reference to psychological studies",
+  "shareable_because": "Reveals common consumer psychology tricks"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "Camera moves across laptop screens as narrator states they were intentionally tilted",
+  "why": "Exploits immediate curiosity about a familiar retail environment"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "subtle pulse on key reveal words",
+  "transitions": "quick zoom and slide between cards",
+  "kinetic_type": "typewriter and fade on paper scraps"
+ },
+ "graphics": {
+  "layout": "scrapbook style mixed with 3D isometric models",
+  "type_treatment": "stamped typewriter text on ripped paper",
+  "palette_mood": "vintage educational documentary"
+ },
+ "craft": {
+  "applies": true,
+  "material": "paper, cardboard, matte plastic",
+  "lighting": "soft overhead studio light with drop shadows",
+  "stop_motion_feel": "tactile paper cuts and physical shifts",
+  "depth": "layered multi-plane cards with shadows"
+ },
+ "sound": {
+  "music": "lo-fi acoustic rhythmic beat",
+  "sfx": "paper rustle, camera clicks, stamp thud",
+  "voice": "calm authoritative documentary narrator"
+ },
+ "script_structure": "hook > mechanism > proof > implication > loop",
+ "camera": "smooth macro push-in and pan",
+ "caption_style": "minimalist black box with white text",
+ "id": "ref-fDgQArXFtNaC",
+ "name": "Retail Store Secret",
+ "colors": {
+  "bg": "#EFECE6",
+  "accent": "#D33F49",
+  "text": "#1A1A1A",
+  "extra": [
+   "#FFFFFF",
+   "#D6C0B3",
+   "#8C8C8C"
+  ]
+ },
+ "fonts": {
+  "head": "Special Elite",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "fast cuts every 1.5 seconds",
+ "signature": [
+  "tactile scrapbook aesthetic",
+  "3D isometric diagrams",
+  "psychology backed facts"
+ ],
+ "source": "reference reel DgQArXFtNaC.mp4"
+}

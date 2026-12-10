@@ -1,0 +1,54 @@
+{
+ "src": "DfJNCN_TN3w.mp4",
+ "name": "AI Dead End Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "0s: 'LLMs are a dead end' text appears on dark background",
+   "1s: 'says one of AI's founding fathers' with portrait reveal",
+   "2s: 'His name is Jan LeCun' with Turing award mention",
+   "3s: 'betting a billion dollars' graphic transition",
+   "4s: 'on something completely different' visual shift"
+  ],
+  "script_lines": [
+   "Major AI pioneer claims LLMs have hit a wall.",
+   "He walked away from Meta to launch a new venture.",
+   "His theory begins by analyzing human childhood learning.",
+   "Children absorb vastly more visual data than massive text models.",
+   "Language isn't the origin of real intelligence.",
+   "True understanding starts from physical interaction with the world."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.8",
+   "3.5",
+   "5.2",
+   "7.0",
+   "9.2",
+   "11.0"
+  ],
+  "palette_hexes": [
+   "#0D0D0D",
+   "#3B82F6",
+   "#F9FAFB",
+   "#1F2937",
+   "#9CA3AF"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "3d pan",
+   "morph",
+   "parallax",
+   "slide wipe"
+  ],
+  "kinetic_text": "Centered sentences appearing progressively with current spoken word highlighted in blue box",
+  "sfx_and_music": "Subtle bass drops on stats, electronic whooshes on camera moves, steady tech ambient bed",
+  "why_viral": "Combines high-status authority critique with sleek 3D visual aids that make complex AI theory instantly digestible."
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Bold text pops on dark bg: LLMs are a dead end. Voiceover introduces AI founding father.",
+  "why": "Directly attacks the dominant industry consensus to instantly grab tech-focused viewers."
+ },
+ "script_structure": "hook > problem > proof > payoff > loop",
+ "transcript": ""
+}

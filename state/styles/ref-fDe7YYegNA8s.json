@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "fascination",
+  "curiosity_gap": "hidden microscopic mechanics",
+  "open_loop": "what does printing look like zoomed in 1000x",
+  "payoff_timing": "rapid macro reveal",
+  "retention_mechanics": "extreme close-up visual satisfaction",
+  "social_proof": "channel watermark visible",
+  "shareable_because": "mind-blowing unseen perspective"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Hands pulling printed paper from an inkjet printer, immediately cutting to an extreme macro lens on the paper texture.",
+  "why": "Starts with a relatable everyday object and instantly drops into an alien microscopic view, forcing viewers to watch."
+ },
+ "animation": {
+  "easing": "power2.inOut",
+  "speed_ramps": "fast cuts matching audio beats",
+  "transitions": "hard cuts",
+  "kinetic_type": "none"
+ },
+ "graphics": {
+  "layout": "minimalist full-bleed macro footage",
+  "type_treatment": "clean subtle handle watermark bottom left",
+  "palette_mood": "monochromatic scientific"
+ },
+ "craft": {
+  "applies": false,
+  "material": "paper and printer ink",
+  "lighting": "bright clinical macro lighting",
+  "stop_motion_feel": false,
+  "depth": "extreme shallow depth of field macro"
+ },
+ "sound": {
+  "music": "ambient electronic pulse",
+  "sfx": "mechanical printer whirrs and ink drops",
+  "voice": "casual impressed narrator"
+ },
+ "script_structure": "hook > macro reveal > microscopic process > printer output > resolution",
+ "camera": "extreme macro lens close-ups mixed with overhead static shot",
+ "caption_style": "minimal or none",
+ "id": "ref-fDe7YYegNA8s",
+ "name": "Extreme Printer Macro",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FFFFFF",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1A1A1A",
+   "#888888",
+   "#222222"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Inter"
+ },
+ "easing": "power2.inOut",
+ "pace": "rapid rhythmic cutting",
+ "signature": [
+  "extreme macro perspective",
+  "satisfying mechanical ASMR",
+  "hidden microscopic reality"
+ ],
+ "source": "reference reel De7YYegNA8s.mp4"
+}

@@ -1,0 +1,299 @@
+{
+ "reels_studied": 79,
+ "recipes": 98,
+ "script_lines_read": 2279,
+ "palettes_multicolour": [
+  {
+   "id": "ref-3VMOZK0uzzg",
+   "colors": [
+    "#111111",
+    "#4285F4",
+    "#FFFFFF",
+    "#EA4335",
+    "#FBBC05",
+    "#34A853"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-DexMjAOAEDj",
+   "colors": [
+    "#0D1117",
+    "#FFC107",
+    "#FFFFFF",
+    "#FF5722",
+    "#4CAF50",
+    "#2196F3"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-DgSLa9rh9Y3",
+   "colors": [
+    "#121420",
+    "#F5A623",
+    "#FFFFFF",
+    "#3B82F6",
+    "#EF4444",
+    "#10B981"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-VMcyP5tyq_k",
+   "colors": [
+    "#E8D8B8",
+    "#FFC107",
+    "#FFFFFF",
+    "#C0392B",
+    "#2980B9",
+    "#34495E"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-fDSsXQXbiJNo",
+   "colors": [
+    "#0a0c14",
+    "#00ffcc",
+    "#ffffff",
+    "#ff3366",
+    "#3b82f6",
+    "#f59e0b"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-fDapqX6OP5f",
+   "colors": [
+    "#0D0D15",
+    "#00FFCC",
+    "#FFFFFF",
+    "#FF007F",
+    "#9900FF",
+    "#00FF66"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-fDausEm8OxlC",
+   "colors": [
+    "#121212",
+    "#E53935",
+    "#FFFFFF",
+    "#FFC107",
+    "#4CAF50",
+    "#1E88E5"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-fDeiz38JJvmv",
+   "colors": [
+    "#121212",
+    "#FF3B30",
+    "#FFFFFF",
+    "#FF9500",
+    "#34C759",
+    "#007AFF"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-fDetbkyuOUL8",
+   "colors": [
+    "#121212",
+    "#FFD700",
+    "#FFFFFF",
+    "#00FFFF",
+    "#FF4500",
+    "#32CD32"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-fDf13tH0RMU2",
+   "colors": [
+    "#222538",
+    "#E74C3C",
+    "#FDFEFE",
+    "#F1C40F",
+    "#2ECC71",
+    "#3498DB"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-fDfXWSwB7du",
+   "colors": [
+    "#121424",
+    "#F7D84B",
+    "#FFFFFF",
+    "#E86A58",
+    "#63C580",
+    "#C879FF"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-fDgINKMTxm68",
+   "colors": [
+    "#0D1117",
+    "#FFB000",
+    "#FFFFFF",
+    "#1F6FEB",
+    "#FF5733",
+    "#33FF57"
+   ],
+   "hue_families": 4
+  }
+ ],
+ "motion_vocabulary": [
+  [
+   "zoom punch",
+   58
+  ],
+  [
+   "whip pan",
+   24
+  ],
+  [
+   "parallax",
+   15
+  ],
+  [
+   " ",
+   12
+  ],
+  [
+   "o",
+   11
+  ],
+  [
+   ",",
+   9
+  ],
+  [
+   "p",
+   8
+  ],
+  [
+   "a",
+   7
+  ],
+  [
+   "bounce",
+   7
+  ],
+  [
+   "parallax scroll",
+   6
+  ],
+  [
+   "n",
+   5
+  ],
+  [
+   "m",
+   5
+  ],
+  [
+   "u",
+   5
+  ],
+  [
+   "l",
+   5
+  ],
+  [
+   "morph",
+   5
+  ]
+ ],
+ "kinetic_text": [
+  [
+   "Single words pop center-bottom with high contrast background pill",
+   1
+  ],
+  [
+   "Words appear sequentially",
+   1
+  ],
+  [
+   "Words appear with box highlight",
+   1
+  ],
+  [
+   "White words with active word glowing cyan on spoken beat",
+   1
+  ],
+  [
+   "Words animate in sequentially with active color inversion on spoken syllables",
+   1
+  ],
+  [
+   "Words appear in highlighted boxes sequentially",
+   1
+  ]
+ ],
+ "sound": [
+  [
+   "Deep atmospheric drone with crisp UI clicks and whooshes",
+   1
+  ],
+  [
+   "Tech whoosh, ambient beat",
+   1
+  ],
+  [
+   "Ambient synth, subtle clicks",
+   1
+  ],
+  [
+   "Subtle low-fi tech beat with crisp UI interface clicks",
+   1
+  ],
+  [
+   "Ambient tech beat with swoosh transitions on each map node expansion",
+   1
+  ]
+ ],
+ "script_structures": [
+  [
+   "hook > problem > proof > payoff > loop",
+   4
+  ],
+  [
+   "hook > problem > mechanism > proof > payoff",
+   2
+  ],
+  [
+   "hook > explanation > mechanism > proof > scale_analogy",
+   1
+  ],
+  [
+   "Hook > Problem > Proof > Payoff",
+   1
+  ],
+  [
+   "Hook > Problem > Mechanism > Payoff",
+   1
+  ],
+  [
+   "hook > myth_bust > mechanism > breakdown > solution",
+   1
+  ]
+ ],
+ "rules": [
+  "Never use a blue-only palette; always use multi-colour palettes featuring high-contrast dark backgrounds paired with vibrant accent hues (e.g., #0D1117, #FFC107, #FFFFFF, #FF5722, #4CAF50, #2196F3; #121212, #FF3B30, #FFF",
+  "Execute high-impact spatial camera movements using zoom punches (58% frequency), whip pans (24%), and parallax scrolling layers to maintain continuous visual momentum.",
+  "Animate text kinetically by making single words pop center-bottom inside high-contrast background pills or highlight boxes with active word color inversion on spoken beats.",
+  "Structure every script strictly following the proven viral arc: hook within the first 2 seconds, establish the problem or open loop, reveal the mechanism, provide concrete proof, and deliver a satisfying payoff.",
+  "Keep script lines punchy and concise, averaging 4 to 8 words per line to ensure rapid readability and perfect sync with speech timing.",
+  "Maintain an aggressive cut rhythm with transitions averaging every 1.5 to 2.5 seconds to prevent viewer drop-off.",
+  "Layer audio design with a deep atmospheric drone combined with crisp UI clicks, futuristic whooshes, and subtle low-fi ambient beats.",
+  "Deliver voiceovers at a fast, confident, and energetic pace with sharp articulation on primary keywords.",
+  "Utilize retro 8-bit or sleek low-poly 3D visual metaphors to simplify complex technical mechanisms or historical facts instantly.",
+  "Build absolute structural tension in the first 2 seconds by pairing a bold visual statement with an immediate high-stakes question."
+ ]
+}

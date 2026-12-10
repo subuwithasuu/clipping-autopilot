@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity about memory and cognition",
+  "curiosity_gap": "Why certain moments stay permanently in mind",
+  "open_loop": "How editing triggers lasting human memory",
+  "payoff_timing": "Punchy final statement at 12 seconds",
+  "retention_mechanics": "Rapid visual metaphors every 1.5 seconds",
+  "social_proof": "Universal human experience of remembering moments",
+  "shareable_because": "Validates the creative craft of video editing"
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Viewer sees a compass graphic and bold text asking why some moments stay forever",
+  "why": "Asks a relatable universal question that immediately halts scrolling"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Constant 1x with crisp cut points",
+  "transitions": "Hard cuts matched with graphic elements",
+  "kinetic_type": "Fade up with scale punch on key words"
+ },
+ "graphics": {
+  "layout": "Centered vertical editorial with circular focal points",
+  "type_treatment": "Serif font with large capitalized accent words",
+  "palette_mood": "Warm nostalgic editorial illustration style"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Digital paper-cutout vector collage",
+  "lighting": "Soft warm studio overhead lighting",
+  "stop_motion_feel": "Subtle frame jitter and collage layering",
+  "depth": "Layered drop shadows with 2.5D parallax feel"
+ },
+ "sound": {
+  "music": "Warm acoustic lo-fi instrumental beat",
+  "sfx": "Subtle paper slide and clock tick pops",
+  "voice": "Calm clear narrative voiceover"
+ },
+ "script_structure": "hook > mechanism > payoff > loop",
+ "camera": "Static frame with moving internal graphic elements",
+ "caption_style": "Minimalist centered serif subtitles",
+ "id": "ref-fDdJiMetSQ1t",
+ "name": "Mindful Editing Explainer",
+ "colors": {
+  "bg": "#F5EBE1",
+  "accent": "#D47A43",
+  "text": "#3A2E2B",
+  "extra": [
+   "#B85C37",
+   "#E3A889",
+   "#2D2422"
+  ]
+ },
+ "fonts": {
+  "head": "Playfair Display",
+  "body": "Lora"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast snappy cuts matching vocal rhythm",
+ "signature": [
+  "Warm editorial collage style",
+  "Fast-paced metaphorical graphics",
+  "Philosophical video essay tone"
+ ],
+ "source": "reference reel DdJiMetSQ1t.mp4"
+}

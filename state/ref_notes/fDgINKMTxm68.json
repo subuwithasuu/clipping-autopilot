@@ -1,0 +1,53 @@
+{
+ "src": "DgINKMTxm68.mp4",
+ "name": "Pixel Engine Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "Title card asking why engine rumbles",
+   "Slow-mo intro showing piston firing",
+   "Highlighting opposed pistons movement",
+   "Comparing pipe lengths visually",
+   "Demonstrating pulse arrivals"
+  ],
+  "script_lines": [
+   "Why does a Subaru rumble?",
+   "Opposed pistons punch out together.",
+   "Right pipes are short, left pipes are long.",
+   "Pulses arrive in pairs, creating the rumble.",
+   "Newer models have equal pipes and less rumble.",
+   "Now, let's floor it."
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   3.8,
+   5.1,
+   6.4,
+   7.8,
+   9.0
+  ],
+  "palette_hexes": [
+   "#0D1117",
+   "#1F6FEB",
+   "#FFB000",
+   "#FFFFFF",
+   "#FF5733"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "slow-mo ramp",
+   "isometric rotation"
+  ],
+  "kinetic_text": "Instant cut-on appearance inside boxed UI elements",
+  "sfx_and_music": "Sub-bass rumble synced with visual piston explosions",
+  "why_viral": "Combines nostalgic 8-bit aesthetics with satisfying mechanical ASMR explanations"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated 3D pixel engine pulsing with text overlay asking why it rumbles",
+  "why": "Instantly targets car enthusiasts with a specific, unanswered acoustic mystery"
+ },
+ "script_structure": "hook > mechanism > slow_mo_breakdown > comparison > payoff > loop",
+ "transcript": ""
+}

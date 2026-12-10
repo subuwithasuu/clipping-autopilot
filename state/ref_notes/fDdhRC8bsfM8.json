@@ -1,0 +1,50 @@
+{
+ "src": "DdhRC8bsfM8.mp4",
+ "name": "Mafia Cinematic Tribute",
+ "notes": {
+  "hook_by_second": [
+   "Text appears: He never raised his voice",
+   "Room went silent text enters",
+   "Portrait of Vito Corleone zooms in",
+   "Scales graphic appears for loyalty",
+   "Family portrait card slides up"
+  ],
+  "script_lines": [
+   "He never raised his voice, yet the room went silent.",
+   "Loyalty was his only currency.",
+   "Family wasn't his weakness, it was his empire.",
+   "They called him Godfather.",
+   "History remembers the name Vito Corleone."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.5",
+   "3.8",
+   "5.0"
+  ],
+  "palette_hexes": [
+   "#EAEAEA",
+   "#212121",
+   "#7B1FA2",
+   "#FFFFFF",
+   "#000000"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "slide up",
+   "paper curl",
+   "fade highlight"
+  ],
+  "kinetic_text": "Fade in with active word color change to purple",
+  "sfx_and_music": "Cinematic low drone with tactile paper swishes",
+  "why_viral": "High production value mockup presentation combined with legendary cinematic lore"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Text types on screen about a quiet yet commanding figure",
+  "why": "Starts with an intriguing psychological trait rather than a name"
+ },
+ "script_structure": "hook > escalation > expansion > climax > loop",
+ "transcript": ""
+}

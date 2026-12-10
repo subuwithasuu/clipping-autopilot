@@ -1,0 +1,76 @@
+{
+ "psychology": {
+  "emotional_trigger": "fascination",
+  "curiosity_gap": "how do dolphins name each other",
+  "open_loop": "will they respond",
+  "payoff_timing": "at 4 seconds",
+  "retention_mechanics": "visual progression",
+  "social_proof": "none",
+  "shareable_because": "mind blowing animal fact"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "pixel dolphins swimming with text saying dolphins have names",
+  "why": "challenges common knowledge instantly"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut"
+  ],
+  "speed_ramps": [
+   "none"
+  ],
+  "transitions": [
+   "pixel wipe"
+  ],
+  "kinetic_type": [
+   "block reveal"
+  ]
+ },
+ "graphics": {
+  "layout": "centered text over looping animation",
+  "type_treatment": "pixel retro",
+  "palette_mood": "nostalgic ocean"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital pixel art",
+  "lighting": "flat retro",
+  "stop_motion_feel": false,
+  "depth": "2D parallax"
+ },
+ "sound": {
+  "music": "chiptune ambient",
+  "sfx": "water bubbling",
+  "voice": "energetic narration"
+ },
+ "script_structure": "hook > explanation > detail > payoff > loop",
+ "camera": "fixed 2d view",
+ "caption_style": "black box retro font",
+ "id": "ref-fDfHpJwkDd7S",
+ "name": "Pixelated Dolphin Facts",
+ "colors": {
+  "bg": "#3c92b8",
+  "accent": "#ff6b6b",
+  "text": "#ffffff",
+  "extra": [
+   "#68b9d8",
+   "#2a6280",
+   "#1b3e54"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Press Start 2P"
+ },
+ "easing": [
+  "power2.inOut"
+ ],
+ "pace": "medium rhythmic cuts",
+ "signature": [
+  "pixel art",
+  "fast facts",
+  "retro aesthetic"
+ ],
+ "source": "reference reel DfHpJwkDd7S.mp4"
+}

@@ -1,0 +1,50 @@
+{
+ "src": "DgAfo1sBCfU.mp4",
+ "name": "Pixel Engine Mechanics",
+ "notes": {
+  "hook_by_second": [
+   "v10 engine reving at real speed",
+   "slow motion cutaway starts",
+   "cylinders highlighted with numbers",
+   "valve overlap explanation",
+   "comparison with road cars"
+  ],
+  "script_lines": [
+   "Why does an F1 V10 scream?",
+   "At 19000 RPM thats 1583 bangs a second.",
+   "Ten cylinders take turns firing rapidly.",
+   "Exhaust and intake valves overlap briefly.",
+   "Heres how tiny pistons make it happen."
+  ],
+  "cut_times": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFC53D",
+   "#E54B4B",
+   "#FFFFFF",
+   "#2B3A42"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "slow-mo ramp",
+   "pan across cylinders"
+  ],
+  "kinetic_text": "box frames appearing around text instantly",
+  "sfx_and_music": "deafening engine roar dropping into clear mechanical revs",
+  "why_viral": "combines nostalgic retro aesthetics with hyper-satisfying mechanical engineering porn"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Engine spinning at 19000 rpm with loud V10 sound and bold question text.",
+  "why": "Immediate high-energy audio combined with a specific mind-boggling number hooks gearheads instantly."
+ },
+ "script_structure": "hook > problem > slow-mo breakdown > mechanics reveal > payoff loop",
+ "transcript": ""
+}

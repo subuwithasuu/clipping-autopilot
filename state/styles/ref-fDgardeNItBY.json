@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Nostalgia",
+  "curiosity_gap": "Unknown founders",
+  "open_loop": "How did they start?",
+  "payoff_timing": "5 seconds",
+  "retention_mechanics": "Fast motion graphics",
+  "social_proof": "Global brand scale",
+  "shareable_because": "Fascinating trivia"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Date stamp drops on screen, photos of founders slap down with sound effects",
+  "why": "Establishes a precise timeline and personal human element immediately"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Fast snaps",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Pop-in stamping"
+ },
+ "graphics": {
+  "layout": "Centered mixed media",
+  "type_treatment": "Bold sans-serif with highlight box",
+  "palette_mood": "Vintage documentary workshop"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Paper, wood, metal",
+  "lighting": "Studio tabletop spotlight",
+  "stop_motion_feel": "True stop motion",
+  "depth": "High depth of field"
+ },
+ "sound": {
+  "music": "Lo-fi instrumental beat",
+  "sfx": "Paper slap, camera shutter",
+  "voice": "Deep authoritative narrator"
+ },
+ "script_structure": "hook > origin > expansion > product showcase > loop",
+ "camera": "Top-down macro shot",
+ "caption_style": "Centered dynamic highlights",
+ "id": "ref-fDgardeNItBY",
+ "name": "Historical Brand Origin",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#E53935",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FFEB3B",
+   "#1E88E5",
+   "#D7CCC8"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Fast rhythmic cuts",
+ "signature": [
+  "Vintage paper texture",
+  "Sound effect synchronized cuts",
+  "Dynamic object reveals"
+ ],
+ "source": "reference reel DgardeNItBY.mp4"
+}

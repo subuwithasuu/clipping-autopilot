@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "fascination",
+  "curiosity_gap": "how internal components operate at extreme speeds",
+  "open_loop": "what happens when the animation slows down",
+  "payoff_timing": "slow-motion breakdown at 3 seconds",
+  "retention_mechanics": "speed ramping and changing cutaways",
+  "social_proof": "high engagement aesthetic",
+  "shareable_because": "visually satisfying mechanical explanation"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Fast spinning pixelated airplane engine with bold text asking how it works, immediately cutting to slow-motion.",
+  "why": "instantly contrasts chaotic high speed with clear, satisfying slow-motion visualization"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "linear"
+  ],
+  "speed_ramps": "from real-time blur to ultra slow-motion 1/50",
+  "transitions": "hard cuts synced with audio beats",
+  "kinetic_type": "instant pixel pop-in text boxes"
+ },
+ "graphics": {
+  "layout": "centered mechanical diagram with HUD overlays",
+  "type_treatment": "retro boxed pixel font labels",
+  "palette_mood": "vintage arcade engineering schematic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital pixel art",
+  "lighting": "flat retro game lighting",
+  "stop_motion_feel": false,
+  "depth": "2.5D layered pixel planes"
+ },
+ "sound": {
+  "music": "chiptune ambient drone",
+  "sfx": "engine roars, mechanical clicks, firing pops",
+  "voice": "none"
+ },
+ "script_structure": "hook > slow_mo_breakdown > historical_fact > real_speed_outro > loop",
+ "camera": "static wide shot with occasional zoom punches",
+ "caption_style": "retro terminal text boxes at top and bottom",
+ "id": "ref-fDf7WCLIhioY",
+ "name": "Pixel Engine Mechanics",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FCD116",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1E1E1E",
+   "#4A4A4A",
+   "#FF4500"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Share Tech Mono"
+ },
+ "easing": [
+  "power2.out",
+  "linear"
+ ],
+ "pace": "fast open, slow explanatory middle, fast loop out",
+ "signature": [
+  "pixel engineering style",
+  "retro HUD elements",
+  "satisfying mechanical loops"
+ ],
+ "source": "reference reel Df7WCLIhioY.mp4"
+}

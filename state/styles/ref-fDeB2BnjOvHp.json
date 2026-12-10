@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Fear of aging and consumer manipulation",
+  "curiosity_gap": "Reframing aging as a non-issue",
+  "open_loop": "How the beauty industry profits",
+  "payoff_timing": "Mid-video reveal at 5 seconds",
+  "retention_mechanics": "Fast collage transitions and mixed media assets",
+  "social_proof": "Targeted CTA for video editors",
+  "shareable_because": "Contrarian take on a universally accepted vanity topic"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Portrait of older woman with bold serif text asking 'What if aging was never the problem?'",
+  "why": "Challenges conventional beliefs instantly using a provocative hypothetical question"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "sine.inOut"
+  ],
+  "speed_ramps": "Subtle slow zooms mixed with fast whip pans",
+  "transitions": "Hard cuts matched with graphic element wipes",
+  "kinetic_type": "Static layout with scaling punch-ins on key words"
+ },
+ "graphics": {
+  "layout": "Centered collage composition with floating mixed-media cutout assets",
+  "type_treatment": "All-caps serif with high contrast tracking",
+  "palette_mood": "Moody editorial vintage documentary style"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Halftone print paper textures and archival photo cutouts",
+  "lighting": "Dramatic vignette with spotlight highlights",
+  "stop_motion_feel": "Slight jitter and paper grain texture overlay",
+  "depth": "Multi-plane parallax with overlapping cutouts and drop shadows"
+ },
+ "sound": {
+  "music": "Lo-fi vinyl crackle atmospheric background beat",
+  "sfx": "Paper tearing, projector hum, camera shutter clicks",
+  "voice": "Deep authoritative documentary narration with vintage radio filter"
+ },
+ "script_structure": "hook > problem > industry reveal > nuance > conclusion > cta",
+ "camera": "Locked off composite shots with digital zoom and pan",
+ "caption_style": "Large serif center-aligned text appearing line by line",
+ "id": "ref-fDeB2BnjOvHp",
+ "name": "Vintage Essay Video",
+ "colors": {
+  "bg": "#4A0E17",
+  "accent": "#C25953",
+  "text": "#E8E1D5",
+  "extra": [
+   "#1A1A1A",
+   "#8C8275"
+  ]
+ },
+ "fonts": {
+  "head": "Playfair Display",
+  "body": "Courier New"
+ },
+ "easing": [
+  "power2.out",
+  "sine.inOut"
+ ],
+ "pace": "Brisk editorial rhythm matching the spoken cadence",
+ "signature": [
+  "Vintage paper collage",
+  "Contrarian documentary voiceover",
+  "AE project file CTA"
+ ],
+ "source": "reference reel DeB2BnjOvHp.mp4"
+}

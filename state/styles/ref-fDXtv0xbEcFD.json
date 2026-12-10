@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Pride in craft mastery",
+  "curiosity_gap": "What defines true editing aura?",
+  "open_loop": "Will the timeline chaos resolve?",
+  "payoff_timing": "At 0:08 with the final epic reveal",
+  "retention_mechanics": "Rapid mythic character transitions matching pacing",
+  "social_proof": "Relatable editor struggles and triumphs",
+  "shareable_because": "Validates the hidden emotional weight of video editing"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "A barcode graphic appears above serif text reading 'you know what real aura is' over a warm neutral backdrop",
+  "why": "Directly challenges viewer understanding with an intriguing philosophical question about a niche identity"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Subtle speed ramping on character switches",
+  "transitions": "Hard cuts synced to beat drops with light flashes",
+  "kinetic_type": "Pop-in scaling with gradient color fills"
+ },
+ "graphics": {
+  "layout": "Centered vertical portrait framing with top/bottom typography zones",
+  "type_treatment": "Combination of clean minimal sans-serif and bold gradient-filled highlight text",
+  "palette_mood": "Warm editorial parchment aesthetic with high-contrast cinematic character cutouts"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector and AI illustration composite",
+  "lighting": "Cinematic top-down studio lighting with dramatic rim highlights",
+  "stop_motion_feel": "Slight organic jitter on graphic elements",
+  "depth": "Multi-plane parallax layering between background grids, characters, and foreground text"
+ },
+ "sound": {
+  "music": "Slow-burn atmospheric phonk beat with heavy bass drops",
+  "sfx": "Whooshes, mechanical clicks, and tape stops on transitions",
+  "voice": "Deep, resonant AI male narration with intimate pacing"
+ },
+ "script_structure": "hook > problem > escalation > climax > CTA",
+ "camera": "Static vertical frame with digital zoom punches and simulated handheld drift",
+ "caption_style": "Minimalist centered subtitles appearing word-by-word with color emphasis on key verbs",
+ "id": "ref-fDXtv0xbEcFD",
+ "name": "Editor Aura Breakdown",
+ "colors": {
+  "bg": "#F7EFE5",
+  "accent": "#D9531E",
+  "text": "#1A1A1A",
+  "extra": [
+   "#2C2C2C",
+   "#E8D8C8",
+   "#8C2D19"
+  ]
+ },
+ "fonts": {
+  "head": "Cinzel",
+  "body": "Plus Jakarta Sans"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Moderate build-up ending in rapid rhythmic cuts",
+ "signature": [
+  "Cinematic pacing",
+  "Warm aesthetic",
+  "Editor storytelling"
+ ],
+ "source": "reference reel DXtv0xbEcFD.mp4"
+}

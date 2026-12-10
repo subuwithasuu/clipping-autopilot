@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "existential dread",
+  "curiosity_gap": "hidden inscription secret",
+  "open_loop": "what does the hidden message say?",
+  "payoff_timing": "at 0:18 seconds",
+  "retention_mechanics": "rapid visual pacing with zooming artwork",
+  "social_proof": "historical masterpiece validation",
+  "shareable_because": "fascinating trivia about a famous painting"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zooming onto a moody painting while bold text asks if fear can be painted.",
+  "why": "It combines a striking visual with a philosophical question that immediately engages the viewer."
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "subtle push-in speed ramps on key reveals",
+  "transitions": "whip pans and smooth zoom punches",
+  "kinetic_type": "words popping in center screen one by one"
+ },
+ "graphics": {
+  "layout": "centered minimalist text over high-detail art imagery",
+  "type_treatment": "high contrast serif headers with sans-serif subtitles",
+  "palette_mood": "dark academia and moody historical museum vibes"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital collage with textured overlays",
+  "lighting": "dramatic spotlighting on artwork",
+  "stop_motion_feel": "slight frame jitter for analog texture",
+  "depth": "multi-plane parallax with blurred background walls"
+ },
+ "sound": {
+  "music": "low suspenseful ambient drone building into rhythmic beats",
+  "sfx": "whooshes, paper rustling, and subtle chime hits",
+  "voice": "deep authoritative narrator with close-mic crispness"
+ },
+ "script_structure": "hook > context > twist > trivia > payoff > cta",
+ "camera": "continuous slow push-in with periodic snap zooms",
+ "caption_style": "centered highlighted yellow and white kinetic text",
+ "id": "ref-fDd08TpPONpx",
+ "name": "Art History Mystery Reel",
+ "colors": {
+  "bg": "#1A1614",
+  "accent": "#E63946",
+  "text": "#F1FAEE",
+  "extra": [
+   "#457B9D",
+   "#F4A261",
+   "#2A9D8F"
+  ]
+ },
+ "fonts": {
+  "head": "Playfair Display",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "fast cuts every 1.5 to 2.5 seconds",
+ "signature": [
+  "moody historical deep dives",
+  "rapid-fire trivia pacing",
+  "project file CTA ending"
+ ],
+ "source": "reference reel Dd08TpPONpx.mp4"
+}

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Visual fascination and awe",
+  "curiosity_gap": "What is this flower specimen?",
+  "open_loop": "Unresolved botanical anatomy puzzle",
+  "payoff_timing": "Rapid text sequencing at 3 seconds",
+  "retention_mechanics": "Fast visual rhythm and UI overlays",
+  "social_proof": "High production value aesthetics",
+  "shareable_because": "Striking motion design and typography"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Flower specimen grid zooms in rapidly with UI target boxes",
+  "why": "Immediate visual stimulation and high-tech interface aesthetic breaks pattern"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "expo.inOut"
+  ],
+  "speed_ramps": "Variable speed pulsing zooms",
+  "transitions": "Whip pans and UI cropping windows",
+  "kinetic_type": "Expanding tracked-out bold headings"
+ },
+ "graphics": {
+  "layout": "Dynamic grid overlay with floating UI tags",
+  "type_treatment": "Large tracked-out sans serif uppercase",
+  "palette_mood": "High contrast clinical editorial"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector and photography",
+  "lighting": "Studio diffused specimen lighting",
+  "stop_motion_feel": false,
+  "depth": "Multi-plane parallax layering"
+ },
+ "sound": {
+  "music": "Ambient electronic pulse",
+  "sfx": "UI clicks and swooshes",
+  "voice": "None"
+ },
+ "script_structure": "hook > specimen breakdown > title card > loop",
+ "camera": "Fixed macro shot with digital zoom",
+ "caption_style": "Minimal UI label tags",
+ "id": "ref-fDcsMiOpO2V",
+ "name": "Botanical Motion Typography",
+ "colors": {
+  "bg": "#0D0D0D",
+  "accent": "#D12338",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1A1A1A",
+   "#FFFFFF",
+   "#D12338"
+  ]
+ },
+ "fonts": {
+  "head": "Space Grotesk",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "expo.inOut"
+ ],
+ "pace": "Fast cut rhythm under 1 second per beat",
+ "signature": [
+  "Clean clinical grid",
+  "High contrast red",
+  "Kinetic typography overlay"
+ ],
+ "source": "reference reel Dcs-MiOpO2V.mp4"
+}

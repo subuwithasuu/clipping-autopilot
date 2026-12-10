@@ -1,0 +1,57 @@
+{
+ "src": "DetbkyuOUL8.mp4",
+ "name": "Prison Invention History Reel",
+ "notes": {
+  "hook_by_second": [
+   "0s: Lab text appears over vintage workshop",
+   "1s: Shift to prison cell background",
+   "2s: Mention of William Addis in 1780",
+   "3s: Visual of poor dental hygiene observation",
+   "4s: Bone and bristle creation shot"
+  ],
+  "script_lines": [
+   "Most great inventions come from labs.",
+   "This one came from a jail cell.",
+   "In 1780, William Addis was imprisoned in England.",
+   "While there, he noticed poor teeth cleaning.",
+   "He used bone and animal bristles to build one.",
+   "After release, he produced them commercially.",
+   "His simple idea is used by billions daily.",
+   "A tool we forget started as a prisoner's fix."
+  ],
+  "cut_times": [
+   0.0,
+   1.8,
+   3.5,
+   5.2,
+   7.1,
+   9.0,
+   11.2,
+   13.5
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFD700",
+   "#00FFFF",
+   "#FF4500",
+   "#32CD32",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "vertical slide",
+   "color highlight"
+  ],
+  "kinetic_text": "Stacked words scaling up with color pops",
+  "sfx_and_music": "Ambient hum with rhythmic transition whooshes",
+  "why_viral": "Combines bizarre historical trivia with hyper-engaging kinetic typography."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Lab inventions text fading into a gritty prison cell visual with dramatic voiceover.",
+  "why": "Contrasts the expected origin of inventions with an unexpected criminal setting."
+ },
+ "script_structure": "hook > setup > origin > evolution > payoff > loop",
+ "transcript": ""
+}

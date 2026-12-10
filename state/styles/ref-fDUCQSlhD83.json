@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Fear and morbid curiosity",
+  "curiosity_gap": "Are Australian animals really as lethal as the internet claims?",
+  "open_loop": "What animal actually causes the most deaths?",
+  "payoff_timing": "Final third revealing statistical truth",
+  "retention_mechanics": "Rapid zoom-ins on map icons and document scrolls",
+  "social_proof": "Official NCIS fact sheet reference",
+  "shareable_because": "Debunks popular myths with surprising official data"
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Map of Australia with animated venomous animal icons zooming in while bold text asks if everything tries to kill you.",
+  "why": "Instantly taps into a universally known internet meme and trope about Australia's wildlife."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Fast zoom punches on numbers, slow pans across documents",
+  "transitions": "Smooth map scaling and vertical document scrolls",
+  "kinetic_type": "Word-by-word fade with highlight boxes"
+ },
+ "graphics": {
+  "layout": "Interactive map overlay transitioning to document close-ups",
+  "type_treatment": "Bold sans-serif with yellow highlight pills on keywords",
+  "palette_mood": "Dark oceanic map tones contrasted with bright warning accents"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vectors and scanned document texture",
+  "lighting": "Vignette shadow with warm highlight flares",
+  "stop_motion_feel": false,
+  "depth": "Layered map parallax with floating icon hexagons"
+ },
+ "sound": {
+  "music": "Tense low drone building into documentary rhythm",
+  "sfx": "Whooshes on zoom, paper rustle on document transitions",
+  "voice": "Deep, authoritative documentary narration"
+ },
+ "script_structure": "hook > escalation > statistics > twist > resolution",
+ "camera": "Dynamic digital pan and zoom across cartographic and document planes",
+ "caption_style": "Centered bottom subtitles with animated yellow keyword highlights",
+ "id": "ref-fDUCQSlhD83",
+ "name": "Australia Deadly Animals Fact",
+ "colors": {
+  "bg": "#0B1D28",
+  "accent": "#E63946",
+  "text": "#F1FAEE",
+  "extra": [
+   "#457B9D",
+   "#1D3557",
+   "#F4A261"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast cuts every 2-3 seconds matching statistical callouts",
+ "signature": [
+  "Animated map overlays",
+  "Document scroll reveals",
+  "Yellow highlight pills"
+ ],
+ "source": "reference reel DUCQSlhD_83.mp4"
+}

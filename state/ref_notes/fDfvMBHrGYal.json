@@ -1,0 +1,60 @@
+{
+ "src": "DfvMBHrGYal.mp4",
+ "name": "Engineering Explainer Reel",
+ "notes": {
+  "hook_by_second": [
+   "Aerial view of overlapping helicopter blades",
+   "Measurement graphic appears: 6.4 meters",
+   "Text highlights overlapping rotors",
+   "Narrator explains non-collision paradox",
+   "Introduce helicopter model name"
+  ],
+  "script_lines": [
+   "Rotors overlap by six meters without touching.",
+   "This is the dual-rotor heavy lifter.",
+   "Most helicopters need a tail rotor for anti-torque.",
+   "Counter-rotating blades cancel twist automatically.",
+   "Dual engines feed a single central gearbox.",
+   "Long drive shafts power both front and rear.",
+   "One engine failure still leaves full redundancy.",
+   "Gears intermesh precisely like mechanical clockwork.",
+   "Massive lifting capacity handles extreme cargo loads.",
+   "Spacious interior fits dozens of seated troops."
+  ],
+  "cut_times": [
+   0,
+   2.1,
+   4.3,
+   6.5,
+   8.8,
+   11.0,
+   13.2,
+   15.5,
+   17.8,
+   20.0
+  ],
+  "palette_hexes": [
+   "#111811",
+   "#FACC15",
+   "#FFFFFF",
+   "#365314",
+   "#1C1917"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax 3D orbit",
+   "HUD callout slide"
+  ],
+  "kinetic_text": "pop-in words with yellow highlight on key nouns",
+  "sfx_and_music": "heavy low drone with crisp mechanical transitions",
+  "why_viral": "combines impossible visual physics with clear 3D mechanical explanations"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Aerial shot of overlapping helicopter blades with measurement callout",
+  "why": "Starts with an impossible-sounding physical paradox"
+ },
+ "script_structure": "hook > problem > mechanism > backup system > payoff > loop",
+ "transcript": ""
+}

@@ -1,0 +1,54 @@
+{
+ "src": "DfPbRFWu-JU.mp4",
+ "name": "Cinematic True Crime Reel",
+ "notes": {
+  "hook_by_second": [
+   "Hijacked plane visual with bold text",
+   "Money collection imagery",
+   "Stormy night parachute jump",
+   "Vanished forever text",
+   "Date stamp introduction"
+  ],
+  "script_lines": [
+   "He hijacked a plane and vanished forever.",
+   "A man calling himself Dan Cooper demanded ransom.",
+   "He jumped into the darkness and disappeared.",
+   "Part of the ransom was later found.",
+   "An unsolved mystery that remains legendary."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0",
+   "4.5",
+   "6.0",
+   "7.5",
+   "9.0",
+   "10.5",
+   "12.0"
+  ],
+  "palette_hexes": [
+   "#121A1D",
+   "#D4AF37",
+   "#FFFFFF",
+   "#2C3E50",
+   "#8B0000"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax",
+   "text highlight pop"
+  ],
+  "kinetic_text": "Words scale up and get highlighted in yellow blocks",
+  "sfx_and_music": "Low cinematic drone with sharp transition swooshes",
+  "why_viral": "Combines a classic unsolved mystery with relentless visual pacing"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Plane hijacking action shot with bold yellow text pop",
+  "why": "Immediate high-stakes action captures attention instantly"
+ },
+ "script_structure": "hook > escalation > climax > mystery > CTA",
+ "transcript": ""
+}

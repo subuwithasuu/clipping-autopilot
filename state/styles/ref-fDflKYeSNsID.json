@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe",
+  "curiosity_gap": "How does metal survive impossible heat?",
+  "open_loop": "Will the blade actually melt?",
+  "payoff_timing": "At 12 seconds",
+  "retention_mechanics": "Rapid 3D part reveals",
+  "social_proof": "Expert engineering visual",
+  "shareable_because": "Complex mechanics made simple"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Extreme close-up of glowing metal blade inside a fiery chamber with dramatic sound design",
+  "why": "Immediate high-stakes visual contradiction captures attention"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power4.inOut"
+  ],
+  "speed_ramps": "Variable 0.5x to 2x zoom punches",
+  "transitions": "Whip pan 3D camera moves",
+  "kinetic_type": "Pop-in bold sans-serif labels with drop shadow"
+ },
+ "graphics": {
+  "layout": "Centered 3D mechanical cross-section with floating UI callouts",
+  "type_treatment": "Caps with rounded pill badge backgrounds",
+  "palette_mood": "Dark tech blueprint aesthetic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "3D rendered metal and gas",
+  "lighting": "Cinematic rim lighting with warm fire glow",
+  "stop_motion_feel": false,
+  "depth": "Multi-plane layered parallax"
+ },
+ "sound": {
+  "music": "Low sub-bass drone building tension",
+  "sfx": "Whooshes, metal hums, combustion ignition crackle",
+  "voice": "Authoritative, crisp British narration"
+ },
+ "script_structure": "hook > problem > component breakdown > mechanism > payoff > loop",
+ "camera": "Orbiting macro 3D lens with smooth crane movements",
+ "caption_style": "Centered dynamic word-by-word highlight",
+ "id": "ref-fDflKYeSNsID",
+ "name": "Technical Breakdown Reel",
+ "colors": {
+  "bg": "#0B111E",
+  "accent": "#3B82F6",
+  "text": "#FFFFFF",
+  "extra": [
+   "#F59E0B",
+   "#1E293B",
+   "#EF4444"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power4.inOut"
+ ],
+ "pace": "Fast cuts every 2-3 seconds aligned with narration beats",
+ "signature": [
+  "Clean 3D models",
+  "Data callout overlays",
+  "Authoritative voiceover"
+ ],
+ "source": "reference reel DflKYeSNsID.mp4"
+}

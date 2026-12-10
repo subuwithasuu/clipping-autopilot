@@ -1,0 +1,46 @@
+{
+ "src": "Dcs-MiOpO2V.mp4",
+ "name": "Botanical Motion Typography",
+ "notes": {
+  "hook_by_second": [
+   "Flower specimen grid",
+   "Blue texture reveal",
+   "Surface mapping UI",
+   "Red anatomy diagram",
+   "Title typography reveal"
+  ],
+  "script_lines": [
+   "Music starts with ambient tones"
+  ],
+  "cut_times": [
+   0.5,
+   1.2,
+   1.8,
+   2.4,
+   3.1
+  ],
+  "palette_hexes": [
+   "#0D0D0D",
+   "#D12338",
+   "#FFFFFF",
+   "#1A1A1A",
+   "#888888"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "ui crop",
+   "parallax pan",
+   "kinetic scale"
+  ],
+  "kinetic_text": "Letter spacing expands outward dynamically",
+  "sfx_and_music": "Subtle digital tech hum with ambient beat",
+  "why_viral": "High aesthetic polish and mesmerizing grid alignment"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Flower specimen grid zooms in rapidly with UI target boxes",
+  "why": "Immediate visual stimulation and high-tech interface aesthetic breaks pattern"
+ },
+ "script_structure": "hook > specimen breakdown > title card > loop",
+ "transcript": ""
+}

@@ -1,0 +1,49 @@
+{
+ "src": "DNX-yxnI2OL.mp4",
+ "name": "Sleek Cinematic Motion",
+ "notes": {
+  "hook_by_second": [
+   "Looking for a",
+   "sleek and clean",
+   "animation?",
+   "Transition to 3D brain",
+   "Turning time into meaningful results"
+  ],
+  "script_lines": [
+   "Looking for a sleek and clean animation?",
+   "Turning time into meaningful results",
+   "A king leads with vision"
+  ],
+  "cut_times": [
+   0.0,
+   1.5,
+   3.2,
+   5.0,
+   7.5,
+   9.2
+  ],
+  "palette_hexes": [
+   "#12100E",
+   "#E6C687",
+   "#FFFFFF",
+   "#8C7355",
+   "#F5E6CC"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax",
+   "fade-in",
+   "whip pan"
+  ],
+  "kinetic_text": "words fade and slide in sequentially with soft glow",
+  "sfx_and_music": "ambient lofi beat with subtle whoosh transitions",
+  "why_viral": "High visual fidelity and satisfying 3D motion keep viewers hooked until the end."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Text types out 'Looking for a sleek and clean animation?' over clean warm light gradient.",
+  "why": "Immediate visual clarity combined with a relatable industry question hooks the right audience."
+ },
+ "script_structure": "hook > problem > proof > payoff > loop",
+ "transcript": ""
+}

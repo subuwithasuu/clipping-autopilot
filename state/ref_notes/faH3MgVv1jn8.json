@@ -1,0 +1,49 @@
+{
+ "src": "aH3MgVv1jn8.mp4",
+ "name": "Declassified Lunar Blast",
+ "notes": {
+  "hook_by_second": [
+   "0s: Text 'Destroying the moon' appears over moon",
+   "1s: Narrator starts speaking about reality",
+   "2s: Archival laboratory setting revealed",
+   "3s: Rocket blueprint diagram slides in",
+   "4s: 1950s stamp graphic overlays"
+  ],
+  "script_lines": [
+   "Destroying the moon was a real military proposal.",
+   "American planners explored Project A-119 in the 1950s.",
+   "The goal was detonating a nuclear bomb on the lunar surface.",
+   "This would create a flash visible from Earth."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.5",
+   "3.8",
+   "5.0"
+  ],
+  "palette_hexes": [
+   "#0B0C10",
+   "#1F2833",
+   "#C5C6C7",
+   "#C5A880",
+   "#E63946"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax slide",
+   "typewriter reveal",
+   "film grain flicker"
+  ],
+  "kinetic_text": "Words scale up and flash red on impact beats",
+  "sfx_and_music": "Sub bass drone builds tension into a sharp Geiger counter click",
+  "why_viral": "Combines a surreal doomsday premise with verified historical documentation"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "Text 'Destroying the moon' hits screen over cinematic moon shot with retro sound effect",
+  "why": "It directly challenges reality and triggers immediate curiosity"
+ },
+ "script_structure": "hook > context > mechanism > payoff > loop",
+ "transcript": ""
+}

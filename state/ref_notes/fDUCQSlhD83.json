@@ -1,0 +1,56 @@
+{
+ "src": "DUCQSlhD_83.mp4",
+ "name": "Australia Deadly Animals Fact",
+ "notes": {
+  "hook_by_second": [
+   "0s: Map of Australia zooms in with predatory animal icons",
+   "1s: Text 'Trying to KILL you?' pulses with red glow",
+   "2s: Narrator confirms unusually high concentration of deadly species",
+   "3s: Grid of venomous snake icons fills screen",
+   "4s: World map highlights spider distribution across continents"
+  ],
+  "script_lines": [
+   "Is everything in Australia really trying to kill you?",
+   "Australia has an unusually high concentration of deadly animals.",
+   "Twenty of the world's twenty-five most venomous snakes live here.",
+   "Nearly half of all dangerous spider species are found here.",
+   "Sharks in the south, crocodiles in the north.",
+   "Even the world's most dangerous bird lives here.",
+   "Official data reveals surprising facts about actual animal deaths.",
+   "Most fatalities actually involve everyday land mammals like horses."
+  ],
+  "cut_times": [
+   "0.0",
+   "3.2",
+   "6.5",
+   "9.8",
+   "13.1",
+   "16.4",
+   "20.0",
+   "24.5"
+  ],
+  "palette_hexes": [
+   "#0B1D28",
+   "#1D3557",
+   "#E63946",
+   "#F4A261",
+   "#F1FAEE"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "document scroll",
+   "icon pop",
+   "map pan"
+  ],
+  "kinetic_text": "Words appear bottom-center with yellow background highlight boxes on key terms",
+  "sfx_and_music": "Subtle low ambient rumble with crisp interface whooshes",
+  "why_viral": "Combines high-fear exotic wildlife tropes with an unexpected statistical plot twist"
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Map of Australia with animated venomous animal icons zooming in while bold text asks if everything tries to kill you.",
+  "why": "Instantly taps into a universally known internet meme and trope about Australia's wildlife."
+ },
+ "script_structure": "hook > escalation > statistics > twist > resolution",
+ "transcript": ""
+}

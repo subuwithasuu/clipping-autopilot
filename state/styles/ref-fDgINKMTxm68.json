@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity and nostalgia",
+  "curiosity_gap": "Why does this specific engine sound unique?",
+  "open_loop": "What happens when you floor it at max RPM?",
+  "payoff_timing": "Delivered at the final acceleration beat",
+  "retention_mechanics": "Pacing shifts between slow-mo and real speed",
+  "social_proof": "Engineering accuracy appeals to car enthusiasts",
+  "shareable_because": "Visually satisfying niche technical explanation"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated 3D pixel engine pulsing with text overlay asking why it rumbles",
+  "why": "Instantly targets car enthusiasts with a specific, unanswered acoustic mystery"
+ },
+ "animation": {
+  "easing": "power2.inOut",
+  "speed_ramps": "Alternating between 1/26x slow-mo and real speed",
+  "transitions": "Hard cuts matched to engine firing beats",
+  "kinetic_type": "Static retro boxes with typewriter-style text appearance"
+ },
+ "graphics": {
+  "layout": "Centered isometric pixel art engine with HUD overlays",
+  "type_treatment": "Monospace pixel font inside high-contrast outlined boxes",
+  "palette_mood": "Retro arcade gaming meets technical blueprint"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital pixel art 3D render",
+  "lighting": "Flat retro shading with glowing combustion highlights",
+  "stop_motion_feel": "Low framerate pixel art aesthetic",
+  "depth": "Pseudo-3D isometric layers"
+ },
+ "sound": {
+  "music": "Lo-fi synthwave background beat",
+  "sfx": "Engine rumble, mechanical clicks, firing pops",
+  "voice": "Clear authoritative voiceover explaining mechanics"
+ },
+ "script_structure": "hook > mechanism > slow_mo_breakdown > comparison > payoff > loop",
+ "camera": "Fixed isometric angle with periodic close-up zooms on exhaust pipes",
+ "caption_style": "Centered top-screen boxed text with retro white-on-black styling",
+ "id": "ref-fDgINKMTxm68",
+ "name": "Pixel Engine Breakdown",
+ "colors": {
+  "bg": "#0D1117",
+  "accent": "#FFB000",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1F6FEB",
+   "#FF5733",
+   "#33FF57"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Share Tech Mono"
+ },
+ "easing": "power2.inOut",
+ "pace": "Medium initial pace, slowing down for deep-dive, fast acceleration at end",
+ "signature": [
+  "Pixel art 3D engine",
+  "Retro HUD overlays",
+  "Beats-matched editing"
+ ],
+ "source": "reference reel DgINKMTxm68.mp4"
+}

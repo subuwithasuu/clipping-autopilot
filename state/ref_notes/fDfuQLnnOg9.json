@@ -1,0 +1,55 @@
+{
+ "src": "Df_uQLnnOg9.mp4",
+ "name": "Chick Brooder Guide",
+ "notes": {
+  "hook_by_second": [
+   "Cardboard box shown with chicks inside",
+   "Chicks shivering and chirping together",
+   "Explanation of newborn chick warmth needs",
+   "Heat lamp introduced over the box",
+   "Mistake of centering the lamp shown"
+  ],
+  "script_lines": [
+   "If you put your chicks in a cardboard box, they have a home.",
+   "Within minutes, they're chirping loudly, huddled together and shivering.",
+   "A newborn chick can't keep itself warm without a hen.",
+   "You put a heat lamp over them clamped to the edge.",
+   "Put it right in the middle and it heats the whole box.",
+   "The chicks run to the edges panting with beaks open.",
+   "The lamp goes on one side for warm and cool zones."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.8",
+   "3.5",
+   "5.2",
+   "7.0",
+   "9.1",
+   "11.0"
+  ],
+  "palette_hexes": [
+   "#C29B78",
+   "#E5B887",
+   "#D96B43",
+   "#4A90E2",
+   "#FFFFFF",
+   "#333333"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "pop-in text",
+   "character wobble",
+   "spotlight fade"
+  ],
+  "kinetic_text": "Single words bouncing onto screen center bottom",
+  "sfx_and_music": "Acoustic cozy beat with soft chick chirps",
+  "why_viral": "Combines adorable animated animals with a practical life hack and instant problem resolution."
+ },
+ "hook": {
+  "formula": "mistake_warning",
+  "first_3s": "Cardboard box with shivering chicks chirping loudly together",
+  "why": "Establishes immediate high stakes and visual distress to halt scrolling"
+ },
+ "script_structure": "hook > problem > mistake > correction > payoff > loop",
+ "transcript": ""
+}

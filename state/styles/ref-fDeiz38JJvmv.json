@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and curiosity",
+  "curiosity_gap": "What secret method made this viral video?",
+  "open_loop": "How to create elite videos using tiny skill files",
+  "payoff_timing": "Delivered at 8 seconds with the reveal",
+  "retention_mechanics": "Fast 3D scene transitions and punchy kinetic typography",
+  "social_proof": "Over 500 people already use this method",
+  "shareable_because": "Teaches a hidden AI workflow everyone wants to copy"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "Dynamic 3D pixel character pointing at screen with bold text: This video went viral.",
+  "why": "Instantly captures attention by addressing a successful piece of content and promising the hidden method."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Fast 0.5s snap zooms on key dialogue beats",
+  "transitions": "Smooth 3D camera pans and whip pans",
+  "kinetic_type": "Pop-in word-by-word with color highlights on keywords"
+ },
+ "graphics": {
+  "layout": "Centered 3D isometric rooms with floating UI text",
+  "type_treatment": "Clean sans-serif with red highlight boxes on key terms",
+  "palette_mood": "Cinematic dark mode with vibrant accent pops"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Voxel and pixel art 3D assets",
+  "lighting": "Warm studio key lights with soft shadows",
+  "stop_motion_feel": "Subtle jitter on character idle animations",
+  "depth": "Multi-layer parallax with foreground blur and sharp subjects"
+ },
+ "sound": {
+  "music": "Lo-fi beats with heavy sub-bass drops on cuts",
+  "sfx": "Whooshes, mechanical keyboard clicks, and UI blips",
+  "voice": "Clear, confident American male voiceover with crisp pacing"
+ },
+ "script_structure": "hook > problem > secret_reveal > proof > tutorial_offer > retention_loop",
+ "camera": "Isometric 3D orbits with rapid zoom punches",
+ "caption_style": "Centered dynamic word highlighting in red and white",
+ "id": "ref-fDeiz38JJvmv",
+ "name": "3D AI Direction Breakdown",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FF3B30",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF9500",
+   "#34C759",
+   "#007AFF"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Ultra-fast cuts every 1.5 seconds matched to audio beats",
+ "signature": [
+  "Isometric 3D voxel world",
+  "Red keyword highlights",
+  "Rapid beat-matched cuts"
+ ],
+ "source": "reference reel Deiz38JJvmv.mp4"
+}

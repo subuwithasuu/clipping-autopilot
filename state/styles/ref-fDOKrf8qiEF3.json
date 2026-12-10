@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Relatable burnout",
+  "curiosity_gap": "What is under the silver platter?",
+  "open_loop": "Waiting for the platter reveal",
+  "payoff_timing": "3.5 seconds",
+  "retention_mechanics": "Visual puzzle assembly",
+  "social_proof": "High shareability among creators",
+  "shareable_because": "Accurately represents creative exhaustion"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Bold red text pops up line by line against a stark white background saying My Brain Is Cooked",
+  "why": "Immediate bold typography and dramatic text build instant curiosity before the main visual reveal"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Snappy cut to live-action hand reveal",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Pop-in word reveal with subtle bounce"
+ },
+ "graphics": {
+  "layout": "Centered typography with bottom-up live action element",
+  "type_treatment": "Chunky rounded display font with red fill",
+  "palette_mood": "Minimalist clean with vibrant punchy accents"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 2D text overlay on live-action footage",
+  "lighting": "Bright studio lighting",
+  "stop_motion_feel": false,
+  "depth": "Layered composite with drop shadows"
+ },
+ "sound": {
+  "music": "Lo-fi instrumental beat",
+  "sfx": "Whoosh on text appearance, bell ding on reveal",
+  "voice": "None"
+ },
+ "script_structure": "hook > visual setup > reveal > loop",
+ "camera": "Fixed vertical locked-off shot",
+ "caption_style": "Minimal centered bold subtitles",
+ "id": "ref-fDOKrf8qiEF3",
+ "name": "Brain Is Cooked",
+ "colors": {
+  "bg": "#F5F5F5",
+  "accent": "#E63946",
+  "text": "#E63946",
+  "extra": [
+   "#FFD166",
+   "#FFFFFF",
+   "#1D3557"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast snappy intro followed by steady reveal",
+ "signature": [
+  "Clean minimalist background",
+  "Chunky bold typography",
+  "Surprise visual punchline"
+ ],
+ "source": "reference reel DOKrf8qiEF3.mp4"
+}

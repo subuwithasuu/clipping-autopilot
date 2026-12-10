@@ -1,0 +1,78 @@
+{
+ "psychology": {
+  "emotional_trigger": "Fear and nostalgia",
+  "curiosity_gap": "What was it really about?",
+  "open_loop": "Ancient origins revealed",
+  "payoff_timing": "Middle climax at 15s",
+  "retention_mechanics": "Fast visual cuts every second",
+  "social_proof": "Educational storytelling format",
+  "shareable_because": "Surprising historical trivia"
+ },
+ "hook": {
+  "formula": "myth_bust",
+  "first_3s": "Spooky candy graphic drops with bold text overlay challenging common assumptions about Halloween.",
+  "why": "Instantly disrupts viewer expectations using contrasting nostalgic imagery."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": [
+   "1.5x zoom ins",
+   "0.5x slow pans"
+  ],
+  "transitions": [
+   "Whip pan",
+   "Glitch cut",
+   "Polaroid drop"
+  ],
+  "kinetic_type": "Pop-up words with heavy drop shadow"
+ },
+ "graphics": {
+  "layout": "Centered headline with background b-roll",
+  "type_treatment": "Distressed bold headers with clean subtitles",
+  "palette_mood": "Dark vintage horror"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Polaroids, paper notes, old TV set",
+  "lighting": "Cinematic moody red and orange glow",
+  "stop_motion_feel": "Subtle jittery frame rates",
+  "depth": "Multi-layer parallax stacking"
+ },
+ "sound": {
+  "music": "Dark ambient cinematic drone",
+  "sfx": "Whooshes, paper rustling, thunder claps",
+  "voice": "Deep mysterious narrator"
+ },
+ "script_structure": "hook > origin > evolution > modern twist > call to action",
+ "camera": "Handheld push-ins with quick whip pans",
+ "caption_style": "Minimal white sans-serif with black backing box",
+ "id": "ref-fDfIJjwfuKGL",
+ "name": "Spooky History Doc",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#E63946",
+  "text": "#F1FAEE",
+  "extra": [
+   "#FFB703",
+   "#1D3557"
+  ]
+ },
+ "fonts": {
+  "head": "Creepster",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "Rapid-fire 1-second cuts",
+ "signature": [
+  "Historical deep dive",
+  "Cinematic b-roll collage",
+  "Punchy kinetic text"
+ ],
+ "source": "reference reel DfIJjwfuKGL.mp4"
+}

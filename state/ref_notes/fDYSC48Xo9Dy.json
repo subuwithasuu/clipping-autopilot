@@ -1,0 +1,52 @@
+{
+ "src": "DYSC48Xo9Dy.mp4",
+ "name": "Missed Call Solution",
+ "notes": {
+  "hook_by_second": [
+   "Phone rings showing missed call on white background",
+   "Notification overlays multiply around the 3D phone",
+   "Text zooms in asking about missed pickups",
+   "Transition to solution features with glowing UI elements",
+   "Final payoff graphic showing continuous operation"
+  ],
+  "script_lines": [
+   "Your next customer is calling right now.",
+   "Every missed call is lost revenue.",
+   "Not anymore with automated booking.",
+   "Instant replies keep leads warm.",
+   "Twenty-four-seven availability means working while resting."
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   3.8,
+   5.1,
+   6.4,
+   7.5
+  ],
+  "palette_hexes": [
+   "#FFFFFF",
+   "#000000",
+   "#0066FF",
+   "#0F172A",
+   "#E2E8F0"
+  ],
+  "motion_types": [
+   "3D rotation",
+   "zoom punch",
+   "floating UI elements",
+   "kinetic text scale"
+  ],
+  "kinetic_text": "Words scale up and pop into frame sequentially with color highlights",
+  "sfx_and_music": "Ringtone fading into punchy electronic beat with whoosh transitions",
+  "why_viral": "Combines high-end 3D product visualization with an agonizing business pain point and an effortless solution"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "3D smartphone mockup on a clean white plane with incoming call notification",
+  "why": "Visualizes an immediate, highly relatable business anxiety instantly"
+ },
+ "script_structure": "hook > problem > agitation > solution > benefit > loop",
+ "transcript": ""
+}

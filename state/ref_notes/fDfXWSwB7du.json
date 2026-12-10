@@ -1,0 +1,57 @@
+{
+ "src": "DfXWSw-B7du.mp4",
+ "name": "Pixel Engine Explainer",
+ "notes": {
+  "hook_by_second": [
+   "Title card drops with core question",
+   "Engine spins showing triangular rotor",
+   "Slow-mo activation HUD appears",
+   "Chambers highlighted with colored dots",
+   "Combustion sequence explained visually"
+  ],
+  "script_lines": [
+   "How does a rotary engine work?",
+   "No pistons, just an off-center triangle spinning.",
+   "Three sealed chambers doing three jobs at once.",
+   "Watch the combustion cycles overlap.",
+   "Now let's floor it to max RPM."
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   3.8,
+   5.0,
+   6.5,
+   7.8,
+   9.1,
+   10.5,
+   12.0
+  ],
+  "palette_hexes": [
+   "#121424",
+   "#F7D84B",
+   "#FFFFFF",
+   "#E86A58",
+   "#63C580",
+   "#C879FF",
+   "#2E3250"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "slow-mo ramp",
+   "HUD pop",
+   "particle burst"
+  ],
+  "kinetic_text": "instant text box placement with subtle flicker",
+  "sfx_and_music": "heavy chiptune bassline with crisp mechanical pops",
+  "why_viral": "combines nostalgia of 8-bit art with satisfying engineering visualization and perfect pacing"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zoom into retro pixel engine with flashing RPM counter and bold question text",
+  "why": "Immediate visual engagement with retro style and a complex mechanical mystery"
+ },
+ "script_structure": "hook > mechanism > slowmo breakdown > acceleration payoff > loop",
+ "transcript": ""
+}

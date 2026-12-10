@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Empathy for vulnerable baby animals",
+  "curiosity_gap": "Why are the chicks shivering in the box?",
+  "open_loop": "How to properly set up heat and water",
+  "payoff_timing": "Delivered at the exact midpoint of setup explanation",
+  "retention_mechanics": "Pacing reveals mistake then immediate correction",
+  "social_proof": "Relatable pet care dilemma",
+  "shareable_because": "Teaches a clever lifehack for animal care"
+ },
+ "hook": {
+  "formula": "mistake_warning",
+  "first_3s": "Cardboard box with shivering chicks chirping loudly together",
+  "why": "Establishes immediate high stakes and visual distress to halt scrolling"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": "Constant medium pacing with punch zooms",
+  "transitions": "Hard cuts matched to voiceover beats",
+  "kinetic_type": "Pop-in words centered at bottom"
+ },
+ "graphics": {
+  "layout": "Centered isometric illustration inside box",
+  "type_treatment": "Bold white outline sans-serif subtitles",
+  "palette_mood": "Warm, cozy, animated illustration style"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Digital 2D animation mimicking paper craft",
+  "lighting": "Dynamic spotlight simulation from heat lamp",
+  "stop_motion_feel": "Subtle frame-by-frame wobble on characters",
+  "depth": "Isometric multi-plane composition"
+ },
+ "sound": {
+  "music": "Lo-fi cozy acoustic background beat",
+  "sfx": "Chirping sounds and water droplet cues",
+  "voice": "Calm, educational narrative voiceover"
+ },
+ "script_structure": "hook > problem > mistake > correction > payoff > loop",
+ "camera": "Fixed isometric shot with occasional zoom punches",
+ "caption_style": "Single centered words popping in sync with audio",
+ "id": "ref-fDfuQLnnOg9",
+ "name": "Chick Brooder Guide",
+ "colors": {
+  "bg": "#C29B78",
+  "accent": "#4A90E2",
+  "text": "#FFFFFF",
+  "extra": [
+   "#E5B887",
+   "#D96B43",
+   "#333333"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "Fast cuts every 1.5 to 2 seconds",
+ "signature": [
+  "Cozy 2D illustration style",
+  "Problem-solution narrative arc",
+  "Isometric pet care tips"
+ ],
+ "source": "reference reel Df_uQLnnOg9.mp4"
+}
