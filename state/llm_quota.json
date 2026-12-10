@@ -1,5 +1,13 @@
 {
  "2026-12-10": {
-  "gemini:ok": 17
+  "gemini:ok": 18,
+  "groq:429": 7,
+  "groq:ok": 4,
+  "groq:fail": 1,
+  "openrouter:429": 4,
+  "nvidia:fail": 3,
+  "nvidia:ok": 1,
+  "mistral:fail": 2,
+  "github:fail": 2
  }
 }
