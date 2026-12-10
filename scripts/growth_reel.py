@@ -95,15 +95,25 @@ SCRIPT: {json.dumps(sc)}""", CHECK_SCHEMA)
 
 
 def voice(text: str, wav: Path, cfg: dict) -> None:
+    """Kokoro with human pacing: phrase-split at commas/dashes, pause after commas (0.22 s) and sentences (0.38 s), questions slower + a longer beat,
+    per-phrase speed jitter around cfg speed (+-0.04), last phrase of a sentence 4% slower (falling delivery), 15 ms fades against clicks."""
     import numpy as np
+    import random
     import soundfile as sf
     from kokoro_onnx import Kokoro
     d = Path(os.environ.get("KOKORO_DIR", Path.home() / "tools" / "kokoro"))
     k = Kokoro(str(d / "kokoro-v1.0.onnx"), str(d / "voices-v1.0.bin"))
+    v = cfg["voice"]; base = float(v["speed"]); rnd = random.Random(len(" ".join(text)))
     parts, sr = [], 24000
     for line in text:
-        s, sr = k.create(line, voice=cfg["voice"]["kokoro_voice"], speed=cfg["voice"]["speed"], lang="en-us")
-        parts += [s, np.zeros(int(sr * 0.18), dtype=s.dtype)]
+        ph = [x.strip() for x in re.split(r"(?<=[,;:])\s+|\s+[-\u2014]\s+", line) if x.strip()]
+        for j, p in enumerate(ph):
+            last = j == len(ph) - 1
+            sp = base + rnd.uniform(-0.04, 0.04) - (0.04 if last else 0) - (0.03 if p.endswith("?") else 0)
+            s, sr = k.create(p, voice=v["kokoro_voice"], speed=sp, lang="en-us")
+            f = int(sr * 0.015); s = s.copy(); s[:f] *= np.linspace(0, 1, f); s[-f:] *= np.linspace(1, 0, f)
+            pause = (0.42 if p.endswith("?") else 0.38) if last else 0.22
+            parts += [s, np.zeros(int(sr * pause), dtype=s.dtype)]
     sf.write(str(wav), np.concatenate(parts), sr)
 
 
