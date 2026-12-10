@@ -165,7 +165,7 @@ def beat_html(b: dict, k: int) -> str:
         return (f'<div class="o3"><div class="o3obj" style="background-image:url(obj3d/{esc(b.get("object", "chip"))}.png)"></div>'
                 + (f'<div class="o3obj o3b" style="background-image:url(obj3d/{esc(b["object2"])}.png)"></div>' if b.get("object2") else "") + f'<div class="o3sh"></div>'
                 + (f'<div class="o3m" style="background-image:url(obj3d/{esc(b["mascot"])}.png)"></div>' if b.get("mascot") else "")
-                + f'<div class="o3tag">// {esc(b.get("scene") or "scene")} / {esc(b.get("object", ""))}</div><div class="big">{accent_html(b.get("text"), b.get("accent_word"))}</div></div>')
+                + f'<div class="big">{accent_html(b.get("text"), b.get("accent_word"))}</div></div>')
     if t == "stat":
         return (f'<div class="stat">{kick}<div class="ring"><svg viewBox="0 0 200 200"><circle class="track" cx="100" '
                 f'cy="100" r="88"/><circle class="fill" cx="100" cy="100" r="88"/></svg></div>'
