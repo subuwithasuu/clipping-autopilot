@@ -1027,5 +1027,44 @@
   "first_2s": "",
   "headline_pattern": "",
   "refs": "style_bible technique catalogue"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "paper_craft_parallax",
+  "animation_idea": "Multi-plane paper cutouts slide and scale with subtle drop-shadow shifts when the script reveals a foundational mechanism or historical proof point. GSAP power2.out moves each layer at varied speeds to create authentic tactile depth.",
+  "look": "Warm vintage paper textures, cardboard brown, aged cream, and matte ink black with deep soft drop shadows.",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Mirrors the 'Retail Store Secret' and 'Historical Brand Origin' recipes which rely on tactile paper craft, layered multi-plane cards, and stop-motion physical shifts."
+ },
+ {
+  "date": "2026-12-10",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "kinetic_word_storm",
+  "animation_idea": "Words pop in word-by-word with energetic bounce easing (back.out) and highlight boxes snap onto key action verbs or statistics as they are spoken. Triggers rapid pacing during scaling proofs and problem escalation beats.",
+  "look": "Bold heavy sans-serif typography with high-contrast colored selection box highlights and vibrant blue or yellow background cards.",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Copies the aggressive kinetic type pop-in, highlight boxes, and rapid word-by-word speed ramps found across the tech, wealth paradox, and wildlife outlier reels."
+ },
+ {
+  "date": "2026-12-10",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "isometric_camera_orbit",
+  "animation_idea": "A continuous smooth 3D camera push-in and periodic whip pan glides across isometric UI overlays, floating diagrams, and structured data nodes. Driven by script transitions between scale proofs and budget breakdowns.",
+  "look": "Dark sci-fi tech or corporate investigative palette featuring deep blues, golds, and crisp vector lines with subtle glowing highlights.",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Fulfills the 'Tech Megaproject Breakdown' and '3D Explainer Breakdown' recipes that rely on continuous camera glides, whip pans, and isometric simulations."
  }
 ]

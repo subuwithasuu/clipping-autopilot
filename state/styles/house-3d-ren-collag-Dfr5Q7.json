@@ -1,0 +1,36 @@
+{
+ "id": "house-3d-ren-collag-Dfr5Q7",
+ "name": "House: 3D Render CGI Motion + Collage Cutout + 2-Stroke Engine Lab",
+ "colors": {
+  "bg": "#FFEBF5",
+  "accent": "#D32F2F",
+  "text": "#ffff00",
+  "extra": [
+   "#FF9A8B",
+   "#F5E6FF",
+   "#A0C4FF"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Special Elite"
+ },
+ "easing": [
+  "power3.out",
+  "expo.out",
+  "back.out",
+  "steps(1, end)"
+ ],
+ "pace": "cuts every 0.8\u202fs, snappy",
+ "caption_style": "Bold constructivist diagonal, rough edges",
+ "signature": [
+  "soft pastel PBR materials",
+  "cloner wave with squash\u2011stretch",
+  "shallow depth\u2011of\u2011field glow",
+  "White scissor-edge cutouts on paper",
+  "Halftone texture overlay on elements"
+ ],
+ "source": "mix of 3d-render, collage, ref-Dfr5Q73BsNS",
+ "variant_week": "2026-W50",
+ "created": "2026-12-10T05:49:57+00:00"
+}
