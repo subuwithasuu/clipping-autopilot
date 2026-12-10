@@ -261,7 +261,7 @@ html, body { margin: 0; background: #070b18; }
 .o3 { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; margin-top: -420px; }       /* keep the caption above the bottom 20% safe zone */
 .o3obj { width: 540px; height: 540px; background-size: 2160px 2160px; background-repeat: no-repeat; filter: hue-rotate(calc(-1 * var(--hr, 0deg))) drop-shadow(0 30px 40px rgba(0,0,0,.45)); }   /* the scene hue-rotate must not recolour the 3D object */
 .o3b { position: absolute; width: 300px; height: 300px; background-size: 1200px 1200px; right: -90px; bottom: 90px; }
-.o3m { position: absolute; left: -400px; bottom: -80px; width: 560px; height: 560px; background-size: 2240px 2240px; z-index: 3; filter: hue-rotate(calc(-1 * var(--hr, 0deg))) drop-shadow(0 24px 30px rgba(0,0,0,.5)); }
+.o3m { position: absolute; left: -330px; bottom: -150px; width: 700px; height: 700px; background-size: 2800px 2800px; z-index: 3; filter: hue-rotate(calc(-1 * var(--hr, 0deg))) drop-shadow(0 24px 30px rgba(0,0,0,.5)); }
 .o3tag { font: 700 26px LatoBlack, sans-serif; letter-spacing: 4px; color: #bfe9ff; text-transform: uppercase; margin-top: 14px; padding: 4px 14px; border: 2px solid rgba(191,233,255,.6); border-radius: 6px; }
 .o3sh { width: 380px; height: 36px; margin-top: -30px; border-radius: 50%; background: radial-gradient(ellipse, rgba(0,0,0,.5), transparent 70%); }
 .o3 .big { font-family: Anton; font-size: 58px; line-height: 1.05; text-transform: uppercase; max-width: 860px; margin-top: -10px; padding: 14px 30px; border-radius: 20px; border-left: 10px solid #fbbf24; margin-top: 8px; background: rgba(8,10,26,.68); text-shadow: 0 3px 10px rgba(0,0,0,.6); text-align: center; }
@@ -390,7 +390,7 @@ B.forEach((b, k) => {
     tl.to(st, { f: 6.28 * turns, duration: Math.max(len, 0.6), ease: "none", onUpdate: () => {   // sway +-45 deg around face-on (frame 0), never edge-on
       const i = (16 + Math.round(Math.sin(st.f) * 2)) % 16, sz = 540;
       ob.style.backgroundPosition = (-(i % 4) * sz) + "px " + (-Math.floor(i / 4) * sz) + "px";
-      const mo = s.querySelector(".o3m"); if (mo) { const k = (16 + Math.round(Math.sin(st.f * 0.8) * 2)) % 16; mo.style.backgroundPosition = (-(k % 4) * 560) + "px " + (-Math.floor(k / 4) * 560) + "px"; }
+      const mo = s.querySelector(".o3m"); if (mo) { const k = (16 + Math.round(Math.sin(st.f * 0.8) * 2)) % 16; mo.style.backgroundPosition = (-(k % 4) * 700) + "px " + (-Math.floor(k / 4) * 700) + "px"; }
       const o2 = s.querySelector(".o3b"); if (o2) { const j = (16 - Math.round(Math.sin(st.f) * 2)) % 16; o2.style.backgroundPosition = (-(j % 4) * 300) + "px " + (-Math.floor(j / 4) * 300) + "px"; } } }, t0);
     tl.fromTo(ob, { y: -6 }, { y: 18, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: Math.ceil(len / 1.1) }, t0 + 0.55);
     const mm = s.querySelector(".o3m");
