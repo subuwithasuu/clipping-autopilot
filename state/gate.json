@@ -134,5 +134,101 @@
   },
   "fails": [],
   "pass": true
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 18.8,
+   "hard_cuts_per_10s": 4.3,
+   "motion_mean": 2.189,
+   "win05_p10": 0.143,
+   "events_per_s": 0.85,
+   "static_windows": 0,
+   "hook_ratio": 0.12,
+   "dead_air_max": 0.69
+  },
+  "fails": [
+   "hook motion ratio 0.12 < 0.51"
+  ],
+  "pass": false
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 18.8,
+   "hard_cuts_per_10s": 4.3,
+   "motion_mean": 2.206,
+   "win05_p10": 0.18,
+   "events_per_s": 0.8,
+   "static_windows": 0,
+   "hook_ratio": 0.19,
+   "dead_air_max": 0.69
+  },
+  "fails": [
+   "hook motion ratio 0.19 < 0.51"
+  ],
+  "pass": false
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 18.8,
+   "hard_cuts_per_10s": 4.8,
+   "motion_mean": 2.249,
+   "win05_p10": 0.182,
+   "events_per_s": 0.85,
+   "static_windows": 0,
+   "hook_ratio": 0.5,
+   "dead_air_max": 0.69
+  },
+  "fails": [
+   "hook motion ratio 0.5 < 0.51"
+  ],
+  "pass": false
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 18.8,
+   "hard_cuts_per_10s": 4.8,
+   "motion_mean": 2.274,
+   "win05_p10": 0.19,
+   "events_per_s": 0.9,
+   "static_windows": 0,
+   "hook_ratio": 0.62,
+   "dead_air_max": 0.69
+  },
+  "fails": [],
+  "pass": true
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 18.8,
+   "hard_cuts_per_10s": 4.8,
+   "motion_mean": 2.263,
+   "win05_p10": 0.136,
+   "events_per_s": 0.9,
+   "static_windows": 0,
+   "hook_ratio": 0.63,
+   "dead_air_max": 0.69
+  },
+  "fails": [],
+  "pass": true
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 18.8,
+   "hard_cuts_per_10s": 4.8,
+   "motion_mean": 0.76,
+   "win05_p10": 0.138,
+   "events_per_s": 0.53,
+   "static_windows": 0,
+   "hook_ratio": 1.86,
+   "dead_air_max": 0.69
+  },
+  "fails": [],
+  "pass": true
  }
 ]

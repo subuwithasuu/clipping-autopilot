@@ -442,7 +442,8 @@
    "result": "growth_20261210-1307 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Increase the contrast and scale of the background grid lines to add more visual depth to the 3D environments.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run local"
   },
   {
    "at": "2026-12-10T13:14+00:00",
