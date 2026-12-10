@@ -13,6 +13,6 @@ niche_topics:               # evergreen, factual, on-brand (the page promise: bu
 use_rising_topics: true     # angle a reel on a rising topic from state/topics.json when it fits the niche
 cta: "Follow @scalemindsetdaily for one business idea a day."
 hashtags_max: 5
-voice: { kokoro_voice: am_michael, speed: 1.12 }
+voice: { engine: edge, edge_voice: en-US-AndrewMultilingualNeural, edge_rate: "+6%", kokoro_voice: am_michael, speed: 1.12 }   # edge = owner-approved fallback 2026-12-10, growth account only; falls back to Kokoro
 length_seconds: { min: 18, max: 35 }
 comment_replies: { enabled: true, max_per_run: 15, skip_if_contains: ["http", "dm me", "promo", "collab"] }

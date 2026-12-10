@@ -41,3 +41,6 @@ Any failure class must be fixed at the root AND guarded in the same pass (indepe
 
 ## Owner exception: Instagram reference-reel downloads (2026-12-10)
 Owner approved in chat (dialog answer "Yes, approve"): download PUBLIC Instagram reels the owner lists in state/ref_reels.txt, no login, no cookies, read-only, from the Mac's own connection, 480p, first 75 s. Config ref_instagram_fetch: true. Third-party reel files are never committed (repo is public); only paraphrased notes/recipes are. Reels that need a login are skipped, not worked around.
+
+## Owner exception: Edge TTS for the growth voice (2026-12-10)
+Owner typed in chat: use Edge TTS (en-US-AndrewMultilingualNeural) for the GROWTH account voice only, as a fallback until a human voice is found. Unofficial Microsoft endpoint via the `edge-tts` package; never for campaign clips (those keep the campaign's original audio). Config growth.yaml voice.engine; falls back to Kokoro on failure.

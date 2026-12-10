@@ -23,6 +23,7 @@ import os
 import random
 import re
 import subprocess
+import time
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -98,7 +99,38 @@ problems but keep ok=true. Mark ok=true when every named source and number is re
 SCRIPT: {json.dumps(sc)}""", CHECK_SCHEMA)
 
 
+def voice_edge(text: list, wav: Path, cfg: dict) -> bool:
+    """Owner-approved (2026-12-10, typed in chat) fallback for the GROWTH account voice only: Microsoft Edge neural voice via edge-tts. False -> caller uses Kokoro."""
+    try:
+        import asyncio
+        import edge_tts
+        import numpy as np
+        import soundfile as sf
+        v = cfg["voice"]; parts, sr = [], 24000
+
+        async def one(line, mp3):
+            await edge_tts.Communicate(line, v.get("edge_voice", "en-US-AndrewMultilingualNeural"), rate=v.get("edge_rate", "+6%")).save(mp3)
+        for i, line in enumerate(text):
+            mp3 = str(wav) + f".{i}.mp3"
+            for att in range(4):                       # the endpoint is flaky (close code 1006): retry before falling back
+                try:
+                    asyncio.run(one(line, mp3)); break
+                except Exception:
+                    if att == 3: raise
+                    time.sleep(2 * (att + 1))
+            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ar", str(sr), "-ac", "1", mp3 + ".wav"], check=True)
+            s, _ = sf.read(mp3 + ".wav", dtype="float32")
+            parts += [s, np.zeros(int(sr * (0.42 if line.rstrip().endswith("?") else 0.3)), dtype="float32")]
+        sf.write(str(wav), np.concatenate(parts), sr)
+        return True
+    except Exception as e:  # noqa: BLE001
+        print("edge-tts failed, using Kokoro:", str(e)[:120])
+        return False
+
+
 def voice(text: str, wav: Path, cfg: dict) -> None:
+    if cfg["voice"].get("engine") == "edge" and voice_edge(text, wav, cfg):
+        return
     """Kokoro with human pacing: phrase-split at commas/dashes, pause after commas (0.22 s) and sentences (0.38 s), questions slower + a longer beat,
     per-phrase speed jitter around cfg speed (+-0.04), last phrase of a sentence 4% slower (falling delivery), 15 ms fades against clicks."""
     import numpy as np
