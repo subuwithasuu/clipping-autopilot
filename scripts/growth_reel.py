@@ -57,7 +57,10 @@ def recent_topics(n=30) -> list[str]:
     return [x["topic"] for x in q[-n:]]
 
 
-def write_script(client, cfg: dict, avoid: str = "") -> dict:
+ANGLES = ["a counter-intuitive myth-bust", "a one-person story with a dollar figure", "a surprising number the viewer can picture", "a before/after contrast", "a mistake that costs money", "a rule of three with a twist", "a named study or company case"]
+
+
+def write_script(client, cfg: dict, avoid: str = "", angle: str = "") -> dict:
     from knowledge import digest
     import ref_learn
     from pick_moments import ask
@@ -81,7 +84,8 @@ example or number, the payoff, last line loops back to the hook. Plain spoken En
 facts = every factual claim with a real, well-known source (study author+year, book, company filing). Use ONLY
 widely established facts; if unsure, leave it out. caption = 1-2 lines + the CTA "{cfg['cta']}".
 hashtags = {cfg['hashtags_max']} targeted ones (no #fyp/#viral).
-{avoid}"""
+{avoid}
+ANGLE for this draft: {angle or 'your choice'}. EVERY spoken line must be 4-8 words (count them); the hook line opens with a specific number, name or contradiction, never 'Why' or 'How'."""
     return ask(client, prompt, SCRIPT_SCHEMA)
 
 
@@ -173,7 +177,7 @@ def main() -> int:
         cands = []
         for i in range(5):
             try:
-                c = write_script(client, cfg, avoid)
+                c = write_script(client, cfg, avoid, random.choice(ANGLES) + f' (draft {rnd}.{i})')
                 r = script_score.score(client, c, f"{work.name}-r{rnd}-{i}")
             except Exception as e:  # noqa: BLE001
                 print(f"script candidate failed: {str(e)[:100]}"); continue

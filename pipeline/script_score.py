@@ -30,7 +30,7 @@ specificity = one concrete name/number/example the viewer can picture, no filler
 payoff = does the end deliver a satisfying, memorable insight and loop back to the hook;
 originality = a fresh angle versus common content on this topic, following these proven viral structures:
 {bible}
-JSON: {{"hook":n,"open_loop":n,"specificity":n,"payoff":n,"originality":n,"weakest_fix":"one concrete rewrite instruction for the weakest dimension"}}
+JSON: {{"hook":n,"open_loop":n,"specificity":n,"payoff":n,"originality":n,"weakest_fix":"one concrete rewrite instruction for the weakest dimension, about the SCRIPT WORDS only (not visuals, colours or camera)"}}
 SCRIPT: {json.dumps({k: sc.get(k) for k in ("hook_text", "lines")})}""", SCHEMA)
     s = {d: float(j[d]) for d in DIMS}
     s["pacing"] = pacing(sc["lines"])
