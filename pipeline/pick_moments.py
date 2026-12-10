@@ -104,7 +104,9 @@ def _ask(client, prompt, schema):
     if time.time() - _T0 > BUDGET_S:
         raise SystemExit(f"LLM time budget ({BUDGET_S}s) used up")
     print(f"  [{time.time() - _T0:.0f}s] ask", file=sys.stderr, flush=True)
-    if os.environ.get("LLM_LOCAL_ONLY") and isinstance(prompt, str):      # Mac-only: no cloud quota used
+    if os.environ.get("LLM_LOCAL_ONLY"):                                   # Mac-only: no cloud quota used
+        if not isinstance(prompt, str):
+            raise SystemExit("LLM_LOCAL_ONLY: only text prompts can run locally")
         return ask_local(prompt, schema)
     if isinstance(prompt, str):                 # tier 1: OmniRoute (skipped silently if no key / not reachable)
         try:
