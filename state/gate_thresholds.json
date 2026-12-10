@@ -1,9 +1,42 @@
 {
- "cut_interval_max": 4.0,
  "motion_mean_min": 0.689,
+ "win05_p10_min": 0.116,
+ "events_per_s_min": 0.2,
  "static_windows_max": 1,
  "hook_ratio_min": 0.51,
  "dead_air_max": 0.76,
  "n_refs": 74,
- "note": "cut gate loose (4 s): ffmpeg scene-score under-detects continuous camera moves in refs (p90 30 s)"
+ "dist": {
+  "motion_mean": [
+   0.689,
+   1.575,
+   2.367
+  ],
+  "win05_p10": [
+   0.116,
+   0.401,
+   1.083
+  ],
+  "events_per_s": [
+   0.203,
+   0.515,
+   0.664
+  ],
+  "hook_ratio": [
+   0.507,
+   1.19,
+   2.249
+  ],
+  "hard_cuts_per_10s": [
+   0.0,
+   1.15,
+   7.91
+  ],
+  "dead_air_max": [
+   0.0,
+   0.0,
+   0.757
+  ]
+ },
+ "note": "p10/p50/p90 over all refs; no hard-cut gate (refs use continuous motion)"
 }

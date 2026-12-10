@@ -27,11 +27,13 @@ def measure(mp4: str, maxdur: float = 60) -> dict:
         prev = g; t += 0.2
     e = np.array(e) if e else np.zeros(1)
     win = [float(e[i:i + 5].mean()) for i in range(0, max(len(e) - 4, 1), 5)]       # 1 s windows
+    w05 = [float(e[i:i + 3].mean()) for i in range(0, max(len(e) - 2, 1), 3)]       # ~0.6 s windows
+    med = float(np.median(e)) or 1e-6; events = int(sum(1 for a, b, c in zip(e, e[1:], e[2:]) if b > 1.8 * med and b >= a and b >= c))   # motion peaks (object/caption/camera events)
     r = subprocess.run(["ffmpeg", "-i", mp4, "-t", str(maxdur), "-vf", "select='gt(scene,0.25)',metadata=print", "-an", "-f", "null", "-"], capture_output=True, text=True).stderr
     cuts = len(re.findall(r"pts_time", r))
     s = subprocess.run(["ffmpeg", "-i", mp4, "-t", str(maxdur), "-af", "silencedetect=n=-38dB:d=0.25", "-vn", "-f", "null", "-"], capture_output=True, text=True).stderr
     dead = [float(x) for x in re.findall(r"silence_duration: ([\d.]+)", s)]
-    return {"dur": round(dur, 1), "cut_interval": round(dur / (cuts + 1), 2), "motion_mean": round(float(e.mean()), 3), "motion_min_window": round(min(win), 3),
+    return {"dur": round(dur, 1), "hard_cuts_per_10s": round(cuts / max(dur, 1) * 10, 1), "motion_mean": round(float(e.mean()), 3), "win05_p10": round(float(np.percentile(w05, 10)), 3), "events_per_s": round(events / max(dur, 1), 2),
             "static_windows": sum(1 for w in win if w < 0.05), "hook_ratio": round(float(e[:7].mean() / max(e.mean(), 1e-6)), 2), "dead_air_max": round(max(dead, default=0), 2)}
 
 
@@ -42,16 +44,18 @@ def calibrate() -> int:
         except Exception as ex: print(f.stem, ex, file=sys.stderr)
     (ROOT / "state" / "gate_refs.json").write_text(json.dumps(ms, indent=1))
     P = lambda k, q: float(np.percentile([m[k] for m in ms.values()], q))      # noqa: E731
-    th = {"cut_interval_max": round(P("cut_interval", 90), 2), "motion_mean_min": round(P("motion_mean", 10), 3), "static_windows_max": int(P("static_windows", 90)),
-          "hook_ratio_min": round(P("hook_ratio", 10), 2), "dead_air_max": round(max(P("dead_air_max", 90), 0.25), 2), "n_refs": len(ms)}
+    th = {"motion_mean_min": round(P("motion_mean", 10), 3), "win05_p10_min": round(P("win05_p10", 10), 3), "events_per_s_min": round(P("events_per_s", 10), 2), "static_windows_max": int(P("static_windows", 90)),
+          "hook_ratio_min": round(P("hook_ratio", 10), 2), "dead_air_max": round(max(P("dead_air_max", 90), 0.25), 2), "n_refs": len(ms),
+          "dist": {k: [round(P(k, q), 3) for q in (10, 50, 90)] for k in ("motion_mean", "win05_p10", "events_per_s", "hook_ratio", "hard_cuts_per_10s", "dead_air_max")}, "note": "p10/p50/p90 over all refs; no hard-cut gate (refs use continuous motion)"}
     TH.write_text(json.dumps(th, indent=1)); print(th)
     return 0
 
 
 def check(mp4: str) -> int:
     th = json.loads(TH.read_text()); m = measure(mp4); fails = []
-    if m["cut_interval"] > th["cut_interval_max"]: fails.append(f"cut interval {m['cut_interval']}s > {th['cut_interval_max']}s (too static)")
     if m["motion_mean"] < th["motion_mean_min"]: fails.append(f"motion energy {m['motion_mean']} < {th['motion_mean_min']}")
+    if m["win05_p10"] < th["win05_p10_min"]: fails.append(f"0.6 s motion floor {m['win05_p10']} < {th['win05_p10_min']}")
+    if m["events_per_s"] < th["events_per_s_min"]: fails.append(f"change events/s {m['events_per_s']} < {th['events_per_s_min']}")
     if m["static_windows"] > th["static_windows_max"]: fails.append(f"{m['static_windows']} static 1 s windows > {th['static_windows_max']}")
     if m["hook_ratio"] < th["hook_ratio_min"]: fails.append(f"hook motion ratio {m['hook_ratio']} < {th['hook_ratio_min']}")
     if m["dead_air_max"] > th["dead_air_max"]: fails.append(f"dead air {m['dead_air_max']}s > {th['dead_air_max']}s")
