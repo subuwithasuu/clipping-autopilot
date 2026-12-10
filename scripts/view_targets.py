@@ -42,6 +42,7 @@ w = [o["avg_watch_ms"] for o in out if o["avg_watch_ms"]]
 lever = "distribution: most posts stop at 100-250 views = fresh-account test pool; first lever = posting slot (17:00-21:00 IST) + niche consistency, test ONE slot change per week" \
     if med and max(med.values()) < 1000 else "content: reach exists, optimise hook retention (avg watch vs length)"
 lines += ["", f"Avg watch median {int(st.median(w)) if w else 'n/a'} ms; posts with reach<50% of views: {len(low_reach)}", f"Biggest lever (one cause, one change): {lever}",
+          "Baseline note (owner, 2026-12-10): scalemindsetdaily YouTube shows boxabl clips at 520-686 views, 5-100 on others: boxabl on YT is the best-known own baseline.",
           "Rule: never fake views, no bots, no duplicate-detection evasion; one variable per A/B slot."]
 (ROOT / "state" / "view_diagnosis.md").write_text("\n".join(lines) + "\n")
 (ROOT / "state" / "view_targets.json").write_text(json.dumps({"median": med, "items": out[-60:], "lever": lever}, indent=1))

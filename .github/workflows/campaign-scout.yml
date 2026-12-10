@@ -1,0 +1,21 @@
+name: Campaign clip scout
+# Weekly (Mon 07:00 UTC): public YouTube clips of each campaign by marker (official Data API), top 10 per campaign. No Claude.
+on:
+  workflow_dispatch: {}
+  schedule: [{cron: "0 7 * * 1"}]
+permissions:
+  contents: write
+concurrency: {group: repo-write, cancel-in-progress: false}
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/campaign_scout.py
+        env: {YOUTUBE_API_KEY: "${{ secrets.YOUTUBE_API_KEY }}"}
+      - name: Save
+        run: |
+          git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
+          git add state/campaign_scout
+          git diff --cached --quiet || { git commit -qm "Campaign clip scout"; git pull -q --rebase -X theirs --autostash && git push -q; }
