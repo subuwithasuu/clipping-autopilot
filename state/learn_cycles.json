@@ -1,0 +1,23 @@
+[
+ {
+  "at": "2026-12-10T04:21+00:00",
+  "reels_studied": 87,
+  "new_reels": 87,
+  "catalogue": 12,
+  "rules": 10,
+  "beats_built": 16,
+  "techniques_queued": [
+   "paper_craft_layer_unfold",
+   "vertical_climbing_race_track",
+   "underground_cross_section_reveal",
+   "layered_paper_craft_unfold",
+   "vertical_climbing_lanes_race",
+   "cross_section_floor_reveal"
+  ],
+  "score_mean_7d": 5.77,
+  "score_mean_prev_7d": null,
+  "scored_reels_7d": 14,
+  "trend": "first window",
+  "reverted": ""
+ }
+]

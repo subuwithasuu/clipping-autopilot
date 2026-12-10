@@ -294,6 +294,7 @@ def main() -> int:
         step("youtube_backfill", yt_backfill, res)
     if browser_ok:                                                      # owner's reference reels: download new links with the Mac's own IP (cloud IPs get bot checks), the cloud analyses them
         step("ref_fetch", lambda: (sh([PY, "scripts/ref_intake.py", "fetch"], timeout=900).stdout.strip().splitlines() or ["-"])[-1][:160], res)
+    step("ref_analyse", lambda: (sh([PY, "scripts/ref_intake.py", "run"], timeout=2400, env={**os.environ, "REF_INBOX_ONLY": "1", "REF_BATCH": "15"}).stdout.strip().splitlines() or ["-"])[-1][:160], res)   # learning loop: downloaded reels -> notes/recipes (JSON only)
     if sw.get("campaign_scout", True) and browser_ok:
         step("discover", discover_daily, res)
         step("new_campaign_rules", lambda: (sh([PY, "scripts/cr_helper.py", "rules"], timeout=1200).stdout.strip()
