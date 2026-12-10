@@ -48,5 +48,7 @@ def bind(segments: list[dict]) -> tuple[int, int]:
         sec = {"coin": "arrow", "tower": "arrow", "chip": "chart", "rocket": "tower", "bulb": "question", "brain": "bulb"}.get(pick) or next((c for c in ("arrow", "gear", "chart", "shield") if c in have and c != pick), None)
         scn = next((sn for w in words for sn, tg in SCENES.items() if w in tg.split() and sn in hs and sn not in sused[-1:]), None) or next((sn for sn in sorted(hs) if sn not in sused[-2:]), None)
         sused.append(scn)
+        if "person" in have and (tot % 5) in (2, 4):          # mascot in ~40% of beats: pointing at questions/'you', waving otherwise
+            sec = "pointer" if ("?" in txt or "you" in words) and "pointer" in have else "person"
         b.clear(); b.update({"type": "obj3d", "scene": scn, "object": pick, "object2": sec if sec in have else None, "text": label[:60]})
     return n, tot
