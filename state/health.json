@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-10T15:01+00:00",
+ "checked": "2026-12-10T22:01+00:00",
  "where": "github",
  "ok": false,
  "issues": [
   {
-   "id": "llm-exhausted",
+   "id": "mac-helper-silent",
    "who": "you",
-   "title": "Every free AI provider is out of quota",
-   "detail": "None; groq failed: HTTP 429: b'{\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `or; groq failed: HTTP 429: b'{\"error\":{\"message\":\"Rate limit reached for model `qwe",
-   "fix": "Wait for the daily quota reset, or add another free key (scripts/owner_setup.zsh)"
+   "title": "Mac offline or asleep",
+   "detail": "Mac was offline or asleep since 21:14 IST (6.3 h of the 16:30-04:30 window with no sign of life)",
+   "fix": "Open the lid, plug in the charger and check Wi-Fi. Nothing to type: the helper restarts itself within 30 min and this issue closes itself."
   },
   {
    "id": "youtube-upload",
@@ -23,6 +23,13 @@
    "title": "1 item(s) waiting 4+ days in draft_queue.json",
    "detail": "jason-wojo_2B4NCIx-E18_1704",
    "fix": "Check the posting task runs (Scheduled > clipping-post-approved) and Content Rewards draft status"
+  },
+  {
+   "id": "wf-post-clip.yml",
+   "who": "auto",
+   "title": "Workflow 'Post clip now' failed",
+   "detail": "run 48604975025 at 2026-12-10T17:30:24Z",
+   "fix": "gh run view 48604975025 --log-failed, then fix"
   },
   {
    "id": "unsubmitted-links",
