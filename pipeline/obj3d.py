@@ -41,7 +41,7 @@ def bind(segments: list[dict]) -> tuple[int, int]:
         if pick is None:
             continue
         used.append(pick); n += 1
-        label = txt.strip()
+        label = str(b.get("text") or "").strip()
         if b.get("type") == "stat" and b.get("value") is not None:
             from hf_panel import fmt_value
             label = f"{fmt_value(b.get('value'), b.get('prefix'), b.get('suffix'))} {b.get('text') or ''}".strip()
@@ -50,5 +50,5 @@ def bind(segments: list[dict]) -> tuple[int, int]:
         sused.append(scn)
         if "person" in have and (tot % 5) in (2, 4):          # mascot in ~40% of beats: pointing at questions/'you', waving otherwise
             sec = "pointer" if ("?" in txt or "you" in words) and "pointer" in have else "person"
-        b.clear(); b.update({"type": "obj3d", "scene": scn, "object": pick, "object2": sec if sec in have else None, "text": label[:60]})
+        b.clear(); b.update({"type": "obj3d", "scene": scn, "object": pick, "object2": sec if sec in have else None, "text": (label if len(label) <= 38 else label[:38].rsplit(" ", 1)[0])})
     return n, tot

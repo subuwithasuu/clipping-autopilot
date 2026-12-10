@@ -132,7 +132,7 @@ def words_of(wav: Path) -> list[dict]:
     for s in segs:
         for w in s.words or []:
             t = w.word.strip()
-            if out and (t.startswith("-") or out[-1]["w"].endswith("-")):      # whisper splits "pre-installed" into "pre" "-installed": caption showed 'PRE -INSTALLED' (QC fail)
+            if out and (t.startswith("-") or out[-1]["w"].endswith("-") or (len(t) > 1 and t[0] in ",.%" and t[1].isdigit())):      # whisper splits "pre-installed" into "pre" "-installed": caption showed 'PRE -INSTALLED' (QC fail)
                 out[-1]["w"] += t; out[-1]["e"] = round(w.end, 3); continue
             out.append({"i": len(out), "w": t, "s": round(w.start, 3), "e": round(w.end, 3)})
     return out
