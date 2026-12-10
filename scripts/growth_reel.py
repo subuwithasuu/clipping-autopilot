@@ -192,7 +192,9 @@ def main() -> int:
         if best and best[0][0] >= script_score.THRESHOLD:
             break
         if best:
-            avoid = f"The best draft so far scored {best[0][0]}/10 ('{best[0][1]['hook_text']}'). Editor's instruction: {best[0][2]['fix']} Write 5 clearly STRONGER drafts."
+            b = best[0][1]            # round 2 = targeted rewrite of the best draft with the editor's fix (fresh drafts plateau at ~7)
+            avoid = (f"REWRITE THIS DRAFT (scored {best[0][0]}/10; hook {b['hook_text']!r}; lines {b['lines']}) keeping its topic and facts. Editor's instruction: {best[0][2]['fix']} "
+                     "Make the weakest part sharper: a concrete name/number, a memorable payoff that loops back to the hook. Lines stay 4-8 words.")
     for tot, c, r in best:                     # highest first; the first that passes the fact check wins
         chk = fact_check(client, c)
         print(f"script {tot}/10: {c['hook_text']} -> {'OK' if chk['ok'] else chk['problems']}")
