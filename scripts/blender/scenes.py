@@ -100,6 +100,32 @@ def town(far, near):
 skyline = city      # original night skyline stays as its own scene
 if os.path.exists(os.path.join(PACK, "road-straight.glb")): city = town      # nicer pieces when the pack is cached
 
+def putf(coll, pack, name, x, y, z=0, rz=0, sc=1.0):
+    """FBX piece from work/packs/<pack> (Kenney CC0), alpha forced opaque."""
+    before = set(bpy.data.objects)
+    bpy.ops.import_scene.fbx(filepath=os.path.expanduser(f"~/pro edit/clipping-autopilot/work/packs/{pack}/{name}.fbx"))
+    new = [o for o in bpy.data.objects if o not in before]
+    bpy.ops.object.empty_add(location=(x, y, z)); e = bpy.context.object; e.rotation_euler = (0, 0, math.radians(rz)); e.scale = (sc, sc, sc); mv(e, coll)
+    for o in new:
+        if o.type == "MESH":
+            for m in o.data.materials:
+                for n in m.node_tree.nodes:
+                    if n.type == "BSDF_PRINCIPLED": n.inputs["Alpha"].default_value = 1.0
+        if o.parent is None: o.parent = e
+        mv(o, coll)
+    return e
+def moonbase(far, near):
+    sky("#02030d", "#2b2f6b"); ground(far, "#6b6f85")
+    r = random.Random(21)
+    for i in range(-5, 6):
+        for j in range(0, 9):
+            putf(far, "kenney_space", "groundTileRough", i * 4.0, 2 + j * 4.0, 0, 0, 2.0)
+    for k in range(14):
+        putf(far, "kenney_space", r.choice(["rocks", "rocksTall", "rocksOre", "crater", "craterLarge"]), r.uniform(-9, 9), r.uniform(5, 30), 0, r.uniform(0, 360), 2.4)
+    putf(far, "kenney_space", "stationLarge", -7, 24, 0, 160, 3.0); putf(far, "kenney_space", "satelliteDishLarge", 8, 18, 0, 200, 2.6); putf(far, "kenney_space", "spaceCraft3", 1, 20, 0, 180, 3.2)
+    for k in range(5): putf(far, "kenney_space", "meteorFull", r.uniform(-12, 12), r.uniform(22, 40), r.uniform(7, 16), r.uniform(0, 360), 2.5)
+    putf(near, "kenney_space", "astronaut", 3.2, 2.0, 0, 200, 2.2); putf(near, "kenney_space", "robot", -3.4, 2.4, 0, 160, 2.0)
+
 SC = dict(skyline=skyline, city=city, circuit=circuit, server=server, stage=stage, space=space, office=office, factory=factory)
 def render(name):
     bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene
