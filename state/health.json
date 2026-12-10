@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-10T22:01+00:00",
+ "checked": "2026-12-10T22:30+00:00",
  "where": "github",
  "ok": false,
  "issues": [
@@ -7,7 +7,7 @@
    "id": "mac-helper-silent",
    "who": "you",
    "title": "Mac offline or asleep",
-   "detail": "Mac was offline or asleep since 21:14 IST (6.3 h of the 16:30-04:30 window with no sign of life)",
+   "detail": "Mac was offline or asleep since 21:14 IST (6.8 h of the 16:30-04:30 window with no sign of life)",
    "fix": "Open the lid, plug in the charger and check Wi-Fi. Nothing to type: the helper restarts itself within 30 min and this issue closes itself."
   },
   {
