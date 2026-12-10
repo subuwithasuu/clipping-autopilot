@@ -112,7 +112,22 @@ def pointer():
 def chart():
     for i, h in enumerate((1.2, 2.2, 1.6, 3.0)): box(M(("P", "S", "A", "R")[i], .2, .3), (-1.5 + i * 1.0, 0, h / 2), (.4, .4, h / 2))
 
-OBJ = {k: v for k, v in globals().items() if callable(v) and k in "chip coin stack tower rocket globe gear bulb shield lock trophy arrow clock heart question brain phone laptop factory satellite person pointer chart".split()}
+def _mascot(ra, la, mouth=1.0):
+    """Cartoon mascot: pear body, big head, eyes + smile, legs; arms are (angle from straight-down in degrees, length) pairs."""
+    sph(M("S", 0, .55), (0, 0, 1.25), .85, (1, .85, 1.15)); sph(M("A", 0, .5), (0, 0, 2.55), .78)
+    sph(M("L", 0, .3), (-.28, -.66, 2.65), .19); sph(M("L", 0, .3), (.28, -.66, 2.65), .19); sph(M("D"), (-.28, -.82, 2.65), .09); sph(M("D"), (.28, -.82, 2.65), .09)
+    sph(M("D"), (0, -.74, 2.28), .17, (1.2, .3, .5 * mouth)); cyl(M("D", 0, .6), (-.35, 0, .3), .2, .6); cyl(M("D", 0, .6), (.35, 0, .3), .2, .6)
+    for side, (a, ln) in ((-1, la), (1, ra)):
+        sx, sz = side * .85, 1.6; d = (side * math.sin(math.radians(a)), -math.cos(math.radians(a)))
+        cx, cz = sx + d[0] * ln / 2, sz + d[1] * ln / 2
+        cyl(M("S", 0, .55), (cx, 0, cz), .17, ln, rot=(0, math.degrees(math.atan2(d[0], d[1])) + 180, 0)); sph(M("A", 0, .5), (sx + d[0] * ln, 0, sz + d[1] * ln), .2)
+def m_wave(): _mascot((150, 1.1), (20, 1.1))
+def m_point(): _mascot((95, 1.4), (15, 1.1))
+def m_cheer(): _mascot((165, 1.1), (165, 1.1), 1.6)
+def m_think(): _mascot((140, .8), (20, 1.1), .5)
+def m_shrug(): _mascot((70, 1.0), (70, 1.0), .6)
+
+OBJ = {k: v for k, v in globals().items() if callable(v) and k in "chip coin stack tower rocket globe gear bulb shield lock trophy arrow clock heart question brain phone laptop factory satellite person pointer chart m_wave m_point m_cheer m_think m_shrug".split()}
 
 
 def render(name):
