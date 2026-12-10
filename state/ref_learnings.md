@@ -23,3 +23,22 @@
 - [graphics] (ref-bOpk471sfbk) layout: Centered vertical papercraft in hands with top text box; type_treatment: Rounded yellow pill container with bold black text; palette_mood: Warm, emotional, handmade craft aesthetic; camera Top-down static close-up framing hands and paper craft; captions Minimal top banner text with automatic sentence highlight
 - [sound] (ref-bOpk471sfbk) music: Melancholic piano melody building to uplifting strings; sfx: Paper rustling and sliding friction sounds; voice: None, visual narrative driven by text
 - [craft] (ref-bOpk471sfbk) material Printed paper and cardstock; lighting Soft natural overhead studio lighting; stop-motion Hand-manipulated stop motion fluid art; depth Layered sliding paper cutouts creating 3D perspective
+- [hook] (ref-wbp2XtRSSZk) formula story_open_loop: death meets grandma field (unexpected pairing)
+- [psychology] (ref-wbp2XtRSSZk) trigger forbidden love; curiosity gap death falls in love; open loop will she die; payoff story conclusion; retention red arrow cue; shareable because unexpected romance twist
+- [script] (ref-wbp2XtRSSZk) hook > problem > twist > payoff
+- [animation] (ref-wbp2XtRSSZk) easing: power2.out; speed_ramps: fast cuts; transitions: zoom cuts; kinetic_type: bold white caps
+- [graphics] (ref-wbp2XtRSSZk) layout: centered vertical frame; type_treatment: top center text; palette_mood: dark blue warm wheat; camera static medium shot; captions white bold centered
+- [sound] (ref-wbp2XtRSSZk) music: dramatic orchestral; sfx: scythe whoosh; voice: narrator storytelling
+- [hook] (ref-KlJZT3rDySI) formula story_open_loop: Hands hold paper strip, title appears, happy panel (Immediate emotional conflict in title)
+- [psychology] (ref-KlJZT3rDySI) trigger Loss and nostalgia; curiosity gap Will friend survive?; open loop Story cut mid-scroll; payoff End of strip; retention Vertical scroll pacing; shareable because Sad twist ending
+- [script] (ref-KlJZT3rDySI) hook > setup > tragedy > payoff > loop
+- [animation] (ref-KlJZT3rDySI) easing: ['power2.inOut']; speed_ramps: Fast scroll, slow pause; transitions: Pan down, cut panels; kinetic_type: Title pops, emojis bounce
+- [graphics] (ref-KlJZT3rDySI) layout: Centered vertical strip, blurred sides; type_treatment: Bold outline, drop shadow; palette_mood: Bright pastel vs dark water; camera Top-down static, handheld shake; captions Centered, bold, emoji-heavy
+- [sound] (ref-KlJZT3rDySI) music: Sad piano, lo-fi; sfx: Paper rustle, wave crash; voice: None or sad narration
+- [craft] (ref-KlJZT3rDySI) material Paper, cardstock; lighting Flat, even; stop-motion Manual hand movement; depth Layered paper cutouts
+- [hook] (ref-6X6J898X3GU) formula direct_question: Green man offers diamond to girl, she refuses (Immediate conflict setup)
+- [psychology] (ref-6X6J898X3GU) trigger Greed vs affection dilemma; curiosity gap Which choice wins?; open loop Will he regret it?; payoff End of reel; retention Visual stakes escalation; shareable because Relatable relationship debate
+- [script] (ref-6X6J898X3GU) Hook > Choice A > Choice B > Consequence > Loop
+- [animation] (ref-6X6J898X3GU) easing: easeOutBack; speed_ramps: Fast zoom on objects; transitions: Hard cuts; kinetic_type: Bold pop-in text
+- [graphics] (ref-6X6J898X3GU) layout: Centered vertical frame; type_treatment: Handwritten bubble style; palette_mood: High contrast neon; camera Static zoom pans; captions White outline black fill
+- [sound] (ref-6X6J898X3GU) music: Upbeat lo-fi; sfx: Diamond chime, car vroom; voice: Narrator or text-to-speech

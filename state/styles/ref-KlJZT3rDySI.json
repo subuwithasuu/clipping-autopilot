@@ -1,0 +1,68 @@
+{
+ "psychology": {
+  "emotional_trigger": "Loss and nostalgia",
+  "curiosity_gap": "Will friend survive?",
+  "open_loop": "Story cut mid-scroll",
+  "payoff_timing": "End of strip",
+  "retention_mechanics": "Vertical scroll pacing",
+  "social_proof": "High view count",
+  "shareable_because": "Sad twist ending"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Hands hold paper strip, title appears, happy panel",
+  "why": "Immediate emotional conflict in title"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut"
+  ],
+  "speed_ramps": "Fast scroll, slow pause",
+  "transitions": "Pan down, cut panels",
+  "kinetic_type": "Title pops, emojis bounce"
+ },
+ "graphics": {
+  "layout": "Centered vertical strip, blurred sides",
+  "type_treatment": "Bold outline, drop shadow",
+  "palette_mood": "Bright pastel vs dark water"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Paper, cardstock",
+  "lighting": "Flat, even",
+  "stop_motion_feel": "Manual hand movement",
+  "depth": "Layered paper cutouts"
+ },
+ "sound": {
+  "music": "Sad piano, lo-fi",
+  "sfx": "Paper rustle, wave crash",
+  "voice": "None or sad narration"
+ },
+ "script_structure": "hook > setup > tragedy > payoff > loop",
+ "camera": "Top-down static, handheld shake",
+ "caption_style": "Centered, bold, emoji-heavy",
+ "id": "ref-KlJZT3rDySI",
+ "name": "Paper Strip Scroll Reveal",
+ "colors": {
+  "bg": "#228B22",
+  "accent": "#FF69B4",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FFD700"
+  ]
+ },
+ "fonts": {
+  "head": "Permanent Marker",
+  "body": "Comic Neue"
+ },
+ "easing": [
+  "power2.inOut"
+ ],
+ "pace": "Fast cuts, scroll rhythm",
+ "signature": [
+  "Paper puzzle game",
+  "DIY craft",
+  "Emotional twist"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/KlJZT3rDySI"
+}

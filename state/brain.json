@@ -166,6 +166,14 @@
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
    "done": false
+  },
+  {
+   "at": "2026-12-10T03:28+00:00",
+   "stage": "outlier",
+   "result": "3 new outlier recipe(s)",
+   "next_action": "style: favour the fresh ref recipes",
+   "to": "style",
+   "done": false
   }
  ],
  "weights": {

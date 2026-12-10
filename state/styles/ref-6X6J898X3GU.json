@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Greed vs affection dilemma",
+  "curiosity_gap": "Which choice wins?",
+  "open_loop": "Will he regret it?",
+  "payoff_timing": "End of reel",
+  "retention_mechanics": "Visual stakes escalation",
+  "social_proof": "High view count overlay",
+  "shareable_because": "Relatable relationship debate"
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Green man offers diamond to girl, she refuses",
+  "why": "Immediate conflict setup"
+ },
+ "animation": {
+  "easing": "easeOutBack",
+  "speed_ramps": "Fast zoom on objects",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Bold pop-in text"
+ },
+ "graphics": {
+  "layout": "Centered vertical frame",
+  "type_treatment": "Handwritten bubble style",
+  "palette_mood": "High contrast neon"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector",
+  "lighting": "Flat",
+  "stop_motion_feel": false,
+  "depth": "2D flat"
+ },
+ "sound": {
+  "music": "Upbeat lo-fi",
+  "sfx": "Diamond chime, car vroom",
+  "voice": "Narrator or text-to-speech"
+ },
+ "script_structure": "Hook > Choice A > Choice B > Consequence > Loop",
+ "camera": "Static zoom pans",
+ "caption_style": "White outline black fill",
+ "id": "ref-6X6J898X3GU",
+ "name": "Stick Figure Choice Drama",
+ "colors": {
+  "bg": "#1A1A1A",
+  "accent": "#00FF00",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Comic Neue",
+  "body": "Comic Neue"
+ },
+ "easing": "easeOutBack",
+ "pace": "Rapid cut rhythm",
+ "signature": "Stick figure style, moral dilemma, loopable ending",
+ "source": "reference reel https://www.youtube.com/shorts/6X6J898X3GU"
+}
