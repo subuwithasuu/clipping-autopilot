@@ -391,7 +391,7 @@ B.forEach((b, k) => {
     tl.fromTo(ob, { y: -6 }, { y: 18, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: Math.ceil(len / 1.1) }, t0 + 0.55);
     const mm = s.querySelector(".o3m");
     if (mm) { tl.fromTo(mm, { x: -200, opacity: 0, rotation: -8 }, { x: 0, opacity: 1, rotation: 0, duration: 0.5, ease: "back.out(1.8)", immediateRender: false }, t0 + 0.35);
-      tl.fromTo(mm, { y: 0 }, { y: -22, duration: 0.5, ease: "sine.inOut", yoyo: true, repeat: Math.ceil(len / 0.5) }, t0 + 0.85);
+      tl.fromTo(mm, { y: 0, rotation: -4, scaleY: 1 }, { y: -26, rotation: 4, scaleY: 1.06, duration: 0.45, ease: "sine.inOut", yoyo: true, repeat: Math.ceil(len / 0.45) }, t0 + 0.85);   // idle: bob + sway + squash
       tl.to(st, { f: st.f, duration: 0.001, onUpdate: () => {} }, t0); }
     tl.fromTo(sh, { scaleX: 0.5, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.5, ease: "power2.out", immediateRender: false }, t0 + 0.1);
     tl.fromTo(words, { y: 60, opacity: 0, scale: 1.3 }, { y: 0, opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)", stagger: SG(words.length, 0.08) }, t0 + 0.25);
