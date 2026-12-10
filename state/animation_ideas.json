@@ -949,5 +949,83 @@
   "first_2s": "",
   "headline_pattern": "",
   "refs": "Mirrors the 'Underground Building Reveal' outlier's vertical cross-section layout and floor-by-floor animated text reveals."
+ },
+ {
+  "date": "2026-12-10",
+  "url": "style-bible",
+  "views": null,
+  "outlier": 99,
+  "source": "bible_techniques",
+  "format_name": "whip_pan_transition",
+  "animation_idea": "Full-panel whip pan: the current graphic slides out left in 0.35 s (power2.in) with horizontal CSS blur 0->24px and the next graphic whips in from the right (power2.out), trigger: a topic change in the narration.",
+  "look": "multi-colour, high contrast",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "style_bible technique catalogue"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "style-bible",
+  "views": null,
+  "outlier": 99,
+  "source": "bible_techniques",
+  "format_name": "parallax_layers_scene",
+  "animation_idea": "3-5 stacked SVG layers (sky, far shapes, mid, hero object, foreground) drifting at different speeds (0.2x/0.5x/1x/1.6x) over 4 s with a slow push-in scale 1->1.12; the hero object is the spoken concept.",
+  "look": "layered flat colours, 4+ hues",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "style_bible technique catalogue"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "style-bible",
+  "views": null,
+  "outlier": 99,
+  "source": "bible_techniques",
+  "format_name": "word_pill_invert",
+  "animation_idea": "Kinetic words: each spoken word pops (back.out 1.7, 0.25 s) inside a rounded pill; the ACTIVE word's pill fills with an accent colour and its text colour inverts, previous words fade to 40%; pill colour changes per sentence.",
+  "look": "pills in 4 accent colours on dark bg",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "style_bible technique catalogue"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "style-bible",
+  "views": null,
+  "outlier": 99,
+  "source": "bible_techniques",
+  "format_name": "pixel_8bit_reveal",
+  "animation_idea": "8-bit metaphor: a pixel grid (24x40 cells) assembles the concept icon cell by cell in 0.8 s with steps() easing, then blinks and scales 1->1.1; coins/blocks pop with a bounce.",
+  "look": "limited 6-colour retro palette",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "style_bible technique catalogue"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "style-bible",
+  "views": null,
+  "outlier": 99,
+  "source": "bible_techniques",
+  "format_name": "glitch_impact_hit",
+  "animation_idea": "On a key number/word: RGB-split (red/cyan offset 6px), 3 frames of jitter translate (+-8px), then settle with elastic.out(1,0.4); colours flash accent.",
+  "look": "neon red/cyan/yellow on black",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "style_bible technique catalogue"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "style-bible",
+  "views": null,
+  "outlier": 99,
+  "source": "bible_techniques",
+  "format_name": "camera_shake_bounce",
+  "animation_idea": "Whole panel shakes 4 px for 0.25 s (repeatable sine) when a figure lands and the figure squashes/stretches (scaleY 0.8->1.15->1, 0.4 s, power2.out).",
+  "look": "warm multi-colour",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "style_bible technique catalogue"
  }
 ]

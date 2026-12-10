@@ -1,7 +1,7 @@
 {
- "reels_studied": 79,
- "recipes": 98,
- "script_lines_read": 2279,
+ "reels_studied": 87,
+ "recipes": 106,
+ "script_lines_read": 557,
  "palettes_multicolour": [
   {
    "id": "ref-3VMOZK0uzzg",
@@ -16,12 +16,36 @@
    "hue_families": 4
   },
   {
-   "id": "ref-DexMjAOAEDj",
+   "id": "ref-DeOCrrTqbw6",
    "colors": [
-    "#0D1117",
-    "#FFC107",
+    "#212529",
+    "#4285F4",
     "#FFFFFF",
-    "#FF5722",
+    "#34A853",
+    "#EA4335",
+    "#FBBC05"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-DecOLvTsuFH",
+   "colors": [
+    "#111111",
+    "#F5A623",
+    "#FFFFFF",
+    "#E74C3C",
+    "#3498DB",
+    "#2ECC71"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-Df7XLnBjv7C",
+   "colors": [
+    "#000000",
+    "#FF00FF",
+    "#FFFFFF",
+    "#FF0000",
     "#4CAF50",
     "#2196F3"
    ],
@@ -30,12 +54,11 @@
   {
    "id": "ref-DgSLa9rh9Y3",
    "colors": [
-    "#121420",
-    "#F5A623",
+    "#2D1B4E",
+    "#FFD700",
     "#FFFFFF",
-    "#3B82F6",
-    "#EF4444",
-    "#10B981"
+    "#FF0000",
+    "#00FFFF"
    ],
    "hue_families": 4
   },
@@ -122,139 +145,155 @@
     "#3498DB"
    ],
    "hue_families": 4
-  },
-  {
-   "id": "ref-fDfXWSwB7du",
-   "colors": [
-    "#121424",
-    "#F7D84B",
-    "#FFFFFF",
-    "#E86A58",
-    "#63C580",
-    "#C879FF"
-   ],
-   "hue_families": 4
-  },
-  {
-   "id": "ref-fDgINKMTxm68",
-   "colors": [
-    "#0D1117",
-    "#FFB000",
-    "#FFFFFF",
-    "#1F6FEB",
-    "#FF5733",
-    "#33FF57"
-   ],
-   "hue_families": 4
   }
  ],
  "motion_vocabulary": [
   [
    "zoom punch",
-   58
+   67
   ],
   [
    "whip pan",
-   24
+   22
   ],
   [
    "parallax",
-   15
-  ],
-  [
-   " ",
-   12
-  ],
-  [
-   "o",
-   11
-  ],
-  [
-   ",",
-   9
-  ],
-  [
-   "p",
-   8
-  ],
-  [
-   "a",
-   7
+   18
   ],
   [
    "bounce",
-   7
+   9
+  ],
+  [
+   "morph",
+   8
+  ],
+  [
+   "slow-mo ramp",
+   6
   ],
   [
    "parallax scroll",
    6
   ],
   [
-   "n",
+   "wipe",
    5
   ],
   [
-   "m",
+   "hard cut",
    5
   ],
   [
-   "u",
-   5
+   "parallax pan",
+   4
   ],
   [
-   "l",
-   5
+   "parallax slide",
+   4
   ],
   [
-   "morph",
-   5
+   "scale pop",
+   4
+  ],
+  [
+   "paper slide",
+   4
+  ],
+  [
+   "isometric pan",
+   3
+  ],
+  [
+   "particle flow",
+   3
+  ],
+  [
+   "text pop",
+   3
+  ],
+  [
+   "speed ramp",
+   3
+  ],
+  [
+   "typewriter text",
+   3
+  ],
+  [
+   "pop-in text",
+   3
+  ],
+  [
+   "slide up",
+   3
+  ],
+  [
+   "fade",
+   3
+  ],
+  [
+   "slide wipe",
+   3
+  ],
+  [
+   "typewriter reveal",
+   3
+  ],
+  [
+   "3d zoom punch",
+   2
+  ],
+  [
+   "rotation",
+   2
   ]
  ],
  "kinetic_text": [
   [
-   "Single words pop center-bottom with high contrast background pill",
+   "Words pop in sequentially with voiceover",
    1
   ],
   [
-   "Words appear sequentially",
+   "Dark rounded rectangles sliding in with white sans-serif text",
    1
   ],
   [
-   "Words appear with box highlight",
+   "words highlight individually with animated blue bounding box",
    1
   ],
   [
-   "White words with active word glowing cyan on spoken beat",
+   "Centered words pop in sequentially with active keyword color change",
    1
   ],
   [
-   "Words animate in sequentially with active color inversion on spoken syllables",
+   "White text with active yellow background pill highlights",
    1
   ],
   [
-   "Words appear in highlighted boxes sequentially",
+   "boxed pixel text switches instantly",
    1
   ]
  ],
  "sound": [
   [
-   "Deep atmospheric drone with crisp UI clicks and whooshes",
+   "Low hum, mechanical clicks, upbeat tech bed",
    1
   ],
   [
-   "Tech whoosh, ambient beat",
+   "Subtle digital atmospheric hum with minimalist interface ticks",
    1
   ],
   [
-   "Ambient synth, subtle clicks",
+   "crisp UI clicks paired with a continuous tech underscore",
    1
   ],
   [
-   "Subtle low-fi tech beat with crisp UI interface clicks",
+   "Subtle low bass hum under music with crisp UI click sfx",
    1
   ],
   [
-   "Ambient tech beat with swoosh transitions on each map node expansion",
+   "Subtle low hum building into rhythmic beats with airplane and scanner sfx",
    1
   ]
  ],
@@ -268,32 +307,106 @@
    2
   ],
   [
-   "hook > explanation > mechanism > proof > scale_analogy",
+   "hook > problem > proof > payoff > scale",
    1
   ],
   [
-   "Hook > Problem > Proof > Payoff",
+   "hook > problem > mechanism > proof > loop",
    1
   ],
   [
-   "Hook > Problem > Mechanism > Payoff",
+   "hook > myth_bust > mechanism > side_effects > payoff",
    1
   ],
   [
-   "hook > myth_bust > mechanism > breakdown > solution",
+   "hook > scale_proof > warehouse_stats > mystery > relatable_pause > answer",
    1
   ]
  ],
  "rules": [
-  "Never use a blue-only palette; always use multi-colour palettes featuring high-contrast dark backgrounds paired with vibrant accent hues (e.g., #0D1117, #FFC107, #FFFFFF, #FF5722, #4CAF50, #2196F3; #121212, #FF3B30, #FFF",
-  "Execute high-impact spatial camera movements using zoom punches (58% frequency), whip pans (24%), and parallax scrolling layers to maintain continuous visual momentum.",
-  "Animate text kinetically by making single words pop center-bottom inside high-contrast background pills or highlight boxes with active word color inversion on spoken beats.",
-  "Structure every script strictly following the proven viral arc: hook within the first 2 seconds, establish the problem or open loop, reveal the mechanism, provide concrete proof, and deliver a satisfying payoff.",
-  "Keep script lines punchy and concise, averaging 4 to 8 words per line to ensure rapid readability and perfect sync with speech timing.",
-  "Maintain an aggressive cut rhythm with transitions averaging every 1.5 to 2.5 seconds to prevent viewer drop-off.",
-  "Layer audio design with a deep atmospheric drone combined with crisp UI clicks, futuristic whooshes, and subtle low-fi ambient beats.",
-  "Deliver voiceovers at a fast, confident, and energetic pace with sharp articulation on primary keywords.",
-  "Utilize retro 8-bit or sleek low-poly 3D visual metaphors to simplify complex technical mechanisms or historical facts instantly.",
-  "Build absolute structural tension in the first 2 seconds by pairing a bold visual statement with an immediate high-stakes question."
+  "Use high-contrast multi-color palettes: palette 'Cyber Neon' (#0A0C14 bg, #00FFCC, #FF3366, #3B82F6), 'Retro Arcade' (#121212 bg, #FFD700, #00FFFF, #FF4500), or 'Vibrant Tech' (#111111 bg, #4285F4, #34A853, #EA4335). Nev",
+  "Anchor every video with a fast 'zoom punch' (67% adoption) or 'whip pan' within the first 0.5 seconds to instantly capture attention.",
+  "Keep script lines punchy and short (max 7 words per line) with the hook deployed in the first 2 seconds following a hook > problem > proof > payoff > loop structure.",
+  "Animate kinetic text with sequential pop-ins, active keyword color changes, or sliding dark rounded rectangles with white sans-serif text.",
+  "Apply rapid motion transitions: 18% parallax, 9% bounce, 8% morph, and 6% slow-mo ramps to maintain continuous visual engagement.",
+  "Cut on a strict rhythm of 1.5 to 2.5 seconds per shot to match the aggregated 87-reel viral pacing standard.",
+  "Layer a subtle low-frequency bass hum or atmospheric digital drone underneath crisp mechanical UI clicks and tech sfx.",
+  "Deliver voiceovers at an accelerated, high-energy cadence with clean compression and zero dead air between lines.",
+  "Open an immediate narrative loop in the script hook (e.g. an unsolved mystery, technical puzzle, or high-stakes question) and resolve it in the final payoff.",
+  "Ensure all colorways incorporate a deep dark background (#000000 to #222538) paired with 3 to 5 saturated accent colors for maximum pop-culture contrast."
+ ],
+ "technique_catalogue": [
+  {
+   "technique": "zoom punch",
+   "how_built": "Scale up an element from 0.8 to 1.0 using GSAP with transformOrigin center.",
+   "timing": "0.3s, power2.out, 0s",
+   "use_when": "To emphasize key moments or new topics."
+  },
+  {
+   "technique": "whip pan",
+   "how_built": "Animate translateX rapidly across the screen with severe motion blur filter.",
+   "timing": "0.4s, power2.inOut, 0.1s",
+   "use_when": "To transition between distinct scenes rapidly."
+  },
+  {
+   "technique": "parallax layer",
+   "how_built": "Move background and foreground elements at varying speeds using mouse or scroll offsets.",
+   "timing": "0.8s, power1.inOut, 0s",
+   "use_when": "To add spatial depth to flat graphic compositions."
+  },
+  {
+   "technique": "elastic scale pop",
+   "how_built": "Scale element from zero past its target size and settle using an overshoot back easing.",
+   "timing": "0.5s, back.out(1.7), 0.05s",
+   "use_when": "To introduce playful UI cards or badge icons."
+  },
+  {
+   "technique": "smooth morph",
+   "how_built": "Tween SVG path data dynamically from one geometric shape into another.",
+   "timing": "0.6s, power3.inOut, 0s",
+   "use_when": "To seamlessly transform abstract icons into symbols."
+  },
+  {
+   "technique": "speed ramp",
+   "how_built": "Accelerate playback or movement timing curve dynamically from slow motion to fast linear speed.",
+   "timing": "1.0s, expo.inOut, 0s",
+   "use_when": "To build cinematic tension before a drop."
+  },
+  {
+   "technique": "typewriter reveal",
+   "how_built": "Animate text container width or reveal character spans sequentially using a setInterval or timeline.",
+   "timing": "0.05s per char, linear, 0s",
+   "use_when": "To deliver punchy dialogue or technical definitions."
+  },
+  {
+   "technique": "slide up reveal",
+   "how_built": "Translate element vertically from 100% down to 0% inside an overflow-hidden wrapper.",
+   "timing": "0.4s, power2.out, 0.1s",
+   "use_when": "To bring in titles and kinetic text lines cleanly."
+  },
+  {
+   "technique": "highlight pill box",
+   "how_built": "Scale a rounded rectangle background div horizontally from width 0% behind target words.",
+   "timing": "0.3s, power2.inOut, 0.2s",
+   "use_when": "To draw immediate focus to active keywords in sentences."
+  },
+  {
+   "technique": "isometric pan",
+   "how_built": "Rotate container along X and Y axes while translating position across an isometric grid.",
+   "timing": "1.2s, power2.inOut, 0s",
+   "use_when": "To showcase 3D product UI stacks or architectural layouts."
+  },
+  {
+   "technique": "particle flow",
+   "how_built": "Generate HTML5 canvas or SVG dots moving along randomized bezier paths with variable opacity.",
+   "timing": "2.0s, linear, 0s",
+   "use_when": "To create dynamic, high-energy background ambience."
+  },
+  {
+   "technique": "hard cut wipe",
+   "how_built": "Instantly switch opacity or toggle CSS display classes between successive container frames.",
+   "timing": "0.0s, none, 0s",
+   "use_when": "To match rapid beat drops in the background audio track."
+  }
  ]
 }
