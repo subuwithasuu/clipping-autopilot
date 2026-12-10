@@ -253,6 +253,11 @@ def main() -> int:
         print("lint:", "; ".join(tail) or "ok")
         print(f"built (no video): {work}")
         return 0
+    if qrc and not os.environ.get("_QC_RETRY"):          # QC fail: re-render once with another recipe + palette instead of throwing the reel away
+        import styles
+        os.environ["_QC_RETRY"] = "1"; os.environ["CLIP_STYLE"] = random.choice([k for k in styles.recipes() if k.startswith("ref-")] or list(styles.recipes()))
+        summ("frame QC failed; re-rendering once with style " + os.environ["CLIP_STYLE"])
+        info, qrc = render_and_check(out_mp4)
     if qrc:
         print("QC failed; not queued")
         return 1
