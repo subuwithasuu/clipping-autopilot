@@ -253,29 +253,10 @@
   }
  },
  {
-  "at": "2026-12-10T05:10+00:00",
-  "script": 3,
+  "at": "2026-12-10T05:11+00:00",
+  "script": 0,
   "same_script_ab": {
    "off": {
-    "total": 8.0,
-    "motion": 7.0,
-    "legibility": 9.0,
-    "composition": 8.0,
-    "polish": 8.0,
-    "layouts": [
-     "kinetic_text",
-     "graphic_full",
-     "graphic_full",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full"
-    ],
-    "fix": "add continuous micro-animations or particle effects to background elements to increase visual dynamism"
-   },
-   "on": {
     "total": 8.5,
     "motion": 8.0,
     "legibility": 9.0,
@@ -284,15 +265,36 @@
     "layouts": [
      "kinetic_text",
      "graphic_full",
+     "kinetic_text",
      "graphic_full",
      "kinetic_text",
      "graphic_full",
-     "graphic_full",
      "kinetic_text",
-     "graphic_full",
-     "kinetic_text"
+     "kinetic_text",
+     "graphic_full"
     ],
-    "fix": "Enhance compositional depth by adding subtle particle effects or parallax motion to the dark background grid to match the high polish of the text animations."
+    "fix": "Enhance the depth and scaling animation of the diagrams (e.g., adding subtle vector path expansions) to match top-tier 3D outlier standards."
+   },
+   "on": {
+    "total": 7.5,
+    "motion": 7.0,
+    "legibility": 8.0,
+    "composition": 8.0,
+    "polish": 7.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "graphic_full"
+    ],
+    "fix": ""
    }
   }
  }

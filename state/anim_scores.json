@@ -272,37 +272,37 @@
  {
   "id": "ab_off",
   "style": "none",
-  "at": "2026-12-10T05:03+00:00",
-  "motion": 7.0,
-  "legibility": 9.0,
-  "composition": 8.0,
-  "polish": 8.0,
-  "total": 8.0,
-  "reasons": {
-   "motion": "good kinetic typography transitions and chart reveals, but graphics remain mostly static once displayed",
-   "legibility": "high contrast bold white caps and highlighted cyan words make captions extremely easy to read",
-   "composition": "clean vertical layout with consistent header text and lower third subtitles, though some frames have dead space",
-   "polish": "professional color grading, aligned elements, and cohesive dark theme matching the educational topic"
-  },
-  "fix": "add continuous micro-animations or particle effects to background elements to increase visual dynamism",
-  "ref": "ref-wbp2XtRSSZk"
- },
- {
-  "id": "ab_on",
-  "style": "none",
-  "at": "2026-12-10T05:10+00:00",
+  "at": "2026-12-10T05:07+00:00",
   "motion": 8.0,
   "legibility": 9.0,
   "composition": 8.0,
   "polish": 9.0,
   "total": 8.5,
   "reasons": {
-   "motion": "Good use of kinetic typography transitions, dynamic graphic reveals, and smooth card scaling matching the fast-cut narrative style.",
-   "legibility": "High-contrast white bold caps combined with distinct green highlight boxes ensure maximum readability against the dark grid background.",
-   "composition": "Balanced vertical layout with consistent positioning of primary titles and ticker-style captions at the bottom third, avoiding clutter.",
-   "polish": "Clean execution with consistent color palettes, sharp vector elements, and zero distracting artifacts or misaligned frames."
+   "motion": "Strong pacing with clean cut transitions between graphic cards, kinetic text highlights, and diagram pop-ins.",
+   "legibility": "Bold white caps with high contrast against the dark background and clear highlighted key terms.",
+   "composition": "Centered vertical layout with balanced information hierarchy, clean spacing, and well-designed UI elements.",
+   "polish": "Professional finish, consistent color palette matching viral benchmarks, clean vector callouts, and no visible artifacts."
   },
-  "fix": "Enhance compositional depth by adding subtle particle effects or parallax motion to the dark background grid to match the high polish of the text animations.",
+  "fix": "Enhance the depth and scaling animation of the diagrams (e.g., adding subtle vector path expansions) to match top-tier 3D outlier standards.",
+  "ref": "ref-wbp2XtRSSZk"
+ },
+ {
+  "id": "ab_on",
+  "style": "none",
+  "at": "2026-12-10T05:11+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 7.0,
+  "total": 7.5,
+  "reasons": {
+   "motion": "Good variety of dynamic text cards, checkmarks, and data charts appearing across frames, though some transitions feel standard.",
+   "legibility": "Clear bold white and accented text with strong contrast against dark grid backgrounds, easily readable on mobile.",
+   "composition": "Balanced vertical layout with central focal points, proper padding, and logical positioning of titles and captions.",
+   "polish": "Clean aesthetic matching the dark blue/warm science theme, though minor alignment tweaks on caption lines would elevate it."
+  },
+  "fix": "",
   "ref": "ref-wbp2XtRSSZk"
  }
 ]
