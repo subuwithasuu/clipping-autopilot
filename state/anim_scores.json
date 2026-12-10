@@ -200,37 +200,37 @@
  {
   "id": "ab_off",
   "style": "none",
-  "at": "2026-12-10T03:42+00:00",
-  "motion": 4.0,
+  "at": "2026-12-10T03:43+00:00",
+  "motion": 5.0,
   "legibility": 8.0,
-  "composition": 5.0,
-  "polish": 4.0,
-  "total": 5.25,
+  "composition": 7.0,
+  "polish": 6.0,
+  "total": 6.5,
   "reasons": {
-   "motion": "The reel relies entirely on static card swaps with no camera movement, scaling, or kinetic easing between cuts.",
-   "legibility": "Text is large, high-contrast white bold caps set against a dark blue background, remaining easily readable.",
-   "composition": "Layout is repetitive and uninspired, featuring duplicate text layers stacked awkwardly at top and bottom without visual depth.",
-   "polish": "Basic styling with repetitive auto-captioning bugs (overlapping duplicate text elements at top and bottom of frames)."
+   "motion": "Movement relies heavily on static text swaps and simple card transitions rather than dynamic, fluid scaling or particle animations.",
+   "legibility": "High-contrast white bold caps against dark blue backgrounds make text extremely readable on mobile screens.",
+   "composition": "Centered vertical layout is clean and follows standard safe zones, though background grid texture is a bit repetitive.",
+   "polish": "Consistent styling throughout, but amateur elements like unpolished hand-drawn yellow circles on frame 2 detract from the finish."
   },
-  "fix": "Add dynamic scaling and smooth zoom transitions between frames while removing redundant bottom subtitle tracks to eliminate clutter.",
+  "fix": "Replace static card cuts and crude hand-drawn annotations with smooth 3D vector zooms and animated neon count-up elements.",
   "ref": "ref-wbp2XtRSSZk"
  },
  {
   "id": "ab_on",
   "style": "none",
-  "at": "2026-12-10T03:50+00:00",
+  "at": "2026-12-10T03:51+00:00",
   "motion": 4.0,
   "legibility": 8.0,
-  "composition": 5.0,
-  "polish": 5.0,
-  "total": 5.5,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 6.5,
   "reasons": {
-   "motion": "Limited to basic text swapping and static placement between cuts without dynamic scale, particles, or easing variety.",
-   "legibility": "Bold white caps against dark blue background ensure high contrast and clear readability at a glance.",
-   "composition": "Monotonous centered text layout repeated across every single frame with empty upper/lower thirds.",
-   "polish": "Basic template look with repetitive subtitle duplication at the bottom; lacks professional polish and vector/3D depth elements."
+   "motion": "Repetitive static text cards with minimal scaling or dynamic easing between frames; lacks fast-paced kinetic punch.",
+   "legibility": "Bold white caps on dark blue background provide strong contrast and clear readability.",
+   "composition": "Centered layout with consistent grid background and clear visual hierarchy, though slightly formulaic.",
+   "polish": "Clean typography and consistent color grading, but suffers from repetitive layout templates across frames."
   },
-  "fix": "Incorporate animated depth elements and dynamic scale-in transitions to break up the static centered text layout.",
+  "fix": "Incorporate dynamic zoom cuts and animated vector data elements (like countdown rings) across every frame to match the viral fast-cut rhythm.",
   "ref": "ref-wbp2XtRSSZk"
  }
 ]

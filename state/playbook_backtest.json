@@ -158,46 +158,47 @@
   }
  },
  {
-  "at": "2026-12-10T03:50+00:00",
-  "script": 3,
+  "at": "2026-12-10T03:51+00:00",
+  "script": 1,
   "same_script_ab": {
    "off": {
-    "total": 5.25,
-    "motion": 4.0,
+    "total": 6.5,
+    "motion": 5.0,
     "legibility": 8.0,
-    "composition": 5.0,
-    "polish": 4.0,
+    "composition": 7.0,
+    "polish": 6.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
-     "graphic_full",
-     "graphic_full",
-     "graphic_full",
-     "graphic_full",
+     "kinetic_text",
      "graphic_full",
      "kinetic_text",
-     "kinetic_text"
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full"
     ],
-    "fix": "Add dynamic scaling and smooth zoom transitions between frames while removing redundant bottom subtitle tracks to eliminate clutter."
+    "fix": "Replace static card cuts and crude hand-drawn annotations with smooth 3D vector zooms and animated neon count-up elements."
    },
    "on": {
-    "total": 5.5,
+    "total": 6.5,
     "motion": 4.0,
     "legibility": 8.0,
-    "composition": 5.0,
-    "polish": 5.0,
+    "composition": 7.0,
+    "polish": 7.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
-     "graphic_full",
      "kinetic_text",
      "graphic_full",
-     "kinetic_text"
+     "kinetic_text",
+     "graphic_full"
     ],
-    "fix": "Incorporate animated depth elements and dynamic scale-in transitions to break up the static centered text layout."
+    "fix": "Incorporate dynamic zoom cuts and animated vector data elements (like countdown rings) across every frame to match the viral fast-cut rhythm."
    }
   }
  }
