@@ -35,3 +35,6 @@ state/health.json, docs/engine-wishlist.md and the "Open follow-ups" in HANDOFF.
 
 Test before you push: `.venv/bin/python scripts/health.py --local`, `scripts/post_next.py --dry-run`,
 `scripts/produce.py --dry-run`. Python: .venv/bin/python. gh CLI is logged in.
+
+## Self-heal rule (owner, 2026-12-10)
+Any failure class must be fixed at the root AND guarded in the same pass (independent watchdog outside GitHub Actions, one deduped mail per 12 h). On a failed run with no logs, read the check-run annotations first (billing/limits). The repo is public so Actions minutes are free; never make it private again without a replacement.
