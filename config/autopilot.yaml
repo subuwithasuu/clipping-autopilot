@@ -21,4 +21,4 @@ browser_jobs_ist: "17:00-04:00"    # account-touching browser jobs (IG sweep, Co
 
 # Weekly clip target (owner 2026-12-04: 20-25/week total), split over active campaigns by ranking score; produce.py enforces it
 weekly_clips: 22
-ref_instagram_fetch: false   # Instagram reel downloads need the owner's typed approval in AGENTS.md first
+ref_instagram_fetch: true   # owner approved 2026-12-10: public IG reel downloads, no login, read-only, Mac IP
