@@ -518,11 +518,11 @@ def apply_palette(doc: str, nbeats: int, duration: float, out_dir: Path, tl: str
         tw.append(f'tl.fromTo("#{sid}", {{scale: 1.10}}, {{scale: 1, duration: 0.35, ease: "expo.out", immediateRender: false}}, {t0});')
         if ln > 0.6:
             tw.append(f'tl.to("#{sid}", {{scale: 1.05, duration: {ln - 0.35:.3f}, ease: "none"}}, {t0 + 0.35:.3f});')
-    first = min(((float(m.group(2)), int(m.group(1)[1:]), m.group(1)) for m in re.finditer(r'<section id="(s\d+)" class="clip scene"[^>]*?data-start="([\d.]+)"', doc)), default=None)   # scenes only, ties by number
+    first = min(((float(m.group(2)), m.group(1)) for m in re.finditer(r'<section id="([a-z]+\d+)" class="clip (?:scene|layer)"[^>]*?data-start="([\d.]+)"', doc)), default=None)   # earliest section of any kind (kt0 = kinetic hook)
     if first:                                                                   # hook spike on the section that starts first (not always s0)
-        h0, _, hid = first
-        tw.append(f'tl.fromTo("#{hid}", {{scale: 1.28, rotation: -2.5, x: -30}}, {{scale: 1, rotation: 0, x: 0, duration: 0.6, ease: "expo.out", immediateRender: false}}, {h0});')
-        tw.append(f'tl.fromTo("#{hid}", {{y: -14}}, {{y: 14, duration: 0.09, ease: "steps(2)", yoyo: true, repeat: 9, immediateRender: false}}, {h0 + 0.55});')
+        h0, hid = first
+        tw.append(f'tl.fromTo("#{hid}", {{scale: 1.55, rotation: -6, x: -90}}, {{scale: 1, rotation: 0, x: 0, duration: 0.7, ease: "expo.out", immediateRender: false}}, {h0});')
+        tw.append(f'tl.fromTo("#{hid}", {{y: -60, x: -28}}, {{y: 60, x: 28, duration: 0.07, ease: "steps(2)", yoyo: true, repeat: 17, immediateRender: false}}, {h0 + 0.3});')
     else:
         print("hook spike: no first scene section found", file=sys.stderr)
     doc = doc.replace(f'window.__timelines["{tl}"] = tl;', "\n".join(tw) + f'\nwindow.__timelines["{tl}"] = tl;', 1)

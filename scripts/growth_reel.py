@@ -175,8 +175,9 @@ def main() -> int:
     work.mkdir(parents=True, exist_ok=True)
 
     import script_score
-    avoid, sc, best = "", None, []
-    for rnd in range(2):                       # best-of-N: 5 candidates, judge each; if the best is < 8, one more round fed with the judge's fix
+    REUSE = os.environ.get("ANIM_LOOP")          # animation loop: reuse a stored script+plan (work/growth/<stamp>), zero LLM calls, no queue
+    avoid, sc, best = "", (json.loads((ROOT / REUSE / "script.json").read_text()) if REUSE else None), []
+    for rnd in range(0 if REUSE else 2):                       # best-of-N: 5 candidates, judge each; if the best is < 8, one more round fed with the judge's fix
         cands = []
         for i in range(3):                 # 3 not 5: free-tier quota is the bottleneck (a forced-run burst drained every provider)
             try:
@@ -227,18 +228,18 @@ def main() -> int:
     rules = {"format": {"allowed_layouts": ["kinetic_text", "graphic_full"], "face_min_share": 0, "faceless": True,
                         "notes": "Faceless original Reel: alternate kinetic_text and graphic_full; a graphic for every "
                                  "number or named concept." + brain_fix()}}
-    ed = plan_edit.plan(moment, timeline, dur, rules, client)
+    ed = json.loads((ROOT / REUSE / "plan.json").read_text()) if REUSE else plan_edit.plan(moment, timeline, dur, rules, client)
     import obj3d
     n3, t3 = obj3d.bind(ed["segments"])          # Blender 3D objects on the beats (assets/obj3d)
     import scene_plan
-    n4 = scene_plan.refine(client, ed["segments"])
+    n4 = 0 if REUSE else scene_plan.refine(client, ed["segments"])
     summ(f"3D objects on {n3}/{t3} graphic beats; scene plan fields {n4}")
     (work / "plan.json").write_text(json.dumps(ed, indent=1))
     print(f"format {ed['format_id']}: " + ", ".join(s["layout"] for s in ed["segments"]))
     def render_and_check(out_mp4: str):
         try:
             info = hf_clip.render_clip(str(wav), timeline, chunks, dur, ed["segments"], out_mp4,
-                                       keep_project=str(work / "project"), hook_text=sc["hook_text"], build_only=a.build_only, preview_gate=True)
+                                       keep_project=str(work / "project"), hook_text=sc["hook_text"], build_only=a.build_only, preview_gate=not REUSE)
         except RuntimeError as e:
             if "preview gate" not in str(e) or os.environ.get("_GATE_RETRY"):
                 summ(f"growth reel: {str(e)[:300]}"); raise
@@ -246,7 +247,7 @@ def main() -> int:
             import styles
             os.environ["_GATE_RETRY"] = "1"; os.environ["CLIP_STYLE"] = random.choice(list(styles.recipes()))
             info = hf_clip.render_clip(str(wav), timeline, chunks, dur, ed["segments"], out_mp4,
-                                       keep_project=str(work / "project"), hook_text=sc["hook_text"], build_only=a.build_only, preview_gate=True)
+                                       keep_project=str(work / "project"), hook_text=sc["hook_text"], build_only=a.build_only, preview_gate=not REUSE)
         if a.build_only:
             return info, None
         qc = subprocess.run([sys.executable, str(ROOT / "pipeline" / "frame_qc.py"), out_mp4], capture_output=True, text=True)
@@ -274,6 +275,8 @@ def main() -> int:
         summ(f"reel gate: {'PASS' if gj.get('pass') else 'FAIL ' + '; '.join(gj.get('fails', []))} {gj.get('metrics', {})}")
     except Exception as e:  # noqa: BLE001
         print("reel gate skipped:", str(e)[:100])
+    if REUSE:
+        print(f"ANIM_LOOP done: {out_mp4}"); return 0
     try:                                   # colour gate (pipeline/palette.py): a single-hue render is rejected
         import palette
         nh, frac = palette.hue_spread(out_mp4)
