@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LOG = ROOT / "state" / "script_scores.json"
-DIMS = ("hook", "open_loop", "specificity", "payoff", "originality")
+DIMS = ("hook", "open_loop", "rehook", "specificity", "payoff", "loopback", "originality")
 SCHEMA = {"type": "OBJECT", "properties": {**{d: {"type": "NUMBER"} for d in DIMS}, "weakest_fix": {"type": "STRING"}}, "required": [*DIMS, "weakest_fix"]}
 THRESHOLD = 8.0
 
@@ -26,15 +26,17 @@ def score(client, sc: dict, tag: str = "") -> dict:
     j = ask(client, f"""You are a strict viral short-video script editor. Score this faceless Reel script 1-10 per dimension (10 = as good as the best viral Shorts; 5 = generic AI content; be harsh):
 hook = does hook_text + the first spoken line create a specific, surprising, high-stakes pull in the first 2 seconds (no "Did you know", no generic claim);
 open_loop = is a question or tension opened early and held until the payoff;
+rehook = a new question/contrast/number every ~2 lines so attention never drops for 4 s;
+loopback = the last line answers the hook AND flows grammatically into the first word of hook_text for a seamless replay;
 specificity = one concrete name/number/example the viewer can picture, no filler or jargon;
 payoff = does the end deliver a satisfying, memorable insight and loop back to the hook;
 originality = a fresh angle versus common content on this topic, following these proven viral structures:
 {bible}
-JSON: {{"hook":n,"open_loop":n,"specificity":n,"payoff":n,"originality":n,"weakest_fix":"one concrete rewrite instruction for the weakest dimension, about the SCRIPT WORDS only (not visuals, colours or camera)"}}
+JSON: {{"hook":n,"open_loop":n,"rehook":n,"specificity":n,"payoff":n,"loopback":n,"originality":n,"weakest_fix":"one concrete rewrite instruction for the weakest dimension, about the SCRIPT WORDS only (not visuals, colours or camera)"}}
 SCRIPT: {json.dumps({k: sc.get(k) for k in ("hook_text", "lines")})}""", SCHEMA)
     s = {d: float(j[d]) for d in DIMS}
     s["pacing"] = pacing(sc["lines"])
-    out = {"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "tag": tag, "hook_text": sc["hook_text"], **s, "total": round(sum(s.values()) / 6, 2), "fix": j.get("weakest_fix", "")}
+    out = {"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "tag": tag, "hook_text": sc["hook_text"], **s, "total": round(sum(s.values()) / len(s), 2), "fix": j.get("weakest_fix", "")}
     try:
         log = json.loads(LOG.read_text()) if LOG.exists() else []
         LOG.write_text(json.dumps((log + [out])[-300:], indent=1))
