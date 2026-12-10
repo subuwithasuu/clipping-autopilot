@@ -89,5 +89,20 @@
   },
   "fails": [],
   "pass": true
+ },
+ {
+  "file": "plan6.mp4",
+  "metrics": {
+   "dur": 21.0,
+   "hard_cuts_per_10s": 2.9,
+   "motion_mean": 1.058,
+   "win05_p10": 0.555,
+   "events_per_s": 0.29,
+   "static_windows": 0,
+   "hook_ratio": 1.57,
+   "dead_air_max": 0
+  },
+  "fails": [],
+  "pass": true
  }
 ]

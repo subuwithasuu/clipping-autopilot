@@ -30,6 +30,11 @@ lines = [f"# View diagnosis {datetime.now(timezone.utc):%Y-%m-%d} (auto, data on
 for k, v in sorted(med.items()):
     t = TARGET[k.split("/")[0]]
     lines.append(f"- {k}: median {v} / target {t} ({100 * v / t:.1f}%)")
+tot = defaultdict(list)
+for o in out:
+    tot[o["platform"]].append(o["latest"])
+lead = sorted(((int(st.median(v)), sum(v), k, len(v)) for k, v in tot.items()), reverse=True)
+lines += ["", "Platform lead (median/total views, n): " + "; ".join(f"{k} {m}/{t} (n={n})" for m, t, k, n in lead)]
 best = sorted(out, key=lambda o: -o["latest"])[:3]
 lines += ["", "Best 3: " + "; ".join(f"{o['camp']}/{o['clip']}/{o['platform']} {o['latest']} views @{o['h']:.0f}h" for o in best)]
 low_reach = [o for o in out if o["reach"] is not None and o["latest"] and o["reach"] / max(o["latest"], 1) < 0.5]

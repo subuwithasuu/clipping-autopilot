@@ -296,7 +296,17 @@ def run_checks(local: bool) -> list[dict]:
         if age > 36:
             add("scout-stale", "you", "Campaign scout has not produced a ranking for over 36 hours", f"newest ranking is {age:.0f} h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
                 "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked")
+    def unsubmitted():
+        """Every posted link must be submitted to Content Rewards (owner saw 242 views / 3 submissions vs far more posted)."""
+        sys.path.insert(0, str(ROOT / "scripts"))
+        import audit_submissions
+        miss = audit_submissions.audit()
+        if miss:
+            add("unsubmitted-links", "you", f"{len(miss)} posted link(s) never submitted to Content Rewards",
+                "; ".join(f"{m['campaign']}/{m['clip']} {m['platform']} ({m['why']})" for m in miss[:8]),
+                "Mac window: `.venv/bin/python scripts/cr_helper.py submit` inside 17:00-04:00 IST, or confirm on the CR Submissions page that they were submitted by hand")
     guard("scout", scout_fresh)
+    guard("unsubmitted", unsubmitted)
     guard("backlog", posting_backlog)
     if local:
         guard("mac", mac)

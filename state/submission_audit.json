@@ -1,0 +1,37 @@
+[
+ {
+  "campaign": "jason-wojo",
+  "clip": "wojo_clip_1",
+  "platform": "instagram",
+  "url": "https://www.instagram.com/reel/DgSFgG7zlJ6/",
+  "why": "never queued for submit"
+ },
+ {
+  "campaign": "jason-wojo",
+  "clip": "wojo_clip_1",
+  "platform": "facebook",
+  "url": "https://www.facebook.com/reel/1720376116322021",
+  "why": "never queued for submit"
+ },
+ {
+  "campaign": "jason-wojo",
+  "clip": "wojo_clip_1",
+  "platform": "youtube",
+  "url": "https://youtube.com/shorts/1fneEDp1Mlk",
+  "why": "never queued for submit"
+ },
+ {
+  "campaign": "boxabl",
+  "clip": "boxabl_0Cdqs2Q1Vis_545",
+  "platform": "youtube",
+  "url": "https://youtube.com/shorts/Cgt7umKTnr8",
+  "why": "error: Locator.click: Timeout 25000ms exceeded. Ca"
+ },
+ {
+  "campaign": "boxabl",
+  "clip": "boxabl_JbS_VhA0rRo_23",
+  "platform": "youtube",
+  "url": "https://youtube.com/shorts/w2Swihb1vD4",
+  "why": "error: Locator.click: Timeout 25000ms exceeded. Ca"
+ }
+]
