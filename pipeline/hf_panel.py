@@ -513,7 +513,7 @@ def apply_palette(doc: str, nbeats: int, duration: float, out_dir: Path, tl: str
     doc = doc.replace(f'window.__timelines["{tl}"] = tl;', 'tl.fromTo(".bg, .bg2", {filter: "hue-rotate(0deg)"}, {filter: "hue-rotate(50deg)", duration: %.3f, ease: "none"}, 0);\nwindow.__timelines["%s"] = tl;' % (duration, tl), 1)
     # bible motion: zoom punch on every scene entrance (1.10 -> 1 in 0.35 s expo.out) + slow push-in (1 -> 1.05) for the rest of the scene
     tw = []
-    for m in re.finditer(r'<section id="(s\d+)" class="clip (?:scene|layer)"[^>]*?data-start="([\d.]+)" data-duration="([\d.]+)"', doc):
+    for m in re.finditer(r'<section id="([a-z]+\d+)" class="clip (?:scene|layer)"[^>]*?data-start="([\d.]+)" data-duration="([\d.]+)"', doc):
         sid, t0, ln = m.group(1), float(m.group(2)), float(m.group(3))
         tw.append(f'tl.fromTo("#{sid}", {{scale: 1.10}}, {{scale: 1, duration: 0.35, ease: "expo.out", immediateRender: false}}, {t0});')
         if ln > 0.6:
