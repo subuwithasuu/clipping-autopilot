@@ -85,7 +85,7 @@ facts = every factual claim with a real, well-known source (study author+year, b
 widely established facts; if unsure, leave it out. caption = 1-2 lines + the CTA "{cfg['cta']}".
 hashtags = {cfg['hashtags_max']} targeted ones (no #fyp/#viral).
 {avoid}
-ANGLE for this draft: {angle or 'your choice'}. EVERY spoken line must be 4-8 words (count them); the hook line opens with a specific number, name or contradiction, never 'Why' or 'How'."""
+PAYOFF RULE: the last line must directly ANSWER the question or tension raised in the hook/line 2 with the concrete answer (a number, name or rule), and reuse one key word of hook_text; never end on a generic motivational line or a plain repeat of the hook.\nANGLE for this draft: {angle or 'your choice'}. EVERY spoken line must be 4-8 words (count them); the hook line opens with a specific number, name or contradiction, never 'Why' or 'How'."""
     return ask(client, prompt, SCRIPT_SCHEMA)
 
 
