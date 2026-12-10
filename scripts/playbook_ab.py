@@ -54,6 +54,8 @@ def main() -> int:
     f = ROOT / "state" / "playbook_backtest.json"
     hist = json.loads(f.read_text()) if f.exists() else []
     f.write_text(json.dumps((hist + [{"at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "script": idx, "same_script_ab": res}])[-30:], indent=1))
+    rows = ROOT / "state" / "ab_rows"; rows.mkdir(exist_ok=True)       # one file per run: parallel runs no longer overwrite each other's rows (-X theirs lost 2 of 5)
+    (rows / f"{datetime.now(timezone.utc):%Y%m%d-%H%M%S}-{idx}.json").write_text(json.dumps({"script": idx, "res": res}))
     print(line)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         open(os.environ["GITHUB_STEP_SUMMARY"], "a").write(line + "\n\n" + json.dumps(res, indent=1) + "\n")
