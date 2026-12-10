@@ -210,48 +210,46 @@
   }
  },
  {
-  "at": "2026-12-10T04:42+00:00",
-  "script": 1,
+  "at": "2026-12-10T04:44+00:00",
+  "script": 4,
   "same_script_ab": {
    "off": {
-    "total": 7.25,
+    "total": 7.75,
     "motion": 7.0,
     "legibility": 8.0,
-    "composition": 7.0,
-    "polish": 7.0,
+    "composition": 8.0,
+    "polish": 8.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
-     "kinetic_text",
      "graphic_full",
      "kinetic_text",
-     "graphic_full",
-     "kinetic_text"
+     "kinetic_text",
+     "graphic_full"
     ],
-    "fix": "Standardize the vertical positioning and animation easing of the smaller caption boxes at the bottom across all frames to ensure seamless visual polish."
+    "fix": "Incorporate expanding 3D vector graphics or camera depth shifts between frames to enhance visual depth and dynamic scaling."
    },
    "on": {
-    "total": 7.0,
-    "motion": 6.0,
+    "total": 6.0,
+    "motion": 5.0,
     "legibility": 8.0,
-    "composition": 7.0,
-    "polish": 7.0,
+    "composition": 5.0,
+    "polish": 6.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
-     "kinetic_text",
      "graphic_full",
      "kinetic_text",
      "graphic_full",
      "kinetic_text"
     ],
-    "fix": ""
+    "fix": "add dynamic 3D depth scaling and remove the redundant bottom subtitle text layer to clean up the frame"
    }
   }
  }
