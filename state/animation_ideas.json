@@ -1357,5 +1357,171 @@
    "state/refs/iqnj432fVk8/hq3.jpg",
    "state/refs/iqnj432fVk8/hqdefault.jpg"
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://www.youtube.com/shorts/MuZyJBkxp5U",
+  "views": 25656,
+  "outlier": null,
+  "animation_idea": "A digital countdown timer ticking down to zero accompanied by a heartbeat line monitor that flatlines as the father passes away.",
+  "headline_pattern": "NOTHING HITS HARDER THAN THIS. at the top throughout the entire video duration.",
+  "look": "Montserrat font in bold white and bright yellow (#FFD700), minimal drop shadow, centered alignment.",
+  "first_2s": "The podcast host speaks with a bold top headline 'NOTHING HITS HARDER THAN THIS.' and centered dynamic captions.",
+  "format_name": "Podcast B-Roll Intercut"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://www.youtube.com/shorts/RV-m6Okdy8Q",
+  "views": 20550,
+  "outlier": null,
+  "animation_idea": "A split-screen percentage meter that fills up and changes color dynamically whenever a new investor counters with a lower equity percentage.",
+  "headline_pattern": "Rival Investor Tries [Action] Their [Amount] Deal centered in a dark rounded rectangle with white and green text at the top.",
+  "look": "Montserrat font in bold weight, white (#FFFFFF) and green (#2ECC71) text with subtle black drop shadow, no emojis.",
+  "first_2s": "Shows a male investor talking with a bold title banner on top reading Rival Investor Tries Hijacking Their $250K Deal.",
+  "format_name": "Shark Tank Pitch Drama"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://www.youtube.com/shorts/0dTrXDejJUo",
+  "views": 268014,
+  "outlier": 5509.3,
+  "source": "youtube",
+  "format_name": "Vertical Split Reaction Video",
+  "animation_idea": "The top half displays scrolling or transitioning video clips while the bottom half stays locked on a presenter's reaction shot. Triggered by spoken commentary, clips slide vertically with a snappy cubic-bezier ease in 0.3s.",
+  "look": "Sans-serif bold font like Inter or Roboto, pure white text with a highlighted yellow word, set against a dark mode #000000 background with rounded card containers #1a1a1a.",
+  "first_2s": "A bold descriptive hook headline at the top, a video clip container playing above, and the creator's face reacting below.",
+  "headline_pattern": "This ad proves [Name] is [adjective]",
+  "refs": [
+   "state/refs/0dTrXDejJUo/hq1.jpg",
+   "state/refs/0dTrXDejJUo/hq2.jpg",
+   "state/refs/0dTrXDejJUo/hq3.jpg",
+   "state/refs/0dTrXDejJUo/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://www.youtube.com/shorts/OdXSUNqKkn4",
+  "views": 5630642,
+  "outlier": 5261.3,
+  "source": "youtube",
+  "format_name": "Emotional Motivation Short Reel",
+  "animation_idea": "The top headline text fades in with a slight scale-up bounce at video start to immediately hook the viewer on the inspirational theme. The handle text below the central video box remains static with a subtle color gradient feel, while a bottom lens flare pulses gently.",
+  "look": "Bold sans-serif font for the headline, clean modern grotesque for handle, colors include yellow (#ffcc00), white (#ffffff), and dark background (#000000) with a colorful gradient accent.",
+  "first_2s": "A young girl crying while skipping rope inside a framed box, paired with top text 'Never Give Up. \ud83d\udcaf' and a bottom Instagram handle.",
+  "headline_pattern": "Action statement followed by an emoji.",
+  "refs": [
+   "state/refs/OdXSUNqKkn4/hq1.jpg",
+   "state/refs/OdXSUNqKkn4/hq2.jpg",
+   "state/refs/OdXSUNqKkn4/hq3.jpg",
+   "state/refs/OdXSUNqKkn4/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://www.youtube.com/shorts/ZD8_pQQb0wQ",
+  "views": 1384506,
+  "outlier": 4510.7,
+  "source": "youtube",
+  "format_name": "side-by-side progression timeline",
+  "animation_idea": "The illustration assets scale up and swap to show growth while timeline labels fade in, triggered by the narrator advancing timeframes like Day 1 to Year 5. Easing feels linear with sharp crossfades and timed sequentially every 2 seconds.",
+  "look": "Chunky 3D rounded comic text with bold outlines, comic sans-style sans-serif font, using orange #f97316, white #ffffff, and dark grey #1f2937.",
+  "first_2s": "A split-screen comparison showing a cubicle worker labeled JOB next to a street vendor labeled BUSINESS under the title 'DAY 1'.",
+  "headline_pattern": "[TIMEFRAME] JOB VS BUSINESS",
+  "refs": [
+   "state/refs/ZD8_pQQb0wQ/hq1.jpg",
+   "state/refs/ZD8_pQQb0wQ/hq2.jpg",
+   "state/refs/ZD8_pQQb0wQ/hq3.jpg",
+   "state/refs/ZD8_pQQb0wQ/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://www.youtube.com/shorts/82l8j2jzG2U",
+  "views": 1662459,
+  "outlier": 4248.6,
+  "source": "youtube",
+  "format_name": "Interior Makeover Subtitle Popup",
+  "animation_idea": "The subtitle box slides up from the bottom with a snappy ease-out when the speaker introduces a room feature. Timing is synchronized sentence-by-sentence to keep attention locked on the transformation.",
+  "look": "Rounded rectangular white box with clean black sans-serif font. Hex colors: #FFFFFF (background), #000000 (text).",
+  "first_2s": "A messy bedroom interior transforms into an upgraded luxury version with cinematic lighting while a bottom subtitle pops up.",
+  "headline_pattern": "Yah Jo [Feature] Hain Unhen...",
+  "refs": [
+   "state/refs/82l8j2jzG2U/hq1.jpg",
+   "state/refs/82l8j2jzG2U/hq2.jpg",
+   "state/refs/82l8j2jzG2U/hq3.jpg",
+   "state/refs/82l8j2jzG2U/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://www.youtube.com/shorts/VDwibVnEVxY",
+  "views": 2559535,
+  "outlier": 3389.4,
+  "source": "youtube",
+  "format_name": "animated country flag map",
+  "animation_idea": "SVG geopolitical map with flag characters scaling and sliding smoothly to territories upon narration cues. Uses linear easing over 0.8s to dynamically highlight bordering regions.",
+  "look": "Rounded sans-serif bold font with white fill and black stroke, set against a dark textured map and ocean blue background (#1b2a32).",
+  "first_2s": "A zoomed-in satellite map of Europe with two expressive flag avatars positioned over disputed territories.",
+  "headline_pattern": "Territory X vs Territory Y border disputes",
+  "refs": [
+   "state/refs/VDwibVnEVxY/hq1.jpg",
+   "state/refs/VDwibVnEVxY/hq2.jpg",
+   "state/refs/VDwibVnEVxY/hq3.jpg",
+   "state/refs/VDwibVnEVxY/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://www.youtube.com/shorts/W8d2uQxELf4",
+  "views": 4076450,
+  "outlier": 2900.7,
+  "source": "youtube",
+  "format_name": "Dynamic Word-by-Word Subtitles",
+  "animation_idea": "Individual words pop up and highlight in yellow synchronously with spoken audio using a fast spring easing (0.15s per word). Active words scale up slightly to 1.1x while previous words remain in white.",
+  "look": "Bold sans-serif font with heavy black stroke and drop shadow, featuring bright yellow (#FFD700) for active words and pure white (#FFFFFF) for inactive text against a dark background.",
+  "first_2s": "A bold background title card displaying 'THEY SLEPT ON YOU' in massive white and yellow capitalized typography.",
+  "headline_pattern": "Contrasting claim with highlighted focal keywords in accent color.",
+  "refs": [
+   "state/refs/W8d2uQxELf4/hq1.jpg",
+   "state/refs/W8d2uQxELf4/hq2.jpg",
+   "state/refs/W8d2uQxELf4/hq3.jpg",
+   "state/refs/W8d2uQxELf4/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://www.youtube.com/shorts/G8_HVLtYpxw",
+  "views": 1684869,
+  "outlier": 2626.8,
+  "source": "youtube",
+  "format_name": "Progressive Stick Figure Transformation",
+  "animation_idea": "Four distinct stick figures representing mental states animate pull-ups simultaneously, with rep counters incrementing upward as time jumps from Day 1 to Day 365. Triggered by narrative progression of overcoming mental barriers, the motion uses smooth cubic-bezier easing with rapid counters over 3 seconds.",
+  "look": "Monospace and sans-serif uppercase typography, featuring stark white, dark grey, blood red, and glowing amber highlights against a pure pitch-black background.",
+  "first_2s": "A lone defeated stick figure standing under a dark screen with the bold title 'DAY 1' fading in instantly at the top.",
+  "headline_pattern": "DAY [X]",
+  "refs": [
+   "state/refs/G8_HVLtYpxw/hq1.jpg",
+   "state/refs/G8_HVLtYpxw/hq2.jpg",
+   "state/refs/G8_HVLtYpxw/hq3.jpg",
+   "state/refs/G8_HVLtYpxw/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-10",
+  "url": "https://www.youtube.com/shorts/CzoTLNTc8I4",
+  "views": 2266626,
+  "outlier": 2569.8,
+  "source": "youtube",
+  "format_name": "Dynamic Word-by-Word Captioning",
+  "animation_idea": "Single-word captions pop into view with a snappy spring scale-up (0 to 1.1 then settle to 1.0) triggered precisely by each spoken syllable. The words change color and instantly replace each other at the exact center of the screen with zero horizontal drift.",
+  "look": "Extra-bold heavy sans-serif font with thick black outline and drop shadow, using alternating bright cyan (#00ffff), yellow (#ffe600), and white (#ffffff) fills.",
+  "first_2s": "A close-up of a podcast host with a large glowing cyan word 'THAT'S' popping up centrally in bold letters over their chest.",
+  "headline_pattern": "Rapid real-time speech transcription highlighted word-by-word",
+  "refs": [
+   "state/refs/CzoTLNTc8I4/hq1.jpg",
+   "state/refs/CzoTLNTc8I4/hq2.jpg",
+   "state/refs/CzoTLNTc8I4/hq3.jpg",
+   "state/refs/CzoTLNTc8I4/hqdefault.jpg"
+  ]
  }
 ]

@@ -19,6 +19,7 @@ formats:
   recipe: speaker_full most of the time; each concept gets a 1.5-3s graphic_full (flow, compare, stat) while the
     voice continues; never more than 8s without a visual change
   evidence:
+  - https://www.youtube.com/shorts/zg-clhoO3HQ
   - https://www.youtube.com/shorts/oXDRgJ-Yne8
   - https://www.youtube.com/shorts/zg-clhoO3HQ
   - https://www.youtube.com/shorts/k-vO0dfW1ic
@@ -39,7 +40,7 @@ formats:
   - https://www.youtube.com/shorts/zg-clhoO3HQ
 - id: headline_banner
   name: Persistent headline banner
-  trend_score: 0.83
+  trend_score: 1.0
   source: web
   added: 2026-11-29
   last_seen: '2026-12-10'
@@ -47,17 +48,41 @@ formats:
   recipe: speaker_full for the whole clip with a speaker_card pinned at the top (below the top 12% safe zone) holding
     one bold POV/headline line; captions as usual; graphic beats keep the banner visible
   evidence:
+  - https://www.youtube.com/shorts/oXDRgJ-Yne8
   - https://www.youtube.com/shorts/OhkN-53BS_4
   - https://www.youtube.com/shorts/pIGDRClxS_w
 - id: split_info_panel
   name: Split screen info panel
-  trend_score: 0.7
+  trend_score: 1.0
   source: seed
   when: only if the campaign requires the face on screen at all times, or two things must be seen together
   recipe: split for the whole clip; panel beats every 2-3s
   last_seen: '2026-12-10'
   evidence:
   - https://www.youtube.com/shorts/QU7iAcUF2Ko
+  - https://www.youtube.com/shorts/QU7iAcUF2Ko
+- id: conspiracy_rant_broll
+  name: Podcast conspiracy rant with b-roll insert
+  trend_score: 0.65
+  source: trend_scout
+  added: '2026-12-10'
+  last_seen: '2026-12-10'
+  when: When discussing celebrity gossip, shocking secrets, or dramatic industry exposes on a podcast clip.
+  recipe: speaker_full to establish the hook and rant, brief speaker_card for guest reactions, ending with graphic_full
+    b-roll evidence.
+  evidence:
+  - https://www.youtube.com/shorts/OhkN-53BS_4
+- id: emotional_podcast_montage
+  name: Podcast B-Roll Intercut
+  trend_score: 0.65
+  source: trend_scout
+  added: '2026-12-10'
+  last_seen: '2026-12-10'
+  when: When sharing vulnerable personal stories, emotional revelations, or motivational podcast moments.
+  recipe: speaker_full for 2 seconds followed by alternating graphic_full cinematic clips and speaker_full studio
+    shots every 2-3 seconds.
+  evidence:
+  - https://www.youtube.com/shorts/MuZyJBkxp5U
 - id: pip_breakdown
   name: Graphic breakdown with speaker in picture-in-picture
   trend_score: 0.6
@@ -74,7 +99,7 @@ formats:
     as a speaker_card when it is mentioned again
 - id: rapid_punchline_chain
   name: Rapid-Fire Multi-Speaker Punchline Chain
-  trend_score: 0.551
+  trend_score: 0.467
   source: trend_scout
   added: '2026-12-05'
   last_seen: '2026-12-05'
@@ -84,7 +109,7 @@ formats:
   - https://www.youtube.com/shorts/8FXK3Rm_V1Y
 - id: hook_kinetic_then_face
   name: Kinetic hook, then face
-  trend_score: 0.456
+  trend_score: 0.362
   source: seed
   last_seen: 2026-11-29
   when: any clip with a strong one-line hook
@@ -92,7 +117,7 @@ formats:
     beat when a number, list or contrast is said; last 2s speaker_full on the loop line
 - id: tiny_text_zoom_hook
   name: Small text zoom hook
-  trend_score: 0.171
+  trend_score: 0.136
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29
@@ -101,7 +126,7 @@ formats:
     then speaker_full; normal cutaways after
 - id: question_title_open
   name: Big question title open
-  trend_score: 0.171
+  trend_score: 0.136
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29
@@ -110,7 +135,7 @@ formats:
     graphic_full beats on each reason; end speaker_full on the answer line
 - id: score_meter
   name: Score meter that moves
-  trend_score: 0.171
+  trend_score: 0.136
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29
