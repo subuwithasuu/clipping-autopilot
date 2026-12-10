@@ -410,6 +410,14 @@
    "next_action": "publish: post in a US window",
    "to": "publish",
    "done": false
+  },
+  {
+   "at": "2026-12-10T10:18+00:00",
+   "stage": "skip",
+   "result": "growth reel built nothing (run 48521347245)",
+   "next_action": "diagnose read the job summary",
+   "to": "diagnose",
+   "done": false
   }
  ],
  "weights": {
