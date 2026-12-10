@@ -23,17 +23,18 @@ def playbook(n: int = 900) -> str:
     """Top rules of state/outlier_playbook.json (scripts/playbook.py, ranked by outlier evidence): every consumer of read() gets them."""
     import json
     import os
-    if os.environ.get("PLAYBOOK_OFF"):
-        return ""                       # same-script A/B (scripts/playbook_ab.py)
+    if os.environ.get("PLAYBOOK_OFF") or not os.environ.get("PLAYBOOK_ON"):
+        return ""      # default OFF: 5 same-script A/B pairs (2026-12-10) scored it lower every time (OFF 7.05 vs ON 6.0); PLAYBOOK_ON=1 tests the lean variant (scripts/playbook_ab.py)
     f = Path(__file__).resolve().parent.parent / "state" / "outlier_playbook.json"
     try:
         rules = json.loads(f.read_text()).get("rules", [])
     except Exception:  # noqa: BLE001
         rules = []
-    try:                                # style bible rules (scripts/style_bible.py) come first
-        rules = json.loads(f.with_name("style_bible.json").read_text()).get("rules", []) + rules
+    try:                                # lean variant: style bible rules only, 5 of them, short
+        rules = [r[:130] for r in json.loads(f.with_name("style_bible.json").read_text()).get("rules", [])[:5]] or rules[:5]
+        n = min(n, 560)
     except Exception:  # noqa: BLE001
-        pass
+        rules = rules[:5]
     if not rules:
         return ""
     txt = ""

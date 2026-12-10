@@ -41,9 +41,9 @@ def main() -> int:
     res = {}
     for arm in ("off", "on"):
         if arm == "off":
-            os.environ["PLAYBOOK_OFF"] = "1"
+            os.environ.pop("PLAYBOOK_ON", None)
         else:
-            os.environ.pop("PLAYBOOK_OFF", None)
+            os.environ["PLAYBOOK_ON"] = "1"
         ed = plan_edit.plan({"hook_text": sc["hook_text"], "words": words}, timeline, dur, rules, client)
         out = str(work / f"ab_{arm}.mp4")
         hf_clip.render_clip(str(wav), timeline, chunks, dur, ed["segments"], out, keep_project=str(work / f"proj_{arm}"), hook_text=sc["hook_text"])

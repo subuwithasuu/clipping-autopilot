@@ -40,7 +40,7 @@ def score(mp4: str, style_id: str = "", clip_id: str = "") -> dict:
         except Exception:  # noqa: BLE001
             rules = "none yet"
         brief = json.dumps({k: ref.get(k) for k in ("name", "pace", "animation", "graphics", "caption_style", "signature", "script_structure")})[:1200]
-        j = ask_vision_json(f"""You judge the ANIMATION quality of a faceless short reel from 8 frames in time order. Benchmark = a proven outlier reel's recipe: {brief}\nPlaybook rules from viral outliers (judge how well the reel follows them): {rules}
+        j = ask_vision_json(f"""You judge the ANIMATION quality of a short vertical reel from 8 frames in time order. The reel is either faceless (graphics and kinetic text only) or SPEAKER-LED/mixed (a real person on screen part of the time, with captions and explainer graphics). For speaker-led/mixed reels judge the graphics, captions, layout changes and how well graphics support the speaker (face not covered, graphics tied to the spoken words); never penalise the presence of a real face or a normal video background. Benchmark = a proven outlier reel's recipe: {brief}\nPlaybook rules from viral outliers (judge how well the reel follows them): {rules}
 Score each 1-10 (10 = as good as the best viral animated reels; be strict, 5 = amateur slideshow): motion (variety and richness of movement across frames, not static cards),
 legibility (text size, contrast, safe area), composition (balance, depth, focal point, not empty), polish (consistent style, no glitches, professional finish).
 JSON: {{"motion":n,"legibility":n,"composition":n,"polish":n,"reasons":{{"motion":"..","legibility":"..","composition":"..","polish":".."}},"fix":"one concrete change to raise the weakest score"}}""", fr, max_tokens=700)
