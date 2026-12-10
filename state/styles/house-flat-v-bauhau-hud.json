@@ -1,0 +1,36 @@
+{
+ "id": "house-flat-v-bauhau-hud",
+ "name": "House: Flat Vector 2D Motion + Geometric Bauhaus Motion + Cyberpunk HUD / FUI",
+ "colors": {
+  "bg": "#FFF6E9",
+  "accent": "#E03C31",
+  "text": "#E0F7FA",
+  "extra": [
+   "#FF5A4E",
+   "#FFC62B",
+   "#2EE6A8"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power3.out",
+  "back.out(1.7)",
+  "expo.out",
+  "power2.inOut"
+ ],
+ "pace": "cuts every 0.8\u202fs, snappy",
+ "caption_style": "vertical heavy geometric sans with small caps subheads",
+ "signature": [
+  "pure solid color blocks",
+  "geometric characters with squash\u2011stretch",
+  "staggered single\u2011hero entrances",
+  "Shapes snap to strict modular grid lines",
+  "Limited palette of red, yellow, blue, black"
+ ],
+ "source": "mix of flat-vector, bauhaus, hud",
+ "variant_week": "2026-W50",
+ "created": "2026-12-10T03:41:17+00:00"
+}

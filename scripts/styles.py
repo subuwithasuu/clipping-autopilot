@@ -43,6 +43,10 @@ def apply_recipe(beat: dict, rec: dict) -> dict:
     return out
 
 
+def _l(x) -> list:
+    return x if isinstance(x, list) else ([x] if isinstance(x, str) and x else [])     # outlier recipes sometimes carry a string where a list is expected
+
+
 def mix(ids: list[str]) -> Path:
     """House style from 2-3 recipes: bg from the 1st, accent from the 2nd, text from the 3rd (or 1st), heading font from the 1st, body font from the 2nd,
     easing/signature/extra colours merged. Saved as state/styles/house-<ids>.json so the A/B picker treats it like any recipe."""
@@ -50,10 +54,10 @@ def mix(ids: list[str]) -> Path:
     a, b, c = (r[i] for i in (ids + [ids[0]])[:3])
     rec = {"id": "house-" + "-".join(i.replace("ref-", "")[:6] for i in ids), "name": "House: " + " + ".join(r[i]["name"] for i in ids),
            "colors": {"bg": a["colors"]["bg"], "accent": b["colors"]["accent"], "text": c["colors"]["text"],
-                      "extra": list(dict.fromkeys(sum((r[i]["colors"].get("extra", []) for i in ids), [])))[:3]},
+                      "extra": list(dict.fromkeys(sum((_l(r[i]["colors"].get("extra")) for i in ids), [])))[:3]},
            "fonts": {"head": a["fonts"].get("head", ""), "body": b["fonts"].get("body", "")},
-           "easing": list(dict.fromkeys(sum((r[i].get("easing", []) for i in ids), [])))[:4], "pace": a.get("pace", ""),
-           "caption_style": b.get("caption_style", ""), "signature": list(dict.fromkeys(sum((r[i].get("signature", []) for i in ids), [])))[:5],
+           "easing": list(dict.fromkeys(sum((_l(r[i].get("easing")) for i in ids), [])))[:4], "pace": a.get("pace", ""),
+           "caption_style": b.get("caption_style", ""), "signature": list(dict.fromkeys(sum((_l(r[i].get("signature")) for i in ids), [])))[:5],
            "source": "mix of " + ", ".join(ids)}
     dst = ROOT / "state" / "styles" / f"{rec['id']}.json"
     dst.write_text(json.dumps(rec, indent=1))
