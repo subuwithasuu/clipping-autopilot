@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "nostalgia and mystery",
+  "curiosity_gap": "town wakes once per century",
+  "open_loop": "what happens on that day",
+  "payoff_timing": "end of cycle reveal",
+  "retention_mechanics": "rapid visual cuts",
+  "social_proof": "high views low subs",
+  "shareable_because": "unique world concept"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "blocky character stands in town, text hints at 100-year cycle",
+  "why": "immediate mystery about setting and time"
+ },
+ "animation": {
+  "easing": [
+   "ease-out",
+   "back-out"
+  ],
+  "speed_ramps": "fast cuts between character and objects",
+  "transitions": "hard cuts, whip pans",
+  "kinetic_type": "centered bold captions popping in"
+ },
+ "graphics": {
+  "layout": "centered character, vertical 9:16",
+  "type_treatment": "white text with black outline, centered",
+  "palette_mood": "bright saturated primary colors"
+ },
+ "craft": {
+  "applies": false,
+  "material": "plastic blocky textures",
+  "lighting": "flat game engine lighting",
+  "stop_motion_feel": false,
+  "depth": "shallow parallax backgrounds"
+ },
+ "sound": {
+  "music": "whimsical mysterious instrumental",
+  "sfx": "footsteps, object clatters",
+  "voice": "calm storytelling narrator"
+ },
+ "script_structure": "hook > mystery > memory > loop setup",
+ "camera": "static medium shots, slight zooms",
+ "caption_style": "centered, bold, word-by-word appearance",
+ "id": "ref-HsUzw7L56Bc",
+ "name": "Roblox Storytime Loop",
+ "colors": {
+  "bg": "#87CEEB",
+  "accent": "#FF0000",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4CAF50",
+   "#FFA500",
+   "#808080"
+  ]
+ },
+ "fonts": {
+  "head": "Bangers",
+  "body": "Comic Neue"
+ },
+ "easing": [
+  "ease-out",
+  "back-out"
+ ],
+ "pace": "cut rhythm: 1-2 seconds per beat",
+ "signature": [
+  "blocky avatars",
+  "century cycle",
+  "morning wake-up"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/HsUzw7L56Bc"
+}

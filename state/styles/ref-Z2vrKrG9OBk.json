@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity",
+  "curiosity_gap": "Ancient tech mystery",
+  "open_loop": "Construction method hidden",
+  "payoff_timing": "Final reveal",
+  "retention_mechanics": "Step-by-step visuals",
+  "social_proof": "Viral view ratio",
+  "shareable_because": "Interesting fact"
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Character stands by river, text asks about old bridges",
+  "why": "Immediate question + visual intrigue"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": "Fast cuts",
+  "transitions": "Cut, wipe",
+  "kinetic_type": "Bold center pop-in"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16, top banner",
+  "type_treatment": "Bold outlined caps",
+  "palette_mood": "Earthy natural"
+ },
+ "craft": {
+  "applies": false,
+  "material": "N/A",
+  "lighting": "Flat 3D render",
+  "stop_motion_feel": false,
+  "depth": "Parallax layers"
+ },
+ "sound": {
+  "music": "Upbeat instrumental",
+  "sfx": "Water splash, wood creak",
+  "voice": "Telugu narrator"
+ },
+ "script_structure": "hook > demo > question > loop",
+ "camera": "Static, slight zoom",
+ "caption_style": "Top center banner, bold yellow/white",
+ "id": "ref-Z2vrKrG9OBk",
+ "name": "Ancient Bridge Reel",
+ "colors": {
+  "bg": "#2C3E50",
+  "accent": "#F1C40F",
+  "text": "#FFFFFF",
+  "extra": [
+   "#34495E",
+   "#8BC34A",
+   "#607D8B"
+  ]
+ },
+ "fonts": {
+  "head": "Rajdhani",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "Cut every 1-2 seconds",
+ "signature": [
+  "Ancient engineering",
+  "Visual explainer",
+  "Short format"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/Z2vrKrG9OBk"
+}

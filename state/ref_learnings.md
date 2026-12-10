@@ -1,21 +1,3 @@
-- [animation] (ref-fDYoJ7h4RXct) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Fast 3D camera sweeps matching dialogue emphasis; transitions: Whip pans and 3D zoom through geometric portals; kinetic_type: 3D extruded letters scaling up with drop shadows
-- [graphics] (ref-fDYoJ7h4RXct) layout: Centered 3D elements with dynamic floating typography overlay; type_treatment: Extruded 3D sans-serif headers with script subtitle overlays; palette_mood: Mysterious, creative, high-end cyberpunk purple; camera Continuous 3D orbit and push-in through geometric environments; captions Large 3D bold white titles with script accent words below
-- [sound] (ref-fDYoJ7h4RXct) music: Lo-fi ambient electronic beat with deep bass drops; sfx: Whooshes, 3D thuds, and UI clicks on text popups; voice: Clear, slightly processed AI narration with engaging cadence
-- [hook] (ref-fDa0DayIpsie) formula bold_claim: Attention is expensive text scaling up with green ambient glow (Immediate high-stakes statement commands instant attention)
-- [psychology] (ref-fDa0DayIpsie) trigger Fear of losing customers; curiosity gap Why clarity beats volume; open loop How leaders reduce friction; payoff Final punchline at end; retention Rapid icon morphs and line animations; shareable because Highly quotable business insight
-- [script] (ref-fDa0DayIpsie) hook > problem > escalation > solution > payoff > loop
-- [animation] (ref-fDa0DayIpsie) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: subtle fast cuts on key noun triggers; transitions: quick scale and position slides; kinetic_type: word by word appearance with color fills
-- [graphics] (ref-fDa0DayIpsie) layout: centered minimalist typographic grid; type_treatment: clean sans-serif with pill shape badge highlights; palette_mood: clean corporate high-end minimalist; camera static locked-off digital canvas; captions minimal center-aligned dynamic sans-serif
-- [sound] (ref-fDa0DayIpsie) music: low ambient pulsing synth drone; sfx: subtle digital pops and whooshes on text appearance; voice: deep calm confident professional male VO
-- [hook] (ref-fDafS1lPu18x) formula curiosity_gap: Text 'One insult created one of the greatest supercar brands' over a red car graphic with stop-motion aesthetic. (Instantly promises a high-stakes, dramatic origin story involving luxury brands.)
-- [psychology] (ref-fDafS1lPu18x) trigger Spite and revenge motivation; curiosity gap What insult created a superpower?; open loop How a simple insult built a rival; payoff Second 11; retention Fast 1-second cuts with stop-motion style; shareable because Relatable underdog revenge story
-- [script] (ref-fDafS1lPu18x) hook > problem > confrontation > retaliation > payoff > cta > loop
-- [animation] (ref-fDafS1lPu18x) easing: power2.out; speed_ramps: Constant beat cuts every 1 second; transitions: Hard cuts with paper-tearing and stamp effects; kinetic_type: Letters stamping onto screen individually
-- [graphics] (ref-fDafS1lPu18x) layout: Mixed media scrapbook collage with central framing; type_treatment: Cutout magazine letters and typewriter serif; palette_mood: Vintage archival paper texture with bold primary accents; camera Locked off with simulated stop-motion jitter and subtle punch-ins; captions Centered serif typewriter words appearing on beat with yellow highlights
-- [sound] (ref-fDafS1lPu18x) music: Lo-fi vintage detective beat with snappy percussion; sfx: Paper tearing, typewriter clicks, projector hum; voice: Deep, smooth male narrator with punchy cadence
-- [craft] (ref-fDafS1lPu18x) material Cut paper, cardboard, and textured paper background; lighting Flat editorial lighting with subtle drop shadows; stop-motion High jitter frame rate and cutout jitter; depth Multi-plane cutout paper shadow layering
-- [hook] (ref-fDapqX6OP5f) formula curiosity_gap: Hand holding glowing energy can against a shifting psychedelic fluid sky, camera tilting rapidly downward (Instant visual spectacle stops the scroll immediately with surreal colors and impossible physics)
-- [psychology] (ref-fDapqX6OP5f) trigger Hypnotic awe and sensory overload; curiosity gap Where is this impossible camera movement going?; open loop Waiting for the final brand reveal; payoff Climactic smash cut at final second; retention Rhythmic whipping motions and morphing visuals; shareable because Visually stunning loopable edit art
 - [script] (ref-fDapqX6OP5f) hook > transition > product showcase > climax > loop
 - [animation] (ref-fDapqX6OP5f) easing: ['power2.inOut', 'expo.out']; speed_ramps: Fast whip pans blending into smooth slow-mo CGI reveals; transitions: Whip pan blur matching cut points; kinetic_type: 3D embossed metallic text pulsing with particle effects
 - [graphics] (ref-fDapqX6OP5f) layout: Centered hero product with dynamic distorted perspective framing; type_treatment: Heavy 3D extruded lettering with neon outer glow; palette_mood: Cyberpunk psychedelic dreamscape; camera Whip pan, handheld POV, dizzying vertical zoom spin; captions Minimalist centered text flashing briefly
@@ -238,3 +220,21 @@
 - [animation] (ref-Del7Vohuw9D) easing: power2.out; speed_ramps: true; transitions: cut wipe; kinetic_type: bold red pop
 - [graphics] (ref-Del7Vohuw9D) layout: vertical collage; type_treatment: bold caps red; palette_mood: clinical red sterile; camera static zoom punch; captions bold centered word by word
 - [sound] (ref-Del7Vohuw9D) music: tense orchestral; sfx: whoosh tape; voice: deep narrator
+- [hook] (ref-HsUzw7L56Bc) formula story_open_loop: blocky character stands in town, text hints at 100-year cycle (immediate mystery about setting and time)
+- [psychology] (ref-HsUzw7L56Bc) trigger nostalgia and mystery; curiosity gap town wakes once per century; open loop what happens on that day; payoff end of cycle reveal; retention rapid visual cuts; shareable because unique world concept
+- [script] (ref-HsUzw7L56Bc) hook > mystery > memory > loop setup
+- [animation] (ref-HsUzw7L56Bc) easing: ['ease-out', 'back-out']; speed_ramps: fast cuts between character and objects; transitions: hard cuts, whip pans; kinetic_type: centered bold captions popping in
+- [graphics] (ref-HsUzw7L56Bc) layout: centered character, vertical 9:16; type_treatment: white text with black outline, centered; palette_mood: bright saturated primary colors; camera static medium shots, slight zooms; captions centered, bold, word-by-word appearance
+- [sound] (ref-HsUzw7L56Bc) music: whimsical mysterious instrumental; sfx: footsteps, object clatters; voice: calm storytelling narrator
+- [hook] (ref-Z2vrKrG9OBk) formula direct_question: Character stands by river, text asks about old bridges (Immediate question + visual intrigue)
+- [psychology] (ref-Z2vrKrG9OBk) trigger Curiosity; curiosity gap Ancient tech mystery; open loop Construction method hidden; payoff Final reveal; retention Step-by-step visuals; shareable because Interesting fact
+- [script] (ref-Z2vrKrG9OBk) hook > demo > question > loop
+- [animation] (ref-Z2vrKrG9OBk) easing: ['power2.out', 'back.out']; speed_ramps: Fast cuts; transitions: Cut, wipe; kinetic_type: Bold center pop-in
+- [graphics] (ref-Z2vrKrG9OBk) layout: Vertical 9:16, top banner; type_treatment: Bold outlined caps; palette_mood: Earthy natural; camera Static, slight zoom; captions Top center banner, bold yellow/white
+- [sound] (ref-Z2vrKrG9OBk) music: Upbeat instrumental; sfx: Water splash, wood creak; voice: Telugu narrator
+- [hook] (ref-3mDQTpOWUHY) formula mistake_warning: Character lies on tracks (Contradicts survival instinct)
+- [psychology] (ref-3mDQTpOWUHY) trigger Fear of death; curiosity gap Don't climb up; open loop What happens next; payoff Video end; retention Game UI overlay; shareable because Life saving tip
+- [script] (ref-3mDQTpOWUHY) Hook problem instruction payoff
+- [animation] (ref-3mDQTpOWUHY) easing: easeOutBack; speed_ramps: Yes; transitions: Hard cuts; kinetic_type: Pop in
+- [graphics] (ref-3mDQTpOWUHY) layout: Center character top UI; type_treatment: Bold yellow text; palette_mood: Warm warning tones; camera Static side view; captions Bold centered
+- [sound] (ref-3mDQTpOWUHY) music: Tense synth; sfx: Whoosh; voice: Calm narrator

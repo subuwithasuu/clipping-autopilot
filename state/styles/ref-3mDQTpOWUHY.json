@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Fear of death",
+  "curiosity_gap": "Don't climb up",
+  "open_loop": "What happens next",
+  "payoff_timing": "Video end",
+  "retention_mechanics": "Game UI overlay",
+  "social_proof": "High view count",
+  "shareable_because": "Life saving tip"
+ },
+ "hook": {
+  "formula": "mistake_warning",
+  "first_3s": "Character lies on tracks",
+  "why": "Contradicts survival instinct"
+ },
+ "animation": {
+  "easing": "easeOutBack",
+  "speed_ramps": "Yes",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Pop in"
+ },
+ "graphics": {
+  "layout": "Center character top UI",
+  "type_treatment": "Bold yellow text",
+  "palette_mood": "Warm warning tones"
+ },
+ "craft": {
+  "applies": false,
+  "material": "3D render",
+  "lighting": "Flat",
+  "stop_motion_feel": false,
+  "depth": "Shallow"
+ },
+ "sound": {
+  "music": "Tense synth",
+  "sfx": "Whoosh",
+  "voice": "Calm narrator"
+ },
+ "script_structure": "Hook problem instruction payoff",
+ "camera": "Static side view",
+ "caption_style": "Bold centered",
+ "id": "ref-3mDQTpOWUHY",
+ "name": "Subway Safety Tutorial",
+ "colors": {
+  "bg": "#2B2B2B",
+  "accent": "#FF4500",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Oswald",
+  "body": "Roboto"
+ },
+ "easing": "easeOutBack",
+ "pace": "Fast cuts",
+ "signature": "Game UI orange character",
+ "source": "reference reel https://www.youtube.com/shorts/3mDQTpOWUHY"
+}
