@@ -910,5 +910,44 @@
   "first_2s": "",
   "headline_pattern": "",
   "refs": "Directly copies the Underground Building Reveal outlier's fast vertical depth pan and floor-by-floor layout"
+ },
+ {
+  "date": "2026-12-10",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "layered_paper_craft_unfold",
+  "animation_idea": "Text and layered papercut illustrations slide and fold inward from the edges on a warm paper texture background, triggered by emotional escalation and resolution beats. GSAP controls individual paper element hinges with back.out easing to mimic physical cardstock motion.",
+  "look": "Warm cream and textured craft paper with deep drop shadows, earthy tones, and bold rounded typography inside pill containers.",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Mirrors the 'Paper Craft Story' outlier's physical stop-motion paper folding and sliding transitions."
+ },
+ {
+  "date": "2026-12-10",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "vertical_climbing_lanes_race",
+  "animation_idea": "Multiple parallel vertical character tracks scroll upward continuously, with sudden drop animations and elimination scaling triggered during competitive escalation and race progression beats. GSAP animates the vertical tracking and lane shifts.",
+  "look": "Dark arcade neon palette with glowing sans-serif character tags, high-contrast track lines, and deep 2.5D parallax vertical shaft perspective.",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Mirrors the 'Stickman Rope Race' outlier's vertical split track with parallel climbing lanes and elimination mechanics."
+ },
+ {
+  "date": "2026-12-10",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "cross_section_floor_reveal",
+  "animation_idea": "A fast vertical pan down a multi-level cross-section reveals building floors one by one as words pop up floor-by-floor, triggered during architectural or hierarchical progression hooks. GSAP handles the smooth Z-axis depth zoom and staggered reveals.",
+  "look": "Earthy browns and sky blue gradients with clean centered white sans-serif typography and deep z-axis perspective layers.",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Mirrors the 'Underground Building Reveal' outlier's vertical cross-section layout and floor-by-floor animated text reveals."
  }
 ]
