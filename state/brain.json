@@ -401,7 +401,8 @@
    "result": "growth_20261210-0951 animation score 7.75/10 (weakest: motion)",
    "next_action": "animation: fix Ensure smaller caption boxes scale properly to avoid tiny, cramped text formatting.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 48521834581"
   },
   {
    "at": "2026-12-10T10:05+00:00",
@@ -412,9 +413,9 @@
    "done": false
   },
   {
-   "at": "2026-12-10T10:18+00:00",
+   "at": "2026-12-10T10:37+00:00",
    "stage": "skip",
-   "result": "growth reel built nothing (run 48521347245)",
+   "result": "growth reel built nothing (run 48521834581)",
    "next_action": "diagnose read the job summary",
    "to": "diagnose",
    "done": false
