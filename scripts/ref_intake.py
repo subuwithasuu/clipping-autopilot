@@ -31,6 +31,14 @@ camera, pace (cut rhythm), caption_style, signature (3 short phrases).
 Keep every value under 25 words."""
 
 
+def allowed(u: str) -> bool:
+    """Instagram reel downloads are NOT covered by any AGENTS.md exception (only read-only trend viewing by ig_trends.py): skip them unless the owner typed an approval and
+    config/autopilot.yaml has ref_instagram_fetch: true."""
+    if "instagram.com" not in u:
+        return True
+    return bool(re.search(r"^ref_instagram_fetch:\s*true", (ROOT / "config" / "autopilot.yaml").read_text(), re.M))
+
+
 def vid(url: str) -> str:
     m = re.search(r"(?:reel/|reels/|shorts/|v=|youtu\.be/|/p/)([\w-]{6,})", url)
     return m.group(1) if m else re.sub(r"\W+", "", url)[-14:]
@@ -95,7 +103,7 @@ def run() -> int:
     import sources
     n = 0
     inbox = ROOT / "state" / "ref_inbox"                         # fallback: owner drops mp4 files here (Mac helper commits state/ so the cloud sees them)
-    jobs = [(vid(u), u, None) for u in filter(None, urls)]
+    jobs = [(vid(u), u, None) for u in filter(None, urls) if allowed(u)]
     if inbox.exists():
         jobs += [(f"f{re.sub(r'[^A-Za-z0-9]', '', f.stem)[-12:]}", f.name, f) for f in sorted(inbox.glob("*.mp4")) if f.stat().st_size < 40_000_000]
     for rid, u, local in jobs:
@@ -135,6 +143,8 @@ def fetch() -> int:
     inbox = ROOT / "state" / "ref_inbox"; inbox.mkdir(parents=True, exist_ok=True)
     n = 0
     for u in filter(None, [ln.split("#")[0].strip() for ln in (f.read_text().splitlines() if f.exists() else [])]):
+        if not allowed(u):
+            continue
         rid = vid(u)
         if rid in done and not str(done[rid]).startswith("download failed"):
             continue
