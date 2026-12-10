@@ -1,66 +1,66 @@
 {
  "psychology": {
-  "emotional_trigger": "competitive urgency",
-  "curiosity_gap": "who reaches the top first",
-  "open_loop": "which character survives the climb",
-  "payoff_timing": "final second victor reveal",
-  "retention_mechanics": "constant elimination visuals",
-  "social_proof": "labeled character archetypes",
-  "shareable_because": "relatable personal growth metaphor"
+  "emotional_trigger": "Suspense",
+  "curiosity_gap": "Who will win?",
+  "open_loop": "Tracking climbing progress",
+  "payoff_timing": "Near the end",
+  "retention_mechanics": "Visual progression tracking",
+  "social_proof": "None",
+  "shareable_because": "Relatable conceptual race"
  },
  "hook": {
   "formula": "curiosity_gap",
-  "first_3s": "Multiple labeled stick figures start climbing ropes simultaneously from the bottom of a dark shaft.",
-  "why": "instantly sets up a race dynamic with recognizable traits, forcing viewers to pick a favorite."
+  "first_3s": "Multiple characters climbing simultaneously with labels above them against a dark background",
+  "why": "Immediate visual competition creates instant stakes and viewer investment"
  },
  "animation": {
   "easing": "power2.inOut",
-  "speed_ramps": "steady vertical scroll with sudden drop animations",
-  "transitions": "seamless vertical camera tracking",
-  "kinetic_type": "static label tracking"
+  "speed_ramps": "Constant vertical scroll",
+  "transitions": "Vertical pan",
+  "kinetic_type": "Floating labels tracking characters"
  },
  "graphics": {
-  "layout": "vertical split track with multiple parallel climbing lanes",
-  "type_treatment": "simple sans-serif character tags with glow effects",
-  "palette_mood": "dark arcade neon"
+  "layout": "Vertical multi-column climb",
+  "type_treatment": "Clean sans labels above avatars",
+  "palette_mood": "Dark moody gaming aesthetic"
  },
  "craft": {
   "applies": false,
-  "material": "digital vector",
-  "lighting": "glow bloom",
+  "material": "Digital 2D vectors",
+  "lighting": "Glow effects per character",
   "stop_motion_feel": false,
-  "depth": "2.5D parallax vertical shaft"
+  "depth": "Flat with vertical parallax"
  },
  "sound": {
-  "music": "upbeat electronic tension beat",
-  "sfx": "rope strain and failure drops",
-  "voice": "none"
+  "music": "Lo-fi instrumental outro track",
+  "sfx": "Subtle climbing sounds",
+  "voice": "Brief spoken outro"
  },
- "script_structure": "hook > race progression > eliminations > winner finish > moral takeaway",
- "camera": "vertical tracking shot following the climbing progress",
- "caption_style": "minimal top-aligned bold sans-serif",
+ "script_structure": "hook > race > elimination > winner > outro",
+ "camera": "Fixed width vertical pan up",
+ "caption_style": "Minimal minimalist uppercase tracking",
  "id": "ref-fxBqCZDzFmog",
- "name": "Stickman Rope Race",
+ "name": "Vertical Race Animation",
  "colors": {
-  "bg": "#0D0D0D",
-  "accent": "#00FF66",
-  "text": "#FFFFFF",
+  "bg": "#0a0a0a",
+  "accent": "#00ffff",
+  "text": "#ffffff",
   "extra": [
-   "#FF3333",
-   "#3399FF",
-   "#9933FF"
+   "#ff0055",
+   "#0055ff",
+   "#00ff55"
   ]
  },
  "fonts": {
   "head": "Inter",
-  "body": "Roboto"
+  "body": "Inter"
  },
  "easing": "power2.inOut",
- "pace": "fast continuous vertical scroll",
+ "pace": "Consistent steady upward scroll",
  "signature": [
-  "vertical climbing race",
-  "character trait labels",
-  "sudden drop elimination"
+  "Vertical race format",
+  "Glow-coded characters",
+  "Elimination tracking"
  ],
  "source": "reference reel xBqCZDzFmog.mp4"
 }
