@@ -45,6 +45,28 @@ def formulas_text() -> str:
         return ""
 
 
+_Q = {}
+
+
+def _quota(kind: str, who: str):
+    """Daily per-provider counts of ok/429 calls -> state/llm_quota.json (written at exit)."""
+    if not _Q:
+        import atexit
+
+        def _dump():
+            f = Path(ROOT) / "state" / "llm_quota.json"
+            try:
+                d = json.loads(f.read_text()) if f.exists() else {}
+                day = d.setdefault(time.strftime("%Y-%m-%d", time.gmtime()), {})
+                for k, n in _Q.items():
+                    day[k] = day.get(k, 0) + n
+                f.write_text(json.dumps(dict(sorted(d.items())[-14:]), indent=1))
+            except OSError:
+                pass
+        atexit.register(_dump)
+    _Q[f"{who}:{kind}"] = _Q.get(f"{who}:{kind}", 0) + 1
+
+
 def ask(client, prompt, schema):
     """Try each model; on a free-tier rate limit (429) wait once and retry before moving on."""
     last = None
@@ -98,6 +120,7 @@ def _ask(client, prompt, schema):
                     model=m, contents=prompt,
                     config=types.GenerateContentConfig(response_mime_type="application/json",
                                                        response_schema=schema, temperature=0.4))
+                _quota("ok", "gemini")
                 return json.loads(r.text)
             except Exception as e:  # noqa: BLE001 - retry or try the next model
                 last = e
@@ -113,9 +136,12 @@ def _ask(client, prompt, schema):
                 continue
             for attempt in range(2):            # free tiers rate-limit per minute: wait once, then rotate to the next provider
                 try:
-                    return ask_openai_compat(prompt, schema, name, url, os.environ[key_env], model)
+                    _o = ask_openai_compat(prompt, schema, name, url, os.environ[key_env], model)
+                    _quota("ok", name)
+                    return _o
                 except Exception as e:  # noqa: BLE001
                     last = f"{last}; {name} failed: {str(e)[:100]}"
+                    _quota("429" if "429" in str(e) else "fail", name)
                     print(f"  {name} {model} failed: {str(e)[:160]}", file=sys.stderr)
                     if "429" in str(e) and attempt == 0 and time.time() - _T0 < BUDGET_S - 60:
                         time.sleep(15)

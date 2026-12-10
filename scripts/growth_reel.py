@@ -178,7 +178,7 @@ def main() -> int:
     avoid, sc, best = "", None, []
     for rnd in range(2):                       # best-of-N: 5 candidates, judge each; if the best is < 8, one more round fed with the judge's fix
         cands = []
-        for i in range(5):
+        for i in range(3):                 # 3 not 5: free-tier quota is the bottleneck (a forced-run burst drained every provider)
             try:
                 c = write_script(client, cfg, avoid, random.choice(ANGLES) + f' (draft {rnd}.{i})')
                 r = script_score.score(client, c, f"{work.name}-r{rnd}-{i}")
