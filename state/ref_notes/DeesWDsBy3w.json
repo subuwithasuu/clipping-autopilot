@@ -1,0 +1,68 @@
+{
+ "src": "https://www.instagram.com/reel/DeesWDsBy3w/",
+ "name": "Economic War Explainer",
+ "notes": {
+  "hook_by_second": [
+   "0-1: Explosion graphic",
+   "1-2: Cost cards $2M vs $50k",
+   "2-3: Text 'So who won?'",
+   "3-4: Warship graphic appears",
+   "4-5: Text 'the missile was a bargain.'"
+  ],
+  "script_lines": [
+   "Missile costs 2 million, drone 50 thousand.",
+   "Who won?",
+   "If heading for 2 billion ship, missile is bargain.",
+   "Drones come by hundred.",
+   "One missile buys 40 drones.",
+   "Shoot down all, run out of missiles first.",
+   "Ukraine and Russia do this sum every night.",
+   "Lockheed built 620 Patriots last year.",
+   "Ukraine counts that many drones every three nights.",
+   "Both sides built cheaper answer.",
+   "Drones that hunt drones.",
+   "Ukraine's cost 2000 dollars."
+  ],
+  "cut_times": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14,
+   16,
+   18,
+   20,
+   22
+  ],
+  "palette_hexes": [
+   "#2B2522",
+   "#C44536",
+   "#FFFFFF",
+   "#F5F5DC",
+   "#4A4038",
+   "#8B7D6B",
+   "#1A1512",
+   "#D4A373"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax",
+   "morph",
+   "bounce",
+   "wipe"
+  ],
+  "kinetic_text": "Words appear sequentially, key terms turn red",
+  "sfx_and_music": "Tense ambient track, impact sounds",
+  "why_viral": "Simplifies complex military economics into digestible math"
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Explosion graphic, cost cards appear, text 'So who won?'",
+  "why": "Immediate conflict and financial stakes"
+ },
+ "script_structure": "hook > problem > proof > payoff > loop",
+ "transcript": ""
+}

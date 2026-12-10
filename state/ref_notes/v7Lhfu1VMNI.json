@@ -1,0 +1,48 @@
+{
+ "src": "state/refs/v7Lhfu1VMNI",
+ "name": "Balloon Pop Prank",
+ "notes": {
+  "hook_by_second": [
+   "1: Two cats sitting like humans.",
+   "2: Cat holds blue object, tongue out.",
+   "3: Cut to woman with yellow balloon.",
+   "4: Blue balloon on cat nose.",
+   "5: Slime drips down cat face."
+  ],
+  "script_lines": [
+   "Look at these cats sitting up.",
+   "One is holding a tiny blue thing.",
+   "Now a woman brings a balloon.",
+   "She puts it on the cat's nose.",
+   "Pop! Blue goo everywhere."
+  ],
+  "cut_times": [
+   0,
+   2,
+   4,
+   5
+  ],
+  "palette_hexes": [
+   "#F5F5DC",
+   "#00BFFF",
+   "#FFD700",
+   "#8B4513",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "Zoom punch",
+   "Hard cut",
+   "Drip animation"
+  ],
+  "kinetic_text": "Words pop up synchronized with speech",
+  "sfx_and_music": "Cheerful music, loud pop sound, squishy slime sfx",
+  "why_viral": "Cute animal plus surprise mess equals high shareability."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Two cats sit upright, one holds blue item, then woman holds balloon near cat nose.",
+  "why": "Cute visual setup creates expectation of harmless play."
+ },
+ "script_structure": "Hook > Setup > Pop > Reaction",
+ "transcript": ""
+}

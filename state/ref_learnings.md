@@ -1,100 +1,3 @@
-- [graphics] (ref-fDfvMBHrGYal) layout: centered 3D model with HUD callouts; type_treatment: bold sans-serif with yellow accent pill boxes; palette_mood: tactical technical dark UI; camera orbiting 3D camera with zoom punches; captions centered bottom kinetic captions with highlighted keywords
-- [sound] (ref-fDfvMBHrGYal) music: low tense atmospheric synth drone; sfx: ['whoosh', 'mechanical click', 'blade chop hum']; voice: deep authoritative narrator
-- [hook] (ref-fDgAfo1sBCfU) formula curiosity_gap: Engine spinning at 19000 rpm with loud V10 sound and bold question text. (Immediate high-energy audio combined with a specific mind-boggling number hooks gearheads instantly.)
-- [psychology] (ref-fDgAfo1sBCfU) trigger fascination; curiosity gap how 19000 rpm sounds like a scream; open loop engine mechanics breakdown; payoff slow-mo visualization of combustion; retention progressive zoom into engine parts; shareable because satisfying engineering visualization
-- [script] (ref-fDgAfo1sBCfU) hook > problem > slow-mo breakdown > mechanics reveal > payoff loop
-- [animation] (ref-fDgAfo1sBCfU) easing: ['power2.out', 'elastic.out']; speed_ramps: ['real speed to extreme slow-mo']; transitions: ['instant cut', 'smooth zoom']; kinetic_type: typewriter with highlight box
-- [graphics] (ref-fDgAfo1sBCfU) layout: split screen simulator interface; type_treatment: retro pixel bounding boxes; palette_mood: dark industrial arcade; camera isometric 3d rotation into cutaway; captions retro boxed arcade subtitles
-- [sound] (ref-fDgAfo1sBCfU) music: subtle industrial drone; sfx: high-revving V10 engine screaming and mechanical clicks; voice: authoritative narrator
-- [hook] (ref-fDgINKMTxm68) formula curiosity_gap: Animated 3D pixel engine pulsing with text overlay asking why it rumbles (Instantly targets car enthusiasts with a specific, unanswered acoustic mystery)
-- [psychology] (ref-fDgINKMTxm68) trigger Curiosity and nostalgia; curiosity gap Why does this specific engine sound unique?; open loop What happens when you floor it at max RPM?; payoff Delivered at the final acceleration beat; retention Pacing shifts between slow-mo and real speed; shareable because Visually satisfying niche technical explanation
-- [script] (ref-fDgINKMTxm68) hook > mechanism > slow_mo_breakdown > comparison > payoff > loop
-- [animation] (ref-fDgINKMTxm68) easing: power2.inOut; speed_ramps: Alternating between 1/26x slow-mo and real speed; transitions: Hard cuts matched to engine firing beats; kinetic_type: Static retro boxes with typewriter-style text appearance
-- [graphics] (ref-fDgINKMTxm68) layout: Centered isometric pixel art engine with HUD overlays; type_treatment: Monospace pixel font inside high-contrast outlined boxes; palette_mood: Retro arcade gaming meets technical blueprint; camera Fixed isometric angle with periodic close-up zooms on exhaust pipes; captions Centered top-screen boxed text with retro white-on-black styling
-- [sound] (ref-fDgINKMTxm68) music: Lo-fi synthwave background beat; sfx: Engine rumble, mechanical clicks, firing pops; voice: Clear authoritative voiceover explaining mechanics
-- [hook] (ref-fDgQArXFtNaC) formula secret_reveal: Camera moves across laptop screens as narrator states they were intentionally tilted (Exploits immediate curiosity about a familiar retail environment)
-- [psychology] (ref-fDgQArXFtNaC) trigger Surprise at hidden manipulation; curiosity gap Why were laptops specifically tilted?; open loop How does touching change buying behavior?; payoff Mid-video and final conclusion; retention Pacing with 3D models and diagrams; shareable because Reveals common consumer psychology tricks
-- [script] (ref-fDgQArXFtNaC) hook > mechanism > proof > implication > loop
-- [animation] (ref-fDgQArXFtNaC) easing: power2.out; speed_ramps: subtle pulse on key reveal words; transitions: quick zoom and slide between cards; kinetic_type: typewriter and fade on paper scraps
-- [graphics] (ref-fDgQArXFtNaC) layout: scrapbook style mixed with 3D isometric models; type_treatment: stamped typewriter text on ripped paper; palette_mood: vintage educational documentary; camera smooth macro push-in and pan; captions minimalist black box with white text
-- [sound] (ref-fDgQArXFtNaC) music: lo-fi acoustic rhythmic beat; sfx: paper rustle, camera clicks, stamp thud; voice: calm authoritative documentary narrator
-- [craft] (ref-fDgQArXFtNaC) material paper, cardboard, matte plastic; lighting soft overhead studio light with drop shadows; stop-motion tactile paper cuts and physical shifts; depth layered multi-plane cards with shadows
-- [hook] (ref-fDgSLa9rh9Y3) formula curiosity_gap: Aerial view zooming down onto a massive complex while bold text reveals a shocking massive building claim. (Combines a recognizable celebrity figure with an impossible-sounding physical scale.)
-- [psychology] (ref-fDgSLa9rh9Y3) trigger Awe at massive scale; curiosity gap Why build something this big if nobody realizes it?; open loop What is the hidden catch behind the massive energy requirement?; payoff Mid-video scale reveal followed by the core dilemma; retention Fast visual scaling comparisons and rotating 3D graphics; shareable because Mind-blowing industrial scale facts people want to share
-- [script] (ref-fDgSLa9rh9Y3) hook > scale_proof > budget_reveal > supplier_conflict > cliffhanger
-- [animation] (ref-fDgSLa9rh9Y3) easing: power2.out; speed_ramps: Fast zoom cuts every 2 seconds; transitions: Whip pans and 3D camera pushes; kinetic_type: Pop-in word-by-word with highlight boxes
-- [graphics] (ref-fDgSLa9rh9Y3) layout: Isometric 3D maps with floating UI overlays and avatar watermark; type_treatment: Bold sans-serif with blue selection box highlights; palette_mood: Dark tech sci-fi with vibrant blue and gold accents; camera Continuous slow push-in with periodic whip pans to new diagrams; captions Centered multi-line white text with active word highlighting in blue boxes
-- [sound] (ref-fDgSLa9rh9Y3) music: Deep atmospheric synth drone with ticking clock tension; sfx: Whooshes, digital clicks, and heavy bass drops on reveals; voice: Authoritative male narrator with crisp compression
-- [hook] (ref-fDgW4Uvxze0p) formula curiosity_gap: Zoom into giant vulture flock with bold text pop 4 CRORE VULTURES (Massive scale numbers combined with dramatic wildlife imagery instantly captures attention)
-- [psychology] (ref-fDgW4Uvxze0p) trigger Urgent environmental alarm; curiosity gap Why did millions vanish overnight?; open loop Connecting medicine to vulture extinction; payoff Mid-video ecosystem collapse reveal; retention Fast motion graphics & zoom cuts; shareable because Shocking untold ecological mystery
-- [script] (ref-fDgW4Uvxze0p) hook > problem > science > impact > loop
-- [animation] (ref-fDgW4Uvxze0p) easing: ['power2.out', 'power1.inOut']; speed_ramps: Subtle zoom pulse on key statistic reveals; transitions: Hard cuts matched with audio stingers; kinetic_type: Static headline with sequential highlight boxes
-- [graphics] (ref-fDgW4Uvxze0p) layout: Centered editorial typography over flat vector illustration; type_treatment: Bold sans-serif header with highlight colored badge; palette_mood: Vintage documentary warm earth tones; camera Subtle push-in zoom on illustrations; captions Minimalist bold caps centered top
-- [sound] (ref-fDgW4Uvxze0p) music: Low cinematic tension drone; sfx: Subtle whooshes on text pop; voice: Deep authoritative narrator
-- [hook] (ref-fDginT7SI0eT) formula curiosity_gap: Zoom into 3D warehouse map with highlighted truck driving in circles and text 'Paid to drive in circles' (Immediate visual absurdity combined with a provocative statement creates instant hook.)
-- [psychology] (ref-fDginT7SI0eT) trigger Outrage at corporate loopholes; curiosity gap Why drive trucks in circles?; open loop Is this legal or exploitation?; payoff Mid-video cost reveal; retention Visual tracking of trucks; shareable because Exposes hidden corporate greed
-- [script] (ref-fDginT7SI0eT) hook > mechanism > problem > escalation > payout > twist > loop
-- [animation] (ref-fDginT7SI0eT) easing: ['power2.inOut']; speed_ramps: Constant smooth velocity with periodic zoom punches; transitions: Seamless 3D camera glides and pans; kinetic_type: Highlight word rotation with color pop
-- [graphics] (ref-fDginT7SI0eT) layout: 9:16 vertical 3D isometric simulation; type_treatment: Bold sans-serif with highlighted keywords in warm yellow background boxes; palette_mood: Corporate investigative documentary style; camera Isometric 3D drone orbit and push-in; captions Centered bottom two-line highlight captions
-- [sound] (ref-fDginT7SI0eT) music: Low bass synth tension drone; sfx: Subtle WHOOSH and truck engine hums; voice: Authoritative documentary voiceover
-- [hook] (ref-fISV9R4fYWik) formula shock_fact: Zoom into caricature character with bold text flashing massive dollar figure (Immediate visual shock paired with an unbelievable numerical scale)
-- [psychology] (ref-fISV9R4fYWik) trigger Astonishment at absurd wealth scale; curiosity gap Why would someone hoard this much cash?; open loop What is he planning to do with it?; payoff Delivered at the final frame; retention Paced jump cuts paired with tactile tactile graphic elements; shareable because Mind-blowing stat comparing individual to entire nation
-- [script] (ref-fISV9R4fYWik) hook > scale comparison > mystery reveal > loop
-- [animation] (ref-fISV9R4fYWik) easing: power2.out; speed_ramps: Fast aggressive cuts on every syllable; transitions: Hard cuts with tactile collage layer shifts; kinetic_type: Pop-in stamp style lettering
-- [graphics] (ref-fISV9R4fYWik) layout: Mixed media tactile collage; type_treatment: Bold heavy sans-serif cutout paper aesthetic; palette_mood: High contrast energetic documentary style; camera Handheld slight push-in with macro focus; captions Large center-screen uppercase dynamic word highlight
-- [sound] (ref-fISV9R4fYWik) music: Subtle rhythmic hip-hop beat with suspenseful pads; sfx: Paper tearing, cash counting, sharp whooshes; voice: Deep authoritative energetic narrator
-- [craft] (ref-fISV9R4fYWik) material Paper cutouts, grid notebooks, physical currency; lighting Studio directional top-down flat lay; stop-motion Slight jitter on cutout elements; depth Multi-layer paper shadow depth
-- [hook] (ref-faH3MgVv1jn8) formula shock_fact: Text 'Destroying the moon' hits screen over cinematic moon shot with retro sound effect (It directly challenges reality and triggers immediate curiosity)
-- [psychology] (ref-faH3MgVv1jn8) trigger Awe and disbelief; curiosity gap How did they plan to pull this off?; open loop What happened to the project?; payoff Mid-video nuclear flash climax; retention Fast archival-style pacing; shareable because Mind-blowing untold historical fact
-- [script] (ref-faH3MgVv1jn8) hook > context > mechanism > payoff > loop
-- [animation] (ref-faH3MgVv1jn8) easing: ['power2.out', 'power4.inOut']; speed_ramps: Subtle slow-motion on impact moments; transitions: Whip pan and archival slide reveals; kinetic_type: Typewriter stamping effect
-- [graphics] (ref-faH3MgVv1jn8) layout: Cinematic vertical 9:16 documentary frame; type_treatment: Distressed archival typewriter font with red accent underlines; palette_mood: Cold War espionage documentary; camera Handheld archival simulation with aggressive zoom punches; captions Centered bold yellow/white words highlighting key nouns
-- [sound] (ref-faH3MgVv1jn8) music: Low sub-bass drone with ticking clock; sfx: Geiger counter clicks, projector hum, heavy explosion boom; voice: Authoritative deep documentary narration
-- [hook] (ref-fxBqCZDzFmog) formula curiosity_gap: Multiple characters climbing simultaneously with labels above them against a dark background (Immediate visual competition creates instant stakes and viewer investment)
-- [psychology] (ref-fxBqCZDzFmog) trigger Suspense; curiosity gap Who will win?; open loop Tracking climbing progress; payoff Near the end; retention Visual progression tracking; shareable because Relatable conceptual race
-- [script] (ref-fxBqCZDzFmog) hook > race > elimination > winner > outro
-- [animation] (ref-fxBqCZDzFmog) easing: power2.inOut; speed_ramps: Constant vertical scroll; transitions: Vertical pan; kinetic_type: Floating labels tracking characters
-- [graphics] (ref-fxBqCZDzFmog) layout: Vertical multi-column climb; type_treatment: Clean sans labels above avatars; palette_mood: Dark moody gaming aesthetic; camera Fixed width vertical pan up; captions Minimal minimalist uppercase tracking
-- [sound] (ref-fxBqCZDzFmog) music: Lo-fi instrumental outro track; sfx: Subtle climbing sounds; voice: Brief spoken outro
-- [hook] (ref-fDNXyxnI2OL) formula curiosity_gap: Text types out 'Looking for a sleek and clean animation?' over clean warm light gradient. (Immediate visual clarity combined with a relatable industry question hooks the right audience.)
-- [psychology] (ref-fDNXyxnI2OL) trigger Aspiration; curiosity gap What makes a sleek animation?; open loop Unveiling design mastery step by step; payoff Final brand reveal at 9s; retention Smooth 3D object transitions; shareable because Visually satisfying motion design execution
-- [script] (ref-fDNXyxnI2OL) hook > problem > proof > payoff > loop
-- [animation] (ref-fDNXyxnI2OL) easing: ['power2.out', 'power3.inOut']; speed_ramps: ['subtle slow-mo on 3D elements']; transitions: ['smooth whip pan', 'match cut on objects']; kinetic_type: ['word by word fade-in with slight tracking']
-- [graphics] (ref-fDNXyxnI2OL) layout: Centered 3D focal object with typography overlay; type_treatment: Handwritten script font with soft glow; palette_mood: Warm, luxurious, cinematic dark; camera smooth orbiting 3D macro shots; captions minimal bottom-aligned subtle text
-- [sound] (ref-fDNXyxnI2OL) music: ambient lofi hip hop beat; sfx: ['whoosh on transitions', 'soft chime on reveal']; voice: none
-- [hook] (ref-fDNX3ljlTiNn) formula contrarian: Speaker shows a Pinterest board, then jumps straight into After Effects software interface (Challenges common advice and immediately shows the solution)
-- [psychology] (ref-fDNX3ljlTiNn) trigger Desire for design mastery; curiosity gap How static images become dynamic; open loop Will the final animation look professional?; payoff Delivered in under 15 seconds; retention Fast software tutorial progression; shareable because Provides actionable After Effects workflow
-- [script] (ref-fDNX3ljlTiNn) hook > problem > software breakdown > steps > CTA
-- [animation] (ref-fDNX3ljlTiNn) easing: ['power2.out', 'expo.inOut']; speed_ramps: Fast cuts between software panels; transitions: Direct screen recording cuts; kinetic_type: Word-by-word highlight in accent color
-- [graphics] (ref-fDNX3ljlTiNn) layout: Screen recording overlay on minimalist studio background; type_treatment: Clean sans-serif with highlighted keywords; palette_mood: Professional tech tutorial aesthetic; camera Fixed screen recording with software zooms; captions Centered dynamic text with color-coded key words
-- [sound] (ref-fDNX3ljlTiNn) music: Lo-fi instructional beat; sfx: Mouse clicks and swooshes; voice: Clear instructional voiceover
-- [hook] (ref-fDNsGUxZvwN) formula curiosity_gap: Confused man graphic appears with text 'if you're still confused' (Targets viewer confusion immediately and promises clarity)
-- [psychology] (ref-fDNsGUxZvwN) trigger Curiosity & realization; curiosity gap What are the three currencies?; open loop How to balance the three currencies?; payoff At 75% video duration; retention Sequential visual card stacking; shareable because Actionable mental framework
-- [script] (ref-fDNsGUxZvwN) hook > premise > enumeration > application > loop
-- [animation] (ref-fDNsGUxZvwN) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: ['1x to 1.5x on card pops']; transitions: ['slide-up', 'scale-in']; kinetic_type: word-by-word highlight
-- [graphics] (ref-fDNsGUxZvwN) layout: Minimalist centered cards on dark gradient; type_treatment: Clean sans-serif with glow effect; palette_mood: Sleek, educational, authoritative; camera Static locked-off shot with internal element motion; captions Centered bold keywords appearing progressively
-- [sound] (ref-fDNsGUxZvwN) music: Lo-fi subtle beat; sfx: Whooshes and digital pops on card appearance; voice: Clear, direct male voiceover
-- [hook] (ref-fDOKrf8qiEF3) formula curiosity_gap: Bold red text pops up line by line against a stark white background saying My Brain Is Cooked (Immediate bold typography and dramatic text build instant curiosity before the main visual reveal)
-- [psychology] (ref-fDOKrf8qiEF3) trigger Relatable burnout; curiosity gap What is under the silver platter?; open loop Waiting for the platter reveal; payoff 3.5 seconds; retention Visual puzzle assembly; shareable because Accurately represents creative exhaustion
-- [script] (ref-fDOKrf8qiEF3) hook > visual setup > reveal > loop
-- [animation] (ref-fDOKrf8qiEF3) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Snappy cut to live-action hand reveal; transitions: Hard cuts; kinetic_type: Pop-in word reveal with subtle bounce
-- [graphics] (ref-fDOKrf8qiEF3) layout: Centered typography with bottom-up live action element; type_treatment: Chunky rounded display font with red fill; palette_mood: Minimalist clean with vibrant punchy accents; camera Fixed vertical locked-off shot; captions Minimal centered bold subtitles
-- [sound] (ref-fDOKrf8qiEF3) music: Lo-fi instrumental beat; sfx: Whoosh on text appearance, bell ding on reveal; voice: None
-- [hook] (ref-fDSsXQXbiJNo) formula curiosity_gap: Glowing house with star floating above against dark backdrop (Striking 3D lighting immediately grabs visual attention)
-- [psychology] (ref-fDSsXQXbiJNo) trigger Awe and mystery; curiosity gap What happens next in the visual narrative; open loop Unresolved symbol sequences; payoff Every 2 seconds; retention Fast 3D object transformations; shareable because Hypnotic motion design aesthetics
-- [script] (ref-fDSsXQXbiJNo) hook > visual build > peak transformation > loop
-- [animation] (ref-fDSsXQXbiJNo) easing: ['power2.inOut', 'back.out']; speed_ramps: Subtle slow-mo on impact frames; transitions: Match cut and smooth 3D morphs; kinetic_type: None
-- [graphics] (ref-fDSsXQXbiJNo) layout: Centered 3D minimalist compositions; type_treatment: Clean sans-serif typography; palette_mood: Moody neon cyberpunk; camera Subtle dolly zoom and orbital pan; captions Minimalist centered overlay
-- [sound] (ref-fDSsXQXbiJNo) music: Phonk beat with heavy bass drops; sfx: Whooshes, impacts, magical chimes; voice: None
-- [hook] (ref-fDUCQSlhD83) formula direct_question: Map of Australia with animated venomous animal icons zooming in while bold text asks if everything tries to kill you. (Instantly taps into a universally known internet meme and trope about Australia's wildlife.)
-- [psychology] (ref-fDUCQSlhD83) trigger Fear and morbid curiosity; curiosity gap Are Australian animals really as lethal as the internet claims?; open loop What animal actually causes the most deaths?; payoff Final third revealing statistical truth; retention Rapid zoom-ins on map icons and document scrolls; shareable because Debunks popular myths with surprising official data
-- [script] (ref-fDUCQSlhD83) hook > escalation > statistics > twist > resolution
-- [animation] (ref-fDUCQSlhD83) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Fast zoom punches on numbers, slow pans across documents; transitions: Smooth map scaling and vertical document scrolls; kinetic_type: Word-by-word fade with highlight boxes
-- [graphics] (ref-fDUCQSlhD83) layout: Interactive map overlay transitioning to document close-ups; type_treatment: Bold sans-serif with yellow highlight pills on keywords; palette_mood: Dark oceanic map tones contrasted with bright warning accents; camera Dynamic digital pan and zoom across cartographic and document planes; captions Centered bottom subtitles with animated yellow keyword highlights
-- [sound] (ref-fDUCQSlhD83) music: Tense low drone building into documentary rhythm; sfx: Whooshes on zoom, paper rustle on document transitions; voice: Deep, authoritative documentary narration
-- [hook] (ref-fDXBQLCAEs) formula curiosity_gap: Glowing green arc animates on solid black, dissolving into stark minimalist imagery (High contrast and mysterious abstract visuals immediately demand attention)
-- [psychology] (ref-fDXBQLCAEs) trigger Curiosity and intrigue; curiosity gap What happens next in this visual montage?; open loop Will the abstract narrative resolve?; payoff Rapid micro-payoffs every second; retention Fast motion graphics and visual variety; shareable because Visually striking artistic editing style
-- [script] (ref-fDXBQLCAEs) hook > visual progression > resolution > loop
 - [animation] (ref-fDXBQLCAEs) easing: power2.out; speed_ramps: Subtle slow-mo paired with fast cuts; transitions: Whip pan and fade; kinetic_type: Clean fade and scale
 - [graphics] (ref-fDXBQLCAEs) layout: Minimalist centered with technical HUD overlays; type_treatment: Clean sans-serif alongside elegant script; palette_mood: Monochromatic high contrast with neon accents; camera Fixed tripod mixed with simulated handheld drift; captions Minimal bottom watermark text
 - [sound] (ref-fDXBQLCAEs) music: Lo-fi ambient electronic beat; sfx: Whooshes and digital hums; voice: Whispered spoken phrase
@@ -238,3 +141,100 @@
 - [animation] (ref-DfmwSTxhQ_T) easing: linear, ease-out; speed_ramps: None; transitions: Hard cuts, fade; kinetic_type: Boxed text pop-in
 - [graphics] (ref-DfmwSTxhQ_T) layout: Centered subject, top UI; type_treatment: Pixel font, colored highlights; palette_mood: Dark retro sci-fi; camera Tracking missile, zoom out; captions Pixel box, white/cyan text
 - [sound] (ref-DfmwSTxhQ_T) music: Chiptune synth; sfx: Rocket whoosh, explosion boom; voice: Narrator explanation
+- [hook] (ref-7W_8hXdY0Wo) formula number_promise: Girl stands by pile of masks, text reads 'SKI MASKS 1,000' (Specific large number creates immediate intrigue)
+- [psychology] (ref-7W_8hXdY0Wo) trigger Curiosity and humor; curiosity gap Why 1,000 ski masks?; open loop Stalin connection revealed later; payoff End of clip; retention Rapid character switches; shareable because Absurd historical comparison
+- [script] (ref-7W_8hXdY0Wo) hook > character intro > historical punchline
+- [animation] (ref-7W_8hXdY0Wo) easing: ['easeOutBack', 'linear']; speed_ramps: Fast cuts between scenes; transitions: Hard cuts, simple wipes; kinetic_type: Words pop in with bounce
+- [graphics] (ref-7W_8hXdY0Wo) layout: Vertical full frame characters; type_treatment: Bold white text with black outline; palette_mood: Bright primary colors shifting to dark; camera Static medium shots, slight zooms; captions Centered, bold, white with black stroke
+- [sound] (ref-7W_8hXdY0Wo) music: Upbeat comedic track; sfx: Pop sounds on text appearance; voice: Narrator telling story
+- [hook] (ref-DABxbg428sA) formula before_after: Split screen shows unfit vs fit bodies (Immediate visual contrast grabs attention)
+- [psychology] (ref-DABxbg428sA) trigger Insecurity to confidence; curiosity gap How did she change?; open loop Missing middle process; payoff End of video; retention Visual contrast; shareable because Inspiring transformation
+- [script] (ref-DABxbg428sA) hook > problem > proof > payoff > cta
+- [animation] (ref-DABxbg428sA) easing: ['ease-out', 'back-out']; speed_ramps: Fast zoom on belly; transitions: Hard cut; kinetic_type: Bold words pop up
+- [graphics] (ref-DABxbg428sA) layout: Vertical collage blurred sides; type_treatment: Centered bold caps; palette_mood: High contrast dark moody; camera Static tripod shots; captions Large centered subtitles
+- [sound] (ref-DABxbg428sA) music: Upbeat motivational track; sfx: Whoosh on transition; voice: Energetic narrator
+- [hook] (ref-H6hyrQUXMkU) formula curiosity_gap: Animated characters start doing pushups on vertical stairs with glowing trait labels and rep counters. (Instantly establishes a competitive visual narrative and makes abstract personality traits tangible.)
+- [psychology] (ref-H6hyrQUXMkU) trigger Competitive suspense; curiosity gap Who will outlast the others?; open loop Will Discipline beat Obsession?; payoff Climax at final record break; retention Escalating rep counters and dropping contestants; shareable because Relatable traits personified in a high-stakes race
+- [script] (ref-H6hyrQUXMkU) hook > escalation > dropouts > climax > record break
+- [animation] (ref-H6hyrQUXMkU) easing: ['power2.out', 'elastic.out']; speed_ramps: Constant slow climb with sudden dropout shakes; transitions: Vertical upward scrolling camera pan; kinetic_type: Floating badge counters scaling with every rep
+- [graphics] (ref-H6hyrQUXMkU) layout: Vertical stacked staircase with centered character lanes; type_treatment: Capsule badge overlays with bold numbers; palette_mood: Dark moody gaming UI with vibrant neon accents; camera Locked vertical dolly rising continuously upward; captions Minimal pop-up status bubbles
+- [sound] (ref-H6hyrQUXMkU) music: Driving electronic synthwave beat; sfx: Rhythmic grunts, counter ticks, elimination dings; voice: None, purely visual storytelling with popup text
+- [hook] (ref-M0v05PZ9dsg) formula curiosity_gap: person stands still, text INSTINCT, arm reaches (intriguing pose and text)
+- [psychology] (ref-M0v05PZ9dsg) trigger curiosity; curiosity gap why stay still; open loop voltage zone safety; payoff final frame; retention text overlays; shareable because quick science fact
+- [script] (ref-M0v05PZ9dsg) hook > concept > payoff
+- [animation] (ref-M0v05PZ9dsg) easing: ['power2.out', 'back.out']; speed_ramps: none; transitions: hard cuts; kinetic_type: pop in center
+- [graphics] (ref-M0v05PZ9dsg) layout: center subject, center text; type_treatment: bold uppercase with shadow; palette_mood: bright educational; camera static tripod; captions centered bold white/yellow
+- [sound] (ref-M0v05PZ9dsg) music: upbeat educational; sfx: electric zap; voice: narration
+- [hook] (ref-UjXxWtYbz3c) formula contrarian: woman holds santa plush (innocent vs dark topic)
+- [psychology] (ref-UjXxWtYbz3c) trigger shock; curiosity gap toy vs crime; open loop what happened; payoff mid video; retention visual contrast; shareable because outrage bait
+- [script] (ref-UjXxWtYbz3c) hook > twist > reveal
+- [animation] (ref-UjXxWtYbz3c) easing: ['ease-out']; speed_ramps: fast zoom; transitions: hard cut; kinetic_type: pop in
+- [graphics] (ref-UjXxWtYbz3c) layout: center vertical; type_treatment: bold white caps; palette_mood: festive vs dark; camera static selfie angle; captions white bold centered
+- [sound] (ref-UjXxWtYbz3c) music: trending upbeat; sfx: text pop; voice: female narrator
+- [hook] (ref-ZD8_pQQb0wQ) formula before_after: desk vs stall, month label (instant life comparison)
+- [psychology] (ref-ZD8_pQQb0wQ) trigger security vs freedom; curiosity gap who wins long term; open loop future growth unseen; payoff final frame reveal; retention time lapse progression; shareable because career choice debate
+- [script] (ref-ZD8_pQQb0wQ) hook > time jump > payoff > loop
+- [animation] (ref-ZD8_pQQb0wQ) easing: power2.inOut; speed_ramps: none; transitions: hard cut; kinetic_type: static bold headers
+- [graphics] (ref-ZD8_pQQb0wQ) layout: center panel, dark wings; type_treatment: uppercase centered; palette_mood: warm daylight; camera static; captions bold center caps
+- [sound] (ref-ZD8_pQQb0wQ) music: acoustic upbeat; sfx: register chime; voice: none
+- [hook] (ref-iqnj432fVk8) formula story_open_loop: Two cats interact, then woman blows balloon with cat. (Unexpected pet mimicry grabs attention)
+- [psychology] (ref-iqnj432fVk8) trigger Cute animals; curiosity gap Cat blowing balloon?; open loop Balloon inflation; payoff Final frame; retention Visual surprise; shareable because Adorable mimicry
+- [script] (ref-iqnj432fVk8) hook > setup > payoff
+- [animation] (ref-iqnj432fVk8) easing: power2.out; speed_ramps: none; transitions: hard cut; kinetic_type: minimal
+- [graphics] (ref-iqnj432fVk8) layout: centered vertical; type_treatment: none visible; palette_mood: bright natural; camera static tripod; captions none
+- [sound] (ref-iqnj432fVk8) music: upbeat playful; sfx: balloon squeak; voice: none
+- [hook] (ref-v7Lhfu1VMNI) formula curiosity_gap: Two cats sit upright, one holds blue item, then woman holds balloon near cat nose. (Cute visual setup creates expectation of harmless play.)
+- [psychology] (ref-v7Lhfu1VMNI) trigger Cute overload turning to chaos; curiosity gap What happens to the balloon?; open loop Will the cat react badly?; payoff End of clip; retention Anticipation of pop; shareable because Funny animal fail
+- [script] (ref-v7Lhfu1VMNI) Hook > Setup > Pop > Reaction
+- [animation] (ref-v7Lhfu1VMNI) easing: ['Power2.easeOut']; speed_ramps: Slow motion on pop; transitions: Hard cut; kinetic_type: None visible
+- [graphics] (ref-v7Lhfu1VMNI) layout: Centered subject, vertical crop; type_treatment: Bold captions; palette_mood: Bright, playful, chaotic; camera Static tripod/handheld steady; captions Large, centered, word-by-word
+- [sound] (ref-v7Lhfu1VMNI) music: Upbeat pop track; sfx: Balloon pop, cat meow; voice: Woman laughing or talking
+- [hook] (ref-DfXaWfLBk1b) formula curiosity_gap: Graphic zoom into a burning pixel sun with bold question text (Immediate visual engagement with high contrast retro aesthetics)
+- [psychology] (ref-DfXaWfLBk1b) trigger Awe; curiosity gap How stars die; open loop What happens when iron forms; payoff Final explosion climax; retention Visual scaling progression; shareable because Fascinating space fact
+- [script] (ref-DfXaWfLBk1b) hook > process > crisis > explosion > hook loop
+- [animation] (ref-DfXaWfLBk1b) easing: ['power2.inOut']; speed_ramps: Constant forward zoom; transitions: Seamless scale pushes; kinetic_type: Typewriter caption box
+- [graphics] (ref-DfXaWfLBk1b) layout: Centered radial layers; type_treatment: Boxed retro pixel text; palette_mood: Cosmic arcade; camera Infinite zoom in; captions Retro boxed top title
+- [sound] (ref-DfXaWfLBk1b) music: Chiptune ambient synth; sfx: Retro explosion beeps; voice: Clear AI narration
+- [hook] (ref-DgQArXFtNaC) formula secret_reveal: laptops tilted on wooden table (unusual retail behavior)
+- [psychology] (ref-DgQArXFtNaC) trigger curiosity; curiosity gap why tilt screens; open loop touching leads to buying; payoff end of clip; retention visual diagrams; shareable because hidden retail secret
+- [script] (ref-DgQArXFtNaC) hook > secret > proof > psychology > loop
+- [animation] (ref-DgQArXFtNaC) easing: easeOutBack; speed_ramps: fast cuts; transitions: paper slide; kinetic_type: pop in
+- [graphics] (ref-DgQArXFtNaC) layout: vertical collage; type_treatment: typewriter labels; palette_mood: warm minimal; camera static layers, digital zoom; captions black pill, white text
+- [sound] (ref-DgQArXFtNaC) music: upbeat lo-fi; sfx: paper rustle; voice: calm narrator
+- [craft] (ref-DgQArXFtNaC) material paper cutouts; lighting soft studio; stop-motion True; depth layered paper
+- [hook] (ref-DfH-_JCo1C3) formula secret_reveal: Satellite zoom into parking lot (Reveals hidden money method)
+- [psychology] (ref-DfH-_JCo1C3) trigger Secret wealth curiosity; curiosity gap Hidden data predicts earnings; open loop What else can be measured?; payoff End of car segment; retention Rapid visual examples; shareable because Insider trading loophole revealed
+- [script] (ref-DfH-_JCo1C3) hook > proof > example > twist > new topic > cta
+- [animation] (ref-DfH-_JCo1C3) easing: Power3.easeInOut; speed_ramps: Fast zoom, slow hold; transitions: Cut, wipe, morph; kinetic_type: Words pop with voice
+- [graphics] (ref-DfH-_JCo1C3) layout: Centered overlays on footage; type_treatment: Bold sans-serif, yellow highlights; palette_mood: Dark tech, high contrast; camera Satellite zoom, top-down static; captions White text, yellow highlight keywords
+- [sound] (ref-DfH-_JCo1C3) music: Tense electronic drone; sfx: Satellite ping, cash register; voice: Calm, authoritative narrator
+- [hook] (ref-DginT7SI0eT) formula contrarian: Text 'Paid to drive in circles' over warehouse aerial view. (Challenges normal logistics logic immediately.)
+- [psychology] (ref-DginT7SI0eT) trigger Injustice and outrage; curiosity gap Why drive in circles?; open loop Fair game or not?; payoff End with dollar amount; retention Kinetic text highlights; shareable because Exposes hidden system loophole
+- [script] (ref-DginT7SI0eT) hook > problem > mechanism > consequence > scale > verdict > cta
+- [animation] (ref-DginT7SI0eT) easing: ['Power2.easeInOut', 'Back.easeOut']; speed_ramps: Fast zoom on truck loop, slow pan on warehouse; transitions: Wipe, cut on beat; kinetic_type: Words pop in sync with voice, yellow highlight
+- [graphics] (ref-DginT7SI0eT) layout: Centered subject, top-down isometric; type_treatment: Bold white sans-serif, yellow keyword highlight; palette_mood: Corporate sterile, slightly ominous; camera Isometric aerial, slow push-in, pan following truck; captions Centered, large, word-by-word appearance
+- [sound] (ref-DginT7SI0eT) music: Low tension corporate drone; sfx: Truck engine, cash register ding; voice: Crisp, authoritative male narrator
+- [hook] (ref-DflKYeSNsID) formula shock_fact: Blade in fire hotter than melting point (High stakes contradiction)
+- [psychology] (ref-DflKYeSNsID) trigger Engineering awe; curiosity gap Blade survives melting heat; open loop Core combustion process; payoff Combustor reveal; retention Rapid part reveals; shareable because Satisfying tech visuals
+- [script] (ref-DflKYeSNsID) Hook > Fan > Bypass > Compressor > Combustor
+- [animation] (ref-DflKYeSNsID) easing: power3.inOut; speed_ramps: Fast zooms; transitions: Wipes and dissolves; kinetic_type: Bold center pop-ins
+- [graphics] (ref-DflKYeSNsID) layout: Centered cutaway diagrams; type_treatment: White labels with leader lines; palette_mood: Dark industrial gold; camera Push into cutaways; captions White bold center
+- [sound] (ref-DflKYeSNsID) music: Low synth drone; sfx: Mechanical whirring; voice: Calm narrator
+- [hook] (ref-Dedej7cjpIf) formula number_promise: Title card 'ANIMAL HEART RATES', elephant silhouette, moon. (Sets expectation for educational data visualization.)
+- [psychology] (ref-Dedej7cjpIf) trigger Awe and cuteness; curiosity gap How high will the number go?; open loop Stacking animals vertically; payoff Final whale reveal; retention Escalating BPM numbers; shareable because Satisfying visual progression
+- [script] (ref-Dedej7cjpIf) Hook > Escalation > Payoff > Loop
+- [animation] (ref-Dedej7cjpIf) easing: ['easeOutBack', 'easeInOutQuad']; speed_ramps: Fast cuts between additions; transitions: Cut, Pop-in; kinetic_type: Numbers pop in with bounce
+- [graphics] (ref-Dedej7cjpIf) layout: Vertical stack centered; type_treatment: Pixel art font, black background box; palette_mood: Nocturnal, moody blue; camera Static vertical shot; captions Pixel font, white with black box
+- [sound] (ref-Dedej7cjpIf) music: Lo-fi chill beat; sfx: Pop sounds per animal layer; voice: Minimal outro only
+- [hook] (ref-DfHpJwkDd7S) formula curiosity_gap: pixel dolphins swimming with title text appearing instantly (immediate visual hook paired with a surprising claim)
+- [psychology] (ref-DfHpJwkDd7S) trigger fascinating curiosity; curiosity gap how do dolphins name each other; open loop what happens after decades; payoff payoff at 6 seconds; retention looping pixel animation; shareable because surprising animal intelligence trivia
+- [script] (ref-DfHpJwkDd7S) hook > mechanism > proof > memory > loop
+- [animation] (ref-DfHpJwkDd7S) easing: power2.out; speed_ramps: constant loop speed; transitions: hard cuts matching beats; kinetic_type: instant block text pop
+- [graphics] (ref-DfHpJwkDd7S) layout: centered vertical pixel art; type_treatment: black box retro captions; palette_mood: retro ocean teal; camera static vertical framing; captions retro boxed uppercase text
+- [sound] (ref-DfHpJwkDd7S) music: lo-fi chiptune beat; sfx: water bubbling and blips; voice: upbeat enthusiastic narration
+- [hook] (ref-DeesWDsBy3w) formula direct_question: Explosion graphic, cost cards appear, text 'So who won?' (Immediate conflict and financial stakes)
+- [psychology] (ref-DeesWDsBy3w) trigger Anxiety over resource depletion; curiosity gap Who wins the cost exchange?; open loop The sum starts again; payoff End of reel; retention Looping narrative concept; shareable because Counter-intuitive military math
+- [script] (ref-DeesWDsBy3w) hook > problem > proof > payoff > loop
+- [animation] (ref-DeesWDsBy3w) easing: ['ease-out', 'back-out']; speed_ramps: Fast cuts on numbers; transitions: Wipe, fade; kinetic_type: Words pop in sync with voice
+- [graphics] (ref-DeesWDsBy3w) layout: Centered vertical composition; type_treatment: Bold serif headlines, red highlights; palette_mood: Somber, military, minimalist; camera Static frames with digital zooms; captions Centered white serif, red accent words
+- [sound] (ref-DeesWDsBy3w) music: Low tension drone; sfx: Missile whoosh, explosion boom; voice: Calm, authoritative narrator

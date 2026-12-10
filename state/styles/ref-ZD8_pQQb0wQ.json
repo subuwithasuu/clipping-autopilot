@@ -1,0 +1,65 @@
+{
+ "psychology": {
+  "emotional_trigger": "security vs freedom",
+  "curiosity_gap": "who wins long term",
+  "open_loop": "future growth unseen",
+  "payoff_timing": "final frame reveal",
+  "retention_mechanics": "time lapse progression",
+  "social_proof": "busy shop and staff",
+  "shareable_because": "career choice debate"
+ },
+ "hook": {
+  "formula": "before_after",
+  "first_3s": "desk vs stall, month label",
+  "why": "instant life comparison"
+ },
+ "animation": {
+  "easing": "power2.inOut",
+  "speed_ramps": "none",
+  "transitions": "hard cut",
+  "kinetic_type": "static bold headers"
+ },
+ "graphics": {
+  "layout": "center panel, dark wings",
+  "type_treatment": "uppercase centered",
+  "palette_mood": "warm daylight"
+ },
+ "craft": {
+  "applies": false,
+  "material": "vector art",
+  "lighting": "flat",
+  "stop_motion_feel": false,
+  "depth": "layered flat"
+ },
+ "sound": {
+  "music": "acoustic upbeat",
+  "sfx": "register chime",
+  "voice": "none"
+ },
+ "script_structure": "hook > time jump > payoff > loop",
+ "camera": "static",
+ "caption_style": "bold center caps",
+ "id": "ref-ZD8_pQQb0wQ",
+ "name": "Job vs Business Timeline",
+ "colors": {
+  "bg": "#87CEEB",
+  "accent": "#FFD700",
+  "text": "#2F4F4F",
+  "extra": [
+   "#A0522D",
+   "#FFFFFF"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Open Sans"
+ },
+ "easing": "power2.inOut",
+ "pace": "one cut per year",
+ "signature": [
+  "build assets not hours",
+  "time compounds business",
+  "job stays flat"
+ ],
+ "source": "reference reel state/refs/ZD8_pQQb0wQ"
+}

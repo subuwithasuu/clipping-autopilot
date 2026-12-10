@@ -1,0 +1,47 @@
+{
+ "src": "state/refs/ZD8_pQQb0wQ",
+ "name": "Job vs Business Timeline",
+ "notes": {
+  "hook_by_second": [
+   "month label appears",
+   "desk vs stall shown",
+   "customers at shop",
+   "tm logo visible",
+   "year label change"
+  ],
+  "script_lines": [
+   "month one comparison begins",
+   "job static, business starts",
+   "years pass, office grows",
+   "business becomes warehouse",
+   "scale gap widens"
+  ],
+  "cut_times": [
+   0,
+   3,
+   6
+  ],
+  "palette_hexes": [
+   "#87CEEB",
+   "#FFD700",
+   "#2F4F4F",
+   "#A0522D",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "cut",
+   "scale",
+   "fade"
+  ],
+  "kinetic_text": "bold pop headers",
+  "sfx_and_music": "lofi beat, chime",
+  "why_viral": "relatable wealth comparison"
+ },
+ "hook": {
+  "formula": "before_after",
+  "first_3s": "desk vs stall, month label",
+  "why": "instant life comparison"
+ },
+ "script_structure": "hook > time jump > payoff > loop",
+ "transcript": ""
+}

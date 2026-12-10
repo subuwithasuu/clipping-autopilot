@@ -1,0 +1,34 @@
+{
+ "src": "state/refs/iqnj432fVk8",
+ "name": "Cat Balloon Mimicry",
+ "notes": {
+  "hook_by_second": "1: cats sit, 2: cut to woman, 3: balloons inflate.",
+  "script_lines": [],
+  "cut_times": [
+   0,
+   2,
+   4
+  ],
+  "palette_hexes": [
+   "#F5F5F5",
+   "#FFD700",
+   "#4169E1",
+   "#D2B48C",
+   "#000000"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "hard cut"
+  ],
+  "kinetic_text": "none",
+  "sfx_and_music": "Playful ukulele music",
+  "why_viral": "Animals mimicking humans is universally shareable"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Two cats interact, then woman blows balloon with cat.",
+  "why": "Unexpected pet mimicry grabs attention"
+ },
+ "script_structure": "hook > setup > payoff",
+ "transcript": ""
+}

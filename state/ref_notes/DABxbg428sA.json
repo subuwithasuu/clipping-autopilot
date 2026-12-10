@@ -1,0 +1,50 @@
+{
+ "src": "state/refs/DABxbg428sA",
+ "name": "Transformation Reveal Reel",
+ "notes": {
+  "hook_by_second": [
+   "0: Belly fat pinch close-up",
+   "1: Two women side by side",
+   "2: Fit woman raises arms",
+   "3: Text overlay appears",
+   "4: Call to action"
+  ],
+  "script_lines": [
+   "Pinch your belly fat",
+   "See the difference",
+   "She transformed her body",
+   "You can do it too",
+   "Link in bio"
+  ],
+  "cut_times": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#8B0000",
+   "#FFFFFF",
+   "#4B0082",
+   "#000000",
+   "#F5F5F5"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "slide up",
+   "fade in"
+  ],
+  "kinetic_text": "Words slam onto screen one by one",
+  "sfx_and_music": "Bass drop on reveal, upbeat gym music",
+  "why_viral": "Relatable insecurity paired with aspirational result"
+ },
+ "hook": {
+  "formula": "before_after",
+  "first_3s": "Split screen shows unfit vs fit bodies",
+  "why": "Immediate visual contrast grabs attention"
+ },
+ "script_structure": "hook > problem > proof > payoff > cta",
+ "transcript": ""
+}

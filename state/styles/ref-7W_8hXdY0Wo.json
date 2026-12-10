@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity and humor",
+  "curiosity_gap": "Why 1,000 ski masks?",
+  "open_loop": "Stalin connection revealed later",
+  "payoff_timing": "End of clip",
+  "retention_mechanics": "Rapid character switches",
+  "social_proof": "None visible",
+  "shareable_because": "Absurd historical comparison"
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "Girl stands by pile of masks, text reads 'SKI MASKS 1,000'",
+  "why": "Specific large number creates immediate intrigue"
+ },
+ "animation": {
+  "easing": [
+   "easeOutBack",
+   "linear"
+  ],
+  "speed_ramps": "Fast cuts between scenes",
+  "transitions": "Hard cuts, simple wipes",
+  "kinetic_type": "Words pop in with bounce"
+ },
+ "graphics": {
+  "layout": "Vertical full frame characters",
+  "type_treatment": "Bold white text with black outline",
+  "palette_mood": "Bright primary colors shifting to dark"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector art",
+  "lighting": "Flat 2D lighting",
+  "stop_motion_feel": false,
+  "depth": "Minimal parallax"
+ },
+ "sound": {
+  "music": "Upbeat comedic track",
+  "sfx": "Pop sounds on text appearance",
+  "voice": "Narrator telling story"
+ },
+ "script_structure": "hook > character intro > historical punchline",
+ "camera": "Static medium shots, slight zooms",
+ "caption_style": "Centered, bold, white with black stroke",
+ "id": "ref-7W_8hXdY0Wo",
+ "name": "Ski Mask Heist Hook",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#FF69B4",
+  "text": "#000000",
+  "extra": [
+   "#4169E1",
+   "#2E8B57",
+   "#191970"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka",
+  "body": "Fredoka"
+ },
+ "easing": [
+  "easeOutBack",
+  "linear"
+ ],
+ "pace": "Cut every 1-2 seconds",
+ "signature": [
+  "Colorful props",
+  "Cartoon faces",
+  "Historical twist"
+ ],
+ "source": "reference reel state/refs/7W_8hXdY0Wo"
+}

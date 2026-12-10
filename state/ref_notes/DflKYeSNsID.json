@@ -1,0 +1,44 @@
+{
+ "src": "https://www.instagram.com/reel/DflKYeSNsID/",
+ "name": "Jet Engine Mechanism",
+ "notes": {
+  "hook_by_second": "0: Fire claim. 1: Engine view. 2: Fan size. 3: Air split.",
+  "script_lines": [
+   "Blade survives hotter than melting point.",
+   "Fan pulls ton of air per second.",
+   "90 percent air bypasses core.",
+   "Compressor squeezes air 40 times.",
+   "Combustor sprays fuel into air."
+  ],
+  "cut_times": [
+   0,
+   3,
+   6,
+   9,
+   12
+  ],
+  "palette_hexes": [
+   "#0A0A0A",
+   "#FFD700",
+   "#FFFFFF",
+   "#1E3A8A",
+   "#FFA500"
+  ],
+  "motion_types": [
+   "Zoom punch",
+   "Parallax",
+   "Morph",
+   "Wipe"
+  ],
+  "kinetic_text": "Words pop with voiceover",
+  "sfx_and_music": "Industrial ambient with whooshes",
+  "why_viral": "Satisfying mechanical visualization"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "Blade in fire hotter than melting point",
+  "why": "High stakes contradiction"
+ },
+ "script_structure": "Hook > Fan > Bypass > Compressor > Combustor",
+ "transcript": ""
+}

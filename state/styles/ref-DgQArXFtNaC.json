@@ -1,0 +1,61 @@
+{
+ "psychology": {
+  "emotional_trigger": "curiosity",
+  "curiosity_gap": "why tilt screens",
+  "open_loop": "touching leads to buying",
+  "payoff_timing": "end of clip",
+  "retention_mechanics": "visual diagrams",
+  "social_proof": "researcher names",
+  "shareable_because": "hidden retail secret"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "laptops tilted on wooden table",
+  "why": "unusual retail behavior"
+ },
+ "animation": {
+  "easing": "easeOutBack",
+  "speed_ramps": "fast cuts",
+  "transitions": "paper slide",
+  "kinetic_type": "pop in"
+ },
+ "graphics": {
+  "layout": "vertical collage",
+  "type_treatment": "typewriter labels",
+  "palette_mood": "warm minimal"
+ },
+ "craft": {
+  "applies": true,
+  "material": "paper cutouts",
+  "lighting": "soft studio",
+  "stop_motion_feel": true,
+  "depth": "layered paper"
+ },
+ "sound": {
+  "music": "upbeat lo-fi",
+  "sfx": "paper rustle",
+  "voice": "calm narrator"
+ },
+ "script_structure": "hook > secret > proof > psychology > loop",
+ "camera": "static layers, digital zoom",
+ "caption_style": "black pill, white text",
+ "id": "ref-DgQArXFtNaC",
+ "name": "Apple Store Tilt Trick",
+ "colors": {
+  "bg": "#F5E6D3",
+  "accent": "#D9534F",
+  "text": "#333333",
+  "extra": [
+   "#4A90E2",
+   "#D2B48C"
+  ]
+ },
+ "fonts": {
+  "head": "Courier Prime",
+  "body": "Inter"
+ },
+ "easing": "easeOutBack",
+ "pace": "fast rhythmic cuts",
+ "signature": "hidden retail psychology, touch to buy, store design secrets",
+ "source": "reference reel https://www.instagram.com/reel/DgQArXFtNaC/"
+}

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Anxiety over resource depletion",
+  "curiosity_gap": "Who wins the cost exchange?",
+  "open_loop": "The sum starts again",
+  "payoff_timing": "End of reel",
+  "retention_mechanics": "Looping narrative concept",
+  "social_proof": "Lockheed Martin production stats",
+  "shareable_because": "Counter-intuitive military math"
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Explosion graphic, cost cards appear, text 'So who won?'",
+  "why": "Immediate conflict and financial stakes"
+ },
+ "animation": {
+  "easing": [
+   "ease-out",
+   "back-out"
+  ],
+  "speed_ramps": "Fast cuts on numbers",
+  "transitions": "Wipe, fade",
+  "kinetic_type": "Words pop in sync with voice"
+ },
+ "graphics": {
+  "layout": "Centered vertical composition",
+  "type_treatment": "Bold serif headlines, red highlights",
+  "palette_mood": "Somber, military, minimalist"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector art",
+  "lighting": "Flat, no shadows",
+  "stop_motion_feel": false,
+  "depth": "2D parallax"
+ },
+ "sound": {
+  "music": "Low tension drone",
+  "sfx": "Missile whoosh, explosion boom",
+  "voice": "Calm, authoritative narrator"
+ },
+ "script_structure": "hook > problem > proof > payoff > loop",
+ "camera": "Static frames with digital zooms",
+ "caption_style": "Centered white serif, red accent words",
+ "id": "ref-DeesWDsBy3w",
+ "name": "Economic War Explainer",
+ "colors": {
+  "bg": "#2B2522",
+  "accent": "#C44536",
+  "text": "#FFFFFF",
+  "extra": [
+   "#F5F5DC",
+   "#4A4038",
+   "#8B7D6B"
+  ]
+ },
+ "fonts": {
+  "head": "Playfair Display",
+  "body": "Inter"
+ },
+ "easing": [
+  "ease-out",
+  "back-out"
+ ],
+ "pace": "1 cut per beat/sentence",
+ "signature": [
+  "Minimalist vector art",
+  "Red cost highlights",
+  "Looping narrative"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DeesWDsBy3w/"
+}

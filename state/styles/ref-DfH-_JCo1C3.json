@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Secret wealth curiosity",
+  "curiosity_gap": "Hidden data predicts earnings",
+  "open_loop": "What else can be measured?",
+  "payoff_timing": "End of car segment",
+  "retention_mechanics": "Rapid visual examples",
+  "social_proof": "Study tracked 67k stores",
+  "shareable_because": "Insider trading loophole revealed"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "Satellite zoom into parking lot",
+  "why": "Reveals hidden money method"
+ },
+ "animation": {
+  "easing": "Power3.easeInOut",
+  "speed_ramps": "Fast zoom, slow hold",
+  "transitions": "Cut, wipe, morph",
+  "kinetic_type": "Words pop with voice"
+ },
+ "graphics": {
+  "layout": "Centered overlays on footage",
+  "type_treatment": "Bold sans-serif, yellow highlights",
+  "palette_mood": "Dark tech, high contrast"
+ },
+ "craft": {
+  "applies": false,
+  "material": "N/A",
+  "lighting": "N/A",
+  "stop_motion_feel": false,
+  "depth": "Parallax satellite zoom"
+ },
+ "sound": {
+  "music": "Tense electronic drone",
+  "sfx": "Satellite ping, cash register",
+  "voice": "Calm, authoritative narrator"
+ },
+ "script_structure": "hook > proof > example > twist > new topic > cta",
+ "camera": "Satellite zoom, top-down static",
+ "caption_style": "White text, yellow highlight keywords",
+ "id": "ref-DfH-_JCo1C3",
+ "name": "Satellite Data Trading",
+ "colors": {
+  "bg": "#0A0A0A",
+  "accent": "#FFFF00",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "Power3.easeInOut",
+ "pace": "Fast cuts every 1-2 seconds",
+ "signature": "Hidden data wins. Follow for more.",
+ "source": "reference reel https://www.instagram.com/reel/DfH-_JCo1C3/"
+}

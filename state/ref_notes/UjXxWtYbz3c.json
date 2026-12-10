@@ -1,0 +1,46 @@
+{
+ "src": "state/refs/UjXxWtYbz3c",
+ "name": "Shocking Santa Guardrail Test",
+ "notes": {
+  "hook_by_second": [
+   "0s woman holds santa",
+   "1s text overlay appears",
+   "2s zoom on eyes",
+   "3s shocking text",
+   "4s close up face"
+  ],
+  "script_lines": [
+   "we tested this toy's guardrails",
+   "to see if it stays kid friendly",
+   "sex trafficking charges"
+  ],
+  "cut_times": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "palette_hexes": [
+   "#ff0000",
+   "#ffffff",
+   "#00ffff",
+   "#ff6b6b",
+   "#333333"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "hard cut",
+   "text pop"
+  ],
+  "kinetic_text": "words pop in center screen",
+  "sfx_and_music": "upbeat bgm, text whoosh",
+  "why_viral": "shocking contrast santa vs crime"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "woman holds santa plush",
+  "why": "innocent vs dark topic"
+ },
+ "script_structure": "hook > twist > reveal",
+ "transcript": ""
+}

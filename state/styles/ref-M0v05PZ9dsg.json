@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "curiosity",
+  "curiosity_gap": "why stay still",
+  "open_loop": "voltage zone safety",
+  "payoff_timing": "final frame",
+  "retention_mechanics": "text overlays",
+  "social_proof": "none",
+  "shareable_because": "quick science fact"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "person stands still, text INSTINCT, arm reaches",
+  "why": "intriguing pose and text"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": "none",
+  "transitions": "hard cuts",
+  "kinetic_type": "pop in center"
+ },
+ "graphics": {
+  "layout": "center subject, center text",
+  "type_treatment": "bold uppercase with shadow",
+  "palette_mood": "bright educational"
+ },
+ "craft": {
+  "applies": false,
+  "material": "none",
+  "lighting": "natural daylight",
+  "stop_motion_feel": false,
+  "depth": "flat 2D"
+ },
+ "sound": {
+  "music": "upbeat educational",
+  "sfx": "electric zap",
+  "voice": "narration"
+ },
+ "script_structure": "hook > concept > payoff",
+ "camera": "static tripod",
+ "caption_style": "centered bold white/yellow",
+ "id": "ref-M0v05PZ9dsg",
+ "name": "Voltage Safety Reel",
+ "colors": {
+  "bg": "#F5F5F5",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4A90E2",
+   "#000000",
+   "#7CFC00"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "slow cuts",
+ "signature": [
+  "science made simple",
+  "visual metaphor",
+  "quick lesson"
+ ],
+ "source": "reference reel state/refs/M0v05PZ9dsg"
+}

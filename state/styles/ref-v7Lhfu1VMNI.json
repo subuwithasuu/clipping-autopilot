@@ -1,0 +1,70 @@
+{
+ "psychology": {
+  "emotional_trigger": "Cute overload turning to chaos",
+  "curiosity_gap": "What happens to the balloon?",
+  "open_loop": "Will the cat react badly?",
+  "payoff_timing": "End of clip",
+  "retention_mechanics": "Anticipation of pop",
+  "social_proof": "Pet reaction videos",
+  "shareable_because": "Funny animal fail"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Two cats sit upright, one holds blue item, then woman holds balloon near cat nose.",
+  "why": "Cute visual setup creates expectation of harmless play."
+ },
+ "animation": {
+  "easing": [
+   "Power2.easeOut"
+  ],
+  "speed_ramps": "Slow motion on pop",
+  "transitions": "Hard cut",
+  "kinetic_type": "None visible"
+ },
+ "graphics": {
+  "layout": "Centered subject, vertical crop",
+  "type_treatment": "Bold captions",
+  "palette_mood": "Bright, playful, chaotic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "N/A",
+  "lighting": "Natural daylight",
+  "stop_motion_feel": false,
+  "depth": "Shallow depth of field"
+ },
+ "sound": {
+  "music": "Upbeat pop track",
+  "sfx": "Balloon pop, cat meow",
+  "voice": "Woman laughing or talking"
+ },
+ "script_structure": "Hook > Setup > Pop > Reaction",
+ "camera": "Static tripod/handheld steady",
+ "caption_style": "Large, centered, word-by-word",
+ "id": "ref-v7Lhfu1VMNI",
+ "name": "Balloon Pop Prank",
+ "colors": {
+  "bg": "#F5F5DC",
+  "accent": "#00BFFF",
+  "text": "#333333",
+  "extra": [
+   "#FFD700",
+   "#8B4513",
+   "#FFFFFF"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "Power2.easeOut"
+ ],
+ "pace": "Slow build, fast cut at pop",
+ "signature": [
+  "Cute animals",
+  "Unexpected mess",
+  "Satisfying pop"
+ ],
+ "source": "reference reel state/refs/v7Lhfu1VMNI"
+}

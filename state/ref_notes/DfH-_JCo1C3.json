@@ -1,0 +1,21 @@
+{
+ "src": "https://www.instagram.com/reel/DfH-_JCo1C3/",
+ "name": "Satellite Data Trading",
+ "notes": {
+  "hook_by_second": "0: Space view. 1: Text overlay. 2: Parking lot. 3: Car count. 4: Sales graphic.",
+  "script_lines": "Hedge funds count cars from space. Satellites photograph parking lots repeatedly. Fuller lot means sales up. Empty means sales down. Guess Walmart sales before announcement. Study tracked 67,000 stores. Trading counts made 5 percent in three days. Regular investors bought what they shorted. Cars are just the start. Oil tanks have floating roofs. Roof sinks as oil drains. Shadow grows to estimate storage. Company tracks 12.",
+  "cut_times": "0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11",
+  "palette_hexes": "#0A0A0A, #FFFF00, #FFFFFF, #00FF00, #1A1A2E, #4CAF50",
+  "motion_types": "Zoom punch, parallax, morph, bounce, wipe",
+  "kinetic_text": "Words appear sequentially with highlight",
+  "sfx_and_music": "Tense synth, ping sounds, whoosh",
+  "why_viral": "Reveals secret financial edge using public data"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "Satellite zoom into parking lot",
+  "why": "Reveals hidden money method"
+ },
+ "script_structure": "hook > proof > example > twist > new topic > cta",
+ "transcript": ""
+}

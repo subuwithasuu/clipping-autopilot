@@ -1,0 +1,70 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe",
+  "curiosity_gap": "How stars die",
+  "open_loop": "What happens when iron forms",
+  "payoff_timing": "Final explosion climax",
+  "retention_mechanics": "Visual scaling progression",
+  "social_proof": "Brand handle overlay",
+  "shareable_because": "Fascinating space fact"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Graphic zoom into a burning pixel sun with bold question text",
+  "why": "Immediate visual engagement with high contrast retro aesthetics"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut"
+  ],
+  "speed_ramps": "Constant forward zoom",
+  "transitions": "Seamless scale pushes",
+  "kinetic_type": "Typewriter caption box"
+ },
+ "graphics": {
+  "layout": "Centered radial layers",
+  "type_treatment": "Boxed retro pixel text",
+  "palette_mood": "Cosmic arcade"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital pixel art",
+  "lighting": "Inner glow highlights",
+  "stop_motion_feel": "8-bit sprite animation",
+  "depth": "Multi-layer parallax zoom"
+ },
+ "sound": {
+  "music": "Chiptune ambient synth",
+  "sfx": "Retro explosion beeps",
+  "voice": "Clear AI narration"
+ },
+ "script_structure": "hook > process > crisis > explosion > hook loop",
+ "camera": "Infinite zoom in",
+ "caption_style": "Retro boxed top title",
+ "id": "ref-DfXaWfLBk1b",
+ "name": "Pixel Science Explainer",
+ "colors": {
+  "bg": "#0B0B16",
+  "accent": "#FFE553",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF5722",
+   "#4A90E2",
+   "#222233"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "VT323"
+ },
+ "easing": [
+  "power2.inOut"
+ ],
+ "pace": "Rapid beat sync",
+ "signature": [
+  "Retro science art",
+  "Pixel zoom hook",
+  "Looping cosmic scale"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DfXaWfLBk1b/"
+}

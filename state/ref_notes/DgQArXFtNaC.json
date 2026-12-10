@@ -1,0 +1,58 @@
+{
+ "src": "https://www.instagram.com/reel/DgQArXFtNaC/",
+ "name": "Apple Store Tilt Trick",
+ "notes": {
+  "hook_by_second": "0: laptops tilted, 1: morning routine, 2: 70 degrees, 3: author revealed, 4: map diagram",
+  "script_lines": [
+   "laptops tilted on purpose",
+   "employees set 70 degree angle",
+   "carmine gallo revealed in 2012",
+   "screen looks off so you touch it",
+   "touching makes you want it",
+   "researchers peck and hsu proved it",
+   "you value touched items more",
+   "mattress and car key examples",
+   "you thought just look",
+   "you had just taken ownership"
+  ],
+  "cut_times": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "palette_hexes": [
+   "#F5E6D3",
+   "#D9534F",
+   "#4A90E2",
+   "#D2B48C",
+   "#333333",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "paper slide",
+   "dashed line draw",
+   "zoom punch",
+   "bounce",
+   "morph"
+  ],
+  "kinetic_text": "words pop in typewriter style",
+  "sfx_and_music": "lo-fi beat, paper whoosh, voiceover",
+  "why_viral": "reveals hidden store trick"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "laptops tilted on wooden table",
+  "why": "unusual retail behavior"
+ },
+ "script_structure": "hook > secret > proof > psychology > loop",
+ "transcript": ""
+}

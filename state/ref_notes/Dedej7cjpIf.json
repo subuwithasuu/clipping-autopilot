@@ -1,0 +1,56 @@
+{
+ "src": "https://www.instagram.com/reel/Dedej7cjpIf/",
+ "name": "Animal Heart Rate Stack",
+ "notes": {
+  "hook_by_second": [
+   "0s: Title card 'ANIMAL HEART RATES'",
+   "1s: Elephant appears, '30 BPM'",
+   "2s: Person jumps on elephant",
+   "3s: '60 BPM' text appears",
+   "4s: Cat lands on person, '120 BPM'"
+  ],
+  "script_lines": [
+   "Intro: Animal heart rates title.",
+   "Beat 1: Elephant at 30 BPM.",
+   "Beat 2: Human at 60 BPM.",
+   "Beat 3: Cat at 120 BPM.",
+   "Beat 4: Rabbit at 240 BPM.",
+   "Beat 5: Sheep at 600 BPM.",
+   "Beat 6: Bird at 1,200 BPM.",
+   "Outro: One heartbeat joke."
+  ],
+  "cut_times": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12
+  ],
+  "palette_hexes": [
+   "#0A0E27",
+   "#FFFFFF",
+   "#FF0000",
+   "#2D3436",
+   "#F5F5F5",
+   "#4A90E2"
+  ],
+  "motion_types": [
+   "Pop in",
+   "Stack",
+   "Scale up",
+   "Fade out"
+  ],
+  "kinetic_text": "Numbers appear with bounce effect next to red hearts.",
+  "sfx_and_music": "Chill hop background, popping SFX per layer addition.",
+  "why_viral": "Satisfying stacking mechanic, surprising escalation of numbers."
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "Title card 'ANIMAL HEART RATES', elephant silhouette, moon.",
+  "why": "Sets expectation for educational data visualization."
+ },
+ "script_structure": "Hook > Escalation > Payoff > Loop",
+ "transcript": ""
+}

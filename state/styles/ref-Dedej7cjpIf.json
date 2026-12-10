@@ -1,0 +1,67 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and cuteness",
+  "curiosity_gap": "How high will the number go?",
+  "open_loop": "Stacking animals vertically",
+  "payoff_timing": "Final whale reveal",
+  "retention_mechanics": "Escalating BPM numbers",
+  "social_proof": "None visible",
+  "shareable_because": "Satisfying visual progression"
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "Title card 'ANIMAL HEART RATES', elephant silhouette, moon.",
+  "why": "Sets expectation for educational data visualization."
+ },
+ "animation": {
+  "easing": [
+   "easeOutBack",
+   "easeInOutQuad"
+  ],
+  "speed_ramps": "Fast cuts between additions",
+  "transitions": "Cut, Pop-in",
+  "kinetic_type": "Numbers pop in with bounce"
+ },
+ "graphics": {
+  "layout": "Vertical stack centered",
+  "type_treatment": "Pixel art font, black background box",
+  "palette_mood": "Nocturnal, moody blue"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital pixels",
+  "lighting": "Flat, moonlight",
+  "stop_motion_feel": false,
+  "depth": "Parallax water reflection"
+ },
+ "sound": {
+  "music": "Lo-fi chill beat",
+  "sfx": "Pop sounds per animal layer",
+  "voice": "Minimal outro only"
+ },
+ "script_structure": "Hook > Escalation > Payoff > Loop",
+ "camera": "Static vertical shot",
+ "caption_style": "Pixel font, white with black box",
+ "id": "ref-Dedej7cjpIf",
+ "name": "Animal Heart Rate Stack",
+ "colors": {
+  "bg": "#0A0E27",
+  "accent": "#FF0000",
+  "text": "#FFFFFF",
+  "extra": [
+   "#2D3436",
+   "#F5F5F5"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Press Start 2P"
+ },
+ "easing": [
+  "easeOutBack",
+  "easeInOutQuad"
+ ],
+ "pace": "Accelerating cut rhythm",
+ "signature": "Pixel art style, Stacking mechanic, BPM counters",
+ "source": "reference reel https://www.instagram.com/reel/Dedej7cjpIf/"
+}

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Insecurity to confidence",
+  "curiosity_gap": "How did she change?",
+  "open_loop": "Missing middle process",
+  "payoff_timing": "End of video",
+  "retention_mechanics": "Visual contrast",
+  "social_proof": "Real body results",
+  "shareable_because": "Inspiring transformation"
+ },
+ "hook": {
+  "formula": "before_after",
+  "first_3s": "Split screen shows unfit vs fit bodies",
+  "why": "Immediate visual contrast grabs attention"
+ },
+ "animation": {
+  "easing": [
+   "ease-out",
+   "back-out"
+  ],
+  "speed_ramps": "Fast zoom on belly",
+  "transitions": "Hard cut",
+  "kinetic_type": "Bold words pop up"
+ },
+ "graphics": {
+  "layout": "Vertical collage blurred sides",
+  "type_treatment": "Centered bold caps",
+  "palette_mood": "High contrast dark moody"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video",
+  "lighting": "Studio flat light",
+  "stop_motion_feel": false,
+  "depth": "Flat 2D collage"
+ },
+ "sound": {
+  "music": "Upbeat motivational track",
+  "sfx": "Whoosh on transition",
+  "voice": "Energetic narrator"
+ },
+ "script_structure": "hook > problem > proof > payoff > cta",
+ "camera": "Static tripod shots",
+ "caption_style": "Large centered subtitles",
+ "id": "ref-DABxbg428sA",
+ "name": "Transformation Reveal Reel",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#8B0000",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4B0082",
+   "#000000",
+   "#F5F5F5"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "ease-out",
+  "back-out"
+ ],
+ "pace": "Fast cuts every 1-2 seconds",
+ "signature": [
+  "Before vs after",
+  "Real results",
+  "Try this now"
+ ],
+ "source": "reference reel state/refs/DABxbg428sA"
+}

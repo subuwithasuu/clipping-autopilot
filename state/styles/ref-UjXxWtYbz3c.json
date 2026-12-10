@@ -1,0 +1,68 @@
+{
+ "psychology": {
+  "emotional_trigger": "shock",
+  "curiosity_gap": "toy vs crime",
+  "open_loop": "what happened",
+  "payoff_timing": "mid video",
+  "retention_mechanics": "visual contrast",
+  "social_proof": "none",
+  "shareable_because": "outrage bait"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "woman holds santa plush",
+  "why": "innocent vs dark topic"
+ },
+ "animation": {
+  "easing": [
+   "ease-out"
+  ],
+  "speed_ramps": "fast zoom",
+  "transitions": "hard cut",
+  "kinetic_type": "pop in"
+ },
+ "graphics": {
+  "layout": "center vertical",
+  "type_treatment": "bold white caps",
+  "palette_mood": "festive vs dark"
+ },
+ "craft": {
+  "applies": false,
+  "material": "plush fabric",
+  "lighting": "indoor soft",
+  "stop_motion_feel": false,
+  "depth": "shallow"
+ },
+ "sound": {
+  "music": "trending upbeat",
+  "sfx": "text pop",
+  "voice": "female narrator"
+ },
+ "script_structure": "hook > twist > reveal",
+ "camera": "static selfie angle",
+ "caption_style": "white bold centered",
+ "id": "ref-UjXxWtYbz3c",
+ "name": "Shocking Santa Guardrail Test",
+ "colors": {
+  "bg": "#1a1a1a",
+  "accent": "#ff0000",
+  "text": "#ffffff",
+  "extra": [
+   "#00ffff"
+  ]
+ },
+ "fonts": {
+  "head": "Impact",
+  "body": "Roboto"
+ },
+ "easing": [
+  "ease-out"
+ ],
+ "pace": "rapid cuts",
+ "signature": [
+  "guardrail test",
+  "toy gone wrong",
+  "viral twist"
+ ],
+ "source": "reference reel state/refs/UjXxWtYbz3c"
+}

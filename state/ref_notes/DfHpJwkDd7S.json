@@ -1,0 +1,50 @@
+{
+ "src": "https://www.instagram.com/reel/DfHpJwkDd7S/",
+ "name": "Pixel Dolphin Names",
+ "notes": {
+  "hook_by_second": [
+   "title appears over swimming dolphins",
+   "dolphin emits audio wave",
+   "calf invention text pops",
+   "dolphins swim across frame",
+   "shape is the name text"
+  ],
+  "script_lines": [
+   "Dolphins have individual names.",
+   "Calves invent theirs in the first year.",
+   "The shape is the name, not the voice.",
+   "Copy her whistle and she calls back.",
+   "Dolphins remember names for decades."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.5",
+   "3.8",
+   "5.0"
+  ],
+  "palette_hexes": [
+   "#4fa4cb",
+   "#316c8c",
+   "#f36c52",
+   "#ffffff",
+   "#a0e0e0"
+  ],
+  "motion_types": [
+   "pixel swim",
+   "wave pulse",
+   "parallax scroll",
+   "text pop"
+  ],
+  "kinetic_text": "centered retro font inside black bounding box",
+  "sfx_and_music": "lo-fi chiptune background with underwater blips",
+  "why_viral": "combines nostalgic pixel art with mind-blowing animal facts"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "pixel dolphins swimming with title text appearing instantly",
+  "why": "immediate visual hook paired with a surprising claim"
+ },
+ "script_structure": "hook > mechanism > proof > memory > loop",
+ "transcript": ""
+}

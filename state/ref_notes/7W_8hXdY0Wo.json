@@ -1,0 +1,43 @@
+{
+ "src": "state/refs/7W_8hXdY0Wo",
+ "name": "Ski Mask Heist Hook",
+ "notes": {
+  "hook_by_second": "0: Girl with masks. 1: Text '1,000'. 2: Text 'SHE'S'. 3: Teller/Guard scene. 4: Stalin image.",
+  "script_lines": [
+   "She has one thousand ski masks.",
+   "The guard is involved.",
+   "Stalin did this before."
+  ],
+  "cut_times": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "palette_hexes": [
+   "#FF69B4",
+   "#4169E1",
+   "#FFFFFF",
+   "#000000",
+   "#FFA500",
+   "#2E8B57",
+   "#191970"
+  ],
+  "motion_types": [
+   "Zoom punch",
+   "Character swap",
+   "Text pop"
+  ],
+  "kinetic_text": "Words appear sequentially with bounce effect",
+  "sfx_and_music": "Comedic background music, text pop SFX",
+  "why_viral": "Absurd premise combined with historical meme reference"
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "Girl stands by pile of masks, text reads 'SKI MASKS 1,000'",
+  "why": "Specific large number creates immediate intrigue"
+ },
+ "script_structure": "hook > character intro > historical punchline",
+ "transcript": ""
+}

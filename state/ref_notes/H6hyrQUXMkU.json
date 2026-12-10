@@ -1,0 +1,51 @@
+{
+ "src": "state/refs/H6hyrQUXMkU",
+ "name": "Trait Pushup Race",
+ "notes": {
+  "hook_by_second": [
+   "Title card drops showing Pushup Challenge with 5 competing trait avatars.",
+   "Avatars start repping, numbers tick up rapidly as camera pans up.",
+   "First character shows fatigue and drops out with a speech bubble.",
+   "Remaining characters accelerate past the 200 rep mark.",
+   "New record alert triggers as top two battle it out."
+  ],
+  "script_lines": [
+   "Pushup challenge starts now.",
+   "Motivation is slowing down.",
+   "Ego is done.",
+   "Obsession and Discipline push past four hundred.",
+   "New record achieved."
+  ],
+  "cut_times": [
+   "0.0",
+   "2.5",
+   "5.0",
+   "8.0",
+   "11.0"
+  ],
+  "palette_hexes": [
+   "#121216",
+   "#00E5FF",
+   "#FF1744",
+   "#FFEA00",
+   "#9C27B0",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "Vertical upward pan",
+   "Badge counter tick",
+   "Character drop animation",
+   "Screen shake on record"
+  ],
+  "kinetic_text": "Pill badges tracking character heads, scaling up on milestone reps",
+  "sfx_and_music": "Pumping synthwave track with mechanical counter clicks and exhaustion sighs",
+  "why_viral": "Gamifies human psychology and inner dialogue into an addictive spectator sport."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated characters start doing pushups on vertical stairs with glowing trait labels and rep counters.",
+  "why": "Instantly establishes a competitive visual narrative and makes abstract personality traits tangible."
+ },
+ "script_structure": "hook > escalation > dropouts > climax > record break",
+ "transcript": ""
+}

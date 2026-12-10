@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Engineering awe",
+  "curiosity_gap": "Blade survives melting heat",
+  "open_loop": "Core combustion process",
+  "payoff_timing": "Combustor reveal",
+  "retention_mechanics": "Rapid part reveals",
+  "social_proof": "None",
+  "shareable_because": "Satisfying tech visuals"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "Blade in fire hotter than melting point",
+  "why": "High stakes contradiction"
+ },
+ "animation": {
+  "easing": "power3.inOut",
+  "speed_ramps": "Fast zooms",
+  "transitions": "Wipes and dissolves",
+  "kinetic_type": "Bold center pop-ins"
+ },
+ "graphics": {
+  "layout": "Centered cutaway diagrams",
+  "type_treatment": "White labels with leader lines",
+  "palette_mood": "Dark industrial gold"
+ },
+ "craft": {
+  "applies": false,
+  "material": "CGI metal",
+  "lighting": "Dramatic rim light",
+  "stop_motion_feel": false,
+  "depth": "Parallax layers"
+ },
+ "sound": {
+  "music": "Low synth drone",
+  "sfx": "Mechanical whirring",
+  "voice": "Calm narrator"
+ },
+ "script_structure": "Hook > Fan > Bypass > Compressor > Combustor",
+ "camera": "Push into cutaways",
+ "caption_style": "White bold center",
+ "id": "ref-DflKYeSNsID",
+ "name": "Jet Engine Mechanism",
+ "colors": {
+  "bg": "#0A0A0A",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power3.inOut",
+ "pace": "Cuts every 2-3 seconds",
+ "signature": "Part by part. Engineering revealed.",
+ "source": "reference reel https://www.instagram.com/reel/DflKYeSNsID/"
+}

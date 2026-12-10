@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "fascinating curiosity",
+  "curiosity_gap": "how do dolphins name each other",
+  "open_loop": "what happens after decades",
+  "payoff_timing": "payoff at 6 seconds",
+  "retention_mechanics": "looping pixel animation",
+  "social_proof": "high shareability wildlife fact",
+  "shareable_because": "surprising animal intelligence trivia"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "pixel dolphins swimming with title text appearing instantly",
+  "why": "immediate visual hook paired with a surprising claim"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "constant loop speed",
+  "transitions": "hard cuts matching beats",
+  "kinetic_type": "instant block text pop"
+ },
+ "graphics": {
+  "layout": "centered vertical pixel art",
+  "type_treatment": "black box retro captions",
+  "palette_mood": "retro ocean teal"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital pixel art",
+  "lighting": "underwater rays shader",
+  "stop_motion_feel": "retro 8-bit animation",
+  "depth": "parallax scrolling layers"
+ },
+ "sound": {
+  "music": "lo-fi chiptune beat",
+  "sfx": "water bubbling and blips",
+  "voice": "upbeat enthusiastic narration"
+ },
+ "script_structure": "hook > mechanism > proof > memory > loop",
+ "camera": "static vertical framing",
+ "caption_style": "retro boxed uppercase text",
+ "id": "ref-DfHpJwkDd7S",
+ "name": "Pixel Dolphin Names",
+ "colors": {
+  "bg": "#4fa4cb",
+  "accent": "#f36c52",
+  "text": "#ffffff",
+  "extra": [
+   "#316c8c",
+   "#a0e0e0",
+   "#202020"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Press Start 2P"
+ },
+ "easing": "power2.out",
+ "pace": "fast snappy cuts",
+ "signature": [
+  "pixel art aesthetic",
+  "fact-based loops",
+  "retro chiptune audio"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DfHpJwkDd7S/"
+}

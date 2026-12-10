@@ -1,0 +1,62 @@
+{
+ "src": "https://www.instagram.com/reel/DginT7SI0eT/",
+ "name": "Low Poly Warehouse Loop",
+ "notes": {
+  "hook_by_second": "0: Title card. 1: Truck box highlight. 2: Truck moves. 3: Loop arrow. 4: Warehouse label.",
+  "script_lines": [
+   "Paid to drive aluminum in circles.",
+   "Loops made others wait and pay rent.",
+   "Metal stored, rent paid daily.",
+   "Exit meant waiting in shared line.",
+   "Limited amount could leave daily.",
+   "Paid traders joined the line.",
+   "Trucks exited then drove back in.",
+   "Warehouse lost nothing.",
+   "Others paid rent longer.",
+   "Stretch weight to almost two years.",
+   "Hedge fund billed 26 million.",
+   "Goldman said it followed rules.",
+   "Fair game or not."
+  ],
+  "cut_times": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "palette_hexes": [
+   "#E8F0E2",
+   "#F4D03F",
+   "#FFFFFF",
+   "#2C3E50",
+   "#A9DFBF",
+   "#7DCEA0"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax",
+   "morph",
+   "bounce",
+   "wipe"
+  ],
+  "kinetic_text": "Words appear sequentially, key terms highlighted in yellow box",
+  "sfx_and_music": "Tense ambient track, truck whoosh, cash register sound",
+  "why_viral": "Explains complex finance simply with strong visual metaphor"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Text 'Paid to drive in circles' over warehouse aerial view.",
+  "why": "Challenges normal logistics logic immediately."
+ },
+ "script_structure": "hook > problem > mechanism > consequence > scale > verdict > cta",
+ "transcript": ""
+}

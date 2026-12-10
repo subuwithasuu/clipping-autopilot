@@ -1,0 +1,46 @@
+{
+ "src": "state/refs/M0v05PZ9dsg",
+ "name": "Voltage Safety Reel",
+ "notes": {
+  "hook_by_second": [
+   "0: person standing",
+   "1: text INSTINCT",
+   "2: arm reaches",
+   "3: text STILL",
+   "4: person faces front"
+  ],
+  "script_lines": [
+   "Instinct says move",
+   "But stay still",
+   "Same voltage zone",
+   "No shock risk"
+  ],
+  "cut_times": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "palette_hexes": [
+   "#FFFFFF",
+   "#000000",
+   "#4A90E2",
+   "#FFD700",
+   "#7CFC00"
+  ],
+  "motion_types": [
+   "text pop",
+   "hard cut"
+  ],
+  "kinetic_text": "words appear center screen",
+  "sfx_and_music": "upbeat track, electric zap sfx",
+  "why_viral": "simple visual explanation of complex topic"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "person stands still, text INSTINCT, arm reaches",
+  "why": "intriguing pose and text"
+ },
+ "script_structure": "hook > concept > payoff",
+ "transcript": ""
+}

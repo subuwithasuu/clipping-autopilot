@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Injustice and outrage",
+  "curiosity_gap": "Why drive in circles?",
+  "open_loop": "Fair game or not?",
+  "payoff_timing": "End with dollar amount",
+  "retention_mechanics": "Kinetic text highlights",
+  "social_proof": "Hedge fund billing example",
+  "shareable_because": "Exposes hidden system loophole"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Text 'Paid to drive in circles' over warehouse aerial view.",
+  "why": "Challenges normal logistics logic immediately."
+ },
+ "animation": {
+  "easing": [
+   "Power2.easeInOut",
+   "Back.easeOut"
+  ],
+  "speed_ramps": "Fast zoom on truck loop, slow pan on warehouse",
+  "transitions": "Wipe, cut on beat",
+  "kinetic_type": "Words pop in sync with voice, yellow highlight"
+ },
+ "graphics": {
+  "layout": "Centered subject, top-down isometric",
+  "type_treatment": "Bold white sans-serif, yellow keyword highlight",
+  "palette_mood": "Corporate sterile, slightly ominous"
+ },
+ "craft": {
+  "applies": false,
+  "material": "N/A",
+  "lighting": "Flat, diffuse",
+  "stop_motion_feel": false,
+  "depth": "Shallow isometric perspective"
+ },
+ "sound": {
+  "music": "Low tension corporate drone",
+  "sfx": "Truck engine, cash register ding",
+  "voice": "Crisp, authoritative male narrator"
+ },
+ "script_structure": "hook > problem > mechanism > consequence > scale > verdict > cta",
+ "camera": "Isometric aerial, slow push-in, pan following truck",
+ "caption_style": "Centered, large, word-by-word appearance",
+ "id": "ref-DginT7SI0eT",
+ "name": "Low Poly Warehouse Loop",
+ "colors": {
+  "bg": "#E8F0E2",
+  "accent": "#F4D03F",
+  "text": "#FFFFFF",
+  "extra": [
+   "#2C3E50",
+   "#A9DFBF",
+   "#7DCEA0"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "Power2.easeInOut",
+  "Back.easeOut"
+ ],
+ "pace": "Cut rhythm: 1-2 seconds per beat, syncs with narration",
+ "signature": [
+  "Hidden systems exposed",
+  "Follow the money",
+  "Comment your take"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DginT7SI0eT/"
+}
