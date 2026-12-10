@@ -10,3 +10,8 @@
 8. Clip Xora | 1452 views / 3 d | high ['@Parrot_Finance1', '#ParrotPartner', 'link in bio', 'parrot'] | ~$2.18 | https://youtube.com/shorts/naznn6gj6yU | : "Link in bio to download Parrot" #parrotpartner @Parrot_Finance1
 9. ABC | 18780 views / 232 d | medium ['Parrot Finance', 'parrot'] | ~$28.17 | https://youtube.com/shorts/yA__IkAiSK0 | Your own mini Mr. Wonderful in your pocket?
 10. Mindset Vault | 2295 views / 15 d | high ['@Parrot_Finance1', '#ParrotPartner', 'link in bio', 'parrot'] | ~$3.44 | https://youtube.com/shorts/B7Ai8aV8GV8 | They're seeking $250k for 2.5% of their company 🤯 @Parrot_Finance1  #p
+
+## Campaign-winner title patterns (metadata only, 6 high-confidence clips)
+- 1/6 titles are questions; 4/6 end in an emoji; median title 65 chars; all carry the @handle + #ParrotPartner + 'link in bio' in title/description.
+- Top hooks: Investor tried stealing a $250K deal 💀 @Parro | Can Robinhood just copy your startup? 🤔 @Parr | The best pitch ever of @Parrot_Finance1 | #pa
+- Not analysed: video frames/motion (needs downloading third-party YouTube videos: owner decision).
