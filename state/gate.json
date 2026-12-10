@@ -290,5 +290,22 @@
   },
   "fails": [],
   "pass": true
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 17.8,
+   "hard_cuts_per_10s": 3.4,
+   "motion_mean": 0.842,
+   "win05_p10": 0.386,
+   "events_per_s": 0.67,
+   "static_windows": 0,
+   "hook_ratio": 1.66,
+   "dead_air_max": 1.6
+  },
+  "fails": [
+   "dead air 1.6s > 0.76s"
+  ],
+  "pass": false
  }
 ]
