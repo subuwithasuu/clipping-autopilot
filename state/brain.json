@@ -452,6 +452,14 @@
    "to": "publish",
    "done": true,
    "closed_by": "unknown"
+  },
+  {
+   "at": "2026-12-10T14:02+00:00",
+   "stage": "publish",
+   "result": "posted growth_20261205-1548 (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {
