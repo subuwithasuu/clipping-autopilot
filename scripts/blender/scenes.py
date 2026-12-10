@@ -97,9 +97,10 @@ def town(far, near):
             put(far, r.choice(["building-small-a", "building-small-b", "building-small-c", "building-small-d"]), side * 6.0, i * S * 2, 90 * side, 2.6 + r.random() * .8)
             if i % 2: put(far, r.choice(["grass-trees", "grass-trees-tall"]), side * 9.5, i * S * 2, 0, 2.2)
     put(near, "pavement-fountain", 3.6, 1.2, 0, 1.6)
+skyline = city      # original night skyline stays as its own scene
 if os.path.exists(os.path.join(PACK, "road-straight.glb")): city = town      # nicer pieces when the pack is cached
 
-SC = dict(city=city, circuit=circuit, server=server, stage=stage, space=space, office=office, factory=factory)
+SC = dict(skyline=skyline, city=city, circuit=circuit, server=server, stage=stage, space=space, office=office, factory=factory)
 def render(name):
     bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene
     far, near = bpy.data.collections.new("far"), bpy.data.collections.new("near"); sc.collection.children.link(far); sc.collection.children.link(near)

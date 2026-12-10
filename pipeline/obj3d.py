@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SCENES = {"city": "market business company city sales startup customer money revenue growth brand", "circuit": "chip tech technology ai silicon processor intel apple nvidia computer",
           "server": "data network internet software online app cloud code", "stage": "win success best you tip lesson secret champion goal", "space": "space rocket global world future starlink orbit satellite",
-          "office": "work focus time habit productivity minutes day mind attention", "factory": "build production supply manufacturing industry factory machine cost margin"}
+          "office": "work focus time habit productivity minutes day mind attention", "skyline": "night risk fail loss crash bankrupt warning trap mistake danger", "factory": "build production supply manufacturing industry factory machine cost margin"}
 FALLBACK = ["bulb", "gear", "globe", "brain", "rocket", "trophy", "chart", "shield"]
 
 
