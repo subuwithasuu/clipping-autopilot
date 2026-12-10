@@ -230,5 +230,35 @@
   },
   "fails": [],
   "pass": true
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 18.8,
+   "hard_cuts_per_10s": 4.8,
+   "motion_mean": 0.856,
+   "win05_p10": 0.139,
+   "events_per_s": 0.59,
+   "static_windows": 0,
+   "hook_ratio": 1.66,
+   "dead_air_max": 0.69
+  },
+  "fails": [],
+  "pass": true
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 18.8,
+   "hard_cuts_per_10s": 4.8,
+   "motion_mean": 0.843,
+   "win05_p10": 0.136,
+   "events_per_s": 0.59,
+   "static_windows": 0,
+   "hook_ratio": 1.68,
+   "dead_air_max": 0.69
+  },
+  "fails": [],
+  "pass": true
  }
 ]

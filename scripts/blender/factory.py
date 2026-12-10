@@ -2,7 +2,7 @@
   /Applications/Blender.app/Contents/MacOS/Blender -b -P scripts/blender/factory.py -- chip coin rocket ...   (no names = all)
 Own-generated geometry only (no third-party models) -> assets/obj3d/ may be committed. Palette: P (primary) S (secondary) A (accent) D (dark) L (light)."""
 import math, os, sys
-import bpy
+import bpy, mathutils
 
 OUT = os.path.expanduser("~/pro edit/clipping-autopilot/work/assets3d")
 FR, RES = 16, 320
@@ -127,6 +127,31 @@ def m_cheer(): _mascot((165, 1.1), (165, 1.1), 1.6)
 def m_think(): _mascot((140, .8), (20, 1.1), .5)
 def m_shrug(): _mascot((70, 1.0), (70, 1.0), .6)
 
+PEOPLE = os.path.expanduser("~/pro edit/clipping-autopilot/work/packs/quat_people")
+def _person(fname, mat_tint=None):
+    """Quaternius CC0 posed human (FBX): scaled to ~3.2 units tall, feet on z=0, facing the camera (-Y)."""
+    before = set(bpy.data.objects)
+    bpy.ops.import_scene.fbx(filepath=os.path.join(PEOPLE, fname))
+    new = [o for o in bpy.data.objects if o not in before]
+    meshes = [o for o in new if o.type == "MESH"]
+    for o in new:
+        if o.type == "ARMATURE": o.scale = (1, 1, 1)
+    for o in meshes:                                     # FBX import sets Alpha 0: force opaque
+        for m in o.data.materials:
+            for n in m.node_tree.nodes:
+                if n.type == "BSDF_PRINCIPLED": n.inputs["Alpha"].default_value = 1.0; n.inputs["Roughness"].default_value = 0.55
+            try: m.blend_method = "OPAQUE"
+            except Exception: pass
+    bpy.context.view_layer.update()
+    zs = [(o.matrix_world @ mathutils.Vector(c)).z for o in meshes for c in o.bound_box]
+    h = max(zs) - min(zs); k = 3.2 / h if h else 1
+    for o in new:
+        if o.parent is None: o.scale = (o.scale[0] * k, o.scale[1] * k, o.scale[2] * k)
+    bpy.context.view_layer.update()
+    zs = [(o.matrix_world @ mathutils.Vector(c)).z for o in meshes for c in o.bound_box]
+    for o in new:
+        if o.parent is None: o.location.z -= min(zs); o.rotation_euler[2] = math.radians(180)
+
 OBJ = {k: v for k, v in globals().items() if callable(v) and k in "chip coin stack tower rocket globe gear bulb shield lock trophy arrow clock heart question brain phone laptop factory satellite person pointer chart m_wave m_point m_cheer m_think m_shrug".split()}
 
 
@@ -159,6 +184,9 @@ def render(name):
     bpy.ops.render.render(animation=True)
     print("DONE", name)
 
+
+for _k, _f in (("h_wave", "Male_Standing_Waving.fbx"), ("h_think", "Male_LookingUp.fbx"), ("h_cheer", "Male_Sitting_Cheering.fbx"), ("h_shock", "Male_Standing_CoveringEyes.fbx"), ("h_confident", "Male_Standing_Hips.fbx"), ("h_stand", "Male_Standing.fbx")):
+    OBJ[_k] = (lambda f=_f: _person(f))
 
 if __name__ == "__main__":
     names = sys.argv[sys.argv.index("--") + 1:] if "--" in sys.argv else []

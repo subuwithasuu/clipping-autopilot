@@ -6,7 +6,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LOOKS = ["none", "halftone", "glitch", "thermal", "duotone"]
 CAMS = ["push", "pan", "drift"]
-POSES = ["none", "m_wave", "m_point", "m_cheer", "m_think", "m_shrug"]
+POSES = ["none", "h_wave", "h_confident", "h_cheer", "h_think", "h_shock", "m_wave", "m_point", "m_cheer", "m_think", "m_shrug"]
 SCHEMA = {"type": "OBJECT", "properties": {"beats": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
     "i": {"type": "INTEGER"}, "scene": {"type": "STRING"}, "mascot_pose": {"type": "STRING"}, "objects": {"type": "ARRAY", "items": {"type": "STRING"}},
     "camera": {"type": "STRING"}, "look": {"type": "STRING"}}, "required": ["i", "scene", "objects"]}}}, "required": ["beats"]}
@@ -18,7 +18,7 @@ def refine(client, segments: list[dict]) -> int:
     if not bs:
         return 0
     scenes = sorted(p.name.split("_")[0] for p in (ROOT / "assets" / "scenes").glob("*_far.jpg"))
-    objs = sorted(p.stem for p in (ROOT / "assets" / "obj3d").glob("*.png") if not p.stem.startswith("m_"))
+    objs = sorted(p.stem for p in (ROOT / "assets" / "obj3d").glob("*.png") if not p.stem.startswith(("m_", "h_")))
     try:
         from pick_moments import ask
         j = ask(client, f"""Plan a short motion-graphics reel beat by beat. For each beat choose: scene (one of {scenes}), objects (1-2 from {objs}) that visualise the beat's keyword literally,

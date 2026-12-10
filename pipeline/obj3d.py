@@ -53,5 +53,7 @@ def bind(segments: list[dict]) -> tuple[int, int]:
             neg = {"mistake", "fail", "loss", "lose", "lost", "risk", "wrong", "problem", "cost", "costs", "broke", "bankrupt", "trap", "never"}
             pos = {"win", "best", "success", "double", "triple", "million", "billion", "growth", "profit", "first", "record"}
             mascot = "m_think" if "?" in txt else "m_shrug" if neg & set(words) else "m_cheer" if pos & set(words) or b.get("type") == "stat" else "m_point" if "you" in words else "m_wave"
+            if os.environ.get("MASCOT") != "bean" and "h_wave" in have:      # human presenter (Quaternius CC0 posed people) instead of the bean mascot
+                mascot = {"m_think": "h_think", "m_shrug": "h_shock", "m_cheer": "h_cheer", "m_point": "h_confident", "m_wave": "h_wave"}[mascot]
         b.clear(); b.update({"type": "obj3d", "scene": scn, "object": pick, "object2": sec if sec in have else None, "mascot": mascot, "text": (label if len(label) <= 38 else label[:38].rsplit(" ", 1)[0])})
     return n, tot

@@ -26,7 +26,7 @@ TAGS = {
  "satellite": "satellite signal data network internet starlink orbit",
  "person": "person founder people man team customer boss ceo client employee",
  "pointer": "you look watch notice here point",
- "m_wave": "", "m_point": "", "m_cheer": "", "m_think": "", "m_shrug": "",
+ "m_wave": "", "h_wave": "", "h_think": "", "h_cheer": "", "h_shock": "", "h_confident": "", "h_stand": "", "m_point": "", "m_cheer": "", "m_think": "", "m_shrug": "",
  "chart": "stats data numbers results compare chart percent statistics",
 }
 def main():
