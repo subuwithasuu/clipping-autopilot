@@ -442,9 +442,45 @@ def main() -> int:
                 pass
 
 
+def cmd_formats(headless: bool) -> int:
+    """Read-only: 'Formats to follow' text of each joined campaign page -> state/format_to_follow/<slug>.md (text + counts only, no media saved). 17:00-04:00 IST only."""
+    import yaml
+    from playwright.sync_api import sync_playwright
+    out = ROOT / "state" / "format_to_follow"
+    out.mkdir(parents=True, exist_ok=True)
+    with sync_playwright() as p:
+        ctx = browser(p, headless)
+        page = newpage(ctx)
+        if not logged_in(page):
+            ctx.close(); log("LOGIN needed"); return 2
+        for f in sorted((ROOT / "campaigns").glob("*/rules.yaml")):
+            url = ((yaml.safe_load(f.read_text()) or {}).get("campaign") or {}).get("url", "")
+            if not url:
+                continue
+            page.goto(url, wait_until="domcontentloaded")
+            human_pause(5, 8)
+            text = page.locator("main").last.inner_text()
+            i = text.lower().find("formats to follow")
+            block = text[i:i + 2500] if i >= 0 else "(no 'Formats to follow' section found)"
+            extra = ""
+            btn = page.get_by_text(re.compile(r"watch all", re.I))
+            if i >= 0 and btn.count():
+                try:
+                    btn.first.click(); human_pause(3, 5)
+                    vids = page.eval_on_selector_all("video", "els => els.map(e => [Math.round(e.duration || 0), e.videoWidth, e.videoHeight])")
+                    extra = f"\n\nvideos in viewer: {len(vids)} (duration s, w, h): {vids[:12]}\nviewer text: {page.locator('body').inner_text()[:1200]}"
+                except Exception as e:  # noqa: BLE001
+                    extra = f"\n\nviewer not opened: {str(e)[:100]}"
+            (out / f"{f.parent.name}.md").write_text(f"# Formats to follow: {f.parent.name}\n\n{block}{extra}\n")
+            log(f"formats read: {f.parent.name}")
+            human_pause(6, 10)
+        ctx.close()
+    return 0
+
+
 def _main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", nargs="?", choices=["submit", "drafts", "discover", "inspect", "rules"])
+    ap.add_argument("cmd", nargs="?", choices=["submit", "drafts", "discover", "inspect", "rules", "formats"])
     ap.add_argument("url", nargs="?")
     ap.add_argument("--login", action="store_true")
     ap.add_argument("--headless", action="store_true")
@@ -457,6 +493,8 @@ def _main() -> int:
         return cmd_drafts(a.headless)
     if a.cmd == "discover":
         return cmd_discover(a.headless)
+    if a.cmd == "formats":
+        return cmd_formats(a.headless)
     if a.cmd == "rules":
         try:
             from dotenv import load_dotenv
