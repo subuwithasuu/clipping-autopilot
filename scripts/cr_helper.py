@@ -199,7 +199,7 @@ def cmd_discover(headless: bool) -> int:
                 break
             more.first.click()
             human_pause(4, 7)
-        text = page.locator("main").inner_text()
+        text = page.locator("main", has_text="All campaigns").last.inner_text()   # the page now has 2 <main>
         ctx.close()
     f = ROOT / "work" / "discover.txt"
     f.parent.mkdir(exist_ok=True)
@@ -255,7 +255,7 @@ def cmd_drafts(headless: bool) -> int:
             ctx.close(); log("LOGIN needed"); return 2
         page.goto(f"{BASE}/c/drafts", wait_until="domcontentloaded")
         human_pause(3, 5)
-        body = page.locator("main").inner_text()
+        body = page.locator("main").last.inner_text()
         pq = load(STATE / "post_queue.json", [])
         for x in pending:
             if x["status"] == "draft_pending":
@@ -358,14 +358,14 @@ def cmd_rules(headless: bool) -> int:
         for url in new[:3]:
             page.goto(url, wait_until="domcontentloaded")
             human_pause(4, 6)
-            if "Joined" not in page.locator("main").inner_text():
+            if "Joined" not in page.locator("main").last.inner_text():
                 continue
             for b in page.get_by_text(re.compile(r"^show more$", re.I)).all()[:3]:
                 try:
                     b.click(); human_pause(1, 2)
                 except Exception:  # noqa: BLE001
                     pass
-            text = page.locator("main").inner_text()[:15000]
+            text = page.locator("main", has_text="All campaigns").last.inner_text()   # the page now has 2 <main>[:15000]
             links = [h for h in page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
                      if re.search(r"youtu|twitch\.tv|rumble\.com|archive\.org|drive\.google|dropbox|docs\.google", h)]
             docs_text = ""                       # briefs in public Google Docs often hold the rules + source videos
