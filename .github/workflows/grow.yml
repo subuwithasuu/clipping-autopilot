@@ -57,4 +57,4 @@ jobs:
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
           git add -A pipeline/custom_beats state
-          git diff --cached --quiet || { git commit -qm "Grow animations: new beat types"; git pull -q --rebase --autostash && git push -q; }
+          git diff --cached --quiet || { git commit -qm "Grow animations: new beat types"; git pull -q --rebase -X theirs --autostash && git push -q; }

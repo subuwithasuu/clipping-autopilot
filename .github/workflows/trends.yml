@@ -63,4 +63,4 @@ jobs:
           git add state/trends state/refs state/animation_ideas.json config/formats.yaml
           git diff --cached --quiet && exit 0
           git commit -q -m "trend scout $(date -u +%F)"
-          git pull -q --rebase && git push -q
+          git pull -q --rebase -X theirs --autostash && git push -q

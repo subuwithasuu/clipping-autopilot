@@ -29,4 +29,4 @@ jobs:
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
           git add state/diagnosis.md state/review_rules.md
-          git diff --cached --quiet || { git commit -qm "3-day review"; git pull -q --rebase --autostash && git push -q; }
+          git diff --cached --quiet || { git commit -qm "3-day review"; git pull -q --rebase -X theirs --autostash && git push -q; }

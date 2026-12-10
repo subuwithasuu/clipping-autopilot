@@ -33,4 +33,4 @@ jobs:
           git add state/styles state/animation_ideas.json
           git diff --cached --quiet && exit 0
           git commit -q -m "style variant $(date -u +%F)"
-          git pull -q --rebase && git push -q
+          git pull -q --rebase -X theirs --autostash && git push -q

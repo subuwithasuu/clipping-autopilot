@@ -51,4 +51,4 @@ jobs:
           git add state/ config/hooks.yaml docs/MISTAKES.md
           git diff --cached --quiet && exit 0
           git commit -q -m "weekly learning $(date -u +%FT%H:%MZ)"
-          git pull -q --rebase && git push -q
+          git pull -q --rebase -X theirs --autostash && git push -q
