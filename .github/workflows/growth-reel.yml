@@ -68,7 +68,7 @@ jobs:
           CLIP_STYLE: ${{ inputs.style }}
           STYLE_P: "1"
         run: |
-          python scripts/growth_reel.py || { echo "::warning::growth reel skipped this cycle (script/QC/LLM); health.py opens a needs-you issue after 3 days without a new reel"; echo "SKIPPED - not a real success - growth reel skipped this cycle (script/QC/LLM); health.py opens a needs-you issue after 3 days without a new reel" >> "$GITHUB_STEP_SUMMARY"; python -c "import sys;sys.path.insert(0,'scripts');import brain;brain.log('skip','growth reel built nothing (run '+__import__('os').environ.get('GITHUB_RUN_ID','?')+')','diagnose read the job summary',to='diagnose')"; }
+          { python scripts/growth_reel.py || { echo "retry 1 after LLM pause"; sleep 150; python scripts/growth_reel.py; } || { echo "retry 2"; sleep 300; python scripts/growth_reel.py; }; } || { echo "::warning::growth reel skipped this cycle (script/QC/LLM); health.py opens a needs-you issue after 3 days without a new reel"; echo "SKIPPED - not a real success - growth reel skipped this cycle (script/QC/LLM); health.py opens a needs-you issue after 3 days without a new reel" >> "$GITHUB_STEP_SUMMARY"; python -c "import sys;sys.path.insert(0,'scripts');import brain;brain.log('skip','growth reel built nothing (run '+__import__('os').environ.get('GITHUB_RUN_ID','?')+')','diagnose read the job summary',to='diagnose')"; }
           python scripts/growth_upload.py
       - uses: actions/upload-artifact@v4
         if: failure() && steps.sw.outputs.on
