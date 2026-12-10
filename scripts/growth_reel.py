@@ -120,6 +120,8 @@ def voice_edge(text: list, wav: Path, cfg: dict) -> bool:
                     time.sleep(2 * (att + 1))
             subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp3, "-ar", str(sr), "-ac", "1", mp3 + ".wav"], check=True)
             s, _ = sf.read(mp3 + ".wav", dtype="float32")
+            nz = np.where(np.abs(s) > 0.012)[0]                                  # trim the neural voice's lead/trail silence (keeps 70 ms)
+            if len(nz): s = s[max(nz[0] - int(sr * .07), 0): nz[-1] + int(sr * .07)]
             parts += [s, np.zeros(int(sr * (0.42 if line.rstrip().endswith("?") else 0.3)), dtype="float32")]
         sf.write(str(wav), np.concatenate(parts), sr)
         return True
