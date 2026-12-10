@@ -1,8 +1,15 @@
 {
- "checked": "2026-12-10T08:24+00:00",
+ "checked": "2026-12-10T15:01+00:00",
  "where": "github",
  "ok": false,
  "issues": [
+  {
+   "id": "llm-exhausted",
+   "who": "you",
+   "title": "Every free AI provider is out of quota",
+   "detail": "None; groq failed: HTTP 429: b'{\"error\":{\"message\":\"Rate limit reached for model `qwen/qwen3.8-27b` in organization `or; groq failed: HTTP 429: b'{\"error\":{\"message\":\"Rate limit reached for model `qwe",
+   "fix": "Wait for the daily quota reset, or add another free key (scripts/owner_setup.zsh)"
+  },
   {
    "id": "youtube-upload",
    "who": "auto",
@@ -18,25 +25,11 @@
    "fix": "Check the posting task runs (Scheduled > clipping-post-approved) and Content Rewards draft status"
   },
   {
-   "id": "wf-post-clip.yml",
-   "who": "auto",
-   "title": "Workflow 'Post clip now' failed",
-   "detail": "run 47891421352 at 2026-12-07T18:30:25Z",
-   "fix": "gh run view 47891421352 --log-failed, then fix"
-  },
-  {
-   "id": "wf-metrics.yml",
-   "who": "auto",
-   "title": "Workflow 'Daily views' failed",
-   "detail": "run 48331629339 at 2026-12-09T15:04:14Z",
-   "fix": "gh run view 48331629339 --log-failed, then fix"
-  },
-  {
-   "id": "wf-learn.yml",
-   "who": "auto",
-   "title": "Workflow 'Weekly learning' failed",
-   "detail": "run 47837397038 at 2026-12-07T14:03:36Z",
-   "fix": "gh run view 47837397038 --log-failed, then fix"
+   "id": "unsubmitted-links",
+   "who": "you",
+   "title": "5 posted link(s) never submitted to Content Rewards",
+   "detail": "jason-wojo/wojo_clip_1 instagram (never queued for submit); jason-wojo/wojo_clip_1 facebook (never queued for submit); jason-wojo/wojo_clip_1 youtube (never queued for submit); boxabl/boxabl_0Cdqs2Q1Vis_545 youtube (error: Locator.click: Timeout 25000ms exceeded. Ca); boxabl/boxabl_JbS_VhA0rRo_23 youtube (error: Locator.click: Timeout 25000ms exceeded. Ca)",
+   "fix": "Mac window: `.venv/bin/python scripts/cr_helper.py submit` inside 17:00-04:00 IST, or confirm on the CR Submissions page that they were submitted by hand"
   }
  ]
 }
