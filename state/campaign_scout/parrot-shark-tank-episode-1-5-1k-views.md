@@ -12,6 +12,6 @@
 10. Mindset Vault | 2295 views / 15 d | high ['@Parrot_Finance1', '#ParrotPartner', 'link in bio', 'parrot'] | ~$3.44 | https://youtube.com/shorts/B7Ai8aV8GV8 | They're seeking $250k for 2.5% of their company 🤯 @Parrot_Finance1  #p
 
 ## Campaign-winner title patterns (metadata only, 6 high-confidence clips)
-- 1/6 titles are questions; 4/6 end in an emoji; median title 65 chars; all carry the @handle + #ParrotPartner + 'link in bio' in title/description.
+- 1/6 titles are questions; 4/6 end in an emoji; median title 65 chars; most carry the @handle + #ParrotPartner + 'link in bio' in title/description.
 - Top hooks: Investor tried stealing a $250K deal 💀 @Parro | Can Robinhood just copy your startup? 🤔 @Parr | The best pitch ever of @Parrot_Finance1 | #pa
 - Not analysed: video frames/motion (needs downloading third-party YouTube videos: owner decision).
