@@ -158,47 +158,54 @@
   }
  },
  {
-  "at": "2026-12-10T03:51+00:00",
-  "script": 1,
+  "at": "2026-12-10T04:02+00:00",
+  "script": 0,
   "same_script_ab": {
    "off": {
-    "total": 6.5,
-    "motion": 5.0,
-    "legibility": 8.0,
-    "composition": 7.0,
-    "polish": 6.0,
-    "layouts": [
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full"
-    ],
-    "fix": "Replace static card cuts and crude hand-drawn annotations with smooth 3D vector zooms and animated neon count-up elements."
-   },
-   "on": {
-    "total": 6.5,
-    "motion": 4.0,
-    "legibility": 8.0,
-    "composition": 7.0,
+    "total": 7.0,
+    "motion": 7.0,
+    "legibility": 6.0,
+    "composition": 8.0,
     "polish": 7.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
-     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
+     "graphic_full",
      "graphic_full",
      "kinetic_text",
-     "kinetic_text",
+     "graphic_full",
      "graphic_full",
      "kinetic_text",
-     "graphic_full"
+     "graphic_full",
+     "kinetic_text"
     ],
-    "fix": "Incorporate dynamic zoom cuts and animated vector data elements (like countdown rings) across every frame to match the viral fast-cut rhythm."
+    "fix": "Remove the redundant scrolling subtitle track at the bottom of the screen to eliminate overlapping text and clean up legibility."
+   },
+   "on": {
+    "total": 5.0,
+    "motion": 3.0,
+    "legibility": 8.0,
+    "composition": 4.0,
+    "polish": 5.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text"
+    ],
+    "fix": "Incorporate fast-paced zoom transitions and dynamic 3D depth scaling to break up the static card-like feel."
    }
   }
  }

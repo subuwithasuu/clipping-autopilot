@@ -200,37 +200,37 @@
  {
   "id": "ab_off",
   "style": "none",
-  "at": "2026-12-10T03:43+00:00",
-  "motion": 5.0,
-  "legibility": 8.0,
-  "composition": 7.0,
-  "polish": 6.0,
-  "total": 6.5,
+  "at": "2026-12-10T03:53+00:00",
+  "motion": 7.0,
+  "legibility": 6.0,
+  "composition": 8.0,
+  "polish": 7.0,
+  "total": 7.0,
   "reasons": {
-   "motion": "Movement relies heavily on static text swaps and simple card transitions rather than dynamic, fluid scaling or particle animations.",
-   "legibility": "High-contrast white bold caps against dark blue backgrounds make text extremely readable on mobile screens.",
-   "composition": "Centered vertical layout is clean and follows standard safe zones, though background grid texture is a bit repetitive.",
-   "polish": "Consistent styling throughout, but amateur elements like unpolished hand-drawn yellow circles on frame 2 detract from the finish."
+   "motion": "Good pace with kinetic text highlights and background pulsing, though motion is mostly repeating vertical cuts and text flashes rather than complex 3D movement.",
+   "legibility": "Some text elements are small, overlapping awkwardly at the bottom (duplicate captions) and occasionally experiencing slight motion blur/defocus issues.",
+   "composition": "Clean centered vertical framing following the benchmark style with clear focal hierarchy and strong blue-grid background aesthetic.",
+   "polish": "Professional dark blue theme with consistent typography, but minor subtitle glitches (overlapping ticker text at bottom) lower the polish score."
   },
-  "fix": "Replace static card cuts and crude hand-drawn annotations with smooth 3D vector zooms and animated neon count-up elements.",
+  "fix": "Remove the redundant scrolling subtitle track at the bottom of the screen to eliminate overlapping text and clean up legibility.",
   "ref": "ref-wbp2XtRSSZk"
  },
  {
   "id": "ab_on",
   "style": "none",
-  "at": "2026-12-10T03:51+00:00",
-  "motion": 4.0,
+  "at": "2026-12-10T04:02+00:00",
+  "motion": 3.0,
   "legibility": 8.0,
-  "composition": 7.0,
-  "polish": 7.0,
-  "total": 6.5,
+  "composition": 4.0,
+  "polish": 5.0,
+  "total": 5.0,
   "reasons": {
-   "motion": "Repetitive static text cards with minimal scaling or dynamic easing between frames; lacks fast-paced kinetic punch.",
-   "legibility": "Bold white caps on dark blue background provide strong contrast and clear readability.",
-   "composition": "Centered layout with consistent grid background and clear visual hierarchy, though slightly formulaic.",
-   "polish": "Clean typography and consistent color grading, but suffers from repetitive layout templates across frames."
+   "motion": "The animation is extremely static across all frames, relying on basic text swaps rather than dynamic easing, zoom cuts, or speed ramps specified in the benchmark.",
+   "legibility": "Large, bold white capital letters provide strong contrast against the dark background, maintaining high readability within safe areas.",
+   "composition": "The layout suffers from heavy dead space and repetitive vertical centering, lacking the progressive visual depth or data visualization elements required by the playbook.",
+   "polish": "Clean typography and consistent color grading, but lacks advanced graphical polish like glowing neon count-ups or vector path elements."
   },
-  "fix": "Incorporate dynamic zoom cuts and animated vector data elements (like countdown rings) across every frame to match the viral fast-cut rhythm.",
+  "fix": "Incorporate fast-paced zoom transitions and dynamic 3D depth scaling to break up the static card-like feel.",
   "ref": "ref-wbp2XtRSSZk"
  }
 ]
