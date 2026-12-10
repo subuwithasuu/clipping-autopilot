@@ -151,8 +151,9 @@ def env_html(b: dict) -> str:
     """Parallax environment layers (Blender scenes, assets/scenes) behind an obj3d beat; emitted by the section builders of hf_panel.build and hf_clip.build."""
     if b.get("type") != "obj3d" or not b.get("scene"):
         return ""
-    sc = esc(b["scene"])
-    return f'<div class="envf" style="background-image:url(scenes/{sc}_far.jpg)"></div><div class="envn" style="background-image:url(scenes/{sc}_near.png)"></div>'
+    sc = esc(b["scene"]); lk = b.get("look") if b.get("look") in ("halftone", "glitch", "thermal", "duotone") else ""
+    return (f'<div class="envf" data-cam="{esc(b.get("camera") or "push")}" style="background-image:url(scenes/{sc}_far.jpg)"></div><div class="envn" style="background-image:url(scenes/{sc}_near.png)"></div>'
+            + (f'<div class="lk lk-{lk}"></div>' if lk else ""))
 
 
 def beat_html(b: dict, k: int) -> str:
@@ -247,6 +248,11 @@ html, body { margin: 0; background: #070b18; }
 .kicker { font-size: 34px; letter-spacing: 6px; color: #93c5fd; text-transform: uppercase; margin-bottom: 18px; }
 .envf, .envn { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background-size: cover; background-position: center; }
 .envn { z-index: 1; }
+.lk { position: absolute; inset: 0; z-index: 5; pointer-events: none; }
+.lk-halftone { background: radial-gradient(circle, #000 32%, transparent 36%) 0 0 / 16px 16px; mix-blend-mode: multiply; opacity: .55; }
+.lk-thermal { background: linear-gradient(0deg, #ff1e00 0%, #ffb300 35%, #fff200 55%, #00d5ff 80%, #3d1bff 100%); mix-blend-mode: color; opacity: .9; }
+.lk-duotone { background: linear-gradient(160deg, #2b0a6b, #ff3c8e); mix-blend-mode: color; opacity: .95; }
+.lk-glitch { background: repeating-linear-gradient(0deg, rgba(255,0,80,.28) 0 3px, rgba(0,255,255,.22) 3px 6px, transparent 6px 12px); mix-blend-mode: screen; opacity: .6; }
 .o3 { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; margin-top: -330px; }       /* keep the caption above the bottom 20% safe zone */
 .o3obj { width: 540px; height: 540px; background-size: 2160px 2160px; background-repeat: no-repeat; filter: hue-rotate(calc(-1 * var(--hr, 0deg))) drop-shadow(0 30px 40px rgba(0,0,0,.45)); }   /* the scene hue-rotate must not recolour the 3D object */
 .o3b { position: absolute; width: 300px; height: 300px; background-size: 1200px 1200px; right: -90px; bottom: 90px; }
@@ -367,7 +373,10 @@ B.forEach((b, k) => {
     tl.fromTo(s.querySelector(".big"), { scale: 1.12 }, { scale: 1, duration: 0.6, ease: "back.out(2)" }, 0);
   } else if (b.type === "obj3d") {
     const ef = s.querySelector(".envf"), en = s.querySelector(".envn");
-    if (ef) tl.fromTo(ef, { scale: 1.04, y: 0 }, { scale: 1.16, y: -26, duration: Math.max(len, 0.6), ease: "none" }, t0);      // far layer: slow push-in
+    const cam = ef ? ef.dataset.cam : "push", L = Math.max(len, 0.6);
+    if (ef) tl.fromTo(ef, cam === "pan" ? { scale: 1.2, x: -50 } : cam === "drift" ? { scale: 1.1, rotation: -1.2 } : { scale: 1.04, y: 0 },
+      cam === "pan" ? { scale: 1.2, x: 50, duration: L, ease: "none" } : cam === "drift" ? { scale: 1.16, rotation: 1.2, y: -20, duration: L, ease: "none" } : { scale: 1.16, y: -26, duration: L, ease: "none" }, t0);   // continuous camera: push-in / pan / drift
+    const lkEl = s.querySelector(".lk-glitch"); if (lkEl) tl.fromTo(lkEl, { x: -14 }, { x: 14, duration: 0.12, ease: "steps(3)", yoyo: true, repeat: Math.ceil(L / 0.12) }, t0);      // far layer: slow push-in
     if (en) tl.fromTo(en, { scale: 1.0, y: 0, x: 18 }, { scale: 1.3, y: 60, x: -30, duration: Math.max(len, 0.6), ease: "none" }, t0);   // near layer: faster = parallax depth
     const ob = s.querySelector(".o3obj"), sh = s.querySelector(".o3sh"), st = {f: 0}, turns = Math.max(1, len / 1.8);
     tl.fromTo(ob, { scale: 0.2, y: 120, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.55, ease: "back.out(2.4)", immediateRender: false }, t0 + 0.02);
