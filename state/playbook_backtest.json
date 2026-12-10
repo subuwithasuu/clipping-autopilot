@@ -211,37 +211,33 @@
  },
  {
   "at": "2026-12-10T04:47+00:00",
-  "script": 0,
+  "script": 3,
   "same_script_ab": {
    "off": {
-    "total": 5.75,
-    "motion": 4.0,
-    "legibility": 8.0,
-    "composition": 5.0,
-    "polish": 6.0,
+    "total": 8.0,
+    "motion": 7.0,
+    "legibility": 9.0,
+    "composition": 8.0,
+    "polish": 8.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
-     "kinetic_text",
+     "graphic_full",
+     "graphic_full",
      "graphic_full",
      "kinetic_text",
-     "kinetic_text",
      "graphic_full",
-     "kinetic_text",
-     "kinetic_text",
      "graphic_full"
     ],
-    "fix": "Incorporate animated vector path lines or zoom cuts to dynamically transition between text blocks and eliminate the redundant bottom subtitle lines."
+    "fix": "Add dynamic scaling and particle effects to the text cards to elevate motion and visual engagement."
    },
    "on": {
-    "total": 5.25,
-    "motion": 6.0,
-    "legibility": 5.0,
-    "composition": 5.0,
-    "polish": 5.0,
+    "total": 6.25,
+    "motion": 4.0,
+    "legibility": 8.0,
+    "composition": 7.0,
+    "polish": 6.0,
     "layouts": [
-     "kinetic_text",
-     "graphic_full",
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
@@ -252,7 +248,7 @@
      "graphic_full",
      "kinetic_text"
     ],
-    "fix": "Ensure single-stream captions remain cleanly centered and avoid redundant bottom ticker elements that overlap and clutter the frame."
+    "fix": "Incorporate dynamic 3D depth scaling, vector path lines, or animated data counters instead of static centered text cards."
    }
   }
  }
