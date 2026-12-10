@@ -252,21 +252,39 @@
   "ref": "ref-wbp2XtRSSZk"
  },
  {
-  "id": "growth_20261210-0432",
-  "style": "ref-DecOLvTsuFH",
-  "at": "2026-12-10T04:41+00:00",
-  "motion": 6.0,
-  "legibility": 5.0,
-  "composition": 5.0,
-  "polish": 5.0,
-  "total": 5.25,
+  "id": "ab_off",
+  "style": "none",
+  "at": "2026-12-10T04:35+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.25,
   "reasons": {
-   "motion": "Decent variety of graphics like warning icons, pie charts, and data bars across frames, but movements feel standard and lack high-end easing or spring dynamics.",
-   "legibility": "Severe overlapping caption text at the bottom creates unreadable artifacts (e.g. duplicating numbers awkwardly like ',000 PER CLICK').",
-   "composition": "Layouts are generally centered and repetitive, relying heavily on a single focal text box with unaligned floating caption subtitles below.",
-   "polish": "Basic auto-generated caption glitches and weird number spacing ('$1 ,000', ',000.') lower professional finish."
+   "motion": "Uses clean typography transitions and animated circular timer elements aligning with playbook pacing, though motion is somewhat repetitive across frames.",
+   "legibility": "Bold white caps stand out clearly against the dark gradient background with strong contrast and safe vertical placement.",
+   "composition": "Centered vertical layout is well-balanced, utilizing focal lighting effects behind the text to anchor the viewer's eye effectively.",
+   "polish": "Cohesive color palette and styling match viral benchmarks, but minor inconsistencies in subtitle placement lower overall finish."
   },
-  "fix": "Fix the subtitle rendering engine to remove duplicate overlapping caption lines and correct number spacing.",
-  "ref": "ref-DecOLvTsuFH"
+  "fix": "Standardize the vertical positioning and animation easing of the smaller caption boxes at the bottom across all frames to ensure seamless visual polish.",
+  "ref": "ref-wbp2XtRSSZk"
+ },
+ {
+  "id": "ab_on",
+  "style": "none",
+  "at": "2026-12-10T04:42+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.0,
+  "reasons": {
+   "motion": "The reel uses clean text scaling and timer circle animations, but the transitions between frames feel a bit static and lack dynamic speed-ramping.",
+   "legibility": "Bold white caps placed centrally with good contrast against the dark gradient grid background make the text extremely easy to read.",
+   "composition": "Centered vertical layout is well-balanced, though some frames feel slightly empty around the margins compared to the dense benchmark reels.",
+   "polish": "Clean typography and consistent color grading, but minor layout shifts on caption boxes prevent it from feeling fully seamless."
+  },
+  "fix": "",
+  "ref": "ref-wbp2XtRSSZk"
  }
 ]

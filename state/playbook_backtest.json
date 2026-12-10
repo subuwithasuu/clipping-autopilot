@@ -208,5 +208,51 @@
     "fix": "Incorporate fast-paced zoom transitions and dynamic 3D depth scaling to break up the static card-like feel."
    }
   }
+ },
+ {
+  "at": "2026-12-10T04:42+00:00",
+  "script": 1,
+  "same_script_ab": {
+   "off": {
+    "total": 7.25,
+    "motion": 7.0,
+    "legibility": 8.0,
+    "composition": 7.0,
+    "polish": 7.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text"
+    ],
+    "fix": "Standardize the vertical positioning and animation easing of the smaller caption boxes at the bottom across all frames to ensure seamless visual polish."
+   },
+   "on": {
+    "total": 7.0,
+    "motion": 6.0,
+    "legibility": 8.0,
+    "composition": 7.0,
+    "polish": 7.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text"
+    ],
+    "fix": ""
+   }
+  }
  }
 ]

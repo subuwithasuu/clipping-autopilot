@@ -233,19 +233,19 @@
    "done": false
   },
   {
-   "at": "2026-12-10T04:41+00:00",
+   "at": "2026-12-10T04:35+00:00",
    "stage": "score",
-   "result": "growth_20261210-0432 animation score 5.25/10 (weakest: legibility)",
-   "next_action": "animation: fix Fix the subtitle rendering engine to remove duplicate overlapping caption lines and correct number spacing.",
+   "result": "ab_off animation score 7.25/10 (weakest: motion)",
+   "next_action": "animation: fix Standardize the vertical positioning and animation easing of the smaller caption boxes at the bottom across all frames t",
    "to": "produce",
    "done": false
   },
   {
-   "at": "2026-12-10T04:41+00:00",
-   "stage": "produce",
-   "result": "growth reel growth_20261210-0432",
-   "next_action": "publish: post in a US window",
-   "to": "publish",
+   "at": "2026-12-10T04:42+00:00",
+   "stage": "score",
+   "result": "ab_on animation score 7.0/10 (weakest: motion)",
+   "next_action": "animation: fix ",
+   "to": "produce",
    "done": false
   }
  ],
