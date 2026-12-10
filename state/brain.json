@@ -306,12 +306,29 @@
    "result": "growth_20261210-0530 animation score 7.0/10 (weakest: motion)",
    "next_action": "animation: fix Incorporate professional easing curves (like power2.out) and smooth animated transitions between consecutive text blocks",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 48481925713"
   },
   {
    "at": "2026-12-10T05:37+00:00",
    "stage": "produce",
    "result": "growth reel growth_20261210-0530",
+   "next_action": "publish: post in a US window",
+   "to": "publish",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T06:01+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0546 animation score 7.25/10 (weakest: motion)",
+   "next_action": "animation: fix Enhance the 3D models with smoother lighting, soft drop shadows, and continuous camera movement (pans/zooms) instead of ",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T06:01+00:00",
+   "stage": "produce",
+   "result": "growth reel growth_20261210-0546",
    "next_action": "publish: post in a US window",
    "to": "publish",
    "done": false
