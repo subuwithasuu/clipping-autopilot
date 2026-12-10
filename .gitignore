@@ -14,3 +14,8 @@ __pycache__/
 work/
 *.pass1.mov
 state/health.local.json
+
+# third-party reels must never be committed (repo is public)
+state/ref_inbox/*.mp4
+state/refs/*/*.mp4
+work/
