@@ -117,7 +117,9 @@ def fmt_value(v, prefix="", suffix="") -> str:
         return ""
     v = float(v)
     s = f"{v:,.0f}" if v >= 100 or v == int(v) else f"{v:,.1f}"
-    return f"{prefix or ''}{s}{suffix or ''}"
+    if v == int(v) and 1800 <= v <= 2100 and not (prefix or "").strip().startswith(("$", "€", "£")) and not suffix:
+        s = f"{v:.0f}"                      # a year: "2020", never "2,020"
+    return f"{(prefix or '').replace(' ', chr(160))}{s}{suffix or ''}"      # nbsp: a trailing space in the prefix was collapsed ("Year2,020")
 
 
 def reels(text: str) -> str:
@@ -448,6 +450,14 @@ def apply_palette(doc: str, nbeats: int, duration: float, out_dir: Path, tl: str
     fl = palette.scene_filters(th, max(nbeats, 1))
     doc = re.sub(r'<section id="s(\d+)" class="clip (scene|layer)"', lambda m: f'<section id="s{m.group(1)}" class="clip {m.group(2)}" style="filter:hue-rotate({fl[int(m.group(1)) % len(fl)]}deg)"', doc)
     doc = doc.replace(f'window.__timelines["{tl}"] = tl;', 'tl.fromTo(".bg, .bg2", {filter: "hue-rotate(0deg)"}, {filter: "hue-rotate(50deg)", duration: %.3f, ease: "none"}, 0);\nwindow.__timelines["%s"] = tl;' % (duration, tl), 1)
+    # bible motion: zoom punch on every scene entrance (1.10 -> 1 in 0.35 s expo.out) + slow push-in (1 -> 1.05) for the rest of the scene
+    tw = []
+    for m in re.finditer(r'<section id="(s\d+)" class="clip (?:scene|layer)"[^>]*?data-start="([\d.]+)" data-duration="([\d.]+)"', doc):
+        sid, t0, ln = m.group(1), float(m.group(2)), float(m.group(3))
+        tw.append(f'tl.fromTo("#{sid}", {{scale: 1.10}}, {{scale: 1, duration: 0.35, ease: "expo.out", immediateRender: false}}, {t0});')
+        if ln > 0.6:
+            tw.append(f'tl.to("#{sid}", {{scale: 1.05, duration: {ln - 0.35:.3f}, ease: "none"}}, {t0 + 0.35:.3f});')
+    doc = doc.replace(f'window.__timelines["{tl}"] = tl;', "\n".join(tw) + f'\nwindow.__timelines["{tl}"] = tl;', 1)
     (Path(out_dir) / "theme.json").write_text(json.dumps(th))
     return doc
 
