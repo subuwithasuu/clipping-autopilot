@@ -423,6 +423,7 @@ def main():
     def mkprompt(lines, nn):
       return f"""You are a short-form editor clipping long-form content for the creator's official clipping campaign.
 Creator (the person we promote): {who}. {about}
+PREFER moments with a PUNCHLINE or CONFLICT (a surprising reveal, an objection/pushback, a number that shocks, a deal turning) over calm explanation; the clip must END on the payoff; never alter or reorder the speech (original audio is used as is).
 Campaign: {rules.get("campaign", {}).get("name", "")}. Banned: {banned or "misleading edits, fake quotes"}.
 Never hurt the creator's reputation. Audience: {audience}.
 
