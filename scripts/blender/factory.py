@@ -169,8 +169,27 @@ def render(name):
     for loc, e, sz in (((4, -4, 7), 1500, 5), ((-5, -3, 3), 700, 4), ((0, 5, 5), 500, 4)):
         l = bpy.data.lights.new("l", "AREA"); l.energy = e; l.size = sz; lo = bpy.data.objects.new("l", l); lo.location = loc; sc.collection.objects.link(lo)
         t = lo.constraints.new("TRACK_TO"); t.target = tgt; t.track_axis = "TRACK_NEGATIVE_Z"; t.up_axis = "UP_Y"
+    for o in list(bpy.data.objects):                       # realism: bevelled edges, smooth shading, clearcoat PBR
+        if o.type == "MESH":
+            bv = o.modifiers.new("bv", "BEVEL"); bv.width = 0.035; bv.segments = 3; bv.limit_method = "ANGLE"
+            for p_ in o.data.polygons: p_.use_smooth = True
+            for m_ in o.data.materials:
+                for n_ in m_.node_tree.nodes:
+                    if n_.type == "BSDF_PRINCIPLED":
+                        try: n_.inputs["Coat Weight"].default_value = 0.5; n_.inputs["Coat Roughness"].default_value = 0.08
+                        except Exception: pass
+    hdr = os.path.expanduser("~/pro edit/clipping-autopilot/work/packs/hdri/studio.hdr")      # Poly Haven CC0 HDRI: real reflections + soft light
+    if os.path.exists(hdr):
+        w = bpy.data.worlds.new("w"); w.use_nodes = True; sc.world = w; nt = w.node_tree
+        env = nt.nodes.new("ShaderNodeTexEnvironment"); env.image = bpy.data.images.load(hdr)
+        bg = [n for n in nt.nodes if n.type == "BACKGROUND"][0]; bg.inputs["Strength"].default_value = 1.1
+        nt.links.new(env.outputs["Color"], bg.inputs["Color"])
     eng = [e.identifier for e in bpy.types.RenderSettings.bl_rna.properties["engine"].enum_items]
-    sc.render.engine = "BLENDER_EEVEE" if "BLENDER_EEVEE" in eng else "BLENDER_EEVEE_NEXT"
+    sc.render.engine = "CYCLES" if "CYCLES" in eng else ("BLENDER_EEVEE" if "BLENDER_EEVEE" in eng else "BLENDER_EEVEE_NEXT")
+    if sc.render.engine == "CYCLES":
+        sc.cycles.samples = 48; sc.cycles.use_denoising = True; sc.cycles.device = "CPU"
+        try: sc.cycles.denoiser = "OPENIMAGEDENOISE"
+        except Exception: pass
     try: sc.eevee.taa_render_samples = 16
     except Exception: pass
     sc.render.film_transparent = True; sc.render.resolution_x = RES; sc.render.resolution_y = RES

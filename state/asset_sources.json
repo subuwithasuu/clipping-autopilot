@@ -23,5 +23,10 @@
   "source": "Quaternius 'Posed Background Characters' (Aug 2018) via GitHub mirror beep2bleep/FreeAssetsByKenneyNLandQuaternius (mirror has no licence file)",
   "licence": "CC0 per Quaternius (quaternius.com); mirror licence unverified",
   "use": "FBX cached in work/packs (not committed); only our Blender sprite renders (assets/obj3d/h_*.png) are in the repo"
+ },
+ "polyhaven_hdri": {
+  "source": "Poly Haven photo_studio_loft_hall (Sergej Majboroda) + kloofendal_48d_partly_cloudy_puresky, 1k via api.polyhaven.com",
+  "licence": "CC0",
+  "use": "HDRI lighting/reflections for Blender renders; HDR cached in work/packs, not committed"
  }
 }
