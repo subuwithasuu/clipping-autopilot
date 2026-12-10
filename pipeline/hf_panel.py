@@ -256,7 +256,7 @@ html, body { margin: 0; background: #070b18; }
 .lk-thermal { background: linear-gradient(0deg, #ff1e00 0%, #ffb300 35%, #fff200 55%, #00d5ff 80%, #3d1bff 100%); mix-blend-mode: color; opacity: .9; }
 .lk-duotone { background: linear-gradient(160deg, #2b0a6b, #ff3c8e); mix-blend-mode: color; opacity: .95; }
 .lk-glitch { background: repeating-linear-gradient(0deg, rgba(255,0,80,.28) 0 3px, rgba(0,255,255,.22) 3px 6px, transparent 6px 12px); mix-blend-mode: screen; opacity: .6; }
-.o3 { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; margin-top: -330px; }       /* keep the caption above the bottom 20% safe zone */
+.o3 { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; margin-top: -420px; }       /* keep the caption above the bottom 20% safe zone */
 .o3obj { width: 540px; height: 540px; background-size: 2160px 2160px; background-repeat: no-repeat; filter: hue-rotate(calc(-1 * var(--hr, 0deg))) drop-shadow(0 30px 40px rgba(0,0,0,.45)); }   /* the scene hue-rotate must not recolour the 3D object */
 .o3b { position: absolute; width: 300px; height: 300px; background-size: 1200px 1200px; right: -90px; bottom: 90px; }
 .o3m { position: absolute; left: -330px; bottom: -60px; width: 440px; height: 440px; background-size: 1760px 1760px; z-index: 3; filter: hue-rotate(calc(-1 * var(--hr, 0deg))) drop-shadow(0 24px 30px rgba(0,0,0,.5)); }
