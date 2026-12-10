@@ -24,5 +24,20 @@
   "pacing": 9.1,
   "total": 7.02,
   "fix": "Replace the generic Pomodoro explanation with a hyper-specific 'Cyberpunk' visual metaphor: Show a digital clock glitching at 25:00, then cut to a 'System Overload' error screen, then reveal the 'Focus Patch' (25 min) as a glowing green data block that fixes the system."
+ },
+ {
+  "at": "2026-12-10T11:13+00:00",
+  "tag": "20261210-1106-r0-0",
+  "hook_text": "46k TikTok hooks fail in 3s",
+  "hook": 7.0,
+  "open_loop": 6.0,
+  "rehook": 8.0,
+  "specificity": 9.0,
+  "payoff": 7.0,
+  "loopback": 3.0,
+  "originality": 6.0,
+  "pacing": 3.7,
+  "total": 6.67,
+  "fix": "Loopback fails to answer the hook and flow back to '46k'\u2014rewrite final line to: 'Your 3s hook could change everything\u2014follow @scalemindsetdaily for one business idea a day.'"
  }
 ]
