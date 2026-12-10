@@ -76,6 +76,29 @@ def factory(far, near):
     for i, x in enumerate((-8, -4, 0, 4, 8)): box(far, mat("#2a2236", .4, .5), (x, 12, 2.2), (1.6, 1.6, 2.2)); cyl(far, mat("#3a2f4a", .3, .5), (x + 1, 13, 5), .5, 3.5); cyl(far, mat("#ffb36b", 0, .4, 3), (x + 1, 13, 6.8), .45, .15)
     for i in range(-6, 7): box(far, mat("#222832", .8, .3), (i * 1.3, 5, .3), (.5, 1.5, .1)); box(far, mat("#fbbf24", 0, .4, 2), (i * 1.3, 5, .42), (.5, .08, .03))
     box(near, mat("#fbbf24", .3, .4), (-3.3, 2, .5), (.5, .5, .5))
+PACK = os.path.expanduser("~/pro edit/clipping-autopilot/work/packs/kenney_city")
+def put(coll, name, x, y, rz=0, sc=1.0):
+    before = set(bpy.data.objects)
+    bpy.ops.import_scene.gltf(filepath=os.path.join(PACK, name + ".glb"))
+    new = [o for o in bpy.data.objects if o not in before]
+    bpy.ops.object.empty_add(location=(x, y, 0)); e = bpy.context.object; e.rotation_euler = (0, 0, math.radians(rz)); e.scale = (sc, sc, sc); mv(e, coll)
+    for o in new:
+        if o.parent is None: o.parent = e
+        mv(o, coll)
+    return e
+def town(far, near):
+    """Kenney CC0 city-builder pieces (work/packs/kenney_city) along a perspective street."""
+    sky("#1d2b64", "#f8b27a"); ground(far, "#2b3a2f")
+    r = random.Random(11); S = 2.0
+    for i in range(-1, 13):
+        put(far, "road-straight-lightposts" if i % 3 == 0 else "road-straight", 0, i * S * 2, 90, 2.0)
+        for side in (-1, 1):
+            put(far, "pavement", side * 2.6, i * S * 2, 90, 2.0)
+            put(far, r.choice(["building-small-a", "building-small-b", "building-small-c", "building-small-d"]), side * 6.0, i * S * 2, 90 * side, 2.6 + r.random() * .8)
+            if i % 2: put(far, r.choice(["grass-trees", "grass-trees-tall"]), side * 9.5, i * S * 2, 0, 2.2)
+    put(near, "pavement-fountain", 3.6, 1.2, 0, 1.6)
+if os.path.exists(os.path.join(PACK, "road-straight.glb")): city = town      # nicer pieces when the pack is cached
+
 SC = dict(city=city, circuit=circuit, server=server, stage=stage, space=space, office=office, factory=factory)
 def render(name):
     bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene
@@ -84,6 +107,9 @@ def render(name):
     cam = bpy.data.cameras.new("c"); co = bpy.data.objects.new("c", cam); sc.collection.objects.link(co); sc.camera = co; co.location = (0, -7, 3.2); co.rotation_euler = (math.radians(80), 0, 0); cam.lens = 30
     for loc, e in (((3, -3, 8), 1200), ((-4, 3, 5), 600)):
         l = bpy.data.lights.new("l", "AREA"); l.energy = e; l.size = 6; lo = bpy.data.objects.new("l", l); lo.location = loc; lo.rotation_euler = (math.radians(50), 0, 0); sc.collection.objects.link(lo)
+    sun = bpy.data.lights.new('sun', 'SUN'); sun.energy = 4.0; sun.color = (1, .92, .8); so = bpy.data.objects.new('sun', sun); so.rotation_euler = (math.radians(55), 0, math.radians(30)); sc.collection.objects.link(so)
+    try: sc.view_settings.view_transform = 'Standard'; sc.view_settings.look = 'None'
+    except Exception: pass
     eng = [e.identifier for e in bpy.types.RenderSettings.bl_rna.properties["engine"].enum_items]
     sc.render.engine = "BLENDER_EEVEE" if "BLENDER_EEVEE" in eng else "BLENDER_EEVEE_NEXT"
     try: sc.eevee.taa_render_samples = 24

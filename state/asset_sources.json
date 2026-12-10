@@ -1,0 +1,7 @@
+{
+ "kenney_city": {
+  "source": "https://github.com/KenneyNL/Starter-Kit-City-Builder",
+  "licence": "repo MIT; Kenney assets CC0 (kenney.nl)",
+  "use": "city scene buildings rendered by scripts/blender/scenes.py; GLBs cached locally in work/packs, never committed; only our renders are"
+ }
+}
