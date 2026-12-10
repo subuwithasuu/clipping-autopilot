@@ -518,8 +518,11 @@ def apply_palette(doc: str, nbeats: int, duration: float, out_dir: Path, tl: str
         tw.append(f'tl.fromTo("#{sid}", {{scale: 1.10}}, {{scale: 1, duration: 0.35, ease: "expo.out", immediateRender: false}}, {t0});')
         if ln > 0.6:
             tw.append(f'tl.to("#{sid}", {{scale: 1.05, duration: {ln - 0.35:.3f}, ease: "none"}}, {t0 + 0.35:.3f});')
-    tw.append('tl.fromTo("#s0", {scale: 1.28, rotation: -2.5, x: -30}, {scale: 1, rotation: 0, x: 0, duration: 0.6, ease: "expo.out", immediateRender: false}, 0);')   # hook spike: whip-zoom
-    tw.append('tl.fromTo("#s0", {y: -14}, {y: 14, duration: 0.09, ease: "steps(2)", yoyo: true, repeat: 9, immediateRender: false}, 0.55);')                   # + shake through 1.4 s
+    first = min(((float(m.group(2)), m.group(1)) for m in re.finditer(r'<section id="(s\d+)" class="clip (?:scene|layer)"[^>]*?data-start="([\d.]+)"', doc)), default=None)
+    if first:                                                                   # hook spike on the section that starts first (not always s0)
+        h0, hid = first
+        tw.append(f'tl.fromTo("#{hid}", {{scale: 1.28, rotation: -2.5, x: -30}}, {{scale: 1, rotation: 0, x: 0, duration: 0.6, ease: "expo.out", immediateRender: false}}, {h0});')
+        tw.append(f'tl.fromTo("#{hid}", {{y: -14}}, {{y: 14, duration: 0.09, ease: "steps(2)", yoyo: true, repeat: 9, immediateRender: false}}, {h0 + 0.55});')
     doc = doc.replace(f'window.__timelines["{tl}"] = tl;', "\n".join(tw) + f'\nwindow.__timelines["{tl}"] = tl;', 1)
     (Path(out_dir) / "theme.json").write_text(json.dumps(th))
     return doc

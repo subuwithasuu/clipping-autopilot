@@ -104,6 +104,8 @@ def _ask(client, prompt, schema):
     if time.time() - _T0 > BUDGET_S:
         raise SystemExit(f"LLM time budget ({BUDGET_S}s) used up")
     print(f"  [{time.time() - _T0:.0f}s] ask", file=sys.stderr, flush=True)
+    if os.environ.get("LLM_LOCAL_ONLY") and isinstance(prompt, str):      # Mac-only: no cloud quota used
+        return ask_local(prompt, schema)
     if isinstance(prompt, str):                 # tier 1: OmniRoute (skipped silently if no key / not reachable)
         try:
             out = ask_omniroute(prompt, schema)
