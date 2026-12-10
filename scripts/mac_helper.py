@@ -180,7 +180,11 @@ def discover_daily() -> str:
     if f.exists() and time.time() - f.stat().st_mtime < 20 * 3600:
         return "read today already"
     r = sh([PY, "scripts/cr_helper.py", "discover"], timeout=900)
-    return (r.stdout.strip().splitlines() or ["-"])[-1][:200]
+    out = (r.stdout.strip().splitlines() or ["-"])[-1][:200]
+    if r.returncode or out == "-":                  # never fail silently again: surface stderr's last line
+        err = (r.stderr.strip().splitlines() or ["(no stderr)"])[-1][:200]
+        return f"FAILED rc={r.returncode}: {err} | stdout: {out}"
+    return out
 
 
 def youtube_login() -> str:

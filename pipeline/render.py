@@ -248,6 +248,12 @@ def main():
             print("planning the edit...", file=sys.stderr)
             ed = plan_edit.plan(m, timeline, dur, rules)
             json.dump(ed, open(base + ".plan.json", "w"), indent=1)
+        try:      # campaign clips: full-frame cutaways (graphic_full) get a Blender 3D object + scene; face/pip/split graphics stay as planned
+            import obj3d
+            n3, t3 = obj3d.bind([x for x in ed["segments"] if x.get("layout") == "graphic_full"])
+            print(f"3D objects on {n3}/{t3} graphic_full cutaways", file=sys.stderr)
+        except Exception as e:  # noqa: BLE001
+            print("obj3d skipped:", str(e)[:100], file=sys.stderr)
         print(f"format {ed['format_id']}; rendering with HyperFrames...", file=sys.stderr)
         info = hf_clip.render_clip(inter, timeline, chunks, dur, ed["segments"], a.out, cold_end, a.keep_project,
                                    hook_text=m["hook_text"], look=a.look)

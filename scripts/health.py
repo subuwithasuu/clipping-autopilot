@@ -286,6 +286,17 @@ def run_checks(local: bool) -> list[dict]:
     guard("workflows", workflows)
     guard("cloud_produce", cloud_produce)
     guard("sources_failing", sources_failing)
+    def scout_fresh():
+        """Campaign scout must never go silent again (Dec 3-10: cr_helper discover failed quietly for 7 days): newest state/campaigns/ranking-<date>.md older than 36 h -> needs-you."""
+        fs = sorted((ROOT / "state" / "campaigns").glob("ranking-*.md"))
+        age = (now.timestamp() - fs[-1].stat().st_mtime) / 3600 if fs else 9999
+        if os.environ.get("GITHUB_ACTIONS"):          # in CI mtimes are checkout time: use the date in the file name
+            d = datetime.strptime(fs[-1].stem.split("ranking-")[1], "%Y-%m-%d").replace(tzinfo=timezone.utc) if fs else None
+            age = (now - d).total_seconds() / 3600 if d else 9999
+        if age > 36:
+            add("scout-stale", "you", "Campaign scout has not produced a ranking for over 36 hours", f"newest ranking is {age:.0f} h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
+                "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked")
+    guard("scout", scout_fresh)
     guard("backlog", posting_backlog)
     if local:
         guard("mac", mac)
