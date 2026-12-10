@@ -152,6 +152,9 @@ def beat_html(b: dict, k: int) -> str:
     if t in custom_beats():
         return f'<div class="cb cb-{t}">{fill(custom_beats()[t]["html"], b)}</div>'
     kick = f'<div class="kicker">{esc(b.get("kicker"))}</div>' if b.get("kicker") else ""
+    if t == "obj3d":       # Blender sprite-sheet object (assets/obj3d/<name>.png, 4x4 frames of a turntable) + caption
+        return (f'<div class="o3"><div class="o3obj" style="background-image:url(obj3d/{esc(b.get("object", "chip"))}.png)"></div><div class="o3sh"></div>'
+                f'<div class="big">{accent_html(b.get("text"), b.get("accent_word"))}</div></div>')
     if t == "stat":
         return (f'<div class="stat">{kick}<div class="ring"><svg viewBox="0 0 200 200"><circle class="track" cx="100" '
                 f'cy="100" r="88"/><circle class="fill" cx="100" cy="100" r="88"/></svg></div>'
@@ -232,6 +235,10 @@ html, body { margin: 0; background: #070b18; }
   background-size: 300% 100%; background-position: 100% 0; -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent; }
 .kicker { font-size: 34px; letter-spacing: 6px; color: #93c5fd; text-transform: uppercase; margin-bottom: 18px; }
+.o3 { display: flex; flex-direction: column; align-items: center; margin-top: -330px; }       /* keep the caption above the bottom 20% safe zone */
+.o3obj { width: 540px; height: 540px; background-size: 2160px 2160px; background-repeat: no-repeat; filter: hue-rotate(calc(-1 * var(--hr, 0deg))) drop-shadow(0 30px 40px rgba(0,0,0,.45)); }   /* the scene hue-rotate must not recolour the 3D object */
+.o3sh { width: 380px; height: 36px; margin-top: -30px; border-radius: 50%; background: radial-gradient(ellipse, rgba(0,0,0,.5), transparent 70%); }
+.o3 .big { font-family: Anton; font-size: 80px; line-height: 1.02; text-transform: uppercase; max-width: 900px; margin-top: -20px; text-align: center; }
 .keyword .big { font-family: Anton; font-size: 118px; line-height: 1.02; text-transform: uppercase; max-width: 940px; }
 .stat { position: relative; display: flex; flex-direction: column; align-items: center; }
 .ring { position: absolute; top: 30px; width: 330px; height: 330px; opacity: .9; }
@@ -343,6 +350,13 @@ B.forEach((b, k) => {
   const words = s.querySelectorAll(".big .w, .qt .w, .label .w, .title .w");
   if (b.type === "keyword" && first) {
     tl.fromTo(s.querySelector(".big"), { scale: 1.12 }, { scale: 1, duration: 0.6, ease: "back.out(2)" }, 0);
+  } else if (b.type === "obj3d") {
+    const ob = s.querySelector(".o3obj"), sh = s.querySelector(".o3sh"), st = {f: 0}, turns = Math.max(1, len / 1.8);
+    tl.fromTo(ob, { scale: 0.2, y: 120, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.55, ease: "back.out(2.4)", immediateRender: false }, t0 + 0.02);
+    tl.to(st, { f: 16 * turns, duration: Math.max(len, 0.6), ease: "none", onUpdate: () => { const i = Math.floor(st.f) % 16; ob.style.backgroundPosition = (-(i % 4) * 540) + "px " + (-Math.floor(i / 4) * 540) + "px"; } }, t0);
+    tl.fromTo(ob, { y: -6 }, { y: 18, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: Math.ceil(len / 1.1) }, t0 + 0.55);
+    tl.fromTo(sh, { scaleX: 0.5, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.5, ease: "power2.out", immediateRender: false }, t0 + 0.1);
+    tl.fromTo(words, { y: 60, opacity: 0, scale: 1.3 }, { y: 0, opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)", stagger: SG(words.length, 0.08) }, t0 + 0.25);
   } else if (b.type === "keyword") {
     tl.fromTo(words, { scale: 1.7, opacity: 0, filter: "blur(10px)", scaleY: 0.82 },
       { scale: 1, scaleY: 1, opacity: 1, filter: "blur(0px)", duration: 0.45, ease: "back.out(2.2)", stagger: SG(words.length, 0.08) }, t0 + 0.08);
@@ -441,6 +455,10 @@ def js_for(meta: list[dict], duration: float) -> str:
 
 def apply_palette(doc: str, nbeats: int, duration: float, out_dir: Path, tl: str) -> str:
     """Colour engine (pipeline/palette.py): blue family -> OKLCH harmony palette, multi-stop gradient bg, per-scene hue rotation, slow bg hue drift. PALETTE=off disables."""
+    for nm in set(re.findall(r"obj3d/([a-z0-9_]+)\.png", doc)):       # Blender sprite sheets used by obj3d beats
+        src = ROOT / "assets" / "obj3d" / f"{nm}.png"
+        if src.exists():
+            (Path(out_dir) / "obj3d").mkdir(exist_ok=True); shutil.copy(src, Path(out_dir) / "obj3d" / f"{nm}.png")
     if os.environ.get("PALETTE") == "off":
         return doc
     import palette
@@ -448,7 +466,7 @@ def apply_palette(doc: str, nbeats: int, duration: float, out_dir: Path, tl: str
     doc = palette.retheme(doc, th)
     doc = re.sub(r"(\.bg2? \{ position: absolute; inset: 0; )background:[^;]*;", lambda m: m.group(1) + palette.gradient_css(th), doc)
     fl = palette.scene_filters(th, max(nbeats, 1))
-    doc = re.sub(r'<section id="s(\d+)" class="clip (scene|layer)"', lambda m: f'<section id="s{m.group(1)}" class="clip {m.group(2)}" style="filter:hue-rotate({fl[int(m.group(1)) % len(fl)]}deg)"', doc)
+    doc = re.sub(r'<section id="s(\d+)" class="clip (scene|layer)"', lambda m: f'<section id="s{m.group(1)}" class="clip {m.group(2)}" style="--hr:{fl[int(m.group(1)) % len(fl)]}deg;filter:hue-rotate(var(--hr))"', doc)
     doc = doc.replace(f'window.__timelines["{tl}"] = tl;', 'tl.fromTo(".bg, .bg2", {filter: "hue-rotate(0deg)"}, {filter: "hue-rotate(50deg)", duration: %.3f, ease: "none"}, 0);\nwindow.__timelines["%s"] = tl;' % (duration, tl), 1)
     # bible motion: zoom punch on every scene entrance (1.10 -> 1 in 0.35 s expo.out) + slow push-in (1 -> 1.05) for the rest of the scene
     tw = []

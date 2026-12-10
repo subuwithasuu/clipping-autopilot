@@ -228,6 +228,9 @@ def main() -> int:
                         "notes": "Faceless original Reel: alternate kinetic_text and graphic_full; a graphic for every "
                                  "number or named concept." + brain_fix()}}
     ed = plan_edit.plan(moment, timeline, dur, rules, client)
+    import obj3d
+    n3, t3 = obj3d.bind(ed["segments"])          # Blender 3D objects on the beats (assets/obj3d)
+    summ(f"3D objects on {n3}/{t3} graphic beats")
     (work / "plan.json").write_text(json.dumps(ed, indent=1))
     print(f"format {ed['format_id']}: " + ", ".join(s["layout"] for s in ed["segments"]))
     def render_and_check(out_mp4: str):
