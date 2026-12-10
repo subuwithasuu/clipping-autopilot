@@ -55,7 +55,7 @@ def pick_style(out_dir) -> dict | None:
     sys.path.insert(0, str(ROOT / "scripts"))
     import styles
     r, force = styles.recipes(), os.environ.get("CLIP_STYLE", "")
-    p_style = 0.4
+    p_style = float(os.environ.get("STYLE_P") or 0.4)       # growth reels set 1: every faceless reel gets a multi-colour recipe, never the default blue
     try:
         import brain
         if brain.open_actions("style"):          # the trend stage asked for fresh looks: use a recipe far more often, then mark it handled

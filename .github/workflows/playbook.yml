@@ -23,11 +23,12 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           GH_TOKEN: ${{ github.token }}
         run: |
+          python scripts/style_bible.py | tee -a "$GITHUB_STEP_SUMMARY" || true
           python scripts/playbook.py | tee -a "$GITHUB_STEP_SUMMARY"
           python scripts/playbook_backtest.py --n 4 || { echo "::warning::back-test scored nothing"; echo "SKIPPED - not a real success - back-test scored nothing" >> "$GITHUB_STEP_SUMMARY"; }
           python scripts/style_ab.py
       - name: Save
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
-          git add state/outlier_playbook.json state/playbook.md state/playbook_since.txt state/playbook_backtest.json state/anim_scores.json state/brain.json state/style_scores.json
+          git add state/style_bible.json state/style_bible.md state/ref_notes state/outlier_playbook.json state/playbook.md state/playbook_since.txt state/playbook_backtest.json state/anim_scores.json state/brain.json state/style_scores.json
           git diff --cached --quiet || { git commit -qm "Outlier playbook + back-test"; git pull -q --rebase -X theirs --autostash && git push -q; }

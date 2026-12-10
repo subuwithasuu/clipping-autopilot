@@ -27,8 +27,9 @@ animation {{easing [GSAP ease names], speed_ramps, transitions, kinetic_type}},
 graphics {{layout, type_treatment, palette_mood}},
 craft {{applies (true only if it is paper-craft/clay/stop-motion/physical-material look), material, lighting, stop_motion_feel, depth}},
 sound {{music, sfx, voice}}, script_structure (beats in order, e.g. "hook > problem > proof > payoff > loop"),
-camera, pace (cut rhythm), caption_style, signature (3 short phrases).
-Keep every value under 25 words."""
+camera, pace (cut rhythm), caption_style, signature (3 short phrases),
+notes {{hook_by_second [what is said/shown each second of the first 5], script_lines [every spoken line in order, from the transcript], cut_times [seconds of each cut/beat], palette_hexes [5-8 #RRGGBB seen], motion_types [each distinct motion: e.g. zoom punch, whip pan, parallax, morph, bounce, wipe], kinetic_text (how words appear/animate), sfx_and_music, why_viral}}.
+Keep every value under 25 words (script_lines may be longer)."""
 
 
 def allowed(u: str) -> bool:
@@ -77,7 +78,7 @@ def lessons(rid: str, j: dict) -> list[str]:
 
 def analyse(rid: str, frames: list, tr: str, src: str) -> Path:
     from vlm import ask_vision_json
-    j = ask_vision_json(PROMPT.format(tr=f'; transcript: "{tr}"' if tr else ""), frames[:8], max_tokens=1400)
+    j = ask_vision_json(PROMPT.format(tr=f'; transcript: "{tr}"' if tr else ""), frames[:12], max_tokens=2600)
     c = j.get("colors", {})
     for k in ("bg", "accent", "text"):
         if not re.fullmatch(r"#[0-9a-fA-F]{6}", str(c.get(k, ""))):
@@ -87,6 +88,8 @@ def analyse(rid: str, frames: list, tr: str, src: str) -> Path:
     rec = {**{k: j.get(k) for k in ("psychology", "hook", "animation", "graphics", "craft", "sound", "script_structure", "camera", "caption_style")},
            "id": f"ref-{rid}", "name": j.get("name", rid), "colors": c, "fonts": j.get("fonts", {}), "easing": anim.get("easing", []) if isinstance(anim, dict) else [],
            "pace": j.get("pace", ""), "signature": j.get("signature", []), "source": f"reference reel {src}"}
+    nd = ROOT / "state" / "ref_notes"; nd.mkdir(parents=True, exist_ok=True)                 # per-reel notes: read one by one by scripts/style_bible.py
+    (nd / f"{rid}.json").write_text(json.dumps({"src": src, "name": j.get("name"), "notes": j.get("notes", {}), "hook": j.get("hook"), "script_structure": j.get("script_structure"), "transcript": tr[:1500]}, indent=1))
     STYLES.mkdir(parents=True, exist_ok=True)
     out = STYLES / f"ref-{rid}.json"
     out.write_text(json.dumps(rec, indent=1))
@@ -106,9 +109,12 @@ def run() -> int:
     jobs = [(vid(u), u, None) for u in filter(None, urls) if allowed(u)]
     if inbox.exists():
         jobs += [(f"f{re.sub(r'[^A-Za-z0-9]', '', f.stem)[-12:]}", f.name, f) for f in sorted(inbox.glob("*.mp4")) if f.stat().st_size < 40_000_000]
+    batch = int(os.environ.get("REF_BATCH") or 8)              # rate limits: a few reels per run, the rest on the next run (daily + on push)
     for rid, u, local in jobs:
         if rid in done:
             continue
+        if n >= batch:
+            break
         with tempfile.TemporaryDirectory() as d:
             mp4 = Path(d) / "r.mp4"
             err = None
@@ -120,9 +126,9 @@ def run() -> int:
                 done[rid] = f"download failed: {str(err)[:100]}"; continue
             dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp4)], capture_output=True, text=True).stdout or 20)
             frames = []
-            for i in range(8):
+            for i in range(12):
                 p = Path(d) / f"f{i}.jpg"
-                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{dur * (i + 0.5) / 8:.2f}", "-i", str(mp4), "-frames:v", "1", "-vf", "scale=360:-1", str(p)])
+                subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{dur * (i + 0.5) / 12:.2f}", "-i", str(mp4), "-frames:v", "1", "-vf", "scale=360:-1", str(p)])
                 if p.exists():
                     frames.append(p)
             try:

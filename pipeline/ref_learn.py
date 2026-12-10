@@ -29,6 +29,12 @@ def playbook(n: int = 900) -> str:
     try:
         rules = json.loads(f.read_text()).get("rules", [])
     except Exception:  # noqa: BLE001
+        rules = []
+    try:                                # style bible rules (scripts/style_bible.py) come first
+        rules = json.loads(f.with_name("style_bible.json").read_text()).get("rules", []) + rules
+    except Exception:  # noqa: BLE001
+        pass
+    if not rules:
         return ""
     txt = ""
     for r in rules:
