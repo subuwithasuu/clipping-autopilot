@@ -254,11 +254,31 @@
  },
  {
   "at": "2026-12-10T05:09+00:00",
-  "script": 2,
+  "script": 1,
   "same_script_ab": {
    "off": {
-    "total": 7.75,
+    "total": 8.0,
     "motion": 7.0,
+    "legibility": 9.0,
+    "composition": 8.0,
+    "polish": 8.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "kinetic_text",
+     "kinetic_text"
+    ],
+    "fix": "Incorporate more fluid easing and scale-up animations on graphics and text elements to elevate overall motion dynamics."
+   },
+   "on": {
+    "total": 8.0,
+    "motion": 8.0,
     "legibility": 8.0,
     "composition": 8.0,
     "polish": 8.0,
@@ -268,31 +288,13 @@
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
-     "graphic_full",
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
-     "graphic_full"
+     "graphic_full",
+     "kinetic_text"
     ],
-    "fix": "Incorporate animated data particles or dynamic grid scaling in the background to elevate the motion score."
-   },
-   "on": {
-    "total": 7.0,
-    "motion": 6.0,
-    "legibility": 8.0,
-    "composition": 7.0,
-    "polish": 7.0,
-    "layouts": [
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full",
-     "kinetic_text",
-     "graphic_full"
-    ],
-    "fix": "Add dynamic scaling and particle effects to the data visualization elements in frames 2 and 6 to boost overall motion."
+    "fix": "add dynamic background particle effects or depth scaling on key frames to elevate visual immersion"
    }
   }
  }
