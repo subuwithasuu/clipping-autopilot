@@ -148,7 +148,7 @@ def build(project: Path, speaker_mp4: str, timeline: list[dict], chunks: list[li
             cls = "box card" if lay == "speaker_card" else ("box paneltop" if lay == "split" else "box")
             beats_meta.append({"t": s["t"], "len": round(ln, 3), "type": s["beat"].get("type", "keyword")})
             gsecs.append(f'<section id="s{bi}" class="clip layer" data-start="{s["t"]}" data-duration="{ln:.3f}" '
-                         f'data-track-index="3"><div class="{cls}" style="left:{x}px;top:{y}px;transform:scale({sc})">'
+                         f'data-track-index="3">{hf_panel.env_html(s["beat"]) if lay == "graphic_full" else ""}<div class="{cls}" style="left:{x}px;top:{y}px;transform:scale({sc})">'
                          f'<div class="scene"><div class="inner">{hf_panel.beat_html(s["beat"], bi)}</div></div></div>'
                          f'</section>')
         if lay == "kinetic_text" and k == 0 and hook_text:

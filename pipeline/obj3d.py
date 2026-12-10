@@ -6,6 +6,9 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+SCENES = {"city": "market business company city sales startup customer money revenue growth brand", "circuit": "chip tech technology ai silicon processor intel apple nvidia computer",
+          "server": "data network internet software online app cloud code", "stage": "win success best you tip lesson secret champion goal", "space": "space rocket global world future starlink orbit satellite",
+          "office": "work focus time habit productivity minutes day mind attention", "factory": "build production supply manufacturing industry factory machine cost margin"}
 FALLBACK = ["bulb", "gear", "globe", "brain", "rocket", "trophy", "chart", "shield"]
 
 
@@ -15,7 +18,8 @@ def bind(segments: list[dict]) -> tuple[int, int]:
         return 0, 0
     kw = json.loads(f.read_text())["keywords"]
     have = {p.stem for p in (ROOT / "assets" / "obj3d").glob("*.png")}
-    used, n, tot, fb = [], 0, 0, 0
+    used, n, tot, fb, sused = [], 0, 0, 0, []
+    hs = {p.name.split("_")[0] for p in (ROOT / "assets" / "scenes").glob("*_far.jpg")}
     for s in segments:
         b = s.get("beat")
         if not b:
@@ -42,5 +46,7 @@ def bind(segments: list[dict]) -> tuple[int, int]:
             from hf_panel import fmt_value
             label = f"{fmt_value(b.get('value'), b.get('prefix'), b.get('suffix'))} {b.get('text') or ''}".strip()
         sec = {"coin": "arrow", "tower": "arrow", "chip": "chart", "rocket": "tower", "bulb": "question", "brain": "bulb"}.get(pick) or next((c for c in ("arrow", "gear", "chart", "shield") if c in have and c != pick), None)
-        b.clear(); b.update({"type": "obj3d", "object": pick, "object2": sec if sec in have else None, "text": label[:60]})
+        scn = next((sn for w in words for sn, tg in SCENES.items() if w in tg.split() and sn in hs and sn not in sused[-1:]), None) or next((sn for sn in sorted(hs) if sn not in sused[-2:]), None)
+        sused.append(scn)
+        b.clear(); b.update({"type": "obj3d", "scene": scn, "object": pick, "object2": sec if sec in have else None, "text": label[:60]})
     return n, tot

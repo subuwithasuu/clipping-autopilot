@@ -147,6 +147,14 @@ ICONS = {
 }
 
 
+def env_html(b: dict) -> str:
+    """Parallax environment layers (Blender scenes, assets/scenes) behind an obj3d beat; emitted by the section builders of hf_panel.build and hf_clip.build."""
+    if b.get("type") != "obj3d" or not b.get("scene"):
+        return ""
+    sc = esc(b["scene"])
+    return f'<div class="envf" style="background-image:url(scenes/{sc}_far.jpg)"></div><div class="envn" style="background-image:url(scenes/{sc}_near.png)"></div>'
+
+
 def beat_html(b: dict, k: int) -> str:
     t = b.get("type", "keyword")
     if t in custom_beats():
@@ -236,11 +244,13 @@ html, body { margin: 0; background: #070b18; }
   background-size: 300% 100%; background-position: 100% 0; -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent; }
 .kicker { font-size: 34px; letter-spacing: 6px; color: #93c5fd; text-transform: uppercase; margin-bottom: 18px; }
-.o3 { position: relative; display: flex; flex-direction: column; align-items: center; margin-top: -330px; }       /* keep the caption above the bottom 20% safe zone */
+.envf, .envn { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background-size: cover; background-position: center; }
+.envn { z-index: 1; }
+.o3 { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; margin-top: -330px; }       /* keep the caption above the bottom 20% safe zone */
 .o3obj { width: 540px; height: 540px; background-size: 2160px 2160px; background-repeat: no-repeat; filter: hue-rotate(calc(-1 * var(--hr, 0deg))) drop-shadow(0 30px 40px rgba(0,0,0,.45)); }   /* the scene hue-rotate must not recolour the 3D object */
 .o3b { position: absolute; width: 300px; height: 300px; background-size: 1200px 1200px; right: -90px; bottom: 90px; }
 .o3sh { width: 380px; height: 36px; margin-top: -30px; border-radius: 50%; background: radial-gradient(ellipse, rgba(0,0,0,.5), transparent 70%); }
-.o3 .big { font-family: Anton; font-size: 58px; line-height: 1.05; text-transform: uppercase; max-width: 860px; margin-top: -10px; text-align: center; }
+.o3 .big { font-family: Anton; font-size: 58px; line-height: 1.05; text-transform: uppercase; max-width: 860px; margin-top: -10px; padding: 14px 30px; border-radius: 20px; background: rgba(8,10,26,.68); text-shadow: 0 3px 10px rgba(0,0,0,.6); text-align: center; }
 .keyword .big { font-family: Anton; font-size: 118px; line-height: 1.02; text-transform: uppercase; max-width: 940px; }
 .stat { position: relative; display: flex; flex-direction: column; align-items: center; }
 .ring { position: absolute; top: 30px; width: 330px; height: 330px; opacity: .9; }
@@ -353,6 +363,9 @@ B.forEach((b, k) => {
   if (b.type === "keyword" && first) {
     tl.fromTo(s.querySelector(".big"), { scale: 1.12 }, { scale: 1, duration: 0.6, ease: "back.out(2)" }, 0);
   } else if (b.type === "obj3d") {
+    const ef = s.querySelector(".envf"), en = s.querySelector(".envn");
+    if (ef) tl.fromTo(ef, { scale: 1.04, y: 0 }, { scale: 1.16, y: -26, duration: Math.max(len, 0.6), ease: "none" }, t0);      // far layer: slow push-in
+    if (en) tl.fromTo(en, { scale: 1.0, y: 0, x: 18 }, { scale: 1.3, y: 60, x: -30, duration: Math.max(len, 0.6), ease: "none" }, t0);   // near layer: faster = parallax depth
     const ob = s.querySelector(".o3obj"), sh = s.querySelector(".o3sh"), st = {f: 0}, turns = Math.max(1, len / 1.8);
     tl.fromTo(ob, { scale: 0.2, y: 120, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.55, ease: "back.out(2.4)", immediateRender: false }, t0 + 0.02);
     tl.to(st, { f: 6.28 * turns, duration: Math.max(len, 0.6), ease: "none", onUpdate: () => {   // sway +-45 deg around face-on (frame 0), never edge-on
@@ -464,6 +477,11 @@ def apply_palette(doc: str, nbeats: int, duration: float, out_dir: Path, tl: str
         src = ROOT / "assets" / "obj3d" / f"{nm}.png"
         if src.exists():
             (Path(out_dir) / "obj3d").mkdir(exist_ok=True); shutil.copy(src, Path(out_dir) / "obj3d" / f"{nm}.png")
+    for nm in set(re.findall(r"scenes/([a-z0-9_]+)_(?:far|near)\.(?:jpg|png)", doc)):
+        for ext in ("far.jpg", "near.png"):
+            src = ROOT / "assets" / "scenes" / f"{nm}_{ext}"
+            if src.exists():
+                (Path(out_dir) / "scenes").mkdir(exist_ok=True); shutil.copy(src, Path(out_dir) / "scenes" / f"{nm}_{ext}")
     if os.environ.get("PALETTE") == "off":
         return doc
     import palette
@@ -500,7 +518,7 @@ def build(beats: list[dict], times: list[float], duration: float, out_dir: Path)
         ln = max(0.2, t1 - t0)
         meta.append({"t": t0, "len": round(ln, 3), "type": b.get("type", "keyword")})
         scenes.append(f'<section id="s{k}" class="clip scene" data-start="{t0}" data-duration="{ln:.3f}" '
-                      f'data-track-index="2"><div class="inner">{beat_html(b, k)}</div></section>')
+                      f'data-track-index="2">{env_html(b)}<div class="inner">{beat_html(b, k)}</div></section>')
     doc = f"""<!doctype html>
 <html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width={W}, height={H}"/>
 <title>panel</title><script src="gsap.min.js"></script><style>{CSS}{custom_css()}</style></head>
