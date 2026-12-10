@@ -38,3 +38,6 @@ Test before you push: `.venv/bin/python scripts/health.py --local`, `scripts/pos
 
 ## Self-heal rule (owner, 2026-12-10)
 Any failure class must be fixed at the root AND guarded in the same pass (independent watchdog outside GitHub Actions, one deduped mail per 12 h). On a failed run with no logs, read the check-run annotations first (billing/limits). The repo is public so Actions minutes are free; never make it private again without a replacement.
+
+## Owner exception: Instagram reference-reel downloads (2026-12-10)
+Owner approved in chat (dialog answer "Yes, approve"): download PUBLIC Instagram reels the owner lists in state/ref_reels.txt, no login, no cookies, read-only, from the Mac's own connection, 480p, first 75 s. Config ref_instagram_fetch: true. Third-party reel files are never committed (repo is public); only paraphrased notes/recipes are. Reels that need a login are skipped, not worked around.
