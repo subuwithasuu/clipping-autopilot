@@ -46,7 +46,7 @@ def bind(segments: list[dict]) -> tuple[int, int]:
             from hf_panel import fmt_value
             label = f"{fmt_value(b.get('value'), b.get('prefix'), b.get('suffix'))} {b.get('text') or ''}".strip()
         sec = {"coin": "arrow", "tower": "arrow", "chip": "chart", "rocket": "tower", "bulb": "question", "brain": "bulb"}.get(pick) or next((c for c in ("arrow", "gear", "chart", "shield") if c in have and c != pick), None)
-        scn = next((sn for w in words for sn, tg in SCENES.items() if w in tg.split() and sn in hs and sn not in sused[-1:]), None) or next((sn for sn in sorted(hs) if sn not in sused[-2:]), None)
+        scn = next((sn for w in words for sn, tg in SCENES.items() if w in tg.split() and sn in hs and sn not in sused[-1:]), None) or next((sn for sn in ["city", "skyline", "space", "stage", "office", "factory", "server", "circuit"] if sn in hs and sn not in sused[-2:]), None)   # richest scenes first, neon-grid ones last
         sused.append(scn)
         mascot = None
         if "m_wave" in have and (tot % 5) in (2, 4):          # mascot in ~40% of beats, pose by emotion

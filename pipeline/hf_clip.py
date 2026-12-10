@@ -43,8 +43,8 @@ SPK = {   # speaker frame: x, y, scale, radius, opacity
     "kinetic_text": (0, 0, 1, 0, 0), "pip": (735, 985, 0.29, 120, 1), "split": (0, 534, 1, 0, 1),
 }
 CAP = {   # captions: y, x shift, scale
-    "speaker_full": (1380, 0, 1), "speaker_card": (895, 0, 0.92), "graphic_full": (1290, 0, 1),
-    "kinetic_text": (1270, 0, 0.9), "pip": (1250, -175, 0.78), "split": (905, 0, 0.9),
+    "speaker_full": (1380, 0, 1), "speaker_card": (895, 0, 0.92), "graphic_full": (1290, 0, 0.8),
+    "kinetic_text": (1270, 0, 0.78), "pip": (1250, -175, 0.78), "split": (905, 0, 0.9),
 }
 
 CLIP_CSS = """
