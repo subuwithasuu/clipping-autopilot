@@ -252,39 +252,21 @@
   "ref": "ref-wbp2XtRSSZk"
  },
  {
-  "id": "ab_off",
-  "style": "none",
-  "at": "2026-12-10T04:39+00:00",
+  "id": "growth_20261210-0442",
+  "style": "ref-fDa0DayIpsie",
+  "at": "2026-12-10T04:48+00:00",
   "motion": 7.0,
   "legibility": 9.0,
   "composition": 8.0,
   "polish": 8.0,
   "total": 8.0,
   "reasons": {
-   "motion": "Uses animated data bars and icons, but relies heavily on static text cards between transitions.",
-   "legibility": "High contrast white and cyan bold text over dark grid backgrounds ensures strong readability.",
-   "composition": "Centered vertical layouts with clean typography hierarchy, though elements feel formulaic.",
-   "polish": "Clean execution with consistent typography and color palettes, matching standard faceless reel formats."
+   "motion": "Good use of kinetic typography pop-ins and circular progress elements, though some frames rely heavily on static text blocks.",
+   "legibility": "High-contrast white sans-serif text against a dark grid background with color-coded pill highlights ensures clear readability.",
+   "composition": "Centered minimalist typographic layout provides strong focal points, though spacing feels slightly repetitive across frames.",
+   "polish": "Clean corporate minimalist aesthetic with consistent styling and smooth transitions."
   },
-  "fix": "Add dynamic scaling and particle effects to the text cards to elevate motion and visual engagement.",
-  "ref": "ref-wbp2XtRSSZk"
- },
- {
-  "id": "ab_on",
-  "style": "none",
-  "at": "2026-12-10T04:47+00:00",
-  "motion": 4.0,
-  "legibility": 8.0,
-  "composition": 7.0,
-  "polish": 6.0,
-  "total": 6.25,
-  "reasons": {
-   "motion": "Very limited movement across frames; mostly static centered text cards with simple caption highlights rather than dynamic depth changes or visual elements.",
-   "legibility": "Large, bold sans-serif white caps with high contrast against the dark gradient background ensure easy readability at a glance.",
-   "composition": "Clean vertical centered layout following standard short-form safety margins, though repetitive and lacking complex visual layering.",
-   "polish": "Consistent styling and color palette, but suffers from redundant duplicated text lines at the bottom of the frames and basic transitions."
-  },
-  "fix": "Incorporate dynamic 3D depth scaling, vector path lines, or animated data counters instead of static centered text cards.",
-  "ref": "ref-wbp2XtRSSZk"
+  "fix": "Incorporate more dynamic 3D scaling or animated vector elements to increase visual variety and prevent the layout from feeling repetitive.",
+  "ref": "ref-fDa0DayIpsie"
  }
 ]
