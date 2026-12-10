@@ -266,6 +266,12 @@ def main() -> int:
     if qrc:
         print("QC failed; not queued")
         return 1
+    try:                                   # deterministic gate (scripts/reel_gate.py, thresholds calibrated on the reference reels): logged + shown, advisory until tuned
+        g = subprocess.run([sys.executable, str(ROOT / "scripts" / "reel_gate.py"), "check", out_mp4], capture_output=True, text=True)
+        gj = json.loads((g.stdout.strip().splitlines() or ["{}"])[-1] or "{}")
+        summ(f"reel gate: {'PASS' if gj.get('pass') else 'FAIL ' + '; '.join(gj.get('fails', []))} {gj.get('metrics', {})}")
+    except Exception as e:  # noqa: BLE001
+        print("reel gate skipped:", str(e)[:100])
     try:                                   # colour gate (pipeline/palette.py): a single-hue render is rejected
         import palette
         nh, frac = palette.hue_spread(out_mp4)

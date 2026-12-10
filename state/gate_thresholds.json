@@ -1,0 +1,9 @@
+{
+ "cut_interval_max": 4.0,
+ "motion_mean_min": 0.689,
+ "static_windows_max": 1,
+ "hook_ratio_min": 0.51,
+ "dead_air_max": 0.76,
+ "n_refs": 74,
+ "note": "cut gate loose (4 s): ffmpeg scene-score under-detects continuous camera moves in refs (p90 30 s)"
+}

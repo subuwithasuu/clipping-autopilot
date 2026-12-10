@@ -1,0 +1,18 @@
+[
+ {
+  "file": "o3.mp4",
+  "metrics": {
+   "dur": 21.0,
+   "cut_interval": 2.62,
+   "motion_mean": 1.485,
+   "motion_min_window": 0.558,
+   "static_windows": 0,
+   "hook_ratio": 0.81,
+   "dead_air_max": 0
+  },
+  "fails": [
+   "cut interval 2.62s > 2.5s (too static)"
+  ],
+  "pass": false
+ }
+]
