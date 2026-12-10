@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "ambition and annoyance",
+  "curiosity_gap": "secret master plan",
+  "open_loop": "AI is starving",
+  "payoff_timing": "end of reel",
+  "retention_mechanics": "fast cuts and kinetic text",
+  "social_proof": "trillionaire status",
+  "shareable_because": "tech gossip narrative"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "Green money blocks appear, text reads trillionaire",
+  "why": "High stakes persona plus immediate mystery"
+ },
+ "animation": {
+  "easing": [
+   "ease-out",
+   "back.out"
+  ],
+  "speed_ramps": "fast cuts on beat",
+  "transitions": "whip pan and hard cut",
+  "kinetic_type": "pop in bounce and color highlight"
+ },
+ "graphics": {
+  "layout": "centered subject vertical 9:16",
+  "type_treatment": "white bold with black stroke",
+  "palette_mood": "neon cyberpunk meets corporate"
+ },
+ "craft": {
+  "applies": false,
+  "material": "3D low poly",
+  "lighting": "soft studio",
+  "stop_motion_feel": false,
+  "depth": "parallax layers"
+ },
+ "sound": {
+  "music": "upbeat electronic",
+  "sfx": "whoosh pop cash register",
+  "voice": "energetic narrator"
+ },
+ "script_structure": "hook > problem > solution > escalation > cliffhanger",
+ "camera": "static shots with digital zooms",
+ "caption_style": "centered word by word highlight",
+ "id": "ref-DfpxqUHDDAw",
+ "name": "AI Race Masterplan",
+ "colors": {
+  "bg": "#1a1a2e",
+  "accent": "#00ff88",
+  "text": "#ffffff",
+  "extra": [
+   "#ff6b6b",
+   "#4cc9f0"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Roboto"
+ },
+ "easing": [
+  "ease-out",
+  "back.out"
+ ],
+ "pace": "one cut per second or faster",
+ "signature": [
+  "blocky 3D avatars",
+  "neon color pops",
+  "rapid fire cuts"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DfpxqUHDDAw/"
+}

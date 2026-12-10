@@ -1,0 +1,53 @@
+{
+ "src": "https://www.instagram.com/reel/DgAfo1sBCfU/",
+ "name": "Retro Engine Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "F1 engine accelerating with title card asking why it screams",
+   "Cut to slow-mo cutaway showing internal cylinders firing",
+   "Label highlights 10 cylinders taking turns",
+   "Zoom into valve overlap mechanics",
+   "Comparison between road car and F1 RPM limits"
+  ],
+  "script_lines": [
+   "Why does an F1 V10 scream?",
+   "At 19,000 RPM, that's 1,583 bangs a second.",
+   "10 cylinders take turns firing.",
+   "Exhaust opens then intake: brief overlap.",
+   "Short stroke, tiny pistons, air springs.",
+   "Bangs blur into a continuous scream."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.5",
+   "3.8",
+   "5.1",
+   "6.5"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFC53D",
+   "#FFFFFF",
+   "#E54B4B",
+   "#4CA6FF",
+   "#8C8C8C"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "isometric rotation",
+   "ui pop-in",
+   "slow-mo ramp"
+  ],
+  "kinetic_text": "Instantly appearing boxed retro text frames with stark contrast",
+  "sfx_and_music": "Aggressive mechanical whining backed by synthetic drone",
+  "why_viral": "Combines nostalgic 8-bit visual style with satisfying technical mastery of a high-interest topic."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Voxel F1 engine running at high speed with bold text asking why it screams.",
+  "why": "Instantly poses an intriguing question combined with high-contrast retro aesthetics."
+ },
+ "script_structure": "hook > problem > slow-mo breakdown > mechanics explanation > payoff loop",
+ "transcript": ""
+}

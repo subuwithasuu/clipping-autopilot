@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "fascination with mechanics",
+  "curiosity_gap": "how does a rotary engine actually work?",
+  "open_loop": "will the engine reach max RPM?",
+  "payoff_timing": "at peak RPM visualization",
+  "retention_mechanics": "pixel art animation syncs with speed ramps",
+  "social_proof": "high engagement engineering breakdown format",
+  "shareable_because": "satisfying complex visualization simplified"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Pixelated rotary engine diagram appears with retro UI text asking how it works",
+  "why": "Immediate visual clarity paired with a central engineering question captures attention instantly"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "linear"
+  ],
+  "speed_ramps": "matches RPM acceleration",
+  "transitions": "hard cuts timed to audio beats",
+  "kinetic_type": "typewriter box appearance"
+ },
+ "graphics": {
+  "layout": "centered cutaway diagram with HUD overlays",
+  "type_treatment": "boxed retro terminal font",
+  "palette_mood": "arcade technical blueprint"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital pixel art",
+  "lighting": "flat retro glow",
+  "stop_motion_feel": false,
+  "depth": "2.5D layered pixel planes"
+ },
+ "sound": {
+  "music": "lo-fi chiptune synth ambient",
+  "sfx": "engine revving clicks and pops",
+  "voice": "none"
+ },
+ "script_structure": "hook > mechanism > slow-mo breakdown > speed ramp > peak RPM payoff",
+ "camera": "static top-down cutaway view with animated gauges",
+ "caption_style": "retro black box with white border and yellow accent text",
+ "id": "ref-DfXWSw-B7du",
+ "name": "Retro Engine Breakdown",
+ "colors": {
+  "bg": "#121225",
+  "accent": "#FFE552",
+  "text": "#FFFFFF",
+  "extra": [
+   "#E85353",
+   "#3D3D61",
+   "#F5F5F5"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "VT323"
+ },
+ "easing": [
+  "power2.inOut",
+  "linear"
+ ],
+ "pace": "fast, accelerating with RPM",
+ "signature": [
+  "9000 RPM",
+  "300 bangs a second",
+  "@8bitengineering"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DfXWSw-B7du/"
+}

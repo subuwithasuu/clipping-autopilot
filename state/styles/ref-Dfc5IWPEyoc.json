@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement at irony",
+  "curiosity_gap": "Why choose the bad barber?",
+  "open_loop": "How did he get a good haircut?",
+  "payoff_timing": "Final frame reveal",
+  "retention_mechanics": "Visual character gags",
+  "social_proof": "Townspeople gathering",
+  "shareable_because": "Clever philosophical twist"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated barber shops shown while narrator introduces the contrasting haircut paradox.",
+  "why": "Sets up an immediate logical contradiction that demands resolution."
+ },
+ "animation": {
+  "easing": "power2.inOut",
+  "speed_ramps": "Subtle slow-mo on dramatic reveal",
+  "transitions": "Hard cuts matched to narrative beats",
+  "kinetic_type": "Pop-in word highlight"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 centered 3D cartoon characters",
+  "type_treatment": "White bold sans with black stroke, single centered word",
+  "palette_mood": "Whimsical storybook animation"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Stop-motion style 3D claymation look",
+  "lighting": "Warm overhead tungsten bulb spotlight",
+  "stop_motion_feel": "Deliberate lower frame-rate stutter",
+  "depth": "Shallow depth of field with blurred backgrounds"
+ },
+ "sound": {
+  "music": "Quirky pizzicato strings background track",
+  "sfx": "Scissors snipping and chair spin swoosh",
+  "voice": "Dry comedic narrator"
+ },
+ "script_structure": "hook > problem > escalation > twist > payoff > loop",
+ "camera": "Locked medium shots with occasional push-ins",
+ "caption_style": "Single centered lower-third word highlight",
+ "id": "ref-Dfc5IWPEyoc",
+ "name": "Barber Shop Paradox",
+ "colors": {
+  "bg": "#1A2E3B",
+  "accent": "#E6B800",
+  "text": "#FFFFFF",
+  "extra": [
+   "#C44D34",
+   "#2E5B88",
+   "#E0DCD0"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Inter"
+ },
+ "easing": "power2.inOut",
+ "pace": "Brisk matching comedic timing",
+ "signature": [
+  "Visual paradox setup",
+  "Escalating crowd reaction",
+  "Inverted logic payoff"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/Dfc5IWPEyoc/"
+}

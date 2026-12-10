@@ -1,0 +1,74 @@
+{
+ "psychology": {
+  "emotional_trigger": "curiosity",
+  "curiosity_gap": "hidden mechanics revealed",
+  "open_loop": "lab simulation promise",
+  "payoff_timing": "end of cycle",
+  "retention_mechanics": "slow-mo breakdown",
+  "social_proof": "handle watermark",
+  "shareable_because": "satisfying visual loop"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "Title card asking how engine works, piston moving fast",
+  "why": "Immediate technical mystery with visual proof"
+ },
+ "animation": {
+  "easing": [
+   "easeOutBack",
+   "linear",
+   "bounce"
+  ],
+  "speed_ramps": "real speed to extreme slow-mo",
+  "transitions": "cut, morph",
+  "kinetic_type": "pop-in, highlight"
+ },
+ "graphics": {
+  "layout": "central engine cutout, data overlays top/bottom",
+  "type_treatment": "pixel font, high contrast yellow/black",
+  "palette_mood": "retro arcade, industrial dark"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital pixel art",
+  "lighting": "flat, emissive particles",
+  "stop_motion_feel": false,
+  "depth": "flat 2D cross-section"
+ },
+ "sound": {
+  "music": "synthwave engine drone",
+  "sfx": "combustion pops, RPM rise",
+  "voice": "none visible"
+ },
+ "script_structure": "hook > mechanism breakdown > speed ramp > lab promo > loop",
+ "camera": "static center framing",
+ "caption_style": "pixel box, yellow text, black bg",
+ "id": "ref-Dfr5Q73BsNS",
+ "name": "2-Stroke Engine Lab",
+ "colors": {
+  "bg": "#1a1a2e",
+  "accent": "#ff4d00",
+  "text": "#ffff00",
+  "extra": [
+   "#00ff00",
+   "#ffffff",
+   "#333333"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Courier Prime"
+ },
+ "easing": [
+  "easeOutBack",
+  "linear",
+  "bounce"
+ ],
+ "pace": "fast cuts between slow-mo phases",
+ "signature": [
+  "retro tech explainer",
+  "satisfying loop",
+  "interactive lab"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/Dfr5Q73BsNS/"
+}

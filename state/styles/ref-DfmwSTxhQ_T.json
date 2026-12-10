@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and destruction",
+  "curiosity_gap": "How does it navigate?",
+  "open_loop": "Will it hit target?",
+  "payoff_timing": "Final explosion frame",
+  "retention_mechanics": "Step-by-step breakdown",
+  "social_proof": "Creator handle watermark",
+  "shareable_because": "Cool military tech fact"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "Title card, rocket launch, pixel smoke",
+  "why": "Immediate topic clarity"
+ },
+ "animation": {
+  "easing": "linear, ease-out",
+  "speed_ramps": "None",
+  "transitions": "Hard cuts, fade",
+  "kinetic_type": "Boxed text pop-in"
+ },
+ "graphics": {
+  "layout": "Centered subject, top UI",
+  "type_treatment": "Pixel font, colored highlights",
+  "palette_mood": "Dark retro sci-fi"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital pixels",
+  "lighting": "Flat, glowing engine",
+  "stop_motion_feel": false,
+  "depth": "Parallax layers"
+ },
+ "sound": {
+  "music": "Chiptune synth",
+  "sfx": "Rocket whoosh, explosion boom",
+  "voice": "Narrator explanation"
+ },
+ "script_structure": "hook > mechanism > flight > guidance > impact > cta",
+ "camera": "Tracking missile, zoom out",
+ "caption_style": "Pixel box, white/cyan text",
+ "id": "ref-DfmwSTxhQ_T",
+ "name": "Pixel Missile Explainer",
+ "colors": {
+  "bg": "#0a0a2a",
+  "accent": "#ff9900",
+  "text": "#ffffff",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Courier Prime"
+ },
+ "easing": "linear, ease-out",
+ "pace": "Cut rhythm: 1-2 seconds per beat",
+ "signature": "Retro UI, Pixel labels, Timer overlay",
+ "source": "reference reel https://www.instagram.com/reel/DfmwSTxhQ_T/"
+}

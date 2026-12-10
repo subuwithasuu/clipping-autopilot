@@ -1,0 +1,54 @@
+{
+ "src": "https://www.instagram.com/reel/Dfc5IWPEyoc/",
+ "name": "Barber Shop Paradox",
+ "notes": {
+  "hook_by_second": [
+   "Establish town and two barbers",
+   "Stranger walks past good barber",
+   "Stranger sits with bad barber",
+   "Townspeople watch in disbelief",
+   "Barber yells last chance warning"
+  ],
+  "script_lines": [
+   "A town has two barbers with opposing skills.",
+   "A stranger walks past the good one.",
+   "He sits down with the terrible barber.",
+   "The whole street stops to watch in shock.",
+   "The good barber yells a final warning.",
+   "Crowd takes bets as scissors go up.",
+   "The chair spins around revealing the impossible."
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   3.8,
+   5.1,
+   6.4,
+   7.8
+  ],
+  "palette_hexes": [
+   "#1A2E3B",
+   "#E6B800",
+   "#C44D34",
+   "#2E5B88",
+   "#E0DCD0"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "character rotation",
+   "pop-in text"
+  ],
+  "kinetic_text": "Single bold words popping sequentially in center lower-third",
+  "sfx_and_music": "Pizzicato strings with comedic scissor snips",
+  "why_viral": "Combines a classic philosophical riddle with high-production 3D character animation and a satisfying narrative twist."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated barber shops shown while narrator introduces the contrasting haircut paradox.",
+  "why": "Sets up an immediate logical contradiction that demands resolution."
+ },
+ "script_structure": "hook > problem > escalation > twist > payoff > loop",
+ "transcript": ""
+}

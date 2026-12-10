@@ -1,0 +1,76 @@
+{
+ "psychology": {
+  "emotional_trigger": "fascination",
+  "curiosity_gap": "how radial engines operate",
+  "open_loop": "engine mechanics explanation",
+  "payoff_timing": "slow-motion breakdown",
+  "retention_mechanics": "visual progression from real speed to slow-mo",
+  "social_proof": "historical aviation references",
+  "shareable_because": "satisfying educational animation"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Engine spinning at high speed with text asking how it works",
+  "why": "Immediate visual action paired with a central mechanical question"
+ },
+ "animation": {
+  "easing": [
+   "power1.inOut"
+  ],
+  "speed_ramps": [
+   "real speed to extreme slow-mo"
+  ],
+  "transitions": [
+   "instant cuts"
+  ],
+  "kinetic_type": [
+   "static pixel text boxes"
+  ]
+ },
+ "graphics": {
+  "layout": "top text box, center pixel art engine, bottom RPM gauge",
+  "type_treatment": "boxed pixel retro font",
+  "palette_mood": "retro arcade engineering simulation"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital pixel art",
+  "lighting": "flat retro shading",
+  "stop_motion_feel": "low frame rate simulation",
+  "depth": "flat 2D pixel layers"
+ },
+ "sound": {
+  "music": "chiptune background loop",
+  "sfx": "engine roars and clicks",
+  "voice": "none"
+ },
+ "script_structure": "hook > slow-mo breakdown > historical facts > real speed loop",
+ "camera": "fixed wide shot on engine stand, transitions to plane view",
+ "caption_style": "retro black boxes with white/yellow pixel text",
+ "id": "ref-Df7WCLIhioY",
+ "name": "Pixel Engine Mechanics",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#333333",
+   "#555555",
+   "#888888"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "VT323"
+ },
+ "easing": [
+  "power1.inOut"
+ ],
+ "pace": "slows down drastically then speeds up",
+ "signature": [
+  "retro pixel style",
+  "educational engineering animation",
+  "smooth mechanical breakdown"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/Df7WCLIhioY/"
+}

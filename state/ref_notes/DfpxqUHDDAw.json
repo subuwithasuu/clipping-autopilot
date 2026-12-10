@@ -1,0 +1,60 @@
+{
+ "src": "https://www.instagram.com/reel/DfpxqUHDDAw/",
+ "name": "AI Race Masterplan",
+ "notes": {
+  "hook_by_second": [
+   "0 Green money pyramid",
+   "1 trillionaire text",
+   "2 Racing karts",
+   "3 you too text",
+   "4 Globe head close up"
+  ],
+  "script_lines": [
+   "You're Elon Musk losing AI race",
+   "Build XAI company",
+   "Need GPUs build Colossus",
+   "122 days four months",
+   "NVIDIA TSMC can't keep up",
+   "Announce TerraFab chip factory",
+   "AI is starving"
+  ],
+  "cut_times": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
+  ],
+  "palette_hexes": [
+   "#1a1a2e",
+   "#00ff88",
+   "#ff6b6b",
+   "#ffffff",
+   "#4cc9f0"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax",
+   "morph",
+   "bounce"
+  ],
+  "kinetic_text": "Words pop up sequentially with bounce effect",
+  "sfx_and_music": "Synthwave track whoosh transitions",
+  "why_viral": "Relatable tech drama plus satisfying visual pacing"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "Green money blocks appear, text reads trillionaire",
+  "why": "High stakes persona plus immediate mystery"
+ },
+ "script_structure": "hook > problem > solution > escalation > cliffhanger",
+ "transcript": ""
+}

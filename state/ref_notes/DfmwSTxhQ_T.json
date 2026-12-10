@@ -1,0 +1,50 @@
+{
+ "src": "https://www.instagram.com/reel/DfmwSTxhQ_T/",
+ "name": "Pixel Missile Explainer",
+ "notes": {
+  "hook_by_second": "0: Title card. 1: Rocket up. 2: Missile side view.",
+  "script_lines": [
+   "How missile works",
+   "Rocket drops off",
+   "Jet engine takes over",
+   "Flies low for hours",
+   "Matches hills to map",
+   "Camera matches photo",
+   "Pops up and dives",
+   "Explosion impact"
+  ],
+  "cut_times": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10,
+   12,
+   14
+  ],
+  "palette_hexes": [
+   "#0a0a2a",
+   "#ff9900",
+   "#00ffff",
+   "#ffffff",
+   "#888888"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax",
+   "morph",
+   "bounce"
+  ],
+  "kinetic_text": "Words appear in black boxes with colored highlights",
+  "sfx_and_music": "Synth background, mechanical clicks, explosion",
+  "why_viral": "Satisfying technical breakdown, retro aesthetic"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "Title card, rocket launch, pixel smoke",
+  "why": "Immediate topic clarity"
+ },
+ "script_structure": "hook > mechanism > flight > guidance > impact > cta",
+ "transcript": ""
+}

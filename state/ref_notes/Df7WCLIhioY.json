@@ -1,0 +1,49 @@
+{
+ "src": "https://www.instagram.com/reel/Df7WCLIhioY/",
+ "name": "Pixel Engine Mechanics",
+ "notes": {
+  "hook_by_second": [
+   "Engine spinning fast with title",
+   "Engine slows down",
+   "Slow-mo breakdown starts",
+   "Historical cylinder facts",
+   "Call to action link in bio"
+  ],
+  "script_lines": [
+   "How does a radial engine work?",
+   "At 2,000 RPM",
+   "WWI engine details",
+   "Jets took over"
+  ],
+  "cut_times": [
+   0,
+   2,
+   4,
+   6,
+   8,
+   10
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFD700",
+   "#FFFFFF",
+   "#333333",
+   "#888888"
+  ],
+  "motion_types": [
+   "rotation",
+   "slow-mo zoom",
+   "pixel animation"
+  ],
+  "kinetic_text": "boxed pixel text switches instantly",
+  "sfx_and_music": "engine rumble with chiptune background",
+  "why_viral": "combines nostalgia of retro pixels with satisfying mechanical education"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Engine spinning at high speed with text asking how it works",
+  "why": "Immediate visual action paired with a central mechanical question"
+ },
+ "script_structure": "hook > slow-mo breakdown > historical facts > real speed loop",
+ "transcript": ""
+}

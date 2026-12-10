@@ -1,0 +1,70 @@
+{
+ "psychology": {
+  "emotional_trigger": "Mechanical curiosity",
+  "curiosity_gap": "Why does the sound happen?",
+  "open_loop": "How exhaust pipes create sound",
+  "payoff_timing": "Mid-video explanation reveal",
+  "retention_mechanics": "Visual engine simulation with slow-mo",
+  "social_proof": "Detailed technical accuracy",
+  "shareable_because": "Satisfying engineering visualization"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated engine cutaway with bold question text and high RPM ticker",
+  "why": "Immediate visual action combined with a compelling technical question"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut"
+  ],
+  "speed_ramps": "Variable slow-mo vs real speed",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Static retro text boxes"
+ },
+ "graphics": {
+  "layout": "Centered 3D engine model with HUD overlays",
+  "type_treatment": "Pixelated boxed callouts",
+  "palette_mood": "Retro arcade technical"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Flat studio lighting",
+  "stop_motion_feel": false,
+  "depth": "Layered 2D isometric depth"
+ },
+ "sound": {
+  "music": "Lo-fi synth beats",
+  "sfx": "Engine revs and bangs",
+  "voice": "Authoritative narration"
+ },
+ "script_structure": "hook > mechanism > slow_mo > explanation > payoff > loop",
+ "camera": "Fixed isometric perspective",
+ "caption_style": "Retro terminal text boxes",
+ "id": "ref-DgINKMTxm68",
+ "name": "Engine Mechanics Breakdown",
+ "colors": {
+  "bg": "#12141F",
+  "accent": "#FFCC00",
+  "text": "#FFFFFF",
+  "extra": [
+   "#3B5998",
+   "#FF4500",
+   "#1E1E1E"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Courier New"
+ },
+ "easing": [
+  "power2.inOut"
+ ],
+ "pace": "Medium-fast rhythmic cutting",
+ "signature": [
+  "Retro pixel UI",
+  "Engine cross-section",
+  "Technical breakdown"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DgINKMTxm68/"
+}

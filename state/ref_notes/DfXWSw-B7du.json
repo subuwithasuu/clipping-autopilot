@@ -1,0 +1,50 @@
+{
+ "src": "https://www.instagram.com/reel/DfXWSw-B7du/",
+ "name": "Retro Engine Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "Question title appears over rotary engine",
+   "RPM gauge activates",
+   "Slow-mo mode toggles on",
+   "Chambers explained",
+   "Engine revs to max speed"
+  ],
+  "script_lines": [
+   "How does a rotary engine work?",
+   "No pistons: a triangle spins off center",
+   "3 sealed chambers, 3 jobs at once",
+   "Bangs blur into the rotary's buzz",
+   "Now floor it"
+  ],
+  "cut_times": [
+   0,
+   1.2,
+   2.5,
+   4.0,
+   5.5
+  ],
+  "palette_hexes": [
+   "#121225",
+   "#FFE552",
+   "#FFFFFF",
+   "#E85353",
+   "#3D3D61"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "speed ramp",
+   "gauge rotation",
+   "typewriter text"
+  ],
+  "kinetic_text": "instant boxed text snaps",
+  "sfx_and_music": "engine rumble matching RPM counter",
+  "why_viral": "combines nostalgia of pixel art with deeply satisfying mechanical breakdown speed ramping"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Pixelated rotary engine diagram appears with retro UI text asking how it works",
+  "why": "Immediate visual clarity paired with a central engineering question captures attention instantly"
+ },
+ "script_structure": "hook > mechanism > slow-mo breakdown > speed ramp > peak RPM payoff",
+ "transcript": ""
+}

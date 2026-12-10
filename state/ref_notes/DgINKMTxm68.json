@@ -1,0 +1,51 @@
+{
+ "src": "https://www.instagram.com/reel/DgINKMTxm68/",
+ "name": "Engine Mechanics Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "Question text appears over engine",
+   "RPM meter spikes to 7000",
+   "Slow-mo transition triggers",
+   "Pistons begin firing sequence",
+   "Exhaust pipe comparison shown"
+  ],
+  "script_lines": [
+   "Why does this engine rumble?",
+   "At high RPM, explosions happen rapidly.",
+   "Opposed pistons balance each other out.",
+   "Exhaust pipes have different lengths.",
+   "Pulses arrive in pairs creating the sound."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0",
+   "4.5",
+   "6.0",
+   "7.5",
+   "9.0"
+  ],
+  "palette_hexes": [
+   "#12141F",
+   "#FFCC00",
+   "#FFFFFF",
+   "#3B5998",
+   "#FF4500"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "slow-mo ramp",
+   "rotation"
+  ],
+  "kinetic_text": "Hard appearance in retro boxes",
+  "sfx_and_music": "Piston impacts synced with audio bangs",
+  "why_viral": "Combines niche engineering knowledge with highly satisfying retro pixel art visualization"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated engine cutaway with bold question text and high RPM ticker",
+  "why": "Immediate visual action combined with a compelling technical question"
+ },
+ "script_structure": "hook > mechanism > slow_mo > explanation > payoff > loop",
+ "transcript": ""
+}

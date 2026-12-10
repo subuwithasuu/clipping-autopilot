@@ -1,0 +1,66 @@
+{
+ "src": "https://www.instagram.com/reel/Dfr5Q73BsNS/",
+ "name": "2-Stroke Engine Lab",
+ "notes": {
+  "hook_by_second": [
+   "0: Title card How does a two stroke engine work",
+   "1: Piston at 9000 RPM real speed",
+   "2: Slow-mo starts piston opens ports",
+   "3: Fuel plus air enters cylinder",
+   "4: Mixture squeezed on top"
+  ],
+  "script_lines": [
+   "How does a two stroke engine work",
+   "At nine thousand rpm one hundred fifty bangs a second",
+   "No valves the piston opens and shuts the ports",
+   "Fuel plus air in",
+   "Two strokes equals one turn a bang every turn",
+   "Squeezed on top",
+   "Exhaust out",
+   "The oil in two stroke fuel oils the spinning crank",
+   "The bangs blur into the two stroke scream",
+   "Idle twenty five bangs a second",
+   "Rev it yourself in two stroke lab",
+   "Games full soundtrack link in bio"
+  ],
+  "cut_times": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "palette_hexes": [
+   "#1a1a2e",
+   "#ff4d00",
+   "#ffff00",
+   "#00ff00",
+   "#ffffff",
+   "#333333"
+  ],
+  "motion_types": [
+   "piston reciprocation",
+   "particle flow",
+   "speed ramp",
+   "text pop",
+   "RPM meter fill"
+  ],
+  "kinetic_text": "Words pop in pixel boxes with yellow fill and black outline",
+  "sfx_and_music": "Engine revving, combustion pops, synth background",
+  "why_viral": "Satisfying mechanical loop with clear educational payoff"
+ },
+ "hook": {
+  "formula": "secret_reveal",
+  "first_3s": "Title card asking how engine works, piston moving fast",
+  "why": "Immediate technical mystery with visual proof"
+ },
+ "script_structure": "hook > mechanism breakdown > speed ramp > lab promo > loop",
+ "transcript": ""
+}

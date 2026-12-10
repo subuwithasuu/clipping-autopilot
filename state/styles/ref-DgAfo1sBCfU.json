@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity and awe",
+  "curiosity_gap": "Why does an F1 engine scream differently than a normal car?",
+  "open_loop": "Demonstrating internal mechanics at 19,000 RPM",
+  "payoff_timing": "Mid-video explosion breakdown at 4 seconds",
+  "retention_mechanics": "Fast visual pacing with voxel 3D cutaways and animated labels",
+  "social_proof": "High engagement mechanics via niche engineering appeal",
+  "shareable_because": "Satisfying visual explanation of complex mechanical physics"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Voxel F1 engine running at high speed with bold text asking why it screams.",
+  "why": "Instantly poses an intriguing question combined with high-contrast retro aesthetics."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "linear"
+  ],
+  "speed_ramps": "Shifts between real speed and extreme slow-mo",
+  "transitions": "Hard cuts matched to audio beats",
+  "kinetic_type": "Pop-in typewriter text boxes with borders"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 pixel-art 3D simulation window with HUD overlays",
+  "type_treatment": "Boxed retro UI labels with drop shadows",
+  "palette_mood": "Dark arcade engineering simulation"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital voxel 3D",
+  "lighting": "flat retro studio lighting",
+  "stop_motion_feel": false,
+  "depth": "isometric 2.5D perspective"
+ },
+ "sound": {
+  "music": "synthwave engine hum drone",
+  "sfx": "high-pitched mechanical revs and explosions",
+  "voice": "none"
+ },
+ "script_structure": "hook > problem > slow-mo breakdown > mechanics explanation > payoff loop",
+ "camera": "Isometric fixed angle with simulated zoom and pan",
+ "caption_style": "Pixelated boxed headers changing dynamically",
+ "id": "ref-DgAfo1sBCfU",
+ "name": "Retro Engine Breakdown",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FFC53D",
+  "text": "#FFFFFF",
+  "extra": [
+   "#E54B4B",
+   "#4CA6FF",
+   "#2A2A2A"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Share Tech Mono"
+ },
+ "easing": [
+  "power2.out",
+  "linear"
+ ],
+ "pace": "Rapid cuts building into sustained slow-motion analysis",
+ "signature": [
+  "Voxel 3D breakdown",
+  "Retro UI HUD",
+  "Extreme slow-mo sync"
+ ],
+ "source": "reference reel https://www.instagram.com/reel/DgAfo1sBCfU/"
+}
