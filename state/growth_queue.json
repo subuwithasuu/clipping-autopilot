@@ -204,7 +204,7 @@
   "hook": "One free shipping order can kill three profitable sales.",
   "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261205-1535/reel.mp4",
   "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261205-1535/caption.txt",
-  "status": "post_failed",
+  "status": "ready",
   "created": "20261205-1535",
   "segments": [
    {
@@ -272,7 +272,7 @@
   "look": "clean_blue",
   "caption": "Do not let holiday shipping fees eat your hard-earned margins. Follow @scalemindsetdaily for one business idea a day.\n\nbusinessmath profitmargins smallbiztips ecommerce scalemindset",
   "uploaded": true,
-  "post_fails": 2
+  "post_fails": 0
  },
  {
   "id": "growth_20261205-1548",
@@ -280,7 +280,7 @@
   "hook": "Nintendo started by selling playing cards in 1889",
   "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261205-1548/reel.mp4",
   "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261205-1548/caption.txt",
-  "status": "post_failed",
+  "status": "ready",
   "created": "20261205-1548",
   "segments": [
    {
@@ -333,7 +333,7 @@
   "look": "clean_blue",
   "caption": "One pivot can change a century of business. Follow @scalemindsetdaily for one business idea a day.\n\nbusinessmindset entrepreneurship nintendo businesshistory startupstrategy",
   "uploaded": true,
-  "post_fails": 2
+  "post_fails": 0
  },
  {
   "id": "growth_20261206-1318",
@@ -341,7 +341,7 @@
   "hook": "Writing goals as if-then statements doubles execution.",
   "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261206-1318/reel.mp4",
   "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261206-1318/caption.txt",
-  "status": "post_failed",
+  "status": "ready",
   "created": "20261206-1318",
   "style": "hanazi",
   "segments": [
@@ -355,7 +355,7 @@
   "look": "clean_blue",
   "caption": "Structure your daily habits with conditional rules to eliminate friction. Follow @scalemindsetdaily for one business idea a day.\n\n#productivity #mindset #scalemindset #highperformance #businessgoals",
   "uploaded": true,
-  "post_fails": 2
+  "post_fails": 0
  },
  {
   "id": "growth_20261206-1349",
@@ -363,7 +363,7 @@
   "hook": "Why customers pay 63 percent more for custom products",
   "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261206-1349/reel.mp4",
   "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261206-1349/caption.txt",
-  "status": "post_failed",
+  "status": "ready",
   "created": "20261206-1349",
   "style": "ref-r7AvUOXrR7Q",
   "segments": [
@@ -422,6 +422,6 @@
   "look": "clean_blue",
   "caption": "When customers help build the solution, perceived value skyrockets. Here is how top brands use the IKEA Effect to lift margins. Follow @scalemindsetdaily for one business idea a day.\n\n#businessmindset #pricingstrategy #ikeaeffect #psychologyofsales #entrepreneurship",
   "uploaded": true,
-  "post_fails": 2
+  "post_fails": 0
  }
 ]
