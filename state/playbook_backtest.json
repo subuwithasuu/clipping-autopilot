@@ -251,5 +251,49 @@
     "fix": "Incorporate dynamic 3D depth scaling, vector path lines, or animated data counters instead of static centered text cards."
    }
   }
+ },
+ {
+  "at": "2026-12-10T05:09+00:00",
+  "script": 2,
+  "same_script_ab": {
+   "off": {
+    "total": 7.75,
+    "motion": 7.0,
+    "legibility": 8.0,
+    "composition": 8.0,
+    "polish": 8.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full"
+    ],
+    "fix": "Incorporate animated data particles or dynamic grid scaling in the background to elevate the motion score."
+   },
+   "on": {
+    "total": 7.0,
+    "motion": 6.0,
+    "legibility": 8.0,
+    "composition": 7.0,
+    "polish": 7.0,
+    "layouts": [
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full",
+     "kinetic_text",
+     "graphic_full"
+    ],
+    "fix": "Add dynamic scaling and particle effects to the data visualization elements in frames 2 and 6 to boost overall motion."
+   }
+  }
  }
 ]

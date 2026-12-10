@@ -268,5 +268,41 @@
   },
   "fix": "Incorporate more dynamic 3D scaling or animated vector elements to increase visual variety and prevent the layout from feeling repetitive.",
   "ref": "ref-fDa0DayIpsie"
+ },
+ {
+  "id": "ab_off",
+  "style": "none",
+  "at": "2026-12-10T05:02+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 7.75,
+  "reasons": {
+   "motion": "Good pace with dynamic transitions and animated text highlights, though some frames lack complex background particle movement.",
+   "legibility": "High-contrast white bold typography with highlighted accent words on dark background ensures effortless reading.",
+   "composition": "Balanced vertical layout centered around key kinetic phrases and visual counters, maintaining strong visual hierarchy.",
+   "polish": "Clean execution with consistent styling matching the benchmark dark blue financial theme and professional finish."
+  },
+  "fix": "Incorporate animated data particles or dynamic grid scaling in the background to elevate the motion score.",
+  "ref": "ref-wbp2XtRSSZk"
+ },
+ {
+  "id": "ab_on",
+  "style": "none",
+  "at": "2026-12-10T05:09+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.0,
+  "reasons": {
+   "motion": "Good use of animated chart elements and progress bars, though some frames rely on static text overlays.",
+   "legibility": "Bold white caps and yellow highlights ensure high contrast against the dark background.",
+   "composition": "Centered vertical layouts with clear focal points, though background grid pattern feels a bit generic.",
+   "polish": "Clean typography and consistent styling throughout, meeting standard professional finish expectations."
+  },
+  "fix": "Add dynamic scaling and particle effects to the data visualization elements in frames 2 and 6 to boost overall motion.",
+  "ref": "ref-wbp2XtRSSZk"
  }
 ]
