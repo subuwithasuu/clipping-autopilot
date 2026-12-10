@@ -427,6 +427,14 @@
    "next_action": "diagnose read the job summary",
    "to": "diagnose",
    "done": false
+  },
+  {
+   "at": "2026-12-10T12:33+00:00",
+   "stage": "publish",
+   "result": "posted growth_20261205-1535 (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {
