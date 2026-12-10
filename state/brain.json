@@ -213,7 +213,8 @@
    "result": "growth_20261210-0412 animation score 4.5/10 (weakest: motion)",
    "next_action": "animation: fix Consolidate text layers into a single centered kinetic typography track using bold white caps with power2.out easing.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 48471236499"
   },
   {
    "at": "2026-12-10T04:20+00:00",
@@ -221,6 +222,14 @@
    "result": "growth reel growth_20261210-0412",
    "next_action": "publish: post in a US window",
    "to": "publish",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T04:28+00:00",
+   "stage": "skip",
+   "result": "growth reel built nothing (run 48471236499)",
+   "next_action": "diagnose read the job summary",
+   "to": "diagnose",
    "done": false
   }
  ],
