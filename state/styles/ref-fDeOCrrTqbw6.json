@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Surprise at hidden tech capabilities",
+  "curiosity_gap": "How does app track traffic without cameras?",
+  "open_loop": "Explaining aggregate data processing",
+  "payoff_timing": "Middle of video at second 12",
+  "retention_mechanics": "Continuous 3D camera movement and callouts",
+  "social_proof": "Universal daily app usage",
+  "shareable_because": "Fascinating insider tech knowledge"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated 3D highway with app logo, text revealing hidden traffic detection",
+  "why": "Immediate bold claim combined with familiar app creates instant intrigue"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Subtle slow down during complex diagram zooms",
+  "transitions": "Smooth 3D camera fly-throughs",
+  "kinetic_type": "Word-by-word fade up in rounded black pill badges"
+ },
+ "graphics": {
+  "layout": "Isometric 3D mockups with floating UI callout lines",
+  "type_treatment": "Clean sans-serif inside dark rounded cards",
+  "palette_mood": "Minimalist tech explainer aesthetic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital 3d vectors",
+  "lighting": "flat ambient studio lighting",
+  "stop_motion_feel": false,
+  "depth": "layered 3d isometric parallax"
+ },
+ "sound": {
+  "music": "Lo-fi tech ambient background track",
+  "sfx": "Whooshes on camera moves, soft pops on callouts",
+  "voice": "Clear, authoritative narrative voiceover"
+ },
+ "script_structure": "hook > problem > mechanism > proof > payoff",
+ "camera": "Continuous smooth orbital 3D camera pan and zoom",
+ "caption_style": "Centered bottom pill badges, highlighted active words",
+ "id": "ref-fDeOCrrTqbw6",
+ "name": "App Algorithm Explained",
+ "colors": {
+  "bg": "#E5E5E0",
+  "accent": "#2684FF",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1C1D21",
+   "#34A853",
+   "#EA4335"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Fast-paced rhythmic cuts matching voiceover beats",
+ "signature": [
+  "Isometric 3D visuals",
+  "Pill badge subtitles",
+  "Floating pointer callouts"
+ ],
+ "source": "reference reel DeOCrrTqbw6.mp4"
+}

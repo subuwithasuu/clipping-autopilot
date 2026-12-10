@@ -1,4 +1,6 @@
 name: Reference reel intake
+# NOTE 2026-12-10: repo is PUBLIC, so third-party reel mp4s are never committed (state/ref_inbox is gitignored). Reels are downloaded AND analysed on the Mac
+# (REF_INBOX_ONLY=1 .venv/bin/python scripts/ref_intake.py run); only recipes/notes JSON are committed. This cloud job just seeds + handles non-Instagram links.
 # Owner drops reel links into state/ref_reels.txt (one per line). Free vision models turn each into a style recipe in state/styles/ref-*.json.
 # Also seeds recipes from the already-researched frames in state/refs/. Daily + manual.
 on:

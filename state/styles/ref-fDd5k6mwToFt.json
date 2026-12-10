@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe of extreme scale and precision",
+  "curiosity_gap": "Can surfaces really be made without a single misplaced atom?",
+  "open_loop": "How is such unimaginable flatness even physically possible?",
+  "payoff_timing": "Middle-to-late reveal of microscopic scale and Earth comparison",
+  "retention_mechanics": "Fast 3D cutaways and glowing visual light paths",
+  "social_proof": "High-tech industrial engineering context",
+  "shareable_because": "Mind-blowing microscopic engineering fact people want to repeat"
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Extreme close-up panning across a smooth metallic surface with bold centered text asking about atomic flatness",
+  "why": "Instantly triggers a high-stakes curiosity gap about the limits of physics and manufacturing"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power4.inOut"
+  ],
+  "speed_ramps": "Subtle speed ramps on camera zooms matching beat drops",
+  "transitions": "Smooth 3D cross-dissolves and rapid pan cuts",
+  "kinetic_type": "Highlighted word-by-word reveal centered in dark pill container"
+ },
+ "graphics": {
+  "layout": "Centered bottom caption pill with immersive 3D industrial render taking full frame",
+  "type_treatment": "Clean sans-serif bold white font inside dark grey rounded pill backdrop",
+  "palette_mood": "High-tech industrial sleek dark mode"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Polished metal and glass 3D render",
+  "lighting": "Studio volumetric rim lighting with glowing purple laser paths",
+  "stop_motion_feel": "Fluid digital 3D motion design",
+  "depth": "Multi-layered depth of field with macro zoom-ins"
+ },
+ "sound": {
+  "music": "Deep atmospheric ambient synth drone with subtle rhythmic pulse",
+  "sfx": "Crisp futuristic mechanical whooshes and subtle sci-fi hums",
+  "voice": "Authoritative, calm, clear British narrative voiceover"
+ },
+ "script_structure": "hook > introduction > mechanism > scale_proof > payoff",
+ "camera": "Macro tracking shots, 3D cross-section reveals, and dramatic scale comparisons",
+ "caption_style": "Centered single-line dynamic word highlighting in dark pill background",
+ "id": "ref-fDd5k6mwToFt",
+ "name": "Precision Engineering Explainer",
+ "colors": {
+  "bg": "#0B0F19",
+  "accent": "#9333EA",
+  "text": "#FFFFFF",
+  "extra": [
+   "#38BDF8",
+   "#1E293B",
+   "#10B981"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power4.inOut"
+ ],
+ "pace": "Fast-paced visual cuts synchronized with snappy voiceover delivery",
+ "signature": [
+  "Macro 3D cutaways",
+  "Atomic scale comparisons",
+  "Glowing light paths"
+ ],
+ "source": "reference reel Dd5k6mwToFt.mp4"
+}

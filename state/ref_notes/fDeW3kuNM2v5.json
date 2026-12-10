@@ -1,0 +1,53 @@
+{
+ "src": "DeW3kuNM2v5.mp4",
+ "name": "Phone Touch Science",
+ "notes": {
+  "hook_by_second": [
+   "Phone screen reacting to finger brush",
+   "Pen pressed hard with no reaction",
+   "Question about what it actually feels"
+  ],
+  "script_lines": [
+   "Your screen reacts to light touches but ignores pens.",
+   "What is it actually feeling?",
+   "It measures the electricity in your body.",
+   "Imagine trying to answer calls with gloves on.",
+   "Under the glass is a hidden grid of wires.",
+   "Every crossing holds a tiny electric charge.",
+   "Your body is salty water, so it conducts electricity."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0",
+   "4.5",
+   "6.0",
+   "8.0",
+   "10.0"
+  ],
+  "palette_hexes": [
+   "#121214",
+   "#FACC15",
+   "#FFFFFF",
+   "#38BDF8",
+   "#22C55E",
+   "#1E293B"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "macro dolly",
+   "grid pan",
+   "number counter"
+  ],
+  "kinetic_text": "Active word in white/blue box, others dim grey",
+  "sfx_and_music": "Subtle UI ticks on keyword highlights",
+  "why_viral": "Visualizes invisible technology with satisfying macro 3D graphics"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Finger gently touching screen, then heavy pen pressure failing, with text about screen reaction.",
+  "why": "Contrasts two familiar actions to instantly pose a physical puzzle."
+ },
+ "script_structure": "hook > problem > animation breakdown > payoff > loop",
+ "transcript": ""
+}

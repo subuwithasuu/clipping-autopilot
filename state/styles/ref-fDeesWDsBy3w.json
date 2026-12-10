@@ -1,0 +1,74 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe at geopolitical absurdity",
+  "curiosity_gap": "Which side actually wins the math?",
+  "open_loop": "Can cheap drones overwhelm expensive defenses?",
+  "payoff_timing": "Delivered at midpoint twists and final conclusion",
+  "retention_mechanics": "Visual scale comparisons and escalating stakes",
+  "social_proof": "Citing Pentagon and defense contractors",
+  "shareable_because": "Simplifies complex warfare into relatable economics"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "Explosion animation hits screen while narrator states missile cost",
+  "why": "Immediate high-impact visual combined with staggering financial figures creates instant hook"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power1.inOut",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Subtle slow down during statistic reveals",
+  "transitions": "Match cuts and smooth vector panning",
+  "kinetic_type": "Fade-up word by word with accent color highlights"
+ },
+ "graphics": {
+  "layout": "Minimalist vector infographics on textured dark background",
+  "type_treatment": "Newspaper style callout boxes with serif headers",
+  "palette_mood": "Somber, analytical, journalistic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital vector art",
+  "lighting": "flat ambient with vignette",
+  "stop_motion_feel": "clean vector animation",
+  "depth": "2.5D parallax layers"
+ },
+ "sound": {
+  "music": "Low ambient drone building tension",
+  "sfx": "Whooshes, subtle impact thuds, UI clicks",
+  "voice": "Authoritative British documentary narration"
+ },
+ "script_structure": "hook > escalation > comparison > twist > loop",
+ "camera": "Smooth vertical pan and zoom tracking vectors",
+ "caption_style": "Centered serif white text with highlighted red keywords",
+ "id": "ref-fDeesWDsBy3w",
+ "name": "Cost Comparison Explainer",
+ "colors": {
+  "bg": "#1A1714",
+  "accent": "#C84B31",
+  "text": "#F5F2EB",
+  "extra": [
+   "#E8DCC4",
+   "#8C7B6B",
+   "#3D352E"
+  ]
+ },
+ "fonts": {
+  "head": "Playfair Display",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power1.inOut",
+  "back.out(1.7)"
+ ],
+ "pace": "Methodical, perfectly synced to narration beats",
+ "signature": [
+  "Minimal vector maps",
+  "Financial comparison cards",
+  "Serif kinetic typography"
+ ],
+ "source": "reference reel DeesWDsBy3w.mp4"
+}

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity and wonder",
+  "curiosity_gap": "Why fly cross-country packages through Memphis?",
+  "open_loop": "The hub-and-spoke routing explanation",
+  "payoff_timing": "Mid-video explanation after hook",
+  "retention_mechanics": "Fast 3D camera sweeps and visual data",
+  "social_proof": "Relatable student cat-feeding plea",
+  "shareable_because": "Fascinating hidden fact about daily logistics"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Planes descending over America at night with mysterious question overlay",
+  "why": "Asks an intriguing question about a ubiquitous everyday service"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Variable push into 3D maps",
+  "transitions": "Seamless 3D camera pan and zoom",
+  "kinetic_type": "Word-by-word highlight pop"
+ },
+ "graphics": {
+  "layout": "Centered 3D isometric simulation",
+  "type_treatment": "Clean sans-serif with pill badges",
+  "palette_mood": "Midnight tech documentary"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D vectors",
+  "lighting": "Cinematic volumetric spotlights",
+  "stop_motion_feel": "Smooth digital motion",
+  "depth": "Multi-layer parallax 3D space"
+ },
+ "sound": {
+  "music": "Lo-fi ambient documentary beat",
+  "sfx": "Whooshes, clicks, plane landings",
+  "voice": "Clear neutral explanatory voiceover"
+ },
+ "script_structure": "hook > problem > proof > interruption > payoff > loop",
+ "camera": "Dynamic 3D orbital camera moves",
+ "caption_style": "Top-aligned centered bold white subtitles",
+ "id": "ref-fDexMjAOAEDj",
+ "name": "Logistics Mystery Breakdown",
+ "colors": {
+  "bg": "#0B1026",
+  "accent": "#FFB84D",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF4D88",
+   "#26C6DA",
+   "#1E2238"
+  ]
+ },
+ "fonts": {
+  "head": "Outfit",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Rapid cuts every 2-3 seconds",
+ "signature": [
+  "Animated 3D data viz",
+  "Quirky creator interruption",
+  "Satisfying visual payoff"
+ ],
+ "source": "reference reel DexMjAOAEDj.mp4"
+}

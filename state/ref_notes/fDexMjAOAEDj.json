@@ -1,0 +1,55 @@
+{
+ "src": "DexMjAOAEDj.mp4",
+ "name": "Logistics Mystery Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "0s: Planes descending over US map",
+   "1s: Question text fades in",
+   "2s: Reveal Memphis hub city",
+   "3s: Package scan close-up",
+   "4s: Counter numbers ticking"
+  ],
+  "script_lines": [
+   "Planes land in Memphis at night",
+   "Packages sort across miles of belts",
+   "Planes depart before dawn",
+   "Why detour through Memphis?",
+   "Student cat feeding pause",
+   "Hub and spoke routing explained"
+  ],
+  "cut_times": [
+   0,
+   2,
+   5,
+   8,
+   12,
+   16,
+   20,
+   25
+  ],
+  "palette_hexes": [
+   "#0B1026",
+   "#FFB84D",
+   "#FFFFFF",
+   "#FF4D88",
+   "#26C6DA",
+   "#1E2238"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax",
+   "bounce"
+  ],
+  "kinetic_text": "Active highlight on spoken keyword",
+  "sfx_and_music": "Subtle swooshes matching camera movement",
+  "why_viral": "Combines hyper-satisfying 3D logistics animation with an unexpected humorous creator interruption"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Planes descending over America at night with mysterious question overlay",
+  "why": "Asks an intriguing question about a ubiquitous everyday service"
+ },
+ "script_structure": "hook > problem > proof > interruption > payoff > loop",
+ "transcript": ""
+}

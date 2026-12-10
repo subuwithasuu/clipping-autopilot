@@ -28,7 +28,7 @@ graphics {{layout, type_treatment, palette_mood}},
 craft {{applies (true only if it is paper-craft/clay/stop-motion/physical-material look), material, lighting, stop_motion_feel, depth}},
 sound {{music, sfx, voice}}, script_structure (beats in order, e.g. "hook > problem > proof > payoff > loop"),
 camera, pace (cut rhythm), caption_style, signature (3 short phrases),
-notes {{hook_by_second [what is said/shown each second of the first 5], script_lines [every spoken line in order, from the transcript], cut_times [seconds of each cut/beat], palette_hexes [5-8 #RRGGBB seen], motion_types [each distinct motion: e.g. zoom punch, whip pan, parallax, morph, bounce, wipe], kinetic_text (how words appear/animate), sfx_and_music, why_viral}}.
+notes {{hook_by_second [what is said/shown each second of the first 5], script_lines [every spoken line in order as a SHORT PARAPHRASE, <=12 words each, never verbatim: this repo is public], cut_times [seconds of each cut/beat], palette_hexes [5-8 #RRGGBB seen], motion_types [each distinct motion: e.g. zoom punch, whip pan, parallax, morph, bounce, wipe], kinetic_text (how words appear/animate), sfx_and_music, why_viral}}.
 Keep every value under 25 words (script_lines may be longer)."""
 
 
@@ -89,7 +89,7 @@ def analyse(rid: str, frames: list, tr: str, src: str) -> Path:
            "id": f"ref-{rid}", "name": j.get("name", rid), "colors": c, "fonts": j.get("fonts", {}), "easing": anim.get("easing", []) if isinstance(anim, dict) else [],
            "pace": j.get("pace", ""), "signature": j.get("signature", []), "source": f"reference reel {src}"}
     nd = ROOT / "state" / "ref_notes"; nd.mkdir(parents=True, exist_ok=True)                 # per-reel notes: read one by one by scripts/style_bible.py
-    (nd / f"{rid}.json").write_text(json.dumps({"src": src, "name": j.get("name"), "notes": j.get("notes", {}), "hook": j.get("hook"), "script_structure": j.get("script_structure"), "transcript": tr[:1500]}, indent=1))
+    (nd / f"{rid}.json").write_text(json.dumps({"src": src, "name": j.get("name"), "notes": j.get("notes", {}), "hook": j.get("hook"), "script_structure": j.get("script_structure"), "transcript": ""}, indent=1))
     STYLES.mkdir(parents=True, exist_ok=True)
     out = STYLES / f"ref-{rid}.json"
     out.write_text(json.dumps(rec, indent=1))
@@ -100,13 +100,17 @@ def analyse(rid: str, frames: list, tr: str, src: str) -> Path:
 
 
 def run() -> int:
+    global DONE
+    inbox_only = bool(os.environ.get("REF_INBOX_ONLY"))            # Mac: analyse the downloaded files only, never download; own done file (the fetch job rewrites ref_done.json)
+    if inbox_only:
+        DONE = ROOT / "state" / "ref_inbox_done.json"
     done = json.loads(DONE.read_text()) if DONE.exists() else {}
     f = ROOT / "state" / "ref_reels.txt"
     urls = [ln.split("#")[0].strip() for ln in (f.read_text().splitlines() if f.exists() else [])]
     import sources
     n = 0
     inbox = ROOT / "state" / "ref_inbox"                         # fallback: owner drops mp4 files here (Mac helper commits state/ so the cloud sees them)
-    jobs = [(vid(u), u, None) for u in filter(None, urls) if allowed(u)]
+    jobs = [] if inbox_only else [(vid(u), u, None) for u in filter(None, urls) if allowed(u)]
     if inbox.exists():
         jobs += [(f"f{re.sub(r'[^A-Za-z0-9]', '', f.stem)[-12:]}", f.name, f) for f in sorted(inbox.glob("*.mp4")) if f.stat().st_size < 40_000_000]
     batch = int(os.environ.get("REF_BATCH") or 8)              # rate limits: a few reels per run, the rest on the next run (daily + on push)

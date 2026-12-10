@@ -1,0 +1,54 @@
+{
+ "src": "Dd5k6mwToFt.mp4",
+ "name": "Precision Engineering Explainer",
+ "notes": {
+  "hook_by_second": [
+   "0s: Extreme close-up of smooth surface, text 'Is it possible'",
+   "1s: Panning shot across metal curve, text 'to make a surface'",
+   "2s: Smooth camera glide, text 'so perfectly flat'",
+   "3s: Transition to complex machine interior render",
+   "4s: Glowing purple light paths activating inside machine"
+  ],
+  "script_lines": [
+   "Can we build surfaces with zero misplaced atoms?",
+   "This system focuses light to manufacture microchips.",
+   "It acts as a high-precision microchip printer.",
+   "Chips hold billions of microscopic transistors.",
+   "Every internal mirror must have flawless surfaces.",
+   "Any flaw ruins the projected light image.",
+   "This mirror deviates by less than a fraction of a nanometer."
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.5s",
+   "3.0s",
+   "4.5s",
+   "6.0s",
+   "7.5s",
+   "9.0s"
+  ],
+  "palette_hexes": [
+   "#0B0F19",
+   "#9333EA",
+   "#38BDF8",
+   "#FFFFFF",
+   "#1E293B"
+  ],
+  "motion_types": [
+   "Macro zoom-in",
+   "3D cross-section reveal",
+   "Camera pan",
+   "Scale comparison morph"
+  ],
+  "kinetic_text": "Centered single-line word reveal inside dark capsule mask",
+  "sfx_and_music": "Atmospheric synth pad with clean mechanical transitions",
+  "why_viral": "Combines ultra-high-end 3D visuals with mind-bending scale comparisons that make complex engineering instantly graspable"
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Extreme close-up panning across a smooth metallic surface with bold centered text asking about atomic flatness",
+  "why": "Instantly triggers a high-stakes curiosity gap about the limits of physics and manufacturing"
+ },
+ "script_structure": "hook > introduction > mechanism > scale_proof > payoff",
+ "transcript": ""
+}

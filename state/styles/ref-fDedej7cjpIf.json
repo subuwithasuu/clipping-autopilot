@@ -1,0 +1,75 @@
+{
+ "psychology": {
+  "emotional_trigger": "fascination",
+  "curiosity_gap": "how fast do smaller animals beat?",
+  "open_loop": "stacking animals until hummingbird",
+  "payoff_timing": "final animal reveal at 9s",
+  "retention_mechanics": "visual vertical stacking",
+  "social_proof": "channel handle at end",
+  "shareable_because": "surprising scale comparison"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "pixel art elephant on floating island under moonlight with 30 bpm text",
+  "why": "establishes quirky visual style and introduces base unit for scale"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "constant 1s per animal drop"
+  ],
+  "transitions": [
+   "pixel art vertical drop"
+  ],
+  "kinetic_type": [
+   "blocky typewriter fade"
+  ]
+ },
+ "graphics": {
+  "layout": "vertical centered stack",
+  "type_treatment": "pixelated monospace with outline",
+  "palette_mood": "nighttime retro arcade"
+ },
+ "craft": {
+  "applies": false,
+  "material": "pixel art digital",
+  "lighting": "moonlight glow",
+  "stop_motion_feel": "retro 8-bit game",
+  "depth": "2.5D parallax night sky"
+ },
+ "sound": {
+  "music": "chiptune ambient loop",
+  "sfx": "heartbeat thud per bpm",
+  "voice": "none"
+ },
+ "script_structure": "hook > elephant > human > cat > rabbit > mouse > hummingbird > loop",
+ "camera": "fixed static wide shot panning up",
+ "caption_style": "embedded pixel boxes",
+ "id": "ref-fDedej7cjpIf",
+ "name": "Animal Heart Rates",
+ "colors": {
+  "bg": "#12193b",
+  "accent": "#d33441",
+  "text": "#ffffff",
+  "extra": [
+   "#394578",
+   "#8b9bb4"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Press Start 2P"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "steady one-second intervals",
+ "signature": [
+  "pixel art stack",
+  "bpm counter",
+  "nighttime aesthetic"
+ ],
+ "source": "reference reel Dedej7cjpIf.mp4"
+}

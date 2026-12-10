@@ -1,0 +1,65 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity about everyday tech",
+  "curiosity_gap": "Why does a pen not work on touchscreens?",
+  "open_loop": "How does the phone grid map your finger?",
+  "payoff_timing": "Middle of video at science reveal",
+  "retention_mechanics": "Macro 3D cross-sections of phone internals",
+  "social_proof": "Relatable winter glove annoyance",
+  "shareable_because": "Explains a common mystery simply"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Finger gently touching screen, then heavy pen pressure failing, with text about screen reaction.",
+  "why": "Contrasts two familiar actions to instantly pose a physical puzzle."
+ },
+ "animation": {
+  "easing": "power2.inOut",
+  "speed_ramps": "Fast zoom into glass, slow pan across wire grid",
+  "transitions": "Seamless 3D camera dives and matches",
+  "kinetic_type": "Word-by-word highlight pop"
+ },
+ "graphics": {
+  "layout": "Centered 3D isometric cutaway model",
+  "type_treatment": "Clean sans-serif with active word highlight",
+  "palette_mood": "Dark tech schematic UI"
+ },
+ "craft": {
+  "applies": false,
+  "material": "3D render glass and metal",
+  "lighting": "Studio rim lighting with glow highlights",
+  "stop_motion_feel": false,
+  "depth": "High depth of field with macro layers"
+ },
+ "sound": {
+  "music": "Lo-fi tech ambient beat",
+  "sfx": "Subtle digital clicks and hums",
+  "voice": "Clear, calm educational narration"
+ },
+ "script_structure": "hook > problem > animation breakdown > payoff > loop",
+ "camera": "Macro dolly zoom into microscopic grid",
+ "caption_style": "Centered dynamic word-by-word highlight",
+ "id": "ref-fDeW3kuNM2v5",
+ "name": "Phone Touch Science",
+ "colors": {
+  "bg": "#121214",
+  "accent": "#FACC15",
+  "text": "#FFFFFF",
+  "extra": [
+   "#38BDF8",
+   "#22C55E"
+  ]
+ },
+ "fonts": {
+  "head": "Outfit",
+  "body": "Inter"
+ },
+ "easing": "power2.inOut",
+ "pace": "Medium-fast rhythmic cuts",
+ "signature": [
+  "Macro 3D cutaway",
+  "Dynamic word highlight",
+  "Tech mystery hook"
+ ],
+ "source": "reference reel DeW3kuNM2v5.mp4"
+}

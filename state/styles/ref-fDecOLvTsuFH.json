@@ -1,0 +1,74 @@
+{
+ "psychology": {
+  "emotional_trigger": "Fear of damaging expensive tech",
+  "curiosity_gap": "Why plugged-in batteries actually degrade",
+  "open_loop": "How chemical reactions lock lithium ions",
+  "payoff_timing": "Mid-video after molecular animation breakdown",
+  "retention_mechanics": "Fast 3D micro-animations of ion flow",
+  "social_proof": "Tech myth-busting format",
+  "shareable_because": "Solves a universal daily device anxiety"
+ },
+ "hook": {
+  "formula": "stop_doing",
+  "first_3s": "Laptop plugged in, text pops up: 'Stop keeping your laptop on the charger'",
+  "why": "Direct command targeting a universal habit creates immediate alarm and stops scrolling."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)",
+   "power1.inOut"
+  ],
+  "speed_ramps": "Subtle 1.2x punch on key noun drops",
+  "transitions": "Smooth 3D camera pans and matches",
+  "kinetic_type": "Pop-in word by word with scale bounce"
+ },
+ "graphics": {
+  "layout": "Vertical split with 3D animation top and avatar bottom",
+  "type_treatment": "Centered bold sans-serif with stroke and drop shadow",
+  "palette_mood": "High-contrast tech explainer dark mode"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Studio rim lighting on microscopic assets",
+  "stop_motion_feel": false,
+  "depth": "Multi-layer 3D parallax"
+ },
+ "sound": {
+  "music": "Lo-fi tech ambient beat with rising tension",
+  "sfx": "Whooshes, clicks, electric zaps, battery chimes",
+  "voice": "Clear energetic male voiceover with crisp compression"
+ },
+ "script_structure": "hook > myth_bust > mechanism > complication > solution",
+ "camera": "Dynamic 3D orbit and smooth zoom-ins",
+ "caption_style": "Centered dynamic highlight on current spoken word",
+ "id": "ref-fDecOLvTsuFH",
+ "name": "Battery Physics Explained",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#00E5FF",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FFB74D",
+   "#37474F",
+   "#E0E0E0"
+  ]
+ },
+ "fonts": {
+  "head": "Outfit",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)",
+  "power1.inOut"
+ ],
+ "pace": "Fast cuts every 2-3 seconds with steady voice cadence",
+ "signature": [
+  "Tech myth debunk",
+  "3D molecular breakdown",
+  "Actionable hardware advice"
+ ],
+ "source": "reference reel DecOLvTsuFH.mp4"
+}

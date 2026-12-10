@@ -1,0 +1,58 @@
+{
+ "src": "DecOLvTsuFH.mp4",
+ "name": "Battery Physics Explained",
+ "notes": {
+  "hook_by_second": [
+   "0s: Laptop on charger, text 'Stop keeping your laptop'",
+   "1s: Text 'on the charger all day.'",
+   "2s: Text 'You're destroying its battery.'",
+   "3s: Text 'Nope, that's completely outdated.'"
+  ],
+  "script_lines": [
+   "Stop keeping your laptop on the charger all day.",
+   "Nope, that's completely outdated.",
+   "To know what wears it out, see how it works.",
+   "Inside, lithium ions travel from anode to cathode.",
+   "Their electrons take a detour through your laptop.",
+   "That detour is your electric current.",
+   "Once ions make the trip, battery is at zero.",
+   "Plug it in, and they go back.",
+   "Side reactions grab lithium and lock it away."
+  ],
+  "cut_times": [
+   "0:00",
+   "0:02",
+   "0:04",
+   "0:07",
+   "0:10",
+   "0:13",
+   "0:16",
+   "0:19",
+   "0:22"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#00E5FF",
+   "#FFB74D",
+   "#E0E0E0",
+   "#37474F"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "3d camera pan",
+   "particle flow",
+   "scale bounce",
+   "thermal gradient shift"
+  ],
+  "kinetic_text": "Centered words scaling up on spoken beat",
+  "sfx_and_music": "Sub bass under hook, futuristic whooshes on 3D element reveals",
+  "why_viral": "Combines high-end 3D visual explanation with debunking a common everyday anxiety."
+ },
+ "hook": {
+  "formula": "stop_doing",
+  "first_3s": "Laptop plugged in, text pops up: 'Stop keeping your laptop on the charger'",
+  "why": "Direct command targeting a universal habit creates immediate alarm and stops scrolling."
+ },
+ "script_structure": "hook > myth_bust > mechanism > complication > solution",
+ "transcript": ""
+}

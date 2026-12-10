@@ -1,0 +1,58 @@
+{
+ "src": "DeOCrrTqbw6.mp4",
+ "name": "App Algorithm Explained",
+ "notes": {
+  "hook_by_second": [
+   "App logo and highway view appears",
+   "Camera zooms over traffic jam",
+   "Text explains lack of cameras",
+   "Question posed about tracking",
+   "GPS tracking explanation begins"
+  ],
+  "script_lines": [
+   "Platform detects traffic miles ahead without cameras or reports",
+   "How does it actually know?",
+   "Your phone constantly estimates location via GPS",
+   "Speed of location change is tracked",
+   "Single erratic phone data is ignored",
+   "Hundreds of phones grouped on road segments"
+  ],
+  "cut_times": [
+   "0:00",
+   "0:03",
+   "0:06",
+   "0:09",
+   "0:12",
+   "0:15",
+   "0:18",
+   "0:21",
+   "0:24",
+   "0:27",
+   "0:30"
+  ],
+  "palette_hexes": [
+   "#E5E5E0",
+   "#1C1D21",
+   "#2684FF",
+   "#34A853",
+   "#EA4335",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "isometric zoom",
+   "orbit pan",
+   "pointer line draw",
+   "pill badge fade"
+  ],
+  "kinetic_text": "Pill badges slide up with active word opacity pulse",
+  "sfx_and_music": "Subtle digital risers and click sounds on graphic reveals",
+  "why_viral": "Complex algorithms explained via intuitive 3D visualization"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated 3D highway with app logo, text revealing hidden traffic detection",
+  "why": "Immediate bold claim combined with familiar app creates instant intrigue"
+ },
+ "script_structure": "hook > problem > mechanism > proof > payoff",
+ "transcript": ""
+}

@@ -1,0 +1,48 @@
+{
+ "src": "Dedej7cjpIf.mp4",
+ "name": "Animal Heart Rates",
+ "notes": {
+  "hook_by_second": [
+   "0s: elephant 30 bpm",
+   "1s: human 60 bpm added",
+   "2s: cat 120 bpm added",
+   "3s: rabbit 240 bpm added"
+  ],
+  "script_lines": [
+   "Thank you. Thank you."
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.0s",
+   "2.0s",
+   "3.0s",
+   "4.0s",
+   "5.0s",
+   "6.0s",
+   "7.0s",
+   "8.0s"
+  ],
+  "palette_hexes": [
+   "#12193b",
+   "#394578",
+   "#8b9bb4",
+   "#ffffff",
+   "#d33441"
+  ],
+  "motion_types": [
+   "vertical drop",
+   "pulsing heart icon",
+   "text fade in"
+  ],
+  "kinetic_text": "instant block appearance",
+  "sfx_and_music": "low heartbeat thump synced to bpm",
+  "why_viral": "satisfying vertical stacking progression combined with shocking heart rate scale"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "pixel art elephant on floating island under moonlight with 30 bpm text",
+  "why": "establishes quirky visual style and introduces base unit for scale"
+ },
+ "script_structure": "hook > elephant > human > cat > rabbit > mouse > hummingbird > loop",
+ "transcript": ""
+}

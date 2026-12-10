@@ -1,0 +1,64 @@
+{
+ "src": "DeesWDsBy3w.mp4",
+ "name": "Cost Comparison Explainer",
+ "notes": {
+  "hook_by_second": [
+   "Explosion on screen, missile cost mentioned",
+   "Drone cost comparison pop-up appears",
+   "Question posed about who actually won",
+   "Warship value context introduced",
+   "Scale of drone swarm revealed"
+  ],
+  "script_lines": [
+   "That missile cost about two million dollars.",
+   "The drone it hit cost fifty thousand.",
+   "So who actually won this exchange?",
+   "Against a multibillion warship, it's a bargain.",
+   "But drones arrive by the hundred.",
+   "One missile buys forty of them.",
+   "You can still run out of interceptors first.",
+   "Both sides repeat this calculation nightly.",
+   "Lockheed built hundreds of new patriots.",
+   "Drones arriving match production numbers.",
+   "Both sides built a cheaper answer.",
+   "Interceptor drones changing the math again."
+  ],
+  "cut_times": [
+   0.0,
+   2.5,
+   4.8,
+   7.1,
+   9.4,
+   11.8,
+   14.2,
+   16.5,
+   18.9,
+   21.2,
+   23.5,
+   26.0
+  ],
+  "palette_hexes": [
+   "#1A1714",
+   "#F5F2EB",
+   "#C84B31",
+   "#E8DCC4",
+   "#3D352E"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "pan vector",
+   "parallax scroll",
+   "scale pop"
+  ],
+  "kinetic_text": "Bottom-third center-aligned fade-in with red word emphasis",
+  "sfx_and_music": "Subtle low rumble underneath crisp UI transition pops",
+  "why_viral": "Combines high-stakes global conflict with clean, easily digestible data visualization"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "Explosion animation hits screen while narrator states missile cost",
+  "why": "Immediate high-impact visual combined with staggering financial figures creates instant hook"
+ },
+ "script_structure": "hook > escalation > comparison > twist > loop",
+ "transcript": ""
+}
