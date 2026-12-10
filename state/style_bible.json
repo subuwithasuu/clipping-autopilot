@@ -324,89 +324,101 @@
   ]
  ],
  "rules": [
-  "Use high-contrast multi-color palettes: palette 'Cyber Neon' (#0A0C14 bg, #00FFCC, #FF3366, #3B82F6), 'Retro Arcade' (#121212 bg, #FFD700, #00FFFF, #FF4500), or 'Vibrant Tech' (#111111 bg, #4285F4, #34A853, #EA4335). Nev",
-  "Anchor every video with a fast 'zoom punch' (67% adoption) or 'whip pan' within the first 0.5 seconds to instantly capture attention.",
-  "Keep script lines punchy and short (max 7 words per line) with the hook deployed in the first 2 seconds following a hook > problem > proof > payoff > loop structure.",
-  "Animate kinetic text with sequential pop-ins, active keyword color changes, or sliding dark rounded rectangles with white sans-serif text.",
-  "Apply rapid motion transitions: 18% parallax, 9% bounce, 8% morph, and 6% slow-mo ramps to maintain continuous visual engagement.",
-  "Cut on a strict rhythm of 1.5 to 2.5 seconds per shot to match the aggregated 87-reel viral pacing standard.",
-  "Layer a subtle low-frequency bass hum or atmospheric digital drone underneath crisp mechanical UI clicks and tech sfx.",
-  "Deliver voiceovers at an accelerated, high-energy cadence with clean compression and zero dead air between lines.",
-  "Open an immediate narrative loop in the script hook (e.g. an unsolved mystery, technical puzzle, or high-stakes question) and resolve it in the final payoff.",
-  "Ensure all colorways incorporate a deep dark background (#000000 to #222538) paired with 3 to 5 saturated accent colors for maximum pop-culture contrast."
+  "Use high-contrast multi-color palettes from the studied set, never blue-only; apply recipes such as ref-3VMOZK0uzzg (#111111, #4285F4, #FFFFFF, #EA4335, #FBBC05, #34A853), ref-Df7XLnBjv7C (#000000, #FF00FF, #FFFFFF, #FF0",
+  "Drive visual momentum using the core motion vocabulary: primary 'zoom punch' for emphasis (67 instances), 'whip pan' for transitions (22 instances), and 'parallax' for depth (18 instances).",
+  "Animate text with kinetic pop-ins, typewriter reveals, or dark rounded rectangles sliding in with white sans-serif text and active keyword color changes or highlight pills.",
+  "Structure every script around a high-retention narrative arc: hook in the first 2 seconds, open loop, problem/mechanism, proof, and a final payoff or loop.",
+  "Keep script lines punchy and concise, averaging 5 to 10 words per line for rapid reading speed across 557+ read lines.",
+  "Pace the edits and cuts aggressively to match a 0.2 to 1.5 second interval, using zoom punches and scale pops to maintain high viewer retention.",
+  "Layer sound design with a subtle low bass hum or digital atmospheric hum combined with crisp UI click SFX and mechanical tech underscores.",
+  "Pair modern, fast-paced voiceover delivery directly with sequentially popping text or active keyword highlighting to synchronize audio and visual cues.",
+  "Incorporate nostalgic retro or pixel art aesthetics combined with clean engineering visualizations to maximize engagement in explainer and true-crime formats.",
+  "Never use plain or single-tone backgrounds; anchor every scene with deep dark foundations (#0A0C14, #121212, #000000) paired with vibrant neon or primary accent colors."
  ],
  "technique_catalogue": [
   {
-   "technique": "zoom punch",
-   "how_built": "Scale up an element from 0.8 to 1.0 using GSAP with transformOrigin center.",
-   "timing": "0.3s, power2.out, 0s",
-   "use_when": "To emphasize key moments or new topics."
+   "technique": "Zoom Punch",
+   "how_built": "Animate scale from 1.3 to 1 and opacity from 0 to 1 on a main container using GSAP.",
+   "timing": "duration 0.25s, power2.out, delay 0.0s",
+   "use_when": "Opening a scene or emphasizing a key focal shift."
   },
   {
-   "technique": "whip pan",
-   "how_built": "Animate translateX rapidly across the screen with severe motion blur filter.",
-   "timing": "0.4s, power2.inOut, 0.1s",
-   "use_when": "To transition between distinct scenes rapidly."
+   "technique": "Whip Pan",
+   "how_built": "Translate x from 100vw to 0 with heavy motion blur simulated via scaleX distortion.",
+   "timing": "duration 0.3s, power2.inOut, delay 0.0s",
+   "use_when": "Transitioning rapidly between two distinct conceptual panels."
   },
   {
-   "technique": "parallax layer",
-   "how_built": "Move background and foreground elements at varying speeds using mouse or scroll offsets.",
-   "timing": "0.8s, power1.inOut, 0s",
-   "use_when": "To add spatial depth to flat graphic compositions."
+   "technique": "Parallax Depth Layering",
+   "how_built": "Translate foreground, midground, and background elements at differing mouse or scroll speeds using GSAP ticker.",
+   "timing": "duration 1.2s, power1.inOut, delay 0.1s",
+   "use_when": "Creating immersive depth in flat vector motion graphics."
   },
   {
-   "technique": "elastic scale pop",
-   "how_built": "Scale element from zero past its target size and settle using an overshoot back easing.",
-   "timing": "0.5s, back.out(1.7), 0.05s",
-   "use_when": "To introduce playful UI cards or badge icons."
+   "technique": "Elastic Bounce Pop",
+   "how_built": "Scale element from 0 to 1 with an overshooting spring effect using GSAP back easing.",
+   "timing": "duration 0.5s, back.out(1.7), delay 0.05s",
+   "use_when": "Highlighting numbers, badges, or callout UI elements."
   },
   {
-   "technique": "smooth morph",
-   "how_built": "Tween SVG path data dynamically from one geometric shape into another.",
-   "timing": "0.6s, power3.inOut, 0s",
-   "use_when": "To seamlessly transform abstract icons into symbols."
+   "technique": "Morph Shape Transition",
+   "how_built": "Interpolate SVG path data 'd' attribute smoothly between two distinct vector states.",
+   "timing": "duration 0.8s, power3.inOut, delay 0.0s",
+   "use_when": "Visually transforming one icon or concept directly into another."
   },
   {
-   "technique": "speed ramp",
-   "how_built": "Accelerate playback or movement timing curve dynamically from slow motion to fast linear speed.",
-   "timing": "1.0s, expo.inOut, 0s",
-   "use_when": "To build cinematic tension before a drop."
+   "technique": "Speed Ramp Cut",
+   "how_built": "Sequence multiple quick scale and translation tweens shortening in duration to build momentum.",
+   "timing": "duration 0.15s, power4.inOut, delay 0.0s",
+   "use_when": "Dropping beats or accelerating fast-paced instructional reels."
   },
   {
-   "technique": "typewriter reveal",
-   "how_built": "Animate text container width or reveal character spans sequentially using a setInterval or timeline.",
-   "timing": "0.05s per char, linear, 0s",
-   "use_when": "To deliver punchy dialogue or technical definitions."
+   "technique": "Typewriter Reveal",
+   "how_built": "Animate CSS clip-path inset or character span opacities sequentially along a text string.",
+   "timing": "duration 0.04s per char, linear, delay staggered 0.03s",
+   "use_when": "Displaying code snippets, definitions, or conversational hooks."
   },
   {
-   "technique": "slide up reveal",
-   "how_built": "Translate element vertically from 100% down to 0% inside an overflow-hidden wrapper.",
-   "timing": "0.4s, power2.out, 0.1s",
-   "use_when": "To bring in titles and kinetic text lines cleanly."
+   "technique": "Active Pill Highlight",
+   "how_built": "Scale width and opacity of a background rounded rectangle div behind active text spans.",
+   "timing": "duration 0.3s, power2.out, delay 0.1s",
+   "use_when": "Karaoke-style captioning where spoken words require visual focus."
   },
   {
-   "technique": "highlight pill box",
-   "how_built": "Scale a rounded rectangle background div horizontally from width 0% behind target words.",
-   "timing": "0.3s, power2.inOut, 0.2s",
-   "use_when": "To draw immediate focus to active keywords in sentences."
+   "technique": "Isometric Pan",
+   "how_built": "Rotate container along X and Y axes while sliding position coordinates across an isometric grid.",
+   "timing": "duration 1.0s, power2.inOut, delay 0.2s",
+   "use_when": "Presenting architectural layouts, app interfaces, or data dashboards."
   },
   {
-   "technique": "isometric pan",
-   "how_built": "Rotate container along X and Y axes while translating position across an isometric grid.",
-   "timing": "1.2s, power2.inOut, 0s",
-   "use_when": "To showcase 3D product UI stacks or architectural layouts."
+   "technique": "Particle Flow Stream",
+   "how_built": "Animate multiple SVG circles along curved motion paths with randomized scale and fade values.",
+   "timing": "duration 2.0s, none, delay staggered 0.1s",
+   "use_when": "Background ambiance or showing data/energy transfer visually."
   },
   {
-   "technique": "particle flow",
-   "how_built": "Generate HTML5 canvas or SVG dots moving along randomized bezier paths with variable opacity.",
-   "timing": "2.0s, linear, 0s",
-   "use_when": "To create dynamic, high-energy background ambience."
+   "technique": "Slide Up Stagger",
+   "how_built": "Translate Y from 40px to 0 and fade opacity from 0 to 1 across grouped list items.",
+   "timing": "duration 0.4s, back.out, delay staggered 0.08s",
+   "use_when": "Listing features, steps, or bullet points dynamically."
   },
   {
-   "technique": "hard cut wipe",
-   "how_built": "Instantly switch opacity or toggle CSS display classes between successive container frames.",
-   "timing": "0.0s, none, 0s",
-   "use_when": "To match rapid beat drops in the background audio track."
+   "technique": "Scale Pop Badge",
+   "how_built": "Quickly scale element from zero past 1.1 back to 1 using elastic bounce physics.",
+   "timing": "duration 0.6s, elastic.out, delay 0.1s",
+   "use_when": "Drawing sudden attention to discounts, alerts, or new notifications."
+  },
+  {
+   "technique": "Page Slide Wipe",
+   "how_built": "Translate full-screen panel across viewport revealing underlying content using heavy ease.",
+   "timing": "duration 0.5s, expo.inOut, delay 0.0s",
+   "use_when": "Hard chapter changes or moving between macro sections in a reel."
+  },
+  {
+   "technique": "Boxed Pixel Switch",
+   "how_built": "Toggle visibility and step clip-path coordinates on retro monospace text blocks instantly.",
+   "timing": "duration 0.0s, none, delay 0.0s",
+   "use_when": "Retro UI designs, glitch effects, or terminal-style output displays."
   }
  ]
 }

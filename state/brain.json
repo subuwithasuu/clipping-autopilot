@@ -332,10 +332,46 @@
    "next_action": "publish: post in a US window",
    "to": "publish",
    "done": false
+  },
+  {
+   "at": "2026-12-10T08:21+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0442 animation score 8.25/10 (weakest: motion)",
+   "next_action": "animation: fix Add subtle scaling or parallax depth to the background grid elements to enhance immersion and dynamic visual motion.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T08:21+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0524 animation score 8.5/10 (weakest: motion)",
+   "next_action": "animation: fix Add smooth easing transitions between text card swaps to elevate motion quality further.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T08:21+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0530 animation score 7.0/10 (weakest: motion)",
+   "next_action": "animation: fix Add subtle scale or slide-in transitions to secondary subtitle lines to maintain continuous motion.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T08:22+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0546 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix add subtle ambient lighting effects to the 3D assets to increase visual depth",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
   "none": 1.0,
-  "hanazi": 0.96
+  "hanazi": 0.89,
+  "ref-fDa0DayIpsie": 1.1,
+  "ref-fDedej7cjpIf": 1.06,
+  "ref-6rNkFGbzBd4": 1.03,
+  "ref-fDcvVpQof2x": 1.07
  }
 }

@@ -1,40 +1,52 @@
 {
- "generated": "2026-12-06T13:30+00:00",
- "n_recipes": 14,
- "outliers_ranked": 3,
+ "generated": "2026-12-10T08:20+00:00",
+ "n_recipes": 106,
+ "outliers_ranked": 9,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 5.37,
+   "weight": 59.46,
    "example": "Viewer sees bold text 'HE CRACKED HER' with red circle pointing at CEO character"
   },
   {
-   "item": "secret_reveal",
-   "weight": 4.43,
-   "example": "House sits above dark hole"
-  },
-  {
    "item": "story_open_loop",
-   "weight": 4.27,
-   "example": "Hands unfold a paper craft showing an ambulance crash with dramatic text overlay."
+   "weight": 22.43,
+   "example": "Hands hold paper strip, title appears, happy panel"
   },
   {
-   "item": "WAIT... WHAT[eyes emoji][crying emoji] positioned at the very top center, remaining on screen for the duration of the hook.",
-   "weight": 2.72,
-   "example": ""
+   "item": "secret_reveal",
+   "weight": 9.43,
+   "example": "Title card, rocket launch, pixel smoke"
   },
   {
-   "item": "Single-word thematic title cards in uppercase bold font appearing mid-sentence ('JAIL', 'WATCHTOWER', 'BACKLIGHTING', 'PARANOIA', 'SOLITARY ",
-   "weight": 2.69,
-   "example": ""
+   "item": "direct_question",
+   "weight": 8.51,
+   "example": "Green man offers diamond to girl, she refuses"
   },
   {
-   "item": "No headline present.",
-   "weight": 2.61,
-   "example": ""
+   "item": "shock_fact",
+   "weight": 8.13,
+   "example": "cave exterior then dark interior"
+  },
+  {
+   "item": "contrarian",
+   "weight": 6.0,
+   "example": "Finger touches screen lightly while pen presses hard with text overlay"
   }
  ],
  "script_structures": [
+  {
+   "item": "hook > problem > twist > payoff",
+   "weight": 4.55
+  },
+  {
+   "item": "hook > setup > tragedy > payoff > loop",
+   "weight": 4.52
+  },
+  {
+   "item": "Hook > Choice A > Choice B > Consequence > Loop",
+   "weight": 4.51
+  },
   {
    "item": "hook > reveal > depth > payoff",
    "weight": 4.43
@@ -46,13 +58,13 @@
   {
    "item": "hook > escalation > conflict > resolution > loop",
    "weight": 4.27
-  },
-  {
-   "item": "hook > race progression > eliminations > winner finish > moral takeaway",
-   "weight": 1.0
   }
  ],
  "animation": [
+  {
+   "item": "Hard cuts",
+   "weight": 11.6
+  },
   {
    "item": "A count-up counter of numbers ticking aggressively from 1 to 35 in neon red with glitch animation when the number 35 is spoken.",
    "weight": 5.44
@@ -72,10 +84,6 @@
   {
    "item": "A realistic cat face with a growing digital bubblegum bubble that inflates to giant size and pops with colorful confetti particles.",
    "weight": 5.02
-  },
-  {
-   "item": "A microscopic cross-section of an artery that widens as a yellow nerve signal pulse hits it, flooding red blood cells into sponge-like chamb",
-   "weight": 4.75
   }
  ],
  "format": [
@@ -110,132 +118,140 @@
    "weight": 5.0
   },
   {
-   "item": "slow steady downward pan",
-   "weight": 4.43
+   "item": "fast cut rhythm",
+   "weight": 4.55
   },
   {
-   "item": "Fast cut rhythm with zero dead air",
-   "weight": 4.37
+   "item": "Fast cuts, scroll rhythm",
+   "weight": 4.52
   },
   {
-   "item": "Steady rhythm synchronized with paper fold reveals",
-   "weight": 4.27
+   "item": "Rapid cut rhythm",
+   "weight": 4.51
   }
  ],
  "craft": [
   {
+   "item": "Paper, cardstock",
+   "weight": 4.52
+  },
+  {
    "item": "Printed paper and cardstock",
    "weight": 4.27
+  },
+  {
+   "item": "Stop-motion style 3D claymation look",
+   "weight": 1.0
   }
  ],
  "psychology": {
   "emotional_trigger": [
    {
-    "item": "Wonder and mystery",
-    "weight": 4.43
+    "item": "fascination",
+    "weight": 8.0
    },
    {
-    "item": "Awe and curiosity about hidden success stories",
-    "weight": 4.37
+    "item": "forbidden love",
+    "weight": 4.55
    },
    {
-    "item": "Empathy for tragedy to triumph",
-    "weight": 4.27
+    "item": "Loss and nostalgia",
+    "weight": 4.52
    }
   ],
   "curiosity_gap": [
    {
-    "item": "What is under the house?",
-    "weight": 4.43
-   },
-   {
-    "item": "Teasing an unbelievable origin story immediately",
-    "weight": 4.37
-   },
-   {
     "item": "What happens next in the story?",
-    "weight": 4.27
+    "weight": 5.27
+   },
+   {
+    "item": "death falls in love",
+    "weight": 4.55
+   },
+   {
+    "item": "Will friend survive?",
+    "weight": 4.52
    }
   ],
   "open_loop": [
    {
-    "item": "How deep does it go?",
-    "weight": 4.43
+    "item": "will she die",
+    "weight": 4.55
    },
    {
-    "item": "Will the subject overcome massive early obstacles?",
-    "weight": 4.37
+    "item": "Story cut mid-scroll",
+    "weight": 4.52
    },
    {
-    "item": "Unfolding paper reveals next scene",
-    "weight": 4.27
+    "item": "Will he regret it?",
+    "weight": 4.51
    }
   ],
   "payoff_timing": [
    {
-    "item": "Final floor reveal",
-    "weight": 4.43
+    "item": "End of reel",
+    "weight": 5.51
    },
    {
-    "item": "Delivered at the final climax of the narrative",
-    "weight": 4.37
+    "item": "story conclusion",
+    "weight": 4.55
    },
    {
-    "item": "Final frame emotional resolution",
-    "weight": 4.27
+    "item": "End of strip",
+    "weight": 4.52
    }
   ],
   "retention_mechanics": [
    {
-    "item": "Progressive depth reveal",
-    "weight": 4.43
+    "item": "red arrow cue",
+    "weight": 4.55
    },
    {
-    "item": "Rapid visual shifts and dynamic character expressions",
-    "weight": 4.37
+    "item": "Vertical scroll pacing",
+    "weight": 4.52
    },
    {
-    "item": "Continuous manual paper transformation",
-    "weight": 4.27
+    "item": "Visual stakes escalation",
+    "weight": 4.51
    }
   ],
   "social_proof": [
    {
-    "item": "1M views on small channel",
-    "weight": 4.43
+    "item": "millions of views",
+    "weight": 4.55
    },
    {
-    "item": "Leveraging famous billionaire brand recognition",
-    "weight": 4.37
+    "item": "High view count",
+    "weight": 4.52
    },
    {
-    "item": "High view count validation",
-    "weight": 4.27
+    "item": "High view count overlay",
+    "weight": 4.51
    }
   ],
   "shareable_because": [
    {
-    "item": "Impossible engineering fantasy",
-    "weight": 4.43
+    "item": "unexpected romance twist",
+    "weight": 4.55
    },
    {
-    "item": "Relatable underdog theme with surprising twists",
-    "weight": 4.37
+    "item": "Sad twist ending",
+    "weight": 4.52
    },
    {
-    "item": "Emotional storytelling appeals to universal themes",
-    "weight": 4.27
+    "item": "Relatable relationship debate",
+    "weight": 4.51
    }
   ]
  },
  "rules": [
-  "Open every reel with an immediate curiosity gap or secret reveal paired with a strong visual pointer to trap initial scrollers within the fi",
-  "Structure the script to move rigidly from hook to tension escalation, hitting a structural turning point before the final payoff to maintain",
-  "Incorporate high-energy animated data visualization elements like aggressive neon count-up counters or expanding vector path lines to anchor",
-  "Deploy single-word uppercase thematic title cards mid-sentence alongside persistent top-center emotional text overlays to reset viewer atten",
-  "Design the visual animation to reveal progressive depth or scale outward dynamically\u2014such as expanding 3D layouts or microscopic cross-secti",
-  "Engineer the core narrative around an open loop of extreme specificity, such as ticking distance counters or floor depths, to maximize the p",
-  "Trigger deep emotional and psychological engagement by pairing impossible engineering fantasies or underdog backstories with seamless visual",
-  "Zero out all dead air by utilizing a fast cut rhythm and multi-speaker punchline chains that synchronize visual pops and particles directly "
+  "Open every reel with a high-weight curiosity gap hook like bold text with a red circle indicator to capture initial viewer attention within ",
+  "Structure your script using the hook > problem > twist > payoff pattern to maintain structural tension and drive completion rates.",
+  "Maintain a rapid-fire pace with hard cuts every 1.5 seconds to prevent viewer drop-off and match short-form scroll rhythms.",
+  "Incorporate dynamic visual motion widgets like aggressively ticking neon red counters to anchor attention during key informational beats.",
+  "Utilize continuous open loops by cutting stories mid-scroll or phrasing unresolved questions to artificially inflate watch time via looping.",
+  "Trigger fascination and loss aversion by pairing visual stakes escalation with unexpected narrative twists at the end of the reel.",
+  "Employ animated environmental scaling, such as 3D structures expanding outward from a single focal point, to visually represent narrative pr",
+  "Format narratives around high-retention frameworks like rapid-fire multi-speaker punchline chains or animated history storytelling backed by"
  ]
 }

@@ -293,5 +293,41 @@
     "fix": "Incorporate animated vector path expansions and 3D depth scaling during scene transitions to elevate overall motion and visual dynamism."
    }
   }
+ },
+ {
+  "at": "2026-12-10T08:22+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261210-0442.mp4",
+    "phase": "after",
+    "total": 8.25,
+    "weakest": "motion",
+    "fix": "Add subtle scaling or parallax depth to the background grid elements to enhance immersion and dynamic visual motion."
+   },
+   {
+    "reel": "growth_20261210-0524.mp4",
+    "phase": "after",
+    "total": 8.5,
+    "weakest": "motion",
+    "fix": "Add smooth easing transitions between text card swaps to elevate motion quality further."
+   },
+   {
+    "reel": "growth_20261210-0530.mp4",
+    "phase": "after",
+    "total": 7.0,
+    "weakest": "motion",
+    "fix": "Add subtle scale or slide-in transitions to secondary subtitle lines to maintain continuous motion."
+   },
+   {
+    "reel": "growth_20261210-0546.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "add subtle ambient lighting effects to the 3D assets to increase visual depth"
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 7.94
  }
 ]
