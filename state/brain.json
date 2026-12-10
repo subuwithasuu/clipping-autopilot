@@ -187,7 +187,8 @@
    "result": "ab_off animation score 7.0/10 (weakest: legibility)",
    "next_action": "animation: fix Remove the redundant scrolling subtitle track at the bottom of the screen to eliminate overlapping text and clean up leg",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 48468835530"
   },
   {
    "at": "2026-12-10T04:02+00:00",
@@ -195,6 +196,15 @@
    "result": "ab_on animation score 5.0/10 (weakest: motion)",
    "next_action": "animation: fix Incorporate fast-paced zoom transitions and dynamic 3D depth scaling to break up the static card-like feel.",
    "to": "produce",
+   "done": true,
+   "closed_by": "growth run 48468835530"
+  },
+  {
+   "at": "2026-12-10T04:10+00:00",
+   "stage": "skip",
+   "result": "growth reel built nothing (run 48468835530)",
+   "next_action": "diagnose read the job summary",
+   "to": "diagnose",
    "done": false
   }
  ],
