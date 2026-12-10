@@ -225,7 +225,8 @@
    "result": "growth reel growth_20261210-0412",
    "next_action": "publish: post in a US window",
    "to": "publish",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-10T04:28+00:00",
@@ -250,7 +251,8 @@
    "result": "growth reel growth_20261210-0442",
    "next_action": "publish: post in a US window",
    "to": "publish",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-10T05:03+00:00",
@@ -301,7 +303,8 @@
    "result": "growth reel growth_20261210-0524",
    "next_action": "publish: post in a US window",
    "to": "publish",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-10T05:37+00:00",
@@ -318,7 +321,8 @@
    "result": "growth reel growth_20261210-0530",
    "next_action": "publish: post in a US window",
    "to": "publish",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-10T06:01+00:00",
@@ -335,7 +339,8 @@
    "result": "growth reel growth_20261210-0546",
    "next_action": "publish: post in a US window",
    "to": "publish",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-10T08:38+00:00",
@@ -368,7 +373,8 @@
    "result": "growth reel growth_20261210-0856",
    "next_action": "publish: post in a US window",
    "to": "publish",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-10T09:21+00:00",
@@ -393,7 +399,8 @@
    "result": "growth reel growth_20261210-0923",
    "next_action": "publish: post in a US window",
    "to": "publish",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-10T10:05+00:00",
@@ -410,7 +417,8 @@
    "result": "growth reel growth_20261210-0951",
    "next_action": "publish: post in a US window",
    "to": "publish",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-10T10:37+00:00",
