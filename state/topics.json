@@ -1,26 +1,28 @@
 [
  {
-  "name": "vlogmas",
-  "kind": "format",
+  "name": "grand theft auto 6",
+  "kind": "game",
   "keywords": [
-   "christmas vlog",
-   "holiday vlog",
-   "vlogmas",
-   "vlogmas 2026",
-   "vlogmas day"
+   "gta",
+   "gta 6",
+   "gta vi",
+   "jason",
+   "lucia",
+   "rockstar"
   ],
   "momentum": 7.0,
   "weeks_seen": 1,
   "this_week": 6
  },
  {
-  "name": "custom pc building & hardware",
-  "kind": "subject",
+  "name": "rtx 5090 & hardware cooling",
+  "kind": "product",
   "keywords": [
-   "gaming pc",
-   "pc build mistakes",
-   "pc building",
-   "rtx 3090",
+   "5090",
+   "cooling fan",
+   "gpu",
+   "graphics card",
+   "pc build",
    "rtx 5090"
   ],
   "momentum": 5.0,
@@ -28,155 +30,67 @@
   "this_week": 4
  },
  {
-  "name": "grand theft auto vi",
+  "name": "rainbow six siege",
   "kind": "game",
   "keywords": [
-   "grand theft auto 6",
-   "gta 6",
-   "gta 6 meme",
-   "gta vi",
-   "rockstar"
-  ],
-  "momentum": 4.0,
-  "weeks_seen": 1,
-  "this_week": 3
- },
- {
-  "name": "playstation 5",
-  "kind": "product",
-  "keywords": [
-   "playstation",
-   "playstation 5",
-   "ps5",
-   "ps5 pro"
-  ],
-  "momentum": 4.0,
-  "weeks_seen": 1,
-  "this_week": 3
- },
- {
-  "name": "car accident lawyer services",
-  "kind": "subject",
-  "keywords": [
-   "accident lawyer",
-   "automobile accident attorney",
-   "car wreck lawyer",
-   "injury attorney"
-  ],
-  "momentum": 4.0,
-  "weeks_seen": 1,
-  "this_week": 3
- },
- {
-  "name": "getafe vs valencia",
-  "kind": "event",
-  "keywords": [
-   "getafe",
-   "getafe vs valencia",
-   "la liga",
-   "valencia"
+   "fps",
+   "jynxzi",
+   "rainbow six",
+   "siege",
+   "wall hacker"
   ],
   "momentum": 3.0,
   "weeks_seen": 1,
   "this_week": 2
  },
  {
-  "name": "fortnite",
-  "kind": "game",
-  "keywords": [
-   "fortnite",
-   "fortnite 2",
-   "fortnite chapter",
-   "fortnite end event",
-   "fortnite event",
-   "fortnite live",
-   "fortnite season",
-   "fortnite skin",
-   "jonesy skin"
-  ],
-  "momentum": 2.0,
-  "weeks_seen": 2,
-  "this_week": 5
- },
- {
-  "name": "nfl inactives",
+  "name": "the mentalist",
   "kind": "subject",
   "keywords": [
-   "fantasy football",
-   "inactives",
-   "nfl",
-   "nfl inactives"
+   "cbs",
+   "jane",
+   "mentalist edit",
+   "patrick jane",
+   "the mentalist"
   ],
-  "momentum": 2.0,
+  "momentum": 3.0,
   "weeks_seen": 1,
-  "this_week": 1
+  "this_week": 2
  },
  {
-  "name": "schalke vs borussia dortmund",
-  "kind": "event",
+  "name": "playstation 5 pro",
+  "kind": "product",
   "keywords": [
-   "borussia dortmund",
-   "bundesliga",
-   "revierderby",
-   "schalke"
+   "console",
+   "playstation",
+   "ps5",
+   "ps5 pro",
+   "sony"
   ],
-  "momentum": 2.0,
+  "momentum": 3.0,
   "weeks_seen": 1,
-  "this_week": 1
+  "this_week": 2
  },
  {
-  "name": "denzel boston",
-  "kind": "person",
+  "name": "brazilian dance trend",
+  "kind": "meme",
   "keywords": [
-   "denzel boston",
-   "denzel boston stats",
-   "washington huskies"
+   "brazilian dance",
+   "couple dance",
+   "dance trend",
+   "jingle bell dance",
+   "shorts"
   ],
-  "momentum": 2.0,
+  "momentum": 3.0,
   "weeks_seen": 1,
-  "this_week": 1
- },
- {
-  "name": "charissa thompson",
-  "kind": "person",
-  "keywords": [
-   "charissa thompson",
-   "charissa thompson nfl",
-   "fox sports"
-  ],
-  "momentum": 2.0,
-  "weeks_seen": 1,
-  "this_week": 1
- },
- {
-  "name": "kelsey grammer",
-  "kind": "person",
-  "keywords": [
-   "frasier",
-   "kelsey grammer",
-   "kelsey grammer news"
-  ],
-  "momentum": 2.0,
-  "weeks_seen": 1,
-  "this_week": 1
- },
- {
-  "name": "overwatch 2",
-  "kind": "game",
-  "keywords": [
-   "hudson overwatch",
-   "overwatch",
-   "overwatch 2",
-   "overwatch hero"
-  ],
-  "momentum": 2.0,
-  "weeks_seen": 1,
-  "this_week": 1
+  "this_week": 2
  },
  {
   "name": "minecraft",
   "kind": "game",
   "keywords": [
+   "aphmau",
+   "block",
    "grian minecraft",
    "minecraft",
    "minecraft aphmau",
@@ -186,16 +100,17 @@
    "minecraft roleplay",
    "minecraft smp",
    "minecraft war",
-   "nether"
+   "mod"
   ],
-  "momentum": 1.2,
-  "weeks_seen": 2,
-  "this_week": 5
+  "momentum": 0.73,
+  "weeks_seen": 3,
+  "this_week": 3
  },
  {
   "name": "roblox",
   "kind": "game",
   "keywords": [
+   "blox",
    "brookhaven",
    "brookhaven roblox",
    "dress to impress",
@@ -205,10 +120,32 @@
    "roblox funny",
    "roblox funny moments",
    "roblox ragdoll",
-   "roblox simulator"
+   "roblox simulator",
+   "snowi"
   ],
-  "momentum": 0.5,
-  "weeks_seen": 2,
+  "momentum": 0.67,
+  "weeks_seen": 3,
+  "this_week": 2
+ },
+ {
+  "name": "fortnite",
+  "kind": "game",
+  "keywords": [
+   "battle royale",
+   "bungulate",
+   "first person",
+   "fortnite",
+   "fortnite 2",
+   "fortnite chapter",
+   "fortnite end event",
+   "fortnite event",
+   "fortnite live",
+   "fortnite season",
+   "fortnite skin",
+   "gaming"
+  ],
+  "momentum": 0.67,
+  "weeks_seen": 3,
   "this_week": 2
  }
 ]

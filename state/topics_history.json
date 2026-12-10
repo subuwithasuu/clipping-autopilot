@@ -114,10 +114,12 @@
  "roblox": {
   "weeks": {
    "2026-11-29": 5,
-   "2026-12-06": 2
+   "2026-12-06": 2,
+   "2026-12-10": 2
   },
   "kind": "game",
   "keywords": [
+   "blox",
    "brookhaven",
    "brookhaven roblox",
    "dress to impress",
@@ -127,18 +129,22 @@
    "roblox funny",
    "roblox funny moments",
    "roblox ragdoll",
-   "roblox simulator"
+   "roblox simulator",
+   "snowi"
   ],
-  "momentum": 0.5,
-  "weeks_seen": 2
+  "momentum": 0.67,
+  "weeks_seen": 3
  },
  "minecraft": {
   "weeks": {
    "2026-11-29": 4,
-   "2026-12-06": 5
+   "2026-12-06": 5,
+   "2026-12-10": 3
   },
   "kind": "game",
   "keywords": [
+   "aphmau",
+   "block",
    "grian minecraft",
    "minecraft",
    "minecraft aphmau",
@@ -148,10 +154,10 @@
    "minecraft roleplay",
    "minecraft smp",
    "minecraft war",
-   "nether"
+   "mod"
   ],
-  "momentum": 1.2,
-  "weeks_seen": 2
+  "momentum": 0.73,
+  "weeks_seen": 3
  },
  "thanksgiving & holiday season": {
   "weeks": {
@@ -246,10 +252,14 @@
  "fortnite": {
   "weeks": {
    "2026-11-29": 2,
-   "2026-12-06": 5
+   "2026-12-06": 5,
+   "2026-12-10": 2
   },
   "kind": "game",
   "keywords": [
+   "battle royale",
+   "bungulate",
+   "first person",
    "fortnite",
    "fortnite 2",
    "fortnite chapter",
@@ -258,10 +268,10 @@
    "fortnite live",
    "fortnite season",
    "fortnite skin",
-   "jonesy skin"
+   "gaming"
   ],
-  "momentum": 2.0,
-  "weeks_seen": 2
+  "momentum": 0.67,
+  "weeks_seen": 3
  },
  "winter storm & el ni\u00f1o weather": {
   "weeks": {
@@ -458,7 +468,7 @@
    "gta vi",
    "rockstar"
   ],
-  "momentum": 4.0,
+  "momentum": 0.25,
   "weeks_seen": 1
  },
  "playstation 5": {
@@ -472,7 +482,7 @@
    "ps5",
    "ps5 pro"
   ],
-  "momentum": 4.0,
+  "momentum": 0.25,
   "weeks_seen": 1
  },
  "vlogmas": {
@@ -487,7 +497,7 @@
    "vlogmas 2026",
    "vlogmas day"
   ],
-  "momentum": 7.0,
+  "momentum": 0.14,
   "weeks_seen": 1
  },
  "custom pc building & hardware": {
@@ -502,7 +512,7 @@
    "rtx 3090",
    "rtx 5090"
   ],
-  "momentum": 5.0,
+  "momentum": 0.2,
   "weeks_seen": 1
  },
  "car accident lawyer services": {
@@ -516,7 +526,7 @@
    "car wreck lawyer",
    "injury attorney"
   ],
-  "momentum": 4.0,
+  "momentum": 0.25,
   "weeks_seen": 1
  },
  "getafe vs valencia": {
@@ -530,7 +540,7 @@
    "la liga",
    "valencia"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "nfl inactives": {
@@ -544,7 +554,7 @@
    "nfl",
    "nfl inactives"
   ],
-  "momentum": 2.0,
+  "momentum": 0.5,
   "weeks_seen": 1
  },
  "schalke vs borussia dortmund": {
@@ -558,7 +568,7 @@
    "revierderby",
    "schalke"
   ],
-  "momentum": 2.0,
+  "momentum": 0.5,
   "weeks_seen": 1
  },
  "denzel boston": {
@@ -571,7 +581,7 @@
    "denzel boston stats",
    "washington huskies"
   ],
-  "momentum": 2.0,
+  "momentum": 0.5,
   "weeks_seen": 1
  },
  "charissa thompson": {
@@ -584,7 +594,7 @@
    "charissa thompson nfl",
    "fox sports"
   ],
-  "momentum": 2.0,
+  "momentum": 0.5,
   "weeks_seen": 1
  },
  "kelsey grammer": {
@@ -597,7 +607,7 @@
    "kelsey grammer",
    "kelsey grammer news"
   ],
-  "momentum": 2.0,
+  "momentum": 0.5,
   "weeks_seen": 1
  },
  "overwatch 2": {
@@ -611,7 +621,99 @@
    "overwatch 2",
    "overwatch hero"
   ],
-  "momentum": 2.0,
+  "momentum": 0.5,
+  "weeks_seen": 1
+ },
+ "grand theft auto 6": {
+  "weeks": {
+   "2026-12-10": 6
+  },
+  "kind": "game",
+  "keywords": [
+   "gta",
+   "gta 6",
+   "gta vi",
+   "jason",
+   "lucia",
+   "rockstar"
+  ],
+  "momentum": 7.0,
+  "weeks_seen": 1
+ },
+ "rainbow six siege": {
+  "weeks": {
+   "2026-12-10": 2
+  },
+  "kind": "game",
+  "keywords": [
+   "fps",
+   "jynxzi",
+   "rainbow six",
+   "siege",
+   "wall hacker"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1
+ },
+ "the mentalist": {
+  "weeks": {
+   "2026-12-10": 2
+  },
+  "kind": "subject",
+  "keywords": [
+   "cbs",
+   "jane",
+   "mentalist edit",
+   "patrick jane",
+   "the mentalist"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1
+ },
+ "rtx 5090 & hardware cooling": {
+  "weeks": {
+   "2026-12-10": 4
+  },
+  "kind": "product",
+  "keywords": [
+   "5090",
+   "cooling fan",
+   "gpu",
+   "graphics card",
+   "pc build",
+   "rtx 5090"
+  ],
+  "momentum": 5.0,
+  "weeks_seen": 1
+ },
+ "playstation 5 pro": {
+  "weeks": {
+   "2026-12-10": 2
+  },
+  "kind": "product",
+  "keywords": [
+   "console",
+   "playstation",
+   "ps5",
+   "ps5 pro",
+   "sony"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1
+ },
+ "brazilian dance trend": {
+  "weeks": {
+   "2026-12-10": 2
+  },
+  "kind": "meme",
+  "keywords": [
+   "brazilian dance",
+   "couple dance",
+   "dance trend",
+   "jingle bell dance",
+   "shorts"
+  ],
+  "momentum": 3.0,
   "weeks_seen": 1
  }
 }
