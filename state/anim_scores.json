@@ -272,37 +272,37 @@
  {
   "id": "ab_off",
   "style": "none",
-  "at": "2026-12-10T05:07+00:00",
-  "motion": 8.0,
-  "legibility": 9.0,
-  "composition": 8.0,
-  "polish": 9.0,
-  "total": 8.5,
+  "at": "2026-12-10T05:03+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.0,
   "reasons": {
-   "motion": "Strong pacing with clean cut transitions between graphic cards, kinetic text highlights, and diagram pop-ins.",
-   "legibility": "Bold white caps with high contrast against the dark background and clear highlighted key terms.",
-   "composition": "Centered vertical layout with balanced information hierarchy, clean spacing, and well-designed UI elements.",
-   "polish": "Professional finish, consistent color palette matching viral benchmarks, clean vector callouts, and no visible artifacts."
+   "motion": "Text updates frame by frame with clean kinetic cuts, but background and layout elements remain largely static without dynamic scale or particle effects.",
+   "legibility": "Bold white caps on dark gradient background provide high contrast and easy reading across all frames.",
+   "composition": "Centered text and balanced vertical framing follow standard vertical video best practices, though backgrounds feel slightly repetitive.",
+   "polish": "Clean typography and consistent styling, though basic vector icon and callout boxes lack advanced visual finish."
   },
-  "fix": "Enhance the depth and scaling animation of the diagrams (e.g., adding subtle vector path expansions) to match top-tier 3D outlier standards.",
+  "fix": "Add dynamic scaling or subtle particle effects to the background and introduce smooth easing transitions between text lines to elevate motion quality.",
   "ref": "ref-wbp2XtRSSZk"
  },
  {
   "id": "ab_on",
   "style": "none",
   "at": "2026-12-10T05:11+00:00",
-  "motion": 7.0,
+  "motion": 6.0,
   "legibility": 8.0,
-  "composition": 8.0,
+  "composition": 7.0,
   "polish": 7.0,
-  "total": 7.5,
+  "total": 7.0,
   "reasons": {
-   "motion": "Good variety of dynamic text cards, checkmarks, and data charts appearing across frames, though some transitions feel standard.",
-   "legibility": "Clear bold white and accented text with strong contrast against dark grid backgrounds, easily readable on mobile.",
-   "composition": "Balanced vertical layout with central focal points, proper padding, and logical positioning of titles and captions.",
-   "polish": "Clean aesthetic matching the dark blue/warm science theme, though minor alignment tweaks on caption lines would elevate it."
+   "motion": "Cuts are frequent and text pops on and off screen, but movement is limited mostly to simple text swaps rather than dynamic 3D depth or smooth vector path expansions.",
+   "legibility": "Bold white caps with high-contrast neon green highlights on a dark grid background make the text extremely easy to read across all frames.",
+   "composition": "Layouts follow a clean vertical hierarchy with primary text centered and secondary captions at the bottom, though some frames feel empty in the upper-middle space.",
+   "polish": "The aesthetic is cohesive with a dark teal and purple gradient mood matching current educational reels, though minor inconsistencies exist in text sizing between cards."
   },
-  "fix": "",
+  "fix": "Incorporate animated vector path expansions and 3D depth scaling during scene transitions to elevate overall motion and visual dynamism.",
   "ref": "ref-wbp2XtRSSZk"
  }
 ]
