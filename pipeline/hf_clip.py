@@ -43,8 +43,8 @@ SPK = {   # speaker frame: x, y, scale, radius, opacity
     "kinetic_text": (0, 0, 1, 0, 0), "pip": (735, 985, 0.29, 120, 1), "split": (0, 534, 1, 0, 1),
 }
 CAP = {   # captions: y, x shift, scale
-    "speaker_full": (1380, 0, 1), "speaker_card": (895, 0, 0.92), "graphic_full": (1390, 0, 1),
-    "kinetic_text": (1330, 0, 0.9), "pip": (1250, -175, 0.78), "split": (905, 0, 0.9),
+    "speaker_full": (1380, 0, 1), "speaker_card": (895, 0, 0.92), "graphic_full": (1290, 0, 1),
+    "kinetic_text": (1270, 0, 0.9), "pip": (1250, -175, 0.78), "split": (905, 0, 0.9),
 }
 
 CLIP_CSS = """
@@ -69,6 +69,7 @@ CLIP_CSS = """
 .kt .kw { display: inline-block; color: #f5f7fc; }
 .kt .kw.key { color: #60a5fa; }
 #caps { position: absolute; left: 0; top: 0; width: 1080px; transform-origin: 50% 0; }
+.o3 .big { display: none; }   /* clips already show the spoken word captions: no duplicate caption on 3D beats */
 .cap { position: absolute; left: 0; top: 0; width: 1080px; display: flex; justify-content: center; }
 .cap .row { display: flex; gap: 18px; font-family: LatoBlack; font-size: 66px; text-transform: uppercase; }
 .cap .cw { display: inline-block; padding: 4px 14px; border-radius: 14px; color: #fff; background-color: rgba(37,99,235,0);
