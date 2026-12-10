@@ -200,37 +200,37 @@
  {
   "id": "ab_off",
   "style": "none",
-  "at": "2026-12-10T03:38+00:00",
-  "motion": 6.0,
+  "at": "2026-12-10T03:42+00:00",
+  "motion": 4.0,
   "legibility": 8.0,
-  "composition": 7.0,
-  "polish": 7.0,
-  "total": 7.0,
+  "composition": 5.0,
+  "polish": 4.0,
+  "total": 5.25,
   "reasons": {
-   "motion": "Good kinetic text pops and word highlights, but lacks dynamic scaling or complex 3D visual depth across frames.",
-   "legibility": "Bold white caps and high contrast against the dark background make text extremely easy to read, following viral best practices.",
-   "composition": "Centered vertical layout is clean and focused, though the empty dark grid background feels repetitive and static across multiple frames.",
-   "polish": "Consistent styling and clean font choices, but lacks advanced data visualization elements or smooth multi-element transitions."
+   "motion": "The reel relies entirely on static card swaps with no camera movement, scaling, or kinetic easing between cuts.",
+   "legibility": "Text is large, high-contrast white bold caps set against a dark blue background, remaining easily readable.",
+   "composition": "Layout is repetitive and uninspired, featuring duplicate text layers stacked awkwardly at top and bottom without visual depth.",
+   "polish": "Basic styling with repetitive auto-captioning bugs (overlapping duplicate text elements at top and bottom of frames)."
   },
-  "fix": "Incorporate animated background data elements or expanding vector path lines to add visual depth and break the repetitive static grid layout.",
+  "fix": "Add dynamic scaling and smooth zoom transitions between frames while removing redundant bottom subtitle tracks to eliminate clutter.",
   "ref": "ref-wbp2XtRSSZk"
  },
  {
   "id": "ab_on",
   "style": "none",
-  "at": "2026-12-10T03:48+00:00",
-  "motion": 8.0,
+  "at": "2026-12-10T03:50+00:00",
+  "motion": 4.0,
   "legibility": 8.0,
-  "composition": 7.0,
-  "polish": 8.0,
-  "total": 7.75,
+  "composition": 5.0,
+  "polish": 5.0,
+  "total": 5.5,
   "reasons": {
-   "motion": "Strong kinetic text pop-ins and smooth card layout shifts across frames matching high-energy pacing.",
-   "legibility": "Bold white caps with contrasting blue highlights on dark backgrounds ensure excellent readability.",
-   "composition": "Layout uses centered text effectively, but some frames have overlapping text lines that clutter the lower third.",
-   "polish": "Clean vector graphics, consistent color palette, and professional typography styling throughout."
+   "motion": "Limited to basic text swapping and static placement between cuts without dynamic scale, particles, or easing variety.",
+   "legibility": "Bold white caps against dark blue background ensure high contrast and clear readability at a glance.",
+   "composition": "Monotonous centered text layout repeated across every single frame with empty upper/lower thirds.",
+   "polish": "Basic template look with repetitive subtitle duplication at the bottom; lacks professional polish and vector/3D depth elements."
   },
-  "fix": "Remove the duplicate redundant ticker text in the lower third to clean up composition and eliminate visual clutter.",
+  "fix": "Incorporate animated depth elements and dynamic scale-in transitions to break up the static centered text layout.",
   "ref": "ref-wbp2XtRSSZk"
  }
 ]

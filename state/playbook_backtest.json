@@ -158,41 +158,35 @@
   }
  },
  {
-  "at": "2026-12-10T03:48+00:00",
-  "script": 0,
+  "at": "2026-12-10T03:50+00:00",
+  "script": 3,
   "same_script_ab": {
    "off": {
-    "total": 7.0,
-    "motion": 6.0,
+    "total": 5.25,
+    "motion": 4.0,
     "legibility": 8.0,
-    "composition": 7.0,
-    "polish": 7.0,
+    "composition": 5.0,
+    "polish": 4.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
      "graphic_full",
-     "kinetic_text",
-     "graphic_full",
-     "graphic_full",
      "graphic_full",
      "graphic_full",
      "graphic_full",
      "graphic_full",
      "kinetic_text",
-     "graphic_full",
      "kinetic_text"
     ],
-    "fix": "Incorporate animated background data elements or expanding vector path lines to add visual depth and break the repetitive static grid layout."
+    "fix": "Add dynamic scaling and smooth zoom transitions between frames while removing redundant bottom subtitle tracks to eliminate clutter."
    },
    "on": {
-    "total": 7.75,
-    "motion": 8.0,
+    "total": 5.5,
+    "motion": 4.0,
     "legibility": 8.0,
-    "composition": 7.0,
-    "polish": 8.0,
+    "composition": 5.0,
+    "polish": 5.0,
     "layouts": [
-     "kinetic_text",
-     "graphic_full",
      "kinetic_text",
      "graphic_full",
      "kinetic_text",
@@ -203,7 +197,7 @@
      "graphic_full",
      "kinetic_text"
     ],
-    "fix": "Remove the duplicate redundant ticker text in the lower third to clean up composition and eliminate visual clutter."
+    "fix": "Incorporate animated depth elements and dynamic scale-in transitions to break up the static centered text layout."
    }
   }
  }
