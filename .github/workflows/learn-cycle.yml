@@ -13,8 +13,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/learn_cycle.py
+      - run: python3 scripts/view_targets.py || true
       - name: Save
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
-          git add state/learn_cycles.json state/learn_cycles.md state/styles
+          git add state/view_targets.json state/view_diagnosis.md state/learn_cycles.json state/learn_cycles.md state/styles
           git diff --cached --quiet || { git commit -qm "Learning loop cycle"; git pull -q --rebase -X theirs --autostash && git push -q; }
