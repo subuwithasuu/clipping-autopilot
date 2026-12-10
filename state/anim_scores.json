@@ -232,5 +232,23 @@
   },
   "fix": "Incorporate fast-paced zoom transitions and dynamic 3D depth scaling to break up the static card-like feel.",
   "ref": "ref-wbp2XtRSSZk"
+ },
+ {
+  "id": "growth_20261210-0412",
+  "style": "hanazi",
+  "at": "2026-12-10T04:20+00:00",
+  "motion": 4.0,
+  "legibility": 5.0,
+  "composition": 4.0,
+  "polish": 5.0,
+  "total": 4.5,
+  "reasons": {
+   "motion": "minimal movement restricted to static text swaps and basic circular counter fills without dynamic easing or scaling",
+   "legibility": "dual overlapping subtitle tracks create reading confusion with small secondary text at the bottom and large bold text in the center",
+   "composition": "empty upper and lower thirds with awkward dead space on the grid background and inconsistent text positioning",
+   "polish": "basic template aesthetic with generic dark grid and standard glowing blue circular elements lacking unique brand signature"
+  },
+  "fix": "Consolidate text layers into a single centered kinetic typography track using bold white caps with power2.out easing.",
+  "ref": "ref-wbp2XtRSSZk"
  }
 ]
