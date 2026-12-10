@@ -198,21 +198,39 @@
   "ref": "ref-sNnhc9MDX98"
  },
  {
-  "id": "growth_20261210-0335",
-  "style": "bauhaus",
-  "at": "2026-12-10T03:42+00:00",
-  "motion": 8.0,
-  "legibility": 9.0,
-  "composition": 8.0,
-  "polish": 9.0,
-  "total": 8.5,
+  "id": "ab_off",
+  "style": "none",
+  "at": "2026-12-10T03:39+00:00",
+  "motion": 5.0,
+  "legibility": 8.0,
+  "composition": 6.0,
+  "polish": 6.0,
+  "total": 6.25,
   "reasons": {
-   "motion": "Strong kinetic typography with smooth easing and active data visualization bars.",
-   "legibility": "Clear bold white caps against dark background with high contrast blue highlights.",
-   "composition": "Centered vertical layout adhering well to safe zones and focal hierarchy.",
-   "polish": "Clean professional finish with consistent styling and zero artifacts across frames."
+   "motion": "Basic text appearance/disappearance with minimal scale changes and simple hand-drawn accent lines in frame 4, lacking dynamic depth or complex easing.",
+   "legibility": "Strong contrast between bold white typography and the dark blue gridded background, with clear sizing and safe area placement.",
+   "composition": "Centered layout with consistent grid background and subtle vignetting, but feels repetitive and flat across frames without visual variety.",
+   "polish": "Clean typography and consistent color palette matching viral benchmarks, but features minor awkward text duplication and basic transition polish."
   },
-  "fix": "Integrate more dynamic 3D camera zoom cuts or particle effects to further enhance the kinetic depth.",
+  "fix": "Add dynamic zoom cuts and expanding 3D vector graphics to increase motion variety across frames.",
+  "ref": "ref-wbp2XtRSSZk"
+ },
+ {
+  "id": "ab_on",
+  "style": "none",
+  "at": "2026-12-10T03:46+00:00",
+  "motion": 5.0,
+  "legibility": 6.0,
+  "composition": 5.0,
+  "polish": 5.0,
+  "total": 5.25,
+  "reasons": {
+   "motion": "Basic text scaling and simple UI box transitions lack complex dynamic easing or depth effects.",
+   "legibility": "Main headings are clear and high-contrast, but duplicate overlapping caption bars create visual clutter at the bottom.",
+   "composition": "Centered vertical layout is clean, but relies too heavily on empty grid space with repetitive text hierarchy.",
+   "polish": "Minor rendering artifact visible in Frame 3 with 'Ruleof00' text glitching and overlapping captions."
+  },
+  "fix": "Remove the redundant bottom caption ticker boxes to eliminate visual clutter and text overlap.",
   "ref": "ref-wbp2XtRSSZk"
  }
 ]

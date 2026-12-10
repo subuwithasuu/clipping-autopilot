@@ -182,27 +182,19 @@
    "closed_by": "unknown"
   },
   {
-   "at": "2026-12-10T03:42+00:00",
+   "at": "2026-12-10T03:39+00:00",
    "stage": "score",
-   "result": "growth_20261210-0335 animation score 8.5/10 (weakest: motion)",
-   "next_action": "animation: fix Integrate more dynamic 3D camera zoom cuts or particle effects to further enhance the kinetic depth.",
+   "result": "ab_off animation score 6.25/10 (weakest: motion)",
+   "next_action": "animation: fix Add dynamic zoom cuts and expanding 3D vector graphics to increase motion variety across frames.",
    "to": "produce",
    "done": false
   },
   {
-   "at": "2026-12-10T03:42+00:00",
-   "stage": "produce",
-   "result": "growth reel growth_20261210-0335",
-   "next_action": "publish: post in a US window",
-   "to": "publish",
-   "done": false
-  },
-  {
-   "at": "2026-12-10T03:37+00:00",
-   "stage": "outlier",
-   "result": "3 new outlier recipe(s)",
-   "next_action": "style: favour the fresh ref recipes",
-   "to": "style",
+   "at": "2026-12-10T03:46+00:00",
+   "stage": "score",
+   "result": "ab_on animation score 5.25/10 (weakest: motion)",
+   "next_action": "animation: fix Remove the redundant bottom caption ticker boxes to eliminate visual clutter and text overlap.",
+   "to": "produce",
    "done": false
   }
  ],
