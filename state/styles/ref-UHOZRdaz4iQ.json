@@ -1,0 +1,84 @@
+{
+ "psychology": {
+  "emotional_trigger": "Surreal panic and nostalgia",
+  "curiosity_gap": "What caused this bizarre space chase?",
+  "open_loop": "Will the stick figures escape the cursed key creatures?",
+  "payoff_timing": "Mid-video confrontation with meme anomalies",
+  "retention_mechanics": "Fast character entrances and visual absurdity",
+  "social_proof": "High view velocity on small channel",
+  "shareable_because": "Absurdist humor and recognizable internet meme faces"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Stick figures running frantically across a space station corridor while weird gold key faces chase them",
+  "why": "Immediate high-energy motion and bizarre imagery forces the viewer to pause and comprehend"
+ },
+ "animation": {
+  "easing": [
+   "power1.inOut",
+   "none"
+  ],
+  "speed_ramps": [
+   "Constant medium run cycle with sudden pan acceleration"
+  ],
+  "transitions": [
+   "Hard cuts matching character movement"
+  ],
+  "kinetic_type": [
+   "Bouncing title cards tracking scene action"
+  ]
+ },
+ "graphics": {
+  "layout": [
+   "Horizontal scrolling parallax corridor with centered character action"
+  ],
+  "type_treatment": [
+   "Bold red uppercase title with black outline"
+  ],
+  "palette_mood": [
+   "Industrial sci-fi meets surreal internet meme"
+  ]
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector stick figure animation",
+  "lighting": "Flat 2D cell shading",
+  "stop_motion_feel": "Classic pivot animator frame-by-frame aesthetic",
+  "depth": "Multi-layer parallax scrolling background"
+ },
+ "sound": {
+  "music": "Pounding cinematic sci-fi chase beat",
+  "sfx": "Footsteps, mechanical hums, meme vocal clips",
+  "voice": "None, pure visual storytelling"
+ },
+ "script_structure": "hook > escalation > bizarre reveal > cliffhanger loop",
+ "camera": "Locked side-profile tracking shot with horizontal pan",
+ "caption_style": "Floating colored name tags above character heads",
+ "id": "ref-UHOZRdaz4iQ",
+ "name": "Jupiter Stickman Incident",
+ "colors": {
+  "bg": "#303841",
+  "accent": "#C83333",
+  "text": "#EFEFEF",
+  "extra": [
+   "#D4AF37",
+   "#1A1A1A",
+   "#7289DA"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Inter"
+ },
+ "easing": [
+  "power1.inOut",
+  "none"
+ ],
+ "pace": "Fast, relentless motion without dead frames",
+ "signature": [
+  "Chaotic stickman lore",
+  "Absurdist meme crossover",
+  "High-velocity loop"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/UHOZRdaz4iQ"
+}

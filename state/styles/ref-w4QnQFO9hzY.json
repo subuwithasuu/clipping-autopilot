@@ -1,0 +1,64 @@
+{
+ "psychology": {
+  "emotional_trigger": "Loss and regret",
+  "curiosity_gap": "One undo left",
+  "open_loop": "Missing wife mystery",
+  "payoff_timing": "Video conclusion",
+  "retention_mechanics": "Mystery progression",
+  "social_proof": "Viral view count",
+  "shareable_because": "Emotional story twist"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Title over abstract shapes",
+  "why": "Immediate mystery setup"
+ },
+ "animation": {
+  "easing": "easeOutBack",
+  "speed_ramps": "Fast cuts",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Pop in text"
+ },
+ "graphics": {
+  "layout": "Centered character focus",
+  "type_treatment": "Bold white caps",
+  "palette_mood": "Bright saturated colors"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D models",
+  "lighting": "Flat cartoon shading",
+  "stop_motion_feel": false,
+  "depth": "Shallow 3D space"
+ },
+ "sound": {
+  "music": "Suspenseful instrumental track",
+  "sfx": "Clock ticking sounds",
+  "voice": "Storytelling narrator"
+ },
+ "script_structure": "Hook > mystery > reveal > loop",
+ "camera": "Static medium shots",
+ "caption_style": "Centered bold white text",
+ "id": "ref-w4QnQFO9hzY",
+ "name": "Undo Town Mystery",
+ "colors": {
+  "bg": "#87CEEB",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#0000FF"
+  ]
+ },
+ "fonts": {
+  "head": "Bangers",
+  "body": "Roboto"
+ },
+ "easing": "easeOutBack",
+ "pace": "Rapid cuts every 2s",
+ "signature": [
+  "Undo mechanic",
+  "Emotional twist",
+  "Blocky visuals"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/w4QnQFO9hzY"
+}

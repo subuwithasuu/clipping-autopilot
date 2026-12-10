@@ -42,3 +42,21 @@
 - [animation] (ref-6X6J898X3GU) easing: easeOutBack; speed_ramps: Fast zoom on objects; transitions: Hard cuts; kinetic_type: Bold pop-in text
 - [graphics] (ref-6X6J898X3GU) layout: Centered vertical frame; type_treatment: Handwritten bubble style; palette_mood: High contrast neon; camera Static zoom pans; captions White outline black fill
 - [sound] (ref-6X6J898X3GU) music: Upbeat lo-fi; sfx: Diamond chime, car vroom; voice: Narrator or text-to-speech
+- [hook] (ref-FpVpuDi3__U) formula shock_fact: cave exterior then dark interior (unexpected setting sparks immediate questions)
+- [psychology] (ref-FpVpuDi3__U) trigger primal fear and empathy; curiosity gap survival without modern medicine; open loop will mother and baby survive; payoff birth climax resolution; retention escalating close-up tension; shareable because shocking historical childbirth fact
+- [script] (ref-FpVpuDi3__U) hook > problem > tension > payoff > loop
+- [animation] (ref-FpVpuDi3__U) easing: Power2.easeInOut; speed_ramps: slow zoom to fast cut; transitions: hard cut to black; kinetic_type: minimal bold centered captions
+- [graphics] (ref-FpVpuDi3__U) layout: center framed vertical; type_treatment: handwritten white outline; palette_mood: earthy dark warm; camera static zoom pans; captions white centered bold
+- [sound] (ref-FpVpuDi3__U) music: low ambient drone; sfx: crackling fire gasps; voice: calm storytelling narrator
+- [hook] (ref-w4QnQFO9hzY) formula story_open_loop: Title over abstract shapes (Immediate mystery setup)
+- [psychology] (ref-w4QnQFO9hzY) trigger Loss and regret; curiosity gap One undo left; open loop Missing wife mystery; payoff Video conclusion; retention Mystery progression; shareable because Emotional story twist
+- [script] (ref-w4QnQFO9hzY) Hook > mystery > reveal > loop
+- [animation] (ref-w4QnQFO9hzY) easing: easeOutBack; speed_ramps: Fast cuts; transitions: Hard cuts; kinetic_type: Pop in text
+- [graphics] (ref-w4QnQFO9hzY) layout: Centered character focus; type_treatment: Bold white caps; palette_mood: Bright saturated colors; camera Static medium shots; captions Centered bold white text
+- [sound] (ref-w4QnQFO9hzY) music: Suspenseful instrumental track; sfx: Clock ticking sounds; voice: Storytelling narrator
+- [hook] (ref-UHOZRdaz4iQ) formula curiosity_gap: Stick figures running frantically across a space station corridor while weird gold key faces chase them (Immediate high-energy motion and bizarre imagery forces the viewer to pause and comprehend)
+- [psychology] (ref-UHOZRdaz4iQ) trigger Surreal panic and nostalgia; curiosity gap What caused this bizarre space chase?; open loop Will the stick figures escape the cursed key creatures?; payoff Mid-video confrontation with meme anomalies; retention Fast character entrances and visual absurdity; shareable because Absurdist humor and recognizable internet meme faces
+- [script] (ref-UHOZRdaz4iQ) hook > escalation > bizarre reveal > cliffhanger loop
+- [animation] (ref-UHOZRdaz4iQ) easing: ['power1.inOut', 'none']; speed_ramps: ['Constant medium run cycle with sudden pan acceleration']; transitions: ['Hard cuts matching character movement']; kinetic_type: ['Bouncing title cards tracking scene action']
+- [graphics] (ref-UHOZRdaz4iQ) layout: ['Horizontal scrolling parallax corridor with centered character action']; type_treatment: ['Bold red uppercase title with black outline']; palette_mood: ['Industrial sci-fi meets surreal internet meme']; camera Locked side-profile tracking shot with horizontal pan; captions Floating colored name tags above character heads
+- [sound] (ref-UHOZRdaz4iQ) music: Pounding cinematic sci-fi chase beat; sfx: Footsteps, mechanical hums, meme vocal clips; voice: None, pure visual storytelling

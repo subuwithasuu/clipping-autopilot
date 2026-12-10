@@ -1,0 +1,64 @@
+{
+ "psychology": {
+  "emotional_trigger": "primal fear and empathy",
+  "curiosity_gap": "survival without modern medicine",
+  "open_loop": "will mother and baby survive",
+  "payoff_timing": "birth climax resolution",
+  "retention_mechanics": "escalating close-up tension",
+  "social_proof": "viral views on tiny channel",
+  "shareable_because": "shocking historical childbirth fact"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "cave exterior then dark interior",
+  "why": "unexpected setting sparks immediate questions"
+ },
+ "animation": {
+  "easing": "Power2.easeInOut",
+  "speed_ramps": "slow zoom to fast cut",
+  "transitions": "hard cut to black",
+  "kinetic_type": "minimal bold centered captions"
+ },
+ "graphics": {
+  "layout": "center framed vertical",
+  "type_treatment": "handwritten white outline",
+  "palette_mood": "earthy dark warm"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital vector lines",
+  "lighting": "warm fire glow",
+  "stop_motion_feel": false,
+  "depth": "flat 2D layers"
+ },
+ "sound": {
+  "music": "low ambient drone",
+  "sfx": "crackling fire gasps",
+  "voice": "calm storytelling narrator"
+ },
+ "script_structure": "hook > problem > tension > payoff > loop",
+ "camera": "static zoom pans",
+ "caption_style": "white centered bold",
+ "id": "ref-FpVpuDi3__U",
+ "name": "Stick Birth Story",
+ "colors": {
+  "bg": "#2B1A10",
+  "accent": "#FF8C00",
+  "text": "#FFFFFF",
+  "extra": [
+   "#8B4513"
+  ]
+ },
+ "fonts": {
+  "head": "Permanent Marker",
+  "body": "Open Sans"
+ },
+ "easing": "Power2.easeInOut",
+ "pace": "slow build rapid cuts",
+ "signature": [
+  "stick figure style",
+  "cave setting",
+  "raw emotion"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/FpVpuDi3__U"
+}
