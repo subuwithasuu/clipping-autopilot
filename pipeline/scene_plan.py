@@ -35,7 +35,8 @@ JSON: {{"beats":[{{"i":n,"scene":"..","objects":[".."],"mascot_pose":"..","camer
         if p.get("scene") in scenes: b["scene"] = p["scene"]; n += 1
         ob = [o for o in (p.get("objects") or []) if o in objs]
         if ob: b["object"] = ob[0]; b["object2"] = ob[1] if len(ob) > 1 else b.get("object2"); n += 1
-        if p.get("mascot_pose") in POSES: b["mascot"] = None if p["mascot_pose"] == "none" else p["mascot_pose"]; n += 1
+        if p.get("mascot_pose") in POSES and (k % 5) in (1, 3): b["mascot"] = None if p["mascot_pose"] == "none" else p["mascot_pose"]; n += 1
+        elif (k % 5) not in (1, 3): b["mascot"] = None   # cap ~40% of beats
         b["camera"] = p.get("camera") if p.get("camera") in CAMS else CAMS[k % 3]
         lk = p.get("look") if p.get("look") in LOOKS else "none"
         b["look"] = lk if (k == 0 or k == len(bs) - 1) and lk != "none" else ("none" if lk == "none" or 0 < k < len(bs) - 1 else lk)

@@ -153,7 +153,7 @@ def env_html(b: dict) -> str:
         return ""
     sc = esc(b["scene"]); lk = b.get("look") if b.get("look") in ("halftone", "glitch", "thermal", "duotone") else ""
     return (f'<div class="envf" data-cam="{esc(b.get("camera") or "push")}" style="background-image:url(scenes/{sc}_far.jpg)"></div><div class="envn" style="background-image:url(scenes/{sc}_near.png)"></div>'
-            + (f'<div class="lk lk-{lk}"></div>' if lk else ""))
+            + '<div class="vig"></div>' + (f'<div class="lk lk-{lk}"></div>' if lk else ""))
 
 
 def beat_html(b: dict, k: int) -> str:
@@ -248,6 +248,9 @@ html, body { margin: 0; background: #070b18; }
 .kicker { font-size: 34px; letter-spacing: 6px; color: #93c5fd; text-transform: uppercase; margin-bottom: 18px; }
 .envf, .envn { position: absolute; left: 0; top: 0; width: 100%; height: 100%; background-size: cover; background-position: center; }
 .envn { z-index: 1; }
+.envf { filter: contrast(1.22) saturate(1.25) brightness(1.05); }
+.envn { filter: contrast(1.15) saturate(1.2); }
+.vig { position: absolute; inset: 0; z-index: 4; pointer-events: none; background: radial-gradient(ellipse at 50% 45%, transparent 45%, rgba(0,0,10,.55) 100%); }
 .lk { position: absolute; inset: 0; z-index: 5; pointer-events: none; }
 .lk-halftone { background: radial-gradient(circle, #000 32%, transparent 36%) 0 0 / 16px 16px; mix-blend-mode: multiply; opacity: .55; }
 .lk-thermal { background: linear-gradient(0deg, #ff1e00 0%, #ffb300 35%, #fff200 55%, #00d5ff 80%, #3d1bff 100%); mix-blend-mode: color; opacity: .9; }
