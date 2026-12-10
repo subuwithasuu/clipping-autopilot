@@ -26,6 +26,8 @@ def bind(segments: list[dict]) -> tuple[int, int]:
         cand = [kw[w] for w in words if w in kw and kw[w] in have]
         if str(b.get("prefix") or "").strip() in ("$", "€", "£") or "$" in txt:
             cand = ["coin"] + cand
+        if b.get("type") == "stat" and b.get("value") is not None and 1800 <= float(b["value"]) <= 2100:
+            cand = ["clock"]                   # a year, not a bulb
         if b.get("type") == "stat" and not cand:
             cand = ["tower"]
         pick = next((c for c in cand if c not in used[-2:]), None)
@@ -39,5 +41,6 @@ def bind(segments: list[dict]) -> tuple[int, int]:
         if b.get("type") == "stat" and b.get("value") is not None:
             from hf_panel import fmt_value
             label = f"{fmt_value(b.get('value'), b.get('prefix'), b.get('suffix'))} {b.get('text') or ''}".strip()
-        b.clear(); b.update({"type": "obj3d", "object": pick, "text": label[:60]})
+        sec = {"coin": "arrow", "tower": "arrow", "chip": "chart", "rocket": "tower", "bulb": "question", "brain": "bulb"}.get(pick) or next((c for c in ("arrow", "gear", "chart", "shield") if c in have and c != pick), None)
+        b.clear(); b.update({"type": "obj3d", "object": pick, "object2": sec if sec in have else None, "text": label[:60]})
     return n, tot

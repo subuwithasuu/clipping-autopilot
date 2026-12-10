@@ -153,7 +153,8 @@ def beat_html(b: dict, k: int) -> str:
         return f'<div class="cb cb-{t}">{fill(custom_beats()[t]["html"], b)}</div>'
     kick = f'<div class="kicker">{esc(b.get("kicker"))}</div>' if b.get("kicker") else ""
     if t == "obj3d":       # Blender sprite-sheet object (assets/obj3d/<name>.png, 4x4 frames of a turntable) + caption
-        return (f'<div class="o3"><div class="o3obj" style="background-image:url(obj3d/{esc(b.get("object", "chip"))}.png)"></div><div class="o3sh"></div>'
+        return (f'<div class="o3"><div class="o3obj" style="background-image:url(obj3d/{esc(b.get("object", "chip"))}.png)"></div>'
+                + (f'<div class="o3obj o3b" style="background-image:url(obj3d/{esc(b["object2"])}.png)"></div>' if b.get("object2") else "") + f'<div class="o3sh"></div>'
                 f'<div class="big">{accent_html(b.get("text"), b.get("accent_word"))}</div></div>')
     if t == "stat":
         return (f'<div class="stat">{kick}<div class="ring"><svg viewBox="0 0 200 200"><circle class="track" cx="100" '
@@ -235,10 +236,11 @@ html, body { margin: 0; background: #070b18; }
   background-size: 300% 100%; background-position: 100% 0; -webkit-background-clip: text; background-clip: text;
   -webkit-text-fill-color: transparent; }
 .kicker { font-size: 34px; letter-spacing: 6px; color: #93c5fd; text-transform: uppercase; margin-bottom: 18px; }
-.o3 { display: flex; flex-direction: column; align-items: center; margin-top: -330px; }       /* keep the caption above the bottom 20% safe zone */
+.o3 { position: relative; display: flex; flex-direction: column; align-items: center; margin-top: -330px; }       /* keep the caption above the bottom 20% safe zone */
 .o3obj { width: 540px; height: 540px; background-size: 2160px 2160px; background-repeat: no-repeat; filter: hue-rotate(calc(-1 * var(--hr, 0deg))) drop-shadow(0 30px 40px rgba(0,0,0,.45)); }   /* the scene hue-rotate must not recolour the 3D object */
+.o3b { position: absolute; width: 300px; height: 300px; background-size: 1200px 1200px; right: -90px; bottom: 90px; }
 .o3sh { width: 380px; height: 36px; margin-top: -30px; border-radius: 50%; background: radial-gradient(ellipse, rgba(0,0,0,.5), transparent 70%); }
-.o3 .big { font-family: Anton; font-size: 80px; line-height: 1.02; text-transform: uppercase; max-width: 900px; margin-top: -20px; text-align: center; }
+.o3 .big { font-family: Anton; font-size: 58px; line-height: 1.05; text-transform: uppercase; max-width: 860px; margin-top: -10px; text-align: center; }
 .keyword .big { font-family: Anton; font-size: 118px; line-height: 1.02; text-transform: uppercase; max-width: 940px; }
 .stat { position: relative; display: flex; flex-direction: column; align-items: center; }
 .ring { position: absolute; top: 30px; width: 330px; height: 330px; opacity: .9; }
@@ -353,7 +355,10 @@ B.forEach((b, k) => {
   } else if (b.type === "obj3d") {
     const ob = s.querySelector(".o3obj"), sh = s.querySelector(".o3sh"), st = {f: 0}, turns = Math.max(1, len / 1.8);
     tl.fromTo(ob, { scale: 0.2, y: 120, opacity: 0 }, { scale: 1, y: 0, opacity: 1, duration: 0.55, ease: "back.out(2.4)", immediateRender: false }, t0 + 0.02);
-    tl.to(st, { f: 16 * turns, duration: Math.max(len, 0.6), ease: "none", onUpdate: () => { const i = Math.floor(st.f) % 16; ob.style.backgroundPosition = (-(i % 4) * 540) + "px " + (-Math.floor(i / 4) * 540) + "px"; } }, t0);
+    tl.to(st, { f: 6.28 * turns, duration: Math.max(len, 0.6), ease: "none", onUpdate: () => {   // sway +-45 deg around face-on (frame 0), never edge-on
+      const i = (16 + Math.round(Math.sin(st.f) * 2)) % 16, sz = 540;
+      ob.style.backgroundPosition = (-(i % 4) * sz) + "px " + (-Math.floor(i / 4) * sz) + "px";
+      const o2 = s.querySelector(".o3b"); if (o2) { const j = (16 - Math.round(Math.sin(st.f) * 2)) % 16; o2.style.backgroundPosition = (-(j % 4) * 300) + "px " + (-Math.floor(j / 4) * 300) + "px"; } } }, t0);
     tl.fromTo(ob, { y: -6 }, { y: 18, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: Math.ceil(len / 1.1) }, t0 + 0.55);
     tl.fromTo(sh, { scaleX: 0.5, opacity: 0 }, { scaleX: 1, opacity: 1, duration: 0.5, ease: "power2.out", immediateRender: false }, t0 + 0.1);
     tl.fromTo(words, { y: 60, opacity: 0, scale: 1.3 }, { y: 0, opacity: 1, scale: 1, duration: 0.4, ease: "back.out(2)", stagger: SG(words.length, 0.08) }, t0 + 0.25);
