@@ -307,5 +307,65 @@
    "dead air 1.6s > 0.76s"
   ],
   "pass": false
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 15.7,
+   "hard_cuts_per_10s": 3.8,
+   "motion_mean": 0.914,
+   "win05_p10": 0.485,
+   "events_per_s": 0.7,
+   "static_windows": 0,
+   "hook_ratio": 1.59,
+   "dead_air_max": 0.54
+  },
+  "fails": [],
+  "pass": true
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 15.7,
+   "hard_cuts_per_10s": 3.2,
+   "motion_mean": 0.906,
+   "win05_p10": 0.488,
+   "events_per_s": 0.7,
+   "static_windows": 0,
+   "hook_ratio": 1.52,
+   "dead_air_max": 0.54
+  },
+  "fails": [],
+  "pass": true
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 15.7,
+   "hard_cuts_per_10s": 8.9,
+   "motion_mean": 0.955,
+   "win05_p10": 0.487,
+   "events_per_s": 0.7,
+   "static_windows": 0,
+   "hook_ratio": 1.84,
+   "dead_air_max": 0.54
+  },
+  "fails": [],
+  "pass": true
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 15.7,
+   "hard_cuts_per_10s": 8.9,
+   "motion_mean": 0.978,
+   "win05_p10": 0.488,
+   "events_per_s": 0.7,
+   "static_windows": 0,
+   "hook_ratio": 1.8,
+   "dead_air_max": 0.54
+  },
+  "fails": [],
+  "pass": true
  }
 ]

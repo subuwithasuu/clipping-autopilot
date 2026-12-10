@@ -30,7 +30,7 @@
   "use": "HDRI lighting/reflections for Blender renders; HDR cached in work/packs, not committed"
  },
  "polyhaven_scene_hdris": {
-  "source": "Poly Haven 2k HDRIs via api.polyhaven.com: modern_buildings_2, shanghai_bund, cinema_lobby, empty_warehouse_01, autoshop_01, venice_sunset, satara_night, dresden_station_night",
+  "source": "Poly Haven 2k HDRIs via api.polyhaven.com: modern_buildings_night, hotel_rooftop_balcony, reading_room, glass_passage, small_hangar_01, tv_studio, leadenhall_market, mirrored_hall, satara_night",
   "licence": "CC0",
   "use": "photographic scene backdrops (Blender render -> assets/scenes/*_far.jpg); HDR cached in work/packs, not committed"
  }
