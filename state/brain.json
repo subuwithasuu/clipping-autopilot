@@ -450,7 +450,8 @@
    "result": "growth reel growth_20261210-1307",
    "next_action": "publish: post in a US window",
    "to": "publish",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   }
  ],
  "weights": {
