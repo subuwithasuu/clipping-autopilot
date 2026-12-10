@@ -471,6 +471,14 @@
    "next_action": "diagnose weak clips (review3) and tell the picker",
    "to": "diagnose",
    "done": false
+  },
+  {
+   "at": "2026-12-10T17:05+00:00",
+   "stage": "publish",
+   "result": "posted growth_20261206-1318 (facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {
