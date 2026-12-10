@@ -329,5 +329,41 @@
   ],
   "mean_before": null,
   "mean_after": 7.94
+ },
+ {
+  "at": "2026-12-10T21:21+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261210-0856.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "Ensure the bottom caption line never overlaps with potential platform UI overlays in safe zones."
+   },
+   {
+    "reel": "growth_20261210-0923.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "Remove the redundant small caption track at the bottom to clean up screen clutter and improve overall composition legibility."
+   },
+   {
+    "reel": "growth_20261210-0951.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "Increase the size of secondary bottom caption text boxes to enhance readability at a glance."
+   },
+   {
+    "reel": "growth_20261210-1307.mp4",
+    "phase": "after",
+    "total": 7.75,
+    "weakest": "composition",
+    "fix": "Remove the duplicate bottom caption track to clean up visual clutter and improve overall composition balance."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 7.94
  }
 ]

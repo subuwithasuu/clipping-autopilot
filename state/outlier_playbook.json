@@ -1,40 +1,52 @@
 {
- "generated": "2026-12-10T08:20+00:00",
- "n_recipes": 106,
- "outliers_ranked": 9,
+ "generated": "2026-12-10T21:19+00:00",
+ "n_recipes": 129,
+ "outliers_ranked": 12,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 59.46,
+   "weight": 65.46,
    "example": "Viewer sees bold text 'HE CRACKED HER' with red circle pointing at CEO character"
   },
   {
    "item": "story_open_loop",
-   "weight": 22.43,
-   "example": "Hands hold paper strip, title appears, happy panel"
-  },
-  {
-   "item": "secret_reveal",
-   "weight": 9.43,
-   "example": "Title card, rocket launch, pixel smoke"
+   "weight": 28.6,
+   "example": "blocky character stands in town, text hints at 100-year cycle"
   },
   {
    "item": "direct_question",
-   "weight": 8.51,
+   "weight": 14.27,
    "example": "Green man offers diamond to girl, she refuses"
   },
   {
+   "item": "secret_reveal",
+   "weight": 11.43,
+   "example": "Satellite zoom into parking lot"
+  },
+  {
    "item": "shock_fact",
-   "weight": 8.13,
-   "example": "cave exterior then dark interior"
+   "weight": 10.13,
+   "example": "Blade in fire hotter than melting point"
   },
   {
    "item": "contrarian",
-   "weight": 6.0,
+   "weight": 9.0,
    "example": "Finger touches screen lightly while pen presses hard with text overlay"
   }
  ],
  "script_structures": [
+  {
+   "item": "hook > mystery > memory > loop setup",
+   "weight": 5.17
+  },
+  {
+   "item": "hook > problem > proof > payoff > loop",
+   "weight": 5.0
+  },
+  {
+   "item": "hook > demo > question > loop",
+   "weight": 4.77
+  },
   {
    "item": "hook > problem > twist > payoff",
    "weight": 4.55
@@ -46,24 +58,24 @@
   {
    "item": "Hook > Choice A > Choice B > Consequence > Loop",
    "weight": 4.51
-  },
-  {
-   "item": "hook > reveal > depth > payoff",
-   "weight": 4.43
-  },
-  {
-   "item": "hook > backstory > conflict > turning_point > payoff",
-   "weight": 4.37
-  },
-  {
-   "item": "hook > escalation > conflict > resolution > loop",
-   "weight": 4.27
   }
  ],
  "animation": [
   {
    "item": "Hard cuts",
-   "weight": 11.6
+   "weight": 15.67
+  },
+  {
+   "item": "Fast cuts",
+   "weight": 8.86
+  },
+  {
+   "item": "A digital pointer box highlights each line on the poster one by one in sync with the spoken affirmations, glowing in yellow (#FFD700).",
+   "weight": 5.69
+  },
+  {
+   "item": "fast cuts",
+   "weight": 5.55
   },
   {
    "item": "A count-up counter of numbers ticking aggressively from 1 to 35 in neon red with glitch animation when the number 35 is spoken.",
@@ -72,21 +84,13 @@
   {
    "item": "A 3D circular prison layout scaling outward from a single cell to a full watchtower complex triggered by the narration about inmate surveill",
    "weight": 5.37
-  },
-  {
-   "item": "An animated pink bubble that expands on screen and pops dynamically with particle effects triggered by sound.",
-   "weight": 5.23
-  },
-  {
-   "item": "A 2D vector map where a red dotted line traces a 1,600-mile path across illustrated terrain as counter widgets tick up miles, stations, and ",
-   "weight": 5.09
-  },
-  {
-   "item": "A realistic cat face with a growing digital bubblegum bubble that inflates to giant size and pops with colorful confetti particles.",
-   "weight": 5.02
   }
  ],
  "format": [
+  {
+   "item": "Cinematic Dialogue with Motivational Overlay",
+   "weight": 5.69
+  },
   {
    "item": "Rapid-Fire Multi-Speaker Punchline Chain",
    "weight": 5.44
@@ -100,34 +104,30 @@
    "weight": 5.23
   },
   {
-   "item": "AI Cat AR Skit",
-   "weight": 5.18
+   "item": "centered character, vertical 9:16",
+   "weight": 5.17
   },
   {
-   "item": "animated_history_storytelling",
-   "weight": 5.09
-  },
-  {
-   "item": "animated history storytelling",
-   "weight": 5.06
+   "item": "white text with black outline, centered",
+   "weight": 5.17
   }
  ],
  "pace": [
   {
+   "item": "fast cut rhythm",
+   "weight": 6.55
+  },
+  {
+   "item": "Cut every 1-2 seconds",
+   "weight": 5.77
+  },
+  {
+   "item": "cut rhythm: 1-2 seconds per beat",
+   "weight": 5.17
+  },
+  {
    "item": "cuts every 1.5 s",
    "weight": 5.0
-  },
-  {
-   "item": "fast cut rhythm",
-   "weight": 4.55
-  },
-  {
-   "item": "Fast cuts, scroll rhythm",
-   "weight": 4.52
-  },
-  {
-   "item": "Rapid cut rhythm",
-   "weight": 4.51
   }
  ],
  "craft": [
@@ -140,8 +140,8 @@
    "weight": 4.27
   },
   {
-   "item": "Stop-motion style 3D claymation look",
-   "weight": 1.0
+   "item": "digital",
+   "weight": 2.0
   }
  ],
  "psychology": {
@@ -151,12 +151,12 @@
     "weight": 8.0
    },
    {
-    "item": "forbidden love",
-    "weight": 4.55
+    "item": "nostalgia and mystery",
+    "weight": 5.17
    },
    {
-    "item": "Loss and nostalgia",
-    "weight": 4.52
+    "item": "Curiosity",
+    "weight": 4.77
    }
   ],
   "curiosity_gap": [
@@ -165,93 +165,93 @@
     "weight": 5.27
    },
    {
-    "item": "death falls in love",
-    "weight": 4.55
+    "item": "town wakes once per century",
+    "weight": 5.17
    },
    {
-    "item": "Will friend survive?",
-    "weight": 4.52
+    "item": "Ancient tech mystery",
+    "weight": 4.77
    }
   ],
   "open_loop": [
    {
+    "item": "what happens on that day",
+    "weight": 5.17
+   },
+   {
+    "item": "Construction method hidden",
+    "weight": 4.77
+   },
+   {
     "item": "will she die",
     "weight": 4.55
-   },
-   {
-    "item": "Story cut mid-scroll",
-    "weight": 4.52
-   },
-   {
-    "item": "Will he regret it?",
-    "weight": 4.51
    }
   ],
   "payoff_timing": [
    {
     "item": "End of reel",
-    "weight": 5.51
+    "weight": 6.51
    },
    {
-    "item": "story conclusion",
-    "weight": 4.55
+    "item": "end of cycle reveal",
+    "weight": 5.17
    },
    {
-    "item": "End of strip",
-    "weight": 4.52
+    "item": "Final reveal",
+    "weight": 4.77
    }
   ],
   "retention_mechanics": [
    {
+    "item": "rapid visual cuts",
+    "weight": 5.17
+   },
+   {
+    "item": "Step-by-step visuals",
+    "weight": 4.77
+   },
+   {
     "item": "red arrow cue",
     "weight": 4.55
-   },
-   {
-    "item": "Vertical scroll pacing",
-    "weight": 4.52
-   },
-   {
-    "item": "Visual stakes escalation",
-    "weight": 4.51
    }
   ],
   "social_proof": [
    {
-    "item": "millions of views",
-    "weight": 4.55
-   },
-   {
     "item": "High view count",
-    "weight": 4.52
+    "weight": 8.58
    },
    {
-    "item": "High view count overlay",
-    "weight": 4.51
+    "item": "high views low subs",
+    "weight": 5.17
+   },
+   {
+    "item": "Viral view ratio",
+    "weight": 4.77
    }
   ],
   "shareable_because": [
    {
+    "item": "unique world concept",
+    "weight": 5.17
+   },
+   {
+    "item": "Interesting fact",
+    "weight": 4.77
+   },
+   {
     "item": "unexpected romance twist",
     "weight": 4.55
-   },
-   {
-    "item": "Sad twist ending",
-    "weight": 4.52
-   },
-   {
-    "item": "Relatable relationship debate",
-    "weight": 4.51
    }
   ]
  },
  "rules": [
-  "Open every reel with a high-weight curiosity gap hook like bold text with a red circle indicator to capture initial viewer attention within ",
-  "Structure your script using the hook > problem > twist > payoff pattern to maintain structural tension and drive completion rates.",
-  "Maintain a rapid-fire pace with hard cuts every 1.5 seconds to prevent viewer drop-off and match short-form scroll rhythms.",
-  "Incorporate dynamic visual motion widgets like aggressively ticking neon red counters to anchor attention during key informational beats.",
-  "Utilize continuous open loops by cutting stories mid-scroll or phrasing unresolved questions to artificially inflate watch time via looping.",
-  "Trigger fascination and loss aversion by pairing visual stakes escalation with unexpected narrative twists at the end of the reel.",
-  "Employ animated environmental scaling, such as 3D structures expanding outward from a single focal point, to visually represent narrative pr",
-  "Format narratives around high-retention frameworks like rapid-fire multi-speaker punchline chains or animated history storytelling backed by"
+  "Open with bold text and red circle on a character.",
+  "Use hook, then tension, then payoff in every 60-second reel.",
+  "End with an unresolved question to force a looped rewatch.",
+  "Insert exact numbers like 35 or 100 in on-screen text.",
+  "Frame the payoff as avoiding a specific loss.",
+  "Speak directly to one identity, such as new CEOs.",
+  "Cut every 1-2 seconds with hard cuts.",
+  "Use centered vertical 9:16 framing with white text and black outline."
  ]
 }

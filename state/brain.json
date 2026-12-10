@@ -495,19 +495,51 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": false
+  },
+  {
+   "at": "2026-12-10T21:20+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0856 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix Ensure the bottom caption line never overlaps with potential platform UI overlays in safe zones.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T21:20+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0923 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix Remove the redundant small caption track at the bottom to clean up screen clutter and improve overall composition legibi",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T21:20+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0951 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix Increase the size of secondary bottom caption text boxes to enhance readability at a glance.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T21:21+00:00",
+   "stage": "score",
+   "result": "growth_20261210-1307 animation score 7.75/10 (weakest: composition)",
+   "next_action": "animation: fix Remove the duplicate bottom caption track to clean up visual clutter and improve overall composition balance.",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
   "none": 1.0,
-  "hanazi": 0.89,
-  "ref-fDa0DayIpsie": 1.06,
-  "ref-fDedej7cjpIf": 1.0,
-  "ref-6rNkFGbzBd4": 1.02,
-  "ref-fDcvVpQof2x": 1.03,
-  "ref-fDgINKMTxm68": 1.03,
-  "ref-fDYoJ7h4RXct": 1.09,
-  "ref-fDXdtUc2D77x": 1.06,
-  "ref-Df7WCLIhioY": 1.05,
-  "ref-fDetbkyuOUL8": 1.06
+  "hanazi": 0.88,
+  "ref-fDa0DayIpsie": 1.05,
+  "ref-fDedej7cjpIf": 0.99,
+  "ref-6rNkFGbzBd4": 1.01,
+  "ref-fDcvVpQof2x": 1.02,
+  "ref-fDgINKMTxm68": 1.02,
+  "ref-fDYoJ7h4RXct": 1.1,
+  "ref-fDXdtUc2D77x": 1.08,
+  "ref-Df7WCLIhioY": 1.07,
+  "ref-fDetbkyuOUL8": 1.07
  }
 }

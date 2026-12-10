@@ -448,5 +448,77 @@
   },
   "fix": "Increase the contrast and scale of the background grid lines to add more visual depth to the 3D environments.",
   "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261210-0856",
+  "style": "ref-fDYoJ7h4RXct",
+  "at": "2026-12-10T21:20+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Fast 3D camera sweeps, dynamic scaling, and beat-synchronized cuts closely follow the benchmark recipe.",
+   "legibility": "Clear sans-serif typography with high contrast against dark gradient backgrounds and distinct caption placement.",
+   "composition": "Balanced vertical 9:16 layout featuring central 3D elements and structured text framing.",
+   "polish": "Cohesive cyberpunk purple aesthetic with clean rendering and professional visual finish."
+  },
+  "fix": "Ensure the bottom caption line never overlaps with potential platform UI overlays in safe zones.",
+  "ref": "ref-fDYoJ7h4RXct"
+ },
+ {
+  "id": "growth_20261210-0923",
+  "style": "ref-fDXdtUc2D77x",
+  "at": "2026-12-10T21:20+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Smooth camera movements and animated 3D graphics provide strong visual engagement, though some scenes rely on simple repeating transitions.",
+   "legibility": "Text is bold and high-contrast, placed safely in the vertical frame, though duplicate captions at the bottom clutter the screen slightly.",
+   "composition": "Good vertical framing with clear depth planes and focal points, alternating between graphic typography cards and 3D environment shots.",
+   "polish": "Consistent styling throughout with professional rendering, clean fonts, and well-integrated 3D assets."
+  },
+  "fix": "Remove the redundant small caption track at the bottom to clean up screen clutter and improve overall composition legibility.",
+  "ref": "ref-fDXdtUc2D77x"
+ },
+ {
+  "id": "growth_20261210-0951",
+  "style": "ref-Df7WCLIhioY",
+  "at": "2026-12-10T21:20+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Smooth camera movement and dynamic 3D asset transformations across frames.",
+   "legibility": "Clear, high-contrast typography with distinct highlighted keywords against dark backgrounds.",
+   "composition": "Balanced vertical 9:16 layout featuring engaging 3D characters, clear focal points, and UI tags.",
+   "polish": "Cohesive retro-tech color grading and clean integration of text boxes and 3D graphics."
+  },
+  "fix": "Increase the size of secondary bottom caption text boxes to enhance readability at a glance.",
+  "ref": "ref-Df7WCLIhioY"
+ },
+ {
+  "id": "growth_20261210-1307",
+  "style": "ref-fDetbkyuOUL8",
+  "at": "2026-12-10T21:21+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 8.0,
+  "total": 7.75,
+  "reasons": {
+   "motion": "Strong 3D animated assets (lock, trophy, gear, bulb) with clean camera movements and pacing.",
+   "legibility": "Clear sans-serif typography with high contrast, though dual caption tracks at top and bottom create some clutter.",
+   "composition": "Decent centered framing of 3D objects, but background grids and overlapping text layers occasionally compete for focus.",
+   "polish": "Clean render quality and consistent visual style across diverse 3D environments."
+  },
+  "fix": "Remove the duplicate bottom caption track to clean up visual clutter and improve overall composition balance.",
+  "ref": "ref-fDetbkyuOUL8"
  }
 ]
