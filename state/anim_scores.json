@@ -254,37 +254,37 @@
  {
   "id": "ab_off",
   "style": "none",
-  "at": "2026-12-10T04:37+00:00",
-  "motion": 5.0,
+  "at": "2026-12-10T04:36+00:00",
+  "motion": 4.0,
   "legibility": 8.0,
-  "composition": 7.0,
+  "composition": 5.0,
   "polish": 6.0,
-  "total": 6.5,
+  "total": 5.75,
   "reasons": {
-   "motion": "Simple static layout with text changes and minimal zoom/fade transitions lacks rich multi-layered movement.",
-   "legibility": "Bold white and green text on dark grid background offers strong contrast and high readability.",
-   "composition": "Centered vertical layout is clean and balanced, though it relies heavily on repeated text blocks.",
-   "polish": "Consistent color grading and typography, but unfinished rough edges like awkward overlapping caption lines reduce professionalism."
+   "motion": "The reel relies heavily on static text cards with minimal scaling or transition movement between frames, lacking the dynamic 3D depth and kinetic flow seen in viral benchmarks.",
+   "legibility": "Text contrast is generally high with white bold caps against a dark background, though the duplicated small caption at the bottom creates unnecessary visual clutter.",
+   "composition": "Layouts are centered vertically but suffer from dead space and repetitive text placement, failing to utilize progressive scale or dynamic visual anchors.",
+   "polish": "Clean typography and consistent color palette, but the repetitive subtitle line and basic card transitions feel slightly amateur rather than expertly polished."
   },
-  "fix": "",
+  "fix": "Incorporate animated vector path lines or zoom cuts to dynamically transition between text blocks and eliminate the redundant bottom subtitle lines.",
   "ref": "ref-wbp2XtRSSZk"
  },
  {
   "id": "ab_on",
   "style": "none",
-  "at": "2026-12-10T04:46+00:00",
+  "at": "2026-12-10T04:47+00:00",
   "motion": 6.0,
   "legibility": 5.0,
   "composition": 5.0,
-  "polish": 6.0,
-  "total": 5.5,
+  "polish": 5.0,
+  "total": 5.25,
   "reasons": {
-   "motion": "Decent pacing with fast cuts and simple vector elements, but lacks dynamic 3D depth or complex easing transitions.",
-   "legibility": "Several frames feature extremely low-contrast, low-opacity text and small sub-captions that strain readability against the dark grid background.",
-   "composition": "Inconsistent hierarchy; some frames have large centered titles while others have faint, poorly positioned secondary labels.",
-   "polish": "The finish is mostly clean with consistent neon aesthetic styling, though contrast issues on multiple frames hurt the professional execution."
+   "motion": "The reel uses basic cut pacing with some kinetic text popping and color highlighting, but lacks dynamic 3D depth, zoom cuts, or fluid easing compared to the benchmark.",
+   "legibility": "Text placement varies awkwardly between center and bottom, with some frames cutting off text or overlapping awkwardly (e.g., repeating bottom ticker lines).",
+   "composition": "Composition is repetitive, relying entirely on centered text over a static dark grid background without visual variety or focal depth.",
+   "polish": "The finish looks amateur with overlapping redundant captions at the bottom and abrupt text truncation across cuts."
   },
-  "fix": "Increase text contrast and opacity on low-visibility frames (like frames 3, 5, and 6) so titles stand out clearly against the background grid.",
+  "fix": "Ensure single-stream captions remain cleanly centered and avoid redundant bottom ticker elements that overlap and clutter the frame.",
   "ref": "ref-wbp2XtRSSZk"
  }
 ]
