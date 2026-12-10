@@ -1,5 +1,4 @@
-# Rules from the 3-day visual review (2026-12-05); apply when picking and writing hooks
-- Inject dynamic visual variety, B-roll, or camera scale changes within the first 3 seconds.
-- Keep early on-screen text concise and properly positioned to avoid blocking the subject.
-- Eliminate static talking-head monotony by cutting or punch-in framing every 2 to 3 seconds.
-- Ensure the primary hook text is visually clean, instantly legible, and uncluttered.
+# Rules from the 3-day visual review (2026-12-10); apply when picking and writing hooks
+- Eliminate static title cards and text-only intros; start immediately with active product or speaker movement.
+- Force a visual reset (cut, punch-in, or B-roll insert) every 1.5 to 3 seconds.
+- Streamline on-screen text to prevent cluttered lower-third overlaps and massive multi-line blocks.

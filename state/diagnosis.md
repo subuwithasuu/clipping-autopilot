@@ -70,3 +70,56 @@ Clips measured: 2. Evidence is thin (few clips): treat as hypotheses.
 - Eliminate static talking-head monotony by cutting or punch-in framing every 2 to 3 seconds.
 - Ensure the primary hook text is visually clean, instantly legible, and uncluttered.
 SYSTEMATIC: yes
+
+
+# 3-day visual review 2026-12-10
+
+### WEAK boxabl_8JMrfSFQdpo_443 (3.8s watch, 15 views)
+- **Hook & Intro:** Visible hook text on dark grid (0-1s), but static background kills early visual momentum.
+- **Framing & Camera:** Medium and wide shots in a factory; lacks dynamic close-ups or punch-ins.
+- **Pacing & Movement:** Slow visual changes; cuts occur around 3s and 6s, but action within shots drags.
+- **On-Screen Text:** Large, readable white/blue font, but heavy lower cards overlap and clutter the frame.
+- **Retention Fix:** Cut faster (every 1.5–2s), add B-roll inserts, and remove redundant lower-third graphic boxes.
+
+### WEAK boxabl_0Cdqs2Q1Vis_545 (3.8s watch, 100 views)
+- Hook text ("Home Depot Showers Cost...") is immediately visible in frames 0s-1s, driving the early view count.
+- Low retention (3.8s avg) caused by a static 0s-1s title card and talking-head framing instead of immediate product action.
+- Visuals change adequately every 2-3s (title card to presenter, then to shower close-up at 10s), but lack dynamic camera movement.
+- On-screen text is large and readable, but the persistent top banner overlaps with floating pop-ups and subtitle boxes later in the video.
+- Pacing drags in the first 3 seconds due to dead air and text-only intro, causing drop-off before the actual shower is shown.
+
+### WEAK boxabl_JbS_VhA0rRo_23 (4.1s watch, 89 views)
+- Hook visible in frame 0-1s, but top banner text is too small and static.
+- Zero visual movement in frames 3s and 6s (static blue graphic cards).
+- Body crop at medium shot lacks dynamic framing and lacks visual change every 2-3s.
+- On-screen captions are readable and well-positioned, avoiding heavy overlap.
+- Low watch time (4.1s) stems from dead air, static graphics, and lack of visual momentum.
+
+### STRONG wojo_clip_3 (7.1s watch, 128 views)
+- Camera uses a static medium close-up, lacking dynamic punch-ins or framing shifts to retain attention.
+- Speaker cuts occur (seen at 6s), but pacing drags due to monotonous framing and lack of visual variety.
+- On-screen hook text at 0s is massive, occupying nearly half the frame in four stacked lines, severely cluttering the shot.
+- Hook is visible immediately in frames 0-1s, but readability suffers from excessive block text crowding the lower third.
+- Static visual rhythm combined with heavy text wall explains the low 128 views and drop-off.
+
+### STRONG wojo_clip_2 (7.5s watch, 179 views)
+- Framing is static medium-close shots with consistent vertical centering.
+- Hook is visible immediately (0-1s) via prominent four-line text overlay.
+- Text is large and readable, but the 4-line block in frames 0-3s is overly massive and crowds the screen.
+- Visual movement is weak; switching talking heads every few seconds isn't enough when speakers remain largely static.
+- Retention suffered because the massive initial text block and slow speaker dynamics failed to force fast visual resets.
+
+### STRONG wojo_clip_1 (8.0s watch, 153 views)
+- Framing/Movement: Static medium shot (0s-3s) pushing into a tighter medium close-up (6s-10s); zero internal cuts or dynamic visual resets.
+- Pacing: Visually stagnant; the lack of cuts, B-roll, or graphics every 2-3 seconds fails to match the high-speed hook.
+- On-Screen Text: Large, high-contrast, perfectly legible sans-serif font with zero clutter or awkward overlaps.
+- Hook: Strong, curiosity-driven text ("Grant Cardone shared my video...") instantly visible at 0–1s.
+- Verdict: Fatal editing flaw—a great hook and strong text are wasted by a static, unedited talking-head shot causing drop-off.
+
+## Likely reasons + rules
+(1) Weak reels lose viewers primarily due to static visual framing, slow pacing with inadequate cuts or B-roll inserts, and cluttered, stationary text overlays in the opening seconds.
+- Eliminate static title cards and text-only intros; start immediately with active product or speaker movement.
+- Force a visual reset (cut, punch-in, or B-roll insert) every 1.5 to 3 seconds.
+- Streamline on-screen text to prevent cluttered lower-third overlaps and massive multi-line blocks.
+
+SYSTEMATIC: no
