@@ -677,5 +677,61 @@
   "look": "clean_blue",
   "caption": "Logistics speed can dictate market dominance before competitors even arrive. Follow @scalemindsetdaily for one business idea a day.\n\nbusinessstrategy supplychain playstation5 entrepreneurship scale",
   "uploaded": true
+ },
+ {
+  "id": "growth_20261210-0530",
+  "topic": "Short-Form Attention Spans and Visual Pacing",
+  "hook": "Forty thousand hooks analyzed for one pattern.",
+  "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261210-0530/reel.mp4",
+  "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261210-0530/caption.txt",
+  "status": "ready",
+  "created": "20261210-0530",
+  "style": "ref-6rNkFGbzBd4",
+  "segments": [
+   {
+    "t": 0.0,
+    "end": 3.32,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 3.32,
+    "end": 5.9,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 5.9,
+    "end": 9.38,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 9.38,
+    "end": 12.34,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 12.34,
+    "end": 15.58,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 15.58,
+    "end": 18.52,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 18.52,
+    "end": 21.96,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 21.96,
+    "end": 25.16,
+    "layout": "graphic_full"
+   }
+  ],
+  "face_share": 0.0,
+  "look": "clean_blue",
+  "caption": "Master visual pacing to hold attention in a muted world. Follow @scalemindsetdaily for one business idea a day.\n\nmindset productivity contentcreator businessgrowth psychology",
+  "uploaded": true
  }
 ]

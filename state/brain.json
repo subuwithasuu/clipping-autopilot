@@ -289,12 +289,29 @@
    "result": "growth_20261210-0524 animation score 6.5/10 (weakest: motion)",
    "next_action": "animation: fix Add dynamic scaling and easing curves to text transitions and replace static icons with animated count-up data elements.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 48479844120"
   },
   {
    "at": "2026-12-10T05:27+00:00",
    "stage": "produce",
    "result": "growth reel growth_20261210-0524",
+   "next_action": "publish: post in a US window",
+   "to": "publish",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T05:37+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0530 animation score 7.0/10 (weakest: motion)",
+   "next_action": "animation: fix Incorporate professional easing curves (like power2.out) and smooth animated transitions between consecutive text blocks",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-10T05:37+00:00",
+   "stage": "produce",
+   "result": "growth reel growth_20261210-0530",
    "next_action": "publish: post in a US window",
    "to": "publish",
    "done": false
