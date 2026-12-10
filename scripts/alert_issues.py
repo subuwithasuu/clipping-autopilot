@@ -130,7 +130,8 @@ def main() -> int:
             if (now - upd).total_seconds() > 24 * 3600:
                 gh("issue", "comment", str(by_id[p["id"]]["number"]), "--body", "Still happening. " + p["fix"])
         else:
-            gh("issue", "create", "--title", f"[Clipping] {p['title']}", "--body", body, "--label", LABEL,
+            pre = "\U0001F514 JOIN NOW: " if p["id"].startswith("join-") else "\U0001F514 ACTION: " if p["id"].startswith(("submit-", "yt-", "cr-login", "yt-login")) else "[Clipping] "   # owner-action mails stand out in the inbox
+            gh("issue", "create", "--title", f"{pre}{p['title']}", "--body", body, "--label", LABEL,
                "--assignee", OWNER)
             print(f"opened: {p['title']}")
     ym = ROOT / "state" / "youtube_manual.json"           # owner pasted a YouTube link as a comment -> submit it
