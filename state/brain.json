@@ -327,7 +327,7 @@
    "next_action": "animation: fix Enhance the 3D models with smoother lighting, soft drop shadows, and continuous camera movement (pans/zooms) instead of ",
    "to": "produce",
    "done": true,
-   "closed_by": "growth run 48501074924"
+   "closed_by": "growth run 48501685750"
   },
   {
    "at": "2026-12-10T06:01+00:00",
@@ -338,26 +338,10 @@
    "done": false
   },
   {
-   "at": "2026-12-10T08:24+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0809 animation score 7.25/10 (weakest: motion)",
-   "next_action": "animation: fix Integrate dynamic lighting or particles into the background grid to enhance visual depth and contrast.",
-   "to": "produce",
-   "done": false
-  },
-  {
-   "at": "2026-12-10T08:24+00:00",
-   "stage": "produce",
-   "result": "growth reel growth_20261210-0809",
-   "next_action": "publish: post in a US window",
-   "to": "publish",
-   "done": false
-  },
-  {
-   "at": "2026-12-10T08:30+00:00",
-   "stage": "early_signals",
-   "result": "6 clips, median watch 16%; looks nudged {}",
-   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "at": "2026-12-10T08:38+00:00",
+   "stage": "skip",
+   "result": "growth reel built nothing (run 48501685750)",
+   "next_action": "diagnose read the job summary",
    "to": "diagnose",
    "done": false
   }
