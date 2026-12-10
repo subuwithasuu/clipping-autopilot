@@ -272,37 +272,37 @@
  {
   "id": "ab_off",
   "style": "none",
-  "at": "2026-12-10T05:02+00:00",
+  "at": "2026-12-10T05:03+00:00",
   "motion": 7.0,
   "legibility": 9.0,
   "composition": 8.0,
   "polish": 8.0,
   "total": 8.0,
   "reasons": {
-   "motion": "Good mix of kinetic text pops, icon transitions, and checkmark list reveals, though movements could be smoother and more dynamic to match top benchmarks.",
-   "legibility": "High contrast bold white typography centered well in the safe zone, making text easily readable at a glance.",
-   "composition": "Clean vertical layout with balanced visual hierarchy, featuring centered text blocks and occasional icons/graphics that avoid clutter.",
-   "polish": "Consistent dark blue grid aesthetic and professional typography treatment with clean highlights throughout."
+   "motion": "good kinetic typography transitions and chart reveals, but graphics remain mostly static once displayed",
+   "legibility": "high contrast bold white caps and highlighted cyan words make captions extremely easy to read",
+   "composition": "clean vertical layout with consistent header text and lower third subtitles, though some frames have dead space",
+   "polish": "professional color grading, aligned elements, and cohesive dark theme matching the educational topic"
   },
-  "fix": "Incorporate more fluid easing and scale-up animations on graphics and text elements to elevate overall motion dynamics.",
+  "fix": "add continuous micro-animations or particle effects to background elements to increase visual dynamism",
   "ref": "ref-wbp2XtRSSZk"
  },
  {
   "id": "ab_on",
   "style": "none",
-  "at": "2026-12-10T05:09+00:00",
+  "at": "2026-12-10T05:10+00:00",
   "motion": 8.0,
-  "legibility": 8.0,
+  "legibility": 9.0,
   "composition": 8.0,
-  "polish": 8.0,
-  "total": 8.0,
+  "polish": 9.0,
+  "total": 8.5,
   "reasons": {
-   "motion": "good kinetic typography transitions and pacing that match the spoken audio",
-   "legibility": "high contrast bold white caps with colored keyword highlights against a dark grid background",
-   "composition": "centered vertical layout with consistent safe zone usage for captions and graphics",
-   "polish": "clean cohesive design system following viral faceless video benchmarks"
+   "motion": "Good use of kinetic typography transitions, dynamic graphic reveals, and smooth card scaling matching the fast-cut narrative style.",
+   "legibility": "High-contrast white bold caps combined with distinct green highlight boxes ensure maximum readability against the dark grid background.",
+   "composition": "Balanced vertical layout with consistent positioning of primary titles and ticker-style captions at the bottom third, avoiding clutter.",
+   "polish": "Clean execution with consistent color palettes, sharp vector elements, and zero distracting artifacts or misaligned frames."
   },
-  "fix": "add dynamic background particle effects or depth scaling on key frames to elevate visual immersion",
+  "fix": "Enhance compositional depth by adding subtle particle effects or parallax motion to the dark background grid to match the high polish of the text animations.",
   "ref": "ref-wbp2XtRSSZk"
  }
 ]

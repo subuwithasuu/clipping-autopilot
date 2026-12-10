@@ -253,8 +253,8 @@
   }
  },
  {
-  "at": "2026-12-10T05:09+00:00",
-  "script": 1,
+  "at": "2026-12-10T05:10+00:00",
+  "script": 3,
   "same_script_ab": {
    "off": {
     "total": 8.0,
@@ -265,36 +265,34 @@
     "layouts": [
      "kinetic_text",
      "graphic_full",
-     "kinetic_text",
+     "graphic_full",
      "graphic_full",
      "kinetic_text",
-     "kinetic_text",
+     "graphic_full",
      "graphic_full",
      "kinetic_text",
-     "kinetic_text",
-     "kinetic_text"
+     "graphic_full"
     ],
-    "fix": "Incorporate more fluid easing and scale-up animations on graphics and text elements to elevate overall motion dynamics."
+    "fix": "add continuous micro-animations or particle effects to background elements to increase visual dynamism"
    },
    "on": {
-    "total": 8.0,
+    "total": 8.5,
     "motion": 8.0,
-    "legibility": 8.0,
+    "legibility": 9.0,
     "composition": 8.0,
-    "polish": 8.0,
+    "polish": 9.0,
     "layouts": [
      "kinetic_text",
      "graphic_full",
-     "kinetic_text",
      "graphic_full",
      "kinetic_text",
-     "kinetic_text",
+     "graphic_full",
      "graphic_full",
      "kinetic_text",
      "graphic_full",
      "kinetic_text"
     ],
-    "fix": "add dynamic background particle effects or depth scaling on key frames to elevate visual immersion"
+    "fix": "Enhance compositional depth by adding subtle particle effects or parallax motion to the dark background grid to match the high polish of the text animations."
    }
   }
  }
