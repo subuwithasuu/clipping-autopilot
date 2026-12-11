@@ -13,5 +13,8 @@
  "nyc_paris_flight": 8.3,
  "split_flap_board": 7.7,
  "audio_wave_pulse": 7.7,
- "state_bars_rise": 7.7
+ "state_bars_rise": 7.7,
+ "chat_stack_flow": 7.7,
+ "depth_stack_reveal": 7.7,
+ "hub_burst": 7.7
 }

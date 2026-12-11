@@ -117,19 +117,21 @@
   "model": "groq/qwen/qwen3.8-27b"
  },
  "registry:thread-message-stack": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 3
+  "status": "built",
+  "slug": "chat_stack_flow",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "registry:tiktok-follow": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "why": "vision score 5.3 < 7.0: Replace placeholder text ('Item 0', '@Item 1', 'TEST HEADLINE') with real content and ensure the green progress bar animation starts clean without clipping the bottom border. | vision score 6.3 < 7.0: Add a distinct transition effect or scale-in animation when the profile card appears over the background circle to improve visual hierarchy and engagement.",
+  "tries": 3
  },
  "registry:ui-3d-reveal": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 3
+  "status": "built",
+  "slug": "depth_stack_reveal",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "registry:us-map": {
   "status": "built",
@@ -139,12 +141,13 @@
  },
  "registry:us-map-bubble": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "why": "vision score 4.0 < 7.0: Increase movement delta between frames so the animation is actually perceptible.",
+  "tries": 3
  },
  "registry:us-map-flow": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "status": "built",
+  "slug": "hub_burst",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  }
 }
