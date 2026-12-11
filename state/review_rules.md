@@ -1,4 +1,5 @@
-# Rules from the 3-day visual review (2026-12-10); apply when picking and writing hooks
-- Eliminate static title cards and text-only intros; start immediately with active product or speaker movement.
-- Force a visual reset (cut, punch-in, or B-roll insert) every 1.5 to 3 seconds.
-- Streamline on-screen text to prevent cluttered lower-third overlaps and massive multi-line blocks.
+# Rules from the 3-day visual review (2026-12-11); apply when picking and writing hooks
+- Start every video with high-impact live-action B-roll or dynamic footage instead of static graphic title cards.
+- Eliminate static graphic title cards and blue-screen transition cards that interrupt the visual flow.
+- Clean up text overlays to prevent persistent banners and subtitles from overlapping or cluttering the frame.
+- Introduce visual variety, angle changes, or punch-ins every 2-3 seconds to maintain viewer retention.

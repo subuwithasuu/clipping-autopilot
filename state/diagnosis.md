@@ -123,3 +123,55 @@ SYSTEMATIC: yes
 - Streamline on-screen text to prevent cluttered lower-third overlaps and massive multi-line blocks.
 
 SYSTEMATIC: no
+
+
+# 3-day visual review 2026-12-11
+
+### WEAK boxabl_8JMrfSFQdpo_443 (3.3s watch, 19 views)
+- **Hook & 0-1s:** Strong hook in text ("how this factory plans to build a house every 90 minutes"), but shown over static graphic instead of high-impact factory footage.
+- **Framing & Camera:** Mostly medium-wide factory shots showing workers/machines, but static graphic intro lacks visual dynamism in the critical first second.
+- **Movement & Pace:** Low retention (3.3s avg) aligns with static title screen (0-1s) and lack of fast cuts or visual escalation every 2-3 seconds.
+- **On-Screen Text:** Large, high-contrast title text is readable, but subsequent lower thirds clutter the frame and compete with action.
+
+### WEAK boxabl_0Cdqs2Q1Vis_545 (3.8s watch, 100 views)
+- **Hook & Framing:** Hook visible instantly (0-1s), but medium framing on static graphic causes immediate drop-off before live action at 3s.
+- **Pacing & Movement:** Zero movement in the first 2 seconds; cutting to new camera angles every 2-3 seconds afterwards, but retention already tanked.
+- **Text & UI Overload:** Top persistent banner ("Home Depot Showers Cost...") overlaps with dynamic captions and graphic cards, creating visual clutter.
+- **Root Cause of 3.8s Drop-off:** Opening with a static text slide instead of immediate dynamic B-roll or face-cam kills initial viewer engagement.
+
+### WEAK boxabl_JbS_VhA0rRo_23 (4.3s watch, 99 views)
+- **Hook/Timing**: Hook visible instantly (0-1s) via top text bar, but visual opening is a static shelf close-up.
+- **Framing/Pace**: Jumps between static presenter medium shots and repetitive blue graphic cards every 2-3 seconds.
+- **Text/Readability**: Top banner is large and clear; lower subtitle text overlaps awkwardly near the presenter's waist.
+- **Retention diagnosis**: Low 4.3s watch time and poor views caused by jarring blue-screen title cards interrupting flow.
+- **Fix**: Remove graphic title cards; keep camera moving through the tiny home while showing real-time interior footage.
+
+### STRONG wojo_clip_3 (7.1s watch, 128 views)
+- **Framing/Movement:** Static medium shots with no visual punch-ins or angles changing every 2-3 seconds, causing viewer drop-off.
+- **Hook & Text:** Strong 0-1s hook visible, but the large 4-line subtitle block in the opening frame covers the speaker's chest and reduces readability.
+- **Pace:** Sluggish visual cadence due to static framing and lack of B-roll or graphics variation despite active cutting.
+
+### STRONG wojo_clip_2 (7.5s watch, 179 views)
+- Framing: Medium close-up, slightly static with minimal zoom variation.
+- Hook: Strong text hook visible at 0–1s ("WHY MOST AGENCIES PREFER...").
+- Text: Large, readable, but stacks four lines high blocking the speaker's torso.
+- Movement: Speaker switches at 3s, but visual elements remain largely stagnant.
+- Pace: Slow dialogue delivery and lack of cuts cause early viewer drop-off.
+
+### STRONG wojo_clip_1 (8.0s watch, 153 views)
+- Framing stays static (medium shot, minor 3s zoom-in cut), failing to keep visual variety every 2-3 seconds.
+- Hook text is visible at 0-1s, but oversized, blocky, and blocks the center screen.
+- Zero movement, B-roll, or graphics transitions between 3s and 10s cause total viewer drop-off.
+- Extremely slow pacing with 10 seconds wasted on a single talking-head angle.
+
+## Likely reasons + rules
+(1) Opening with static graphic title cards or text slides instead of immediate, dynamic live-action B-roll in the critical first second.
+(2) Visual clutter from overlapping persistent banners, graphics cards, and awkward lower-third text placement.
+(3) Stagnant framing, slow pacing, and a lack of fast cuts or visual escalation every 2-3 seconds.
+
+- Start every video with high-impact live-action B-roll or dynamic footage instead of static graphic title cards.
+- Eliminate static graphic title cards and blue-screen transition cards that interrupt the visual flow.
+- Clean up text overlays to prevent persistent banners and subtitles from overlapping or cluttering the frame.
+- Introduce visual variety, angle changes, or punch-ins every 2-3 seconds to maintain viewer retention.
+
+SYSTEMATIC: yes
