@@ -1,0 +1,45 @@
+{
+ "src": "state/refs/W8d2uQxELf4",
+ "name": "Sports Reaction Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "Speaker walks in talking about Shedeur",
+   "Cuts to game footage of player",
+   "Cuts back to studio reaction",
+   "Shows player celebration"
+  ],
+  "script_lines": [
+   "Shedeur Sanders.",
+   "Stop by Jerry Jeudy.",
+   "Any time Shedeur makes a play."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.4",
+   "3.8"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#E5B80B",
+   "#FFFFFF",
+   "#D32F2F",
+   "#000000"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "hard cut"
+  ],
+  "kinetic_text": "words appear centrally with active yellow highlight on spoken word",
+  "sfx_and_music": "low ambient beat with periodic transition whooshes",
+  "why_viral": "combines pop culture sports commentary with fast-paced visual storytelling and familiar celebration memes"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Speaker dynamically entering frame discussing a player with bold captions",
+  "why": "Immediate high-energy movement and recognizable personality captures attention"
+ },
+ "script_structure": "hook > context > game footage > reaction > payoff > loop",
+ "transcript": ""
+}

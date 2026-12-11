@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement",
+  "curiosity_gap": "What happens next?",
+  "open_loop": "Unfinished punchline",
+  "payoff_timing": "Immediate laughing beat",
+  "retention_mechanics": "Fast kinetic captions",
+  "social_proof": "Podcast setting",
+  "shareable_because": "Relatable humor"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Host speaks mid-sentence with animated captions popping up.",
+  "why": "Starts directly on action and dialogue without intro fluff."
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "None",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Pop-in word by word with stroke"
+ },
+ "graphics": {
+  "layout": "Centered vertical crop with blurred side panels",
+  "type_treatment": "Bold sans-serif with black outline",
+  "palette_mood": "High energy podcast"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video",
+  "lighting": "Studio podcast lighting",
+  "stop_motion_feel": false,
+  "depth": "Shallow depth of field"
+ },
+ "sound": {
+  "music": "Subtle upbeat background track",
+  "sfx": "Pop sounds on text appearance",
+  "voice": "Male podcast host speaking"
+ },
+ "script_structure": "hook > punchline > reaction",
+ "camera": "Locked off tripod shot with slight zoom",
+ "caption_style": "Centered, single word or short phrase, color highlight",
+ "id": "ref-CzoTLNTc8I4",
+ "name": "Podcast Reaction Clip",
+ "colors": {
+  "bg": "#111111",
+  "accent": "#00FFFF",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF0000",
+   "#FFD700",
+   "#000000"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Fast",
+ "signature": [
+  "Animated captions",
+  "Podcast clip",
+  "Zoom punch"
+ ],
+ "source": "reference reel state/refs/CzoTLNTc8I4"
+}

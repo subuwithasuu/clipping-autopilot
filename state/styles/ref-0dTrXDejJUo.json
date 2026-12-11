@@ -1,0 +1,75 @@
+{
+ "psychology": {
+  "emotional_trigger": "admiration",
+  "curiosity_gap": "why is this ad considered genius",
+  "open_loop": "waiting for the ad twist explanation",
+  "payoff_timing": "at the end of the breakdown",
+  "retention_mechanics": "split screen reaction format",
+  "social_proof": "mentioning a known creator",
+  "shareable_because": "exposes brilliant marketing tactics"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "speaker talking over playing ad footage",
+  "why": "instantly makes a strong claim about a popular figure"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "none"
+  ],
+  "transitions": [
+   "hard cuts"
+  ],
+  "kinetic_type": [
+   "minimal subtitles"
+  ]
+ },
+ "graphics": {
+  "layout": "split screen top video bottom reactor",
+  "type_treatment": "clean sans serif",
+  "palette_mood": "dark minimal"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "natural room light",
+  "stop_motion_feel": false,
+  "depth": "flat digital planes"
+ },
+ "sound": {
+  "music": "subtle background track",
+  "sfx": "minimal interface sounds",
+  "voice": "clear voiceover commentary"
+ },
+ "script_structure": "hook > ad footage > breakdown > analysis > conclusion",
+ "camera": "static tripod shot",
+ "caption_style": "minimal white text on dark background",
+ "id": "ref-0dTrXDejJUo",
+ "name": "Ad Breakdown Reaction",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#ffffff",
+  "text": "#ffffff",
+  "extra": [
+   "#1a1a1a",
+   "#333333"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "medium rhythm",
+ "signature": [
+  "split screen reaction",
+  "ad breakdown style",
+  "creator commentary"
+ ],
+ "source": "reference reel state/refs/0dTrXDejJUo"
+}

@@ -1,0 +1,50 @@
+{
+ "src": "state/refs/VDwibVnEVxY",
+ "name": "Country Flag Geopolitics",
+ "notes": {
+  "hook_by_second": [
+   "Map view of UK",
+   "Flag characters appear",
+   "Dialogue starts",
+   "Conflict escalates",
+   "Zoom to next region"
+  ],
+  "script_lines": [
+   "Britain thinks it owns this beach",
+   "Not anymore",
+   "Your beach my water",
+   "Pure geopolitical chaos ensues",
+   "Like and subscribe for more"
+  ],
+  "cut_times": [
+   "0:00",
+   "0:02",
+   "0:04",
+   "0:06",
+   "0:08"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#ffffff",
+   "#ff3b30",
+   "#34c759",
+   "#007aff"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "pan",
+   "bounce",
+   "pop-in"
+  ],
+  "kinetic_text": "words appear word-by-word with color pop on important nouns",
+  "sfx_and_music": "cartoon pops paired with playful upbeat electronic rhythm",
+  "why_viral": "combines cute personified country flags with surprising historical geography"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Map zooms into Europe with animated flag characters arguing",
+  "why": "Immediate visual conflict and recognizable geography"
+ },
+ "script_structure": "hook > conflict setup > escalation > resolution > loop",
+ "transcript": ""
+}

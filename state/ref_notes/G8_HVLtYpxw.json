@@ -1,0 +1,49 @@
+{
+ "src": "state/refs/G8_HVLtYpxw",
+ "name": "Mindset Progression Tracker",
+ "notes": {
+  "hook_by_second": [
+   "Day 1 title appears with four distinct mindset bars",
+   "Stick figures perform pullups with live rep counters",
+   "Motivation drops while obsession and discipline rise",
+   "Transition to Day 30 showing incremental gains",
+   "Comparison highlights obsession outperforming basic motivation"
+  ],
+  "script_lines": [
+   "Day one begins with low motivation and high obsession.",
+   "Watch how discipline compounds over three hundred sixty five days.",
+   "Obsession pushes rep counts to unprecedented heights.",
+   "Self belief stabilizes the final physical transformation."
+  ],
+  "cut_times": [
+   "0:00",
+   "0:02",
+   "0:05",
+   "0:08",
+   "0:12"
+  ],
+  "palette_hexes": [
+   "#0D0D0D",
+   "#FFFFFF",
+   "#FFD700",
+   "#FF3333",
+   "#333333"
+  ],
+  "motion_types": [
+   "number ticker counter",
+   "glow pulse",
+   "vertical slide",
+   "fade dissolve"
+  ],
+  "kinetic_text": "Numbers count upward while category names stay locked in place",
+  "sfx_and_music": "Deep bass drone with metallic counter clicks",
+  "why_viral": "Gamifies personal growth into an addictive, easy-to-read visual race"
+ },
+ "hook": {
+  "formula": "before_after",
+  "first_3s": "Day 1 title flashes with four character columns showing varying rep counts",
+  "why": "Instantly establishes time progression and competing psychological states"
+ },
+ "script_structure": "hook > daily comparison > progression timelapse > ultimate payoff > loop",
+ "transcript": ""
+}

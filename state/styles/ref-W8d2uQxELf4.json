@@ -1,0 +1,76 @@
+{
+ "psychology": {
+  "emotional_trigger": "Excitement and fandom engagement",
+  "curiosity_gap": "What did the athlete say or do next?",
+  "open_loop": "Will the player adopt the celebrity's signature move?",
+  "payoff_timing": "Delivered at the mid-point climax of the clip",
+  "retention_mechanics": "Rapid cutting between studio interview and game footage",
+  "social_proof": "Celebrity athlete recognition",
+  "shareable_because": "Relatable sports culture moment and iconic celebration"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Speaker dynamically entering frame discussing a player with bold captions",
+  "why": "Immediate high-energy movement and recognizable personality captures attention"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "1x to 1.5x on cuts"
+  ],
+  "transitions": [
+   "hard cut",
+   "quick zoom"
+  ],
+  "kinetic_type": [
+   "word by word highlight"
+  ]
+ },
+ "graphics": {
+  "layout": "centered vertical video with lower third captions",
+  "type_treatment": "bold yellow and white sans-serif subtitles",
+  "palette_mood": "high-contrast sports broadcast aesthetic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "broadcast studio and stadium lighting",
+  "stop_motion_feel": false,
+  "depth": "shallow depth of field"
+ },
+ "sound": {
+  "music": "subtle bass-heavy beat",
+  "sfx": "whooshes on cuts",
+  "voice": "energetic male voiceover and interview audio"
+ },
+ "script_structure": "hook > context > game footage > reaction > payoff > loop",
+ "camera": "handheld studio camera mixed with broadcast game angles",
+ "caption_style": "centered highlighted word-by-word yellow captions",
+ "id": "ref-W8d2uQxELf4",
+ "name": "Sports Reaction Breakdown",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#E5B80B",
+  "text": "#FFFFFF",
+  "extra": [
+   "#000000",
+   "#D32F2F"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "fast, aggressive cutting every 1 to 2 seconds",
+ "signature": [
+  "High energy cuts",
+  "Dynamic sports B-roll",
+  "Bold yellow subtitles"
+ ],
+ "source": "reference reel state/refs/W8d2uQxELf4"
+}

@@ -1,0 +1,65 @@
+{
+ "psychology": {
+  "emotional_trigger": "Deep empathy and inspiration",
+  "curiosity_gap": "Will she overcome the struggle?",
+  "open_loop": "Endless skipping determination",
+  "payoff_timing": "Climactic emotional breakthrough at the end",
+  "retention_mechanics": "Continuous motion and intense facial expressions",
+  "social_proof": "Crowd watching intently",
+  "shareable_because": "Universal message of resilience and grit"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Text overlay 'Never Give Up' appears instantly with emotional crying jumper visible",
+  "why": "Combines high-emotion visual with an inspiring imperative statement immediately"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Constant slow motion with subtle zoom",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Static top and bottom branding, moving central video"
+ },
+ "graphics": {
+  "layout": "Centered framed video box with blurred background fill",
+  "type_treatment": "Bold sans-serif with emoji accent",
+  "palette_mood": "Inspiring and dramatic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video",
+  "lighting": "Arena stage lighting",
+  "stop_motion_feel": false,
+  "depth": "Standard 2D vertical framing with blurred parallax effect"
+ },
+ "sound": {
+  "music": "Inspirational cinematic string build-up",
+  "sfx": "Subtle swooshes and motivational swell",
+  "voice": "None"
+ },
+ "script_structure": "hook > struggle > perseverance > payoff > loop",
+ "camera": "Static center shot with slow zoom in",
+ "caption_style": "Static branded footer handle",
+ "id": "ref-OdXSUNqKkn4",
+ "name": "Emotional Perseverance Loop",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FFC107",
+  "text": "#FFFFFF",
+  "extra": [
+   "#00BFFF",
+   "#FF4500"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Steady emotional build",
+ "signature": [
+  "Never Give Up text",
+  "Centered framed clip",
+  "Branded footer handle"
+ ],
+ "source": "reference reel state/refs/OdXSUNqKkn4"
+}

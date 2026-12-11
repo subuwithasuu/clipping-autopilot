@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and inspiration from dramatic visual upgrade",
+  "curiosity_gap": "How did a plain room become so luxurious?",
+  "open_loop": "Waiting to see the final fully lit aesthetic",
+  "payoff_timing": "Midway through lighting reveal",
+  "retention_mechanics": "Fast visual lighting transition keeps eyes glued",
+  "social_proof": "High engagement home decor aesthetic",
+  "shareable_because": "Provides aesthetic room transformation inspiration"
+ },
+ "hook": {
+  "formula": "before_after",
+  "first_3s": "Starts with a dull dimly lit bedroom then instantly snaps to warm ambient lighting",
+  "why": "Instant contrast immediately signals a dramatic transformation"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Normal speed with sudden lighting shift jump",
+  "transitions": "Hard cut matching action",
+  "kinetic_type": "Static subtitle box with pop-in effect"
+ },
+ "graphics": {
+  "layout": "Centered vertical 9:16 interior shot with floating text box",
+  "type_treatment": "Clean white sans-serif inside a rounded black translucent pill",
+  "palette_mood": "Cozy, warm, luxurious residential interior"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video footage",
+  "lighting": "Shift from flat daylight to warm indirect LED accent lighting",
+  "stop_motion_feel": false,
+  "depth": "Natural room depth with foreground framing"
+ },
+ "sound": {
+  "music": "Trending aesthetic lofi beat with bass drop on reveal",
+  "sfx": "Whoosh on transition, soft click on light activation",
+  "voice": "Calm, conversational voiceover explaining decor changes"
+ },
+ "script_structure": "hook > problem > transformation > details > payoff > loop",
+ "camera": "Locked-off static tripod shot showcasing room layout",
+ "caption_style": "Minimalist centered subtitles highlighting key nouns",
+ "id": "ref-82l8j2jzG2U",
+ "name": "Room Makeover Transformation",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#E63946",
+  "text": "#FFFFFF",
+  "extra": [
+   "#F4A261",
+   "#2A9D8F",
+   "#E9C46A"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Snappy, timed directly to voiceover beats",
+ "signature": [
+  "Warm lighting shift",
+  "Subtle voiceover guide",
+  "Clean interior reveal"
+ ],
+ "source": "reference reel state/refs/82l8j2jzG2U"
+}

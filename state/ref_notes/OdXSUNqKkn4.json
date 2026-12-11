@@ -1,0 +1,41 @@
+{
+ "src": "state/refs/OdXSUNqKkn4",
+ "name": "Emotional Perseverance Loop",
+ "notes": {
+  "hook_by_second": [
+   "Text 'Never Give Up' appears, emotional jumper on screen",
+   "Jumper continues skipping through pain",
+   "Camera slowly pushes in on determined face",
+   "Crowd background remains softly focused",
+   "Music swells to emotional peak"
+  ],
+  "script_lines": [
+   "Never Give Up."
+  ],
+  "cut_times": [
+   "0.0s",
+   "5.0s"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFFFFF",
+   "#FFC107",
+   "#00BFFF",
+   "#333333"
+  ],
+  "motion_types": [
+   "slow zoom",
+   "blurred background fill"
+  ],
+  "kinetic_text": "Static header title with emoji",
+  "sfx_and_music": "Cinematic uplifting strings with motivational undertones",
+  "why_viral": "Leverages raw emotional vulnerability paired with a universally resonant triumph-over-struggle narrative."
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Text overlay 'Never Give Up' appears instantly with emotional crying jumper visible",
+  "why": "Combines high-emotion visual with an inspiring imperative statement immediately"
+ },
+ "script_structure": "hook > struggle > perseverance > payoff > loop",
+ "transcript": ""
+}

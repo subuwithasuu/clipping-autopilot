@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Self-improvement motivation",
+  "curiosity_gap": "Will discipline beat lack of motivation?",
+  "open_loop": "How much do reps increase over time?",
+  "payoff_timing": "Day 365 final transformation reveal",
+  "retention_mechanics": "Comparing four parallel progression bars",
+  "social_proof": "Relatable fitness struggle metaphor",
+  "shareable_because": "Visually satisfying long-term progress graph"
+ },
+ "hook": {
+  "formula": "before_after",
+  "first_3s": "Day 1 title flashes with four character columns showing varying rep counts",
+  "why": "Instantly establishes time progression and competing psychological states"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "elastic.out"
+  ],
+  "speed_ramps": "Subtle slow down on milestone days",
+  "transitions": "Quick cross dissolves and number tickers",
+  "kinetic_type": "Number counter increment animation"
+ },
+ "graphics": {
+  "layout": "Four vertical parallel columns with top metric labels",
+  "type_treatment": "Clean sans-serif numbers with small categorical sub-labels",
+  "palette_mood": "Dark cinematic minimalist motivational"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector graphics",
+  "lighting": "Spotlights over each vertical column",
+  "stop_motion_feel": false,
+  "depth": "Layered glow effects over dark backdrop"
+ },
+ "sound": {
+  "music": "Ambient low drone building tension",
+  "sfx": "Whooshes on day transitions and tick sounds",
+  "voice": "Inspiring narrator tracking progress"
+ },
+ "script_structure": "hook > daily comparison > progression timelapse > ultimate payoff > loop",
+ "camera": "Static wide frame centered on comparative columns",
+ "caption_style": "Minimal centered white text above animation",
+ "id": "ref-G8_HVLtYpxw",
+ "name": "Mindset Progression Tracker",
+ "colors": {
+  "bg": "#0D0D0D",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF3333",
+   "#888888",
+   "#222222"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "elastic.out"
+ ],
+ "pace": "Medium steady pulse per day increment",
+ "signature": [
+  "Clean minimalist UI",
+  "Dark mode aesthetic",
+  "Parallel comparative tracking"
+ ],
+ "source": "reference reel state/refs/G8_HVLtYpxw"
+}

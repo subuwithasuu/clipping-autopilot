@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity and mild outrage",
+  "curiosity_gap": "Why are these countries fighting over tiny borders?",
+  "open_loop": "Will the smaller country win or lose?",
+  "payoff_timing": "At the final second resolution",
+  "retention_mechanics": "Fast zooms and changing map boundaries",
+  "social_proof": "High engagement numbers implied",
+  "shareable_because": "Fascinating geographical trivia"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Map zooms into Europe with animated flag characters arguing",
+  "why": "Immediate visual conflict and recognizable geography"
+ },
+ "animation": {
+  "easing": "power2.inOut",
+  "speed_ramps": "subtle speed shifts on impact",
+  "transitions": "smooth map pans and zooms",
+  "kinetic_type": "pop-in with slight bounce"
+ },
+ "graphics": {
+  "layout": "centered map with overlaid character flags and captions",
+  "type_treatment": "bold sans-serif with white fill and black stroke",
+  "palette_mood": "educational yet playful"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital vector maps and animated sprites",
+  "lighting": "flat UI lighting with drop shadows",
+  "stop_motion_feel": "false",
+  "depth": "2.5D layered map elements"
+ },
+ "sound": {
+  "music": "upbeat quirky synth loop",
+  "sfx": "cartoon pops and swooshes",
+  "voice": "energetic AI narration"
+ },
+ "script_structure": "hook > conflict setup > escalation > resolution > loop",
+ "camera": "dynamic map pan and zoom",
+ "caption_style": "centered bottom subtitles with highlighted key words",
+ "id": "ref-VDwibVnEVxY",
+ "name": "Country Flag Geopolitics",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#ff3b30",
+  "text": "#ffffff",
+  "extra": [
+   "#34c759",
+   "#007aff",
+   "#ffcc00"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.inOut",
+ "pace": "fast cuts every 2 seconds",
+ "signature": [
+  "animated country flags",
+  "map zoom narrative",
+  "quick geopolitical trivia"
+ ],
+ "source": "reference reel state/refs/VDwibVnEVxY"
+}

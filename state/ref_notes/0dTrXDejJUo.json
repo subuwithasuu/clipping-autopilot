@@ -1,0 +1,42 @@
+{
+ "src": "state/refs/0dTrXDejJUo",
+ "name": "Ad Breakdown Reaction",
+ "notes": {
+  "hook_by_second": [
+   "mentioning ad genius",
+   "showing first ad frame",
+   "continuing ad playback",
+   "speaker reacting",
+   "explaining the twist"
+  ],
+  "script_lines": [
+   "This ad proves Tanmay Bhatt is an ad genius.",
+   "Watch how this commercial starts normally.",
+   "Then the entire narrative flips completely."
+  ],
+  "cut_times": [
+   "0:00",
+   "0:03",
+   "0:07"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#ffffff",
+   "#1a1a1a"
+  ],
+  "motion_types": [
+   "static shot",
+   "screen recording playback"
+  ],
+  "kinetic_text": "static captions at top",
+  "sfx_and_music": "light background audio",
+  "why_viral": "combines popular creator mention with high value marketing analysis"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "speaker talking over playing ad footage",
+  "why": "instantly makes a strong claim about a popular figure"
+ },
+ "script_structure": "hook > ad footage > breakdown > analysis > conclusion",
+ "transcript": ""
+}

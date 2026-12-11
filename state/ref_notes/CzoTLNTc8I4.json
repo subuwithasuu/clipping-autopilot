@@ -1,0 +1,41 @@
+{
+ "src": "state/refs/CzoTLNTc8I4",
+ "name": "Podcast Reaction Clip",
+ "notes": {
+  "hook_by_second": [
+   "Host starts talking, word pops up",
+   "Camera zooms slightly, next word appears",
+   "Host gestures, text color changes"
+  ],
+  "script_lines": [
+   "That is hilarious.",
+   "Oh man."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0"
+  ],
+  "palette_hexes": [
+   "#111111",
+   "#00FFFF",
+   "#FFFFFF",
+   "#FF0000",
+   "#FFD700"
+  ],
+  "motion_types": [
+   "Zoom punch",
+   "Text pop-in"
+  ],
+  "kinetic_text": "Words scale up quickly upon appearance with heavy black stroke",
+  "sfx_and_music": "Subtle pop per word, low background hum",
+  "why_viral": "Fast pacing and clear focal text keep attention high."
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Host speaks mid-sentence with animated captions popping up.",
+  "why": "Starts directly on action and dialogue without intro fluff."
+ },
+ "script_structure": "hook > punchline > reaction",
+ "transcript": ""
+}

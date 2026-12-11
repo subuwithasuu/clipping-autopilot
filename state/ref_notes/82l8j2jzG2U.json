@@ -1,0 +1,47 @@
+{
+ "src": "state/refs/82l8j2jzG2U",
+ "name": "Room Makeover Transformation",
+ "notes": {
+  "hook_by_second": [
+   "Show dull room view",
+   "Introduce the upgrade",
+   "Trigger lighting shift",
+   "Highlight curtain change",
+   "Show full ambiance"
+  ],
+  "script_lines": [
+   "Let's upgrade this boring bedroom into a luxury space.",
+   "First, fix the curtains to make ceilings look taller.",
+   "Add a textured rug to anchor the bed area.",
+   "Install warm cove lighting behind the bed wall."
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.5s",
+   "3.0s",
+   "4.5s"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#E63946",
+   "#F4A261",
+   "#2A9D8F",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "lighting shift",
+   "hard cut",
+   "pop-in text"
+  ],
+  "kinetic_text": "Centered rounded pill box with crisp white font fading instantly",
+  "sfx_and_music": "Subtle low-fi background track with a warm ambient hum",
+  "why_viral": "The satisfying before-and-after lighting contrast triggers immediate rewatches"
+ },
+ "hook": {
+  "formula": "before_after",
+  "first_3s": "Starts with a dull dimly lit bedroom then instantly snaps to warm ambient lighting",
+  "why": "Instant contrast immediately signals a dramatic transformation"
+ },
+ "script_structure": "hook > problem > transformation > details > payoff > loop",
+ "transcript": ""
+}
