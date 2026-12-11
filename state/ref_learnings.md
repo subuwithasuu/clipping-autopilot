@@ -1,22 +1,3 @@
-- [sound] (ref-fDcsMiOpO2V) music: Ambient electronic pulse; sfx: UI clicks and swooshes; voice: None
-- [hook] (ref-fDcvVpQof2x) formula curiosity_gap: overhead shot of purple desk with floating notification bubbles and phone (establishes high-end 3D world instantly)
-- [psychology] (ref-fDcvVpQof2x) trigger curiosity and aesthetic awe; curiosity gap what happens next in the workflow; open loop unfolding desk items and screens; payoff rapid cuts matching beat drops; retention fast 3D camera sweeps and object morphs; shareable because satisfying motion design aesthetics
-- [script] (ref-fDcvVpQof2x) hook > process > reveal > CTA
-- [animation] (ref-fDcvVpQof2x) easing: ['power2.inOut', 'back.out(1.7)']; speed_ramps: fast acceleration into slow pans; transitions: match cuts and camera fly-throughs; kinetic_type: bouncing scale-up words
-- [graphics] (ref-fDcvVpQof2x) layout: isometric 3D desk composition; type_treatment: bold sans-serif with soft drop shadows; palette_mood: pastel purple studio aesthetic; camera orbital drone shots and macro push-ins; captions minimalist center aligned bottom text
-- [sound] (ref-fDcvVpQof2x) music: upbeat lo-fi electronic beat; sfx: whooshes, paper rustling, notification pops; voice: clean professional voiceover
-- [craft] (ref-fDcvVpQof2x) material clay and paper mockup style; lighting soft studio volumetric key light; stop-motion claymation physical weight; depth multi-plane 3D camera depth of field
-
-- [hook] (ref-DfpxqUHDDAw) formula secret_reveal: Green money blocks appear, text reads trillionaire (High stakes persona plus immediate mystery)
-- [psychology] (ref-DfpxqUHDDAw) trigger ambition and annoyance; curiosity gap secret master plan; open loop AI is starving; payoff end of reel; retention fast cuts and kinetic text; shareable because tech gossip narrative
-- [script] (ref-DfpxqUHDDAw) hook > problem > solution > escalation > cliffhanger
-- [animation] (ref-DfpxqUHDDAw) easing: ['ease-out', 'back.out']; speed_ramps: fast cuts on beat; transitions: whip pan and hard cut; kinetic_type: pop in bounce and color highlight
-- [graphics] (ref-DfpxqUHDDAw) layout: centered subject vertical 9:16; type_treatment: white bold with black stroke; palette_mood: neon cyberpunk meets corporate; camera static shots with digital zooms; captions centered word by word highlight
-- [sound] (ref-DfpxqUHDDAw) music: upbeat electronic; sfx: whoosh pop cash register; voice: energetic narrator
-- [hook] (ref-Dfc5IWPEyoc) formula curiosity_gap: Animated barber shops shown while narrator introduces the contrasting haircut paradox. (Sets up an immediate logical contradiction that demands resolution.)
-- [psychology] (ref-Dfc5IWPEyoc) trigger Amusement at irony; curiosity gap Why choose the bad barber?; open loop How did he get a good haircut?; payoff Final frame reveal; retention Visual character gags; shareable because Clever philosophical twist
-- [script] (ref-Dfc5IWPEyoc) hook > problem > escalation > twist > payoff > loop
-- [animation] (ref-Dfc5IWPEyoc) easing: power2.inOut; speed_ramps: Subtle slow-mo on dramatic reveal; transitions: Hard cuts matched to narrative beats; kinetic_type: Pop-in word highlight
 - [graphics] (ref-Dfc5IWPEyoc) layout: Vertical 9:16 centered 3D cartoon characters; type_treatment: White bold sans with black stroke, single centered word; palette_mood: Whimsical storybook animation; camera Locked medium shots with occasional push-ins; captions Single centered lower-third word highlight
 - [sound] (ref-Dfc5IWPEyoc) music: Quirky pizzicato strings background track; sfx: Scissors snipping and chair spin swoosh; voice: Dry comedic narrator
 - [craft] (ref-Dfc5IWPEyoc) material Stop-motion style 3D claymation look; lighting Warm overhead tungsten bulb spotlight; stop-motion Deliberate lower frame-rate stutter; depth Shallow depth of field with blurred backgrounds
@@ -238,3 +219,22 @@
 - [animation] (ref-W8d2uQxELf4) easing: ['power2.out']; speed_ramps: ['1x to 1.5x on cuts']; transitions: ['hard cut', 'quick zoom']; kinetic_type: ['word by word highlight']
 - [graphics] (ref-W8d2uQxELf4) layout: centered vertical video with lower third captions; type_treatment: bold yellow and white sans-serif subtitles; palette_mood: high-contrast sports broadcast aesthetic; camera handheld studio camera mixed with broadcast game angles; captions centered highlighted word-by-word yellow captions
 - [sound] (ref-W8d2uQxELf4) music: subtle bass-heavy beat; sfx: whooshes on cuts; voice: energetic male voiceover and interview audio
+- [hook] (ref-WW1e8kfe15s) formula mistake_warning: Stick figure on wavy line, text appears (chaos vs order visual conflict)
+- [psychology] (ref-WW1e8kfe15s) trigger regret avoidance; curiosity gap late lessons; open loop multitasking trap; payoff reel end; retention visual contrast; shareable because relatable pain
+- [script] (ref-WW1e8kfe15s) hook > problem > contrast > payoff > cta
+- [animation] (ref-WW1e8kfe15s) easing: ['easeOutBack', 'linear']; speed_ramps: beat cuts; transitions: wipe, fade; kinetic_type: scale pop
+- [graphics] (ref-WW1e8kfe15s) layout: centered; type_treatment: all caps tracked; palette_mood: noir high contrast; camera static slight zoom; captions center white bold
+- [sound] (ref-WW1e8kfe15s) music: lo-fi drone; sfx: tick pop whoosh; voice: calm narration
+- [hook] (ref-1XlAwhPiW2k) formula story_open_loop: two cliffs appear, text SAME DREAM pops, figures enter (incomplete visual story demands resolution)
+- [psychology] (ref-1XlAwhPiW2k) trigger relationship guilt; curiosity gap who finishes bridge; open loop will cliffs connect; payoff final panel reveal; retention split screen comparison; shareable because tag your partner
+- [script] (ref-1XlAwhPiW2k) hook > contrast > payoff > moral > loop
+- [animation] (ref-1XlAwhPiW2k) easing: ['easeOutBack', 'easeInOutQuad']; speed_ramps: slow draw, fast cut; transitions: wipe, hard cut; kinetic_type: bold pop-in center
+- [graphics] (ref-1XlAwhPiW2k) layout: vertical split top/bottom panels; type_treatment: hand-drawn caps centered; palette_mood: warm parchment nostalgic; camera static vertical crop; captions bold center highlight keywords
+- [sound] (ref-1XlAwhPiW2k) music: light acoustic guitar; sfx: pencil scratch, wood thud; voice: calm narrator
+- [hook] (ref-QZlcJuP7aHI) formula curiosity_gap: Hands hold Toy Story drawing (Mystery mechanism)
+- [psychology] (ref-QZlcJuP7aHI) trigger Nostalgia; curiosity gap Hidden flip mechanism; open loop Image transformation; payoff Video end; retention Visual surprise; shareable because Cool craft trick
+- [script] (ref-QZlcJuP7aHI) Hook > Reveal > Loop
+- [animation] (ref-QZlcJuP7aHI) easing: ['easeInOutQuad']; speed_ramps: Fast flip; transitions: Hard cut; kinetic_type: None
+- [graphics] (ref-QZlcJuP7aHI) layout: Center vertical; type_treatment: Handwritten font; palette_mood: Warm craft; camera Static top-down; captions Centered bold
+- [sound] (ref-QZlcJuP7aHI) music: Upbeat acoustic; sfx: Paper rustle; voice: Voiceover
+- [craft] (ref-QZlcJuP7aHI) material Cardboard; lighting Flat indoor; stop-motion True; depth Layered paper

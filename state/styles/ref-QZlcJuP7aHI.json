@@ -1,0 +1,68 @@
+{
+ "psychology": {
+  "emotional_trigger": "Nostalgia",
+  "curiosity_gap": "Hidden flip mechanism",
+  "open_loop": "Image transformation",
+  "payoff_timing": "Video end",
+  "retention_mechanics": "Visual surprise",
+  "social_proof": "High view count",
+  "shareable_because": "Cool craft trick"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Hands hold Toy Story drawing",
+  "why": "Mystery mechanism"
+ },
+ "animation": {
+  "easing": [
+   "easeInOutQuad"
+  ],
+  "speed_ramps": "Fast flip",
+  "transitions": "Hard cut",
+  "kinetic_type": "None"
+ },
+ "graphics": {
+  "layout": "Center vertical",
+  "type_treatment": "Handwritten font",
+  "palette_mood": "Warm craft"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Cardboard",
+  "lighting": "Flat indoor",
+  "stop_motion_feel": true,
+  "depth": "Layered paper"
+ },
+ "sound": {
+  "music": "Upbeat acoustic",
+  "sfx": "Paper rustle",
+  "voice": "Voiceover"
+ },
+ "script_structure": "Hook > Reveal > Loop",
+ "camera": "Static top-down",
+ "caption_style": "Centered bold",
+ "id": "ref-QZlcJuP7aHI",
+ "name": "Cardboard Flip Puzzle",
+ "colors": {
+  "bg": "#F0E68C",
+  "accent": "#FFD700",
+  "text": "#000000",
+  "extra": [
+   "#8B4513"
+  ]
+ },
+ "fonts": {
+  "head": "Caveat",
+  "body": "Caveat"
+ },
+ "easing": [
+  "easeInOutQuad"
+ ],
+ "pace": "Slow then fast",
+ "signature": [
+  "Paper craft magic",
+  "Toy Story flip",
+  "DIY puzzle"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/QZlcJuP7aHI"
+}

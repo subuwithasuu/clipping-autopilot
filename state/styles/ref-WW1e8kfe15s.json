@@ -1,0 +1,68 @@
+{
+ "psychology": {
+  "emotional_trigger": "regret avoidance",
+  "curiosity_gap": "late lessons",
+  "open_loop": "multitasking trap",
+  "payoff_timing": "reel end",
+  "retention_mechanics": "visual contrast",
+  "social_proof": "view count",
+  "shareable_because": "relatable pain"
+ },
+ "hook": {
+  "formula": "mistake_warning",
+  "first_3s": "Stick figure on wavy line, text appears",
+  "why": "chaos vs order visual conflict"
+ },
+ "animation": {
+  "easing": [
+   "easeOutBack",
+   "linear"
+  ],
+  "speed_ramps": "beat cuts",
+  "transitions": "wipe, fade",
+  "kinetic_type": "scale pop"
+ },
+ "graphics": {
+  "layout": "centered",
+  "type_treatment": "all caps tracked",
+  "palette_mood": "noir high contrast"
+ },
+ "craft": {
+  "applies": false,
+  "material": "vector",
+  "lighting": "glow",
+  "stop_motion_feel": false,
+  "depth": "flat 2D"
+ },
+ "sound": {
+  "music": "lo-fi drone",
+  "sfx": "tick pop whoosh",
+  "voice": "calm narration"
+ },
+ "script_structure": "hook > problem > contrast > payoff > cta",
+ "camera": "static slight zoom",
+ "caption_style": "center white bold",
+ "id": "ref-WW1e8kfe15s",
+ "name": "Stick Figure Focus",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Roboto"
+ },
+ "easing": [
+  "easeOutBack",
+  "linear"
+ ],
+ "pace": "1 second per beat",
+ "signature": [
+  "lessons too late",
+  "stick story",
+  "focus wins"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/WW1e8kfe15s"
+}

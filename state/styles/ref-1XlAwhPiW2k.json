@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "relationship guilt",
+  "curiosity_gap": "who finishes bridge",
+  "open_loop": "will cliffs connect",
+  "payoff_timing": "final panel reveal",
+  "retention_mechanics": "split screen comparison",
+  "social_proof": "viral view-to-sub ratio",
+  "shareable_because": "tag your partner"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "two cliffs appear, text SAME DREAM pops, figures enter",
+  "why": "incomplete visual story demands resolution"
+ },
+ "animation": {
+  "easing": [
+   "easeOutBack",
+   "easeInOutQuad"
+  ],
+  "speed_ramps": "slow draw, fast cut",
+  "transitions": "wipe, hard cut",
+  "kinetic_type": "bold pop-in center"
+ },
+ "graphics": {
+  "layout": "vertical split top/bottom panels",
+  "type_treatment": "hand-drawn caps centered",
+  "palette_mood": "warm parchment nostalgic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "vector stick lines",
+  "lighting": "flat",
+  "stop_motion_feel": false,
+  "depth": "2D flat"
+ },
+ "sound": {
+  "music": "light acoustic guitar",
+  "sfx": "pencil scratch, wood thud",
+  "voice": "calm narrator"
+ },
+ "script_structure": "hook > contrast > payoff > moral > loop",
+ "camera": "static vertical crop",
+ "caption_style": "bold center highlight keywords",
+ "id": "ref-1XlAwhPiW2k",
+ "name": "Split Mindset Parable",
+ "colors": {
+  "bg": "#F5E6D3",
+  "accent": "#3D2B1F",
+  "text": "#2B1B10",
+  "extra": [
+   "#D2691E",
+   "#8B4513"
+  ]
+ },
+ "fonts": {
+  "head": "Caveat",
+  "body": "Roboto"
+ },
+ "easing": [
+  "easeOutBack",
+  "easeInOutQuad"
+ ],
+ "pace": "slow reveal then cut rhythm",
+ "signature": [
+  "Shared dreams need work",
+  "Mindset matters",
+  "Build together"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/1XlAwhPiW2k"
+}
