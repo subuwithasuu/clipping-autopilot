@@ -519,7 +519,7 @@
   "hook": "Free products make billions more than paid ones",
   "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261210-0412/reel.mp4",
   "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261210-0412/caption.txt",
-  "status": "ready",
+  "status": "posted",
   "created": "20261210-0412",
   "style": "hanazi",
   "segments": [
@@ -577,7 +577,12 @@
   "face_share": 0.0,
   "look": "clean_blue",
   "caption": "Epic Games proved that removing friction to scale your user base unlocks massive long-term monetization. Focus on audience capture before extraction. Follow @scalemindsetdaily for one business idea a day.\n\n#businessstrategy #monetization #entrepreneurship #scalemindset #freemium",
-  "uploaded": true
+  "uploaded": true,
+  "posted_at": "2026-12-11T14:00:15Z",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/Dgz5ROUOL52/",
+   "facebook": "https://www.facebook.com/reel/1889870502299987"
+  }
  },
  {
   "id": "growth_20261210-0442",
