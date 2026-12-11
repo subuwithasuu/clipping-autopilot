@@ -1,8 +1,15 @@
 {
- "checked": "2026-12-11T11:01+00:00",
+ "checked": "2026-12-11T14:57+00:00",
  "where": "github",
  "ok": false,
  "issues": [
+  {
+   "id": "mac-helper-silent",
+   "who": "you",
+   "title": "Mac offline or asleep",
+   "detail": "Mac was offline or asleep since 21:14 IST (4.0 h of the 16:30-04:30 window with no sign of life)",
+   "fix": "Open the lid, plug in the charger and check Wi-Fi. Nothing to type: the helper restarts itself within 30 min and this issue closes itself."
+  },
   {
    "id": "youtube-upload",
    "who": "auto",
@@ -18,11 +25,11 @@
    "fix": "Check the posting task runs (Scheduled > clipping-post-approved) and Content Rewards draft status"
   },
   {
-   "id": "wf-post-clip.yml",
-   "who": "auto",
-   "title": "Workflow 'Post clip now' failed",
-   "detail": "run 48604975025 at 2026-12-10T17:30:24Z",
-   "fix": "gh run view 48604975025 --log-failed, then fix"
+   "id": "scout-stale",
+   "who": "you",
+   "title": "Campaign scout has not produced a ranking for over 36 hours",
+   "detail": "newest ranking is 39 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
+   "fix": "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked"
   },
   {
    "id": "unsubmitted-links",
