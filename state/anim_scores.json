@@ -520,5 +520,77 @@
   },
   "fix": "Remove the duplicate bottom caption track to clean up visual clutter and improve overall composition balance.",
   "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261210-0856",
+  "style": "ref-fDYoJ7h4RXct",
+  "at": "2026-12-11T22:22+00:00",
+  "motion": 9.0,
+  "legibility": 9.0,
+  "composition": 9.0,
+  "polish": 9.0,
+  "total": 9.0,
+  "reasons": {
+   "motion": "Rapid 3D camera sweeps, dynamic lighting shifts, and responsive typography changes align perfectly with fast-paced beat cuts.",
+   "legibility": "High-contrast bold sans-serif text centered cleanly with distinct highlighted keyword subtitles at the bottom.",
+   "composition": "Strong depth with layered 3D geometric assets, cityscapes, and coins providing a professional cyber-purple aesthetic.",
+   "polish": "Consistent branding, clean vector assets, smooth transitions, and flawless rendering without visual artifacts."
+  },
+  "fix": "Maintain the current high production standard; ensure audio sync points remain razor-sharp across all cuts.",
+  "ref": "ref-fDYoJ7h4RXct"
+ },
+ {
+  "id": "growth_20261210-0923",
+  "style": "ref-fDXdtUc2D77x",
+  "at": "2026-12-11T22:22+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.5,
+  "reasons": {
+   "motion": "Good 3D camera parallax and smooth movement of graphical assets synced with the pacing.",
+   "legibility": "Clear, bold, centered sans-serif typography with strong contrast against backgrounds.",
+   "composition": "Decent layout utilizing vertical depth planes, though some cards feel a bit repetitive in arrangement.",
+   "polish": "Clean execution with consistent styling, though minor rough edges on lighting and 3D asset integration."
+  },
+  "fix": "Incorporate more varied foreground/background framing to enhance depth and visual interest in composition.",
+  "ref": "ref-fDXdtUc2D77x"
+ },
+ {
+  "id": "growth_20261210-0951",
+  "style": "ref-Df7WCLIhioY",
+  "at": "2026-12-11T22:22+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 8.0,
+  "total": 7.75,
+  "reasons": {
+   "motion": "3D animated environments with moving characters, rotating gears, and dynamic camera cuts keep visual momentum exceptionally high.",
+   "legibility": "Large, bold sans-serif caption text and high-contrast tracked headings ensure instant readability, though smaller labels at the bottom can be slightly cramped.",
+   "composition": "Alternates cleanly between minimalist dark gradient typography slides and colorful 3D isometric simulation scenes, establishing good spatial balance.",
+   "polish": "Clean execution with consistent styling, crisp typography, and professional 3D rendering matching the benchmark vibe."
+  },
+  "fix": "Ensure smaller secondary labels maintain consistent contrast and padding across all 3D scene transitions to improve visual hierarchy.",
+  "ref": "ref-Df7WCLIhioY"
+ },
+ {
+  "id": "growth_20261210-1307",
+  "style": "ref-fDetbkyuOUL8",
+  "at": "2026-12-11T22:22+00:00",
+  "motion": 8.0,
+  "legibility": 9.0,
+  "composition": 8.0,
+  "polish": 9.0,
+  "total": 8.5,
+  "reasons": {
+   "motion": "Rapid transitions and 3D animated elements create a dynamic visual pace fitting the benchmark style.",
+   "legibility": "Clear, bold uppercase text with strong contrast against backgrounds, well-positioned for vertical viewing.",
+   "composition": "Good balance of 3D assets, focal points, and typography layering without clutter.",
+   "polish": "Clean execution with consistent styling, thematic color palettes, and professional-looking assets."
+  },
+  "fix": "Ensure the bottom caption overlays never overlap with interactive UI safe zones on mobile platforms.",
+  "ref": "ref-fDetbkyuOUL8"
  }
 ]

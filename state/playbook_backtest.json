@@ -365,5 +365,41 @@
   ],
   "mean_before": null,
   "mean_after": 7.94
+ },
+ {
+  "at": "2026-12-11T22:22+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261210-0856.mp4",
+    "phase": "after",
+    "total": 9.0,
+    "weakest": "motion",
+    "fix": "Maintain the current high production standard; ensure audio sync points remain razor-sharp across all cuts."
+   },
+   {
+    "reel": "growth_20261210-0923.mp4",
+    "phase": "after",
+    "total": 7.5,
+    "weakest": "composition",
+    "fix": "Incorporate more varied foreground/background framing to enhance depth and visual interest in composition."
+   },
+   {
+    "reel": "growth_20261210-0951.mp4",
+    "phase": "after",
+    "total": 7.75,
+    "weakest": "composition",
+    "fix": "Ensure smaller secondary labels maintain consistent contrast and padding across all 3D scene transitions to improve visual hierarchy."
+   },
+   {
+    "reel": "growth_20261210-1307.mp4",
+    "phase": "after",
+    "total": 8.5,
+    "weakest": "motion",
+    "fix": "Ensure the bottom caption overlays never overlap with interactive UI safe zones on mobile platforms."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 8.19
  }
 ]

@@ -1,47 +1,47 @@
 # Outlier playbook (auto, ranked by outlier evidence)
-129 recipes, 12 outliers. Updated 2026-12-10T21:19+00:00
+139 recipes, 15 outliers. Updated 2026-12-11T22:21+00:00
 
 ## Rules
-- Open with bold text and red circle on a character.
-- Use hook, then tension, then payoff in every 60-second reel.
-- End with an unresolved question to force a looped rewatch.
-- Insert exact numbers like 35 or 100 in on-screen text.
-- Frame the payoff as avoiding a specific loss.
-- Speak directly to one identity, such as new CEOs.
-- Cut every 1-2 seconds with hard cuts.
-- Use centered vertical 9:16 framing with white text and black outline.
+- Start every script with an extreme curiosity gap hook using bold text and a visual pointer to trigger immediate fascination before any conte
+- Structure the script narrative strictly using the sequence hook, problem, contrast, payoff, and cta to maximize narrative retention through 
+- Apply hard cuts and rapid-fire visual changes every 1 to 2 seconds to maintain a high-energy pace that prevents viewer drop-off.
+- Format all on-screen text as centered, all-caps tracked typography to ensure instant legibility on vertical 9:16 mobile displays.
+- Design the psychological core around a late-lesson curiosity gap and regret avoidance to compel viewers to watch until the video end for the
+- Incorporate an open loop early in the script, such as an unresolved visual or narrative question, forcing the viewer to stay until the reel 
+- Trigger a high-retention emotional response using visual contrast and rapid visual cuts that act as pattern interrupts every single second.
+- Design shareable mechanics around relatable pain or unique world concepts that naturally prompt viewers to tag partners or share the content
 
 ## hooks
-- (65.46) curiosity_gap
-- (28.6) story_open_loop
+- (71.94) curiosity_gap
+- (34.56) story_open_loop
 - (14.27) direct_question
-- (11.43) secret_reveal
+- (11.94) mistake_warning
 
 ## script_structures
+- (5.87) hook > problem > contrast > payoff > cta
 - (5.17) hook > mystery > memory > loop setup
 - (5.0) hook > problem > proof > payoff > loop
-- (4.77) hook > demo > question > loop
-- (4.55) hook > problem > twist > payoff
+- (4.96) hook > contrast > payoff > moral > loop
 
 ## animation
-- (15.67) Hard cuts
+- (17.67) Hard cuts
 - (8.86) Fast cuts
-- (5.69) A digital pointer box highlights each line on the poster one by one in sync with the spoken affirmations, glowing in yellow (#FFD700).
-- (5.55) fast cuts
+- (7.49) None
+- (6.49) Hard cut
 
 ## format
-- (5.69) Cinematic Dialogue with Motivational Overlay
+- (5.87) centered
+- (5.87) all caps tracked
 - (5.44) Rapid-Fire Multi-Speaker Punchline Chain
 - (5.37) 3D Explainer Animation with Voiceover
-- (5.23) AI Cat Bubble Gum Skit
 
 ## pace
 - (6.55) fast cut rhythm
+- (5.87) 1 second per beat
 - (5.77) Cut every 1-2 seconds
 - (5.17) cut rhythm: 1-2 seconds per beat
-- (5.0) cuts every 1.5 s
 
 ## craft
 - (4.52) Paper, cardstock
+- (4.49) Cardboard
 - (4.27) Printed paper and cardstock
-- (2.0) digital

@@ -1,15 +1,17 @@
 # Style bible (auto)
-107 reels with per-reel notes, 129 recipes, 1108 script lines read.
+114 reels with per-reel notes, 139 recipes, 1130 script lines read.
 
 ## Rules
-- Use high-contrast multi-colour palettes with at least 4 distinct hue families: Palette 1 (#111111, #F5A623, #FFFFFF, #E74C3C, #3498DB, #2ECC71), Palette 2 (#0a0c14, #00ffcc, #ffffff, #ff3366, #3b82f6, #f59e0b), and Palet
-- Execute high-impact motion vocabulary using zoom punches (80+ instances), whip pans, parallax layers, and morphs with snappy, aggressive exponential easing.
-- Animate kinetic text with bold entrance styles: use pop-ins, word-by-word bounces, or dark rounded rectangular text slides that scale up on emphasized syllables.
-- Structure scripts around an irresistible 5-part hook-to-loop framework: hook within the first 2 seconds, clear problem/mechanism, proof, payoff, and an open-loop or loop transition.
-- Keep script lines punchy and concise, averaging 4 to 8 words per line to maintain rapid readability and fast visual turnover.
-- Maintain a relentless cut rhythm and pacing with hard cuts or zoom transitions every 1.5 to 2.5 seconds to match the motion-graphics tempo.
-- Pair every visual transition and major beat with precise SFX: combine bass drops on reveals, mechanical clicks, and crisp paper rustles or digital hums.
-- Ground voice delivery with an energetic, authoritative, and fast-paced tempo that syncs directly to the kinetic text pops and sound effects.
+- Use high-contrast multi-colour palettes containing at least 4 distinct hues, such as ref-3VMOZK0uzzg (#111111, #4285F4, #FFFFFF, #EA4335, #FBBC05, #34A853), ref-fDSsXQXbiJNo (#0a0c14, #00ffcc, #ffffff, #ff3366, #3b82f6, 
+- Execute dynamic camera and graphic motions prioritizing zoom punches (83 occurrences), whip pans (24), and parallax layers (22), utilizing snappy cubic-bezier easing for high-energy momentum.
+- Animate kinetic text with bold per-word pop-ins, heavy strokes, or centered pill containers, making words slam or scale up rapidly on screen for maximum readability.
+- Structure every script to deliver an immediate hook in the first 2 seconds, followed by a clear problem-mechanism-proof arc and a satisfying loop-back payoff.
+- Keep script lines short and punchy, averaging 4 to 8 words per line to maintain rapid cognitive processing and match the kinetic text pacing.
+- Establish an aggressive cut rhythm with transitions averaging under 1.5 seconds per scene, utilizing hard cuts, slide wipes, and paper slides to maintain relentless visual engagement.
+- Enhance spatial transitions and text appearances with subtle pop sound effects, bass drops on reveals, and low-fi ambient or upbeat background tracks.
+- Deliver voiceover narration at a fast, confident, and conversational tempo with clean highs and zero dead air between sentences.
+- Integrate retro pixel art or low-poly vector aesthetics with real-world technical or scientific breakdowns to capture viewer curiosity instantly.
+- Design loops by ensuring the final frame or script line seamlessly transitions back to the opening hook question or visual card.
 
 ## Multi-colour palettes (most hue families first)
 - ref-3VMOZK0uzzg: #111111 #4285F4 #FFFFFF #EA4335 #FBBC05 #34A853
@@ -19,16 +21,16 @@
 - ref-DgSLa9rh9Y3: #2D1B4E #FFD700 #FFFFFF #FF0000 #00FFFF
 - ref-H6hyrQUXMkU: #121216 #00E5FF #FFFFFF #FF1744 #FFEA00 #9C27B0
 - ref-HsUzw7L56Bc: #87CEEB #FF0000 #FFFFFF #4CAF50 #FFA500 #808080
-- ref-VMcyP5tyq_k: #E8D8B8 #FFC107 #FFFFFF #C0392B #2980B9 #34495E
+- ref-VDwibVnEVxY: #121212 #ff3b30 #ffffff #34c759 #007aff #ffcc00
 
 ## Motion vocabulary
-- (80) zoom punch
-- (23) whip pan
+- (83) zoom punch
+- (24) whip pan
 - (22) parallax
+- (14) bounce
 - (13) morph
-- (13) bounce
+- (11) hard cut
 - (10) wipe
-- (9) hard cut
 - (8) text pop
 - (7) parallax scroll
 - (6) slow-mo ramp
@@ -36,17 +38,17 @@
 - (5) paper slide
 
 ## Technique catalogue
-- **zoom punch**: Scale and translate an HTML element or SVG group using GSAP with transformOrigin set to center. | timing: 0.3s duration, power2.out easing, 0s delay | use: To emphasize key moments, transitions, or focal points in fast-paced motion graphics.
-- **whip pan**: Quickly translate a container horizontally or vertically across the screen using GSAP with motion blur simulation. | timing: 0.4s duration, power2.inOut easing, 0s delay | use: To connect distant scenes or elements with high energy and speed.
-- **parallax**: Move background, midground, and foreground layers at different speeds using GSAP scroll or mouse movement triggers. | timing: 1.2s duration, power1.inOut easing, 0.1s delay | use: To create a sense of depth and 3D space in flat 2D compositions.
-- **morph**: Interpolate between two SVG path shapes smoothly using the GSAP MorphSVG plugin. | timing: 0.8s duration, power3.inOut easing, 0s delay | use: To transform icons or UI elements seamlessly into new shapes.
-- **bounce**: Animate scale or translateY properties using GSAP with an overshoot easing function. | timing: 0.6s duration, back.out(1.7) easing, 0.2s delay | use: To add a playful, energetic, or tactile feel to UI elements popping onto the screen.
-- **wipe**: Animate the width or clip-path property of a reveal container using GSAP. | timing: 0.5s duration, power2.out easing, 0s delay | use: To cleanly reveal text, images, or scene transitions.
-- **hard cut**: Instantly toggle CSS display or visibility properties without intermediate transition steps. | timing: 0.0s duration, linear easing, 0s delay | use: To sync precise visual beats with sudden audio cues or fast cuts.
-- **text pop**: Scale text elements from 0 to 1 with an overshoot easing using GSAP. | timing: 0.4s duration, back.out easing, 0.1s delay | use: To highlight keywords and punch up kinetic typography.
-- **parallax scroll**: Bind CSS transforms of multiple staggered layers to window scroll position using GSAP ScrollTrigger. | timing: 1.0s duration, power1.inOut easing, 0s delay | use: To build immersive, storytelling landing pages or vertical reels.
-- **slow-mo ramp**: Gradually decelerate the timeScale or animation progress of a GSAP timeline. | timing: 2.0s duration, power2.inOut easing, 0s delay | use: To draw dramatic focus to a specific action or reveal.
-- **paper slide**: Translate layered DOM cards or paper-like elements in from off-screen with drop shadows. | timing: 0.6s duration, power2.out easing, 0.15s delay | use: To present sequential cards, UI mockups, or bullet points.
-- **slide up**: Animate translateY from a positive offset to zero with opacity fading in using GSAP. | timing: 0.5s duration, power2.out easing, 0.1s delay | use: To introduce titles, subtitles, or UI containers cleanly from the bottom.
-- **scale pop**: Animate element scale from small to full size with elastic overshoot using GSAP. | timing: 0.5s duration, elastic.out easing, 0s delay | use: To draw immediate user attention to badges, notifications, or call-to-action buttons.
-- **typewriter text**: Reveal text character by character using a CSS width clip animation or GSAP text plugin. | timing: 1.5s duration, linear easing, 0.05s delay | use: To simulate live typing, code snippets, or conversational storytelling.
+- **zoom punch**: Animate element scale from 1.2 to 1 using GSAP with transformOrigin center. | timing: duration 0.3s, easing power2.out, delay 0s | use: To emphasize sudden impactful moments or transitions.
+- **whip pan**: Animate element x position rapidly across the screen with high velocity. | timing: duration 0.4s, easing power2.inOut, delay 0s | use: To connect two distinct scenes with high energy.
+- **parallax**: Translate multiple layered elements at varying speeds relative to scroll or mouse movement. | timing: duration 0.8s, easing power2.out, delay 0.1s | use: To create depth and immersive 3D space in 2D layouts.
+- **bounce**: Animate element scale or y position using back.out easing for an overshoot effect. | timing: duration 0.5s, easing back.out(1.7), delay 0.2s | use: To add playful and energetic character to UI elements or text.
+- **morph**: Interpolate SVG path data between two shapes smoothly using GSAP MorphSVG plugin. | timing: duration 0.6s, easing power3.inOut, delay 0s | use: To seamlessly transform icons or graphical assets into new forms.
+- **hard cut**: Toggle element visibility instantly without transition properties or GSAP delay. | timing: duration 0.0s, easing linear, delay 0s | use: To create abrupt changes in rhythm or brutalist design aesthetics.
+- **wipe**: Animate CSS clip-path inset values from 0% to reveal underlying content. | timing: duration 0.5s, easing power2.out, delay 0s | use: To cleanly reveal text blocks, images, or scene transitions.
+- **text pop**: Animate text container scale from 0 to 1 with an elastic or back out ease. | timing: duration 0.4s, easing easeOutBack, delay 0.1s | use: To highlight key words and draw immediate viewer attention.
+- **parallax scroll**: Bind CSS transform translateY to window scroll progress with varying multiplier coefficients. | timing: duration 1.0s, easing linear, delay 0s | use: To create immersive storytelling as the user scrolls down a page.
+- **slow-mo ramp**: Interpolate time scale or animation playback speed gradually from fast to slow using power easing. | timing: duration 1.5s, easing power4.inOut, delay 0s | use: To dramatize fast action sequences right before a key reveal.
+- **paper slide**: Translate stacked DOM elements horizontally or vertically with slight overlapping delays. | timing: duration 0.6s, easing power2.out, delay 0.05s | use: To mimic physical paper card shuffling or UI slide decks.
+- **slide up**: Animate element translateY from 100% to 0% with opacity fading from 0 to 1. | timing: duration 0.5s, easing power2.out, delay 0.1s | use: To cleanly introduce headings, cards, or footer elements.
+- **particle flow**: Animate multiple small DOM or SVG elements along randomized paths using GSAP quickTo. | timing: duration 2.0s, easing linear, delay 0s | use: To add ambient background motion and dynamic particle energy.
+- **glow pulse**: Animate box-shadow blur radius and opacity back and forth in an infinite repeating loop. | timing: duration 1.2s, easing power1.inOut, delay 0s | use: To draw focus to interactive call-to-action buttons or active states.
