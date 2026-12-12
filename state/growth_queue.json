@@ -783,7 +783,7 @@
   "hook": "325,000 deposits for an unfinished car",
   "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261210-0546/reel.mp4",
   "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261210-0546/caption.txt",
-  "status": "ready",
+  "status": "posted",
   "created": "20261210-0546",
   "style": "ref-fDcvVpQof2x",
   "segments": [
@@ -831,7 +831,12 @@
   "face_share": 0.0,
   "look": "clean_blue",
   "caption": "Intentional incompleteness creates a mental loop customers must close. \nFollow @scalemindsetdaily for one business idea a day.\n\n#businessstrategy #tesla #zeigarnikeffect #productlaunch #consumerpsychology",
-  "uploaded": true
+  "uploaded": true,
+  "posted_at": "2026-12-12T18:30:13Z",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/Dg289rFStrp/",
+   "facebook": "https://www.facebook.com/reel/3412704278902269"
+  }
  },
  {
   "id": "growth_20261210-0809",
