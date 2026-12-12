@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-12T04:01+00:00",
+ "checked": "2026-12-12T09:28+00:00",
  "where": "github",
  "ok": false,
  "issues": [
@@ -21,7 +21,7 @@
    "id": "scout-stale",
    "who": "you",
    "title": "Campaign scout has not produced a ranking for over 36 hours",
-   "detail": "newest ranking is 52 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
+   "detail": "newest ranking is 57 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
    "fix": "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked"
   },
   {
