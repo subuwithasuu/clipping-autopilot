@@ -123,9 +123,10 @@
   "model": "groq/qwen/qwen3.8-27b"
  },
  "registry:tiktok-follow": {
-  "status": "failed",
-  "why": "vision score 5.3 < 7.0: Replace placeholder text ('Item 0', '@Item 1', 'TEST HEADLINE') with real content and ensure the green progress bar animation starts clean without clipping the bottom border. | vision score 6.3 < 7.0: Add a distinct transition effect or scale-in animation when the profile card appears over the background circle to improve visual hierarchy and engagement.",
-  "tries": 3
+  "status": "built",
+  "slug": "profile_card_pop",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "registry:ui-3d-reveal": {
   "status": "built",
@@ -141,13 +142,45 @@
  },
  "registry:us-map-bubble": {
   "status": "failed",
-  "why": "vision score 4.0 < 7.0: Increase movement delta between frames so the animation is actually perceptible.",
-  "tries": 3
+  "why": "vision score 5.3 < 7.0: Increase contrast on the dark text above each red dot so the numbers are actually readable against the background.",
+  "tries": 6
  },
  "registry:us-map-flow": {
   "status": "built",
   "slug": "hub_burst",
   "score": 7.7,
   "model": "groq/qwen/qwen3.8-27b"
+ },
+ "registry:us-map-hex": {
+  "status": "failed",
+  "why": "vision score 3.3 < 7.0: Add meaningful motion to the hexagon elements instead of just pulsing a background dot, and improve the color contrast and alignment of the text inside the hexagons. | vision score 4.7 < 7.0: Add visible motion to the text and items across frames, as all four frames currently look identical.",
+  "tries": 3
+ },
+ "registry:week-in-merges": {
+  "status": "built",
+  "slug": "merge_speed_bounce",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "registry:weight-wave": {
+  "status": "built",
+  "slug": "ink_wave_swell",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "registry:wireframe-portal-title": {
+  "status": "failed",
+  "why": "vision score 3.0 < 7.0: Add visible motion across the frames, as the current sequence appears completely static.",
+  "tries": 2
+ },
+ "registry:world-map": {
+  "status": "failed",
+  "why": "vision score 4.3 < 7.0: Add visible motion or transition between the frames, as currently all four frames are completely static.",
+  "tries": 1
+ },
+ "registry:x-post": {
+  "status": "failed",
+  "why": "vision score 5.3 < 7.0: Increase contrast between text and background, and align the vertical meter labels so they aren't cramped.",
+  "tries": 1
  }
 }

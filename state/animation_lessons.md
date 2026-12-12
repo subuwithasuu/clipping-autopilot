@@ -4,3 +4,5 @@
 - rejected before: nothing moves
 - rejected before: vision score N below the library median N (quality ratchet)
 - rejected before: infinite repeats are not seek-safe
+- rejected before: draws almost nothing beyond text (coverage N, need >= N)
+- rejected before: linear/none easing looks cheap

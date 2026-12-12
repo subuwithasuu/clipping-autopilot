@@ -16,5 +16,8 @@
  "state_bars_rise": 7.7,
  "chat_stack_flow": 7.7,
  "depth_stack_reveal": 7.7,
- "hub_burst": 7.7
+ "hub_burst": 7.7,
+ "profile_card_pop": 7.7,
+ "merge_speed_bounce": 7.7,
+ "ink_wave_swell": 7.7
 }
