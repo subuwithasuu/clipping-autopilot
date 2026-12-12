@@ -614,6 +614,14 @@
    "next_action": "animation: fix Ensure the bottom caption overlays never overlap with interactive UI safe zones on mobile platforms.",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-12T13:01+00:00",
+   "stage": "publish",
+   "result": "posted growth_20261210-0524 (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {
