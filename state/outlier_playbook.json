@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-11T22:21+00:00",
- "n_recipes": 139,
- "outliers_ranked": 15,
+ "generated": "2026-12-12T21:00+00:00",
+ "n_recipes": 142,
+ "outliers_ranked": 18,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 71.94,
+   "weight": 76.59,
    "example": "Viewer sees bold text 'HE CRACKED HER' with red circle pointing at CEO character"
   },
   {
    "item": "story_open_loop",
-   "weight": 34.56,
+   "weight": 43.04,
    "example": "two cliffs appear, text SAME DREAM pops, figures enter"
   },
   {
@@ -40,6 +40,10 @@
    "weight": 5.87
   },
   {
+   "item": "hook > escalation > climax > resolution > loop",
+   "weight": 5.3
+  },
+  {
    "item": "hook > mystery > memory > loop setup",
    "weight": 5.17
   },
@@ -54,10 +58,6 @@
   {
    "item": "hook > demo > question > loop",
    "weight": 4.77
-  },
-  {
-   "item": "hook > problem > twist > payoff",
-   "weight": 4.55
   }
  ],
  "animation": [
@@ -126,11 +126,15 @@
    "weight": 5.77
   },
   {
-   "item": "cut rhythm: 1-2 seconds per beat",
-   "weight": 5.17
+   "item": "Fast rhythmic cuts",
+   "weight": 5.65
   }
  ],
  "craft": [
+  {
+   "item": "Paper and markers",
+   "weight": 4.65
+  },
   {
    "item": "Paper, cardstock",
    "weight": 4.52
@@ -138,10 +142,6 @@
   {
    "item": "Cardboard",
    "weight": 4.49
-  },
-  {
-   "item": "Printed paper and cardstock",
-   "weight": 4.27
   }
  ],
  "psychology": {
@@ -165,12 +165,12 @@
     "weight": 5.87
    },
    {
-    "item": "What happens next in the story?",
-    "weight": 5.27
+    "item": "What happens next?",
+    "weight": 5.65
    },
    {
-    "item": "town wakes once per century",
-    "weight": 5.17
+    "item": "What happens next in the story?",
+    "weight": 5.27
    }
   ],
   "open_loop": [
@@ -193,12 +193,12 @@
     "weight": 8.55
    },
    {
-    "item": "End of reel",
-    "weight": 6.51
+    "item": "End of clip",
+    "weight": 7.65
    },
    {
-    "item": "reel end",
-    "weight": 5.87
+    "item": "End of reel",
+    "weight": 6.51
    }
   ],
   "retention_mechanics": [
@@ -221,12 +221,12 @@
     "weight": 13.07
    },
    {
-    "item": "view count",
-    "weight": 5.87
+    "item": "Viral view count",
+    "weight": 8.74
    },
    {
-    "item": "high views low subs",
-    "weight": 5.17
+    "item": "millions of views",
+    "weight": 8.73
    }
   ],
   "shareable_because": [
@@ -245,13 +245,13 @@
   ]
  },
  "rules": [
-  "Start every script with an extreme curiosity gap hook using bold text and a visual pointer to trigger immediate fascination before any conte",
-  "Structure the script narrative strictly using the sequence hook, problem, contrast, payoff, and cta to maximize narrative retention through ",
-  "Apply hard cuts and rapid-fire visual changes every 1 to 2 seconds to maintain a high-energy pace that prevents viewer drop-off.",
-  "Format all on-screen text as centered, all-caps tracked typography to ensure instant legibility on vertical 9:16 mobile displays.",
-  "Design the psychological core around a late-lesson curiosity gap and regret avoidance to compel viewers to watch until the video end for the",
-  "Incorporate an open loop early in the script, such as an unresolved visual or narrative question, forcing the viewer to stay until the reel ",
-  "Trigger a high-retention emotional response using visual contrast and rapid visual cuts that act as pattern interrupts every single second.",
-  "Design shareable mechanics around relatable pain or unique world concepts that naturally prompt viewers to tag partners or share the content"
+  "Open with bold all-caps tracked text and a red circle or arrow aimed at one character within the first second to trigger an immediate curios",
+  "Cut hard every 1\u20132 seconds and add scale pops on key beats to sustain a fast rhythmic motion that blocks scrolling.",
+  "Follow the script pattern hook > problem > contrast > payoff > loop and reserve the payoff for the video end to maximize full-reel retention",
+  "Close the payoff with an unresolved open loop such as 'What happens next?' or a two-cliff visual so viewers rewatch to close the loop.",
+  "Swap vague claims for a specific number framed as a loss, like '3 mistakes that cost you,' to activate regret avoidance.",
+  "Keep the subject centered in vertical 9:16 with all-caps tracked captions locked in the safe zone so the focal point stays fixed during rapi",
+  "Name a specific viewer identity in the hook, such as 'If you're a CEO,' to trigger identity-based self-selection and retention.",
+  "Place one high-contrast visual surprise\u2014color flip, object swap, or scale jump\u2014immediately before the payoff to spike retention at the clima"
  ]
 }

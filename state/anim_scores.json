@@ -592,5 +592,77 @@
   },
   "fix": "Ensure the bottom caption overlays never overlap with interactive UI safe zones on mobile platforms.",
   "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261210-0856",
+  "style": "ref-fDYoJ7h4RXct",
+  "at": "2026-12-12T21:01+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Fast 3D camera sweeps, dynamic lighting shifts, and responsive typography changes create strong rhythmic pacing aligned with the benchmark recipe.",
+   "legibility": "Bold sans-serif typography with high contrast against dark purple and green backgrounds ensures text is easy to read.",
+   "composition": "Centered 3D elements, cityscapes, coins, and graphical overlays maintain balanced and engaging vertical framing.",
+   "polish": "Consistent cyberpunk aesthetic, clean 3D assets, and precise text overlays give the reel a professional finish."
+  },
+  "fix": "Ensure all-caps tracked captions are consistently locked within the safe zone across all frames to prevent clipping near UI elements.",
+  "ref": "ref-fDYoJ7h4RXct"
+ },
+ {
+  "id": "growth_20261210-0923",
+  "style": "ref-fDXdtUc2D77x",
+  "at": "2026-12-12T21:01+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Smooth camera pans, dynamic 3D asset transitions, and continuous scaling keep the pacing fast and engaging across frames.",
+   "legibility": "Clear, bold uppercase text with high-contrast colored highlights ensures captions remain easily readable within the safe zone.",
+   "composition": "Balanced vertical 9:16 layout featuring layered 3D depth planes, clear focal points, and well-integrated graphic elements.",
+   "polish": "Clean styling, consistent typography and color palettes, and professional-grade execution with zero noticeable artifacts."
+  },
+  "fix": "Ensure all on-screen subtitle text is consistently formatted without duplicating redundant lines at the bottom of the frame.",
+  "ref": "ref-fDXdtUc2D77x"
+ },
+ {
+  "id": "growth_20261210-0951",
+  "style": "ref-Df7WCLIhioY",
+  "at": "2026-12-12T21:03+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "smooth 3D object transitions and continuous camera movement across alternating text screens",
+   "legibility": "high contrast white and yellow text on dark backgrounds with clear font sizing",
+   "composition": "well-balanced vertical 9:16 layout featuring 3D models and clean typography zones",
+   "polish": "consistent retro simulation style with clean UI badges and no visual glitches"
+  },
+  "fix": "add a bold red indicator or arrow in the opening frame to immediately draw the eye and boost hook retention",
+  "ref": "ref-Df7WCLIhioY"
+ },
+ {
+  "id": "growth_20261210-1307",
+  "style": "ref-fDetbkyuOUL8",
+  "at": "2026-12-12T21:03+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 7.75,
+  "reasons": {
+   "motion": "Smooth transitions between 3D rendered scenes and text elements with consistent pacing matching the benchmark standard.",
+   "legibility": "Clear sans-serif typography with high contrast against dark gradient backgrounds and well-positioned caption blocks.",
+   "composition": "Balanced vertical 9:16 layout utilizing centered main titles and well-integrated 3D assets that avoid cluttering.",
+   "polish": "Clean execution with consistent styling, professional color palette, and polished UI elements like tags and highlights."
+  },
+  "fix": "Add more dynamic scale pops and particle effects during scene transitions to further increase visual retention.",
+  "ref": "ref-fDetbkyuOUL8"
  }
 ]
