@@ -1,24 +1,3 @@
-- [graphics] (ref-Dfc5IWPEyoc) layout: Vertical 9:16 centered 3D cartoon characters; type_treatment: White bold sans with black stroke, single centered word; palette_mood: Whimsical storybook animation; camera Locked medium shots with occasional push-ins; captions Single centered lower-third word highlight
-- [sound] (ref-Dfc5IWPEyoc) music: Quirky pizzicato strings background track; sfx: Scissors snipping and chair spin swoosh; voice: Dry comedic narrator
-- [craft] (ref-Dfc5IWPEyoc) material Stop-motion style 3D claymation look; lighting Warm overhead tungsten bulb spotlight; stop-motion Deliberate lower frame-rate stutter; depth Shallow depth of field with blurred backgrounds
-- [hook] (ref-Df7WCLIhioY) formula curiosity_gap: Engine spinning at high speed with text asking how it works (Immediate visual action paired with a central mechanical question)
-- [psychology] (ref-Df7WCLIhioY) trigger fascination; curiosity gap how radial engines operate; open loop engine mechanics explanation; payoff slow-motion breakdown; retention visual progression from real speed to slow-mo; shareable because satisfying educational animation
-- [script] (ref-Df7WCLIhioY) hook > slow-mo breakdown > historical facts > real speed loop
-- [animation] (ref-Df7WCLIhioY) easing: ['power1.inOut']; speed_ramps: ['real speed to extreme slow-mo']; transitions: ['instant cuts']; kinetic_type: ['static pixel text boxes']
-- [graphics] (ref-Df7WCLIhioY) layout: top text box, center pixel art engine, bottom RPM gauge; type_treatment: boxed pixel retro font; palette_mood: retro arcade engineering simulation; camera fixed wide shot on engine stand, transitions to plane view; captions retro black boxes with white/yellow pixel text
-- [sound] (ref-Df7WCLIhioY) music: chiptune background loop; sfx: engine roars and clicks; voice: none
-- [hook] (ref-DfXWSw-B7du) formula curiosity_gap: Pixelated rotary engine diagram appears with retro UI text asking how it works (Immediate visual clarity paired with a central engineering question captures attention instantly)
-- [psychology] (ref-DfXWSw-B7du) trigger fascination with mechanics; curiosity gap how does a rotary engine actually work?; open loop will the engine reach max RPM?; payoff at peak RPM visualization; retention pixel art animation syncs with speed ramps; shareable because satisfying complex visualization simplified
-- [script] (ref-DfXWSw-B7du) hook > mechanism > slow-mo breakdown > speed ramp > peak RPM payoff
-- [animation] (ref-DfXWSw-B7du) easing: ['power2.inOut', 'linear']; speed_ramps: matches RPM acceleration; transitions: hard cuts timed to audio beats; kinetic_type: typewriter box appearance
-- [graphics] (ref-DfXWSw-B7du) layout: centered cutaway diagram with HUD overlays; type_treatment: boxed retro terminal font; palette_mood: arcade technical blueprint; camera static top-down cutaway view with animated gauges; captions retro black box with white border and yellow accent text
-- [sound] (ref-DfXWSw-B7du) music: lo-fi chiptune synth ambient; sfx: engine revving clicks and pops; voice: none
-- [hook] (ref-DgINKMTxm68) formula curiosity_gap: Animated engine cutaway with bold question text and high RPM ticker (Immediate visual action combined with a compelling technical question)
-- [psychology] (ref-DgINKMTxm68) trigger Mechanical curiosity; curiosity gap Why does the sound happen?; open loop How exhaust pipes create sound; payoff Mid-video explanation reveal; retention Visual engine simulation with slow-mo; shareable because Satisfying engineering visualization
-- [script] (ref-DgINKMTxm68) hook > mechanism > slow_mo > explanation > payoff > loop
-- [animation] (ref-DgINKMTxm68) easing: ['power2.inOut']; speed_ramps: Variable slow-mo vs real speed; transitions: Hard cuts; kinetic_type: Static retro text boxes
-- [graphics] (ref-DgINKMTxm68) layout: Centered 3D engine model with HUD overlays; type_treatment: Pixelated boxed callouts; palette_mood: Retro arcade technical; camera Fixed isometric perspective; captions Retro terminal text boxes
-- [sound] (ref-DgINKMTxm68) music: Lo-fi synth beats; sfx: Engine revs and bangs; voice: Authoritative narration
 - [hook] (ref-DgAfo1sBCfU) formula curiosity_gap: Voxel F1 engine running at high speed with bold text asking why it screams. (Instantly poses an intriguing question combined with high-contrast retro aesthetics.)
 - [psychology] (ref-DgAfo1sBCfU) trigger Curiosity and awe; curiosity gap Why does an F1 engine scream differently than a normal car?; open loop Demonstrating internal mechanics at 19,000 RPM; payoff Mid-video explosion breakdown at 4 seconds; retention Fast visual pacing with voxel 3D cutaways and animated labels; shareable because Satisfying visual explanation of complex mechanical physics
 - [script] (ref-DgAfo1sBCfU) hook > problem > slow-mo breakdown > mechanics explanation > payoff loop
@@ -238,3 +217,24 @@
 - [graphics] (ref-QZlcJuP7aHI) layout: Center vertical; type_treatment: Handwritten font; palette_mood: Warm craft; camera Static top-down; captions Centered bold
 - [sound] (ref-QZlcJuP7aHI) music: Upbeat acoustic; sfx: Paper rustle; voice: Voiceover
 - [craft] (ref-QZlcJuP7aHI) material Cardboard; lighting Flat indoor; stop-motion True; depth Layered paper
+- [hook] (ref-wrmoB0CdqKg) formula curiosity_gap: Hand draws cartoon couple (Mystery final image)
+- [psychology] (ref-wrmoB0CdqKg) trigger Childhood nostalgia; curiosity gap What happens next?; open loop Will they kiss?; payoff End of clip; retention Progressive reveal; shareable because Satisfying visual ASMR
+- [script] (ref-wrmoB0CdqKg) Hook > draw > reveal > loop
+- [animation] (ref-wrmoB0CdqKg) easing: ['ease-out', 'ease-in-out']; speed_ramps: Fast drawing pace; transitions: Jump cut strokes; kinetic_type: None visible
+- [graphics] (ref-wrmoB0CdqKg) layout: Centered vertical canvas; type_treatment: Minimal overlay text; palette_mood: Warm soft pastels; camera Static top-down shot; captions Bold center text
+- [sound] (ref-wrmoB0CdqKg) music: Lo-fi chill beat; sfx: Marker scratch sounds; voice: None or ASMR
+- [craft] (ref-wrmoB0CdqKg) material Paper and markers; lighting Bright even desk light; stop-motion True; depth Flat 2D illustration
+- [hook] (ref-3jbF6GDKW9o) formula story_open_loop: Hands unfolding a paper craft showing an unexpected dramatic incident (Instantly triggers narrative curiosity through visual storytelling)
+- [psychology] (ref-3jbF6GDKW9o) trigger Dramatic turnaround and emotional catharsis; curiosity gap What happens next in the story panels?; open loop Will the character recover and find love?; payoff Near the final seconds of the video; retention Continuous unfolding of handmade paper scenes; shareable because Relatable emotional narrative told through creative crafts
+- [script] (ref-3jbF6GDKW9o) hook > escalation > climax > resolution > loop
+- [animation] (ref-3jbF6GDKW9o) easing: power2.out; speed_ramps: Constant tactile manipulation speed; transitions: Physical paper folding and unfolding; kinetic_type: Static text banner with dynamic emoji accents
+- [graphics] (ref-3jbF6GDKW9o) layout: Centered vertical craft on a textured surface; type_treatment: Rounded white message box at top center; palette_mood: Playful yet dramatic handmade aesthetic; camera Top-down static macro shot; captions White pill background with bold purple text
+- [sound] (ref-3jbF6GDKW9o) music: Upbeat cheerful instrumental background track; sfx: Paper rustling and folding sounds; voice: Instrumental track only with text narrative
+- [craft] (ref-3jbF6GDKW9o) material Paper and cardboard; lighting Bright even overhead studio lighting; stop-motion Handmade tactile stop motion aesthetic; depth Multi-layered paper unfolding mechanism
+- [hook] (ref-rqmC6uUqTC8) formula story_open_loop: hands pull sliding card (visual mystery mechanism)
+- [psychology] (ref-rqmC6uUqTC8) trigger family nostalgia; curiosity gap how card slides; open loop what images appear; payoff final reveal; retention sliding motion; shareable because heartwarming family story
+- [script] (ref-rqmC6uUqTC8) hook > reveal > emotion > loop
+- [animation] (ref-rqmC6uUqTC8) easing: easeOutBack; speed_ramps: fast pull slow stop; transitions: slide cut; kinetic_type: static banner
+- [graphics] (ref-rqmC6uUqTC8) layout: center vertical card; type_treatment: bold caps yellow banner; palette_mood: warm nostalgic; camera static top-down close-up; captions bold yellow top banner
+- [sound] (ref-rqmC6uUqTC8) music: soft acoustic piano; sfx: paper rustle slide; voice: none
+- [craft] (ref-rqmC6uUqTC8) material paper cardstock; lighting flat indoor; stop-motion True; depth layered paper

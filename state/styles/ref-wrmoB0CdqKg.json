@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Childhood nostalgia",
+  "curiosity_gap": "What happens next?",
+  "open_loop": "Will they kiss?",
+  "payoff_timing": "End of clip",
+  "retention_mechanics": "Progressive reveal",
+  "social_proof": "Viral view count",
+  "shareable_because": "Satisfying visual ASMR"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Hand draws cartoon couple",
+  "why": "Mystery final image"
+ },
+ "animation": {
+  "easing": [
+   "ease-out",
+   "ease-in-out"
+  ],
+  "speed_ramps": "Fast drawing pace",
+  "transitions": "Jump cut strokes",
+  "kinetic_type": "None visible"
+ },
+ "graphics": {
+  "layout": "Centered vertical canvas",
+  "type_treatment": "Minimal overlay text",
+  "palette_mood": "Warm soft pastels"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Paper and markers",
+  "lighting": "Bright even desk light",
+  "stop_motion_feel": true,
+  "depth": "Flat 2D illustration"
+ },
+ "sound": {
+  "music": "Lo-fi chill beat",
+  "sfx": "Marker scratch sounds",
+  "voice": "None or ASMR"
+ },
+ "script_structure": "Hook > draw > reveal > loop",
+ "camera": "Static top-down shot",
+ "caption_style": "Bold center text",
+ "id": "ref-wrmoB0CdqKg",
+ "name": "Satisfying Draw Reel",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#FF4500",
+  "text": "#000000",
+  "extra": [
+   "#4A90E2",
+   "#D2691E"
+  ]
+ },
+ "fonts": {
+  "head": "Bebas Neue",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "ease-out",
+  "ease-in-out"
+ ],
+ "pace": "Fast rhythmic cuts",
+ "signature": [
+  "Satisfying art",
+  "Hand drawn",
+  "Loop perfect"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/wrmoB0CdqKg"
+}

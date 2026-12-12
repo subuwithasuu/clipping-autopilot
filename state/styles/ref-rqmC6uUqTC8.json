@@ -1,0 +1,62 @@
+{
+ "psychology": {
+  "emotional_trigger": "family nostalgia",
+  "curiosity_gap": "how card slides",
+  "open_loop": "what images appear",
+  "payoff_timing": "final reveal",
+  "retention_mechanics": "sliding motion",
+  "social_proof": "millions of views",
+  "shareable_because": "heartwarming family story"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "hands pull sliding card",
+  "why": "visual mystery mechanism"
+ },
+ "animation": {
+  "easing": "easeOutBack",
+  "speed_ramps": "fast pull slow stop",
+  "transitions": "slide cut",
+  "kinetic_type": "static banner"
+ },
+ "graphics": {
+  "layout": "center vertical card",
+  "type_treatment": "bold caps yellow banner",
+  "palette_mood": "warm nostalgic"
+ },
+ "craft": {
+  "applies": true,
+  "material": "paper cardstock",
+  "lighting": "flat indoor",
+  "stop_motion_feel": true,
+  "depth": "layered paper"
+ },
+ "sound": {
+  "music": "soft acoustic piano",
+  "sfx": "paper rustle slide",
+  "voice": "none"
+ },
+ "script_structure": "hook > reveal > emotion > loop",
+ "camera": "static top-down close-up",
+ "caption_style": "bold yellow top banner",
+ "id": "ref-rqmC6uUqTC8",
+ "name": "Pull-tab Paper Craft",
+ "colors": {
+  "bg": "#FF6B35",
+  "accent": "#FFD93D",
+  "text": "#000000",
+  "extra": [
+   "#FFFFFF",
+   "#8E44AD",
+   "#F4A261"
+  ]
+ },
+ "fonts": {
+  "head": "Impact",
+  "body": "Arial"
+ },
+ "easing": "easeOutBack",
+ "pace": "slow pull quick cuts",
+ "signature": "handmade love, family memories, paper magic",
+ "source": "reference reel https://www.youtube.com/shorts/rqmC6uUqTC8"
+}
