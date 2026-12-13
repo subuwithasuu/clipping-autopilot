@@ -130,5 +130,19 @@
   "submitted": {
    "youtube": "error: Locator.click: Timeout 25000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=re.compile(r\"submit\", re.I /home/ubuntu/clipping-autopilot/state/cr_debug/20261206-130121_submit_youtube"
   }
+ },
+ {
+  "id": "wojo_clip_1",
+  "campaign": "jason-wojo",
+  "hook": "wojo_clip_1",
+  "caption": "",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DgSFgG7zlJ6/",
+   "facebook": "https://www.facebook.com/reel/1720376116322021",
+   "youtube": "https://youtube.com/shorts/1fneEDp1Mlk"
+  },
+  "posted_at": "2026-11-29T00:00:00Z",
+  "status": "urgent",
+  "submitted": {}
  }
 ]
