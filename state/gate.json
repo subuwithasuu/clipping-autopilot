@@ -367,5 +367,50 @@
   },
   "fails": [],
   "pass": true
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 15.7,
+   "hard_cuts_per_10s": 9.6,
+   "motion_mean": 1.538,
+   "win05_p10": 0.861,
+   "events_per_s": 0.45,
+   "static_windows": 0,
+   "hook_ratio": 2.89,
+   "dead_air_max": 0.54
+  },
+  "fails": [],
+  "pass": true
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 15.7,
+   "hard_cuts_per_10s": 9.6,
+   "motion_mean": 1.415,
+   "win05_p10": 0.674,
+   "events_per_s": 0.57,
+   "static_windows": 0,
+   "hook_ratio": 3.2,
+   "dead_air_max": 0.55
+  },
+  "fails": [],
+  "pass": true
+ },
+ {
+  "file": "reel.mp4",
+  "metrics": {
+   "dur": 15.7,
+   "hard_cuts_per_10s": 9.6,
+   "motion_mean": 1.41,
+   "win05_p10": 0.614,
+   "events_per_s": 0.57,
+   "static_windows": 0,
+   "hook_ratio": 3.13,
+   "dead_air_max": 0.54
+  },
+  "fails": [],
+  "pass": true
  }
 ]
