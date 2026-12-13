@@ -40,5 +40,33 @@
   "url": "https://www.jamendo.com/track/1670486",
   "file": "assets/music/upbeat_corporate.mp3",
   "use": "growth account background bed at -18 dB under voice; credit in caption"
+ },
+ "jamendo_hiphop2": {
+  "source": "Jamendo via Openverse: Hip-Hop 2 by Deff Syndicate",
+  "licence": "CC BY (commercial ok, credit required)",
+  "url": "https://www.jamendo.com/track/163760",
+  "file": "assets/music/hiphop2.mp3",
+  "use": "growth reel bed, credit in caption"
+ },
+ "jamendo_status_quo": {
+  "source": "Jamendo via Openverse: Status Quo by recyclesound",
+  "licence": "CC BY (commercial ok, credit required)",
+  "url": "https://www.jamendo.com/track/1531755",
+  "file": "assets/music/status_quo.mp3",
+  "use": "growth reel bed, credit in caption"
+ },
+ "jamendo_mera_downtempo": {
+  "source": "Jamendo via Openverse: Mera (Downtempo version) by zero-project",
+  "licence": "CC BY (commercial ok, credit required)",
+  "url": "https://www.jamendo.com/track/1926722",
+  "file": "assets/music/mera_downtempo.mp3",
+  "use": "growth reel bed, credit in caption"
+ },
+ "jamendo_autumn_chillout": {
+  "source": "Jamendo via Openverse: Autumn Chillout by Steven Booth",
+  "licence": "CC BY (commercial ok, credit required)",
+  "url": "https://www.jamendo.com/track/1710118",
+  "file": "assets/music/autumn_chillout.mp3",
+  "use": "growth reel bed, credit in caption"
  }
 }

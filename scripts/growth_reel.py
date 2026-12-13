@@ -303,6 +303,16 @@ def main() -> int:
     if qrc:
         print("QC failed; not queued")
         return 1
+    mu = cfg.get("music") or {}
+    if mu.get("track") and (ROOT / "assets" / "music" / mu["track"]).exists() and not REUSE:    # CC-BY bed under the voice (growth account only; licence in state/asset_sources.json)
+        tmp = out_mp4 + ".mu.mp4"
+        r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out_mp4, "-stream_loop", "-1", "-i", str(ROOT / "assets" / "music" / mu["track"]), "-filter_complex",
+                            f"[1:a]volume={mu.get('gain', 0.2)},afade=t=in:d=1[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14[a]", "-map", "0:v", "-map", "[a]",
+                            "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", tmp], capture_output=True, text=True)
+        if r.returncode == 0:
+            os.replace(tmp, out_mp4)
+        else:
+            print("music mix failed, posting without:", r.stderr[-120:])
     try:                                   # deterministic gate (scripts/reel_gate.py, thresholds calibrated on the reference reels): logged + shown, advisory until tuned
         g = subprocess.run([sys.executable, str(ROOT / "scripts" / "reel_gate.py"), "check", out_mp4], capture_output=True, text=True)
         gj = json.loads((g.stdout.strip().splitlines() or ["{}"])[-1] or "{}")
@@ -338,7 +348,7 @@ def main() -> int:
                         out_mp4, info = out2, info2
     except Exception as e:  # noqa: BLE001 - unscored, never a reason to drop a reel
         summ("animation score skipped: " + repr(e)[:300])
-    caption = f"{sc['caption']}\n\n" + " ".join(sc["hashtags"][:cfg["hashtags_max"]])
+    caption = f"{sc['caption']}\n\n" + " ".join(sc["hashtags"][:cfg["hashtags_max"]]) + (("\n\n" + cfg["music"]["credit"]) if (cfg.get("music") or {}).get("credit") and not REUSE else "")
     (work / "caption.txt").write_text(caption)
     q = json.loads(QUEUE.read_text()) if QUEUE.exists() else []
     q.append({"id": f"growth_{stamp}", "topic": sc["topic"], "hook": sc["hook_text"], "file": out_mp4,
