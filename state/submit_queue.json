@@ -142,11 +142,11 @@
    "youtube": "https://youtube.com/shorts/1fneEDp1Mlk"
   },
   "posted_at": "2026-11-29T00:00:00Z",
-  "status": "urgent",
+  "status": "done",
   "submitted": {
    "instagram": "exists",
    "facebook": "exists",
-   "youtube": "error: Locator.click: Timeout 25000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"button\", name=re.compile(r\"^(submit|conf /home/ubuntu/clipping-autopilot/state/cr_debug/20261213-150118_submit_youtube"
+   "youtube": "exists"
   }
  }
 ]
