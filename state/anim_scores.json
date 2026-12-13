@@ -664,5 +664,77 @@
   },
   "fix": "Add more dynamic scale pops and particle effects during scene transitions to further increase visual retention.",
   "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261210-0856",
+  "style": "ref-fDYoJ7h4RXct",
+  "at": "2026-12-13T20:19+00:00",
+  "motion": 9.0,
+  "legibility": 9.0,
+  "composition": 9.0,
+  "polish": 9.0,
+  "total": 9.0,
+  "reasons": {
+   "motion": "Rapid 3D camera sweeps, whip pans, and fast cuts every 1-2 seconds match the benchmark recipe.",
+   "legibility": "Large, bold, centered sans-serif typography with high contrast and purple highlighted subtitle accents ensure immediate legibility.",
+   "composition": "Strong 3D isometric and perspective depth featuring floating coins, city buildings, and geometric grid layouts.",
+   "polish": "Consistent cyberpunk purple/green color grading, clean extrusion on text, and synchronized beat cuts deliver a professional finish."
+  },
+  "fix": "Ensure all 3D camera sweeps maintain perfectly crisp anti-aliasing across every frame transition to eliminate minor edge flickering.",
+  "ref": "ref-fDYoJ7h4RXct"
+ },
+ {
+  "id": "growth_20261210-0923",
+  "style": "ref-fDXdtUc2D77x",
+  "at": "2026-12-13T20:19+00:00",
+  "motion": 8.0,
+  "legibility": 9.0,
+  "composition": 8.0,
+  "polish": 9.0,
+  "total": 8.5,
+  "reasons": {
+   "motion": "Smooth 3D camera movements, depth pushes, and alternating kinetic typography keep the visual pacing dynamic and engaging.",
+   "legibility": "Clear, high-contrast all-caps typography centered correctly with red highlight tags that guide the viewer's eye effectively.",
+   "composition": "Well-structured 9:16 layout alternating between clean dark typography screens and vibrant 3D animated object scenes.",
+   "polish": "Clean execution with consistent styling, smooth scene transitions, and professional lighting on 3D assets."
+  },
+  "fix": "Increase the depth complexity of the 3D text layers to match the high-end 3D background elements more seamlessly.",
+  "ref": "ref-fDXdtUc2D77x"
+ },
+ {
+  "id": "growth_20261210-0951",
+  "style": "ref-Df7WCLIhioY",
+  "at": "2026-12-13T20:21+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 7.75,
+  "reasons": {
+   "motion": "good camera movement and 3D animated elements alternating with kinetic typography scenes",
+   "legibility": "clear bold white and yellow text with strong contrast against dark or simplified 3D backgrounds",
+   "composition": "well-structured layout following the benchmark style with central 3D assets and clear text hierarchy",
+   "polish": "clean render with consistent visual style and professional execution matching viral educational reels"
+  },
+  "fix": "Enhance the pacing and variation of kinetic text transitions to match the hyper-engaging speed ramps of top-tier benchmark reels.",
+  "ref": "ref-Df7WCLIhioY"
+ },
+ {
+  "id": "growth_20261210-1307",
+  "style": "ref-fDetbkyuOUL8",
+  "at": "2026-12-13T20:22+00:00",
+  "motion": 8.0,
+  "legibility": 7.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 7.75,
+  "reasons": {
+   "motion": "3D explainer assets (locks, trophies, gears, characters) rotate and animate actively across frames, creating strong visual rhythm.",
+   "legibility": "Main centered text is clear, but bottom caption subtitles are slightly small and cramped against certain backgrounds.",
+   "composition": "Good use of centered vertical hierarchy with distinct foreground 3D elements and background documentary-style cards.",
+   "polish": "Cohesive color palette, professional typography treatments with highlighted keywords, and consistent branding."
+  },
+  "fix": "Increase the font size and contrast of the bottom tracking captions to match the legibility of the main centered title text.",
+  "ref": "ref-fDetbkyuOUL8"
  }
 ]

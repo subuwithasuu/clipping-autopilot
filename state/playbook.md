@@ -1,19 +1,19 @@
 # Outlier playbook (auto, ranked by outlier evidence)
-142 recipes, 18 outliers. Updated 2026-12-12T21:00+00:00
+145 recipes, 21 outliers. Updated 2026-12-13T20:18+00:00
 
 ## Rules
-- Open with bold all-caps tracked text and a red circle or arrow aimed at one character within the first second to trigger an immediate curios
-- Cut hard every 1–2 seconds and add scale pops on key beats to sustain a fast rhythmic motion that blocks scrolling.
-- Follow the script pattern hook > problem > contrast > payoff > loop and reserve the payoff for the video end to maximize full-reel retention
-- Close the payoff with an unresolved open loop such as 'What happens next?' or a two-cliff visual so viewers rewatch to close the loop.
-- Swap vague claims for a specific number framed as a loss, like '3 mistakes that cost you,' to activate regret avoidance.
-- Keep the subject centered in vertical 9:16 with all-caps tracked captions locked in the safe zone so the focal point stays fixed during rapi
-- Name a specific viewer identity in the hook, such as 'If you're a CEO,' to trigger identity-based self-selection and retention.
-- Place one high-contrast visual surprise—color flip, object swap, or scale jump—immediately before the payoff to spike retention at the clima
+- Construct the opening hook using a high-weight curiosity gap or open-loop narrative—such as an improbable visual paired with a countdown or 
+- Structure the script precisely as a hook, escalation or problem, climax or contrast, and immediate resolution that loops seamlessly back to 
+- Apply hard and fast cuts every 1 to 2 seconds synchronized to a steady beat to maintain a rapid-fire rhythm throughout the duration of the s
+- Format text elements in centered, all-caps tracked typography to ensure instant legibility against vertical 9:16 visuals.
+- Trigger immediate fascination and regret avoidance by introducing late lessons or unresolved scenarios that force viewers to watch until the
+- Drive engagement through open loops like multitasking traps or lingering questions that create an urgent psychological need to see what happ
+- Optimize for shareability by anchoring the narrative in relatable pain points or unique world concepts that naturally prompt viewers to tag 
+- Utilize tactile craft materials such as paper, cardstock, or cardboard textures alongside 3D explainer animations to create striking visual 
 
 ## hooks
-- (76.59) curiosity_gap
-- (43.04) story_open_loop
+- (81.1) curiosity_gap
+- (47.21) story_open_loop
 - (14.27) direct_question
 - (11.94) mistake_warning
 

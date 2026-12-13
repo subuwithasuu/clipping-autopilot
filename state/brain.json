@@ -740,6 +740,38 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": false
+  },
+  {
+   "at": "2026-12-13T20:19+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0856 animation score 9.0/10 (weakest: motion)",
+   "next_action": "animation: fix Ensure all 3D camera sweeps maintain perfectly crisp anti-aliasing across every frame transition to eliminate minor edge",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-13T20:19+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0923 animation score 8.5/10 (weakest: motion)",
+   "next_action": "animation: fix Increase the depth complexity of the 3D text layers to match the high-end 3D background elements more seamlessly.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-13T20:21+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0951 animation score 7.75/10 (weakest: motion)",
+   "next_action": "animation: fix Enhance the pacing and variation of kinetic text transitions to match the hyper-engaging speed ramps of top-tier benchma",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-13T20:22+00:00",
+   "stage": "score",
+   "result": "growth_20261210-1307 animation score 7.75/10 (weakest: legibility)",
+   "next_action": "animation: fix Increase the font size and contrast of the bottom tracking captions to match the legibility of the main centered title t",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
@@ -747,12 +779,12 @@
   "hanazi": 0.87,
   "ref-fDa0DayIpsie": 1.03,
   "ref-fDedej7cjpIf": 0.98,
-  "ref-6rNkFGbzBd4": 1.0,
-  "ref-fDcvVpQof2x": 1.01,
-  "ref-fDgINKMTxm68": 1.01,
-  "ref-fDYoJ7h4RXct": 1.12,
-  "ref-fDXdtUc2D77x": 1.07,
-  "ref-Df7WCLIhioY": 1.07,
-  "ref-fDetbkyuOUL8": 1.08
+  "ref-6rNkFGbzBd4": 0.99,
+  "ref-fDcvVpQof2x": 1.0,
+  "ref-fDgINKMTxm68": 1.0,
+  "ref-fDYoJ7h4RXct": 1.13,
+  "ref-fDXdtUc2D77x": 1.08,
+  "ref-Df7WCLIhioY": 1.06,
+  "ref-fDetbkyuOUL8": 1.07
  }
 }
