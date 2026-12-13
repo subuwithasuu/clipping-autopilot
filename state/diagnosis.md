@@ -175,3 +175,55 @@ SYSTEMATIC: no
 - Introduce visual variety, angle changes, or punch-ins every 2-3 seconds to maintain viewer retention.
 
 SYSTEMATIC: yes
+
+
+# 3-day visual review 2026-12-13
+
+### WEAK boxabl_8JMrfSFQdpo_443 (3.3s watch, 19 views)
+- **Hook & 0-1s:** Static text card ("How this factory plans...") lacks visual hook; explains poor 3.3s retention.
+- **Framing & Movement:** Wide factory shots with talking heads, but static camera between cuts kills visual momentum.
+- **Pace:** Too slow (only 3 cuts across 10s); nothing dynamic changes every 2-3s to maintain attention.
+- **Text & Readability:** Huge white font is readable, but persistent overlapping lower-third box creates clutter.
+- **Verdict:** Underperforming due to a weak text-only hook and static pacing that fails retention algorithms.
+
+### WEAK boxabl_0Cdqs2Q1Vis_545 (3.8s watch, 100 views)
+- Hook is visible immediately (0-1s) as bold on-screen text over plain background.
+- Zero camera movement for the first 2 seconds; static blue grid kills early retention.
+- Pacing drags: same top-header text persists statically across every cut while lower-third graphics clutter the frame.
+- High visual noise: overlapping fonts, floating bar charts, and subtitle text compete for attention simultaneously.
+- Low 3.8s retention directly caused by the boring 2-second static intro before any actual b-roll appears.
+
+### WEAK boxabl_JbS_VhA0rRo_23 (4.3s watch, 99 views)
+- **Framing & Hook:** Medium shot of white shelves at 0s; hook headline ("THE 19 FOOT WIDTH TRICK...") is visible immediately and legible.
+- **Pace & Movement:** Stagnant camera with minimal movement; cuts every 1-3 seconds switch between presenter and graphic cards ("Ceiling Height", "Door Height").
+- **Text & Overlap:** Captions and top header are high-contrast, clean sans-serif with zero overlap; top black banner remains locked across all frames.
+- **Retention Analysis:** 4.3s avg watch time aligns with the high initial drop-off before the presenter introduces actual home context at 1s.
+
+### STRONG wojo_clip_3 (7.1s watch, 128 views)
+- Framing: Medium close-up on stationary tripod; zero camera motion or scaling shifts between cuts.
+- Hook: Visible immediately at 0s-1s ("Why Mid Sized Business Owners Resist..."), but text block is four lines tall and covers the upper torso.
+- Text & Readability: Large white font with heavy black outline; blocks stack up to four lines high, heavily overlapping the speaker's chest.
+- Pace: Slow cuts; static angles hold for 3-4 seconds with only basic speaker-to-speaker dialogue switches (cuts at 6s).
+- Retention impact: Low visual dynamism (no punch-ins, graphics, or B-roll changes every 2-3s) likely caused the drop-off at 7.1s.
+
+### STRONG wojo_clip_2 (7.5s watch, 179 views)
+- **Framing & Size:** Medium close-ups, static tripod shots with no dynamic scaling or camera movement.
+- **Hook & Text:** Strong text-based hook ("WHY MOST AGENCIES PREFER SELLING AIR...") clearly visible in 0-1s.
+- **Readability:** Clean high-contrast white boxes with black text, well-placed above torso level without clutter.
+- **Movement:** Speaker cuts between two people every 3 seconds, but static framing and lack of visual variety cause viewer fatigue.
+- **Pace:** Low visual engagement explains the low 179 views despite a decent 7.5s average watch time.
+
+### STRONG wojo_clip_1 (8.0s watch, 153 views)
+- **Framing/Movement:** Static medium shot (0s-3s) abruptly punches in to medium-close-up (6s-10s); lacks continuous visual changes every 2-3s.
+- **Hook:** Visible at 0s ("GRANT CARDONE SHARED MY VIDEO"), highly readable, capitalized, and immediately establishes authority and intrigue.
+- **Text:** Large white font with black outlines and blue highlights; clean hierarchy but covers mid-torso initially.
+- **Pace:** Sluggish visual pacing; static cuts at 6s and 10s are too late to sustain high-retention short-form rhythm.
+- **Retention Driver:** Strong hook text rescued the video to an 8.0s avg watch time, but flat visuals limited organic reach to 153 views.
+
+## Likely reasons + rules
+(1) Weak reels lose viewers due to static, unmoving camera frames during the first 2-3 seconds, slow cut pacing that fails to change visuals every 2-3 seconds, and visual clutter from overlapping text boxes or lower-thirds.
+(2) 
+- Eliminate static opening frames by starting with immediate motion, punch-ins, or dynamic b-roll at 0s.
+- Cut between visual elements, angles, or graphic cards at least every 2 seconds to prevent viewer fatigue.
+- Keep text clean and strictly separated to avoid overlapping lower-thirds and high visual noise.
+(3) SYSTEMATIC: no

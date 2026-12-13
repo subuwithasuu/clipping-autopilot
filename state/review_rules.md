@@ -1,5 +1,4 @@
-# Rules from the 3-day visual review (2026-12-11); apply when picking and writing hooks
-- Start every video with high-impact live-action B-roll or dynamic footage instead of static graphic title cards.
-- Eliminate static graphic title cards and blue-screen transition cards that interrupt the visual flow.
-- Clean up text overlays to prevent persistent banners and subtitles from overlapping or cluttering the frame.
-- Introduce visual variety, angle changes, or punch-ins every 2-3 seconds to maintain viewer retention.
+# Rules from the 3-day visual review (2026-12-13); apply when picking and writing hooks
+- Eliminate static opening frames by starting with immediate motion, punch-ins, or dynamic b-roll at 0s.
+- Cut between visual elements, angles, or graphic cards at least every 2 seconds to prevent viewer fatigue.
+- Keep text clean and strictly separated to avoid overlapping lower-thirds and high visual noise.
