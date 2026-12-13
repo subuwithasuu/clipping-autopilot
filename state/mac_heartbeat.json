@@ -1,8 +1,8 @@
 {
- "at": "2026-12-13T18:16+00:00",
+ "at": "2026-12-13T18:48+00:00",
  "results": {
-  "pull": "ok",
-  "kick": "tick fresh (0.2 h)",
+  "pull": "Applied autostash.",
+  "kick": "tick fresh (0.8 h)",
   "blockers": "no blockers",
   "power": "charging (80%)",
   "fetch_sources": "fetch_sources: 0 new source(s)",
@@ -10,11 +10,11 @@
   "ref_fetch": "ref_intake fetch: 0 file(s) into state/ref_inbox",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
   "discover": "read today already",
-  "new_campaign_rules": "23:46:31 0 new campaign(s) set up",
+  "new_campaign_rules": "00:17:57 0 new campaign(s) set up",
   "keepalive": "done this week",
-  "mac_done": "already told",
+  "mac_done": "told owner (workflow)",
   "youtube_login": "profile_present",
-  "health": "4 issue(s):",
+  "health": "5 issue(s):",
   "daily_report": "not yet",
   "alerts": "5 owner alert(s) active"
  }
