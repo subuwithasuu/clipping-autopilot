@@ -170,27 +170,50 @@
  },
  "registry:wireframe-portal-title": {
   "status": "failed",
-  "why": "nothing moves",
-  "tries": 5
+  "why": "vision score 4.7 < 7.0: Add visible entrance/exit motion or scale changes to the text/glowing orb across frames since the current static frames make it unclear what is animating.",
+  "tries": 6
  },
  "registry:world-map": {
   "status": "failed",
-  "why": "nothing moves",
-  "tries": 4
+  "why": "vision score 6.0 < 7.0: Add easing to the square spawn and ensure the green circle's rotation has a clear path and purpose. | vision score 6.3 < 7.0: Refine the color palette and shape transitions so the blobs don't look awkwardly clipped or randomly placed.",
+  "tries": 6
  },
  "registry:x-post": {
-  "status": "failed",
-  "why": "draws almost nothing beyond text (coverage 0.115, need >= 0.133): enlarge the main shapes 3x as solid filled blobs/bars (200+ px, fill #60a5fa/#fbbf24/#4ade80), not outlines or small icons | nothing moves",
-  "tries": 4
+  "status": "built",
+  "slug": "post_engagement_burst",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "registry:yt-comment-card": {
   "status": "failed",
   "why": "nothing moves",
-  "tries": 3
+  "tries": 6
  },
  "registry:yt-lower-third": {
   "status": "failed",
-  "why": "nothing moves",
-  "tries": 2
+  "why": "vision score 5.3 < 7.0: Add a distinct transition animation or reveal for the text elements (KICKER, ITEM 0, 10) instead of having them pop in statically between frames 1 and 2.",
+  "tries": 5
+ },
+ "registry:yt-prism-title": {
+  "status": "failed",
+  "why": "nothing moves | vision score 5.7 < 7.0: Boost initial contrast of the large headline text",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/sNnhc9MDX98": {
+  "status": "built",
+  "slug": "cat_bubble_blow",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.instagram.com/reel/DecmOvyMaBp/?utm_source=popular_topic_grid": {
+  "status": "failed",
+  "why": "vision score 6.7 < 7.0: Add a smooth scaling or slide-in transition for the card component instead of an abrupt appearance/disappearance to enhance polish.",
+  "tries": 1
+ },
+ "https://www.instagram.com/reel/DdrAHpiytwX/?utm_source=popular_topic_grid": {
+  "status": "built",
+  "slug": "login_wall_slam",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  }
 }

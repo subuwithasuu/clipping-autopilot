@@ -19,5 +19,8 @@
  "hub_burst": 7.7,
  "profile_card_pop": 7.7,
  "merge_speed_bounce": 7.7,
- "ink_wave_swell": 7.7
+ "ink_wave_swell": 7.7,
+ "post_engagement_burst": 7.7,
+ "cat_bubble_blow": 7.7,
+ "login_wall_slam": 7.7
 }
