@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T17:01+00:00",
+ "checked": "2026-12-13T21:24+00:00",
  "where": "github",
  "ok": false,
  "issues": [
@@ -25,17 +25,24 @@
    "fix": "Check the posting task runs (Scheduled > clipping-post-approved) and Content Rewards draft status"
   },
   {
+   "id": "wf-post-clip.yml",
+   "who": "auto",
+   "title": "Workflow 'Post clip now' failed",
+   "detail": "run 49147228431 at 2026-12-13T18:30:27Z",
+   "fix": "gh run view 49147228431 --log-failed, then fix"
+  },
+  {
    "id": "scout-stale",
    "who": "you",
    "title": "Campaign scout has not produced a ranking for over 36 hours",
-   "detail": "newest ranking is 89 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
+   "detail": "newest ranking is 93 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
    "fix": "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked"
   },
   {
    "id": "unsubmitted-links",
    "who": "you",
-   "title": "3 posted link(s) never submitted to Content Rewards",
-   "detail": "jason-wojo/wojo_clip_1 youtube (error: Locator.click: Timeout 25000ms exceeded. Ca); boxabl/boxabl_0Cdqs2Q1Vis_545 youtube (error: Locator.click: Timeout 25000ms exceeded. Ca); boxabl/boxabl_JbS_VhA0rRo_23 youtube (error: Locator.click: Timeout 25000ms exceeded. Ca)",
+   "title": "2 posted link(s) never submitted to Content Rewards",
+   "detail": "boxabl/boxabl_0Cdqs2Q1Vis_545 youtube (error: Locator.click: Timeout 25000ms exceeded. Ca); boxabl/boxabl_JbS_VhA0rRo_23 youtube (error: Locator.click: Timeout 25000ms exceeded. Ca)",
    "fix": "Mac window: `.venv/bin/python scripts/cr_helper.py submit` inside 17:00-04:00 IST, or confirm on the CR Submissions page that they were submitted by hand"
   }
  ]
