@@ -9,5 +9,8 @@
   "nvidia:ok": 1,
   "mistral:fail": 6,
   "github:fail": 6
+ },
+ "2026-12-13": {
+  "gemini:ok": 2
  }
 }

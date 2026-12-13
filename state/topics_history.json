@@ -115,7 +115,8 @@
   "weeks": {
    "2026-11-29": 5,
    "2026-12-06": 2,
-   "2026-12-10": 2
+   "2026-12-10": 2,
+   "2026-12-13": 3
   },
   "kind": "game",
   "keywords": [
@@ -128,23 +129,25 @@
    "roblox",
    "roblox funny",
    "roblox funny moments",
+   "roblox gameplay",
    "roblox ragdoll",
-   "roblox simulator",
-   "snowi"
+   "roblox simulator"
   ],
-  "momentum": 0.67,
-  "weeks_seen": 3
+  "momentum": 1.0,
+  "weeks_seen": 4
  },
  "minecraft": {
   "weeks": {
    "2026-11-29": 4,
    "2026-12-06": 5,
-   "2026-12-10": 3
+   "2026-12-10": 3,
+   "2026-12-13": 3
   },
   "kind": "game",
   "keywords": [
    "aphmau",
    "block",
+   "eystreem",
    "grian minecraft",
    "minecraft",
    "minecraft aphmau",
@@ -153,11 +156,10 @@
    "minecraft nether",
    "minecraft roleplay",
    "minecraft smp",
-   "minecraft war",
-   "mod"
+   "minecraft war"
   ],
-  "momentum": 0.73,
-  "weeks_seen": 3
+  "momentum": 0.8,
+  "weeks_seen": 4
  },
  "thanksgiving & holiday season": {
   "weeks": {
@@ -270,7 +272,7 @@
    "fortnite skin",
    "gaming"
   ],
-  "momentum": 0.67,
+  "momentum": 0.25,
   "weeks_seen": 3
  },
  "winter storm & el ni\u00f1o weather": {
@@ -388,17 +390,21 @@
  },
  "college football rivalries": {
   "weeks": {
-   "2026-11-29": 2
+   "2026-11-29": 2,
+   "2026-12-13": 2
   },
   "kind": "event",
   "keywords": [
    "alabama vs auburn",
    "college football",
    "iron bowl",
-   "michigan vs ohio state"
+   "michigan vs ohio state",
+   "nc state vs unc",
+   "ncaa football",
+   "oregon vs oregon state"
   ],
-  "momentum": 0.33,
-  "weeks_seen": 1
+  "momentum": 1.0,
+  "weeks_seen": 2
  },
  "celta de vigo vs villarreal": {
   "weeks": {
@@ -637,7 +643,7 @@
    "lucia",
    "rockstar"
   ],
-  "momentum": 7.0,
+  "momentum": 0.14,
   "weeks_seen": 1
  },
  "rainbow six siege": {
@@ -652,7 +658,7 @@
    "siege",
    "wall hacker"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "the mentalist": {
@@ -667,7 +673,7 @@
    "patrick jane",
    "the mentalist"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "rtx 5090 & hardware cooling": {
@@ -683,7 +689,7 @@
    "pc build",
    "rtx 5090"
   ],
-  "momentum": 5.0,
+  "momentum": 0.2,
   "weeks_seen": 1
  },
  "playstation 5 pro": {
@@ -698,7 +704,7 @@
    "ps5 pro",
    "sony"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "brazilian dance trend": {
@@ -713,7 +719,134 @@
    "jingle bell dance",
    "shorts"
   ],
+  "momentum": 0.33,
+  "weeks_seen": 1
+ },
+ "grand theft auto": {
+  "weeks": {
+   "2026-12-13": 3
+  },
+  "kind": "game",
+  "keywords": [
+   "grand theft auto",
+   "gta 5",
+   "gta 6",
+   "gta vi",
+   "rockstar games"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1
+ },
+ "iphone duo & foldable apple devices": {
+  "weeks": {
+   "2026-12-13": 5
+  },
+  "kind": "product",
+  "keywords": [
+   "apple iphone",
+   "cnet fold test",
+   "folding iphone",
+   "iphone duo"
+  ],
+  "momentum": 6.0,
+  "weeks_seen": 1
+ },
+ "nvidia rtx 5090": {
+  "weeks": {
+   "2026-12-13": 3
+  },
+  "kind": "product",
+  "keywords": [
+   "jensen huang",
+   "nvidia",
+   "nvidia 5090",
+   "rtx 5090"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1
+ },
+ "vlogmas content format": {
+  "weeks": {
+   "2026-12-13": 6
+  },
+  "kind": "format",
+  "keywords": [
+   "christmas vlog",
+   "daily vlogmas",
+   "vlogmas",
+   "vlogmas day"
+  ],
+  "momentum": 7.0,
+  "weeks_seen": 1
+ },
+ "jaxon smith-njigba": {
+  "weeks": {
+   "2026-12-13": 2
+  },
+  "kind": "person",
+  "keywords": [
+   "jaxon smith njigba",
+   "jsn",
+   "nfl",
+   "seattle seahawks"
+  ],
   "momentum": 3.0,
+  "weeks_seen": 1
+ },
+ "ncaa college volleyball": {
+  "weeks": {
+   "2026-12-13": 2
+  },
+  "kind": "event",
+  "keywords": [
+   "college volleyball",
+   "ncaa volleyball",
+   "ncaa volleyball bracket",
+   "volleyball tournament"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1
+ },
+ "ishowspeed": {
+  "weeks": {
+   "2026-12-13": 1
+  },
+  "kind": "person",
+  "keywords": [
+   "ishowspeed",
+   "ishowspeed china",
+   "speed",
+   "speed stream"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "kai cenat": {
+  "weeks": {
+   "2026-12-13": 1
+  },
+  "kind": "person",
+  "keywords": [
+   "amp kai",
+   "kai cenat",
+   "kai cenat funny",
+   "kai cenat live"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "pgl major esports": {
+  "weeks": {
+   "2026-12-13": 1
+  },
+  "kind": "event",
+  "keywords": [
+   "cs2 esports",
+   "cs2 major",
+   "pgl major",
+   "pgl singapore"
+  ],
+  "momentum": 2.0,
   "weeks_seen": 1
  }
 }
