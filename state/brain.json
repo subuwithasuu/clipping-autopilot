@@ -638,7 +638,8 @@
    "result": "posted growth_20261210-0530 (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-12T18:32+00:00",
@@ -646,7 +647,8 @@
    "result": "posted growth_20261210-0546 (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-12T20:39+00:00",
@@ -695,7 +697,8 @@
    "result": "posted growth_20261210-0809 (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-13T14:45+00:00",
@@ -703,6 +706,15 @@
    "result": "posted growth_20261210-0442 (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
+   "done": true,
+   "closed_by": "unknown"
+  },
+  {
+   "at": "2026-12-13T16:01+00:00",
+   "stage": "early_signals",
+   "result": "6 clips, median watch 16%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
    "done": false
   }
  ],
