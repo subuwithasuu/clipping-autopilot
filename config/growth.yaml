@@ -16,4 +16,8 @@ hashtags_max: 5
 voice: { engine: edge, edge_voice: en-US-AndrewMultilingualNeural, edge_rate: "+6%", kokoro_voice: am_michael, speed: 1.12 }   # edge = owner-approved fallback 2026-12-10, growth account only; falls back to Kokoro
 length_seconds: { min: 18, max: 35 }
 comment_replies: { enabled: true, max_per_run: 15, skip_if_contains: ["http", "dm me", "promo", "collab"] }
-music: { track: hiphop2.mp3, gain: 0.2, credit: "Music: Hip-Hop 2 by Deff Syndicate (Jamendo), CC BY" }   # CC-BY bed ~-10 dB under the voice, growth reels only
+music:                      # CC-BY beds, growth reels only; gain puts the bed ~-9 dB under the voice (refs measured -7..-10 dB)
+  tracks:
+    - { track: hiphop2.mp3, gain: 0.2, credit: "Music: Hip-Hop 2 by Deff Syndicate (Jamendo), CC BY" }
+    - { track: mera_downtempo.mp3, gain: 0.38, credit: "Music: Mera (Downtempo version) by zero-project (Jamendo), CC BY" }
+    - { track: status_quo.mp3, gain: 0.56, credit: "Music: Status Quo by recyclesound (Jamendo), CC BY" }
