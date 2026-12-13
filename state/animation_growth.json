@@ -153,8 +153,8 @@
  },
  "registry:us-map-hex": {
   "status": "failed",
-  "why": "vision score 3.3 < 7.0: Add meaningful motion to the hexagon elements instead of just pulsing a background dot, and improve the color contrast and alignment of the text inside the hexagons. | vision score 4.7 < 7.0: Add visible motion to the text and items across frames, as all four frames currently look identical.",
-  "tries": 3
+  "why": "nothing moves",
+  "tries": 6
  },
  "registry:week-in-merges": {
   "status": "built",
@@ -170,17 +170,27 @@
  },
  "registry:wireframe-portal-title": {
   "status": "failed",
-  "why": "vision score 3.0 < 7.0: Add visible motion across the frames, as the current sequence appears completely static.",
-  "tries": 2
+  "why": "nothing moves",
+  "tries": 5
  },
  "registry:world-map": {
   "status": "failed",
-  "why": "vision score 4.3 < 7.0: Add visible motion or transition between the frames, as currently all four frames are completely static.",
-  "tries": 1
+  "why": "nothing moves",
+  "tries": 4
  },
  "registry:x-post": {
   "status": "failed",
-  "why": "vision score 5.3 < 7.0: Increase contrast between text and background, and align the vertical meter labels so they aren't cramped.",
-  "tries": 1
+  "why": "draws almost nothing beyond text (coverage 0.115, need >= 0.133): enlarge the main shapes 3x as solid filled blobs/bars (200+ px, fill #60a5fa/#fbbf24/#4ade80), not outlines or small icons | nothing moves",
+  "tries": 4
+ },
+ "registry:yt-comment-card": {
+  "status": "failed",
+  "why": "nothing moves",
+  "tries": 3
+ },
+ "registry:yt-lower-third": {
+  "status": "failed",
+  "why": "nothing moves",
+  "tries": 2
  }
 }
