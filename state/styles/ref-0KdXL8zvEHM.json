@@ -1,0 +1,80 @@
+{
+ "psychology": {
+  "emotional_trigger": "Self-reflection",
+  "curiosity_gap": "Which character reaches the safe zone first?",
+  "open_loop": "Comparing three different motivational mindsets",
+  "payoff_timing": "Final tier reveals the winning mindset",
+  "retention_mechanics": "Split-screen simultaneous racing action",
+  "social_proof": "High view count and relatable archetype choices",
+  "shareable_because": "Viewers tag friends based on personality types"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Airplane engine falls off, text asks who pulls the plane with timer",
+  "why": "Combines a dramatic mechanical failure with an impossible puzzle question"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut"
+  ],
+  "speed_ramps": [
+   "Constant slow pull with timer tension"
+  ],
+  "transitions": [
+   "Hard cuts between full view and split-screen tiers"
+  ],
+  "kinetic_type": [
+   "Pop-in bold titles with yellow highlights"
+  ]
+ },
+ "graphics": {
+  "layout": "Vertical three-tier split screen race tracks",
+  "type_treatment": "High contrast heavy sans-serif with outline",
+  "palette_mood": "Dark atmospheric evening with neon character pops"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector illustration",
+  "lighting": "Evening ambient with warm runway lights",
+  "stop_motion_feel": false,
+  "depth": "Flat 2D parallax layers"
+ },
+ "sound": {
+  "music": "Tense rhythmic countdown beat",
+  "sfx": [
+   "Rope tension straining",
+   "Engine sputtering",
+   "Success chime"
+  ],
+  "voice": "None"
+ },
+ "script_structure": "hook > split race > tension buildup > winner reveal > loop",
+ "camera": "Fixed vertical overview framing three parallel tracks",
+ "caption_style": "Minimal bottom-anchored prompt",
+ "id": "ref-0KdXL8zvEHM",
+ "name": "Three Mindsets Race",
+ "colors": {
+  "bg": "#1A162B",
+  "accent": "#F39C12",
+  "text": "#FFFFFF",
+  "extra": [
+   "#E74C3C",
+   "#2ECC71",
+   "#34495E"
+  ]
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.inOut"
+ ],
+ "pace": "Gradual build-up leading to rapid resolution",
+ "signature": [
+  "Three parallel lanes",
+  "Timer countdown",
+  "Archetype labels"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/0KdXL8zvEHM"
+}

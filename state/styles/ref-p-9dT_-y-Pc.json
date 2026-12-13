@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "redemption arc",
+  "curiosity_gap": "why everyone laughed",
+  "open_loop": "life change teased",
+  "payoff_timing": "final panel reveal",
+  "retention_mechanics": "sequential strip pull",
+  "social_proof": "high view count",
+  "shareable_because": "uplifting moral story"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "hands pull orange strip",
+  "why": "mystery next panel"
+ },
+ "animation": {
+  "easing": [
+   "Power2.easeOut",
+   "Back.easeOut"
+  ],
+  "speed_ramps": "fast pull slow settle",
+  "transitions": "panel wipe down",
+  "kinetic_type": "bold yellow header static body"
+ },
+ "graphics": {
+  "layout": "vertical center strip blurred sides",
+  "type_treatment": "all caps drop shadow",
+  "palette_mood": "warm orange clean white"
+ },
+ "craft": {
+  "applies": true,
+  "material": "printed paper cardstock",
+  "lighting": "flat even indoor",
+  "stop_motion_feel": "manual hand advancement",
+  "depth": "slight parallax layers"
+ },
+ "sound": {
+  "music": "uplifting acoustic",
+  "sfx": "paper rustle pull whoosh",
+  "voice": "calm narration"
+ },
+ "script_structure": "hook reveal payoff loop",
+ "camera": "static top down hands",
+ "caption_style": "centered bold white black outline",
+ "id": "ref-p-9dT_-y-Pc",
+ "name": "Paper Strip Reveal",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#FF4500",
+  "text": "#000000",
+  "extra": [
+   "#FFD700",
+   "#FF69B4",
+   "#C0C0C0"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "Power2.easeOut",
+  "Back.easeOut"
+ ],
+ "pace": "slow pull quick changes",
+ "signature": [
+  "pull the strip",
+  "reveal the story",
+  "change your life"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/p-9dT_-y-Pc"
+}

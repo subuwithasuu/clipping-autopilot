@@ -1,22 +1,3 @@
-- [hook] (ref-DgAfo1sBCfU) formula curiosity_gap: Voxel F1 engine running at high speed with bold text asking why it screams. (Instantly poses an intriguing question combined with high-contrast retro aesthetics.)
-- [psychology] (ref-DgAfo1sBCfU) trigger Curiosity and awe; curiosity gap Why does an F1 engine scream differently than a normal car?; open loop Demonstrating internal mechanics at 19,000 RPM; payoff Mid-video explosion breakdown at 4 seconds; retention Fast visual pacing with voxel 3D cutaways and animated labels; shareable because Satisfying visual explanation of complex mechanical physics
-- [script] (ref-DgAfo1sBCfU) hook > problem > slow-mo breakdown > mechanics explanation > payoff loop
-- [animation] (ref-DgAfo1sBCfU) easing: ['power2.out', 'linear']; speed_ramps: Shifts between real speed and extreme slow-mo; transitions: Hard cuts matched to audio beats; kinetic_type: Pop-in typewriter text boxes with borders
-- [graphics] (ref-DgAfo1sBCfU) layout: Vertical 9:16 pixel-art 3D simulation window with HUD overlays; type_treatment: Boxed retro UI labels with drop shadows; palette_mood: Dark arcade engineering simulation; camera Isometric fixed angle with simulated zoom and pan; captions Pixelated boxed headers changing dynamically
-- [sound] (ref-DgAfo1sBCfU) music: synthwave engine hum drone; sfx: high-pitched mechanical revs and explosions; voice: none
-- [hook] (ref-Dfr5Q73BsNS) formula secret_reveal: Title card asking how engine works, piston moving fast (Immediate technical mystery with visual proof)
-- [psychology] (ref-Dfr5Q73BsNS) trigger curiosity; curiosity gap hidden mechanics revealed; open loop lab simulation promise; payoff end of cycle; retention slow-mo breakdown; shareable because satisfying visual loop
-- [script] (ref-Dfr5Q73BsNS) hook > mechanism breakdown > speed ramp > lab promo > loop
-- [animation] (ref-Dfr5Q73BsNS) easing: ['easeOutBack', 'linear', 'bounce']; speed_ramps: real speed to extreme slow-mo; transitions: cut, morph; kinetic_type: pop-in, highlight
-- [graphics] (ref-Dfr5Q73BsNS) layout: central engine cutout, data overlays top/bottom; type_treatment: pixel font, high contrast yellow/black; palette_mood: retro arcade, industrial dark; camera static center framing; captions pixel box, yellow text, black bg
-- [sound] (ref-Dfr5Q73BsNS) music: synthwave engine drone; sfx: combustion pops, RPM rise; voice: none visible
-- [hook] (ref-DfmwSTxhQ_T) formula secret_reveal: Title card, rocket launch, pixel smoke (Immediate topic clarity)
-- [psychology] (ref-DfmwSTxhQ_T) trigger Awe and destruction; curiosity gap How does it navigate?; open loop Will it hit target?; payoff Final explosion frame; retention Step-by-step breakdown; shareable because Cool military tech fact
-- [script] (ref-DfmwSTxhQ_T) hook > mechanism > flight > guidance > impact > cta
-- [animation] (ref-DfmwSTxhQ_T) easing: linear, ease-out; speed_ramps: None; transitions: Hard cuts, fade; kinetic_type: Boxed text pop-in
-- [graphics] (ref-DfmwSTxhQ_T) layout: Centered subject, top UI; type_treatment: Pixel font, colored highlights; palette_mood: Dark retro sci-fi; camera Tracking missile, zoom out; captions Pixel box, white/cyan text
-- [sound] (ref-DfmwSTxhQ_T) music: Chiptune synth; sfx: Rocket whoosh, explosion boom; voice: Narrator explanation
-- [hook] (ref-7W_8hXdY0Wo) formula number_promise: Girl stands by pile of masks, text reads 'SKI MASKS 1,000' (Specific large number creates immediate intrigue)
 - [psychology] (ref-7W_8hXdY0Wo) trigger Curiosity and humor; curiosity gap Why 1,000 ski masks?; open loop Stalin connection revealed later; payoff End of clip; retention Rapid character switches; shareable because Absurd historical comparison
 - [script] (ref-7W_8hXdY0Wo) hook > character intro > historical punchline
 - [animation] (ref-7W_8hXdY0Wo) easing: ['easeOutBack', 'linear']; speed_ramps: Fast cuts between scenes; transitions: Hard cuts, simple wipes; kinetic_type: Words pop in with bounce
@@ -238,3 +219,22 @@
 - [graphics] (ref-rqmC6uUqTC8) layout: center vertical card; type_treatment: bold caps yellow banner; palette_mood: warm nostalgic; camera static top-down close-up; captions bold yellow top banner
 - [sound] (ref-rqmC6uUqTC8) music: soft acoustic piano; sfx: paper rustle slide; voice: none
 - [craft] (ref-rqmC6uUqTC8) material paper cardstock; lighting flat indoor; stop-motion True; depth layered paper
+- [hook] (ref-ZIcRoIX7a2g) formula us_vs_them: British soldier then Jaat king fire (instant visual conflict)
+- [psychology] (ref-ZIcRoIX7a2g) trigger national rivalry; curiosity gap who wins; open loop battle result; payoff final seconds; retention fast character swaps; shareable because funny mismatch
+- [script] (ref-ZIcRoIX7a2g) hook > clash > siege > title > loop
+- [animation] (ref-ZIcRoIX7a2g) easing: ['easeOutBack', 'easeInOutQuad']; speed_ramps: True; transitions: ['whip pan', 'cut']; kinetic_type: bold pop-in
+- [graphics] (ref-ZIcRoIX7a2g) layout: split face-off; type_treatment: 3D extruded caps; palette_mood: warm desert cool sky; camera dynamic zoom low angle; captions center bold white black outline
+- [sound] (ref-ZIcRoIX7a2g) music: epic orchestral drums; sfx: sword clash explosion; voice: deep narrator
+- [hook] (ref-0KdXL8zvEHM) formula curiosity_gap: Airplane engine falls off, text asks who pulls the plane with timer (Combines a dramatic mechanical failure with an impossible puzzle question)
+- [psychology] (ref-0KdXL8zvEHM) trigger Self-reflection; curiosity gap Which character reaches the safe zone first?; open loop Comparing three different motivational mindsets; payoff Final tier reveals the winning mindset; retention Split-screen simultaneous racing action; shareable because Viewers tag friends based on personality types
+- [script] (ref-0KdXL8zvEHM) hook > split race > tension buildup > winner reveal > loop
+- [animation] (ref-0KdXL8zvEHM) easing: ['power2.inOut']; speed_ramps: ['Constant slow pull with timer tension']; transitions: ['Hard cuts between full view and split-screen tiers']; kinetic_type: ['Pop-in bold titles with yellow highlights']
+- [graphics] (ref-0KdXL8zvEHM) layout: Vertical three-tier split screen race tracks; type_treatment: High contrast heavy sans-serif with outline; palette_mood: Dark atmospheric evening with neon character pops; camera Fixed vertical overview framing three parallel tracks; captions Minimal bottom-anchored prompt
+- [sound] (ref-0KdXL8zvEHM) music: Tense rhythmic countdown beat; sfx: ['Rope tension straining', 'Engine sputtering', 'Success chime']; voice: None
+- [hook] (ref-p-9dT_-y-Pc) formula story_open_loop: hands pull orange strip (mystery next panel)
+- [psychology] (ref-p-9dT_-y-Pc) trigger redemption arc; curiosity gap why everyone laughed; open loop life change teased; payoff final panel reveal; retention sequential strip pull; shareable because uplifting moral story
+- [script] (ref-p-9dT_-y-Pc) hook reveal payoff loop
+- [animation] (ref-p-9dT_-y-Pc) easing: ['Power2.easeOut', 'Back.easeOut']; speed_ramps: fast pull slow settle; transitions: panel wipe down; kinetic_type: bold yellow header static body
+- [graphics] (ref-p-9dT_-y-Pc) layout: vertical center strip blurred sides; type_treatment: all caps drop shadow; palette_mood: warm orange clean white; camera static top down hands; captions centered bold white black outline
+- [sound] (ref-p-9dT_-y-Pc) music: uplifting acoustic; sfx: paper rustle pull whoosh; voice: calm narration
+- [craft] (ref-p-9dT_-y-Pc) material printed paper cardstock; lighting flat even indoor; stop-motion manual hand advancement; depth slight parallax layers

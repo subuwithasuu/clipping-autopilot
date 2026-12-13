@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "national rivalry",
+  "curiosity_gap": "who wins",
+  "open_loop": "battle result",
+  "payoff_timing": "final seconds",
+  "retention_mechanics": "fast character swaps",
+  "social_proof": "viral view count",
+  "shareable_because": "funny mismatch"
+ },
+ "hook": {
+  "formula": "us_vs_them",
+  "first_3s": "British soldier then Jaat king fire",
+  "why": "instant visual conflict"
+ },
+ "animation": {
+  "easing": [
+   "easeOutBack",
+   "easeInOutQuad"
+  ],
+  "speed_ramps": true,
+  "transitions": [
+   "whip pan",
+   "cut"
+  ],
+  "kinetic_type": "bold pop-in"
+ },
+ "graphics": {
+  "layout": "split face-off",
+  "type_treatment": "3D extruded caps",
+  "palette_mood": "warm desert cool sky"
+ },
+ "craft": {
+  "applies": false,
+  "material": "3D plastic clay",
+  "lighting": "dramatic rim light",
+  "stop_motion_feel": false,
+  "depth": "shallow parallax"
+ },
+ "sound": {
+  "music": "epic orchestral drums",
+  "sfx": "sword clash explosion",
+  "voice": "deep narrator"
+ },
+ "script_structure": "hook > clash > siege > title > loop",
+ "camera": "dynamic zoom low angle",
+ "caption_style": "center bold white black outline",
+ "id": "ref-ZIcRoIX7a2g",
+ "name": "3D Character Clash",
+ "colors": {
+  "bg": "#8B4513",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#DC143C",
+   "#1E3A8A",
+   "#FFA500"
+  ]
+ },
+ "fonts": {
+  "head": "Bungee",
+  "body": "Roboto"
+ },
+ "easing": [
+  "easeOutBack",
+  "easeInOutQuad"
+ ],
+ "pace": "cut every 0.5-1s",
+ "signature": "claymation style historical parody fast punchlines",
+ "source": "reference reel https://www.youtube.com/shorts/ZIcRoIX7a2g"
+}
