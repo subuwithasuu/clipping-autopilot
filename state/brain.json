@@ -773,6 +773,14 @@
    "next_action": "animation: fix Increase the font size and contrast of the bottom tracking captions to match the legibility of the main centered title t",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-14T13:02+00:00",
+   "stage": "publish",
+   "result": "posted growth_20261210-0923 (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {
