@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Fear of regret",
+  "curiosity_gap": "Risk versus safety",
+  "open_loop": "Will he win?",
+  "payoff_timing": "Final success scene",
+  "retention_mechanics": "Visual contrast loops",
+  "social_proof": "Million view count",
+  "shareable_because": "Life choice metaphor"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Stickman at crossroads sign",
+  "why": "Immediate visual conflict"
+ },
+ "animation": {
+  "easing": "easeInOutQuad",
+  "speed_ramps": "Fast scene cuts",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Bold pop in"
+ },
+ "graphics": {
+  "layout": "Centered vertical frame",
+  "type_treatment": "Minimal sans serif",
+  "palette_mood": "Dark versus bright"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Vector flat",
+  "lighting": "Flat 2D",
+  "stop_motion_feel": false,
+  "depth": "Parallax layers"
+ },
+ "sound": {
+  "music": "Epic orchestral",
+  "sfx": "Thunder footsteps",
+  "voice": "Deep narration"
+ },
+ "script_structure": "Hook choice struggle payoff loop",
+ "camera": "Static zoom pans",
+ "caption_style": "Centered white bold",
+ "id": "ref-VCrW5NSqGu4",
+ "name": "Stickman Risk Choice",
+ "colors": {
+  "bg": "#87CEEB",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Impact",
+  "body": "Roboto"
+ },
+ "easing": "easeInOutQuad",
+ "pace": "Fast rhythmic cuts",
+ "signature": "Take risk not crowd",
+ "source": "reference reel https://www.youtube.com/shorts/VCrW5NSqGu4"
+}

@@ -1,22 +1,3 @@
-- [script] (ref-v7Lhfu1VMNI) Hook > Setup > Pop > Reaction
-- [animation] (ref-v7Lhfu1VMNI) easing: ['Power2.easeOut']; speed_ramps: Slow motion on pop; transitions: Hard cut; kinetic_type: None visible
-- [graphics] (ref-v7Lhfu1VMNI) layout: Centered subject, vertical crop; type_treatment: Bold captions; palette_mood: Bright, playful, chaotic; camera Static tripod/handheld steady; captions Large, centered, word-by-word
-- [sound] (ref-v7Lhfu1VMNI) music: Upbeat pop track; sfx: Balloon pop, cat meow; voice: Woman laughing or talking
-- [hook] (ref-DfXaWfLBk1b) formula curiosity_gap: Graphic zoom into a burning pixel sun with bold question text (Immediate visual engagement with high contrast retro aesthetics)
-- [psychology] (ref-DfXaWfLBk1b) trigger Awe; curiosity gap How stars die; open loop What happens when iron forms; payoff Final explosion climax; retention Visual scaling progression; shareable because Fascinating space fact
-- [script] (ref-DfXaWfLBk1b) hook > process > crisis > explosion > hook loop
-- [animation] (ref-DfXaWfLBk1b) easing: ['power2.inOut']; speed_ramps: Constant forward zoom; transitions: Seamless scale pushes; kinetic_type: Typewriter caption box
-- [graphics] (ref-DfXaWfLBk1b) layout: Centered radial layers; type_treatment: Boxed retro pixel text; palette_mood: Cosmic arcade; camera Infinite zoom in; captions Retro boxed top title
-- [sound] (ref-DfXaWfLBk1b) music: Chiptune ambient synth; sfx: Retro explosion beeps; voice: Clear AI narration
-- [hook] (ref-DgQArXFtNaC) formula secret_reveal: laptops tilted on wooden table (unusual retail behavior)
-- [psychology] (ref-DgQArXFtNaC) trigger curiosity; curiosity gap why tilt screens; open loop touching leads to buying; payoff end of clip; retention visual diagrams; shareable because hidden retail secret
-- [script] (ref-DgQArXFtNaC) hook > secret > proof > psychology > loop
-- [animation] (ref-DgQArXFtNaC) easing: easeOutBack; speed_ramps: fast cuts; transitions: paper slide; kinetic_type: pop in
-- [graphics] (ref-DgQArXFtNaC) layout: vertical collage; type_treatment: typewriter labels; palette_mood: warm minimal; camera static layers, digital zoom; captions black pill, white text
-- [sound] (ref-DgQArXFtNaC) music: upbeat lo-fi; sfx: paper rustle; voice: calm narrator
-- [craft] (ref-DgQArXFtNaC) material paper cutouts; lighting soft studio; stop-motion True; depth layered paper
-- [hook] (ref-DfH-_JCo1C3) formula secret_reveal: Satellite zoom into parking lot (Reveals hidden money method)
-- [psychology] (ref-DfH-_JCo1C3) trigger Secret wealth curiosity; curiosity gap Hidden data predicts earnings; open loop What else can be measured?; payoff End of car segment; retention Rapid visual examples; shareable because Insider trading loophole revealed
 - [script] (ref-DfH-_JCo1C3) hook > proof > example > twist > new topic > cta
 - [animation] (ref-DfH-_JCo1C3) easing: Power3.easeInOut; speed_ramps: Fast zoom, slow hold; transitions: Cut, wipe, morph; kinetic_type: Words pop with voice
 - [graphics] (ref-DfH-_JCo1C3) layout: Centered overlays on footage; type_treatment: Bold sans-serif, yellow highlights; palette_mood: Dark tech, high contrast; camera Satellite zoom, top-down static; captions White text, yellow highlight keywords
@@ -238,3 +219,22 @@
 - [animation] (ref-yp4WpUeV7UI) easing: ['power2.out']; speed_ramps: ['standard talk speed']; transitions: ['hard cuts']; kinetic_type: ['word by word highlight']
 - [graphics] (ref-yp4WpUeV7UI) layout: ['vertical 9:16 centered subject with blurred lateral duplicates']; type_treatment: ['bold white text with brush stroke background badge']; palette_mood: ['sepia motivational cinematic']; camera static medium shot centered; captions centered highlighted word pop on brush background
 - [sound] (ref-yp4WpUeV7UI) music: ambient cinematic piano; sfx: ['subtle swoosh on text pop']; voice: calm authoritative male speaking Hindi
+- [hook] (ref-VCrW5NSqGu4) formula story_open_loop: Stickman at crossroads sign (Immediate visual conflict)
+- [psychology] (ref-VCrW5NSqGu4) trigger Fear of regret; curiosity gap Risk versus safety; open loop Will he win?; payoff Final success scene; retention Visual contrast loops; shareable because Life choice metaphor
+- [script] (ref-VCrW5NSqGu4) Hook choice struggle payoff loop
+- [animation] (ref-VCrW5NSqGu4) easing: easeInOutQuad; speed_ramps: Fast scene cuts; transitions: Hard cuts; kinetic_type: Bold pop in
+- [graphics] (ref-VCrW5NSqGu4) layout: Centered vertical frame; type_treatment: Minimal sans serif; palette_mood: Dark versus bright; camera Static zoom pans; captions Centered white bold
+- [sound] (ref-VCrW5NSqGu4) music: Epic orchestral; sfx: Thunder footsteps; voice: Deep narration
+- [hook] (ref-nXNL83Y7ZWU) formula stakes: Explosive convoy attack simulation with bold Tamil text overlay (Combines high-stakes action with immediate visual destruction)
+- [psychology] (ref-nXNL83Y7ZWU) trigger Awe and national curiosity; curiosity gap Can this VIP convoy survive extreme attacks?; open loop Testing weapon damage on armor layers; payoff Every 5 seconds per component; retention Fast 3D explosion simulations; shareable because Fascinating local security tech breakdown
+- [script] (ref-nXNL83Y7ZWU) hook > feature 1 > feature 2 > feature 3 > payoff
+- [animation] (ref-nXNL83Y7ZWU) easing: ['power2.out', 'power3.inOut']; speed_ramps: Fast zoom on impact, slow motion during specs; transitions: Whip pan and 3D camera cuts; kinetic_type: Pop-up text tracking with glowing outlines
+- [graphics] (ref-nXNL83Y7ZWU) layout: Centered 3D vehicle models with floating callouts; type_treatment: Bold sans-serif with neon drop shadow; palette_mood: Cinematic high-contrast thriller; camera Dynamic orbiting 3D drone shots; captions Large center-screen highlighted key terms
+- [sound] (ref-nXNL83Y7ZWU) music: Tense cinematic orchestral beat with heavy bass drops; sfx: Explosions, gunshots, mechanical shifting; voice: Energetic Tamil voiceover with high cadence
+- [hook] (ref-5SSXNJ-FWuU) formula story_open_loop: Hands hold folded paper card with yellow note; card begins sliding down to reveal hidden photos. (Physical mystery of hidden layers creates immediate visual intrigue.)
+- [psychology] (ref-5SSXNJ-FWuU) trigger Nostalgia and friendship warmth; curiosity gap What images are hidden inside?; open loop Will the card fully extend?; payoff Final panel reveal at end; retention Satisfying pull-out motion; shareable because Relatable best friend sentiment
+- [script] (ref-5SSXNJ-FWuU) hook > reveal > payoff > loop
+- [animation] (ref-5SSXNJ-FWuU) easing: ['ease-out', 'back-out']; speed_ramps: Slow pull, quick snap at end; transitions: Slide reveal, cut between panels; kinetic_type: Static overlay text
+- [graphics] (ref-5SSXNJ-FWuU) layout: Centered vertical card, hands framing edges; type_treatment: Handwritten style on yellow rectangle; palette_mood: Warm wood tones, soft pastel photos; camera Static top-down, slight handheld shake; captions Centered yellow box, black handwritten font
+- [sound] (ref-5SSXNJ-FWuU) music: Lo-fi acoustic or sentimental piano; sfx: Paper rustling, subtle pop on reveal; voice: None
+- [craft] (ref-5SSXNJ-FWuU) material Cardstock paper, printed photos; lighting Soft indoor, slight shadows; stop-motion True; depth Layered paper planes

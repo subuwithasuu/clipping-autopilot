@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Nostalgia and friendship warmth",
+  "curiosity_gap": "What images are hidden inside?",
+  "open_loop": "Will the card fully extend?",
+  "payoff_timing": "Final panel reveal at end",
+  "retention_mechanics": "Satisfying pull-out motion",
+  "social_proof": "4M views on mid-size channel",
+  "shareable_because": "Relatable best friend sentiment"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Hands hold folded paper card with yellow note; card begins sliding down to reveal hidden photos.",
+  "why": "Physical mystery of hidden layers creates immediate visual intrigue."
+ },
+ "animation": {
+  "easing": [
+   "ease-out",
+   "back-out"
+  ],
+  "speed_ramps": "Slow pull, quick snap at end",
+  "transitions": "Slide reveal, cut between panels",
+  "kinetic_type": "Static overlay text"
+ },
+ "graphics": {
+  "layout": "Centered vertical card, hands framing edges",
+  "type_treatment": "Handwritten style on yellow rectangle",
+  "palette_mood": "Warm wood tones, soft pastel photos"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Cardstock paper, printed photos",
+  "lighting": "Soft indoor, slight shadows",
+  "stop_motion_feel": true,
+  "depth": "Layered paper planes"
+ },
+ "sound": {
+  "music": "Lo-fi acoustic or sentimental piano",
+  "sfx": "Paper rustling, subtle pop on reveal",
+  "voice": "None"
+ },
+ "script_structure": "hook > reveal > payoff > loop",
+ "camera": "Static top-down, slight handheld shake",
+ "caption_style": "Centered yellow box, black handwritten font",
+ "id": "ref-5SSXNJ-FWuU",
+ "name": "Paper Friend Reveal",
+ "colors": {
+  "bg": "#8B4513",
+  "accent": "#FFFACD",
+  "text": "#000000",
+  "extra": [
+   "#DDA0DD",
+   "#F5F5DC",
+   "#4B0082"
+  ]
+ },
+ "fonts": {
+  "head": "Caveat",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "ease-out",
+  "back-out"
+ ],
+ "pace": "Slow deliberate pulls, fast cuts between stages",
+ "signature": [
+  "Handmade heart",
+  "Paper layers",
+  "Friendship quote"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/5SSXNJ-FWuU"
+}

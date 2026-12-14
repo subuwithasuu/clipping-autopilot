@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and national curiosity",
+  "curiosity_gap": "Can this VIP convoy survive extreme attacks?",
+  "open_loop": "Testing weapon damage on armor layers",
+  "payoff_timing": "Every 5 seconds per component",
+  "retention_mechanics": "Fast 3D explosion simulations",
+  "social_proof": "High regional Tamil view count",
+  "shareable_because": "Fascinating local security tech breakdown"
+ },
+ "hook": {
+  "formula": "stakes",
+  "first_3s": "Explosive convoy attack simulation with bold Tamil text overlay",
+  "why": "Combines high-stakes action with immediate visual destruction"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power3.inOut"
+  ],
+  "speed_ramps": "Fast zoom on impact, slow motion during specs",
+  "transitions": "Whip pan and 3D camera cuts",
+  "kinetic_type": "Pop-up text tracking with glowing outlines"
+ },
+ "graphics": {
+  "layout": "Centered 3D vehicle models with floating callouts",
+  "type_treatment": "Bold sans-serif with neon drop shadow",
+  "palette_mood": "Cinematic high-contrast thriller"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Dramatic directional sunlight and explosions",
+  "stop_motion_feel": "Smooth digital animation",
+  "depth": "Multi-layer parallax with particle effects"
+ },
+ "sound": {
+  "music": "Tense cinematic orchestral beat with heavy bass drops",
+  "sfx": "Explosions, gunshots, mechanical shifting",
+  "voice": "Energetic Tamil voiceover with high cadence"
+ },
+ "script_structure": "hook > feature 1 > feature 2 > feature 3 > payoff",
+ "camera": "Dynamic orbiting 3D drone shots",
+ "caption_style": "Large center-screen highlighted key terms",
+ "id": "ref-nXNL83Y7ZWU",
+ "name": "3D Convoy Explainer",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FFC107",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1E88E5",
+   "#D32F2F",
+   "#4CAF50"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out",
+  "power3.inOut"
+ ],
+ "pace": "Rapid-fire cuts every 2 to 3 seconds",
+ "signature": [
+  "3D Explainer",
+  "Tamil Tech",
+  "Convoy Breakdown"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/nXNL83Y7ZWU"
+}
