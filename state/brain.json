@@ -505,7 +505,8 @@
    "result": "growth_20261210-0856 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Ensure the bottom caption line never overlaps with potential platform UI overlays in safe zones.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-10T21:20+00:00",
@@ -513,7 +514,8 @@
    "result": "growth_20261210-0923 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Remove the redundant small caption track at the bottom to clean up screen clutter and improve overall composition legibi",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-10T21:20+00:00",
@@ -521,7 +523,8 @@
    "result": "growth_20261210-0951 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Increase the size of secondary bottom caption text boxes to enhance readability at a glance.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-10T21:21+00:00",
@@ -529,7 +532,8 @@
    "result": "growth_20261210-1307 animation score 7.75/10 (weakest: composition)",
    "next_action": "animation: fix Remove the duplicate bottom caption track to clean up visual clutter and improve overall composition balance.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-11T12:33+00:00",
@@ -589,7 +593,8 @@
    "result": "growth_20261210-0856 animation score 9.0/10 (weakest: motion)",
    "next_action": "animation: fix Maintain the current high production standard; ensure audio sync points remain razor-sharp across all cuts.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-11T22:22+00:00",
@@ -597,7 +602,8 @@
    "result": "growth_20261210-0923 animation score 7.5/10 (weakest: composition)",
    "next_action": "animation: fix Incorporate more varied foreground/background framing to enhance depth and visual interest in composition.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-11T22:22+00:00",
@@ -605,7 +611,8 @@
    "result": "growth_20261210-0951 animation score 7.75/10 (weakest: composition)",
    "next_action": "animation: fix Ensure smaller secondary labels maintain consistent contrast and padding across all 3D scene transitions to improve visu",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-11T22:22+00:00",
@@ -613,7 +620,8 @@
    "result": "growth_20261210-1307 animation score 8.5/10 (weakest: motion)",
    "next_action": "animation: fix Ensure the bottom caption overlays never overlap with interactive UI safe zones on mobile platforms.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-12T13:01+00:00",
@@ -665,7 +673,8 @@
    "result": "growth_20261210-0856 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Ensure all-caps tracked captions are consistently locked within the safe zone across all frames to prevent clipping near",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-12T21:01+00:00",
@@ -673,7 +682,8 @@
    "result": "growth_20261210-0923 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Ensure all on-screen subtitle text is consistently formatted without duplicating redundant lines at the bottom of the fr",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-12T21:03+00:00",
@@ -681,7 +691,8 @@
    "result": "growth_20261210-0951 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix add a bold red indicator or arrow in the opening frame to immediately draw the eye and boost hook retention",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-12T21:03+00:00",
@@ -689,7 +700,8 @@
    "result": "growth_20261210-1307 animation score 7.75/10 (weakest: motion)",
    "next_action": "animation: fix Add more dynamic scale pops and particle effects during scene transitions to further increase visual retention.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-13T13:02+00:00",
@@ -749,7 +761,8 @@
    "result": "growth_20261210-0856 animation score 9.0/10 (weakest: motion)",
    "next_action": "animation: fix Ensure all 3D camera sweeps maintain perfectly crisp anti-aliasing across every frame transition to eliminate minor edge",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-13T20:19+00:00",
@@ -757,7 +770,8 @@
    "result": "growth_20261210-0923 animation score 8.5/10 (weakest: motion)",
    "next_action": "animation: fix Increase the depth complexity of the 3D text layers to match the high-end 3D background elements more seamlessly.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-13T20:21+00:00",
@@ -765,7 +779,8 @@
    "result": "growth_20261210-0951 animation score 7.75/10 (weakest: motion)",
    "next_action": "animation: fix Enhance the pacing and variation of kinetic text transitions to match the hyper-engaging speed ramps of top-tier benchma",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-13T20:22+00:00",
@@ -773,7 +788,8 @@
    "result": "growth_20261210-1307 animation score 7.75/10 (weakest: legibility)",
    "next_action": "animation: fix Increase the font size and contrast of the bottom tracking captions to match the legibility of the main centered title t",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49372384428"
   },
   {
    "at": "2026-12-14T13:02+00:00",
@@ -815,6 +831,22 @@
    "result": "posted growth_20261210-1307 (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-14T20:07+00:00",
+   "stage": "score",
+   "result": "growth_20261214-2000 animation score 7.5/10 (weakest: motion)",
+   "next_action": "animation: fix Increase text margin spacing and ensure secondary captions do not overlap with primary headlines to maximize instantaneo",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-14T20:07+00:00",
+   "stage": "produce",
+   "result": "growth reel growth_20261214-2000",
+   "next_action": "publish: post in a US window",
+   "to": "publish",
    "done": false
   }
  ],

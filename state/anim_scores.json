@@ -736,5 +736,23 @@
   },
   "fix": "Increase the font size and contrast of the bottom tracking captions to match the legibility of the main centered title text.",
   "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "at": "2026-12-14T20:07+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 8.0,
+  "total": 7.5,
+  "reasons": {
+   "motion": "Good pace with frequent transitions and dynamic 3D elements, matching the rhythm of the viral benchmark.",
+   "legibility": "Clear all-caps typography with high contrast against the vertical backgrounds, though some overlapping text needs breathing room.",
+   "composition": "Solid vertical layout utilizing 3D assets and clear text hierarchy, aligning with high-performing explainer reels.",
+   "polish": "Consistent styling and clean graphics with a professional finish matching standard short-form production quality."
+  },
+  "fix": "Increase text margin spacing and ensure secondary captions do not overlap with primary headlines to maximize instantaneous legibility.",
+  "ref": "ref-DfXWSw-B7du"
  }
 ]

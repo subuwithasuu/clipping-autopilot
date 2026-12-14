@@ -1141,5 +1141,46 @@
    "instagram": "https://www.instagram.com/reel/Dg8J-CohBNQ/",
    "facebook": "https://www.facebook.com/reel/1168411909414946"
   }
+ },
+ {
+  "id": "growth_20261214-2000",
+  "topic": "The 20% Discount Trap",
+  "hook": "A 20 Percent Discount Kills 50 Percent Profit",
+  "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261214-2000/reel.mp4",
+  "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261214-2000/caption.txt",
+  "status": "ready",
+  "created": "20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "segments": [
+   {
+    "t": 0.0,
+    "end": 3.02,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 3.02,
+    "end": 5.7,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 5.7,
+    "end": 8.78,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 8.78,
+    "end": 11.36,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 11.36,
+    "end": 14.82,
+    "layout": "kinetic_text"
+   }
+  ],
+  "face_share": 0.0,
+  "look": "clean_blue",
+  "caption": "Volume is a trap if you don't protect your margin.\nFollow @scalemindsetdaily for one business idea a day.\n\n#businessmath #pricingstrategy #profitmargins #scalemindset #entrepreneurship\n\nMusic: Status Quo by recyclesound (Jamendo), CC BY",
+  "uploaded": true
  }
 ]
