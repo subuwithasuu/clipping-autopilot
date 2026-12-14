@@ -857,19 +857,52 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": false
+  },
+  {
+   "at": "2026-12-14T23:19+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0923 animation score 7.25/10 (weakest: motion)",
+   "next_action": "animation: fix Remove the redundant smaller caption line at the bottom of each frame to clean up the composition and focus entirely on ",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-14T23:20+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0951 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix add subtle kinetic easing to the primary text overlays to match the smoothness of the 3D background elements",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-14T23:22+00:00",
+   "stage": "score",
+   "result": "growth_20261210-1307 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix ",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-14T23:22+00:00",
+   "stage": "score",
+   "result": "growth_20261214-2000 animation score 7.75/10 (weakest: legibility)",
+   "next_action": "animation: fix adjust text line wrapping and vertical positioning to ensure zero overlap with background elements and improve readabili",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
   "none": 1.0,
-  "hanazi": 0.87,
+  "hanazi": 0.86,
   "ref-fDa0DayIpsie": 1.03,
   "ref-fDedej7cjpIf": 0.98,
   "ref-6rNkFGbzBd4": 0.99,
   "ref-fDcvVpQof2x": 1.0,
   "ref-fDgINKMTxm68": 1.0,
-  "ref-fDYoJ7h4RXct": 1.13,
-  "ref-fDXdtUc2D77x": 1.08,
+  "ref-fDYoJ7h4RXct": 1.12,
+  "ref-fDXdtUc2D77x": 1.07,
   "ref-Df7WCLIhioY": 1.06,
-  "ref-fDetbkyuOUL8": 1.07
+  "ref-fDetbkyuOUL8": 1.07,
+  "ref-DfXWSw-B7du": 1.02
  }
 }

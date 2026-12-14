@@ -473,5 +473,41 @@
   ],
   "mean_before": null,
   "mean_after": 8.25
+ },
+ {
+  "at": "2026-12-14T23:22+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261210-0923.mp4",
+    "phase": "after",
+    "total": 7.25,
+    "weakest": "motion",
+    "fix": "Remove the redundant smaller caption line at the bottom of each frame to clean up the composition and focus entirely on the main centered text block."
+   },
+   {
+    "reel": "growth_20261210-0951.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "add subtle kinetic easing to the primary text overlays to match the smoothness of the 3D background elements"
+   },
+   {
+    "reel": "growth_20261210-1307.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": ""
+   },
+   {
+    "reel": "growth_20261214-2000.mp4",
+    "phase": "after",
+    "total": 7.75,
+    "weakest": "legibility",
+    "fix": "adjust text line wrapping and vertical positioning to ensure zero overlap with background elements and improve readability"
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 7.75
  }
 ]

@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-13T20:18+00:00",
- "n_recipes": 145,
- "outliers_ranked": 21,
+ "generated": "2026-12-14T23:19+00:00",
+ "n_recipes": 155,
+ "outliers_ranked": 24,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 81.1,
+   "weight": 83.1,
    "example": "Airplane engine falls off, text asks who pulls the plane with timer"
   },
   {
    "item": "story_open_loop",
-   "weight": 47.21,
+   "weight": 58.59,
    "example": "two cliffs appear, text SAME DREAM pops, figures enter"
   },
   {
@@ -30,7 +30,7 @@
   },
   {
    "item": "shock_fact",
-   "weight": 10.13,
+   "weight": 11.13,
    "example": "Blade in fire hotter than melting point"
   }
  ],
@@ -56,37 +56,41 @@
    "weight": 4.96
   },
   {
-   "item": "hook > demo > question > loop",
-   "weight": 4.77
+   "item": "Hook choice struggle payoff loop",
+   "weight": 4.88
   }
  ],
  "animation": [
   {
    "item": "Hard cuts",
-   "weight": 17.67
+   "weight": 22.55
   },
   {
    "item": "Fast cuts",
-   "weight": 8.86
+   "weight": 9.86
   },
   {
    "item": "None",
-   "weight": 7.49
+   "weight": 8.49
   },
   {
    "item": "Hard cut",
    "weight": 6.49
   },
   {
-   "item": "wipe, fade",
-   "weight": 5.87
+   "item": "Pop in",
+   "weight": 6.07
   },
   {
-   "item": "scale pop",
+   "item": "wipe, fade",
    "weight": 5.87
   }
  ],
  "format": [
+  {
+   "item": "Centered vertical frame",
+   "weight": 9.39
+  },
   {
    "item": "centered",
    "weight": 5.87
@@ -96,23 +100,23 @@
    "weight": 5.87
   },
   {
+   "item": "Motivational Morning Routine Skit",
+   "weight": 5.54
+  },
+  {
    "item": "Rapid-Fire Multi-Speaker Punchline Chain",
    "weight": 5.44
   },
   {
-   "item": "3D Explainer Animation with Voiceover",
-   "weight": 5.37
-  },
-  {
-   "item": "AI Cat Bubble Gum Skit",
-   "weight": 5.23
-  },
-  {
-   "item": "centered character, vertical 9:16",
-   "weight": 5.17
+   "item": "Meme Skit Animation Split-Screen",
+   "weight": 5.39
   }
  ],
  "pace": [
+  {
+   "item": "Fast rhythmic cuts",
+   "weight": 10.53
+  },
   {
    "item": "fast cut rhythm",
    "weight": 6.55
@@ -124,10 +128,6 @@
   {
    "item": "Cut every 1-2 seconds",
    "weight": 5.77
-  },
-  {
-   "item": "Fast rhythmic cuts",
-   "weight": 5.65
   }
  ],
  "craft": [
@@ -140,7 +140,7 @@
    "weight": 4.52
   },
   {
-   "item": "Cardboard",
+   "item": "Cardstock paper, printed photos",
    "weight": 4.49
   }
  ],
@@ -155,8 +155,8 @@
     "weight": 5.87
    },
    {
-    "item": "Nostalgia",
-    "weight": 5.49
+    "item": "Curiosity",
+    "weight": 5.77
    }
   ],
   "curiosity_gap": [
@@ -245,13 +245,13 @@
   ]
  },
  "rules": [
-  "Construct the opening hook using a high-weight curiosity gap or open-loop narrative\u2014such as an improbable visual paired with a countdown or ",
-  "Structure the script precisely as a hook, escalation or problem, climax or contrast, and immediate resolution that loops seamlessly back to ",
-  "Apply hard and fast cuts every 1 to 2 seconds synchronized to a steady beat to maintain a rapid-fire rhythm throughout the duration of the s",
-  "Format text elements in centered, all-caps tracked typography to ensure instant legibility against vertical 9:16 visuals.",
-  "Trigger immediate fascination and regret avoidance by introducing late lessons or unresolved scenarios that force viewers to watch until the",
-  "Drive engagement through open loops like multitasking traps or lingering questions that create an urgent psychological need to see what happ",
-  "Optimize for shareability by anchoring the narrative in relatable pain points or unique world concepts that naturally prompt viewers to tag ",
-  "Utilize tactile craft materials such as paper, cardstock, or cardboard textures alongside 3D explainer animations to create striking visual "
+  "Open with an extreme curiosity gap hook using impossible visual stakes paired with a text-based timer challenge to force immediate mental in",
+  "Structure the narrative using a relentless tension arc of hook, escalation, climax, resolution, and an immediate loop setup.",
+  "Execute hard cuts and fast rhythmic editing every 1 to 2 seconds synchronized to a steady beat to maximize visual retention.",
+  "Maintain a centered vertical frame composition ensuring all focal elements and all-caps tracked text remain instantly readable in the middle",
+  "Trigger fascination and regret avoidance by building open loops around unfinished spatial movements or unresolved character dilemmas.",
+  "Delay the emotional payoff strictly to the final panel reveal at the very end of the clip to trap viewers through the entire loop.",
+  "Leverage high-contrast visual surprises and rapid-fire cuts as core retention mechanics to combat drop-off during mid-video transitions.",
+  "Design the underlying script architecture around relatable pain points or unique world concepts that compel viewers to tag peers."
  ]
 }

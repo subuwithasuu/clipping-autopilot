@@ -754,5 +754,77 @@
   },
   "fix": "Increase text margin spacing and ensure secondary captions do not overlap with primary headlines to maximize instantaneous legibility.",
   "ref": "ref-DfXWSw-B7du"
+ },
+ {
+  "id": "growth_20261210-0923",
+  "style": "ref-fDXdtUc2D77x",
+  "at": "2026-12-14T23:19+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.25,
+  "reasons": {
+   "motion": "Good mix of 3D camera movements, parallax effects, and smooth transitions between scenes.",
+   "legibility": "Clear sans-serif typography with high contrast against backgrounds, though redundant duplicate captions at the bottom clutter the view slightly.",
+   "composition": "Centered vertical layouts with good depth planes, though some 3D asset arrangements feel repetitive across frames.",
+   "polish": "Clean execution with consistent styling and color-coding, matching the benchmark look well."
+  },
+  "fix": "Remove the redundant smaller caption line at the bottom of each frame to clean up the composition and focus entirely on the main centered text block.",
+  "ref": "ref-fDXdtUc2D77x"
+ },
+ {
+  "id": "growth_20261210-0951",
+  "style": "ref-Df7WCLIhioY",
+  "at": "2026-12-14T23:20+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "good camera movement and animated 3D asset transitions alternating with text frames",
+   "legibility": "high contrast text in clear bold sans-serif with proper sizing and placement",
+   "composition": "well-balanced vertical layout featuring clean centered text overlays and distinct 3D visual anchors",
+   "polish": "consistent retro-tech aesthetic with sharp lighting and clean UI elements"
+  },
+  "fix": "add subtle kinetic easing to the primary text overlays to match the smoothness of the 3D background elements",
+  "ref": "ref-Df7WCLIhioY"
+ },
+ {
+  "id": "growth_20261210-1307",
+  "style": "ref-fDetbkyuOUL8",
+  "at": "2026-12-14T23:22+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Smooth 3D camera movements, rotation of objects (like the gear), and dynamic caption highlights create strong visual rhythm.",
+   "legibility": "Clear sans-serif typography with high contrast against dark backgrounds and dedicated caption boxes at the bottom.",
+   "composition": "Balanced vertical framing with central 3D assets, clear hierarchy between titles and subtitle tracks, and good use of safe zones.",
+   "polish": "Consistent 3D low-poly aesthetic, clean lighting, professional UI tagging, and tight sync between text and visuals."
+  },
+  "fix": "",
+  "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "at": "2026-12-14T23:22+00:00",
+  "motion": 8.0,
+  "legibility": 7.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 7.75,
+  "reasons": {
+   "motion": "dynamic animated character and 3D props (lightbulb, chip, padlock) combined with kinetic typography create strong visual engagement",
+   "legibility": "large bold fonts with high contrast colors, though some text blocks wrap awkwardly or overlap background details slightly",
+   "composition": "centered vertical layout with clear focal points, well-structured 3D assets and text placement",
+   "polish": "consistent color palette, clean cutaways, and professional graphics styling matching high-retention formats"
+  },
+  "fix": "adjust text line wrapping and vertical positioning to ensure zero overlap with background elements and improve readability",
+  "ref": "ref-DfXWSw-B7du"
  }
 ]
