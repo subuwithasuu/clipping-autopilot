@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Satisfaction",
+  "curiosity_gap": "What happens next",
+  "open_loop": "Hole filling mystery",
+  "payoff_timing": "End reveal",
+  "retention_mechanics": "Split screen comparison",
+  "social_proof": "Subscribe button",
+  "shareable_because": "Life lesson text"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Boy digs hole friend watches",
+  "why": "Visual progression creates curiosity"
+ },
+ "animation": {
+  "easing": "easeOutBack",
+  "speed_ramps": "None",
+  "transitions": "Cut",
+  "kinetic_type": "Pop in"
+ },
+ "graphics": {
+  "layout": "Vertical split panels",
+  "type_treatment": "Bold black box yellow text",
+  "palette_mood": "Bright cartoon"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector",
+  "lighting": "Flat",
+  "stop_motion_feel": false,
+  "depth": "2D parallax"
+ },
+ "sound": {
+  "music": "Upbeat cartoon",
+  "sfx": "Digging sounds",
+  "voice": "Narrator"
+ },
+ "script_structure": "Hook Action Payoff Lesson",
+ "camera": "Static shot",
+ "caption_style": "Centered bold",
+ "id": "ref-arTXHkKv7_Y",
+ "name": "Digging Consistency Reel",
+ "colors": {
+  "bg": "#8B4513",
+  "accent": "#FF0000",
+  "text": "#000000",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Bebas Neue",
+  "body": "Open Sans"
+ },
+ "easing": "easeOutBack",
+ "pace": "Steady cuts",
+ "signature": "Split screen text overlay",
+ "source": "reference reel state/refs/arTXHkKv7_Y"
+}

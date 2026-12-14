@@ -1,0 +1,69 @@
+{
+ "psychology": {
+  "emotional_trigger": "curiosity",
+  "curiosity_gap": "what is being pierced",
+  "open_loop": "incomplete action",
+  "payoff_timing": "end of sequence",
+  "retention_mechanics": "satisfying physical interaction",
+  "social_proof": "none visible",
+  "shareable_because": "oddly satisfying visuals"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "0s stick touches skin 1s stick penetrates 2s text out",
+  "why": "visceral visual surprise"
+ },
+ "animation": {
+  "easing": [
+   "easeInOutQuad"
+  ],
+  "speed_ramps": "slow push in",
+  "transitions": "hard cut between angles",
+  "kinetic_type": "center aligned white fade"
+ },
+ "graphics": {
+  "layout": "vertical center focus",
+  "type_treatment": "minimal lowercase sans serif",
+  "palette_mood": "clinical yet playful"
+ },
+ "craft": {
+  "applies": true,
+  "material": "clay playdough",
+  "lighting": "soft studio",
+  "stop_motion_feel": true,
+  "depth": "shallow depth of field"
+ },
+ "sound": {
+  "music": "ambient curious",
+  "sfx": "squelch pop",
+  "voice": "calm explanatory"
+ },
+ "script_structure": "hook > visual metaphor > label > payoff",
+ "camera": "static macro shot",
+ "caption_style": "single word phrase centered",
+ "id": "ref-M1XOJrJHD0g",
+ "name": "Claymation Body Explainer",
+ "colors": {
+  "bg": "#4DA6FF",
+  "accent": "#D64045",
+  "text": "#FFFFFF",
+  "extra": [
+   "#8B4513",
+   "#E0A080"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "easeInOutQuad"
+ ],
+ "pace": "slow deliberate cuts",
+ "signature": [
+  "tactile visuals",
+  "simple labels",
+  "clay medium"
+ ],
+ "source": "reference reel state/refs/M1XOJrJHD0g"
+}

@@ -1,0 +1,48 @@
+{
+ "src": "state/refs/MGwUTRtfHto",
+ "name": "Real Estate Tour Reel",
+ "notes": {
+  "hook_by_second": [
+   "1s: Woman stands in hall",
+   "2s: Walks to balcony",
+   "3s: Gestures to view",
+   "4s: Playground exterior",
+   "5s: Price and phone text"
+  ],
+  "script_lines": [
+   "Look at this beautiful home",
+   "Spacious balcony area",
+   "Great community amenities",
+   "Affordable pricing here",
+   "Call to book visit"
+  ],
+  "cut_times": [
+   0,
+   3,
+   5
+  ],
+  "palette_hexes": [
+   "#FFFFFF",
+   "#FFFF00",
+   "#000000",
+   "#4CAF50",
+   "#FF5722",
+   "#8D6E63"
+  ],
+  "motion_types": [
+   "walk forward",
+   "pan right",
+   "static shot"
+  ],
+  "kinetic_text": "Text pops in black box",
+  "sfx_and_music": "Upbeat instrumental track",
+  "why_viral": "Satisfying home tour with clear call to action"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Woman in yellow walks through bright apartment interior",
+  "why": "Visual appeal of spacious, modern living space"
+ },
+ "script_structure": "hook > tour > location > cta",
+ "transcript": ""
+}

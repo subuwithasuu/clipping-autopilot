@@ -1,0 +1,21 @@
+{
+ "src": "state/refs/arTXHkKv7_Y",
+ "name": "Digging Consistency Reel",
+ "notes": {
+  "hook_by_second": "1 dig 2 deepen 3 water 4 text",
+  "script_lines": "Boy digs hole friend watches water fills",
+  "cut_times": "0s 2s 4s",
+  "palette_hexes": "#8B4513 #FF0000 #000000 #FFFF00 #87CEEB",
+  "motion_types": "Character animation text pop",
+  "kinetic_text": "Words appear with bounce",
+  "sfx_and_music": "Cheerful background track",
+  "why_viral": "Relatable moral lesson"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Boy digs hole friend watches",
+  "why": "Visual progression creates curiosity"
+ },
+ "script_structure": "Hook Action Payoff Lesson",
+ "transcript": ""
+}

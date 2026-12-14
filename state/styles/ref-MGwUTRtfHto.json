@@ -1,0 +1,73 @@
+{
+ "psychology": {
+  "emotional_trigger": "Aspiration for home ownership",
+  "curiosity_gap": "What is the full layout?",
+  "open_loop": "Location and price revealed at end",
+  "payoff_timing": "Final frame contact card",
+  "retention_mechanics": "Continuous walking shot",
+  "social_proof": "Professional production quality",
+  "shareable_because": "Useful for property hunters"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Woman in yellow walks through bright apartment interior",
+  "why": "Visual appeal of spacious, modern living space"
+ },
+ "animation": {
+  "easing": [
+   "ease-out"
+  ],
+  "speed_ramps": [],
+  "transitions": [
+   "hard cut"
+  ],
+  "kinetic_type": [
+   "static end card"
+  ]
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 centered subject",
+  "type_treatment": "Black rounded rectangle overlay",
+  "palette_mood": "Bright, airy, warm"
+ },
+ "craft": {
+  "applies": false,
+  "material": "N/A",
+  "lighting": "Natural light with cove strips",
+  "stop_motion_feel": false,
+  "depth": "Parallax from camera movement"
+ },
+ "sound": {
+  "music": "Upbeat corporate background track",
+  "sfx": "Ambient room tone",
+  "voice": "Likely voiceover narration"
+ },
+ "script_structure": "hook > tour > location > cta",
+ "camera": "Handheld gimbal tracking shot",
+ "caption_style": "Minimal end-card text only",
+ "id": "ref-MGwUTRtfHto",
+ "name": "Real Estate Tour Reel",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#FFFF00",
+  "text": "#000000",
+  "extra": [
+   "#4CAF50",
+   "#FF5722"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "ease-out"
+ ],
+ "pace": "Moderate, matches walking speed",
+ "signature": [
+  "Lifestyle reveal",
+  "Price drop",
+  "Contact info"
+ ],
+ "source": "reference reel state/refs/MGwUTRtfHto"
+}

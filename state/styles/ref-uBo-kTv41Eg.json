@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "competition and struggle",
+  "curiosity_gap": "who will win the count",
+  "open_loop": "will discipline overtake ego",
+  "payoff_timing": "end of count sequence",
+  "retention_mechanics": "rising numbers create tension",
+  "social_proof": "none visible",
+  "shareable_because": "relatable internal battle metaphor"
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "0s: silhouettes mid-pushup with counters. 1s: numbers tick up rapidly. 2s: red text 'THE PAIN BEGINS' appears.",
+  "why": "escalating numbers create immediate visual tension"
+ },
+ "animation": {
+  "easing": [
+   "easeOutExpo",
+   "easeInOutQuad"
+  ],
+  "speed_ramps": "numbers accelerate then stabilize",
+  "transitions": "hard cuts between second markers",
+  "kinetic_type": "numbers pop in with scale bounce"
+ },
+ "graphics": {
+  "layout": "centered vertical split, top vs bottom",
+  "type_treatment": "bold outlined badges with glow",
+  "palette_mood": "dark neon cyberpunk"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital vector silhouettes",
+  "lighting": "rim light glow on figures",
+  "stop_motion_feel": false,
+  "depth": "flat 2D with drop shadows"
+ },
+ "sound": {
+  "music": "tense rising synth drone",
+  "sfx": "click per increment, sweat drop drip",
+  "voice": "none or deep narrator"
+ },
+ "script_structure": "hook > escalation > convergence",
+ "camera": "static center framing, subtle digital zoom",
+ "caption_style": "centered bold caps, color-coded red/blue",
+ "id": "ref-uBo-kTv41Eg",
+ "name": "Ego vs Discipline Counter",
+ "colors": {
+  "bg": "#050505",
+  "accent": "#ff8c00",
+  "text": "#ffffff",
+  "extra": [
+   "#ff0000",
+   "#00d4ff",
+   "#333333"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Roboto"
+ },
+ "easing": [
+  "easeOutExpo",
+  "easeInOutQuad"
+ ],
+ "pace": "cut every second or half-second",
+ "signature": [
+  "neon silhouette",
+  "rising counters",
+  "ego vs discipline"
+ ],
+ "source": "reference reel state/refs/uBo-kTv41Eg"
+}

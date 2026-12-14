@@ -1,0 +1,83 @@
+{
+ "psychology": {
+  "emotional_trigger": "introspection",
+  "curiosity_gap": "incomplete life lesson",
+  "open_loop": "what is the real secret",
+  "payoff_timing": "end of clip",
+  "retention_mechanics": "kinetic text sync",
+  "social_proof": "speaker authority",
+  "shareable_because": "relatable wisdom"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Speaker talking with centered bold kinetic captions appearing dynamically word by word",
+  "why": "Immediate visual rhythm and philosophical intrigue capture attention instantly"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "standard talk speed"
+  ],
+  "transitions": [
+   "hard cuts"
+  ],
+  "kinetic_type": [
+   "word by word highlight"
+  ]
+ },
+ "graphics": {
+  "layout": [
+   "vertical 9:16 centered subject with blurred lateral duplicates"
+  ],
+  "type_treatment": [
+   "bold white text with brush stroke background badge"
+  ],
+  "palette_mood": [
+   "sepia motivational cinematic"
+  ]
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "studio soft key",
+  "stop_motion_feel": false,
+  "depth": "shallow blur background"
+ },
+ "sound": {
+  "music": "ambient cinematic piano",
+  "sfx": [
+   "subtle swoosh on text pop"
+  ],
+  "voice": "calm authoritative male speaking Hindi"
+ },
+ "script_structure": "hook > reflection > advice > resolution > loop",
+ "camera": "static medium shot centered",
+ "caption_style": "centered highlighted word pop on brush background",
+ "id": "ref-yp4WpUeV7UI",
+ "name": "Philosophical Life Advice",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#D4AF37",
+  "text": "#FFFFFF",
+  "extra": [
+   "#000000",
+   "#F5F5F5"
+  ]
+ },
+ "fonts": {
+  "head": "Poppins",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "moderate steady beat",
+ "signature": [
+  "centered kinetic text",
+  "sepia color grade",
+  "blurred side pillars"
+ ],
+ "source": "reference reel state/refs/yp4WpUeV7UI"
+}

@@ -1,0 +1,50 @@
+{
+ "src": "state/refs/M1XOJrJHD0g",
+ "name": "Claymation Body Explainer",
+ "notes": {
+  "hook_by_second": [
+   "0s stick touches skin",
+   "1s stick penetrates",
+   "2s text out",
+   "3s stick through layers",
+   "4s text a blood vessel"
+  ],
+  "script_lines": [
+   "Stick enters skin",
+   "It goes deeper",
+   "Out",
+   "A blood vessel",
+   "Archer aims"
+  ],
+  "cut_times": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "palette_hexes": [
+   "#4DA6FF",
+   "#D64045",
+   "#FFFFFF",
+   "#8B4513",
+   "#E0A080"
+  ],
+  "motion_types": [
+   "push in",
+   "cut",
+   "reveal"
+  ],
+  "kinetic_text": "fade in center",
+  "sfx_and_music": "squelch sounds light background track",
+  "why_viral": "satisfying ASMR visuals mixed with education"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "0s stick touches skin 1s stick penetrates 2s text out",
+  "why": "visceral visual surprise"
+ },
+ "script_structure": "hook > visual metaphor > label > payoff",
+ "transcript": ""
+}

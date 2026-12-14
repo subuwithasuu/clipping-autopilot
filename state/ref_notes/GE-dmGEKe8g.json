@@ -1,0 +1,21 @@
+{
+ "src": "state/refs/GE-dmGEKe8g",
+ "name": "Ant Board Game Hook",
+ "notes": {
+  "hook_by_second": "0: ants, 1: stuck, 2: bar, 3: agents, 4: stamp",
+  "script_lines": "One agent stuck. Stuck agents. No postmortem.",
+  "cut_times": "0, 2, 4",
+  "palette_hexes": "#8B4513 #FFFFFF #FF0000 #FFD700 #000000",
+  "motion_types": "Zoom, slide, stamp",
+  "kinetic_text": "Bold pop-in",
+  "sfx_and_music": "Upbeat music, stamp sfx",
+  "why_viral": "Tech failure metaphor"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Board ants, stuck text, face",
+  "why": "Mystery setup"
+ },
+ "script_structure": "Hook > problem > reveal > payoff",
+ "transcript": ""
+}

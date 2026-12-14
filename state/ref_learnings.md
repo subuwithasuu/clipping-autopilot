@@ -1,46 +1,3 @@
-- [psychology] (ref-7W_8hXdY0Wo) trigger Curiosity and humor; curiosity gap Why 1,000 ski masks?; open loop Stalin connection revealed later; payoff End of clip; retention Rapid character switches; shareable because Absurd historical comparison
-- [script] (ref-7W_8hXdY0Wo) hook > character intro > historical punchline
-- [animation] (ref-7W_8hXdY0Wo) easing: ['easeOutBack', 'linear']; speed_ramps: Fast cuts between scenes; transitions: Hard cuts, simple wipes; kinetic_type: Words pop in with bounce
-- [graphics] (ref-7W_8hXdY0Wo) layout: Vertical full frame characters; type_treatment: Bold white text with black outline; palette_mood: Bright primary colors shifting to dark; camera Static medium shots, slight zooms; captions Centered, bold, white with black stroke
-- [sound] (ref-7W_8hXdY0Wo) music: Upbeat comedic track; sfx: Pop sounds on text appearance; voice: Narrator telling story
-- [hook] (ref-DABxbg428sA) formula before_after: Split screen shows unfit vs fit bodies (Immediate visual contrast grabs attention)
-- [psychology] (ref-DABxbg428sA) trigger Insecurity to confidence; curiosity gap How did she change?; open loop Missing middle process; payoff End of video; retention Visual contrast; shareable because Inspiring transformation
-- [script] (ref-DABxbg428sA) hook > problem > proof > payoff > cta
-- [animation] (ref-DABxbg428sA) easing: ['ease-out', 'back-out']; speed_ramps: Fast zoom on belly; transitions: Hard cut; kinetic_type: Bold words pop up
-- [graphics] (ref-DABxbg428sA) layout: Vertical collage blurred sides; type_treatment: Centered bold caps; palette_mood: High contrast dark moody; camera Static tripod shots; captions Large centered subtitles
-- [sound] (ref-DABxbg428sA) music: Upbeat motivational track; sfx: Whoosh on transition; voice: Energetic narrator
-- [hook] (ref-H6hyrQUXMkU) formula curiosity_gap: Animated characters start doing pushups on vertical stairs with glowing trait labels and rep counters. (Instantly establishes a competitive visual narrative and makes abstract personality traits tangible.)
-- [psychology] (ref-H6hyrQUXMkU) trigger Competitive suspense; curiosity gap Who will outlast the others?; open loop Will Discipline beat Obsession?; payoff Climax at final record break; retention Escalating rep counters and dropping contestants; shareable because Relatable traits personified in a high-stakes race
-- [script] (ref-H6hyrQUXMkU) hook > escalation > dropouts > climax > record break
-- [animation] (ref-H6hyrQUXMkU) easing: ['power2.out', 'elastic.out']; speed_ramps: Constant slow climb with sudden dropout shakes; transitions: Vertical upward scrolling camera pan; kinetic_type: Floating badge counters scaling with every rep
-- [graphics] (ref-H6hyrQUXMkU) layout: Vertical stacked staircase with centered character lanes; type_treatment: Capsule badge overlays with bold numbers; palette_mood: Dark moody gaming UI with vibrant neon accents; camera Locked vertical dolly rising continuously upward; captions Minimal pop-up status bubbles
-- [sound] (ref-H6hyrQUXMkU) music: Driving electronic synthwave beat; sfx: Rhythmic grunts, counter ticks, elimination dings; voice: None, purely visual storytelling with popup text
-- [hook] (ref-M0v05PZ9dsg) formula curiosity_gap: person stands still, text INSTINCT, arm reaches (intriguing pose and text)
-- [psychology] (ref-M0v05PZ9dsg) trigger curiosity; curiosity gap why stay still; open loop voltage zone safety; payoff final frame; retention text overlays; shareable because quick science fact
-- [script] (ref-M0v05PZ9dsg) hook > concept > payoff
-- [animation] (ref-M0v05PZ9dsg) easing: ['power2.out', 'back.out']; speed_ramps: none; transitions: hard cuts; kinetic_type: pop in center
-- [graphics] (ref-M0v05PZ9dsg) layout: center subject, center text; type_treatment: bold uppercase with shadow; palette_mood: bright educational; camera static tripod; captions centered bold white/yellow
-- [sound] (ref-M0v05PZ9dsg) music: upbeat educational; sfx: electric zap; voice: narration
-- [hook] (ref-UjXxWtYbz3c) formula contrarian: woman holds santa plush (innocent vs dark topic)
-- [psychology] (ref-UjXxWtYbz3c) trigger shock; curiosity gap toy vs crime; open loop what happened; payoff mid video; retention visual contrast; shareable because outrage bait
-- [script] (ref-UjXxWtYbz3c) hook > twist > reveal
-- [animation] (ref-UjXxWtYbz3c) easing: ['ease-out']; speed_ramps: fast zoom; transitions: hard cut; kinetic_type: pop in
-- [graphics] (ref-UjXxWtYbz3c) layout: center vertical; type_treatment: bold white caps; palette_mood: festive vs dark; camera static selfie angle; captions white bold centered
-- [sound] (ref-UjXxWtYbz3c) music: trending upbeat; sfx: text pop; voice: female narrator
-- [hook] (ref-ZD8_pQQb0wQ) formula before_after: desk vs stall, month label (instant life comparison)
-- [psychology] (ref-ZD8_pQQb0wQ) trigger security vs freedom; curiosity gap who wins long term; open loop future growth unseen; payoff final frame reveal; retention time lapse progression; shareable because career choice debate
-- [script] (ref-ZD8_pQQb0wQ) hook > time jump > payoff > loop
-- [animation] (ref-ZD8_pQQb0wQ) easing: power2.inOut; speed_ramps: none; transitions: hard cut; kinetic_type: static bold headers
-- [graphics] (ref-ZD8_pQQb0wQ) layout: center panel, dark wings; type_treatment: uppercase centered; palette_mood: warm daylight; camera static; captions bold center caps
-- [sound] (ref-ZD8_pQQb0wQ) music: acoustic upbeat; sfx: register chime; voice: none
-- [hook] (ref-iqnj432fVk8) formula story_open_loop: Two cats interact, then woman blows balloon with cat. (Unexpected pet mimicry grabs attention)
-- [psychology] (ref-iqnj432fVk8) trigger Cute animals; curiosity gap Cat blowing balloon?; open loop Balloon inflation; payoff Final frame; retention Visual surprise; shareable because Adorable mimicry
-- [script] (ref-iqnj432fVk8) hook > setup > payoff
-- [animation] (ref-iqnj432fVk8) easing: power2.out; speed_ramps: none; transitions: hard cut; kinetic_type: minimal
-- [graphics] (ref-iqnj432fVk8) layout: centered vertical; type_treatment: none visible; palette_mood: bright natural; camera static tripod; captions none
-- [sound] (ref-iqnj432fVk8) music: upbeat playful; sfx: balloon squeak; voice: none
-- [hook] (ref-v7Lhfu1VMNI) formula curiosity_gap: Two cats sit upright, one holds blue item, then woman holds balloon near cat nose. (Cute visual setup creates expectation of harmless play.)
-- [psychology] (ref-v7Lhfu1VMNI) trigger Cute overload turning to chaos; curiosity gap What happens to the balloon?; open loop Will the cat react badly?; payoff End of clip; retention Anticipation of pop; shareable because Funny animal fail
 - [script] (ref-v7Lhfu1VMNI) Hook > Setup > Pop > Reaction
 - [animation] (ref-v7Lhfu1VMNI) easing: ['Power2.easeOut']; speed_ramps: Slow motion on pop; transitions: Hard cut; kinetic_type: None visible
 - [graphics] (ref-v7Lhfu1VMNI) layout: Centered subject, vertical crop; type_treatment: Bold captions; palette_mood: Bright, playful, chaotic; camera Static tripod/handheld steady; captions Large, centered, word-by-word
@@ -238,3 +195,46 @@
 - [graphics] (ref-p-9dT_-y-Pc) layout: vertical center strip blurred sides; type_treatment: all caps drop shadow; palette_mood: warm orange clean white; camera static top down hands; captions centered bold white black outline
 - [sound] (ref-p-9dT_-y-Pc) music: uplifting acoustic; sfx: paper rustle pull whoosh; voice: calm narration
 - [craft] (ref-p-9dT_-y-Pc) material printed paper cardstock; lighting flat even indoor; stop-motion manual hand advancement; depth slight parallax layers
+- [hook] (ref-GE-dmGEKe8g) formula curiosity_gap: Board ants, stuck text, face (Mystery setup)
+- [psychology] (ref-GE-dmGEKe8g) trigger Curiosity; curiosity gap Stuck agent mystery; open loop No postmortem reveal; payoff End of reel; retention Progress counter; shareable because Tech metaphor
+- [script] (ref-GE-dmGEKe8g) Hook > problem > reveal > payoff
+- [animation] (ref-GE-dmGEKe8g) easing: easeOutBack; speed_ramps: Fast cuts; transitions: Wipe, slide; kinetic_type: Pop in
+- [graphics] (ref-GE-dmGEKe8g) layout: Vertical split screen; type_treatment: Bold caps, stamp style; palette_mood: Warm brown, retro; camera Static screen record + facecam; captions Bold white with black outline
+- [sound] (ref-GE-dmGEKe8g) music: Upbeat lo-fi; sfx: Stamp, click; voice: Male narrator
+- [hook] (ref-M1XOJrJHD0g) formula shock_fact: 0s stick touches skin 1s stick penetrates 2s text out (visceral visual surprise)
+- [psychology] (ref-M1XOJrJHD0g) trigger curiosity; curiosity gap what is being pierced; open loop incomplete action; payoff end of sequence; retention satisfying physical interaction; shareable because oddly satisfying visuals
+- [script] (ref-M1XOJrJHD0g) hook > visual metaphor > label > payoff
+- [animation] (ref-M1XOJrJHD0g) easing: ['easeInOutQuad']; speed_ramps: slow push in; transitions: hard cut between angles; kinetic_type: center aligned white fade
+- [graphics] (ref-M1XOJrJHD0g) layout: vertical center focus; type_treatment: minimal lowercase sans serif; palette_mood: clinical yet playful; camera static macro shot; captions single word phrase centered
+- [sound] (ref-M1XOJrJHD0g) music: ambient curious; sfx: squelch pop; voice: calm explanatory
+- [craft] (ref-M1XOJrJHD0g) material clay playdough; lighting soft studio; stop-motion True; depth shallow depth of field
+- [hook] (ref-MGwUTRtfHto) formula story_open_loop: Woman in yellow walks through bright apartment interior (Visual appeal of spacious, modern living space)
+- [psychology] (ref-MGwUTRtfHto) trigger Aspiration for home ownership; curiosity gap What is the full layout?; open loop Location and price revealed at end; payoff Final frame contact card; retention Continuous walking shot; shareable because Useful for property hunters
+- [script] (ref-MGwUTRtfHto) hook > tour > location > cta
+- [animation] (ref-MGwUTRtfHto) easing: ['ease-out']; speed_ramps: []; transitions: ['hard cut']; kinetic_type: ['static end card']
+- [graphics] (ref-MGwUTRtfHto) layout: Vertical 9:16 centered subject; type_treatment: Black rounded rectangle overlay; palette_mood: Bright, airy, warm; camera Handheld gimbal tracking shot; captions Minimal end-card text only
+- [sound] (ref-MGwUTRtfHto) music: Upbeat corporate background track; sfx: Ambient room tone; voice: Likely voiceover narration
+- [hook] (ref-arTXHkKv7_Y) formula story_open_loop: Boy digs hole friend watches (Visual progression creates curiosity)
+- [psychology] (ref-arTXHkKv7_Y) trigger Satisfaction; curiosity gap What happens next; open loop Hole filling mystery; payoff End reveal; retention Split screen comparison; shareable because Life lesson text
+- [script] (ref-arTXHkKv7_Y) Hook Action Payoff Lesson
+- [animation] (ref-arTXHkKv7_Y) easing: easeOutBack; speed_ramps: None; transitions: Cut; kinetic_type: Pop in
+- [graphics] (ref-arTXHkKv7_Y) layout: Vertical split panels; type_treatment: Bold black box yellow text; palette_mood: Bright cartoon; camera Static shot; captions Centered bold
+- [sound] (ref-arTXHkKv7_Y) music: Upbeat cartoon; sfx: Digging sounds; voice: Narrator
+- [hook] (ref-lX9ywwbmNO4) formula number_promise: Bold header 'SHOCKING PSYCHOLOGY FACTS' appears with numbered list items below (Capitalized bold title instantly signals value and grabs attention)
+- [psychology] (ref-lX9ywwbmNO4) trigger Curiosity about self-behavior; curiosity gap What are all nine psychology facts listed?; open loop Reading through the entire numbered list; payoff Evenly paced reveal across duration; retention Numbered list format encouraging completion; shareable because Relatable facts users want to test on friends
+- [script] (ref-lX9ywwbmNO4) hook > list items 1 to 9 > loop
+- [animation] (ref-lX9ywwbmNO4) easing: power2.out; speed_ramps: Constant steady playback speed; transitions: Hard cuts between list highlights; kinetic_type: Static text with highlighted key phrases
+- [graphics] (ref-lX9ywwbmNO4) layout: Vertical centered text list against dark background; type_treatment: Serif bold headers with sans-serif numbered points; palette_mood: Dark, mysterious, informative; camera Static locked-off frame; captions On-screen permanent numbered list with yellow keyword highlights
+- [sound] (ref-lX9ywwbmNO4) music: Subtle suspenseful ambient drone; sfx: Soft tick per item reveal; voice: Deep mysterious AI narration
+- [hook] (ref-uBo-kTv41Eg) formula number_promise: 0s: silhouettes mid-pushup with counters. 1s: numbers tick up rapidly. 2s: red text 'THE PAIN BEGINS' appears. (escalating numbers create immediate visual tension)
+- [psychology] (ref-uBo-kTv41Eg) trigger competition and struggle; curiosity gap who will win the count; open loop will discipline overtake ego; payoff end of count sequence; retention rising numbers create tension; shareable because relatable internal battle metaphor
+- [script] (ref-uBo-kTv41Eg) hook > escalation > convergence
+- [animation] (ref-uBo-kTv41Eg) easing: ['easeOutExpo', 'easeInOutQuad']; speed_ramps: numbers accelerate then stabilize; transitions: hard cuts between second markers; kinetic_type: numbers pop in with scale bounce
+- [graphics] (ref-uBo-kTv41Eg) layout: centered vertical split, top vs bottom; type_treatment: bold outlined badges with glow; palette_mood: dark neon cyberpunk; camera static center framing, subtle digital zoom; captions centered bold caps, color-coded red/blue
+- [sound] (ref-uBo-kTv41Eg) music: tense rising synth drone; sfx: click per increment, sweat drop drip; voice: none or deep narrator
+- [hook] (ref-yp4WpUeV7UI) formula curiosity_gap: Speaker talking with centered bold kinetic captions appearing dynamically word by word (Immediate visual rhythm and philosophical intrigue capture attention instantly)
+- [psychology] (ref-yp4WpUeV7UI) trigger introspection; curiosity gap incomplete life lesson; open loop what is the real secret; payoff end of clip; retention kinetic text sync; shareable because relatable wisdom
+- [script] (ref-yp4WpUeV7UI) hook > reflection > advice > resolution > loop
+- [animation] (ref-yp4WpUeV7UI) easing: ['power2.out']; speed_ramps: ['standard talk speed']; transitions: ['hard cuts']; kinetic_type: ['word by word highlight']
+- [graphics] (ref-yp4WpUeV7UI) layout: ['vertical 9:16 centered subject with blurred lateral duplicates']; type_treatment: ['bold white text with brush stroke background badge']; palette_mood: ['sepia motivational cinematic']; camera static medium shot centered; captions centered highlighted word pop on brush background
+- [sound] (ref-yp4WpUeV7UI) music: ambient cinematic piano; sfx: ['subtle swoosh on text pop']; voice: calm authoritative male speaking Hindi

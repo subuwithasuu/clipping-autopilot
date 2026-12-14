@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity",
+  "curiosity_gap": "Stuck agent mystery",
+  "open_loop": "No postmortem reveal",
+  "payoff_timing": "End of reel",
+  "retention_mechanics": "Progress counter",
+  "social_proof": "None visible",
+  "shareable_because": "Tech metaphor"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Board ants, stuck text, face",
+  "why": "Mystery setup"
+ },
+ "animation": {
+  "easing": "easeOutBack",
+  "speed_ramps": "Fast cuts",
+  "transitions": "Wipe, slide",
+  "kinetic_type": "Pop in"
+ },
+ "graphics": {
+  "layout": "Vertical split screen",
+  "type_treatment": "Bold caps, stamp style",
+  "palette_mood": "Warm brown, retro"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital",
+  "lighting": "Flat",
+  "stop_motion_feel": false,
+  "depth": "2d flat"
+ },
+ "sound": {
+  "music": "Upbeat lo-fi",
+  "sfx": "Stamp, click",
+  "voice": "Male narrator"
+ },
+ "script_structure": "Hook > problem > reveal > payoff",
+ "camera": "Static screen record + facecam",
+ "caption_style": "Bold white with black outline",
+ "id": "ref-GE-dmGEKe8g",
+ "name": "Ant Board Game Hook",
+ "colors": {
+  "bg": "#8B4513",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Impact",
+  "body": "Roboto"
+ },
+ "easing": "easeOutBack",
+ "pace": "Fast cuts every 1-2s",
+ "signature": "Tech metaphor, ant analogy, system failure",
+ "source": "reference reel state/refs/GE-dmGEKe8g"
+}

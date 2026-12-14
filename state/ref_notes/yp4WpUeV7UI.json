@@ -1,0 +1,43 @@
+{
+ "src": "state/refs/yp4WpUeV7UI",
+ "name": "Philosophical Life Advice",
+ "notes": {
+  "hook_by_second": [
+   "Speaker starts advice",
+   "Text pops on screen",
+   "Speaker smiles slightly",
+   "Sentence concludes",
+   "New phrase begins"
+  ],
+  "script_lines": [
+   "Whoever tries hard cannot fail completely.",
+   "Parents always want the best for you."
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.5s",
+   "3.0s"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#D4AF37",
+   "#FFFFFF",
+   "#2A2A2A"
+  ],
+  "motion_types": [
+   "static crop",
+   "text scale pop",
+   "side blur parallax"
+  ],
+  "kinetic_text": "words appear centrally with brush background stroke, highlighting active word",
+  "sfx_and_music": "soft piano chords underneath clear spoken dialogue",
+  "why_viral": "combines profound philosophical delivery with high readability kinetic typography and emotional resonance"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Speaker talking with centered bold kinetic captions appearing dynamically word by word",
+  "why": "Immediate visual rhythm and philosophical intrigue capture attention instantly"
+ },
+ "script_structure": "hook > reflection > advice > resolution > loop",
+ "transcript": ""
+}

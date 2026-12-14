@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity about self-behavior",
+  "curiosity_gap": "What are all nine psychology facts listed?",
+  "open_loop": "Reading through the entire numbered list",
+  "payoff_timing": "Evenly paced reveal across duration",
+  "retention_mechanics": "Numbered list format encouraging completion",
+  "social_proof": "Universal relatable psychological traits",
+  "shareable_because": "Relatable facts users want to test on friends"
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "Bold header 'SHOCKING PSYCHOLOGY FACTS' appears with numbered list items below",
+  "why": "Capitalized bold title instantly signals value and grabs attention"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Constant steady playback speed",
+  "transitions": "Hard cuts between list highlights",
+  "kinetic_type": "Static text with highlighted key phrases"
+ },
+ "graphics": {
+  "layout": "Vertical centered text list against dark background",
+  "type_treatment": "Serif bold headers with sans-serif numbered points",
+  "palette_mood": "Dark, mysterious, informative"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital interface",
+  "lighting": "Flat digital lighting",
+  "stop_motion_feel": false,
+  "depth": "Flat 2D overlay"
+ },
+ "sound": {
+  "music": "Subtle suspenseful ambient drone",
+  "sfx": "Soft tick per item reveal",
+  "voice": "Deep mysterious AI narration"
+ },
+ "script_structure": "hook > list items 1 to 9 > loop",
+ "camera": "Static locked-off frame",
+ "caption_style": "On-screen permanent numbered list with yellow keyword highlights",
+ "id": "ref-lX9ywwbmNO4",
+ "name": "Numbered Psychology List",
+ "colors": {
+  "bg": "#0B0B0B",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1A1A1A",
+   "#888888",
+   "#FFCC00"
+  ]
+ },
+ "fonts": {
+  "head": "Cinzel",
+  "body": "Roboto"
+ },
+ "easing": "power2.out",
+ "pace": "Steady measured rhythm",
+ "signature": [
+  "Numbered list layout",
+  "Yellow accent keywords",
+  "Dark minimalist background"
+ ],
+ "source": "reference reel state/refs/lX9ywwbmNO4"
+}

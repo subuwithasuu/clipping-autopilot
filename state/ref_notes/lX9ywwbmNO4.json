@@ -1,0 +1,56 @@
+{
+ "src": "state/refs/lX9ywwbmNO4",
+ "name": "Numbered Psychology List",
+ "notes": {
+  "hook_by_second": [
+   "Title card appears with bold shocking facts headline",
+   "Voiceover introduces first psychology point",
+   "List remains visible as narration continues"
+  ],
+  "script_lines": [
+   "Shocking psychology facts you didn't know.",
+   "Your voice changes when you talk to someone you love.",
+   "Crying a lot helps you grow.",
+   "If you sleep on your stomach, you'll know that you're sad.",
+   "People with one eyebrow are more attractive.",
+   "You can't swallow your saliva every second.",
+   "If you randomly remember someone, they were thinking about you.",
+   "Listening to your favorite song reduces anxiety.",
+   "People who constantly check their phone avoid the moment.",
+   "Your second contact on WhatsApp no longer trusts you."
+  ],
+  "cut_times": [
+   0.0,
+   1.5,
+   3.0,
+   4.5,
+   6.0,
+   7.5,
+   9.0,
+   10.5,
+   12.0,
+   13.5
+  ],
+  "palette_hexes": [
+   "#0B0B0B",
+   "#FFFFFF",
+   "#FFD700",
+   "#1A1A1A",
+   "#888888"
+  ],
+  "motion_types": [
+   "static text",
+   "highlight fade"
+  ],
+  "kinetic_text": "Static list with words highlighting sequentially in yellow",
+  "sfx_and_music": "Ambient suspense drone with subtle transition clicks",
+  "why_viral": "Combines listicle curiosity with highly relatable psychological trivia"
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "Bold header 'SHOCKING PSYCHOLOGY FACTS' appears with numbered list items below",
+  "why": "Capitalized bold title instantly signals value and grabs attention"
+ },
+ "script_structure": "hook > list items 1 to 9 > loop",
+ "transcript": ""
+}

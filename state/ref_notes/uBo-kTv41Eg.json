@@ -1,0 +1,51 @@
+{
+ "src": "state/refs/uBo-kTv41Eg",
+ "name": "Ego vs Discipline Counter",
+ "notes": {
+  "hook_by_second": [
+   "0s: Ego 136 vs Discipline 114 pushups",
+   "1s: counters begin rapid ascent",
+   "2s: red text 'THE PAIN BEGINS' flashes",
+   "3s: Ego 312 vs Discipline 248",
+   "4s: gap narrows visually"
+  ],
+  "script_lines": [
+   "ego starts higher",
+   "discipline catches up",
+   "pain sets in",
+   "numbers converge",
+   "who wins"
+  ],
+  "cut_times": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "palette_hexes": [
+   "#050505",
+   "#ff8c00",
+   "#00d4ff",
+   "#ff0000",
+   "#ffffff",
+   "#333333"
+  ],
+  "motion_types": [
+   "counter increment",
+   "glow pulse",
+   "scale bounce",
+   "text fade in"
+  ],
+  "kinetic_text": "numbers slide up and scale pop on update",
+  "sfx_and_music": "ticking clock, rising tension synth, drip sound",
+  "why_viral": "visual metaphor for self-improvement satisfies completion bias"
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "0s: silhouettes mid-pushup with counters. 1s: numbers tick up rapidly. 2s: red text 'THE PAIN BEGINS' appears.",
+  "why": "escalating numbers create immediate visual tension"
+ },
+ "script_structure": "hook > escalation > convergence",
+ "transcript": ""
+}
