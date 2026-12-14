@@ -191,13 +191,13 @@
  },
  "registry:yt-lower-third": {
   "status": "failed",
-  "why": "vision score 5.3 < 7.0: Add a distinct transition animation or reveal for the text elements (KICKER, ITEM 0, 10) instead of having them pop in statically between frames 1 and 2.",
-  "tries": 5
+  "why": "forbidden construct (script/img/http/random/timer/rAF): beats must be seek-safe | vision score 7.3 below the library median 7.7 (quality ratchet): Add a subtle drop shadow or rounded corner styling to the subscribe button to improve visual depth and polish.",
+  "tries": 6
  },
  "registry:yt-prism-title": {
   "status": "failed",
-  "why": "nothing moves | vision score 5.7 < 7.0: Boost initial contrast of the large headline text",
-  "tries": 3
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/sNnhc9MDX98": {
   "status": "built",
@@ -207,13 +207,39 @@
  },
  "https://www.instagram.com/reel/DecmOvyMaBp/?utm_source=popular_topic_grid": {
   "status": "failed",
-  "why": "vision score 6.7 < 7.0: Add a smooth scaling or slide-in transition for the card component instead of an abrupt appearance/disappearance to enhance polish.",
-  "tries": 1
+  "why": "vision score 6.7 < 7.0: Add a distinct cursor or tap interaction cue to show why 'Item 2' is highlighted before the card exits.",
+  "tries": 4
  },
  "https://www.instagram.com/reel/DdrAHpiytwX/?utm_source=popular_topic_grid": {
   "status": "built",
   "slug": "login_wall_slam",
   "score": 7.7,
   "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.instagram.com/reel/DG3wk0jxxTO/?utm_source=popular_topic_grid": {
+  "status": "failed",
+  "why": "vision score 6.3 < 7.0: Add a smooth sliding transition or zoom effect between the login screen pop-up and the final list view to make the state change more obvious.",
+  "tries": 3
+ },
+ "https://www.instagram.com/reel/Db6gF4PRMJ0/?utm_source=popular_topic_grid": {
+  "status": "failed",
+  "why": "nothing moves",
+  "tries": 3
+ },
+ "https://www.instagram.com/reel/Ddw4o3qSyx3/?utm_source=popular_topic_grid": {
+  "status": "built",
+  "slug": "paywall_slam",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.instagram.com/reel/DbWHwjxu2lo/?utm_source=popular_topic_grid": {
+  "status": "failed",
+  "why": "vision score 4.3 < 7.0: Increase text contrast and font weight for Item 0 and Item 1 so they are easily readable against the dark background.",
+  "tries": 2
+ },
+ "https://www.instagram.com/reel/DXCZtS6jeUT/?utm_source=popular_topic_grid": {
+  "status": "failed",
+  "why": "vision score 7.3 below the library median 7.7 (quality ratchet): Stagger the entrance of the list items instead of having all content pop in instantly between frames 1 and 2",
+  "tries": 2
  }
 }
