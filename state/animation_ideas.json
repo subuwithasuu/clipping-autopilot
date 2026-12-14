@@ -1748,5 +1748,44 @@
    "state/refs/arTXHkKv7_Y/hq3.jpg",
    "state/refs/arTXHkKv7_Y/hqdefault.jpg"
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "paper_craft_reveal",
+  "animation_idea": "A physical paper cardstock strip slides down into frame with an easeOutBack bounce as the voiceover introduces the main topic, while a hand-drawn paper tab pulls out to reveal secondary text. Triggers on the reveal and setup script structure beats.",
+  "look": "Warm nostalgic orange and clean white paper texture with drop shadows",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Copies the 'Paper Strip Reveal' and 'Pull-tab Paper Craft' recipes which rely on physical paper cardstock layers and stop-motion feel."
+ },
+ {
+  "date": "2026-12-14",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "vertical_cross_section_pan",
+  "animation_idea": "A deep z-axis perspective scene smoothly pans vertically downward through multi-level layers as text elements appear floor by floor in sync with the narration. Triggers on the depth and exploration structure beats.",
+  "look": "Earthy brown and sky blue CGI cross-section with clean white sans-serif labels",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Copies the 'Underground Building Reveal' recipe which relies on deep z-axis perspective and vertical cross-section pans."
+ },
+ {
+  "date": "2026-12-14",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "archival_typewriter_stamp",
+  "animation_idea": "A distress archival typewriter text effect stamps onto the screen with a subtle whip pan and high-contrast red accent underlines. Triggers on the hook and context script structure beats.",
+  "look": "Cold War espionage documentary style with distressed monochrome background and red underlines",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Copies the 'Declassified Lunar Blast' recipe which relies on cinematic documentary frames, typewriter stamping, and archival slide transitions."
  }
 ]

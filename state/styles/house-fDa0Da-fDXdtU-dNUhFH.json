@@ -1,0 +1,36 @@
+{
+ "id": "house-fDa0Da-fDXdtU-dNUhFH",
+ "name": "House: Minimalist Attention Reel + Historical 3D Parallax Story + Podcast Interview Reel",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#FF4500",
+  "text": "#FFFFFF",
+  "extra": [
+   "#E5FEE5",
+   "#F5F5F5",
+   "#222222"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)",
+  "power2.inOut",
+  "power4.inOut"
+ ],
+ "pace": "moderate snappy pacing matching voice tempo",
+ "caption_style": "Minimalist centered sans-serif subtitles highlighting key words",
+ "signature": [
+  "clean minimalist layout",
+  "pill badge highlights",
+  "icon-driven bullet points",
+  "3D Camera Parallax",
+  "Historical Photo Depth"
+ ],
+ "source": "mix of ref-fDa0DayIpsie, ref-fDXdtUc2D77x, ref-dNUhFHIfvDc",
+ "variant_week": "2026-W51",
+ "created": "2026-12-14T21:39:35+00:00"
+}
