@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "clip_id": "boxabl_JbS_VhA0rRo_23",
+  "score": 0.641,
+  "views": 298,
+  "first_2s": "A person is standing in an interior space while text on screen reads 'THE 19 FOOT WIDTH TRICK THAT MAKES TINY HOMES FEEL HUGE'.",
+  "failure_reasons": [
+   "No specific gap in the first 2 s",
+   "Visual static > 4 s",
+   "Graphic doesn't match what is being said"
+  ],
+  "biggest_problem": "The opening lacks an immediate, high-arousal hook or conflict within the first 2 seconds, relying on generic text and a talking head that doesn't immediately capture attention.",
+  "fix_rule": "Hook viewers in the first 2 seconds with an immediate visual or text comparison showcasing the extreme difference in space, rather than starting with a generic talking head."
+ }
+]
