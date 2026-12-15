@@ -1,28 +1,14 @@
 {
- "checked": "2026-12-14T20:01+00:00",
+ "checked": "2026-12-15T02:02+00:00",
  "where": "github",
  "ok": false,
  "issues": [
-  {
-   "id": "mac-helper-silent",
-   "who": "you",
-   "title": "Mac offline or asleep",
-   "detail": "Mac was offline or asleep since 18:19 IST (7.2 h of the 16:30-04:30 window with no sign of life)",
-   "fix": "Open the lid, plug in the charger and check Wi-Fi. Nothing to type: the helper restarts itself within 30 min and this issue closes itself."
-  },
   {
    "id": "youtube-upload",
    "who": "auto",
    "title": "YouTube helper upload failed",
    "detail": "2026-12-06T12:26:43.761294+00:00 boxabl_JbS_VhA0rRo_23: le, title, description)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/shubhamkandpal/pro edit/clipping-autopilot/script",
    "fix": "If it says LOGIN: run .venv/bin/python scripts/youtube_upload.py --login once. Otherwise fix the selectors in scripts/youtube_upload.py (the posting task uploaded that clip by hand)"
-  },
-  {
-   "id": "growth-stalled",
-   "who": "you",
-   "title": "No new growth Reel for 3 days",
-   "detail": "the cloud workflow growth-reel.yml keeps skipping (LLM quota, fact check or QC)",
-   "fix": "Open Actions > Growth reel and read the last run's warning; usually free LLM quota, it recovers by itself."
   },
   {
    "id": "stuck-draft_queue.json",
@@ -35,7 +21,7 @@
    "id": "scout-stale",
    "who": "you",
    "title": "Campaign scout has not produced a ranking for over 36 hours",
-   "detail": "newest ranking is 116 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
+   "detail": "newest ranking is 122 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
    "fix": "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked"
   },
   {
