@@ -1,8 +1,15 @@
 {
- "checked": "2026-12-15T13:52+00:00",
+ "checked": "2026-12-15T20:01+00:00",
  "where": "github",
  "ok": false,
  "issues": [
+  {
+   "id": "mac-helper-silent",
+   "who": "you",
+   "title": "Mac offline or asleep",
+   "detail": "Mac was offline or asleep since 19:44 IST (5.8 h of the 16:30-04:30 window with no sign of life)",
+   "fix": "Open the lid, plug in the charger and check Wi-Fi. Nothing to type: the helper restarts itself within 30 min and this issue closes itself."
+  },
   {
    "id": "youtube-upload",
    "who": "auto",
@@ -21,7 +28,7 @@
    "id": "scout-stale",
    "who": "you",
    "title": "Campaign scout has not produced a ranking for over 36 hours",
-   "detail": "newest ranking is 134 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
+   "detail": "newest ranking is 140 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
    "fix": "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked"
   },
   {
