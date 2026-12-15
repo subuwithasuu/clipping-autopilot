@@ -234,17 +234,42 @@
  },
  "https://www.instagram.com/reel/DbWHwjxu2lo/?utm_source=popular_topic_grid": {
   "status": "failed",
-  "why": "vision score 5.3 < 7.0: Increase contrast between input field text and backgrounds, and remove the placeholder text artifact hanging at the bottom of frame 1.",
-  "tries": 5
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.instagram.com/reel/DXCZtS6jeUT/?utm_source=popular_topic_grid": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "why": "vision score 7.0 below the library median 7.7 (quality ratchet): Replace placeholder 'Test headline' with final copy and ease the blue circle's entrance so it feels intentional rather than abrupt",
+  "tries": 6
  },
  "https://www.instagram.com/reel/DWq4eAgDxWM/?utm_source=popular_topic_grid": {
   "status": "failed",
-  "why": "vision score 6.3 < 7.0: Add a distinct visual cue or highlight on Item 1 during the sequence to clearly show which list item is being selected or focused.",
+  "why": "forbidden construct (script/img/http/random/timer/rAF): beats must be seek-safe | vision score 5.3 < 7.0: Replace placeholder text like 'Test Headline', 'Kicker', and 'Item 0-3' with actual content before evaluation.",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/8FXK3Rm_V1Y": {
+  "status": "failed",
+  "why": "nothing moves",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/_ihghltSrZc": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/d2rfykydnAk": {
+  "status": "failed",
+  "why": "nothing moves",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/BH923G_PuMw": {
+  "status": "failed",
+  "why": "nothing moves",
   "tries": 2
+ },
+ "https://www.youtube.com/shorts/f1ud5yFOYHw": {
+  "status": "failed",
+  "why": "no eased entrance found: use expo.out or back.out",
+  "tries": 1
  }
 }
