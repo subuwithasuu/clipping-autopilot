@@ -1,9 +1,1 @@
-{
- "grow_animations": {
-  "step": "generate",
-  "last_error": "groq/None: HTTP 429: b'{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m04dp891e4fr1xx1vw5zez2g` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199166, Requested 2953. Please try again in 15m15.408s. Need more tokens? Upgrade to De",
-  "attempts": 2,
-  "at": "2026-12-15T17:21:48Z",
-  "workflow": "grow.yml"
- }
-}
+{}

@@ -244,32 +244,59 @@
  },
  "https://www.instagram.com/reel/DWq4eAgDxWM/?utm_source=popular_topic_grid": {
   "status": "failed",
-  "why": "forbidden construct (script/img/http/random/timer/rAF): beats must be seek-safe | vision score 5.3 < 7.0: Replace placeholder text like 'Test Headline', 'Kicker', and 'Item 0-3' with actual content before evaluation.",
-  "tries": 4
+  "why": "vision score 3.3 < 7.0: Increase contrast on the headline and form text by using white or a brighter color against the dark background. | vision score 5.7 < 7.0: Increase contrast for 'Item 2' and 'Item 3' by using dark text inside filled cyan and white boxes instead of bright cyan text on white background.",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/8FXK3Rm_V1Y": {
-  "status": "failed",
-  "why": "nothing moves",
-  "tries": 3
+  "status": "built",
+  "slug": "countup_glitch_slam",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/_ihghltSrZc": {
+  "status": "failed",
+  "why": "vision score 4.3 < 7.0: Increase font size for the labels (Item 0-3 and numbers 10-40) and increase spacing so the central yellow box doesn't overlap text.",
+  "tries": 6
+ },
+ "https://www.youtube.com/shorts/d2rfykydnAk": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 6
+ },
+ "https://www.youtube.com/shorts/BH923G_PuMw": {
+  "status": "built",
+  "slug": "trail_mile_counter",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/f1ud5yFOYHw": {
+  "status": "failed",
+  "why": "vision score 4.3 < 7.0: Increase the vertical scaling animation of the blue capsule container so the motion is distinct across frames.",
+  "tries": 6
+ },
+ "https://www.youtube.com/shorts/xhrjOriAboo": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 4
  },
- "https://www.youtube.com/shorts/d2rfykydnAk": {
+ "https://www.youtube.com/shorts/7kdYqH1VxJI": {
   "status": "failed",
-  "why": "nothing moves",
-  "tries": 4
+  "why": "no candidate produced",
+  "tries": 3
  },
- "https://www.youtube.com/shorts/BH923G_PuMw": {
+ "https://www.youtube.com/shorts/obBNZhcQDlg": {
   "status": "failed",
-  "why": "nothing moves",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/1u_Kv9cJeI8": {
+  "status": "failed",
+  "why": "no candidate produced",
   "tries": 2
  },
- "https://www.youtube.com/shorts/f1ud5yFOYHw": {
+ "https://www.youtube.com/shorts/k-vO0dfW1ic": {
   "status": "failed",
-  "why": "no eased entrance found: use expo.out or back.out",
+  "why": "no candidate produced",
   "tries": 1
  }
 }
