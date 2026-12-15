@@ -207,8 +207,8 @@
  },
  "https://www.instagram.com/reel/DecmOvyMaBp/?utm_source=popular_topic_grid": {
   "status": "failed",
-  "why": "vision score 6.7 < 7.0: Add a distinct cursor or tap interaction cue to show why 'Item 2' is highlighted before the card exits.",
-  "tries": 4
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.instagram.com/reel/DdrAHpiytwX/?utm_source=popular_topic_grid": {
   "status": "built",
@@ -218,13 +218,13 @@
  },
  "https://www.instagram.com/reel/DG3wk0jxxTO/?utm_source=popular_topic_grid": {
   "status": "failed",
-  "why": "vision score 6.3 < 7.0: Add a smooth sliding transition or zoom effect between the login screen pop-up and the final list view to make the state change more obvious.",
-  "tries": 3
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.instagram.com/reel/Db6gF4PRMJ0/?utm_source=popular_topic_grid": {
   "status": "failed",
   "why": "nothing moves",
-  "tries": 3
+  "tries": 6
  },
  "https://www.instagram.com/reel/Ddw4o3qSyx3/?utm_source=popular_topic_grid": {
   "status": "built",
@@ -234,12 +234,17 @@
  },
  "https://www.instagram.com/reel/DbWHwjxu2lo/?utm_source=popular_topic_grid": {
   "status": "failed",
-  "why": "vision score 4.3 < 7.0: Increase text contrast and font weight for Item 0 and Item 1 so they are easily readable against the dark background.",
-  "tries": 2
+  "why": "vision score 5.3 < 7.0: Increase contrast between input field text and backgrounds, and remove the placeholder text artifact hanging at the bottom of frame 1.",
+  "tries": 5
  },
  "https://www.instagram.com/reel/DXCZtS6jeUT/?utm_source=popular_topic_grid": {
   "status": "failed",
-  "why": "vision score 7.3 below the library median 7.7 (quality ratchet): Stagger the entrance of the list items instead of having all content pop in instantly between frames 1 and 2",
+  "why": "no candidate produced",
+  "tries": 5
+ },
+ "https://www.instagram.com/reel/DWq4eAgDxWM/?utm_source=popular_topic_grid": {
+  "status": "failed",
+  "why": "vision score 6.3 < 7.0: Add a distinct visual cue or highlight on Item 1 during the sequence to clearly show which list item is being selected or focused.",
   "tries": 2
  }
 }
