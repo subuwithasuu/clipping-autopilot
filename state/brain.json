@@ -889,6 +889,14 @@
    "next_action": "animation: fix adjust text line wrapping and vertical positioning to ensure zero overlap with background elements and improve readabili",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-15T13:01+00:00",
+   "stage": "publish",
+   "result": "posted growth_20261214-2000 (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {
