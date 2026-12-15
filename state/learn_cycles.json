@@ -148,5 +148,32 @@
   "new_ideas": 16,
   "topics": 9,
   "campaign_ranking": "2026-12-10"
+ },
+ {
+  "at": "2026-12-15T02:22+00:00",
+  "reels_studied": 121,
+  "new_reels": 7,
+  "catalogue": 14,
+  "rules": 10,
+  "beats_built": 30,
+  "techniques_queued": [
+   "paper_craft_layer_unfold",
+   "vertical_climbing_race_track",
+   "underground_cross_section_reveal",
+   "layered_paper_craft_unfold",
+   "vertical_climbing_lanes_race",
+   "cross_section_floor_reveal"
+  ],
+  "score_mean_7d": 7.64,
+  "score_mean_prev_7d": 5.84,
+  "scored_reels_7d": 35,
+  "trend": "improving",
+  "reverted": "",
+  "recipes": 155,
+  "new_recipes": 10,
+  "ideas": 136,
+  "new_ideas": 3,
+  "topics": 12,
+  "campaign_ranking": "2026-12-10"
  }
 ]
