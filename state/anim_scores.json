@@ -826,5 +826,77 @@
   },
   "fix": "adjust text line wrapping and vertical positioning to ensure zero overlap with background elements and improve readability",
   "ref": "ref-DfXWSw-B7du"
+ },
+ {
+  "id": "growth_20261210-0923",
+  "style": "ref-fDXdtUc2D77x",
+  "at": "2026-12-16T01:31+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.25,
+  "reasons": {
+   "motion": "Good alternating rhythm between kinetic typography cards and 3D animated game/asset environments, though some transitions feel abrupt.",
+   "legibility": "Text is bold white sans-serif with highlighted red keyword boxes, clearly legible against dark or contrasting backgrounds.",
+   "composition": "Vertical 9:16 framing with central titles and 3D graphic elements up top, though text overlaps slightly in lower-third caption tracks.",
+   "polish": "Consistent styling and clean typography, but minor visual artifacts on 3D asset lighting and repetitive layout structures."
+  },
+  "fix": "Sync background music beats precisely to hard cuts and streamline the duplicate caption text appearing at the bottom of the screen.",
+  "ref": "ref-fDXdtUc2D77x"
+ },
+ {
+  "id": "growth_20261210-0951",
+  "style": "ref-Df7WCLIhioY",
+  "at": "2026-12-16T01:32+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Smooth camera pans and dynamic 3D asset transitions maintain high engagement across all frames.",
+   "legibility": "Large, bold text with clear color contrast ensures easy reading against dark backgrounds.",
+   "composition": "Clean division between upper headline, central 3D visual, and lower captioning creates a balanced layout.",
+   "polish": "Consistent retro-arcade engineering aesthetic, precise alignment, and lack of visual artifacts."
+  },
+  "fix": "Add subtle glowing outlines to the lower ticker captions to further improve contrast against complex 3D backgrounds.",
+  "ref": "ref-Df7WCLIhioY"
+ },
+ {
+  "id": "growth_20261210-1307",
+  "style": "ref-fDetbkyuOUL8",
+  "at": "2026-12-16T01:32+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Consistent 3D animated object transitions and kinetic typography keep the visual pacing dynamic and engaging.",
+   "legibility": "Clear sans-serif font with high contrast against dark backgrounds and highlighted active words.",
+   "composition": "Centered vertical layout featuring clean 3D elements and structured caption placement without clutter.",
+   "polish": "Cohesive color palette, professional 3D assets, and clean technical overlays create a polished final finish."
+  },
+  "fix": "Increase font weight and tracking slightly on the smaller bottom caption line to improve readability at a glance.",
+  "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "at": "2026-12-16T01:32+00:00",
+  "motion": 6.0,
+  "legibility": 7.0,
+  "composition": 6.0,
+  "polish": 6.0,
+  "total": 6.25,
+  "reasons": {
+   "motion": "good pacing with frequent cuts and animated 3d elements, but movement feels somewhat disconnected across frames",
+   "legibility": "bold white and yellow text stands out well against the blurred backgrounds, though layout and sizing fluctuate",
+   "composition": "centered elements provide a clear focal point, yet background choice and object placement feel slightly random",
+   "polish": "consistent color palette and typography give it a clean look, but occasional awkward text wrapping and cutouts lower the finish"
+  },
+  "fix": "standardize text positioning and padding across all frames to create a more cohesive visual hierarchy",
+  "ref": "ref-DfXWSw-B7du"
  }
 ]

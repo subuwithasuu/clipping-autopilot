@@ -509,5 +509,41 @@
   ],
   "mean_before": null,
   "mean_after": 7.75
+ },
+ {
+  "at": "2026-12-16T01:32+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261210-0923.mp4",
+    "phase": "after",
+    "total": 7.25,
+    "weakest": "motion",
+    "fix": "Sync background music beats precisely to hard cuts and streamline the duplicate caption text appearing at the bottom of the screen."
+   },
+   {
+    "reel": "growth_20261210-0951.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "Add subtle glowing outlines to the lower ticker captions to further improve contrast against complex 3D backgrounds."
+   },
+   {
+    "reel": "growth_20261210-1307.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "Increase font weight and tracking slightly on the smaller bottom caption line to improve readability at a glance."
+   },
+   {
+    "reel": "growth_20261214-2000.mp4",
+    "phase": "after",
+    "total": 6.25,
+    "weakest": "motion",
+    "fix": "standardize text positioning and padding across all frames to create a more cohesive visual hierarchy"
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 7.38
  }
 ]

@@ -53,30 +53,30 @@
   "promoted": false
  },
  "ref-fDXdtUc2D77x": {
-  "n": 6,
-  "mean_score": 7.917,
-  "lift": 1.07,
-  "source": "anim_proxy",
-  "promoted": false
- },
- "ref-Df7WCLIhioY": {
-  "n": 6,
-  "mean_score": 7.875,
+  "n": 7,
+  "mean_score": 7.821,
   "lift": 1.06,
   "source": "anim_proxy",
   "promoted": false
  },
+ "ref-Df7WCLIhioY": {
+  "n": 7,
+  "mean_score": 7.893,
+  "lift": 1.07,
+  "source": "anim_proxy",
+  "promoted": false
+ },
  "ref-fDetbkyuOUL8": {
-  "n": 6,
-  "mean_score": 7.958,
+  "n": 7,
+  "mean_score": 7.964,
   "lift": 1.07,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-DfXWSw-B7du": {
-  "n": 2,
-  "mean_score": 7.625,
-  "lift": 1.02,
+  "n": 3,
+  "mean_score": 7.167,
+  "lift": 1.0,
   "source": "anim_proxy",
   "promoted": false
  }
