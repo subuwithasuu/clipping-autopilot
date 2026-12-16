@@ -19,5 +19,9 @@
   "groq:429": 10,
   "openrouter:429": 1,
   "openrouter:ok": 2
+ },
+ "2026-12-16": {
+  "groq:ok": 14,
+  "groq:429": 8
  }
 }

@@ -840,7 +840,8 @@
    "result": "growth_20261214-2000 animation score 7.5/10 (weakest: motion)",
    "next_action": "animation: fix Increase text margin spacing and ensure secondary captions do not overlap with primary headlines to maximize instantaneo",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49819944724"
   },
   {
    "at": "2026-12-14T20:07+00:00",
@@ -866,7 +867,8 @@
    "result": "growth_20261210-0923 animation score 7.25/10 (weakest: motion)",
    "next_action": "animation: fix Remove the redundant smaller caption line at the bottom of each frame to clean up the composition and focus entirely on ",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49819944724"
   },
   {
    "at": "2026-12-14T23:20+00:00",
@@ -874,7 +876,8 @@
    "result": "growth_20261210-0951 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix add subtle kinetic easing to the primary text overlays to match the smoothness of the 3D background elements",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49819944724"
   },
   {
    "at": "2026-12-14T23:22+00:00",
@@ -882,7 +885,8 @@
    "result": "growth_20261210-1307 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix ",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49819944724"
   },
   {
    "at": "2026-12-14T23:22+00:00",
@@ -890,7 +894,8 @@
    "result": "growth_20261214-2000 animation score 7.75/10 (weakest: legibility)",
    "next_action": "animation: fix adjust text line wrapping and vertical positioning to ensure zero overlap with background elements and improve readabili",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49819944724"
   },
   {
    "at": "2026-12-15T13:01+00:00",
@@ -932,7 +937,8 @@
    "result": "growth_20261210-0923 animation score 7.25/10 (weakest: motion)",
    "next_action": "animation: fix Sync background music beats precisely to hard cuts and streamline the duplicate caption text appearing at the bottom of ",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49819944724"
   },
   {
    "at": "2026-12-16T01:32+00:00",
@@ -940,7 +946,8 @@
    "result": "growth_20261210-0951 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Add subtle glowing outlines to the lower ticker captions to further improve contrast against complex 3D backgrounds.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49819944724"
   },
   {
    "at": "2026-12-16T01:32+00:00",
@@ -948,7 +955,8 @@
    "result": "growth_20261210-1307 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Increase font weight and tracking slightly on the smaller bottom caption line to improve readability at a glance.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49819944724"
   },
   {
    "at": "2026-12-16T01:32+00:00",
@@ -956,7 +964,8 @@
    "result": "growth_20261214-2000 animation score 6.25/10 (weakest: motion)",
    "next_action": "animation: fix standardize text positioning and padding across all frames to create a more cohesive visual hierarchy",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 49819944724"
   },
   {
    "at": "2026-12-16T13:35+00:00",
@@ -964,6 +973,22 @@
    "result": "6 clips, median watch 16%; looks nudged {}",
    "next_action": "diagnose weak clips (review3) and tell the picker",
    "to": "diagnose",
+   "done": false
+  },
+  {
+   "at": "2026-12-16T14:39+00:00",
+   "stage": "score",
+   "result": "growth_20261216-1429 animation score 6.5/10 (weakest: motion)",
+   "next_action": "animation: fix Replace the distracting dot grid background overlay with consistent high-end 3D macro renders matching the core industri",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-16T14:39+00:00",
+   "stage": "produce",
+   "result": "growth reel growth_20261216-1429",
+   "next_action": "publish: post in a US window",
+   "to": "publish",
    "done": false
   }
  ],

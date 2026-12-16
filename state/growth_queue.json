@@ -1187,5 +1187,51 @@
    "instagram": "https://www.instagram.com/reel/Dg-Fkqws297/",
    "facebook": "https://www.facebook.com/reel/1728067992002147"
   }
+ },
+ {
+  "id": "growth_20261216-1429",
+  "topic": "Netflix's 2011 Price Hike Backfire",
+  "hook": "Netflix lost 800,000 users in 2011",
+  "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261216-1429/reel.mp4",
+  "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261216-1429/caption.txt",
+  "status": "ready",
+  "created": "20261216-1429",
+  "style": "ref-fDd5k6mwToFt",
+  "segments": [
+   {
+    "t": 0.0,
+    "end": 4.56,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 4.56,
+    "end": 6.84,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 6.84,
+    "end": 8.78,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 8.78,
+    "end": 11.98,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 11.98,
+    "end": 15.42,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 15.42,
+    "end": 18.54,
+    "layout": "graphic_full"
+   }
+  ],
+  "face_share": 0.0,
+  "look": "clean_blue",
+  "caption": "Price hikes fail without context. Follow @scalemindsetdaily for one business idea a day.\n\n#SaaS #PricingStrategy #StartupGrowth #CustomerRetention #BusinessPsychology\n\nMusic: Hip-Hop 2 by Deff Syndicate (Jamendo), CC BY",
+  "uploaded": true
  }
 ]
