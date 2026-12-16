@@ -545,5 +545,27 @@
   ],
   "mean_before": null,
   "mean_after": 7.38
+ },
+ {
+  "at": "2026-12-16T16:24+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261210-0951.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "Increase the font size of the bottom caption text boxes to improve mobile readability."
+   },
+   {
+    "reel": "growth_20261210-1307.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "Ensure all subtitle lines use uniform font weight and sizing to prevent minor visual shifts between frames."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 8.0
  }
 ]

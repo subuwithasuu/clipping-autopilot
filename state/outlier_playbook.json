@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-16T01:31+00:00",
- "n_recipes": 158,
- "outliers_ranked": 27,
+ "generated": "2026-12-16T16:18+00:00",
+ "n_recipes": 161,
+ "outliers_ranked": 30,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 87.68,
+   "weight": 92.32,
    "example": "Airplane engine falls off, text asks who pulls the plane with timer"
   },
   {
    "item": "story_open_loop",
-   "weight": 63.3,
+   "weight": 73.81,
    "example": "two cliffs appear, text SAME DREAM pops, figures enter"
   },
   {
@@ -40,6 +40,10 @@
    "weight": 5.87
   },
   {
+   "item": "Hook conflict attempt payoff",
+   "weight": 5.35
+  },
+  {
    "item": "hook > escalation > climax > resolution > loop",
    "weight": 5.3
   },
@@ -48,42 +52,38 @@
    "weight": 5.17
   },
   {
+   "item": "hook > danger > twist > payoff",
+   "weight": 5.16
+  },
+  {
    "item": "hook > problem > proof > payoff > loop",
    "weight": 5.0
-  },
-  {
-   "item": "hook > contrast > payoff > moral > loop",
-   "weight": 4.96
-  },
-  {
-   "item": "Hook choice struggle payoff loop",
-   "weight": 4.88
   }
  ],
  "animation": [
   {
    "item": "Hard cuts",
-   "weight": 31.64
+   "weight": 36.99
   },
   {
    "item": "Fast cuts",
-   "weight": 9.86
+   "weight": 14.5
+  },
+  {
+   "item": "None visible",
+   "weight": 11.0
   },
   {
    "item": "None",
    "weight": 8.49
   },
   {
+   "item": "hard cut",
+   "weight": 8.16
+  },
+  {
    "item": "Hard cut",
    "weight": 6.49
-  },
-  {
-   "item": "Pop in",
-   "weight": 6.07
-  },
-  {
-   "item": "wipe, fade",
-   "weight": 5.87
   }
  ],
  "format": [
@@ -100,16 +100,16 @@
    "weight": 5.87
   },
   {
+   "item": "Vertical split screen",
+   "weight": 5.64
+  },
+  {
    "item": "Motivational Morning Routine Skit",
    "weight": 5.54
   },
   {
    "item": "Rapid-Fire Multi-Speaker Punchline Chain",
    "weight": 5.44
-  },
-  {
-   "item": "Meme Skit Animation Split-Screen",
-   "weight": 5.39
   }
  ],
  "pace": [
@@ -118,19 +118,23 @@
    "weight": 10.53
   },
   {
+   "item": "Fast cuts",
+   "weight": 9.42
+  },
+  {
+   "item": "Fast cut rhythm",
+   "weight": 9.02
+  },
+  {
    "item": "fast cut rhythm",
    "weight": 6.55
-  },
-  {
-   "item": "1 second per beat",
-   "weight": 5.87
-  },
-  {
-   "item": "Cut every 1-2 seconds",
-   "weight": 5.77
   }
  ],
  "craft": [
+  {
+   "item": "Clay stop motion",
+   "weight": 5.35
+  },
   {
    "item": "Paper and markers",
    "weight": 4.65
@@ -138,14 +142,14 @@
   {
    "item": "Paper, cardstock",
    "weight": 4.52
-  },
-  {
-   "item": "Cardstock paper, printed photos",
-   "weight": 4.49
   }
  ],
  "psychology": {
   "emotional_trigger": [
+   {
+    "item": "Curiosity",
+    "weight": 10.4
+   },
    {
     "item": "fascination",
     "weight": 8.0
@@ -153,10 +157,6 @@
    {
     "item": "regret avoidance",
     "weight": 5.87
-   },
-   {
-    "item": "Curiosity",
-    "weight": 5.77
    }
   ],
   "curiosity_gap": [
@@ -169,8 +169,8 @@
     "weight": 5.65
    },
    {
-    "item": "What happens next in the story?",
-    "weight": 5.27
+    "item": "Will monkey keep apple?",
+    "weight": 5.35
    }
   ],
   "open_loop": [
@@ -179,26 +179,26 @@
     "weight": 5.87
    },
    {
-    "item": "what happens on that day",
-    "weight": 5.17
+    "item": "Theft unresolved",
+    "weight": 5.35
    },
    {
-    "item": "will cliffs connect",
-    "weight": 4.96
+    "item": "what happens on that day",
+    "weight": 5.17
    }
   ],
   "payoff_timing": [
    {
+    "item": "End of clip",
+    "weight": 13.0
+   },
+   {
+    "item": "final seconds",
+    "weight": 10.81
+   },
+   {
     "item": "final panel reveal",
     "weight": 9.13
-   },
-   {
-    "item": "Video end",
-    "weight": 8.55
-   },
-   {
-    "item": "End of clip",
-    "weight": 7.65
    }
   ],
   "retention_mechanics": [
@@ -211,22 +211,22 @@
     "weight": 5.49
    },
    {
-    "item": "rapid visual cuts",
-    "weight": 5.17
+    "item": "Loopable action",
+    "weight": 5.35
    }
   ],
   "social_proof": [
    {
     "item": "High view count",
-    "weight": 17.46
+    "weight": 27.44
+   },
+   {
+    "item": "viral view count",
+    "weight": 9.81
    },
    {
     "item": "Viral view count",
     "weight": 8.74
-   },
-   {
-    "item": "millions of views",
-    "weight": 8.73
    }
   ],
   "shareable_because": [
@@ -235,23 +235,23 @@
     "weight": 5.87
    },
    {
-    "item": "unique world concept",
-    "weight": 5.17
+    "item": "Funny animal antics",
+    "weight": 5.35
    },
    {
-    "item": "tag your partner",
-    "weight": 4.96
+    "item": "unique world concept",
+    "weight": 5.17
    }
   ]
  },
  "rules": [
-  "Cut every 1-2 seconds; use hard cuts for fast rhythm.",
-  "Center vertical frame, all caps tracked text, one speaker per beat.",
-  "Open with hook, build tension, deliver payoff at final panel.",
-  "Start with a number; withhold outcome until final frame.",
-  "End mid-action so viewers rewatch to close the loop.",
-  "Warn that skipping loses a specific identity benefit.",
-  "Pair direct question with visual curiosity gap in first second.",
-  "Use one oddly specific number in the hook to trigger curiosity."
+  "Start with curiosity gap plus specific number in first two seconds.",
+  "Use hard cuts every one to two seconds.",
+  "Keep centered vertical frame with all-caps tracked text overlay.",
+  "Follow hook > tension > payoff, resolving before final second.",
+  "Open a loop in the hook; close at payoff.",
+  "Use exact numbers and frame loss to trigger regret avoidance.",
+  "Address a specific identity so viewers self-select and stay.",
+  "Match final frame to first for seamless looping."
  ]
 }
