@@ -1,0 +1,64 @@
+{
+ "psychology": {
+  "emotional_trigger": "Wonder",
+  "curiosity_gap": "Why ground sings",
+  "open_loop": "Friday mystery",
+  "payoff_timing": "Story end",
+  "retention_mechanics": "Visual mystery",
+  "social_proof": "View count text",
+  "shareable_because": "Weird town idea"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Classroom then character",
+  "why": "Strange premise fast"
+ },
+ "animation": {
+  "easing": [
+   "ease-out"
+  ],
+  "speed_ramps": "Fast zooms",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Center bold text"
+ },
+ "graphics": {
+  "layout": "Centered character",
+  "type_treatment": "White outline caps",
+  "palette_mood": "Saturated playful"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Blocky plastic",
+  "lighting": "Flat bright",
+  "stop_motion_feel": false,
+  "depth": "Shallow 3D"
+ },
+ "sound": {
+  "music": "Whimsical track",
+  "sfx": "Pop sounds",
+  "voice": "Story narrator"
+ },
+ "script_structure": "hook > mystery > loop",
+ "camera": "Static medium",
+ "caption_style": "Center bold subs",
+ "id": "ref-l2C2VQF8uKo",
+ "name": "Blocky Story Hook",
+ "colors": {
+  "bg": "#4A90E2",
+  "accent": "#FF4500",
+  "text": "#FFFFFF",
+  "extra": [
+   "#F5A623"
+  ]
+ },
+ "fonts": {
+  "head": "Bangers",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "ease-out"
+ ],
+ "pace": "Cut every 2s",
+ "signature": "Blocky visuals weird premise",
+ "source": "reference reel https://www.youtube.com/shorts/l2C2VQF8uKo"
+}

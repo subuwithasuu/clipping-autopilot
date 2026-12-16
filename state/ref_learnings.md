@@ -1,22 +1,3 @@
-- [script] (ref-DfH-_JCo1C3) hook > proof > example > twist > new topic > cta
-- [animation] (ref-DfH-_JCo1C3) easing: Power3.easeInOut; speed_ramps: Fast zoom, slow hold; transitions: Cut, wipe, morph; kinetic_type: Words pop with voice
-- [graphics] (ref-DfH-_JCo1C3) layout: Centered overlays on footage; type_treatment: Bold sans-serif, yellow highlights; palette_mood: Dark tech, high contrast; camera Satellite zoom, top-down static; captions White text, yellow highlight keywords
-- [sound] (ref-DfH-_JCo1C3) music: Tense electronic drone; sfx: Satellite ping, cash register; voice: Calm, authoritative narrator
-- [hook] (ref-DginT7SI0eT) formula contrarian: Text 'Paid to drive in circles' over warehouse aerial view. (Challenges normal logistics logic immediately.)
-- [psychology] (ref-DginT7SI0eT) trigger Injustice and outrage; curiosity gap Why drive in circles?; open loop Fair game or not?; payoff End with dollar amount; retention Kinetic text highlights; shareable because Exposes hidden system loophole
-- [script] (ref-DginT7SI0eT) hook > problem > mechanism > consequence > scale > verdict > cta
-- [animation] (ref-DginT7SI0eT) easing: ['Power2.easeInOut', 'Back.easeOut']; speed_ramps: Fast zoom on truck loop, slow pan on warehouse; transitions: Wipe, cut on beat; kinetic_type: Words pop in sync with voice, yellow highlight
-- [graphics] (ref-DginT7SI0eT) layout: Centered subject, top-down isometric; type_treatment: Bold white sans-serif, yellow keyword highlight; palette_mood: Corporate sterile, slightly ominous; camera Isometric aerial, slow push-in, pan following truck; captions Centered, large, word-by-word appearance
-- [sound] (ref-DginT7SI0eT) music: Low tension corporate drone; sfx: Truck engine, cash register ding; voice: Crisp, authoritative male narrator
-- [hook] (ref-DflKYeSNsID) formula shock_fact: Blade in fire hotter than melting point (High stakes contradiction)
-- [psychology] (ref-DflKYeSNsID) trigger Engineering awe; curiosity gap Blade survives melting heat; open loop Core combustion process; payoff Combustor reveal; retention Rapid part reveals; shareable because Satisfying tech visuals
-- [script] (ref-DflKYeSNsID) Hook > Fan > Bypass > Compressor > Combustor
-- [animation] (ref-DflKYeSNsID) easing: power3.inOut; speed_ramps: Fast zooms; transitions: Wipes and dissolves; kinetic_type: Bold center pop-ins
-- [graphics] (ref-DflKYeSNsID) layout: Centered cutaway diagrams; type_treatment: White labels with leader lines; palette_mood: Dark industrial gold; camera Push into cutaways; captions White bold center
-- [sound] (ref-DflKYeSNsID) music: Low synth drone; sfx: Mechanical whirring; voice: Calm narrator
-- [hook] (ref-Dedej7cjpIf) formula number_promise: Title card 'ANIMAL HEART RATES', elephant silhouette, moon. (Sets expectation for educational data visualization.)
-- [psychology] (ref-Dedej7cjpIf) trigger Awe and cuteness; curiosity gap How high will the number go?; open loop Stacking animals vertically; payoff Final whale reveal; retention Escalating BPM numbers; shareable because Satisfying visual progression
-- [script] (ref-Dedej7cjpIf) Hook > Escalation > Payoff > Loop
 - [animation] (ref-Dedej7cjpIf) easing: ['easeOutBack', 'easeInOutQuad']; speed_ramps: Fast cuts between additions; transitions: Cut, Pop-in; kinetic_type: Numbers pop in with bounce
 - [graphics] (ref-Dedej7cjpIf) layout: Vertical stack centered; type_treatment: Pixel art font, black background box; palette_mood: Nocturnal, moody blue; camera Static vertical shot; captions Pixel font, white with black box
 - [sound] (ref-Dedej7cjpIf) music: Lo-fi chill beat; sfx: Pop sounds per animal layer; voice: Minimal outro only
@@ -238,3 +219,22 @@
 - [graphics] (ref-5SSXNJ-FWuU) layout: Centered vertical card, hands framing edges; type_treatment: Handwritten style on yellow rectangle; palette_mood: Warm wood tones, soft pastel photos; camera Static top-down, slight handheld shake; captions Centered yellow box, black handwritten font
 - [sound] (ref-5SSXNJ-FWuU) music: Lo-fi acoustic or sentimental piano; sfx: Paper rustling, subtle pop on reveal; voice: None
 - [craft] (ref-5SSXNJ-FWuU) material Cardstock paper, printed photos; lighting Soft indoor, slight shadows; stop-motion True; depth Layered paper planes
+- [hook] (ref-l2C2VQF8uKo) formula story_open_loop: Classroom then character (Strange premise fast)
+- [psychology] (ref-l2C2VQF8uKo) trigger Wonder; curiosity gap Why ground sings; open loop Friday mystery; payoff Story end; retention Visual mystery; shareable because Weird town idea
+- [script] (ref-l2C2VQF8uKo) hook > mystery > loop
+- [animation] (ref-l2C2VQF8uKo) easing: ['ease-out']; speed_ramps: Fast zooms; transitions: Hard cuts; kinetic_type: Center bold text
+- [graphics] (ref-l2C2VQF8uKo) layout: Centered character; type_treatment: White outline caps; palette_mood: Saturated playful; camera Static medium; captions Center bold subs
+- [sound] (ref-l2C2VQF8uKo) music: Whimsical track; sfx: Pop sounds; voice: Story narrator
+- [hook] (ref-ZVlXedCgbpk) formula curiosity_gap: Animated character standing at a tofu store front with pop-up title card (Instantly poses an intriguing business question using recognizable cartoons)
+- [psychology] (ref-ZVlXedCgbpk) trigger Curiosity about business success; curiosity gap Why does this specific tofu store always stay crowded?; open loop Revealing the secret business strategy behind the stall; payoff Near the final third of the short; retention Fast character animation and pop-up info cards; shareable because Provides surprising business insights through entertaining cartoons
+- [script] (ref-ZVlXedCgbpk) hook > mystery > explanation > payoff > loop
+- [animation] (ref-ZVlXedCgbpk) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Variable character movement speed; transitions: Quick cuts and pop-in elements; kinetic_type: Bouncing word highlights
+- [graphics] (ref-ZVlXedCgbpk) layout: Vertical 9:16 animated cartoon scene with text overlays; type_treatment: Bold sans-serif with contrasting background boxes; palette_mood: Vibrant, playful, and engaging; camera Static frame with occasional character zoom punches; captions Centered bottom white text with black outline and highlighted keywords
+- [sound] (ref-ZVlXedCgbpk) music: Upbeat quirky lo-fi background beat; sfx: Pop, whoosh, and ding sound effects; voice: Clear energetic male voiceover narration
+- [hook] (ref-gHcKaYu5LWM) formula shock_fact: Elephant stares at tiny ant (Size contrast grabs attention)
+- [psychology] (ref-gHcKaYu5LWM) trigger Amusement; curiosity gap Tiny vs giant conflict; open loop Will elephant react?; payoff Clip end; retention Fast cuts; shareable because Cute animal conflict
+- [script] (ref-gHcKaYu5LWM) Hook > Conflict > Reaction > Payoff
+- [animation] (ref-gHcKaYu5LWM) easing: ['easeOutBack']; speed_ramps: Quick ant movements; transitions: Hard cuts; kinetic_type: Pop in title
+- [graphics] (ref-gHcKaYu5LWM) layout: Centered subjects; type_treatment: Bold caps with emoji; palette_mood: Vibrant nature; camera Static close-up; captions Centered bold white
+- [sound] (ref-gHcKaYu5LWM) music: Upbeat quirky; sfx: Elephant trumpet, ant scuttle; voice: None
+- [craft] (ref-gHcKaYu5LWM) material Claymation; lighting Soft diffuse; stop-motion Choppy frame rate; depth Foreground blur

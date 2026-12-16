@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity about business success",
+  "curiosity_gap": "Why does this specific tofu store always stay crowded?",
+  "open_loop": "Revealing the secret business strategy behind the stall",
+  "payoff_timing": "Near the final third of the short",
+  "retention_mechanics": "Fast character animation and pop-up info cards",
+  "social_proof": "Relatable street vendor scenario",
+  "shareable_because": "Provides surprising business insights through entertaining cartoons"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated character standing at a tofu store front with pop-up title card",
+  "why": "Instantly poses an intriguing business question using recognizable cartoons"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Variable character movement speed",
+  "transitions": "Quick cuts and pop-in elements",
+  "kinetic_type": "Bouncing word highlights"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 animated cartoon scene with text overlays",
+  "type_treatment": "Bold sans-serif with contrasting background boxes",
+  "palette_mood": "Vibrant, playful, and engaging"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 2D vector animation",
+  "lighting": "Flat vector shading with soft drop shadows",
+  "stop_motion_feel": "Smooth digital motion graphics",
+  "depth": "Layered 2D background and foreground elements"
+ },
+ "sound": {
+  "music": "Upbeat quirky lo-fi background beat",
+  "sfx": "Pop, whoosh, and ding sound effects",
+  "voice": "Clear energetic male voiceover narration"
+ },
+ "script_structure": "hook > mystery > explanation > payoff > loop",
+ "camera": "Static frame with occasional character zoom punches",
+ "caption_style": "Centered bottom white text with black outline and highlighted keywords",
+ "id": "ref-ZVlXedCgbpk",
+ "name": "Animated Business Story",
+ "colors": {
+  "bg": "#1e1e24",
+  "accent": "#f59e0b",
+  "text": "#ffffff",
+  "extra": [
+   "#ef4444",
+   "#3b82f6",
+   "#10b981"
+  ]
+ },
+ "fonts": {
+  "head": "Poppins",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast-paced rhythmic cuts every 1.5 to 2 seconds",
+ "signature": [
+  "Animated case study",
+  "Quick business breakdown",
+  "Vector storytelling"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/ZVlXedCgbpk"
+}
