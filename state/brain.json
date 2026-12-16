@@ -957,6 +957,14 @@
    "next_action": "animation: fix standardize text positioning and padding across all frames to create a more cohesive visual hierarchy",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-16T13:35+00:00",
+   "stage": "early_signals",
+   "result": "6 clips, median watch 16%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
   }
  ],
  "weights": {
