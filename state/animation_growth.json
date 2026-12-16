@@ -276,25 +276,53 @@
  },
  "https://www.youtube.com/shorts/xhrjOriAboo": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 4
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/7kdYqH1VxJI": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 3
+  "tries": 6
  },
  "https://www.youtube.com/shorts/obBNZhcQDlg": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 3
+  "tries": 6
  },
  "https://www.youtube.com/shorts/1u_Kv9cJeI8": {
+  "status": "built",
+  "slug": "heart_coin_rain",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/k-vO0dfW1ic": {
+  "status": "built",
+  "slug": "iso_house_line",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/rGs_UyfJ5nA": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/LhKW2bRkKZI": {
+  "status": "built",
+  "slug": "coil_heat_reset",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/TEA47oq5JS8": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 2
  },
- "https://www.youtube.com/shorts/k-vO0dfW1ic": {
+ "https://www.youtube.com/shorts/UE-GiVaeS_c": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
+ },
+ "https://www.youtube.com/shorts/zg-clhoO3HQ": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 1
