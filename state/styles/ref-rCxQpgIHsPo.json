@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "regret and loss",
+  "curiosity_gap": "letter contents",
+  "open_loop": "why three seconds",
+  "payoff_timing": "final seconds",
+  "retention_mechanics": "on-screen text",
+  "social_proof": "viral view count",
+  "shareable_because": "emotional twist"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "figure runs with envelope toward fire",
+  "why": "immediate danger mystery"
+ },
+ "animation": {
+  "easing": "power2.inOut",
+  "speed_ramps": "run then stop",
+  "transitions": "hard cut",
+  "kinetic_type": "center bold caps"
+ },
+ "graphics": {
+  "layout": "centered vertical character",
+  "type_treatment": "white and orange caps",
+  "palette_mood": "dark sunset"
+ },
+ "craft": {
+  "applies": false,
+  "material": "vector art",
+  "lighting": "backlit silhouette",
+  "stop_motion_feel": false,
+  "depth": "flat 2D"
+ },
+ "sound": {
+  "music": "sad piano",
+  "sfx": "footsteps door creak",
+  "voice": "none"
+ },
+ "script_structure": "hook > danger > twist > payoff",
+ "camera": "static side view",
+ "caption_style": "bold centered",
+ "id": "ref-rCxQpgIHsPo",
+ "name": "Stick Figure Tragedy",
+ "colors": {
+  "bg": "#1A1A1A",
+  "accent": "#FF9900",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Anton",
+  "body": "Open Sans"
+ },
+ "easing": "power2.inOut",
+ "pace": "fast rhythmic cuts",
+ "signature": "stick figure emotional twist vertical",
+ "source": "reference reel https://www.youtube.com/shorts/rCxQpgIHsPo"
+}

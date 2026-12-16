@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity",
+  "curiosity_gap": "Water from 15ft down",
+  "open_loop": "How does it work?",
+  "payoff_timing": "End of demo",
+  "retention_mechanics": "Visual proof",
+  "social_proof": "High view count",
+  "shareable_because": "Science trick"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Blue pump lifts water into pot",
+  "why": "Defies gravity intuition"
+ },
+ "animation": {
+  "easing": [
+   "ease-out",
+   "back"
+  ],
+  "speed_ramps": "Fast cuts",
+  "transitions": "Wipe, cut",
+  "kinetic_type": "Bold Tamil text pops"
+ },
+ "graphics": {
+  "layout": "Vertical split screen",
+  "type_treatment": "Bold yellow/white",
+  "palette_mood": "Earthy and bright"
+ },
+ "craft": {
+  "applies": false,
+  "material": "3D render",
+  "lighting": "Flat daylight",
+  "stop_motion_feel": false,
+  "depth": "Parallax layers"
+ },
+ "sound": {
+  "music": "Upbeat instrumental",
+  "sfx": "Water splash",
+  "voice": "Tamil narration"
+ },
+ "script_structure": "Hook > Problem > Demo > Payoff",
+ "camera": "Static 3D angles",
+ "caption_style": "Centered bold Tamil",
+ "id": "ref-2O140yvm27Q",
+ "name": "Foot Pump Physics Reel",
+ "colors": {
+  "bg": "#8B4513",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#0000FF",
+   "#A52A2A"
+  ]
+ },
+ "fonts": {
+  "head": "Bebas Neue",
+  "body": "Roboto"
+ },
+ "easing": [
+  "ease-out",
+  "back"
+ ],
+ "pace": "Fast cut rhythm",
+ "signature": [
+  "3D explainer",
+  "Tamil language",
+  "Physics trick"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/2O140yvm27Q"
+}

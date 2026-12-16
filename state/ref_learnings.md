@@ -1,22 +1,3 @@
-- [animation] (ref-Dedej7cjpIf) easing: ['easeOutBack', 'easeInOutQuad']; speed_ramps: Fast cuts between additions; transitions: Cut, Pop-in; kinetic_type: Numbers pop in with bounce
-- [graphics] (ref-Dedej7cjpIf) layout: Vertical stack centered; type_treatment: Pixel art font, black background box; palette_mood: Nocturnal, moody blue; camera Static vertical shot; captions Pixel font, white with black box
-- [sound] (ref-Dedej7cjpIf) music: Lo-fi chill beat; sfx: Pop sounds per animal layer; voice: Minimal outro only
-- [hook] (ref-DfHpJwkDd7S) formula curiosity_gap: pixel dolphins swimming with title text appearing instantly (immediate visual hook paired with a surprising claim)
-- [psychology] (ref-DfHpJwkDd7S) trigger fascinating curiosity; curiosity gap how do dolphins name each other; open loop what happens after decades; payoff payoff at 6 seconds; retention looping pixel animation; shareable because surprising animal intelligence trivia
-- [script] (ref-DfHpJwkDd7S) hook > mechanism > proof > memory > loop
-- [animation] (ref-DfHpJwkDd7S) easing: power2.out; speed_ramps: constant loop speed; transitions: hard cuts matching beats; kinetic_type: instant block text pop
-- [graphics] (ref-DfHpJwkDd7S) layout: centered vertical pixel art; type_treatment: black box retro captions; palette_mood: retro ocean teal; camera static vertical framing; captions retro boxed uppercase text
-- [sound] (ref-DfHpJwkDd7S) music: lo-fi chiptune beat; sfx: water bubbling and blips; voice: upbeat enthusiastic narration
-- [hook] (ref-DeesWDsBy3w) formula direct_question: Explosion graphic, cost cards appear, text 'So who won?' (Immediate conflict and financial stakes)
-- [psychology] (ref-DeesWDsBy3w) trigger Anxiety over resource depletion; curiosity gap Who wins the cost exchange?; open loop The sum starts again; payoff End of reel; retention Looping narrative concept; shareable because Counter-intuitive military math
-- [script] (ref-DeesWDsBy3w) hook > problem > proof > payoff > loop
-- [animation] (ref-DeesWDsBy3w) easing: ['ease-out', 'back-out']; speed_ramps: Fast cuts on numbers; transitions: Wipe, fade; kinetic_type: Words pop in sync with voice
-- [graphics] (ref-DeesWDsBy3w) layout: Centered vertical composition; type_treatment: Bold serif headlines, red highlights; palette_mood: Somber, military, minimalist; camera Static frames with digital zooms; captions Centered white serif, red accent words
-- [sound] (ref-DeesWDsBy3w) music: Low tension drone; sfx: Missile whoosh, explosion boom; voice: Calm, authoritative narrator
-- [hook] (ref-DgujeppoY3a) formula shock_fact: XP wallpaper, YouTube logo, 1990 text (contrasts giants vs origin)
-- [psychology] (ref-DgujeppoY3a) trigger nostalgia; curiosity gap one site started web; open loop what was it?; payoff final seconds; retention fast cuts; shareable because tech trivia
-- [script] (ref-DgujeppoY3a) hook > history > proof > payoff > cta
-- [animation] (ref-DgujeppoY3a) easing: Power3.easeInOut; speed_ramps: yes; transitions: cut, wipe; kinetic_type: pop in
 - [graphics] (ref-DgujeppoY3a) layout: centered media; type_treatment: bold white; palette_mood: retro blue; camera static digital zoom; captions center bold white
 - [sound] (ref-DgujeppoY3a) music: lo-fi synth; sfx: keyboard clicks; voice: calm narrator
 - [hook] (ref-DcL6By1z4QE) formula curiosity_gap: In 1915, Albert Einstein was losing a war against gravity with collapsing equations. (Opens with a high-stakes historical paradox immediately grabbing attention.)
@@ -238,3 +219,22 @@
 - [graphics] (ref-gHcKaYu5LWM) layout: Centered subjects; type_treatment: Bold caps with emoji; palette_mood: Vibrant nature; camera Static close-up; captions Centered bold white
 - [sound] (ref-gHcKaYu5LWM) music: Upbeat quirky; sfx: Elephant trumpet, ant scuttle; voice: None
 - [craft] (ref-gHcKaYu5LWM) material Claymation; lighting Soft diffuse; stop-motion Choppy frame rate; depth Foreground blur
+- [hook] (ref-lUtEldyVt44) formula story_open_loop: Monkey holds apple, human reaches (Immediate conflict setup)
+- [psychology] (ref-lUtEldyVt44) trigger Cute conflict; curiosity gap Will monkey keep apple?; open loop Theft unresolved; payoff End of clip; retention Loopable action; shareable because Funny animal antics
+- [script] (ref-lUtEldyVt44) Hook conflict attempt payoff
+- [animation] (ref-lUtEldyVt44) easing: easeInOutBack; speed_ramps: Fast hand entry; transitions: Hard cuts; kinetic_type: None visible
+- [graphics] (ref-lUtEldyVt44) layout: Centered clay stage; type_treatment: Bold caps overlay; palette_mood: Vibrant green vs brown; camera Static wide zoom insert; captions Centered bold white
+- [sound] (ref-lUtEldyVt44) music: Upbeat whimsical; sfx: Apple crunch monkey chatter; voice: Narrator or none
+- [craft] (ref-lUtEldyVt44) material Clay stop motion; lighting Flat studio; stop-motion Choppy frame rate; depth Shallow stage
+- [hook] (ref-rCxQpgIHsPo) formula story_open_loop: figure runs with envelope toward fire (immediate danger mystery)
+- [psychology] (ref-rCxQpgIHsPo) trigger regret and loss; curiosity gap letter contents; open loop why three seconds; payoff final seconds; retention on-screen text; shareable because emotional twist
+- [script] (ref-rCxQpgIHsPo) hook > danger > twist > payoff
+- [animation] (ref-rCxQpgIHsPo) easing: power2.inOut; speed_ramps: run then stop; transitions: hard cut; kinetic_type: center bold caps
+- [graphics] (ref-rCxQpgIHsPo) layout: centered vertical character; type_treatment: white and orange caps; palette_mood: dark sunset; camera static side view; captions bold centered
+- [sound] (ref-rCxQpgIHsPo) music: sad piano; sfx: footsteps door creak; voice: none
+- [hook] (ref-2O140yvm27Q) formula curiosity_gap: Blue pump lifts water into pot (Defies gravity intuition)
+- [psychology] (ref-2O140yvm27Q) trigger Curiosity; curiosity gap Water from 15ft down; open loop How does it work?; payoff End of demo; retention Visual proof; shareable because Science trick
+- [script] (ref-2O140yvm27Q) Hook > Problem > Demo > Payoff
+- [animation] (ref-2O140yvm27Q) easing: ['ease-out', 'back']; speed_ramps: Fast cuts; transitions: Wipe, cut; kinetic_type: Bold Tamil text pops
+- [graphics] (ref-2O140yvm27Q) layout: Vertical split screen; type_treatment: Bold yellow/white; palette_mood: Earthy and bright; camera Static 3D angles; captions Centered bold Tamil
+- [sound] (ref-2O140yvm27Q) music: Upbeat instrumental; sfx: Water splash; voice: Tamil narration

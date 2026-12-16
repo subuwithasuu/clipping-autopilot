@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Cute conflict",
+  "curiosity_gap": "Will monkey keep apple?",
+  "open_loop": "Theft unresolved",
+  "payoff_timing": "End of clip",
+  "retention_mechanics": "Loopable action",
+  "social_proof": "High view count",
+  "shareable_because": "Funny animal antics"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Monkey holds apple, human reaches",
+  "why": "Immediate conflict setup"
+ },
+ "animation": {
+  "easing": "easeInOutBack",
+  "speed_ramps": "Fast hand entry",
+  "transitions": "Hard cuts",
+  "kinetic_type": "None visible"
+ },
+ "graphics": {
+  "layout": "Centered clay stage",
+  "type_treatment": "Bold caps overlay",
+  "palette_mood": "Vibrant green vs brown"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Clay stop motion",
+  "lighting": "Flat studio",
+  "stop_motion_feel": "Choppy frame rate",
+  "depth": "Shallow stage"
+ },
+ "sound": {
+  "music": "Upbeat whimsical",
+  "sfx": "Apple crunch monkey chatter",
+  "voice": "Narrator or none"
+ },
+ "script_structure": "Hook conflict attempt payoff",
+ "camera": "Static wide zoom insert",
+ "caption_style": "Centered bold white",
+ "id": "ref-lUtEldyVt44",
+ "name": "Claymation Apple Theft",
+ "colors": {
+  "bg": "#00FF00",
+  "accent": "#FF0000",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Nunito"
+ },
+ "easing": "easeInOutBack",
+ "pace": "Fast cuts",
+ "signature": "Clay art Stop motion Viral shorts",
+ "source": "reference reel https://www.youtube.com/shorts/lUtEldyVt44"
+}
