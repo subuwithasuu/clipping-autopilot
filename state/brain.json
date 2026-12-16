@@ -1015,6 +1015,14 @@
    "next_action": "animation: fix Ensure all subtitle lines use uniform font weight and sizing to prevent minor visual shifts between frames.",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-16T17:02+00:00",
+   "stage": "publish",
+   "result": "posted growth_20261216-1429 (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {
