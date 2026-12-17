@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Whimsical amusement and surreal wonder",
+  "curiosity_gap": "How does an entire town live on a bunny?",
+  "open_loop": "What happens when the giant bunny moves?",
+  "payoff_timing": "Quick visual reveals every 2 seconds",
+  "retention_mechanics": "Fast scene changes and central animated character",
+  "social_proof": "High view velocity on micro channel",
+  "shareable_because": "Absurd and highly visual concept"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Bed room view panning immediately to a massive cartoon bunny face",
+  "why": "Immediate bizarre imagery forces viewers to stop scrolling to understand the premise"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "subtle variable playback speed for impact",
+  "transitions": "hard cuts matched to audio beats",
+  "kinetic_type": "word-by-word pop-in centered"
+ },
+ "graphics": {
+  "layout": "vertical 9:16 centered 3D character",
+  "type_treatment": "bold outlined captions with accent highlight",
+  "palette_mood": "vibrant playful saturation"
+ },
+ "craft": {
+  "applies": true,
+  "material": "digital 3D low-poly models",
+  "lighting": "bright directional daylight",
+  "stop_motion_feel": "semi-puppeted bouncy keyframes",
+  "depth": "multi-plane parallax background"
+ },
+ "sound": {
+  "music": "upbeat quirky cartoon instrumental",
+  "sfx": "subtle whooshes and thumps on beats",
+  "voice": "energetic fast-paced narration"
+ },
+ "script_structure": "hook > premise > escalation > climax > loop",
+ "camera": "dynamic pushes, pans, and top-down orbits",
+ "caption_style": "centered yellow/white dual-tone kinetic word highlight",
+ "id": "ref-fB9VN154O5Q",
+ "name": "Giant Dancing Bunny",
+ "colors": {
+  "bg": "#1e3a8a",
+  "accent": "#f97316",
+  "text": "#ffffff",
+  "extra": [
+   "#38bdf8",
+   "#4ade80",
+   "#f43f5e"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Montserrat"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "fast cuts every 1.5 to 2.5 seconds",
+ "signature": [
+  "Giant moving creature",
+  "Quirky narration style",
+  "Bright low-poly aesthetic"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/fB9VN154O5Q"
+}

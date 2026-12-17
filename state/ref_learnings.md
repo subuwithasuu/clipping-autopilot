@@ -1,24 +1,3 @@
-- [graphics] (ref-DgujeppoY3a) layout: centered media; type_treatment: bold white; palette_mood: retro blue; camera static digital zoom; captions center bold white
-- [sound] (ref-DgujeppoY3a) music: lo-fi synth; sfx: keyboard clicks; voice: calm narrator
-- [hook] (ref-DcL6By1z4QE) formula curiosity_gap: In 1915, Albert Einstein was losing a war against gravity with collapsing equations. (Opens with a high-stakes historical paradox immediately grabbing attention.)
-- [psychology] (ref-DcL6By1z4QE) trigger Intellectual curiosity; curiosity gap Why did Einstein play violin at 2 AM?; open loop What is the terrifying future of art?; payoff Final 3 seconds; retention Fast visual collage cuts; shareable because Provocative take on AI shortcuts
-- [script] (ref-DcL6By1z4QE) hook > context > philosophical pivot > analogy > warning > loop
-- [animation] (ref-DcL6By1z4QE) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Variable 0.5s to 1.2s per visual card; transitions: Hard cuts matched to audio beats; kinetic_type: Pop-in word reveal with drop shadow
-- [graphics] (ref-DcL6By1z4QE) layout: Centered cutout collage with kinetic typography above and below; type_treatment: High contrast bold sans-serif header with italicized subtext; palette_mood: Vintage editorial illustration style; camera Locked off overhead macro shot with digital zoom pulses; captions Centered dynamic kinetic typography highlighting key nouns in bold uppercase
-- [sound] (ref-DcL6By1z4QE) music: Lo-fi melancholic classical violin loop; sfx: Clock ticks, chalk scratching, heavy bass drops; voice: Deep, authoritative British narration
-- [craft] (ref-DcL6By1z4QE) material Textured paper collage and miniature photography; lighting Studio spotlight vignette; stop-motion Subtle frame-by-frame jitter; depth Layered 2.5D drop shadow cutouts
-- [hook] (ref-DgPPw5mizox) formula contrarian: Vintage car driving across screen with bold text contrasting macho image and little girl naming (Challenges preconceived notions instantly, forcing the viewer to stay for the explanation)
-- [psychology] (ref-DgPPw5mizox) trigger Surprise at unexpected origins; curiosity gap Contrasting macho reputation with a little girl's name; open loop Will the company agree to continue racing?; payoff Delivered at the mid-point climax of the conflict; retention Rapid archival image panning and dynamic text placement; shareable because Fascinating trivia about a ubiquitous luxury brand
-- [script] (ref-DgPPw5mizox) hook > setup > escalation > climax > cliffhanger
-- [animation] (ref-DgPPw5mizox) easing: ['power2.out', 'power1.inOut']; speed_ramps: ['1x to 1.5x on action beats']; transitions: ['Whip pan', 'Hard cut', 'Parallax slide']; kinetic_type: ['Highlight marker effect', 'Fade up word by word']
-- [graphics] (ref-DgPPw5mizox) layout: Vertical split with archival cutout collages and kinetic typography; type_treatment: High contrast serif headings with yellow highlight boxes; palette_mood: Sophisticated vintage noir with stark accent highlights; camera {'movement': 'Subtle push-ins, dynamic pans across photo collages', 'angle': 'Mixed archival straight-on and dynamic side profiles'}; captions Centered dynamic highlight box with clean serif 
-- [sound] (ref-DgPPw5mizox) music: Low cinematic suspense drone with ticking clock; sfx: Car engine rev, screeching tires, shutter click; voice: Deep confident narrator with intimate cadence
-- [hook] (ref-Del7Vohuw9D) formula stakes: red hospital voiceover danger (immediate danger urgency)
-- [psychology] (ref-Del7Vohuw9D) trigger fear of death; curiosity gap simple habit saves lives; open loop doctors rejected idea; payoff germ theory proof; retention fast cuts story; shareable because life saving tip
-- [script] (ref-Del7Vohuw9D) hook problem solution conflict proof payoff
-- [animation] (ref-Del7Vohuw9D) easing: power2.out; speed_ramps: true; transitions: cut wipe; kinetic_type: bold red pop
-- [graphics] (ref-Del7Vohuw9D) layout: vertical collage; type_treatment: bold caps red; palette_mood: clinical red sterile; camera static zoom punch; captions bold centered word by word
-- [sound] (ref-Del7Vohuw9D) music: tense orchestral; sfx: whoosh tape; voice: deep narrator
 - [hook] (ref-HsUzw7L56Bc) formula story_open_loop: blocky character stands in town, text hints at 100-year cycle (immediate mystery about setting and time)
 - [psychology] (ref-HsUzw7L56Bc) trigger nostalgia and mystery; curiosity gap town wakes once per century; open loop what happens on that day; payoff end of cycle reveal; retention rapid visual cuts; shareable because unique world concept
 - [script] (ref-HsUzw7L56Bc) hook > mystery > memory > loop setup
@@ -238,3 +217,24 @@
 - [animation] (ref-2O140yvm27Q) easing: ['ease-out', 'back']; speed_ramps: Fast cuts; transitions: Wipe, cut; kinetic_type: Bold Tamil text pops
 - [graphics] (ref-2O140yvm27Q) layout: Vertical split screen; type_treatment: Bold yellow/white; palette_mood: Earthy and bright; camera Static 3D angles; captions Centered bold Tamil
 - [sound] (ref-2O140yvm27Q) music: Upbeat instrumental; sfx: Water splash; voice: Tamil narration
+- [hook] (ref-I-klXiGOpdY) formula story_open_loop: Rabbits share carrots (Instant cuteness)
+- [psychology] (ref-I-klXiGOpdY) trigger Cute loss; curiosity gap Missing carrots; open loop Will they eat?; payoff Final frame; retention Seamless loop; shareable because Adorable animals
+- [script] (ref-I-klXiGOpdY) Hook > Problem > Reveal > Loop
+- [animation] (ref-I-klXiGOpdY) easing: easeInOutBack; speed_ramps: None; transitions: Hard cuts; kinetic_type: None
+- [graphics] (ref-I-klXiGOpdY) layout: Center vertical; type_treatment: Title card; palette_mood: Vibrant; camera Static; captions None
+- [sound] (ref-I-klXiGOpdY) music: Whimsical; sfx: Crunching; voice: None
+- [craft] (ref-I-klXiGOpdY) material Clay; lighting Flat; stop-motion Choppy; depth Shallow
+- [hook] (ref-CN3LXfp9SSo) formula story_open_loop: farmer guards carrots, rabbit appears (instant visual conflict)
+- [psychology] (ref-CN3LXfp9SSo) trigger humor and surprise; curiosity gap who took the carrot; open loop farmer vs rabbit; payoff final frame; retention quick cuts; shareable because cute clay animals
+- [script] (ref-CN3LXfp9SSo) hook > theft > reaction > payoff
+- [animation] (ref-CN3LXfp9SSo) easing: ['ease-out', 'bounce']; speed_ramps: yes; transitions: hard cut; kinetic_type: pop in
+- [graphics] (ref-CN3LXfp9SSo) layout: centered stage; type_treatment: bold caps; palette_mood: bright clay; camera static wide shot; captions bold yellow text
+- [sound] (ref-CN3LXfp9SSo) music: whimsical instrumental; sfx: crunch, squeak; voice: none visible
+- [craft] (ref-CN3LXfp9SSo) material claymation; lighting even studio; stop-motion choppy movement; depth flat stage
+- [hook] (ref-fB9VN154O5Q) formula curiosity_gap: Bed room view panning immediately to a massive cartoon bunny face (Immediate bizarre imagery forces viewers to stop scrolling to understand the premise)
+- [psychology] (ref-fB9VN154O5Q) trigger Whimsical amusement and surreal wonder; curiosity gap How does an entire town live on a bunny?; open loop What happens when the giant bunny moves?; payoff Quick visual reveals every 2 seconds; retention Fast scene changes and central animated character; shareable because Absurd and highly visual concept
+- [script] (ref-fB9VN154O5Q) hook > premise > escalation > climax > loop
+- [animation] (ref-fB9VN154O5Q) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: subtle variable playback speed for impact; transitions: hard cuts matched to audio beats; kinetic_type: word-by-word pop-in centered
+- [graphics] (ref-fB9VN154O5Q) layout: vertical 9:16 centered 3D character; type_treatment: bold outlined captions with accent highlight; palette_mood: vibrant playful saturation; camera dynamic pushes, pans, and top-down orbits; captions centered yellow/white dual-tone kinetic word highlight
+- [sound] (ref-fB9VN154O5Q) music: upbeat quirky cartoon instrumental; sfx: subtle whooshes and thumps on beats; voice: energetic fast-paced narration
+- [craft] (ref-fB9VN154O5Q) material digital 3D low-poly models; lighting bright directional daylight; stop-motion semi-puppeted bouncy keyframes; depth multi-plane parallax background

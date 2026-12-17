@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "humor and surprise",
+  "curiosity_gap": "who took the carrot",
+  "open_loop": "farmer vs rabbit",
+  "payoff_timing": "final frame",
+  "retention_mechanics": "quick cuts",
+  "social_proof": "viral view count",
+  "shareable_because": "cute clay animals"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "farmer guards carrots, rabbit appears",
+  "why": "instant visual conflict"
+ },
+ "animation": {
+  "easing": [
+   "ease-out",
+   "bounce"
+  ],
+  "speed_ramps": "yes",
+  "transitions": "hard cut",
+  "kinetic_type": "pop in"
+ },
+ "graphics": {
+  "layout": "centered stage",
+  "type_treatment": "bold caps",
+  "palette_mood": "bright clay"
+ },
+ "craft": {
+  "applies": true,
+  "material": "claymation",
+  "lighting": "even studio",
+  "stop_motion_feel": "choppy movement",
+  "depth": "flat stage"
+ },
+ "sound": {
+  "music": "whimsical instrumental",
+  "sfx": "crunch, squeak",
+  "voice": "none visible"
+ },
+ "script_structure": "hook > theft > reaction > payoff",
+ "camera": "static wide shot",
+ "caption_style": "bold yellow text",
+ "id": "ref-CN3LXfp9SSo",
+ "name": "Claymation Carrot Heist",
+ "colors": {
+  "bg": "#00AA00",
+  "accent": "#FF6600",
+  "text": "#FFFFFF",
+  "extra": [
+   "#8B4513",
+   "#444444"
+  ]
+ },
+ "fonts": {
+  "head": "Permanent Marker",
+  "body": "Roboto"
+ },
+ "easing": [
+  "ease-out",
+  "bounce"
+ ],
+ "pace": "rapid cuts",
+ "signature": [
+  "clay look",
+  "funny animals",
+  "loop end"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/CN3LXfp9SSo"
+}

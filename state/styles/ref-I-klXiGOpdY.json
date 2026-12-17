@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Cute loss",
+  "curiosity_gap": "Missing carrots",
+  "open_loop": "Will they eat?",
+  "payoff_timing": "Final frame",
+  "retention_mechanics": "Seamless loop",
+  "social_proof": "Viral views",
+  "shareable_because": "Adorable animals"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Rabbits share carrots",
+  "why": "Instant cuteness"
+ },
+ "animation": {
+  "easing": "easeInOutBack",
+  "speed_ramps": "None",
+  "transitions": "Hard cuts",
+  "kinetic_type": "None"
+ },
+ "graphics": {
+  "layout": "Center vertical",
+  "type_treatment": "Title card",
+  "palette_mood": "Vibrant"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Clay",
+  "lighting": "Flat",
+  "stop_motion_feel": "Choppy",
+  "depth": "Shallow"
+ },
+ "sound": {
+  "music": "Whimsical",
+  "sfx": "Crunching",
+  "voice": "None"
+ },
+ "script_structure": "Hook > Problem > Reveal > Loop",
+ "camera": "Static",
+ "caption_style": "None",
+ "id": "ref-I-klXiGOpdY",
+ "name": "Clay Rabbit Drama",
+ "colors": {
+  "bg": "#00FF00",
+  "accent": "#FFA500",
+  "text": "#FFFFFF",
+  "extra": [
+   "#8A2BE2",
+   "#8B4513",
+   "#000000"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Nunito"
+ },
+ "easing": "easeInOutBack",
+ "pace": "Fast cuts",
+ "signature": [
+  "Claymation loop",
+  "Cute crisis",
+  "Hand reveal"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/I-klXiGOpdY"
+}

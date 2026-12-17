@@ -1033,6 +1033,14 @@
    "next_action": "diagnose weak clips (review3) and tell the picker",
    "to": "diagnose",
    "done": false
+  },
+  {
+   "at": "2026-12-17T11:38+00:00",
+   "stage": "outlier",
+   "result": "3 new outlier recipe(s)",
+   "next_action": "style: favour the fresh ref recipes",
+   "to": "style",
+   "done": false
   }
  ],
  "weights": {
