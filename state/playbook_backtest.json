@@ -567,5 +567,41 @@
   ],
   "mean_before": null,
   "mean_after": 8.0
+ },
+ {
+  "at": "2026-12-17T11:58+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261210-0951.mp4",
+    "phase": "after",
+    "total": 6.25,
+    "weakest": "motion",
+    "fix": "Unify the visual style by embedding the kinetic text directly into the 3D animated scenes rather than alternating between solid dark text cards and 3D environments."
+   },
+   {
+    "reel": "growth_20261210-1307.mp4",
+    "phase": "after",
+    "total": 7.25,
+    "weakest": "motion",
+    "fix": "Incorporate smoother easing and dynamic scaling on the 3D assets to elevate visual depth and movement quality."
+   },
+   {
+    "reel": "growth_20261214-2000.mp4",
+    "phase": "after",
+    "total": 7.25,
+    "weakest": "motion",
+    "fix": "Standardize background visuals and color grading to create a cohesive, distraction-free environment for the foreground text and graphics."
+   },
+   {
+    "reel": "growth_20261216-1429.mp4",
+    "phase": "after",
+    "total": 7.5,
+    "weakest": "motion",
+    "fix": "Incorporate smooth 3D cross-dissolves and easing curves between cutaways to elevate overall motion polish."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 7.06
  }
 ]

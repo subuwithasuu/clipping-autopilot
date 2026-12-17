@@ -952,5 +952,77 @@
   },
   "fix": "Ensure all subtitle lines use uniform font weight and sizing to prevent minor visual shifts between frames.",
   "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261210-0951",
+  "style": "ref-Df7WCLIhioY",
+  "at": "2026-12-17T11:57+00:00",
+  "motion": 5.0,
+  "legibility": 8.0,
+  "composition": 6.0,
+  "polish": 6.0,
+  "total": 6.25,
+  "reasons": {
+   "motion": "The frames alternate abruptly between simple kinetic typography over dark backgrounds and 3D animated character scenes, creating a disjointed viewing experience rather than smooth, continuous animation flow.",
+   "legibility": "The bold, high-contrast all-caps typography used for the main text and subtitles is exceptionally clear and easy to read against mobile screens.",
+   "composition": "The layouts frequently switch between stark centered text cards and 3D isometric environments, lacking a unified visual grammar or consistent focal point across sequences.",
+   "polish": "The production features clean typography and decent 3D models, but the jarring transitions between text-only frames and 3D scenes make it feel like two different videos spliced together."
+  },
+  "fix": "Unify the visual style by embedding the kinetic text directly into the 3D animated scenes rather than alternating between solid dark text cards and 3D environments.",
+  "ref": "ref-Df7WCLIhioY"
+ },
+ {
+  "id": "growth_20261210-1307",
+  "style": "ref-fDetbkyuOUL8",
+  "at": "2026-12-17T11:57+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.25,
+  "reasons": {
+   "motion": "Good pace with frequent visual switches between 3D assets and text cards, though some transitions feel a bit rigid.",
+   "legibility": "Strong contrast with white text and gold highlight blocks, positioned clearly within vertical mobile bounds.",
+   "composition": "Balanced vertical layout with consistent visual hierarchy between the 3D element, small tag, and lower captions.",
+   "polish": "Clean aesthetic with unified retro-digital color palette and typography, though some asset edges feel slightly generic."
+  },
+  "fix": "Incorporate smoother easing and dynamic scaling on the 3D assets to elevate visual depth and movement quality.",
+  "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "at": "2026-12-17T11:57+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.25,
+  "reasons": {
+   "motion": "Good use of animated elements and dynamic character/object pop-ins across frames, though some cuts feel slightly abrupt.",
+   "legibility": "Clear all-caps typography with strong color contrast against backgrounds, though spacing in captions can occasionally feel cramped.",
+   "composition": "Balanced vertical layout with central focus, but background footage and overlay clutter distract slightly from the main message.",
+   "polish": "Clean overall aesthetic and consistent styling, but minor visual inconsistencies between stock backgrounds and 3D assets lower the professional finish."
+  },
+  "fix": "Standardize background visuals and color grading to create a cohesive, distraction-free environment for the foreground text and graphics.",
+  "ref": "ref-DfXWSw-B7du"
+ },
+ {
+  "id": "growth_20261216-1429",
+  "style": "ref-fDd5k6mwToFt",
+  "at": "2026-12-17T11:58+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 7.0,
+  "total": 7.5,
+  "reasons": {
+   "motion": "Good use of 3D asset rotations and dynamic text highlights, though some transitions feel abrupt rather than fluid.",
+   "legibility": "Clear sans-serif typography with high-contrast caption pills, positioned well within mobile safe zones.",
+   "composition": "Effective vertical framing with balanced 3D graphic placement above clean subtitle pills against textured backgrounds.",
+   "polish": "Consistent dark-mode aesthetic and color palette, though background lighting and asset integration could be smoother."
+  },
+  "fix": "Incorporate smooth 3D cross-dissolves and easing curves between cutaways to elevate overall motion polish.",
+  "ref": "ref-fDd5k6mwToFt"
  }
 ]

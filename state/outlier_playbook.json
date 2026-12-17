@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-16T16:18+00:00",
- "n_recipes": 161,
- "outliers_ranked": 30,
+ "generated": "2026-12-17T11:54+00:00",
+ "n_recipes": 164,
+ "outliers_ranked": 33,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 92.32,
+   "weight": 96.63,
    "example": "Airplane engine falls off, text asks who pulls the plane with timer"
   },
   {
    "item": "story_open_loop",
-   "weight": 73.81,
+   "weight": 84.7,
    "example": "two cliffs appear, text SAME DREAM pops, figures enter"
   },
   {
@@ -40,6 +40,10 @@
    "weight": 5.87
   },
   {
+   "item": "Hook > Problem > Reveal > Loop",
+   "weight": 5.62
+  },
+  {
    "item": "Hook conflict attempt payoff",
    "weight": 5.35
   },
@@ -48,45 +52,45 @@
    "weight": 5.3
   },
   {
+   "item": "hook > theft > reaction > payoff",
+   "weight": 5.27
+  },
+  {
    "item": "hook > mystery > memory > loop setup",
    "weight": 5.17
-  },
-  {
-   "item": "hook > danger > twist > payoff",
-   "weight": 5.16
-  },
-  {
-   "item": "hook > problem > proof > payoff > loop",
-   "weight": 5.0
   }
  ],
  "animation": [
   {
    "item": "Hard cuts",
-   "weight": 36.99
+   "weight": 42.62
+  },
+  {
+   "item": "None",
+   "weight": 19.73
   },
   {
    "item": "Fast cuts",
    "weight": 14.5
   },
   {
+   "item": "hard cut",
+   "weight": 13.43
+  },
+  {
    "item": "None visible",
    "weight": 11.0
   },
   {
-   "item": "None",
-   "weight": 8.49
-  },
-  {
-   "item": "hard cut",
-   "weight": 8.16
-  },
-  {
-   "item": "Hard cut",
-   "weight": 6.49
+   "item": "pop in",
+   "weight": 8.27
   }
  ],
  "format": [
+  {
+   "item": "Center vertical",
+   "weight": 10.11
+  },
   {
    "item": "Centered vertical frame",
    "weight": 9.39
@@ -104,22 +108,18 @@
    "weight": 5.64
   },
   {
-   "item": "Motivational Morning Routine Skit",
-   "weight": 5.54
-  },
-  {
-   "item": "Rapid-Fire Multi-Speaker Punchline Chain",
-   "weight": 5.44
+   "item": "Title card",
+   "weight": 5.62
   }
  ],
  "pace": [
   {
-   "item": "Fast rhythmic cuts",
-   "weight": 10.53
+   "item": "Fast cuts",
+   "weight": 15.04
   },
   {
-   "item": "Fast cuts",
-   "weight": 9.42
+   "item": "Fast rhythmic cuts",
+   "weight": 10.53
   },
   {
    "item": "Fast cut rhythm",
@@ -132,16 +132,16 @@
  ],
  "craft": [
   {
+   "item": "Clay",
+   "weight": 5.62
+  },
+  {
    "item": "Clay stop motion",
    "weight": 5.35
   },
   {
-   "item": "Paper and markers",
-   "weight": 4.65
-  },
-  {
-   "item": "Paper, cardstock",
-   "weight": 4.52
+   "item": "claymation",
+   "weight": 5.27
   }
  ],
  "psychology": {
@@ -169,8 +169,8 @@
     "weight": 5.65
    },
    {
-    "item": "Will monkey keep apple?",
-    "weight": 5.35
+    "item": "Missing carrots",
+    "weight": 5.62
    }
   ],
   "open_loop": [
@@ -179,12 +179,12 @@
     "weight": 5.87
    },
    {
-    "item": "Theft unresolved",
-    "weight": 5.35
+    "item": "Will they eat?",
+    "weight": 5.62
    },
    {
-    "item": "what happens on that day",
-    "weight": 5.17
+    "item": "Theft unresolved",
+    "weight": 5.35
    }
   ],
   "payoff_timing": [
@@ -207,12 +207,12 @@
     "weight": 6.87
    },
    {
-    "item": "Visual surprise",
-    "weight": 5.49
+    "item": "Seamless loop",
+    "weight": 5.62
    },
    {
-    "item": "Loopable action",
-    "weight": 5.35
+    "item": "Visual surprise",
+    "weight": 5.49
    }
   ],
   "social_proof": [
@@ -222,7 +222,7 @@
    },
    {
     "item": "viral view count",
-    "weight": 9.81
+    "weight": 15.07
    },
    {
     "item": "Viral view count",
@@ -235,23 +235,23 @@
     "weight": 5.87
    },
    {
-    "item": "Funny animal antics",
-    "weight": 5.35
+    "item": "Adorable animals",
+    "weight": 5.62
    },
    {
-    "item": "unique world concept",
-    "weight": 5.17
+    "item": "Funny animal antics",
+    "weight": 5.35
    }
   ]
  },
  "rules": [
-  "Start with curiosity gap plus specific number in first two seconds.",
-  "Use hard cuts every one to two seconds.",
-  "Keep centered vertical frame with all-caps tracked text overlay.",
-  "Follow hook > tension > payoff, resolving before final second.",
-  "Open a loop in the hook; close at payoff.",
-  "Use exact numbers and frame loss to trigger regret avoidance.",
-  "Address a specific identity so viewers self-select and stay.",
-  "Match final frame to first for seamless looping."
+  "Open with a high-weight curiosity gap or story open loop that creates an immediate psychological tension requiring a resolution.",
+  "Structure the script as Hook > Escalation > Climax > Resolution > Seamless Loop to maximize retention and replayability.",
+  "Use hard, fast rhythmic cuts to maintain a high-energy pace and prevent viewer drop-off.",
+  "Center all primary action and text in a vertical frame using all-caps tracked typography for maximum mobile readability.",
+  "Delay the payoff until the final seconds of the clip to force the viewer to watch the entire duration.",
+  "Implement visual contrast and sudden 'pop-in' animations to trigger fascination and maintain visual stimulation.",
+  "Leverage loss aversion or regret avoidance in the hook to increase the perceived cost of scrolling past.",
+  "Use specific, concrete visual prompts rather than abstract concepts to bridge the curiosity gap quickly."
  ]
 }
