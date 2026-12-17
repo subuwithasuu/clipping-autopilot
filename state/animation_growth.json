@@ -319,27 +319,58 @@
  },
  "https://www.youtube.com/shorts/UE-GiVaeS_c": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/zg-clhoO3HQ": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/pIGDRClxS_w": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 4
+  "status": "built",
+  "slug": "piggy_bank_inflate",
+  "score": 8.0,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/3FEL6T9ojhc": {
   "status": "failed",
-  "why": "nothing moves",
-  "tries": 4
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/3VMOZK0uzzg": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
+ },
+ "https://www.youtube.com/shorts/4cG24Mrxe8s": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/ZAKjdyVaYLQ": {
+  "status": "failed",
+  "why": "vision score 5.0 < 7.0: replace the placeholder map texture with a detailed relief map style matching the reference and increase typography scale/contrast",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/Wgm4sMAXsEo": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/dNUhFHIfvDc": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/YvAFncPRNwA": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/VMcyP5tyq_k": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
  }
 }
