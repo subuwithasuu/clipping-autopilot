@@ -346,29 +346,55 @@
  "https://www.youtube.com/shorts/4cG24Mrxe8s": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/ZAKjdyVaYLQ": {
   "status": "failed",
-  "why": "vision score 5.0 < 7.0: replace the placeholder map texture with a detailed relief map style matching the reference and increase typography scale/contrast",
-  "tries": 4
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/Wgm4sMAXsEo": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/dNUhFHIfvDc": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/YvAFncPRNwA": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 3
+  "why": "vision score 6.3 < 7.0: Remove the placeholder text 'TEST HEADLINE' and 'ITEM 0-3', replace them with actual content, and refine the glowing box alignment with the grid.",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/VMcyP5tyq_k": {
+  "status": "failed",
+  "why": "vision score 5.3 < 7.0: Add clear numerical count labels and align the tracking dot/indicator directly with the bar's current value instead of a floating dot. | vision score 6.3 < 7.0: Remove the placeholder 'TEST HEADLINE KICKER' and 'ITEM 0/1/2' text, and style the container and progress bars to match the clean, modern UI aesthetic of the viral reference.",
+  "tries": 6
+ },
+ "https://www.youtube.com/shorts/fO6r2OzCnxQ": {
+  "status": "built",
+  "slug": "tax_safe_scroll",
+  "score": 7.7,
+  "model": "openrouter/None"
+ },
+ "outlier-recipes": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 9
+ },
+ "style-bible": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 6
+ },
+ "https://www.youtube.com/shorts/FU2Gkq_dDVI": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
+ },
+ "https://www.youtube.com/shorts/4F-XwPa0FQQ": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 1
