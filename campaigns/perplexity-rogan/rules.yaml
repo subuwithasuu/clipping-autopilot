@@ -1,0 +1,84 @@
+campaign:
+  name: Perplexity Rohith x Joe Rogan
+  url: https://contentrewards.com/c/campaigns/cad69b79-88cc-40b8-a23d-d8d5aa7165e7
+  joined_on: '2026-12-18'
+  approved_by_owner: true
+  created_by: cr_helper rules (Gemini) - check once
+creator:
+  name: Perplexity AI
+  about: Perplexity is an AI answer engine. People ask it anything and get a real answer. Joe Rogan and the Ecomm Cowboy hosts
+    use it on their shows.
+  names:
+  - Perplexity Rohith x Joe Rogan
+  - Perplexity AI
+  - Perplexity
+format:
+  allowed_layouts:
+  - speaker_full
+  - speaker_card
+  - pip
+  - split
+  face_min_share: 0.65
+  notes: 'Brief (Clip Farm Google Doc): use ONLY the provided clips (13 JRE + Ecomm Cowboy clips on Dropbox); keep the question,
+    the Perplexity moment and the answer fully visible and uncropped (clips 2, 8, 12: Perplexity not on screen, show the question
+    only); overlays minimal, no watermark, no socials tag; caption written by us, relevant to the video, must contain the
+    word Perplexity plus a ''gotta try this'' CTA; 40%+ views from US; trim allowed, original audio kept.'
+payout:
+  rate_per_1k_views_usd: 2.0
+  budget_total_usd: 15763.0
+  budget_left_usd: 10810.0
+  min_payout_usd: 3.0
+  max_payout_per_clip_usd: 250.0
+  pays_countries:
+  - United States
+sources:
+  video_list: []
+  provided_files:
+  - https://www.dropbox.com/scl/fo/g6nof0um3pwc5bhxtvsn7/AK-mLwyknUi3TzCo4wA4uDo?rlkey=cndxhc75dlalqnniv8xznguie&st=8w79ayhu&dl=0
+  - https://www.dropbox.com/scl/fi/3eic3su2jhtuq8sffin4w/1.-Bob-Gymlan-Could-you-fight-a-160-pound-cougar.mp4?rlkey=bw4l8ldv8kiez46i4ctfggbud&st=ksqfb6lv&dl=0
+  - https://www.dropbox.com/scl/fi/jyovulujywhl5pv8j8zht/2.-Derek-More-Plates-More-Dates-Within-five-seconds-it-gives-me-a-better-answer.mp4?rlkey=lj5542bo7n3c4qc49p3mnkxv2&st=vkpxckbr&dl=0
+  - https://www.dropbox.com/scl/fi/ks469b0jkc60vgh7op520/3.-Gary-Sinise-Post-9-11-veteran-suicides-vs-combat-deaths.mp4?rlkey=p7uf7be86xwkahe76klk16gwu&st=g4p4hq1n&dl=0
+  - https://www.dropbox.com/scl/fi/l0o0m32hp4xlvcslrjsze/4.-Bobby-Lee-Which-country-has-the-most-serial-killers.mp4?rlkey=xncu6qw8em440sj33r5x9sro2&st=u6yj6bwy&dl=0
+  - https://www.dropbox.com/scl/fi/hfw076iqoz81evyj41pob/5.-Kenneth-Lacovara-Jurassic-Park-Velociraptor-is-really-Deinonychus.mp4?rlkey=lziq4is0qf0skc3386pnu0cw2&st=ip0imd3d&dl=0
+  - https://www.dropbox.com/scl/fi/e6mcpvhf4ovtw1h7794ve/6.-Taylor-McMahon-How-long-it-took-90-of-Native-Americans-to-die-from-disease.mp4?rlkey=krc4u6zf9ox09oufe6gatjwcc&st=ndxggyul&dl=0
+  - https://www.dropbox.com/scl/fi/7o8yomkai8p2cxwh0tvoh/7.-Jocko-Willink-How-many-Americans-are-on-Ozempic-GLP-1s.mp4?rlkey=o0xf4u00j5nvv8ql5wzutcgz1&st=z3rnjq7q&dl=0
+  - https://www.dropbox.com/scl/fi/2arwtfkod3msidweuwe1o/8.-Derek-More-Plates-More-Dates-Joe-explains-Perplexity-Computer.mp4?rlkey=0ql7j2mapfbulp8eytj0mqrcf&st=wspoclb7&dl=0
+  - https://www.dropbox.com/scl/fi/t1a4xew8k3kyaclxdniel/9.-Sam-Tripoli-Eddie-Bravo-More-cemetery-land-in-the-US-than-Rhode-Island.mp4?rlkey=bj8epza0fonl9plvuwkdtty7u&st=k9syiuef&dl=0
+  - https://www.dropbox.com/scl/fi/ascgtgabca3cod38ixme4/10.-Protect-Our-Parks-18-Deportations-under-Biden-vs-Obama-vs-Trump.mp4?rlkey=rl3wuzp396enlpoud3xq2sogh&st=gscaaiks&dl=0
+  - https://www.dropbox.com/scl/fi/vl7qvvbyc4p023rbmvlqe/11.-Sam-Tripoli-Eddie-Bravo-How-big-are-the-Paris-catacombs.mp4?rlkey=rkau9tinv0fp4hpfwqbti38op&st=43kwhgjz&dl=0
+  - https://www.dropbox.com/scl/fi/oiydzi958f9t9o76s13d8/12.-Deric-Poston-Ehsan-Ahmad-You-re-better-off-just-pressing-Perplexity.mp4?rlkey=4mvgkuxp8jp6kryhpovooqmy1&st=20fknac8&dl=0
+  - https://www.dropbox.com/scl/fi/44janx2h6cpu4ev9w5vos/13.-Protect-Our-Parks-18-Is-the-Ark-of-the-Covenant-in-Ethiopia.mp4?rlkey=819wdi13wfadu98xhumhkmh5o&st=q0tcp2gb&dl=0
+  - https://docs.google.com/document/d/1KkyBibUanjdisTufWGCOBkwMJEyq6Rer0_iVJskLdZA/edit?usp=sharing
+  authorising_text: Download the clips. Edit them well. Get paid for every view.
+  only_provided: true
+platforms_allowed:
+- Instagram Reels
+- YouTube Shorts
+workflow:
+  drafts_need_preapproval: false
+  submit_link_after_posting: true
+audience:
+  target: US / tier-1 viewers
+clip:
+  min_seconds: 15
+  max_seconds: 60
+  required_mentions:
+  - Perplexity
+  required_hashtags: []
+  caption_style: Caption must be relevant to the clip, in English, explicitly include 'Perplexity', and feature a CTA pushing
+    viewers to try it out (e.g., 'gotta try this'). Must be placed in the caption itself, not in comments.
+  banned_styles:
+  - watermarks
+  - socials tag
+  - fake screen recordings of the app
+  - un-edited clips
+  - clips outside this brief
+  - cutting out the Perplexity moment
+  hook_styles_allowed:
+  - cold_open
+  - bold_line
+  - open_loop
+  caption_cta: gotta try this
+questions_for_owner:
+- The brief doc table contains placeholder text ('LINK') for the source videos instead of actual URLs. Where can the source
+  video links be accessed?

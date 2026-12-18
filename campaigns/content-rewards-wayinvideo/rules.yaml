@@ -1,0 +1,56 @@
+status: paused   # 2026-12-18: brief needs a talking-head video of the owner + his own referral links (not automatable); owner to decide
+campaign:
+  name: Content Rewards x WayinVideo UGC
+  url: https://contentrewards.com/c/campaigns/72dee9ef-6d23-46b4-b3d7-f5ff07e0a741
+  joined_on: '2026-12-18'
+  approved_by_owner: true
+  created_by: cr_helper rules (Gemini) - check once
+creator:
+  name: Content Rewards x WayinVideo
+  about: ''
+  names:
+  - Content Rewards
+  - WayinVideo
+format:
+  allowed_layouts:
+  - speaker_full
+  - speaker_card
+  - pip
+  face_min_share: 0.6
+  notes: 'Create a talking-head video showing how WayinVideo and Content Rewards work together: discover campaigns,
+    create clips, publish, and submit for rewards. Clearly demonstrate both platforms’ value. Ask viewers to comment
+    a keyword, then send a DM containing your own referral links for both platforms.'
+payout:
+  rate_per_1k_views_usd: 4.0
+  budget_total_usd: 10000.0
+  budget_left_usd: 7170.0
+  min_payout_usd: 4.0
+  max_payout_per_clip_usd: 300.0
+  pays_countries: []
+sources:
+  video_list: []
+  provided_files: []
+  authorising_text: Create UGC videos featuring both Content Rewards and WayinVideo and get paid for your views.
+platforms_allowed:
+- TikTok
+- Instagram
+workflow:
+  drafts_need_preapproval: false
+  submit_link_after_posting: true
+audience:
+  target: US / tier-1 viewers
+clip:
+  min_seconds: 15
+  max_seconds: 90
+  required_mentions: []
+  required_hashtags: []
+  caption_style: ''
+  banned_styles: []
+  hook_styles_allowed:
+  - cold_open
+  - bold_line
+  - open_loop
+questions_for_owner:
+- Are there source videos provided, or does this campaign require recording original UGC talking-head footage?
+- What are the required minimum and maximum video lengths?
+status: paused
