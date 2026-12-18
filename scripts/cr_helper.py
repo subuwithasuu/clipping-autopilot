@@ -169,6 +169,11 @@ def cmd_submit(headless: bool) -> int:
             SUBMIT_Q.write_text(json.dumps(q, indent=1))
             log("LOGIN needed (run --login)"); return 2
         for x in todo:
+            if (now - datetime.fromisoformat(x["posted_at"].replace("Z", "+00:00"))).total_seconds() > 28 * 60 \
+                    and not x.get("submitted"):
+                x["status"] = "expired"      # Content Rewards only takes a link within 30 min of posting; retrying is pointless
+                log(f"{x['id']}: expired (>28 min since posting), not submitted")
+                continue
             res = submit_one(page, x)
             x.setdefault("submitted", {}).update(res)
             bad = {k: v for k, v in x["submitted"].items() if not str(v).startswith(("ok", "exists"))}
