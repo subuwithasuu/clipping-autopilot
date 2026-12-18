@@ -27,12 +27,13 @@ payout:
   max_payout_per_clip_usd: 250.0
   pays_countries: []
 sources:
-  video_list: []
+  video_list:
+  - https://www.youtube.com/watch?v=syBO69j5SjI
   provided_files:
   - 32242EB7-D6C1-4C7C-A19E-388A0D1FAE8B.jpeg
   authorising_text: Clip our Shark Tank episode and get paid $1.50 per 1,000 views!
-  note: '2026-12-18: the campaign page gives NO source video (only a logo JPEG). Owner/campaign must supply the episode footage
-    link; do not invent one. Until video_list has a link, produce.py skips Parrot.'
+  note: '2026-12-18: campaign page gives no video. Source = full Parrot segment (Shark Tank Global, S17E18, 11 min). Owner
+    approved in chat. Never name Shark Tank/ABC in captions or on-screen text.'
 platforms_allowed:
 - Instagram
 - YouTube
