@@ -12,6 +12,8 @@ def audit() -> list[dict]:
     sub, err = {}, {}
     for x in q:
         for p, u in x["links"].items():
+            if x.get("status") == "expired":          # past the 30-min window: unrecoverable, not actionable
+                sub[u] = "expired"; continue
             st = str((x.get("submitted") or {}).get(p, ""))
             (err if st.startswith("error") or not st else sub)[u] = st[:60]
     seen, out = set(), []
