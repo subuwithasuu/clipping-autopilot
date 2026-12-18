@@ -286,9 +286,7 @@ def main() -> int:
             step("export_cr_session", lambda: (sh([PY, "scripts/export_cr_session.py"]).stdout.strip() or "failed")[:120], res)
     if sw.get("posting") and not arm:
         step("post_and_submit", post_and_submit, res)
-        if browser_ok:                                  # Content Rewards browser job: only 17:00-04:00 IST
-            step("drafts", drafts, res)
-    if sw.get("youtube_studio_upload") and browser_ok:        # owner-approved (AGENTS.md): dedicated real-Chrome profile ~/.cliphelper-chrome, logged in once by the owner
+    if sw.get("youtube_studio_upload") and browser_ok:        # runs right after posting; each YT link is submitted inside backfill (30-min rule); owner-approved (AGENTS.md): dedicated real-Chrome profile ~/.cliphelper-chrome, logged in once by the owner
         def yt_backfill():
             import youtube_upload
             try:
@@ -296,6 +294,8 @@ def main() -> int:
             finally:
                 youtube_upload.stop_chrome()
         step("youtube_backfill", yt_backfill, res)
+    if sw.get("posting") and not arm and browser_ok:
+        step("drafts", drafts, res)                     # Content Rewards browser job: only 17:00-04:00 IST
     if browser_ok:                                                      # owner's reference reels: download new links with the Mac's own IP (cloud IPs get bot checks), the cloud analyses them
         step("ref_fetch", lambda: (sh([PY, "scripts/ref_intake.py", "fetch"], timeout=900).stdout.strip().splitlines() or ["-"])[-1][:160], res)
     step("ref_analyse", lambda: (sh([PY, "scripts/ref_intake.py", "run"], timeout=2400, env={**os.environ, "REF_INBOX_ONLY": "1", "REF_BATCH": "15"}).stdout.strip().splitlines() or ["-"])[-1][:160], res)   # learning loop: downloaded reels -> notes/recipes (JSON only)

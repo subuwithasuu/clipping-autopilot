@@ -53,6 +53,8 @@ def record(x: dict, link: str) -> None:
     sq.append({"id": x["id"] + "_yt", "campaign": x["campaign"], "hook": x.get("hook", ""), "caption": x["caption"], "links": {"youtube": link},
                "posted_at": stamp, "status": "pending"})
     (STATE / "submit_queue.json").write_text(json.dumps(sq, indent=1))
+    # Content Rewards takes a link only within 30 min of posting: submit this one NOW, not at the end of the batch.
+    subprocess.run([PY, str(ROOT / "scripts" / "cr_helper.py"), "submit"], cwd=ROOT, timeout=900)
 
 
 def main() -> int:

@@ -7,7 +7,7 @@ import bpy
 
 ROOT = os.path.expanduser("~/pro edit/clipping-autopilot")
 OUT = os.path.join(ROOT, "work", "assets3d", "scenes")
-YAW = {"city": 20, "skyline": 150, "office": 0, "server": 40, "factory": 60, "stage": 200, "space": 0, "circuit": 100}   # degrees, tuned by eye
+YAW = {"vault": 0, "city": 20, "skyline": 150, "office": 0, "server": 40, "factory": 60, "stage": 200, "space": 0, "circuit": 100}   # degrees, tuned by eye
 
 
 def render(name):
