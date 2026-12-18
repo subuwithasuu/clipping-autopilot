@@ -14,11 +14,12 @@ formats:
   name: Talking head with full-screen explainer cutaways
   trend_score: 1.0
   source: seed
-  last_seen: '2026-12-13'
+  last_seen: '2026-12-18'
   when: the speaker explains a mechanism, process, or numbers
   recipe: speaker_full most of the time; each concept gets a 1.5-3s graphic_full (flow, compare, stat) while the
     voice continues; never more than 8s without a visual change
   evidence:
+  - https://www.youtube.com/shorts/2EYto4FTWZ8
   - https://www.youtube.com/shorts/Gyo9v-AcYLk
   - https://www.youtube.com/shorts/zg-clhoO3HQ
   - https://www.youtube.com/shorts/oXDRgJ-Yne8
@@ -26,9 +27,59 @@ formats:
   - https://www.youtube.com/shorts/k-vO0dfW1ic
   - https://www.youtube.com/shorts/rGs_UyfJ5nA
   - https://www.youtube.com/shorts/3FEL6T9ojhc
+- id: headline_banner
+  name: Persistent headline banner
+  trend_score: 1.0
+  source: web
+  added: 2026-11-29
+  last_seen: '2026-12-18'
+  when: story or opinion clips where context helps a viewer who lands mid-clip
+  recipe: speaker_full for the whole clip with a speaker_card pinned at the top (below the top 12% safe zone) holding
+    one bold POV/headline line; captions as usual; graphic beats keep the banner visible
+  evidence:
+  - https://www.youtube.com/shorts/RV-m6Okdy8Q
+  - https://www.youtube.com/shorts/L25rG67lqDc
+  - https://www.youtube.com/shorts/oLAel4v_t1E
+  - https://www.youtube.com/shorts/oXDRgJ-Yne8
+  - https://www.youtube.com/shorts/oXDRgJ-Yne8
+  - https://www.youtube.com/shorts/OhkN-53BS_4
+  - https://www.youtube.com/shorts/pIGDRClxS_w
+- id: emotional_podcast_montage
+  name: Podcast B-Roll Intercut
+  trend_score: 1.0
+  source: trend_scout
+  added: '2026-12-10'
+  last_seen: '2026-12-18'
+  when: When sharing vulnerable personal stories, emotional revelations, or motivational podcast moments.
+  recipe: speaker_full for 2 seconds followed by alternating graphic_full cinematic clips and speaker_full studio
+    shots every 2-3 seconds.
+  evidence:
+  - https://www.youtube.com/shorts/qbfoXu4wK70
+  - https://www.youtube.com/shorts/Ox7Saq6KMlU
+  - https://www.youtube.com/shorts/k-vO0dfW1ic
+  - https://www.youtube.com/shorts/NsDJCBVY-9E
+  - https://www.youtube.com/shorts/3MriUymKN2A
+  - https://www.youtube.com/shorts/-L-X8yP-_wk
+  - https://www.youtube.com/shorts/k-vO0dfW1ic
+  - https://www.youtube.com/shorts/NsDJCBVY-9E
+- id: split_screen_reaction
+  name: Split Screen Media Breakdown and Reaction
+  trend_score: 1.0
+  source: trend_scout
+  added: '2026-12-13'
+  last_seen: '2026-12-18'
+  when: Use when reacting to, analyzing, or commenting on external media clips, AI demonstrations, or viral video
+    clips in real time.
+  recipe: split for the whole clip with the top screen showing reference footage and bottom screen showing speaker_full
+    commentary.
+  evidence:
+  - https://www.youtube.com/shorts/u6nDxtxO5kg
+  - https://www.youtube.com/shorts/0dTrXDejJUo
+  - https://www.youtube.com/shorts/KxxhFOALQ3w
+  - https://www.youtube.com/shorts/M_gGDYah6QA
 - id: animated_visual_metaphors
   name: Podcast Interview with Animated Visual Metaphors
-  trend_score: 1.0
+  trend_score: 0.848
   source: trend_scout
   added: '2026-12-05'
   last_seen: '2026-12-13'
@@ -40,60 +91,9 @@ formats:
   - https://www.youtube.com/shorts/k-vO0dfW1ic
   - https://www.youtube.com/shorts/KcOT-86gw-U
   - https://www.youtube.com/shorts/zg-clhoO3HQ
-- id: headline_banner
-  name: Persistent headline banner
-  trend_score: 1.0
-  source: web
-  added: 2026-11-29
-  last_seen: '2026-12-13'
-  when: story or opinion clips where context helps a viewer who lands mid-clip
-  recipe: speaker_full for the whole clip with a speaker_card pinned at the top (below the top 12% safe zone) holding
-    one bold POV/headline line; captions as usual; graphic beats keep the banner visible
-  evidence:
-  - https://www.youtube.com/shorts/oXDRgJ-Yne8
-  - https://www.youtube.com/shorts/oXDRgJ-Yne8
-  - https://www.youtube.com/shorts/OhkN-53BS_4
-  - https://www.youtube.com/shorts/pIGDRClxS_w
-- id: emotional_podcast_montage
-  name: Podcast B-Roll Intercut
-  trend_score: 1.0
-  source: trend_scout
-  added: '2026-12-10'
-  last_seen: '2026-12-13'
-  when: When sharing vulnerable personal stories, emotional revelations, or motivational podcast moments.
-  recipe: speaker_full for 2 seconds followed by alternating graphic_full cinematic clips and speaker_full studio
-    shots every 2-3 seconds.
-  evidence:
-  - https://www.youtube.com/shorts/k-vO0dfW1ic
-  - https://www.youtube.com/shorts/NsDJCBVY-9E
-  - https://www.youtube.com/shorts/MuZyJBkxp5U
-- id: split_screen_reaction
-  name: Split Screen Media Breakdown and Reaction
-  trend_score: 0.95
-  source: trend_scout
-  added: '2026-12-13'
-  last_seen: '2026-12-13'
-  when: Use when reacting to, analyzing, or commenting on external media clips, AI demonstrations, or viral video
-    clips in real time.
-  recipe: split for the whole clip with the top screen showing reference footage and bottom screen showing speaker_full
-    commentary.
-  evidence:
-  - https://www.youtube.com/shorts/0dTrXDejJUo
-  - https://www.youtube.com/shorts/KxxhFOALQ3w
-  - https://www.youtube.com/shorts/M_gGDYah6QA
-- id: split_info_panel
-  name: Split screen info panel
-  trend_score: 0.906
-  source: seed
-  when: only if the campaign requires the face on screen at all times, or two things must be seen together
-  recipe: split for the whole clip; panel beats every 2-3s
-  last_seen: '2026-12-10'
-  evidence:
-  - https://www.youtube.com/shorts/QU7iAcUF2Ko
-  - https://www.youtube.com/shorts/QU7iAcUF2Ko
 - id: rapid_punchline_chain
   name: Rapid-Fire Multi-Speaker Punchline Chain
-  trend_score: 0.871
+  trend_score: 0.738
   source: trend_scout
   added: '2026-12-05'
   last_seen: '2026-12-13'
@@ -103,18 +103,16 @@ formats:
   - https://www.youtube.com/shorts/AIrRuwFM0vw
   - https://www.youtube.com/shorts/RV-m6Okdy8Q
   - https://www.youtube.com/shorts/8FXK3Rm_V1Y
-- id: product_visual_breakdown
-  name: Product Visual Breakdown
-  trend_score: 0.65
-  source: trend_scout
-  added: '2026-12-13'
-  last_seen: '2026-12-13'
-  when: Use when analyzing innovative engineering, physical architecture, or product designs that require fast-paced
-    technical b-roll and visual callouts.
-  recipe: graphic_full opening followed by speaker_card, alternating with split screen B-roll and fast kinetic_text
-    highlighting key features.
+- id: split_info_panel
+  name: Split screen info panel
+  trend_score: 0.719
+  source: seed
+  when: only if the campaign requires the face on screen at all times, or two things must be seen together
+  recipe: split for the whole clip; panel beats every 2-3s
+  last_seen: '2026-12-10'
   evidence:
-  - https://www.youtube.com/shorts/PHjFvM5KtQw
+  - https://www.youtube.com/shorts/QU7iAcUF2Ko
+  - https://www.youtube.com/shorts/QU7iAcUF2Ko
 - id: pip_breakdown
   name: Graphic breakdown with speaker in picture-in-picture
   trend_score: 0.6
@@ -129,9 +127,21 @@ formats:
   when: the clip contains a surprising number or money figure
   recipe: open with graphic_full of the number (odometer) for 1.5s, then speaker_full saying it; repeat the number
     as a speaker_card when it is mentioned again
+- id: product_visual_breakdown
+  name: Product Visual Breakdown
+  trend_score: 0.551
+  source: trend_scout
+  added: '2026-12-13'
+  last_seen: '2026-12-13'
+  when: Use when analyzing innovative engineering, physical architecture, or product designs that require fast-paced
+    technical b-roll and visual callouts.
+  recipe: graphic_full opening followed by speaker_card, alternating with split screen B-roll and fast kinetic_text
+    highlighting key features.
+  evidence:
+  - https://www.youtube.com/shorts/PHjFvM5KtQw
 - id: conspiracy_rant_broll
   name: Podcast conspiracy rant with b-roll insert
-  trend_score: 0.589
+  trend_score: 0.467
   source: trend_scout
   added: '2026-12-10'
   last_seen: '2026-12-10'
@@ -142,7 +152,7 @@ formats:
   - https://www.youtube.com/shorts/OhkN-53BS_4
 - id: hook_kinetic_then_face
   name: Kinetic hook, then face
-  trend_score: 0.287
+  trend_score: 0.228
   source: seed
   last_seen: 2026-11-29
   when: any clip with a strong one-line hook
@@ -150,7 +160,7 @@ formats:
     beat when a number, list or contrast is said; last 2s speaker_full on the loop line
 - id: tiny_text_zoom_hook
   name: Small text zoom hook
-  trend_score: 0.108
+  trend_score: 0.086
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29
@@ -159,7 +169,7 @@ formats:
     then speaker_full; normal cutaways after
 - id: question_title_open
   name: Big question title open
-  trend_score: 0.108
+  trend_score: 0.086
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29
@@ -168,7 +178,7 @@ formats:
     graphic_full beats on each reason; end speaker_full on the answer line
 - id: score_meter
   name: Score meter that moves
-  trend_score: 0.108
+  trend_score: 0.086
   source: web
   added: 2026-11-29
   last_seen: 2026-11-29
