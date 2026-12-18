@@ -296,6 +296,14 @@ def run_checks(local: bool) -> list[dict]:
         if age > 36:
             add("scout-stale", "you", "Campaign scout has not produced a ranking for over 36 hours", f"newest ranking is {age:.0f} h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
                 "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked")
+    def trends_fresh():
+        """Instagram trend viewing silently stopped Dec 5-18 (short Mac mode skipped it): its status stamp older than 10 days -> issue."""
+        f = ROOT / "state" / "ig_status.json"
+        at = datetime.fromisoformat(json.loads(f.read_text()).get("at", "2000-01-01T00:00+00:00")) if f.exists() else None
+        age = (now - at).total_seconds() / 86400 if at else 9999
+        if age > 10:
+            add("ig-trends-stale", "auto", f"Instagram trend pass has not run for {age:.0f} days", "state/ig_status.json is old: scripts/ig_trends.py is not running on the Mac (mac_helper step ig_trends)",
+                "Mac helper must be open in the window; check ~/Library/Logs/clipping-helper.log for ig_trends lines")
     def unsubmitted():
         """Every posted link must be submitted to Content Rewards (owner saw 242 views / 3 submissions vs far more posted)."""
         sys.path.insert(0, str(ROOT / "scripts"))
@@ -306,6 +314,7 @@ def run_checks(local: bool) -> list[dict]:
                 "; ".join(f"{m['campaign']}/{m['clip']} {m['platform']} ({m['why']})" for m in miss[:8]),
                 "Mac window: `.venv/bin/python scripts/cr_helper.py submit` inside 17:00-04:00 IST, or confirm on the CR Submissions page that they were submitted by hand")
     guard("scout", scout_fresh)
+    guard("ig_trends", trends_fresh)
     guard("unsubmitted", unsubmitted)
     guard("backlog", posting_backlog)
     if local:

@@ -57,18 +57,25 @@ def problems() -> list[dict]:
         # recompute "joined" now: the ranking can predate a join (Dulude kept alerting after it was joined)
         joined = [f.parent.name for f in (ROOT / "campaigns").glob("*/rules.yaml") if not f.parent.name.startswith("_")]
         ranked = json.loads(rk[-1].read_text())
+        pf_ = ROOT / "config" / "campaign_picks.json"
+        picks = json.loads(pf_.read_text()) if pf_.exists() else {"picks": [], "skip": []}
         joined_names = [n.lower() for f in (ROOT / "campaigns").glob("*/rules.yaml") if not f.parent.name.startswith("_")
                         for n in (yaml.safe_load(f.read_text()).get("creator", {}).get("names") or []) if len(n) > 3]
-        for c in ranked[:25]:
+        for c in sorted(ranked[:40], key=lambda x: x["slug"] not in picks["picks"]):
             if any(j in c["slug"] for j in joined) or any(n in c["title"].lower() for n in joined_names):
                 continue                     # already ours (dir name or creator names from rules.yaml)
+            if c["slug"] in picks["skip"]:
+                continue
+            is_pick = c["slug"] in picks["picks"]
+            if picks["picks"] and not is_pick:
+                continue                     # owner chose exactly which campaigns to join: no other join mails
             pf = (c.get("parts") or {}).get("fit", 0)
             trending = any("rising topic" in w for w in c.get("why", []))
             # owner 2026-12-18: also mail UNDERRATED campaigns (high score, few clippers, real budget) even when off-niche
             underrated = c.get("score", 0) >= 15 and (c.get("clippers") or 999) <= 80 and c.get("left", 0) >= 2000
-            if not underrated and (pf < 0.6 or (pf < 0.8 and not trending)):
+            if not is_pick and not underrated and (pf < 0.6 or (pf < 0.8 and not trending)):
                 continue                     # otherwise only strong niche fit or a rising topic: no noise
-            if sum(1 for o in out if o["id"].startswith("join-")) >= 3:
+            if not is_pick and sum(1 for o in out if o["id"].startswith("join-")) >= 3:
                 break                        # at most 3 join mails per run
             active = 0                           # owner 2026-12-18: a campaign >=90% spent, or gone from Discover, no longer uses a slot
             for f in (ROOT / "campaigns").glob("*/rules.yaml"):
@@ -77,9 +84,9 @@ def problems() -> list[dict]:
                 nm = [n.lower() for n in (yaml.safe_load(f.read_text()).get("creator", {}).get("names") or [])]
                 if any(any(n in x["title"].lower() for n in nm) and x.get("left_frac", 1) >= 0.10 for x in ranked):
                     active += 1
-            if active >= 5:                      # capacity: max 5 campaigns that still have budget
+            if active >= 5 and not is_pick:      # capacity: max 5 campaigns that still have budget
                 break
-            if c.get("score", 0) >= 10 and not c.get("joined") and not c.get("opportunity_only"):
+            if (is_pick or c.get("score", 0) >= 10) and not c.get("joined") and not c.get("opportunity_only"):
                 p = c.get("parts") or {}
                 out.append({"id": f"join-{c['slug']}", "title": f"New campaign: {c['title'][:60]} ({c.get('rate_text')}, ${c.get('left', 0):,.0f} left)",
                             "detail": f"{c.get('rate_text')} per 1K, ${c.get('left', 0):,.0f} left, {c.get('clippers')} "
