@@ -69,6 +69,16 @@ class SkipYT(Exception):
     pass
 
 
+def fb_allowed(campaign: str) -> bool:
+    """Campaign rules list the allowed platforms; Facebook is skipped when the list exists and does not name it (Perplexity: IG/YT/TikTok only)."""
+    f = ROOT / "campaigns" / campaign / "rules.yaml"
+    try:
+        pl = (yaml.safe_load(f.read_text()).get("platforms_allowed") or []) if f.exists() else []
+    except Exception:  # noqa: BLE001
+        pl = []
+    return not pl or any("facebook" in str(x).lower() for x in pl)
+
+
 def post_meta(item: dict) -> dict:
     rel = "clips" if item["kind"] == "campaign" else "growth"
     work = ROOT / "work" / "release"
@@ -129,7 +139,7 @@ def main() -> int:
         if last and now - last < timedelta(minutes=cfg["schedule"]["min_gap_minutes"]):
             print(json.dumps({"nothing_due": True, "why": "min gap"})); return 0
     raw = load(STATE / "post_queue.json", [])      # a clip posted with Facebook only (Instagram failed): retry Instagram alone, max 2 times
-    fix = next((x for x in raw if x.get("status") == "posted" and ("instagram" not in x.get("links", {}) or "facebook" not in x.get("links", {})) and x.get("ig_tries", 0) < 3), None)
+    fix = next((x for x in raw if x.get("status") == "posted" and ("instagram" not in x.get("links", {}) or ("facebook" not in x.get("links", {}) and fb_allowed(x.get("campaign", "")))) and x.get("ig_tries", 0) < 3), None)
     if fix and not a.dry_run:
         fix["ig_tries"] = fix.get("ig_tries", 0) + 1
         miss = "instagram" if "instagram" not in fix.get("links", {}) else "facebook"     # retry the missing platform alone
@@ -162,6 +172,8 @@ def main() -> int:
         print(json.dumps({"nothing_due": True, "why": "queues empty"})); return 0
     if a.dry_run:
         print(json.dumps({"would_post": item["id"], "campaign": item["campaign"]})); return 0
+    if item["kind"] == "campaign" and not fb_allowed(item["campaign"]):
+        item["only"] = "ig"                 # this campaign does not allow Facebook
     links = post_meta(item)
     if not links:                           # the post workflow failed (e.g. Instagram rejected the file): NOT posted. Retry next tick, give up after 2.
         qf = STATE / ("post_queue.json" if item["kind"] == "campaign" else "growth_queue.json")

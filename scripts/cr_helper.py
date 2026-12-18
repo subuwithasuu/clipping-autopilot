@@ -116,8 +116,16 @@ def login() -> int:
 def submit_one(page, item: dict) -> dict:
     """Submit each live URL of one posted clip. Returns {url: "ok"|"exists"|"error: ..."}."""
     results = {}
-    page.goto(f"{BASE}/c/drafts", wait_until="domcontentloaded")
-    human_pause(3, 5)
+    direct = None                       # campaigns without draft pre-approval: "Submit clip" on the campaign page opens the same link dialog
+    try:
+        import yaml
+        rf = yaml.safe_load((ROOT / "campaigns" / item["campaign"] / "rules.yaml").read_text())
+        if not (rf.get("workflow") or {}).get("drafts_need_preapproval") and (rf.get("campaign") or {}).get("url"):
+            direct = rf["campaign"]["url"]
+    except Exception:  # noqa: BLE001
+        pass
+    page.goto(direct or f"{BASE}/c/drafts", wait_until="domcontentloaded")
+    human_pause(6, 9) if direct else human_pause(3, 5)
     for plat, url in item["links"].items():
         if item.get("submitted", {}).get(plat) in ("ok", "exists"):
             results[plat] = item["submitted"][plat]
@@ -125,11 +133,11 @@ def submit_one(page, item: dict) -> dict:
         try:
             # Approved-draft cards each have a "Submit link" button; the hook text is burned into the video, so
             # pick the card by item["draft_index"] (0 = first card) when set, else the first one.
-            cards = page.get_by_role("button", name=re.compile(r"^submit link$", re.I))
+            cards = page.get_by_role("button", name=re.compile(r"^submit clip$" if direct else r"^submit link$", re.I))
             if not cards.count():
-                results[plat] = "error: no Submit link button on /c/drafts " + debug(page, f"submit_{plat}")
+                results[plat] = "error: no submit button on " + (direct or "/c/drafts") + " " + debug(page, f"submit_{plat}")
                 continue
-            cards.nth(min(int(item.get("draft_index", 0)), cards.count() - 1)).click()
+            cards.nth(0 if direct else min(int(item.get("draft_index", 0)), cards.count() - 1)).click()
             human_pause(2, 3)
             dlg = page.get_by_role("dialog").last
             dlg.get_by_placeholder(re.compile(r"paste a link", re.I)).fill(url)

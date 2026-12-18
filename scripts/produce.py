@@ -239,7 +239,8 @@ def produce(name: str, rules: dict, prod: dict, max_clips: int, dry: bool) -> in
         mention = " ".join((rules.get("clip") or {}).get("required_mentions", []))
         tags = " ".join(((rules.get("clip") or {}).get("required_hashtags") or [])
                         + ((rules.get("clip") or {}).get("recommended_hashtags") or [])[:4])
-        caption = f"{m.get('title', m['hook_text'])} {mention}\n\n{tags}".strip()
+        cta = (rules.get("clip") or {}).get("caption_cta", "")        # e.g. Perplexity brief: caption needs "Perplexity" + a "gotta try this" CTA
+        caption = f"{m.get('title', m['hook_text'])} {mention}{(' - ' + cta) if cta else ''}\n\n{tags}".strip()
         item = {"id": cid, "campaign": name, "file": str(out), "caption": caption, "hook": m["hook_text"],
                 "hook_style": m["hook_style"], "formula": m.get("formula", ""), "style": (Path(str(out) + ".style").read_text() if Path(str(out) + ".style").exists() else "none"), "look": look, "sound": locals().get("sound_profile", ""), "source": vid, "start": m["start"], "end": m["end"],
                 "created": datetime.now(timezone.utc).isoformat(timespec="minutes"),

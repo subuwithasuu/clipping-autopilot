@@ -21,7 +21,7 @@ def is_youtube(u: str) -> bool:
 
 def video_id(u: str) -> str:
     for pat in (r"(?:v=|youtu\.be/|shorts/)([\w-]{11})", r"twitch\.tv/videos/(\d+)", r"rumble\.com/(v[\w]+)",
-                r"archive\.org/(?:details|download)/([\w.-]+)", r"drive\.google\.com/file/d/([\w-]+)", r"vimeo\.com/(\d+)"):
+                r"archive\.org/(?:details|download)/([\w.-]+)", r"drive\.google\.com/file/d/([\w-]+)", r"dropbox\.com/scl/fi/(\w+)", r"vimeo\.com/(\d+)"):
         m = re.search(pat, u)
         if m:
             return m.group(1)
@@ -79,6 +79,18 @@ def download(url: str, out: Path, seconds: int = 1800, height: int = 720, sectio
         except Exception as e:  # noqa: BLE001
             return f"drive: {e}"[:200]
         return None if out.exists() and out.stat().st_size > 100_000 else "drive: empty file"
+    if "dropbox.com/scl/fi/" in url:                      # campaign-provided Dropbox file (public link): direct download, dl=1
+        import requests
+        try:
+            with requests.get(re.sub(r"dl=0", "dl=1", url), stream=True, timeout=60) as r:
+                if r.status_code != 200 or "text/html" in r.headers.get("content-type", ""):
+                    return f"dropbox: HTTP {r.status_code} or not a file"
+                with open(out, "wb") as f:
+                    for ch in r.iter_content(1 << 20):
+                        f.write(ch)
+        except Exception as e:  # noqa: BLE001
+            return f"dropbox: {e}"[:200]
+        return None if out.exists() and out.stat().st_size > 100_000 else "dropbox: empty file"
     yt = ROOT / ".venv" / "bin" / "yt-dlp"
     fmt = "ba[ext=m4a]/ba" if audio else f"bv*[height<={height}]+ba/b[height<={height}]/b"
     sec = f"*{section[0]}-{section[1]}" if section else f"*0-{seconds}"

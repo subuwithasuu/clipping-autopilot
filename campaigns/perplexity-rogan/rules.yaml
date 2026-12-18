@@ -34,7 +34,6 @@ payout:
 sources:
   video_list: []
   provided_files:
-  - https://www.dropbox.com/scl/fo/g6nof0um3pwc5bhxtvsn7/AK-mLwyknUi3TzCo4wA4uDo?rlkey=cndxhc75dlalqnniv8xznguie&st=8w79ayhu&dl=0
   - https://www.dropbox.com/scl/fi/3eic3su2jhtuq8sffin4w/1.-Bob-Gymlan-Could-you-fight-a-160-pound-cougar.mp4?rlkey=bw4l8ldv8kiez46i4ctfggbud&st=ksqfb6lv&dl=0
   - https://www.dropbox.com/scl/fi/jyovulujywhl5pv8j8zht/2.-Derek-More-Plates-More-Dates-Within-five-seconds-it-gives-me-a-better-answer.mp4?rlkey=lj5542bo7n3c4qc49p3mnkxv2&st=vkpxckbr&dl=0
   - https://www.dropbox.com/scl/fi/ks469b0jkc60vgh7op520/3.-Gary-Sinise-Post-9-11-veteran-suicides-vs-combat-deaths.mp4?rlkey=p7uf7be86xwkahe76klk16gwu&st=g4p4hq1n&dl=0
@@ -51,6 +50,8 @@ sources:
   - https://docs.google.com/document/d/1KkyBibUanjdisTufWGCOBkwMJEyq6Rer0_iVJskLdZA/edit?usp=sharing
   authorising_text: Download the clips. Edit them well. Get paid for every view.
   only_provided: true
+  folder_link:
+  - https://www.dropbox.com/scl/fo/g6nof0um3pwc5bhxtvsn7/AK-mLwyknUi3TzCo4wA4uDo?rlkey=cndxhc75dlalqnniv8xznguie&st=8w79ayhu&dl=0
 platforms_allowed:
 - Instagram Reels
 - YouTube Shorts

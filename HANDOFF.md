@@ -142,3 +142,4 @@ Work these in order: docs/tasks/01-graphics-upgrade.md, docs/tasks/02-youtube-ap
 - Discover read waited too little for cards (17 chars saved for 9 days). Fixed; ranking script restored as scripts/campaign_rank.py (campaign_scout.py is now the YouTube clip scout; do not merge them).
 - YouTube helper Chrome profile is logged out: owner runs `.venv/bin/python scripts/youtube_upload.py --login` before youtube_studio_upload goes back on.
 - Older history (plans, phases, 2026-11-29..12-04 notes) moved to docs/HANDOFF_HISTORY.md.
+- 2026-12-18 campaign pipeline: caption CTA from rules (clip.caption_cta); post_next skips Facebook when platforms_allowed omits it (Perplexity, Parrot); cr_helper submit uses the campaign page "Submit clip" dialog when drafts_need_preapproval is false (Perplexity); sources.py downloads campaign Dropbox files; Parrot has NO source video (owner/campaign must supply one); WayinVideo paused (owner on camera). None proven live yet.
