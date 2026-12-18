@@ -1,0 +1,65 @@
+{
+ "psychology": {
+  "emotional_trigger": "curiosity",
+  "curiosity_gap": "who is Morris",
+  "open_loop": "what did they do",
+  "payoff_timing": "final scene",
+  "retention_mechanics": "word by word reveal",
+  "social_proof": "none",
+  "shareable_because": "intrigue"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Morris introduced with guards",
+  "why": "names hook viewers instantly"
+ },
+ "animation": {
+  "easing": "ease-out",
+  "speed_ramps": "none",
+  "transitions": "hard cut",
+  "kinetic_type": "pop in center"
+ },
+ "graphics": {
+  "layout": "centered vertical",
+  "type_treatment": "white bold outline",
+  "palette_mood": "muted cinematic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital vector",
+  "lighting": "flat",
+  "stop_motion_feel": false,
+  "depth": "2D flat"
+ },
+ "sound": {
+  "music": "ambient drone",
+  "sfx": "subtle foley",
+  "voice": "calm narration"
+ },
+ "script_structure": "intro > setting shift > office reveal",
+ "camera": "static medium shot",
+ "caption_style": "center bottom white outline",
+ "id": "ref-pLAAi2zWjs0",
+ "name": "Mystery Character Reel",
+ "colors": {
+  "bg": "#8B7D6B",
+  "accent": "#FFFFFF",
+  "text": "#000000",
+  "extra": [
+   "#4A5568",
+   "#2D3748"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": "ease-out",
+ "pace": "slow cut rhythm",
+ "signature": [
+  "big head characters",
+  "single word captions",
+  "abrupt scene changes"
+ ],
+ "source": "reference reel state/refs/pLAAi2zWjs0"
+}

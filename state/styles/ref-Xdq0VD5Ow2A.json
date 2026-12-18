@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity",
+  "curiosity_gap": "Missing context",
+  "open_loop": "Unanswered question",
+  "payoff_timing": "End of clip",
+  "retention_mechanics": "Fast cuts",
+  "social_proof": "None visible",
+  "shareable_because": "Absurd humor"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Camel ride, snowy car, character group",
+  "why": "Visual absurdity creates questions"
+ },
+ "animation": {
+  "easing": [
+   "ease-out",
+   "back"
+  ],
+  "speed_ramps": "Instant cuts",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Caption fade in"
+ },
+ "graphics": {
+  "layout": "Centered vertical",
+  "type_treatment": "White text black outline",
+  "palette_mood": "Bright cartoon"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector",
+  "lighting": "Flat 2D",
+  "stop_motion_feel": false,
+  "depth": "Parallax layers"
+ },
+ "sound": {
+  "music": "Whimsical upbeat",
+  "sfx": "Camel, car, ambient",
+  "voice": "Narrator"
+ },
+ "script_structure": "Hook > Visual gag > Question",
+ "camera": "Static with slight zoom",
+ "caption_style": "Centered bottom white text",
+ "id": "ref-Xdq0VD5Ow2A",
+ "name": "Animated Story Reel",
+ "colors": {
+  "bg": "#F5DEB3",
+  "accent": "#FF0000",
+  "text": "#FFFFFF",
+  "extra": [
+   "#87CEEB",
+   "#4B0082",
+   "#D2691E"
+  ]
+ },
+ "fonts": {
+  "head": "Quicksand",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "ease-out",
+  "back"
+ ],
+ "pace": "1-2 second cuts",
+ "signature": [
+  "Whimsical 2D animation",
+  "Fast scene changes",
+  "Rhetorical questions"
+ ],
+ "source": "reference reel state/refs/Xdq0VD5Ow2A"
+}

@@ -1,0 +1,58 @@
+{
+ "psychology": {
+  "emotional_trigger": "Relatable irony",
+  "curiosity_gap": "Will situation reverse?",
+  "open_loop": "Unfair life contrast",
+  "payoff_timing": "Scene change punchline",
+  "retention_mechanics": "Visual punchline wait",
+  "social_proof": "Meme format recognition",
+  "shareable_because": "Dark humor relatability"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Two cyclists ride in rain under umbrellas.",
+  "why": "Immediate visual conflict and humor."
+ },
+ "animation": {
+  "easing": "ease-out",
+  "speed_ramps": "none",
+  "transitions": "Hard cut",
+  "kinetic_type": "Static centered caption"
+ },
+ "graphics": {
+  "layout": "Vertical center with blurred side panels",
+  "type_treatment": "Bold green text with white stroke",
+  "palette_mood": "Saturated high contrast"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector lines",
+  "lighting": "Flat illustration",
+  "stop_motion_feel": false,
+  "depth": "Blurred background parallax"
+ },
+ "sound": {
+  "music": "Trending ironic audio track",
+  "sfx": "Rain and wind effects",
+  "voice": "None"
+ },
+ "script_structure": "Hook > Contrast > Punchline > Loop",
+ "camera": "Static digital zoom",
+ "caption_style": "Centered bold green outline",
+ "id": "ref-Uo3UiPuEpWQ",
+ "name": "Stick Figure Life Reel",
+ "colors": {
+  "bg": "#3B82F6",
+  "accent": "#10B981",
+  "text": "#FFFFFF",
+  "extra": []
+ },
+ "fonts": {
+  "head": "Comic Neue",
+  "body": "Comic Neue"
+ },
+ "easing": "ease-out",
+ "pace": "Slow beat with hard cut",
+ "signature": "Pov caption, stick figures, skull footer",
+ "source": "reference reel state/refs/Uo3UiPuEpWQ"
+}

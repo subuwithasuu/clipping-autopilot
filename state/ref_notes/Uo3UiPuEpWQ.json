@@ -1,0 +1,42 @@
+{
+ "src": "state/refs/Uo3UiPuEpWQ",
+ "name": "Stick Figure Life Reel",
+ "notes": {
+  "hook_by_second": [
+   "0s: Cyclists in rain",
+   "1s: Umbrella wind struggle",
+   "2s: Same rainy scene",
+   "3s: Same rainy scene",
+   "4s: Desert scene expression swap"
+  ],
+  "script_lines": [
+   "Life situation caption"
+  ],
+  "cut_times": [
+   0,
+   4
+  ],
+  "palette_hexes": [
+   "#3B82F6",
+   "#10B981",
+   "#FFFFFF",
+   "#000000",
+   "#F59E0B"
+  ],
+  "motion_types": [
+   "Background pan",
+   "Hard cut",
+   "Facial expression swap"
+  ],
+  "kinetic_text": "Words appear as static overlay",
+  "sfx_and_music": "Lo-fi music, ambient rain",
+  "why_viral": "Simple art, relatable life irony"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Two cyclists ride in rain under umbrellas.",
+  "why": "Immediate visual conflict and humor."
+ },
+ "script_structure": "Hook > Contrast > Punchline > Loop",
+ "transcript": ""
+}

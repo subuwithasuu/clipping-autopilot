@@ -1,0 +1,65 @@
+{
+ "psychology": {
+  "emotional_trigger": "aspiration",
+  "curiosity_gap": "who is Nita Ambani",
+  "open_loop": "what advice follows",
+  "payoff_timing": "end of clip",
+  "retention_mechanics": "fast cuts between reactors",
+  "social_proof": "celebrity name drop",
+  "shareable_because": "inspirational advice"
+ },
+ "hook": {
+  "formula": "you_address",
+  "first_3s": "Text overlay addresses girls directly, reactor points finger.",
+  "why": "direct callout creates immediate relevance."
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "none",
+  "transitions": "hard cut",
+  "kinetic_type": "static overlay"
+ },
+ "graphics": {
+  "layout": "center crop with blurred side panels",
+  "type_treatment": "bold sans-serif yellow/white",
+  "palette_mood": "high contrast dark"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital",
+  "lighting": "studio",
+  "stop_motion_feel": false,
+  "depth": "flat"
+ },
+ "sound": {
+  "music": "trending audio",
+  "sfx": "none",
+  "voice": "speaker + reactor"
+ },
+ "script_structure": "hook > celebrity clip > reaction",
+ "camera": "static selfie style",
+ "caption_style": "centered bold text",
+ "id": "ref-ilwHUbv4pcE",
+ "name": "Reaction Clip Reel",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#8B0000",
+   "#4B0082"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Open Sans"
+ },
+ "easing": "power2.out",
+ "pace": "fast cut rhythm",
+ "signature": [
+  "girl advice",
+  "dreaming big",
+  "reactor style"
+ ],
+ "source": "reference reel state/refs/ilwHUbv4pcE"
+}

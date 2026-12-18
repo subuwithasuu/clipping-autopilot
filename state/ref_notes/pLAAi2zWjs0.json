@@ -1,0 +1,46 @@
+{
+ "src": "state/refs/pLAAi2zWjs0",
+ "name": "Mystery Character Reel",
+ "notes": {
+  "hook_by_second": [
+   "0: Morris title",
+   "1: guards flank him",
+   "2: alien landscape",
+   "3: hose prop",
+   "4: office interior"
+  ],
+  "script_lines": [
+   "Character named Morris",
+   "Situation turned",
+   "They are involved"
+  ],
+  "cut_times": [
+   0,
+   2,
+   4
+  ],
+  "palette_hexes": [
+   "#8B7D6B",
+   "#4A5568",
+   "#FFFFFF",
+   "#2D3748",
+   "#CBD5E0",
+   "#F7FAFC"
+  ],
+  "motion_types": [
+   "character slide",
+   "scene cut",
+   "text fade"
+  ],
+  "kinetic_text": "words pop in centered bottom",
+  "sfx_and_music": "low ambient drone",
+  "why_viral": "mystery narrative drives watch time"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Morris introduced with guards",
+  "why": "names hook viewers instantly"
+ },
+ "script_structure": "intro > setting shift > office reveal",
+ "transcript": ""
+}

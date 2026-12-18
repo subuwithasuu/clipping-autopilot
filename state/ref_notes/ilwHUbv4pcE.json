@@ -1,0 +1,43 @@
+{
+ "src": "state/refs/ilwHUbv4pcE",
+ "name": "Reaction Clip Reel",
+ "notes": {
+  "hook_by_second": [
+   "0: text overlay",
+   "1: reactor face",
+   "2: finger point",
+   "3: cut to celebrity",
+   "4: celebrity speaking"
+  ],
+  "script_lines": [
+   "If you're girl, you must listen to this video of Nita Ambani",
+   "Nita Ambani on dreaming big."
+  ],
+  "cut_times": [
+   0,
+   2,
+   4
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFD700",
+   "#FFFFFF",
+   "#4B0082",
+   "#8B0000"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "hard cut"
+  ],
+  "kinetic_text": "static centered overlay",
+  "sfx_and_music": "trending background track",
+  "why_viral": "celebrity name drop + direct address"
+ },
+ "hook": {
+  "formula": "you_address",
+  "first_3s": "Text overlay addresses girls directly, reactor points finger.",
+  "why": "direct callout creates immediate relevance."
+ },
+ "script_structure": "hook > celebrity clip > reaction",
+ "transcript": ""
+}

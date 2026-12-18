@@ -1,0 +1,43 @@
+{
+ "src": "state/refs/tkj2S8AgjvQ",
+ "name": "Animated Moral Story",
+ "notes": {
+  "hook_by_second": [
+   "Boy with target graphic",
+   "Boy walking street",
+   "Boy on tennis court"
+  ],
+  "script_lines": [
+   "Only loss",
+   "One shop",
+   "The matter is"
+  ],
+  "cut_times": [
+   0,
+   3,
+   6
+  ],
+  "palette_hexes": [
+   "#8B4513",
+   "#FFD700",
+   "#FFFFFF",
+   "#4CAF50",
+   "#2E8B57"
+  ],
+  "motion_types": [
+   "character idle",
+   "walk cycle",
+   "racket hold"
+  ],
+  "kinetic_text": "Subtitles appear centered below character",
+  "sfx_and_music": "Light background music, subtle character SFX",
+  "why_viral": "Relatable animated storytelling with clear text hooks"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Boy stands before brick wall with target graphic, shocked expression",
+  "why": "Visual mystery of target and text creates immediate questions"
+ },
+ "script_structure": "hook > problem > setup > payoff",
+ "transcript": ""
+}

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Concern for character",
+  "curiosity_gap": "What is the loss?",
+  "open_loop": "Unresolved situation",
+  "payoff_timing": "End of clip",
+  "retention_mechanics": "Sequential storytelling",
+  "social_proof": "None visible",
+  "shareable_because": "Relatable lesson"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Boy stands before brick wall with target graphic, shocked expression",
+  "why": "Visual mystery of target and text creates immediate questions"
+ },
+ "animation": {
+  "easing": [
+   "ease-out",
+   "bounce"
+  ],
+  "speed_ramps": "none",
+  "transitions": "hard cut",
+  "kinetic_type": "Subtitles pop in center bottom"
+ },
+ "graphics": {
+  "layout": "Centered character, vertical 9:16",
+  "type_treatment": "Bold white Hindi text with black outline",
+  "palette_mood": "Warm earth tones shifting to cool blue"
+ },
+ "craft": {
+  "applies": false,
+  "material": "vector art",
+  "lighting": "flat",
+  "stop_motion_feel": false,
+  "depth": "2D flat"
+ },
+ "sound": {
+  "music": "Background instrumental",
+  "sfx": "Ambient street/court sounds",
+  "voice": "Narrator voiceover"
+ },
+ "script_structure": "hook > problem > setup > payoff",
+ "camera": "Static medium shot",
+ "caption_style": "Centered bold subtitles",
+ "id": "ref-tkj2S8AgjvQ",
+ "name": "Animated Moral Story",
+ "colors": {
+  "bg": "#8B4513",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4CAF50",
+   "#2E8B57",
+   "#FFFFFF"
+  ]
+ },
+ "fonts": {
+  "head": "Poppins",
+  "body": "Roboto"
+ },
+ "easing": [
+  "ease-out",
+  "bounce"
+ ],
+ "pace": "Slow cut rhythm",
+ "signature": [
+  "Character reaction",
+  "Text overlay",
+  "Scene transition"
+ ],
+ "source": "reference reel state/refs/tkj2S8AgjvQ"
+}

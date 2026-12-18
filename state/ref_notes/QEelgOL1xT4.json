@@ -1,0 +1,44 @@
+{
+ "src": "state/refs/QEelgOL1xT4",
+ "name": "Bird Revenge POV",
+ "notes": {
+  "hook_by_second": [
+   "0: Angry stick figure",
+   "1: Bird on branch",
+   "2: Text overlay appears",
+   "3: Cut to hanging figure",
+   "4: Poop pile revealed"
+  ],
+  "script_lines": [
+   "Never mess with a bird",
+   "Bird gets revenge",
+   "Character defeated"
+  ],
+  "cut_times": [
+   0,
+   2
+  ],
+  "palette_hexes": [
+   "#0a1e2e",
+   "#4ecdc4",
+   "#8e44ad",
+   "#ffffff",
+   "#000000"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "hard cut",
+   "bounce"
+  ],
+  "kinetic_text": "Words pop onto screen sequentially",
+  "sfx_and_music": "Quirky ukulele, splat SFX",
+  "why_viral": "Relatable irony and visual punchline"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Angry stick figure glares at bird on branch",
+  "why": "sets up conflict expectation"
+ },
+ "script_structure": "hook > setup > punchline",
+ "transcript": ""
+}

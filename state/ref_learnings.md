@@ -1,45 +1,3 @@
-- [hook] (ref-HsUzw7L56Bc) formula story_open_loop: blocky character stands in town, text hints at 100-year cycle (immediate mystery about setting and time)
-- [psychology] (ref-HsUzw7L56Bc) trigger nostalgia and mystery; curiosity gap town wakes once per century; open loop what happens on that day; payoff end of cycle reveal; retention rapid visual cuts; shareable because unique world concept
-- [script] (ref-HsUzw7L56Bc) hook > mystery > memory > loop setup
-- [animation] (ref-HsUzw7L56Bc) easing: ['ease-out', 'back-out']; speed_ramps: fast cuts between character and objects; transitions: hard cuts, whip pans; kinetic_type: centered bold captions popping in
-- [graphics] (ref-HsUzw7L56Bc) layout: centered character, vertical 9:16; type_treatment: white text with black outline, centered; palette_mood: bright saturated primary colors; camera static medium shots, slight zooms; captions centered, bold, word-by-word appearance
-- [sound] (ref-HsUzw7L56Bc) music: whimsical mysterious instrumental; sfx: footsteps, object clatters; voice: calm storytelling narrator
-- [hook] (ref-Z2vrKrG9OBk) formula direct_question: Character stands by river, text asks about old bridges (Immediate question + visual intrigue)
-- [psychology] (ref-Z2vrKrG9OBk) trigger Curiosity; curiosity gap Ancient tech mystery; open loop Construction method hidden; payoff Final reveal; retention Step-by-step visuals; shareable because Interesting fact
-- [script] (ref-Z2vrKrG9OBk) hook > demo > question > loop
-- [animation] (ref-Z2vrKrG9OBk) easing: ['power2.out', 'back.out']; speed_ramps: Fast cuts; transitions: Cut, wipe; kinetic_type: Bold center pop-in
-- [graphics] (ref-Z2vrKrG9OBk) layout: Vertical 9:16, top banner; type_treatment: Bold outlined caps; palette_mood: Earthy natural; camera Static, slight zoom; captions Top center banner, bold yellow/white
-- [sound] (ref-Z2vrKrG9OBk) music: Upbeat instrumental; sfx: Water splash, wood creak; voice: Telugu narrator
-- [hook] (ref-3mDQTpOWUHY) formula mistake_warning: Character lies on tracks (Contradicts survival instinct)
-- [psychology] (ref-3mDQTpOWUHY) trigger Fear of death; curiosity gap Don't climb up; open loop What happens next; payoff Video end; retention Game UI overlay; shareable because Life saving tip
-- [script] (ref-3mDQTpOWUHY) Hook problem instruction payoff
-- [animation] (ref-3mDQTpOWUHY) easing: easeOutBack; speed_ramps: Yes; transitions: Hard cuts; kinetic_type: Pop in
-- [graphics] (ref-3mDQTpOWUHY) layout: Center character top UI; type_treatment: Bold yellow text; palette_mood: Warm warning tones; camera Static side view; captions Bold centered
-- [sound] (ref-3mDQTpOWUHY) music: Tense synth; sfx: Whoosh; voice: Calm narrator
-- [hook] (ref-0dTrXDejJUo) formula bold_claim: speaker talking over playing ad footage (instantly makes a strong claim about a popular figure)
-- [psychology] (ref-0dTrXDejJUo) trigger admiration; curiosity gap why is this ad considered genius; open loop waiting for the ad twist explanation; payoff at the end of the breakdown; retention split screen reaction format; shareable because exposes brilliant marketing tactics
-- [script] (ref-0dTrXDejJUo) hook > ad footage > breakdown > analysis > conclusion
-- [animation] (ref-0dTrXDejJUo) easing: ['power2.out']; speed_ramps: ['none']; transitions: ['hard cuts']; kinetic_type: ['minimal subtitles']
-- [graphics] (ref-0dTrXDejJUo) layout: split screen top video bottom reactor; type_treatment: clean sans serif; palette_mood: dark minimal; camera static tripod shot; captions minimal white text on dark background
-- [sound] (ref-0dTrXDejJUo) music: subtle background track; sfx: minimal interface sounds; voice: clear voiceover commentary
-- [hook] (ref-82l8j2jzG2U) formula before_after: Starts with a dull dimly lit bedroom then instantly snaps to warm ambient lighting (Instant contrast immediately signals a dramatic transformation)
-- [psychology] (ref-82l8j2jzG2U) trigger Awe and inspiration from dramatic visual upgrade; curiosity gap How did a plain room become so luxurious?; open loop Waiting to see the final fully lit aesthetic; payoff Midway through lighting reveal; retention Fast visual lighting transition keeps eyes glued; shareable because Provides aesthetic room transformation inspiration
-- [script] (ref-82l8j2jzG2U) hook > problem > transformation > details > payoff > loop
-- [animation] (ref-82l8j2jzG2U) easing: power2.out; speed_ramps: Normal speed with sudden lighting shift jump; transitions: Hard cut matching action; kinetic_type: Static subtitle box with pop-in effect
-- [graphics] (ref-82l8j2jzG2U) layout: Centered vertical 9:16 interior shot with floating text box; type_treatment: Clean white sans-serif inside a rounded black translucent pill; palette_mood: Cozy, warm, luxurious residential interior; camera Locked-off static tripod shot showcasing room layout; captions Minimalist centered subtitles highlighting key nouns
-- [sound] (ref-82l8j2jzG2U) music: Trending aesthetic lofi beat with bass drop on reveal; sfx: Whoosh on transition, soft click on light activation; voice: Calm, conversational voiceover explaining decor changes
-- [hook] (ref-CzoTLNTc8I4) formula story_open_loop: Host speaks mid-sentence with animated captions popping up. (Starts directly on action and dialogue without intro fluff.)
-- [psychology] (ref-CzoTLNTc8I4) trigger Amusement; curiosity gap What happens next?; open loop Unfinished punchline; payoff Immediate laughing beat; retention Fast kinetic captions; shareable because Relatable humor
-- [script] (ref-CzoTLNTc8I4) hook > punchline > reaction
-- [animation] (ref-CzoTLNTc8I4) easing: power2.out; speed_ramps: None; transitions: Hard cuts; kinetic_type: Pop-in word by word with stroke
-- [graphics] (ref-CzoTLNTc8I4) layout: Centered vertical crop with blurred side panels; type_treatment: Bold sans-serif with black outline; palette_mood: High energy podcast; camera Locked off tripod shot with slight zoom; captions Centered, single word or short phrase, color highlight
-- [sound] (ref-CzoTLNTc8I4) music: Subtle upbeat background track; sfx: Pop sounds on text appearance; voice: Male podcast host speaking
-- [hook] (ref-G8_HVLtYpxw) formula before_after: Day 1 title flashes with four character columns showing varying rep counts (Instantly establishes time progression and competing psychological states)
-- [psychology] (ref-G8_HVLtYpxw) trigger Self-improvement motivation; curiosity gap Will discipline beat lack of motivation?; open loop How much do reps increase over time?; payoff Day 365 final transformation reveal; retention Comparing four parallel progression bars; shareable because Visually satisfying long-term progress graph
-- [script] (ref-G8_HVLtYpxw) hook > daily comparison > progression timelapse > ultimate payoff > loop
-- [animation] (ref-G8_HVLtYpxw) easing: ['power2.out', 'elastic.out']; speed_ramps: Subtle slow down on milestone days; transitions: Quick cross dissolves and number tickers; kinetic_type: Number counter increment animation
-- [graphics] (ref-G8_HVLtYpxw) layout: Four vertical parallel columns with top metric labels; type_treatment: Clean sans-serif numbers with small categorical sub-labels; palette_mood: Dark cinematic minimalist motivational; camera Static wide frame centered on comparative columns; captions Minimal centered white text above animation
-- [sound] (ref-G8_HVLtYpxw) music: Ambient low drone building tension; sfx: Whooshes on day transitions and tick sounds; voice: Inspiring narrator tracking progress
 - [hook] (ref-OdXSUNqKkn4) formula bold_claim: Text overlay 'Never Give Up' appears instantly with emotional crying jumper visible (Combines high-emotion visual with an inspiring imperative statement immediately)
 - [psychology] (ref-OdXSUNqKkn4) trigger Deep empathy and inspiration; curiosity gap Will she overcome the struggle?; open loop Endless skipping determination; payoff Climactic emotional breakthrough at the end; retention Continuous motion and intense facial expressions; shareable because Universal message of resilience and grit
 - [script] (ref-OdXSUNqKkn4) hook > struggle > perseverance > payoff > loop
@@ -238,3 +196,45 @@
 - [graphics] (ref-fB9VN154O5Q) layout: vertical 9:16 centered 3D character; type_treatment: bold outlined captions with accent highlight; palette_mood: vibrant playful saturation; camera dynamic pushes, pans, and top-down orbits; captions centered yellow/white dual-tone kinetic word highlight
 - [sound] (ref-fB9VN154O5Q) music: upbeat quirky cartoon instrumental; sfx: subtle whooshes and thumps on beats; voice: energetic fast-paced narration
 - [craft] (ref-fB9VN154O5Q) material digital 3D low-poly models; lighting bright directional daylight; stop-motion semi-puppeted bouncy keyframes; depth multi-plane parallax background
+- [hook] (ref-QEelgOL1xT4) formula story_open_loop: Angry stick figure glares at bird on branch (sets up conflict expectation)
+- [psychology] (ref-QEelgOL1xT4) trigger humor; curiosity gap what did the bird do; open loop none; payoff end of clip; retention visual punchline; shareable because relatable irony
+- [script] (ref-QEelgOL1xT4) hook > setup > punchline
+- [animation] (ref-QEelgOL1xT4) easing: ['easeOutBack']; speed_ramps: none; transitions: hard cut; kinetic_type: pop in
+- [graphics] (ref-QEelgOL1xT4) layout: centered vertical; type_treatment: bold white outline; palette_mood: cartoon bright; camera static; captions centered bold white
+- [sound] (ref-QEelgOL1xT4) music: upbeat quirky; sfx: splat sound; voice: none
+- [hook] (ref-Uo3UiPuEpWQ) formula story_open_loop: Two cyclists ride in rain under umbrellas. (Immediate visual conflict and humor.)
+- [psychology] (ref-Uo3UiPuEpWQ) trigger Relatable irony; curiosity gap Will situation reverse?; open loop Unfair life contrast; payoff Scene change punchline; retention Visual punchline wait; shareable because Dark humor relatability
+- [script] (ref-Uo3UiPuEpWQ) Hook > Contrast > Punchline > Loop
+- [animation] (ref-Uo3UiPuEpWQ) easing: ease-out; speed_ramps: none; transitions: Hard cut; kinetic_type: Static centered caption
+- [graphics] (ref-Uo3UiPuEpWQ) layout: Vertical center with blurred side panels; type_treatment: Bold green text with white stroke; palette_mood: Saturated high contrast; camera Static digital zoom; captions Centered bold green outline
+- [sound] (ref-Uo3UiPuEpWQ) music: Trending ironic audio track; sfx: Rain and wind effects; voice: None
+- [hook] (ref-Xdq0VD5Ow2A) formula story_open_loop: Camel ride, snowy car, character group (Visual absurdity creates questions)
+- [psychology] (ref-Xdq0VD5Ow2A) trigger Curiosity; curiosity gap Missing context; open loop Unanswered question; payoff End of clip; retention Fast cuts; shareable because Absurd humor
+- [script] (ref-Xdq0VD5Ow2A) Hook > Visual gag > Question
+- [animation] (ref-Xdq0VD5Ow2A) easing: ['ease-out', 'back']; speed_ramps: Instant cuts; transitions: Hard cuts; kinetic_type: Caption fade in
+- [graphics] (ref-Xdq0VD5Ow2A) layout: Centered vertical; type_treatment: White text black outline; palette_mood: Bright cartoon; camera Static with slight zoom; captions Centered bottom white text
+- [sound] (ref-Xdq0VD5Ow2A) music: Whimsical upbeat; sfx: Camel, car, ambient; voice: Narrator
+- [hook] (ref-ilwHUbv4pcE) formula you_address: Text overlay addresses girls directly, reactor points finger. (direct callout creates immediate relevance.)
+- [psychology] (ref-ilwHUbv4pcE) trigger aspiration; curiosity gap who is Nita Ambani; open loop what advice follows; payoff end of clip; retention fast cuts between reactors; shareable because inspirational advice
+- [script] (ref-ilwHUbv4pcE) hook > celebrity clip > reaction
+- [animation] (ref-ilwHUbv4pcE) easing: power2.out; speed_ramps: none; transitions: hard cut; kinetic_type: static overlay
+- [graphics] (ref-ilwHUbv4pcE) layout: center crop with blurred side panels; type_treatment: bold sans-serif yellow/white; palette_mood: high contrast dark; camera static selfie style; captions centered bold text
+- [sound] (ref-ilwHUbv4pcE) music: trending audio; sfx: none; voice: speaker + reactor
+- [hook] (ref-lYAVsUt427g) formula curiosity_gap: Two figures doorway text asks crazy (Immediate question creates intrigue)
+- [psychology] (ref-lYAVsUt427g) trigger Humorous confusion; curiosity gap What happens next; open loop Symptom sequence; payoff Final scene; retention Repetitive framing; shareable because Relatable sickness humor
+- [script] (ref-lYAVsUt427g) hook > symptom > payoff
+- [animation] (ref-lYAVsUt427g) easing: ['ease-out', 'bounce']; speed_ramps: None; transitions: Hard cuts; kinetic_type: Pop-in text
+- [graphics] (ref-lYAVsUt427g) layout: Centered subjects flanking frames; type_treatment: Bold uppercase centered; palette_mood: Warm earth tones cool night; camera Static shot; captions Centered bold caps
+- [sound] (ref-lYAVsUt427g) music: Quirky instrumental; sfx: Sneeze wind whoosh; voice: Narrator reading text
+- [hook] (ref-pLAAi2zWjs0) formula story_open_loop: Morris introduced with guards (names hook viewers instantly)
+- [psychology] (ref-pLAAi2zWjs0) trigger curiosity; curiosity gap who is Morris; open loop what did they do; payoff final scene; retention word by word reveal; shareable because intrigue
+- [script] (ref-pLAAi2zWjs0) intro > setting shift > office reveal
+- [animation] (ref-pLAAi2zWjs0) easing: ease-out; speed_ramps: none; transitions: hard cut; kinetic_type: pop in center
+- [graphics] (ref-pLAAi2zWjs0) layout: centered vertical; type_treatment: white bold outline; palette_mood: muted cinematic; camera static medium shot; captions center bottom white outline
+- [sound] (ref-pLAAi2zWjs0) music: ambient drone; sfx: subtle foley; voice: calm narration
+- [hook] (ref-tkj2S8AgjvQ) formula story_open_loop: Boy stands before brick wall with target graphic, shocked expression (Visual mystery of target and text creates immediate questions)
+- [psychology] (ref-tkj2S8AgjvQ) trigger Concern for character; curiosity gap What is the loss?; open loop Unresolved situation; payoff End of clip; retention Sequential storytelling; shareable because Relatable lesson
+- [script] (ref-tkj2S8AgjvQ) hook > problem > setup > payoff
+- [animation] (ref-tkj2S8AgjvQ) easing: ['ease-out', 'bounce']; speed_ramps: none; transitions: hard cut; kinetic_type: Subtitles pop in center bottom
+- [graphics] (ref-tkj2S8AgjvQ) layout: Centered character, vertical 9:16; type_treatment: Bold white Hindi text with black outline; palette_mood: Warm earth tones shifting to cool blue; camera Static medium shot; captions Centered bold subtitles
+- [sound] (ref-tkj2S8AgjvQ) music: Background instrumental; sfx: Ambient street/court sounds; voice: Narrator voiceover

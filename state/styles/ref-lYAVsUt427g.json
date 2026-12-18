@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Humorous confusion",
+  "curiosity_gap": "What happens next",
+  "open_loop": "Symptom sequence",
+  "payoff_timing": "Final scene",
+  "retention_mechanics": "Repetitive framing",
+  "social_proof": "None visible",
+  "shareable_because": "Relatable sickness humor"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Two figures doorway text asks crazy",
+  "why": "Immediate question creates intrigue"
+ },
+ "animation": {
+  "easing": [
+   "ease-out",
+   "bounce"
+  ],
+  "speed_ramps": "None",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Pop-in text"
+ },
+ "graphics": {
+  "layout": "Centered subjects flanking frames",
+  "type_treatment": "Bold uppercase centered",
+  "palette_mood": "Warm earth tones cool night"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Vector art",
+  "lighting": "Flat",
+  "stop_motion_feel": false,
+  "depth": "2D flat"
+ },
+ "sound": {
+  "music": "Quirky instrumental",
+  "sfx": "Sneeze wind whoosh",
+  "voice": "Narrator reading text"
+ },
+ "script_structure": "hook > symptom > payoff",
+ "camera": "Static shot",
+ "caption_style": "Centered bold caps",
+ "id": "ref-lYAVsUt427g",
+ "name": "Symmetrical Cutout Reel",
+ "colors": {
+  "bg": "#8B4513",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4A90E2",
+   "#2C3E50",
+   "#D2691E"
+  ]
+ },
+ "fonts": {
+  "head": "Bebas Neue",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "ease-out",
+  "bounce"
+ ],
+ "pace": "Slow beat per scene",
+ "signature": [
+  "Flanking characters",
+  "Bold text overlays",
+  "Symmetrical composition"
+ ],
+ "source": "reference reel state/refs/lYAVsUt427g"
+}

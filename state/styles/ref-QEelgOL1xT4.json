@@ -1,0 +1,69 @@
+{
+ "psychology": {
+  "emotional_trigger": "humor",
+  "curiosity_gap": "what did the bird do",
+  "open_loop": "none",
+  "payoff_timing": "end of clip",
+  "retention_mechanics": "visual punchline",
+  "social_proof": "none",
+  "shareable_because": "relatable irony"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Angry stick figure glares at bird on branch",
+  "why": "sets up conflict expectation"
+ },
+ "animation": {
+  "easing": [
+   "easeOutBack"
+  ],
+  "speed_ramps": "none",
+  "transitions": "hard cut",
+  "kinetic_type": "pop in"
+ },
+ "graphics": {
+  "layout": "centered vertical",
+  "type_treatment": "bold white outline",
+  "palette_mood": "cartoon bright"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital vector",
+  "lighting": "flat",
+  "stop_motion_feel": false,
+  "depth": "2D flat"
+ },
+ "sound": {
+  "music": "upbeat quirky",
+  "sfx": "splat sound",
+  "voice": "none"
+ },
+ "script_structure": "hook > setup > punchline",
+ "camera": "static",
+ "caption_style": "centered bold white",
+ "id": "ref-QEelgOL1xT4",
+ "name": "Bird Revenge POV",
+ "colors": {
+  "bg": "#0a1e2e",
+  "accent": "#4ecdc4",
+  "text": "#ffffff",
+  "extra": [
+   "#ff6b6b",
+   "#8e44ad"
+  ]
+ },
+ "fonts": {
+  "head": "Bebas Neue",
+  "body": "Open Sans"
+ },
+ "easing": [
+  "easeOutBack"
+ ],
+ "pace": "cut rhythm: slow start, fast punchline",
+ "signature": [
+  "stick figure humor",
+  "unexpected twist",
+  "vertical cartoon"
+ ],
+ "source": "reference reel state/refs/QEelgOL1xT4"
+}

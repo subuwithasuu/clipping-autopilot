@@ -1,0 +1,45 @@
+{
+ "src": "state/refs/lYAVsUt427g",
+ "name": "Symmetrical Cutout Reel",
+ "notes": {
+  "hook_by_second": [
+   "0s Doorway scene",
+   "1s Text Paagal Haikya",
+   "2s Characters stare",
+   "3s Cut to fire",
+   "4s Text sneeze"
+  ],
+  "script_lines": [
+   "Are you crazy",
+   "Nose blocked sitting sneeze",
+   "Dry wind outside"
+  ],
+  "cut_times": [
+   0,
+   3,
+   6
+  ],
+  "palette_hexes": [
+   "#8B4513",
+   "#4A90E2",
+   "#FFD700",
+   "#FFFFFF",
+   "#2C3E50"
+  ],
+  "motion_types": [
+   "pop in",
+   "hard cut",
+   "static hold"
+  ],
+  "kinetic_text": "Words pop onto screen center",
+  "sfx_and_music": "Sneeze sound effect quirky bgm",
+  "why_viral": "Relatable symptoms funny visual framing"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Two figures doorway text asks crazy",
+  "why": "Immediate question creates intrigue"
+ },
+ "script_structure": "hook > symptom > payoff",
+ "transcript": ""
+}

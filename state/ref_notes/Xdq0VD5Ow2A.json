@@ -1,0 +1,46 @@
+{
+ "src": "state/refs/Xdq0VD5Ow2A",
+ "name": "Animated Story Reel",
+ "notes": {
+  "hook_by_second": [
+   "0: Man on camel",
+   "1: Red car in snow",
+   "2: Group of characters",
+   "3: Text question appears"
+  ],
+  "script_lines": [
+   "Travel by camel",
+   "Ever found",
+   "Or watering sand?"
+  ],
+  "cut_times": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "palette_hexes": [
+   "#F5DEB3",
+   "#87CEEB",
+   "#FF0000",
+   "#4B0082",
+   "#D2691E",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "Hard cut",
+   "Slight zoom",
+   "Text fade"
+  ],
+  "kinetic_text": "Appears centered bottom",
+  "sfx_and_music": "Whimsical background track",
+  "why_viral": "Absurd visual contrasts hook attention"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Camel ride, snowy car, character group",
+  "why": "Visual absurdity creates questions"
+ },
+ "script_structure": "Hook > Visual gag > Question",
+ "transcript": ""
+}
