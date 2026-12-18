@@ -409,7 +409,7 @@
  "https://www.youtube.com/shorts/3kEIknpaAgM": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/OVVzBuYccLI": {
   "status": "built",
@@ -420,16 +420,29 @@
  "https://www.youtube.com/shorts/OhkN-53BS_4": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/QU7iAcUF2Ko": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 1
+  "status": "built",
+  "slug": "flight_path_glow",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/9zUBfQpFAAY": {
+  "status": "built",
+  "slug": "egg_cliff_fate",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/PHjFvM5KtQw": {
+  "status": "built",
+  "slug": "blueprint_house_fold",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/TnHIbQcJals": {
   "status": "failed",
-  "why": "no candidate produced",
+  "why": "nothing moves",
   "tries": 1
  }
 }
