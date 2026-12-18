@@ -123,32 +123,28 @@ def submit_one(page, item: dict) -> dict:
             results[plat] = item["submitted"][plat]
             continue
         try:
-            card = None
-            needle = (item.get("hook") or item.get("caption") or "")[:40]
-            for text in (needle, item.get("campaign_title", ""), item["id"]):
-                if text:
-                    loc = page.get_by_text(text, exact=False).first
-                    if loc.count():
-                        card = loc.locator("xpath=ancestor::*[.//button][1]")
-                        break
-            scope = card if card is not None and card.count() else page
-            btn = scope.get_by_role("button", name=re.compile(r"submit (link|post|clip)", re.I)).first
-            if not btn.count():
-                btn = page.get_by_role("button", name=re.compile(r"submit", re.I)).first
-            btn.click()
-            human_pause()
-            box = page.get_by_role("textbox").filter(has_not_text="search").last
-            box.fill(url)
+            # Approved-draft cards each have a "Submit link" button; the hook text is burned into the video, so
+            # pick the card by item["draft_index"] (0 = first card) when set, else the first one.
+            cards = page.get_by_role("button", name=re.compile(r"^submit link$", re.I))
+            if not cards.count():
+                results[plat] = "error: no Submit link button on /c/drafts " + debug(page, f"submit_{plat}")
+                continue
+            cards.nth(min(int(item.get("draft_index", 0)), cards.count() - 1)).click()
+            human_pause(2, 3)
+            dlg = page.get_by_role("dialog").last
+            dlg.get_by_placeholder(re.compile(r"paste a link", re.I)).fill(url)
             human_pause(1, 2)
-            page.get_by_role("button", name=re.compile(r"^(submit|confirm|add|save)", re.I)).last.click()
-            page.wait_for_timeout(4000)
-            body = page.locator("body").inner_text().lower()
-            if "already" in body and "submitted" in body:
+            dlg.get_by_role("checkbox").first.check()      # per-clip requirements box, part of the normal flow
+            final = dlg.get_by_role("button", name=re.compile(r"^submit clip$", re.I))
+            final.click()
+            page.wait_for_timeout(5000)
+            txt = dlg.inner_text().lower() if dlg.count() else ""
+            if "already" in txt and "submitted" in txt:
                 results[plat] = "exists"
-            elif re.search(r"error|invalid|failed|not supported", body[-3000:]):
-                results[plat] = "error: " + debug(page, f"submit_{plat}")
+            elif dlg.count() and final.count() and final.is_visible():     # dialog still open = not accepted
+                results[plat] = "error: dialog stayed open: " + txt[-200:].replace("\n", " ")
             else:
-                results[plat] = "ok"
+                results[plat] = "ok"                        # dialog closed = accepted
             page.keyboard.press("Escape")
             human_pause()
         except Exception as e:  # noqa: BLE001
