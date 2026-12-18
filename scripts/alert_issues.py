@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import json
 import os
+import yaml
 import subprocess
 import sys
 from datetime import datetime, timezone
@@ -55,25 +56,38 @@ def problems() -> list[dict]:
     if rk:                                   # join-worthy campaigns (joining stays the owner's one tap)
         # recompute "joined" now: the ranking can predate a join (Dulude kept alerting after it was joined)
         joined = [f.parent.name for f in (ROOT / "campaigns").glob("*/rules.yaml") if not f.parent.name.startswith("_")]
-        for c in json.loads(rk[-1].read_text())[:15]:
-            if any(j in c["slug"] for j in joined) or c.get("parts", {}).get("fit", 0) < 0.6:
-                continue                     # already ours, or off-niche (fit 0.35 Card Breaks/Eneba hurt the page)
+        ranked = json.loads(rk[-1].read_text())
+        joined_names = [n.lower() for f in (ROOT / "campaigns").glob("*/rules.yaml") if not f.parent.name.startswith("_")
+                        for n in (yaml.safe_load(f.read_text()).get("creator", {}).get("names") or []) if len(n) > 3]
+        for c in ranked[:25]:
+            if any(j in c["slug"] for j in joined) or any(n in c["title"].lower() for n in joined_names):
+                continue                     # already ours (dir name or creator names from rules.yaml)
+            pf = (c.get("parts") or {}).get("fit", 0)
             trending = any("rising topic" in w for w in c.get("why", []))
-            if c.get("parts", {}).get("fit", 0) < 0.8 and not trending:
-                continue                     # owner only wants campaigns that fit our niche strongly or match a rising topic (trend scout/research brain): no noise
-            active = sum(1 for f in (ROOT / "campaigns").glob("*/rules.yaml")
-                         if "status: paused" not in f.read_text() and not f.parent.name.startswith("_"))
-            if active >= 4:                      # capacity: max 4 active campaigns until the page has followers
+            # owner 2026-12-18: also mail UNDERRATED campaigns (high score, few clippers, real budget) even when off-niche
+            underrated = c.get("score", 0) >= 15 and (c.get("clippers") or 999) <= 80 and c.get("left", 0) >= 2000
+            if not underrated and (pf < 0.6 or (pf < 0.8 and not trending)):
+                continue                     # otherwise only strong niche fit or a rising topic: no noise
+            if sum(1 for o in out if o["id"].startswith("join-")) >= 3:
+                break                        # at most 3 join mails per run
+            active = 0                           # owner 2026-12-18: a campaign >=90% spent, or gone from Discover, no longer uses a slot
+            for f in (ROOT / "campaigns").glob("*/rules.yaml"):
+                if f.parent.name.startswith("_") or "status: paused" in f.read_text():
+                    continue
+                nm = [n.lower() for n in (yaml.safe_load(f.read_text()).get("creator", {}).get("names") or [])]
+                if any(any(n in x["title"].lower() for n in nm) and x.get("left_frac", 1) >= 0.10 for x in ranked):
+                    active += 1
+            if active >= 5:                      # capacity: max 5 campaigns that still have budget
                 break
             if c.get("score", 0) >= 10 and not c.get("joined") and not c.get("opportunity_only"):
-                p = c.get("parts", {})
-                out.append({"id": f"join-{c['slug']}", "title": f"New campaign: {c['title'][:60]} ({c.get('rate_text')}/1K, ${c.get('left', 0):,.0f} left)",
+                p = c.get("parts") or {}
+                out.append({"id": f"join-{c['slug']}", "title": f"New campaign: {c['title'][:60]} ({c.get('rate_text')}, ${c.get('left', 0):,.0f} left)",
                             "detail": f"{c.get('rate_text')} per 1K, ${c.get('left', 0):,.0f} left, {c.get('clippers')} "
                                       f"clippers, ~{p.get('days_left')} days of budget, niche fit {p.get('fit')}. "
                                       f"{'; '.join(c.get('why', []))}",
-                            "fix": f"Why: {'trending now (' + '; '.join(w for w in c.get('why', []) if 'rising' in w) + ')' if trending else 'strong niche fit'}, ${c.get('left', 0):,.0f} budget left. Open {c.get('url') or 'https://contentrewards.com/c/discover?section=all'} , read the terms, "
+                            "fix": f"Why: {'trending now (' + '; '.join(w for w in c.get('why', []) if 'rising' in w) + ')' if trending else 'underrated (few clippers, real budget)' if underrated and pf < 0.8 else 'strong niche fit'}, ${c.get('left', 0):,.0f} budget left. Open {c.get('url') or 'https://contentrewards.com/c/discover?section=all'} , read the terms, "
                                    f"tap Join Campaign. That's all: rules, clips, posting and submitting are automatic. "
-                                   f"We join at most 4 at a time ({active} active now) so every campaign gets enough clips."})
+                                   f"We join at most 5 with budget left ({active} active now) so every campaign gets enough clips."})
     bf = ROOT / "state" / "blockers.json"            # cloud jobs that keep failing: ONE issue each once the helper's retries (3) did not fix it
     for name, b in (json.loads(bf.read_text()) if bf.exists() else {}).items():
         if b.get("attempts", 0) >= 3:
