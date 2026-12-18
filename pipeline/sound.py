@@ -104,6 +104,41 @@ def add_sound(src: str, dst: str, profile: str = "bed_soft") -> None:
         Path(dst).write_bytes(tmp.read_bytes())
 
 
+def mix_growth(mp4: str, music_file: str, gain: float, seg_starts: list, key_times: list) -> bool:
+    """Growth reel audio (voice-led, owner 2026-12-18): whoosh on every layout change, pop on every number/key word, music bed
+    DUCKED under the voice (sidechain), then -14 LUFS. In place. False on any failure (caller falls back to the flat bed)."""
+    try:
+        dur = duration(mp4)
+        buf = np.zeros(int(SR * dur) + SR)
+        w = free_whoosh()
+        w = whoosh() if w is None else w
+        for t in seg_starts:
+            i = int(t * SR)
+            if 0 < i < len(buf) - len(w):
+                buf[i:i + len(w)] += w * 0.22
+        p = pop()
+        for t in key_times:
+            i = int(t * SR)
+            if 0 <= i < len(buf) - len(p):
+                buf[i:i + len(p)] += p * 0.18
+        buf = np.clip(buf[: int(SR * dur)], -1, 1)
+        with tempfile.TemporaryDirectory() as d:
+            wav, tmp = Path(d) / "fx.wav", Path(d) / "o.mp4"
+            with wave.open(str(wav), "wb") as f:
+                f.setnchannels(1); f.setsampwidth(2); f.setframerate(SR)
+                f.writeframes((buf * 32767).astype(np.int16).tobytes())
+            fc = (f"[0:a]asplit=2[v1][v2];[2:a]volume={gain},afade=t=in:d=1[m];[m][v1]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=400[md];"
+                  "[v2][md][1:a]amix=inputs=3:duration=first:normalize=0,loudnorm=I=-14[a]")
+            r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-i", str(wav), "-stream_loop", "-1", "-i", music_file, "-filter_complex", fc,
+                                "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", str(tmp)], capture_output=True, text=True)
+            if r.returncode:
+                print("mix_growth failed:", r.stderr[-150:]); return False
+            Path(mp4).write_bytes(tmp.read_bytes())
+        return True
+    except Exception as e:  # noqa: BLE001
+        print("mix_growth error:", str(e)[:120]); return False
+
+
 if __name__ == "__main__":
     add_sound(sys.argv[1], sys.argv[2])
     print("ok")

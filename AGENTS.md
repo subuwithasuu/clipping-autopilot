@@ -44,3 +44,8 @@ Owner approved in chat (dialog answer "Yes, approve"): download PUBLIC Instagram
 
 ## Owner exception: Edge TTS for the growth voice (2026-12-10)
 Owner typed in chat: use Edge TTS (en-US-AndrewMultilingualNeural) for the GROWTH account voice only, as a fallback until a human voice is found. Unofficial Microsoft endpoint via the `edge-tts` package; never for campaign clips (those keep the campaign's original audio). Config growth.yaml voice.engine; falls back to Kokoro on failure.
+
+## Audio policy (owner, 2026-12-18, typed in chat)
+1. Podcast/clipping clips: ONLY the source's own voice (campaign original audio); never our TTS voice. SFX/bed may sit under it (pipeline/sound.py, only where campaign rules allow music).
+2. No source voice (faceless growth reels): our chosen voice (Chatterbox neutral, config growth.yaml voice.engine), with whooshes on layout changes, pops on numbers, bed ducked under the voice (sound.mix_growth).
+3. Long-form YouTube documentary: narrated with the chosen voice; NOT BUILT yet (Chatterbox is ~40x real time on the Mac: use Kyutai or a split render for long scripts).

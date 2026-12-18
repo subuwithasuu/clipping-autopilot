@@ -326,13 +326,19 @@ def main() -> int:
         mu.update(mu["tracks"][sum(map(ord, stamp)) % len(mu["tracks"])])
     if mu.get("track") and (ROOT / "assets" / "music" / mu["track"]).exists() and not REUSE:    # CC-BY bed under the voice (growth account only; licence in state/asset_sources.json)
         tmp = out_mp4 + ".mu.mp4"
-        r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out_mp4, "-stream_loop", "-1", "-i", str(ROOT / "assets" / "music" / mu["track"]), "-filter_complex",
-                            f"[1:a]volume={mu.get('gain', 0.2)},afade=t=in:d=1[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14[a]", "-map", "0:v", "-map", "[a]",
-                            "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", tmp], capture_output=True, text=True)
-        if r.returncode == 0:
-            os.replace(tmp, out_mp4); mu_credit = mu.get("credit", "")
-        else:
-            print("music mix failed, posting without:", r.stderr[-120:])
+        sys.path.insert(0, str(ROOT / "pipeline")); import sound
+        mfile = str(ROOT / "assets" / "music" / mu["track"])
+        if sound.mix_growth(out_mp4, mfile, mu.get("gain", 0.2), [x["t"] for x in (info or {}).get("segments", [])],
+                            [x["s"] for x in timeline if x.get("key")]):          # ducked bed + whooshes on layout changes + pops on numbers
+            mu_credit = mu.get("credit", "")
+        else:                                                                       # fallback: flat bed
+            r = subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", out_mp4, "-stream_loop", "-1", "-i", mfile, "-filter_complex",
+                                f"[1:a]volume={mu.get('gain', 0.2)},afade=t=in:d=1[m];[0:a][m]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14[a]", "-map", "0:v", "-map", "[a]",
+                                "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest", tmp], capture_output=True, text=True)
+            if r.returncode == 0:
+                os.replace(tmp, out_mp4); mu_credit = mu.get("credit", "")
+            else:
+                print("music mix failed, posting without:", r.stderr[-120:])
     try:                                   # deterministic gate (scripts/reel_gate.py, thresholds calibrated on the reference reels): logged + shown, advisory until tuned
         g = subprocess.run([sys.executable, str(ROOT / "scripts" / "reel_gate.py"), "check", out_mp4], capture_output=True, text=True)
         gj = json.loads((g.stdout.strip().splitlines() or ["{}"])[-1] or "{}")
