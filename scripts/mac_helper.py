@@ -303,7 +303,7 @@ def main() -> int:
         step("discover", discover_daily, res)
         step("new_campaign_rules", lambda: (sh([PY, "scripts/cr_helper.py", "rules"], timeout=1200).stdout.strip()
                                             .splitlines() or ["-"])[-1], res)
-    if browser_ok:                                                      # runs in short mode too (it was skipped since Dec 5); logged in -> full pass, otherwise guest mode (ig_trends.py decides)
+    if window.inside("trend_jobs_ist"):                                 # any time the Mac is on (owner 2026-12-18); runs in short mode too (it was skipped since Dec 5); logged in -> full pass, otherwise guest mode (ig_trends.py decides)
         step("ig_trends", lambda: (sh([PY, "scripts/ig_trends.py"], timeout=900).stdout.strip().splitlines() or ["-"])[-1], res)
     if browser_ok:
         step("keepalive", keepalive, res)

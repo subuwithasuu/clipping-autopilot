@@ -2,7 +2,7 @@
 """Weekly READ-ONLY Instagram trend pass on the Mac (owner approved 2026-12-04). Opens instagram.com/reels in its own Chrome profile
 (~/Library/Application Support/ClippingAutopilot/chrome-ig, login optional: without it the pass reads public pages as a guest), watches up to 8 reels slowly, takes 4 screenshots of
 each and lets a free vision model turn them into animation ideas (scripts/scout_ideas.py --frames). Never likes, follows, comments or posts.
-Runs only inside the browser window (config browser_jobs_ist), at most once per 6 days.  .venv/bin/python scripts/ig_trends.py [--login]"""
+Runs any time the Mac is on (config trend_jobs_ist, owner 2026-12-18), at most once per 6 days.  .venv/bin/python scripts/ig_trends.py [--login]"""
 from __future__ import annotations
 
 import json
@@ -35,8 +35,8 @@ def main() -> int:
         pass
     if not login:
         import window
-        if not window.inside("browser_jobs_ist"):
-            return print("outside browser window") or 0
+        if not window.inside("trend_jobs_ist"):
+            return print("outside trend window") or 0
         if STAMP.exists() and time.time() - STAMP.stat().st_mtime < 6 * 86400:
             return print("done this week") or 0
     PROFILE.mkdir(parents=True, exist_ok=True)
