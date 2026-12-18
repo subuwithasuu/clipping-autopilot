@@ -1,0 +1,2891 @@
+[
+ {
+  "owner": "ASG Clips",
+  "age": "1w",
+  "age_days": 7,
+  "title": "BKB Highlights: Bare Knuckle KOs, Ready to Clip",
+  "raw": [
+   "$1.6K",
+   "/$2K",
+   "273",
+   "$1/1K"
+  ],
+  "used": 1600.0,
+  "total": 2000.0,
+  "clippers": 273,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Artist Influence",
+  "age": "1d",
+  "age_days": 1,
+  "title": "Swizztech - Vodka Only (Club Mix) | GTA VI, Party",
+  "raw": [
+   "$0",
+   "/$1.1K",
+   "0",
+   "$1/1K"
+  ],
+  "used": 0.0,
+  "total": 1100.0,
+  "clippers": 0,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Artist Influence",
+  "age": "1d",
+  "age_days": 1,
+  "title": "Deki Alem - Pretty Toes | GTA VI, 90s Film, Sports",
+  "raw": [
+   "$0",
+   "/$1K",
+   "0",
+   "$1/1K"
+  ],
+  "used": 0.0,
+  "total": 1000.0,
+  "clippers": 0,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClippedIn",
+  "age": "2w",
+  "age_days": 14,
+  "title": "Samsung Galaxy Foldable Phone Clipping Campaign",
+  "raw": [
+   "$5.2K",
+   "/$15K",
+   "84",
+   "$2/1K"
+  ],
+  "used": 5200.0,
+  "total": 15000.0,
+  "clippers": 84,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "The Clip Ship",
+  "age": "4w",
+  "age_days": 28,
+  "title": "Mumford & Sons / Chris Stapleton Live Performance",
+  "raw": [
+   "$6.4K",
+   "/$12.4K",
+   "102",
+   "$2/1K"
+  ],
+  "used": 6400.0,
+  "total": 12400.0,
+  "clippers": 102,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClipUp Official",
+  "age": "1w",
+  "age_days": 7,
+  "title": "TROLLHEIM: GNOMES Clipping",
+  "raw": [
+   "$3.8K",
+   "/$6K",
+   "55",
+   "$2/1K"
+  ],
+  "used": 3800.0,
+  "total": 6000.0,
+  "clippers": 55,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClipHaus",
+  "age": "2w",
+  "age_days": 14,
+  "title": "FOTMOB - US+UK",
+  "raw": [
+   "$8.1K",
+   "/$10K",
+   "42",
+   "$0.75/1K"
+  ],
+  "used": 8100.0,
+  "total": 10000.0,
+  "clippers": 42,
+  "rate_text": "$0.75/1K",
+  "rate": 0.75,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Canadian National Pickleball League",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Clip Pro Pickleball: CNPL Rallies & Highlights",
+  "raw": [
+   "$234",
+   "/$2.5K",
+   "23",
+   "$1.50/1K"
+  ],
+  "used": 234.0,
+  "total": 2500.0,
+  "clippers": 23,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClippedIn",
+  "age": "2d",
+  "age_days": 2,
+  "title": "ClippedIn's Hit Factory",
+  "raw": [
+   "$4.5K",
+   "/$16K",
+   "24",
+   "$1/1K"
+  ],
+  "used": 4500.0,
+  "total": 16000.0,
+  "clippers": 24,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipping Culture",
+  "age": "1w",
+  "age_days": 7,
+  "title": "TerraGreen - Nature Pool Campaign (1 MONTH)",
+  "raw": [
+   "326",
+   "$8K pool"
+  ],
+  "kind": "pool"
+ },
+ {
+  "owner": "Sparkle Photo Editor",
+  "age": "3w",
+  "age_days": 21,
+  "title": "Sparkle: the G7X look + AI Retake in one tap",
+  "raw": [
+   "$171",
+   "/$1K",
+   "9",
+   "$2/1K"
+  ],
+  "used": 171.0,
+  "total": 1000.0,
+  "clippers": 9,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Artist Influence",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Ordley: Everything I Don't Know | Hopecore/Meme",
+  "raw": [
+   "$864",
+   "/$1.5K",
+   "18",
+   "$1/1K"
+  ],
+  "used": 864.0,
+  "total": 1500.0,
+  "clippers": 18,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clip Time",
+  "age": "1w",
+  "age_days": 7,
+  "title": "SKARS LYRIC CLIPPING CAMPAIGN",
+  "raw": [
+   "$0",
+   "/$1K",
+   "5",
+   "$0.75/1K"
+  ],
+  "used": 0.0,
+  "total": 1000.0,
+  "clippers": 5,
+  "rate_text": "$0.75/1K",
+  "rate": 0.75,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Artist Influence",
+  "age": "3w",
+  "age_days": 21,
+  "title": "Jamie Jones x Emmanuel Jal - Shawang | Live Footag",
+  "raw": [
+   "$26",
+   "/$1.2K",
+   "17",
+   "$1/1K"
+  ],
+  "used": 26.0,
+  "total": 1200.0,
+  "clippers": 17,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Artist Influence",
+  "age": "1w",
+  "age_days": 7,
+  "title": "Countdown NYE '26 | Repository Edits + Reposts",
+  "raw": [
+   "$152",
+   "/$2K",
+   "9",
+   "$1/1K"
+  ],
+  "used": 152.0,
+  "total": 2000.0,
+  "clippers": 9,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Artist Influence",
+  "age": "4w",
+  "age_days": 28,
+  "title": "DJMIAMI - Vive Bonito | Beach/Lyric/Spanish Edits",
+  "raw": [
+   "$61",
+   "/$1.1K",
+   "5",
+   "$1/1K"
+  ],
+  "used": 61.0,
+  "total": 1100.0,
+  "clippers": 5,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Artist Influence",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Will Clarke - Dance With Me | Drive Edits + Repost",
+  "raw": [
+   "$96",
+   "/$1.2K",
+   "2",
+   "$1/1K"
+  ],
+  "used": 96.0,
+  "total": 1200.0,
+  "clippers": 2,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Yomi Denzel Clipping",
+  "age": "1y",
+  "age_days": 365,
+  "title": "FR Yomi Denzel Campagne Principale",
+  "raw": [
+   "$367.5K",
+   "/$372.7K",
+   "367",
+   "$0.70/1K"
+  ],
+  "used": 367500.0,
+  "total": 372700.0,
+  "clippers": 367,
+  "rate_text": "$0.70/1K",
+  "rate": 0.7,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "BloxClips",
+  "age": "7mo",
+  "age_days": 210,
+  "title": "ForgeGUI [UNLIMITED]",
+  "raw": [
+   "$266.6K",
+   "/$278.4K",
+   "4.6K",
+   "$1/1K"
+  ],
+  "used": 266600.0,
+  "total": 278400.0,
+  "clippers": 4600,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipping Culture",
+  "age": "1w",
+  "age_days": 7,
+  "title": "Spyro A Realm Beyond - Reveal Clipping",
+  "raw": [
+   "$20K",
+   "/$41K",
+   "292",
+   "Up to $2.00 per 1K views, by viewer country",
+   "Up to $2.00/1K"
+  ],
+  "used": 20000.0,
+  "total": 41000.0,
+  "clippers": 292,
+  "rate_text": "Up to $2.00/1K",
+  "rate": 2.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Distributed",
+  "age": "1d",
+  "age_days": 1,
+  "title": "RUN IT UP",
+  "raw": [
+   "$1.9K",
+   "/$4K",
+   "143",
+   "$1/1K"
+  ],
+  "used": 1900.0,
+  "total": 4000.0,
+  "clippers": 143,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClipHouse",
+  "age": "6mo",
+  "age_days": 180,
+  "title": "Backyard Breaks [Clipping Campaign]",
+  "raw": [
+   "$112.8K",
+   "/$120.1K",
+   "459",
+   "$2/1K"
+  ],
+  "used": 112800.0,
+  "total": 120100.0,
+  "clippers": 459,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clip Farm",
+  "age": "5mo",
+  "age_days": 150,
+  "title": "BOXABL",
+  "raw": [
+   "$36K",
+   "/$145.1K",
+   "1.1K",
+   "$1\u2013$2/1K"
+  ],
+  "used": 36000.0,
+  "total": 145100.0,
+  "clippers": 1100,
+  "rate_text": "$1\u2013$2/1K",
+  "rate": 2.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Reach",
+  "age": "2w",
+  "age_days": 14,
+  "title": "TJR $100,000 Clipping Campaign",
+  "raw": [
+   "$91.8K",
+   "/$100K",
+   "1.4K",
+   "$0.30/1K"
+  ],
+  "used": 91800.0,
+  "total": 100000.0,
+  "clippers": 1400,
+  "rate_text": "$0.30/1K",
+  "rate": 0.3,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clouted",
+  "age": "1w",
+  "age_days": 7,
+  "title": "Marathon Clipping Campaign 2",
+  "raw": [
+   "$785",
+   "/$1.5K",
+   "204",
+   "$1.50/1K"
+  ],
+  "used": 785.0,
+  "total": 1500.0,
+  "clippers": 204,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Content Rewards UGC [International]",
+  "age": "6mo",
+  "age_days": 180,
+  "title": "Content Rewards UGC [Non-English]",
+  "raw": [
+   "$44.7K",
+   "/$48.8K",
+   "165",
+   "$0.75/1K"
+  ],
+  "used": 44700.0,
+  "total": 48800.0,
+  "clippers": 165,
+  "rate_text": "$0.75/1K",
+  "rate": 0.75,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Arabic Clipping",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Call of Duty MW4 \u0639\u0631\u0628\u064a V2",
+  "raw": [
+   "$17.8K",
+   "/$26.3K",
+   "139",
+   "$0.80/1K"
+  ],
+  "used": 17800.0,
+  "total": 26300.0,
+  "clippers": 139,
+  "rate_text": "$0.80/1K",
+  "rate": 0.8,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Michael Sartain's Clipper Army",
+  "age": "4mo",
+  "age_days": 120,
+  "title": "Michael Sartain's Clipping Army",
+  "raw": [
+   "$22K",
+   "/$26K",
+   "38",
+   "$1\u2013$2/1K"
+  ],
+  "used": 22000.0,
+  "total": 26000.0,
+  "clippers": 38,
+  "rate_text": "$1\u2013$2/1K",
+  "rate": 2.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "French Clipping",
+  "age": "4mo",
+  "age_days": 120,
+  "title": "Call of Duty MW4 (en Fran\u00e7ais)",
+  "raw": [
+   "$19.2K",
+   "/$23K",
+   "96",
+   "$1.50/1K"
+  ],
+  "used": 19200.0,
+  "total": 23000.0,
+  "clippers": 96,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clip Me",
+  "age": "6d",
+  "age_days": 6,
+  "title": "Popov kliping kampanja \"Puma\"",
+  "raw": [
+   "$687",
+   "/$1K",
+   "17",
+   "$0.30/1K"
+  ],
+  "used": 687.0,
+  "total": 1000.0,
+  "clippers": 17,
+  "rate_text": "$0.30/1K",
+  "rate": 0.3,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clip Influence",
+  "age": "2w",
+  "age_days": 14,
+  "title": "Sad Baby X Nook Nooks Clipping",
+  "raw": [
+   "$5.6K",
+   "/$20K",
+   "58",
+   "$2/1K"
+  ],
+  "used": 5600.0,
+  "total": 20000.0,
+  "clippers": 58,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Distributed",
+  "age": "3w",
+  "age_days": 21,
+  "title": "Listable Slideshows",
+  "raw": [
+   "$1.9K",
+   "/$20K",
+   "161",
+   "$1/1K"
+  ],
+  "used": 1900.0,
+  "total": 20000.0,
+  "clippers": 161,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Content Rewards",
+  "age": "7mo",
+  "age_days": 210,
+  "title": "Split-Screen UGC [English]",
+  "raw": [
+   "$14.2K",
+   "/$18K",
+   "74",
+   "$1.50\u2013$3/1K"
+  ],
+  "used": 14200.0,
+  "total": 18000.0,
+  "clippers": 74,
+  "rate_text": "$1.50\u2013$3/1K",
+  "rate": 3.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Coin Group Media",
+  "age": "3w",
+  "age_days": 21,
+  "title": "CoinPoker | Poker Highlights Only",
+  "raw": [
+   "$9.8K",
+   "/$16K",
+   "77",
+   "$0.40/1K"
+  ],
+  "used": 9800.0,
+  "total": 16000.0,
+  "clippers": 77,
+  "rate_text": "$0.40/1K",
+  "rate": 0.4,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Bounty",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Ziggy [Viral Slideshows]",
+  "raw": [
+   "$5.2K",
+   "/$15K",
+   "40",
+   "$1/1K"
+  ],
+  "used": 5200.0,
+  "total": 15000.0,
+  "clippers": 40,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Verge Records",
+  "age": "2d",
+  "age_days": 2,
+  "title": "The Body - K.Flay - \"Blood Cells\"",
+  "raw": [
+   "$507",
+   "/$1.5K",
+   "36",
+   "$1/1K"
+  ],
+  "used": 507.0,
+  "total": 1500.0,
+  "clippers": 36,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "HealthMeter",
+  "age": "5mo",
+  "age_days": 150,
+  "title": "HealthMeter Clipping [Food Slideshows]",
+  "raw": [
+   "$13.8K",
+   "/$14.4K",
+   "36",
+   "$1/1K"
+  ],
+  "used": 13800.0,
+  "total": 14400.0,
+  "clippers": 36,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "VitaClips",
+  "age": "2w",
+  "age_days": 14,
+  "title": "Santa Cruz Medicinals Clipping",
+  "raw": [
+   "$13.1K",
+   "/$13.9K",
+   "41",
+   "$1/1K"
+  ],
+  "used": 13100.0,
+  "total": 13900.0,
+  "clippers": 41,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Jason Wojo",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Jason Wojo Clipping | Coach & Mentor | Viral Clips",
+  "raw": [
+   "$11.4K",
+   "/$12.9K",
+   "407",
+   "$1/1K"
+  ],
+  "used": 11400.0,
+  "total": 12900.0,
+  "clippers": 407,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Freecash.com",
+  "age": "2w",
+  "age_days": 14,
+  "title": "Freecash Christmas Road Trip \u2013 Clip the Chaos \ud83c\udf85\ud83d\ude90",
+  "raw": [
+   "$3.8K",
+   "/$12.5K",
+   "807",
+   "$3/1K"
+  ],
+  "used": 3800.0,
+  "total": 12500.0,
+  "clippers": 807,
+  "rate_text": "$3/1K",
+  "rate": 3.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "NM Trade Company BV",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Mad Honey Hunters of the Himalayas \u2013 Clips",
+  "raw": [
+   "$8.6K",
+   "/$11.5K",
+   "84",
+   "$0.70\u2013$1.50/1K"
+  ],
+  "used": 8600.0,
+  "total": 11500.0,
+  "clippers": 84,
+  "rate_text": "$0.70\u2013$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Eneba",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Eneba - Never Pay Full Price for Games",
+  "raw": [
+   "$5.3K",
+   "/$10.1K",
+   "60",
+   "$2.50/1K"
+  ],
+  "used": 5300.0,
+  "total": 10100.0,
+  "clippers": 60,
+  "rate_text": "$2.50/1K",
+  "rate": 2.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClipHaus",
+  "age": "3w",
+  "age_days": 21,
+  "title": "NBA FRANCE",
+  "raw": [
+   "$1.9K",
+   "/$10K",
+   "77",
+   "$1/1K"
+  ],
+  "used": 1900.0,
+  "total": 10000.0,
+  "clippers": 77,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Gattouz0 - Clipping",
+  "age": "4w",
+  "age_days": 28,
+  "title": "GATTOUZ \u00d7 1WIN",
+  "raw": [
+   "$6K",
+   "/$10K",
+   "26",
+   "$0.25/1K"
+  ],
+  "used": 6000.0,
+  "total": 10000.0,
+  "clippers": 26,
+  "rate_text": "$0.25/1K",
+  "rate": 0.25,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Carlos Esparraga Clipping",
+  "age": "2w",
+  "age_days": 14,
+  "title": "Clips Hablando - 1$ por cada 1000 visitas",
+  "raw": [
+   "$5.4K",
+   "/$9.7K",
+   "34",
+   "$0.20\u2013$1/1K"
+  ],
+  "used": 5400.0,
+  "total": 9700.0,
+  "clippers": 34,
+  "rate_text": "$0.20\u2013$1/1K",
+  "rate": 1.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Any Given Friday - Clipping",
+  "age": "1w",
+  "age_days": 7,
+  "title": "Sophia Galat\u00e9 - $2 per 1k Views",
+  "raw": [
+   "$793",
+   "/$1K",
+   "714",
+   "$2/1K"
+  ],
+  "used": 793.0,
+  "total": 1000.0,
+  "clippers": 714,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "D&S Distribution & Seeding",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Lyrical Lemonade TV: No Comfort, NYN, CIAD",
+  "raw": [
+   "$7.6K",
+   "/$8K",
+   "120",
+   "$1/1K"
+  ],
+  "used": 7600.0,
+  "total": 8000.0,
+  "clippers": 120,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Reachify",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "TradeLens [SLIDESHOWS]",
+  "raw": [
+   "$3.2K",
+   "/$6K",
+   "34",
+   "$1.25/1K"
+  ],
+  "used": 3200.0,
+  "total": 6000.0,
+  "clippers": 34,
+  "rate_text": "$1.25/1K",
+  "rate": 1.25,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Lucas clipping",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "Lucas Clipping Cycle 2",
+  "raw": [
+   "$5.8K",
+   "/$5.9K",
+   "42",
+   "$1/1K"
+  ],
+  "used": 5800.0,
+  "total": 5900.0,
+  "clippers": 42,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Gorka Studio",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Stylit AI Outfit App | Up to $1,000 per Video",
+  "raw": [
+   "$2.9K",
+   "/$4.9K",
+   "38",
+   "$3/1K"
+  ],
+  "used": 2900.0,
+  "total": 4900.0,
+  "clippers": 38,
+  "rate_text": "$3/1K",
+  "rate": 3.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipping Outlaws",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "META-KLAGE | $5,000 Budget | $2 CPM",
+  "raw": [
+   "$1.5K",
+   "/$5K",
+   "67",
+   "$2/1K"
+  ],
+  "used": 1500.0,
+  "total": 5000.0,
+  "clippers": 67,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Carlotta Sabina Academy",
+  "age": "4mo",
+  "age_days": 120,
+  "title": "Clips Hablando de VALOR - Tiktok/Youtube/Instagram",
+  "raw": [
+   "$3.7K",
+   "/$5K",
+   "41",
+   "$0.10\u2013$1/1K"
+  ],
+  "used": 3700.0,
+  "total": 5000.0,
+  "clippers": 41,
+  "rate_text": "$0.10\u2013$1/1K",
+  "rate": 1.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Placements",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "GTA 6 Music Clipping Campaign",
+  "raw": [
+   "$4.4K",
+   "/$5K",
+   "34",
+   "$0.50/1K"
+  ],
+  "used": 4400.0,
+  "total": 5000.0,
+  "clippers": 34,
+  "rate_text": "$0.50/1K",
+  "rate": 0.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "creatorXchange",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Kim Constable \u00b7 FAN PAGE CLIPPING",
+  "raw": [
+   "$435",
+   "/$4.5K",
+   "256",
+   "$2/1K"
+  ],
+  "used": 435.0,
+  "total": 4500.0,
+  "clippers": 256,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "FundingPips",
+  "age": "6mo",
+  "age_days": 180,
+  "title": "Fundingpips Clipping",
+  "raw": [
+   "$2.6K",
+   "/$4K",
+   "2.7K",
+   "$4/1K"
+  ],
+  "used": 2600.0,
+  "total": 4000.0,
+  "clippers": 2700,
+  "rate_text": "$4/1K",
+  "rate": 4.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Dumb Money Hunter (Maven)",
+  "age": "10mo",
+  "age_days": 300,
+  "title": "DumbMoneyHunter 's Clipping",
+  "raw": [
+   "$2.8K",
+   "/$4.2K",
+   "233",
+   "$1.20/1K"
+  ],
+  "used": 2800.0,
+  "total": 4200.0,
+  "clippers": 233,
+  "rate_text": "$1.20/1K",
+  "rate": 1.2,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipix",
+  "age": "2w",
+  "age_days": 14,
+  "title": "Ben Bankas Clipping | $4.15K Budget | $0.30 CPM",
+  "raw": [
+   "$3K",
+   "/$4.2K",
+   "94",
+   "$0.30/1K"
+  ],
+  "used": 3000.0,
+  "total": 4200.0,
+  "clippers": 94,
+  "rate_text": "$0.30/1K",
+  "rate": 0.3,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "WMW CLIPPING PT",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "WatchMeWin Clipping Portugal",
+  "raw": [
+   "$3.2K",
+   "/$3.5K",
+   "26",
+   "$0.80/1K"
+  ],
+  "used": 3200.0,
+  "total": 3500.0,
+  "clippers": 26,
+  "rate_text": "$0.80/1K",
+  "rate": 0.8,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipperazzi",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Todd V",
+  "raw": [
+   "$1.8K",
+   "/$3.4K",
+   "46",
+   "$0.80/1K"
+  ],
+  "used": 1800.0,
+  "total": 3400.0,
+  "clippers": 46,
+  "rate_text": "$0.80/1K",
+  "rate": 0.8,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClipScales",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "AI Game Making Clipping | Nilo",
+  "raw": [
+   "$1.3K",
+   "/$3K",
+   "66",
+   "$0.85\u2013$1.50/1K"
+  ],
+  "used": 1300.0,
+  "total": 3000.0,
+  "clippers": 66,
+  "rate_text": "$0.85\u2013$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "S9Trades",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "S9 Trades Clips",
+  "raw": [
+   "$1.6K",
+   "/$3K",
+   "720",
+   "$1.50/1K"
+  ],
+  "used": 1600.0,
+  "total": 3000.0,
+  "clippers": 720,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipper Army",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "The Up Next Fighting Clipping Campaign",
+  "raw": [
+   "$2K",
+   "/$3K",
+   "472",
+   "$1/1K"
+  ],
+  "used": 2000.0,
+  "total": 3000.0,
+  "clippers": 472,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "RYAN ZOFAY",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "Ryan Zofay - Clipping Campaign",
+  "raw": [
+   "$1K",
+   "/$3K",
+   "43",
+   "$0.75/1K"
+  ],
+  "used": 1000.0,
+  "total": 3000.0,
+  "clippers": 43,
+  "rate_text": "$0.75/1K",
+  "rate": 0.75,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Bryan Clipping",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Clippe Bryan",
+  "raw": [
+   "$1.8K",
+   "/$2.9K",
+   "56",
+   "$1/1K"
+  ],
+  "used": 1800.0,
+  "total": 2900.0,
+  "clippers": 56,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Chris Heyn Jr. Clipping",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "The Chris Heyn Show Clipping",
+  "raw": [
+   "$2K",
+   "/$2.5K",
+   "142",
+   "$1.50/1K"
+  ],
+  "used": 2000.0,
+  "total": 2500.0,
+  "clippers": 142,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Tropical Revival",
+  "age": "5mo",
+  "age_days": 150,
+  "title": "No Tomorrow Audio Campaign | Soccer/Friendship/Nostalgia Edits",
+  "raw": [
+   "$2.4K",
+   "/$2.5K",
+   "44",
+   "$0.45\u2013$1/1K"
+  ],
+  "used": 2400.0,
+  "total": 2500.0,
+  "clippers": 44,
+  "rate_text": "$0.45\u2013$1/1K",
+  "rate": 1.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "LKK Kliping",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Spins Kliping",
+  "raw": [
+   "$2.1K",
+   "/$2.5K",
+   "27",
+   "$0.60\u2013$0.80/1K"
+  ],
+  "used": 2100.0,
+  "total": 2500.0,
+  "clippers": 27,
+  "rate_text": "$0.60\u2013$0.80/1K",
+  "rate": 0.8,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Verge Records",
+  "age": "2w",
+  "age_days": 14,
+  "title": "The Body - Dev Lemons - \u201cBest Friend\u201d",
+  "raw": [
+   "$1.2K",
+   "/$2.5K",
+   "59",
+   "$0.50/1K"
+  ],
+  "used": 1200.0,
+  "total": 2500.0,
+  "clippers": 59,
+  "rate_text": "$0.50/1K",
+  "rate": 0.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Crawford Legacy Group",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Millionaire Podcast Viral Clipping | +$1000 BONUS",
+  "raw": [
+   "$2K",
+   "/$2.3K",
+   "47",
+   "$2.50/1K"
+  ],
+  "used": 2000.0,
+  "total": 2300.0,
+  "clippers": 47,
+  "rate_text": "$2.50/1K",
+  "rate": 2.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "MoorHouse",
+  "age": "5mo",
+  "age_days": 150,
+  "title": "MoorHouse Media Network - $2.50 CPM",
+  "raw": [
+   "$2.1K",
+   "/$2.2K",
+   "26",
+   "$2.50/1K"
+  ],
+  "used": 2100.0,
+  "total": 2200.0,
+  "clippers": 26,
+  "rate_text": "$2.50/1K",
+  "rate": 2.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipr Agency",
+  "age": "6mo",
+  "age_days": 180,
+  "title": "\ud83d\udea8 RESTRICTED CLIPPING CAMPAIGN - GET PAID TO POST VIRAL TECHNO CONTENT",
+  "raw": [
+   "$1.6K",
+   "/$2.2K",
+   "47",
+   "$1.50/1K"
+  ],
+  "used": 1600.0,
+  "total": 2200.0,
+  "clippers": 47,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Motion Clipping",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Tradever Prop Firm| $2k Budget",
+  "raw": [
+   "$1.2K",
+   "/$2K",
+   "666",
+   "$1\u2013$3/1K"
+  ],
+  "used": 1200.0,
+  "total": 2000.0,
+  "clippers": 666,
+  "rate_text": "$1\u2013$3/1K",
+  "rate": 3.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClipHub Clipping",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "Bikinis Music Campaign |\u00a01$ CPM |",
+  "raw": [
+   "$1.1K",
+   "/$1.4K",
+   "33",
+   "$9/1K"
+  ],
+  "used": 1100.0,
+  "total": 1400.0,
+  "clippers": 33,
+  "rate_text": "$9/1K",
+  "rate": 9.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Larp Labs",
+  "age": "3w",
+  "age_days": 21,
+  "title": "LarpLabs | In This Town animated stories",
+  "raw": [
+   "$1.1K",
+   "/$2K",
+   "243",
+   "Up to $2.00 per 1K views, by viewer country",
+   "Up to $2.00/1K"
+  ],
+  "used": 1100.0,
+  "total": 2000.0,
+  "clippers": 243,
+  "rate_text": "Up to $2.00/1K",
+  "rate": 2.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clip Max",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Stealthy.lol [Faceless Screen Recording] - $2 CPM",
+  "raw": [
+   "$952",
+   "/$2K",
+   "28",
+   "$2/1K"
+  ],
+  "used": 952.0,
+  "total": 2000.0,
+  "clippers": 28,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Neuvant",
+  "age": "4w",
+  "age_days": 28,
+  "title": "UnGodly Mobile RPG | Boss Fights & Clutch Plays",
+  "raw": [
+   "$1.1K",
+   "/$2K",
+   "205",
+   "$1.75/1K"
+  ],
+  "used": 1100.0,
+  "total": 2000.0,
+  "clippers": 205,
+  "rate_text": "$1.75/1K",
+  "rate": 1.75,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipflow",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Patrick Habirora X Jake Paul Clipping",
+  "raw": [
+   "$1.6K",
+   "/$2K",
+   "775",
+   "$1.50/1K"
+  ],
+  "used": 1600.0,
+  "total": 2000.0,
+  "clippers": 775,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClippiXStudio Espa\u00f1ol",
+  "age": "5mo",
+  "age_days": 150,
+  "title": "CLIPPING ESPA\u00d1OL - Daniel Curto",
+  "raw": [
+   "$1.4K",
+   "/$2K",
+   "67",
+   "$1\u2013$1.50/1K"
+  ],
+  "used": 1400.0,
+  "total": 2000.0,
+  "clippers": 67,
+  "rate_text": "$1\u2013$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "RIDEOUT",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Clip The Other Side of Hard with Ken Rideout",
+  "raw": [
+   "$996",
+   "/$2K",
+   "136",
+   "$1/1K"
+  ],
+  "used": 996.0,
+  "total": 2000.0,
+  "clippers": 136,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Artist Influence",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "SAMSUNG - SEA (PH/TH/VN/ID/SG/MY)",
+  "raw": [
+   "$849",
+   "/$2K",
+   "48",
+   "$1/1K"
+  ],
+  "used": 849.0,
+  "total": 2000.0,
+  "clippers": 48,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "GSN Clips",
+  "age": "6mo",
+  "age_days": 180,
+  "title": "Roblox Content Repost\u2013 Make Shorts, Get Paid Fast!",
+  "raw": [
+   "$1.6K",
+   "/$2K",
+   "978",
+   "$1/1K"
+  ],
+  "used": 1600.0,
+  "total": 2000.0,
+  "clippers": 978,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Lookist",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Lookist: get your face score, get paid per view",
+  "raw": [
+   "$1.9K",
+   "/$2K",
+   "35",
+   "$0.50/1K"
+  ],
+  "used": 1900.0,
+  "total": 2000.0,
+  "clippers": 35,
+  "rate_text": "$0.50/1K",
+  "rate": 0.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Music Promo Clippers",
+  "age": "9mo",
+  "age_days": 270,
+  "title": "dash emzed - another hit | Audio Only Campaign",
+  "raw": [
+   "$1.6K",
+   "/$1.9K",
+   "271",
+   "$0.08\u2013$1/1K"
+  ],
+  "used": 1600.0,
+  "total": 1900.0,
+  "clippers": 271,
+  "rate_text": "$0.08\u2013$1/1K",
+  "rate": 1.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Brazil Clips",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "Enrico Beltr\u00e3o Clips",
+  "raw": [
+   "$1.3K",
+   "/$2K",
+   "25",
+   "$0.25/1K"
+  ],
+  "used": 1300.0,
+  "total": 2000.0,
+  "clippers": 25,
+  "rate_text": "$0.25/1K",
+  "rate": 0.25,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Sound Network",
+  "age": "2w",
+  "age_days": 14,
+  "title": "BERA - Official Sound Clips [8308]",
+  "raw": [
+   "$803",
+   "/$1.7K",
+   "62",
+   "Up to $1.00 per 1K views, by viewer country",
+   "Up to $1.00/1K"
+  ],
+  "used": 803.0,
+  "total": 1700.0,
+  "clippers": 62,
+  "rate_text": "Up to $1.00/1K",
+  "rate": 1.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Winners Club",
+  "age": "3w",
+  "age_days": 21,
+  "title": "LVBET Kliping",
+  "raw": [
+   "$1.3K",
+   "/$1.7K",
+   "52",
+   "$0.70/1K"
+  ],
+  "used": 1300.0,
+  "total": 1700.0,
+  "clippers": 52,
+  "rate_text": "$0.70/1K",
+  "rate": 0.7,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ParlayCapital Clipping",
+  "age": "8mo",
+  "age_days": 240,
+  "title": "ParlayCapital Clipping",
+  "raw": [
+   "$778",
+   "/$1.5K",
+   "29",
+   "$1/1K"
+  ],
+  "used": 778.0,
+  "total": 1500.0,
+  "clippers": 29,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "No Validation (OVAL)",
+  "age": "4mo",
+  "age_days": 120,
+  "title": "Willie Oval Clips",
+  "raw": [
+   "$231",
+   "/$1K",
+   "85",
+   "$0.40\u2013$2/1K"
+  ],
+  "used": 231.0,
+  "total": 1000.0,
+  "clippers": 85,
+  "rate_text": "$0.40\u2013$2/1K",
+  "rate": 2.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Atlis",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "J.D. Greear X Oceans.com",
+  "raw": [
+   "$756",
+   "/$1K",
+   "43",
+   "$1/1K"
+  ],
+  "used": 756.0,
+  "total": 1000.0,
+  "clippers": 43,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "RoCode",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Make Roblox games with AI (RoCode clips)",
+  "raw": [
+   "$458",
+   "/$1K",
+   "58",
+   "$0.70/1K"
+  ],
+  "used": 458.0,
+  "total": 1000.0,
+  "clippers": 58,
+  "rate_text": "$0.70/1K",
+  "rate": 0.7,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "EMPWR Clip House",
+  "age": "2w",
+  "age_days": 14,
+  "title": "Sakoudo || Maghreb Song || Arabic Campaign",
+  "raw": [
+   "$792",
+   "/$1K",
+   "35",
+   "$0.50/1K"
+  ],
+  "used": 792.0,
+  "total": 1000.0,
+  "clippers": 35,
+  "rate_text": "$0.50/1K",
+  "rate": 0.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Disorder Music Group",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "Pupa Nas T x Golpe - Master At Work",
+  "raw": [
+   "$603",
+   "/$1K",
+   "62",
+   "$0.50/1K"
+  ],
+  "used": 603.0,
+  "total": 1000.0,
+  "clippers": 62,
+  "rate_text": "$0.50/1K",
+  "rate": 0.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "UEFN Clipping",
+  "age": "4mo",
+  "age_days": 120,
+  "title": "0,50$ / 1k views - Bios Zonewars Clipping",
+  "raw": [
+   "$637",
+   "/$1K",
+   "51",
+   "$0.40/1K"
+  ],
+  "used": 637.0,
+  "total": 1000.0,
+  "clippers": 51,
+  "rate_text": "$0.40/1K",
+  "rate": 0.4,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipz Logo",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Logo Campaign",
+  "raw": [
+   "$816",
+   "/$1K",
+   "58",
+   "$0.25/1K"
+  ],
+  "used": 816.0,
+  "total": 1000.0,
+  "clippers": 58,
+  "rate_text": "$0.25/1K",
+  "rate": 0.25,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Zak Azoury",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "CIRCE by Zak Azoury \u2014 Anime / TV Edits",
+  "raw": [
+   "$600",
+   "/$1K",
+   "159",
+   "$0.25/1K"
+  ],
+  "used": 600.0,
+  "total": 1000.0,
+  "clippers": 159,
+  "rate_text": "$0.25/1K",
+  "rate": 0.25,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Elianny Yanez - Yo Te Ayudo CLIPPERS",
+  "age": "10mo",
+  "age_days": 300,
+  "title": "Version Beta GANA con Elianny",
+  "raw": [
+   "$388",
+   "/$500",
+   "82",
+   "$0.50/1K"
+  ],
+  "used": 388.0,
+  "total": 500.0,
+  "clippers": 82,
+  "rate_text": "$0.50/1K",
+  "rate": 0.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Brad Mondo",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Brad Mondo: Hairdresser Reacts",
+  "raw": [
+   "$575",
+   "/$1K",
+   "28",
+   "$1/1K"
+  ],
+  "used": 575.0,
+  "total": 1000.0,
+  "clippers": 28,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "G2G Clippers",
+  "age": "4mo",
+  "age_days": 120,
+  "title": "G2G Channel Clipping Campaign",
+  "raw": [
+   "$330",
+   "/$1K",
+   "149",
+   "$1.50/1K"
+  ],
+  "used": 330.0,
+  "total": 1000.0,
+  "clippers": 149,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Burst Clipping",
+  "age": "1w",
+  "age_days": 7,
+  "title": "FR $2,000 ZK CASINO",
+  "raw": [
+   "$1.5K",
+   "/$2K",
+   "23",
+   "$2/1K"
+  ],
+  "used": 1500.0,
+  "total": 2000.0,
+  "clippers": 23,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Comunidade Alpha",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Clips do Digui",
+  "raw": [
+   "$1.7K",
+   "/$2K",
+   "23",
+   "$1/1K"
+  ],
+  "used": 1700.0,
+  "total": 2000.0,
+  "clippers": 23,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Shuffle Clipping",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Shuffle Logo - Brazil",
+  "raw": [
+   "$41.3K",
+   "/$45K",
+   "18",
+   "$0.20/1K"
+  ],
+  "used": 41300.0,
+  "total": 45000.0,
+  "clippers": 18,
+  "rate_text": "$0.20/1K",
+  "rate": 0.2,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Austin Millz",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Austin Millz Clips",
+  "raw": [
+   "$1.2K",
+   "/$1.5K",
+   "26",
+   "$1/1K"
+  ],
+  "used": 1200.0,
+  "total": 1500.0,
+  "clippers": 26,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Hype Media",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Hoodrich Clipping | $1.00 CPM",
+  "raw": [
+   "$836",
+   "/$5K",
+   "21",
+   "$1/1K"
+  ],
+  "used": 836.0,
+  "total": 5000.0,
+  "clippers": 21,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Deniz Inan Clipping",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Deniz Inan High Energy Clipping",
+  "raw": [
+   "$3.7K",
+   "/$4K",
+   "20",
+   "$1/1K"
+  ],
+  "used": 3700.0,
+  "total": 4000.0,
+  "clippers": 20,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Trading Kannada",
+  "age": "5mo",
+  "age_days": 150,
+  "title": "\"Trading Kannada Clips \u2014 \u20b9/$2 per 1K Views\"",
+  "raw": [
+   "$662",
+   "/$1K",
+   "20",
+   "$2\u2013$3/1K"
+  ],
+  "used": 662.0,
+  "total": 1000.0,
+  "clippers": 20,
+  "rate_text": "$2\u2013$3/1K",
+  "rate": 3.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "eFlow",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "$2 CPM new clipping niche: Payments",
+  "raw": [
+   "$4.8K",
+   "/$5K",
+   "27",
+   "$2/1K"
+  ],
+  "used": 4800.0,
+  "total": 5000.0,
+  "clippers": 27,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "CoreAge Rx",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "$3 CPM \u2022 Weight Loss Animation Clipping",
+  "raw": [
+   "$1.7K",
+   "/$2.5K",
+   "19",
+   "$3/1K"
+  ],
+  "used": 1700.0,
+  "total": 2500.0,
+  "clippers": 19,
+  "rate_text": "$3/1K",
+  "rate": 3.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "DCAVA",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "EASY 1V1 FFA \u00b7 30-DAY FORTNITE MAP CAMPAIGN",
+  "raw": [
+   "$311",
+   "/$1K",
+   "107",
+   "$0.50\u2013$1/1K"
+  ],
+  "used": 311.0,
+  "total": 1000.0,
+  "clippers": 107,
+  "rate_text": "$0.50\u2013$1/1K",
+  "rate": 1.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "EMPWR Clip House",
+  "age": "1w",
+  "age_days": 7,
+  "title": "Abeer Nehme Music || Arabic Audio Campaign",
+  "raw": [
+   "$487",
+   "/$1K",
+   "31",
+   "$0.50/1K"
+  ],
+  "used": 487.0,
+  "total": 1000.0,
+  "clippers": 31,
+  "rate_text": "$0.50/1K",
+  "rate": 0.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Callum Clips",
+  "age": "2d",
+  "age_days": 2,
+  "title": "Casino Logo Campaign",
+  "raw": [
+   "$710",
+   "/$1K",
+   "27",
+   "$1/1K"
+  ],
+  "used": 710.0,
+  "total": 1000.0,
+  "clippers": 27,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Global Southing Podcast",
+  "age": "1w",
+  "age_days": 7,
+  "title": "Mo Gawdat on AI & the Global South | $1.50/1K",
+  "raw": [
+   "$551",
+   "/$1.9K",
+   "100",
+   "$1.50/1K"
+  ],
+  "used": 551.0,
+  "total": 1900.0,
+  "clippers": 100,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Arz Urus Clipping",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "Arz Urus Clipping Campaign",
+  "raw": [
+   "$3.5K",
+   "/$5K",
+   "17",
+   "$0.50\u2013$1.50/1K"
+  ],
+  "used": 3500.0,
+  "total": 5000.0,
+  "clippers": 17,
+  "rate_text": "$0.50\u2013$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "MIKE MEW",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Dr. Mike Mew | Official Clipping Campaign",
+  "raw": [
+   "$3.1K",
+   "/$3.4K",
+   "15",
+   "$1.50/1K"
+  ],
+  "used": 3100.0,
+  "total": 3400.0,
+  "clippers": 15,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Eclipse",
+  "age": "1w",
+  "age_days": 7,
+  "title": "Cloud Girl Movie Clipping",
+  "raw": [
+   "$1.5K",
+   "/$7.3K",
+   "21",
+   "$3.50/1K"
+  ],
+  "used": 1500.0,
+  "total": 7300.0,
+  "clippers": 21,
+  "rate_text": "$3.50/1K",
+  "rate": 3.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "TMS Clipping \ud83c\uddea\ud83c\uddf8",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "@matiasmatti campaign #1",
+  "raw": [
+   "$557",
+   "/$1K",
+   "15",
+   "$0.60\u2013$1/1K"
+  ],
+  "used": 557.0,
+  "total": 1000.0,
+  "clippers": 15,
+  "rate_text": "$0.60\u2013$1/1K",
+  "rate": 1.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Content Rewards x WayinVideo",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Content Rewards x WayinVideo UGC",
+  "raw": [
+   "$3.1K",
+   "/$10K",
+   "14",
+   "$2\u2013$4/1K"
+  ],
+  "used": 3100.0,
+  "total": 10000.0,
+  "clippers": 14,
+  "rate_text": "$2\u2013$4/1K",
+  "rate": 4.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Seventh & Bay",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "PROF - 'Good Time Boy' Album Campaign - $2 CPM",
+  "raw": [
+   "$942",
+   "/$1.5K",
+   "97",
+   "$2/1K"
+  ],
+  "used": 942.0,
+  "total": 1500.0,
+  "clippers": 97,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Just Do Clip",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Yass Ouzzif Clipping",
+  "raw": [
+   "$715",
+   "/$1K",
+   "35",
+   "$2/1K"
+  ],
+  "used": 715.0,
+  "total": 1000.0,
+  "clippers": 35,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Harry Gold",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "Buy Turnkey Investments from Harry Gold",
+  "raw": [
+   "$526",
+   "/$1K",
+   "23",
+   "$1/1K"
+  ],
+  "used": 526.0,
+  "total": 1000.0,
+  "clippers": 23,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "MEGA MCQUEEN CLIPS",
+  "age": "8mo",
+  "age_days": 240,
+  "title": "Earn $1 Per 1k Views For McQueen Clips",
+  "raw": [
+   "$2.6K",
+   "/$2.7K",
+   "14",
+   "$1/1K"
+  ],
+  "used": 2600.0,
+  "total": 2700.0,
+  "clippers": 14,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Reach",
+  "age": "6d",
+  "age_days": 6,
+  "title": "$30,000 CORE Pool Campaign",
+  "raw": [
+   "808",
+   "$30K pool"
+  ],
+  "kind": "pool"
+ },
+ {
+  "owner": "Vulcan Pest",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Vulcan Pest Clipping (Shark Tank)",
+  "raw": [
+   "$767",
+   "/$2K",
+   "13",
+   "$1.50/1K"
+  ],
+  "used": 767.0,
+  "total": 2000.0,
+  "clippers": 13,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Fixcal Clipping Team",
+  "age": "4mo",
+  "age_days": 120,
+  "title": "Clips podcast y hablando - Instagram/Tiktok/Youtube",
+  "raw": [
+   "$1.9K",
+   "/$2K",
+   "13",
+   "$0.20\u2013$1/1K"
+  ],
+  "used": 1900.0,
+  "total": 2000.0,
+  "clippers": 13,
+  "rate_text": "$0.20\u2013$1/1K",
+  "rate": 1.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Naarly's Music Promo",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "EVERYTHING $0.2 CPM ALLOWED",
+  "raw": [
+   "$331",
+   "/$1K",
+   "19",
+   "$0.20/1K"
+  ],
+  "used": 331.0,
+  "total": 1000.0,
+  "clippers": 19,
+  "rate_text": "$0.20/1K",
+  "rate": 0.2,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "meetjoey",
+  "age": "4w",
+  "age_days": 28,
+  "title": "Joey x Streetbike Tommy Jet Ski Backflip",
+  "raw": [
+   "$886",
+   "/$2.5K",
+   "283",
+   "$2/1K"
+  ],
+  "used": 886.0,
+  "total": 2500.0,
+  "clippers": 283,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Minefort",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Roblox-style games inside Minecraft",
+  "raw": [
+   "$461",
+   "/$1K",
+   "75",
+   "$1.50/1K"
+  ],
+  "used": 461.0,
+  "total": 1000.0,
+  "clippers": 75,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipping Culture",
+  "age": "2w",
+  "age_days": 14,
+  "title": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
+  "raw": [
+   "$6.8K",
+   "/$24K",
+   "294",
+   "Up to $2.00 per 1K views, by viewer country",
+   "Up to $2.00/1K"
+  ],
+  "used": 6800.0,
+  "total": 24000.0,
+  "clippers": 294,
+  "rate_text": "Up to $2.00/1K",
+  "rate": 2.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clip Influence",
+  "age": "2d",
+  "age_days": 2,
+  "title": "[VIRAL] Slime Mart V4 Clipping",
+  "raw": [
+   "$4.6K",
+   "/$20K",
+   "66",
+   "$0.80/1K"
+  ],
+  "used": 4600.0,
+  "total": 20000.0,
+  "clippers": 66,
+  "rate_text": "$0.80/1K",
+  "rate": 0.8,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Julia & Raph Clipping",
+  "age": "3w",
+  "age_days": 21,
+  "title": "Julia & Raph - Lifestyle Campaign",
+  "raw": [
+   "$1.2K",
+   "/$5K",
+   "11",
+   "$0.30\u2013$0.80/1K"
+  ],
+  "used": 1200.0,
+  "total": 5000.0,
+  "clippers": 11,
+  "rate_text": "$0.30\u2013$0.80/1K",
+  "rate": 0.8,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "pacewell",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Pacewell: Women's Running App Slideshows",
+  "raw": [
+   "$379",
+   "/$1K",
+   "49",
+   "$1/1K"
+  ],
+  "used": 379.0,
+  "total": 1000.0,
+  "clippers": 49,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Parrot Finance",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Parrot (shark tank episode) - $1.5/1k views",
+  "raw": [
+   "$834",
+   "/$5K",
+   "18",
+   "$1.50/1K"
+  ],
+  "used": 834.0,
+  "total": 5000.0,
+  "clippers": 18,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Highstack",
+  "age": "2w",
+  "age_days": 14,
+  "title": "Highstack Clipping Campaign",
+  "raw": [
+   "$758",
+   "/$1K",
+   "83",
+   "$2/1K"
+  ],
+  "used": 758.0,
+  "total": 1000.0,
+  "clippers": 83,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "(Parasocial with) Don Benitez",
+  "age": "6mo",
+  "age_days": 180,
+  "title": "Clip Don's Raids (Twitch Raids but on YT)",
+  "raw": [
+   "$215",
+   "/$1K",
+   "58",
+   "$0.25\u2013$0.50/1K"
+  ],
+  "used": 215.0,
+  "total": 1000.0,
+  "clippers": 58,
+  "rate_text": "$0.25\u2013$0.50/1K",
+  "rate": 0.5,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Bounty",
+  "age": "2w",
+  "age_days": 14,
+  "title": "Catching Predators [Viral Slideshows]",
+  "raw": [
+   "$3.2K",
+   "/$7K",
+   "27",
+   "$1/1K"
+  ],
+  "used": 3200.0,
+  "total": 7000.0,
+  "clippers": 27,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "meow",
+  "age": "3w",
+  "age_days": 21,
+  "title": "Oxillery Clips",
+  "raw": [
+   "$156",
+   "/$1K",
+   "15",
+   "$0.20/1K"
+  ],
+  "used": 156.0,
+  "total": 1000.0,
+  "clippers": 15,
+  "rate_text": "$0.20/1K",
+  "rate": 0.2,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Arabic Clipping",
+  "age": "3w",
+  "age_days": 21,
+  "title": "\u0639\u0644\u064a \u0627\u0644\u062d\u0627\u0645\u062f",
+  "raw": [
+   "$2.5K",
+   "/$6K",
+   "38",
+   "$0.50\u2013$1/1K"
+  ],
+  "used": 2500.0,
+  "total": 6000.0,
+  "clippers": 38,
+  "rate_text": "$0.50\u2013$1/1K",
+  "rate": 1.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipping Culture",
+  "age": "1w",
+  "age_days": 7,
+  "title": "SEGA - STRANGER THAN HEAVEN Atami Shinjuku Trailer",
+  "raw": [
+   "$1.2K",
+   "/$24K",
+   "49",
+   "Up to $2.00 per 1K views, by viewer country",
+   "Up to $2.00/1K"
+  ],
+  "used": 1200.0,
+  "total": 24000.0,
+  "clippers": 49,
+  "rate_text": "Up to $2.00/1K",
+  "rate": 2.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClippedIn",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "$5,000 Ultimate Fighting Bots Campaign",
+  "raw": [
+   "$1.9K",
+   "/$5K",
+   "45",
+   "$2/1K"
+  ],
+  "used": 1900.0,
+  "total": 5000.0,
+  "clippers": 45,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Gattouz0 - Clipping",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "GATTOUZ0 \u2014 OFFICIAL CLIPPING CAMPAIGN",
+  "raw": [
+   "$4.8K",
+   "/$5K",
+   "25",
+   "$0.20/1K"
+  ],
+  "used": 4800.0,
+  "total": 5000.0,
+  "clippers": 25,
+  "rate_text": "$0.20/1K",
+  "rate": 0.2,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ClipHouse",
+  "age": "3w",
+  "age_days": 21,
+  "title": "Bucket Golf [Clipping Campaign] [YT Content]",
+  "raw": [
+   "$3.2K",
+   "/$4.3K",
+   "117",
+   "$1.65/1K"
+  ],
+  "used": 3200.0,
+  "total": 4300.0,
+  "clippers": 117,
+  "rate_text": "$1.65/1K",
+  "rate": 1.65,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ContentFund",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "Fliff | NFL Season Kickoff | $3.5K Budget $.75 CPM",
+  "raw": [
+   "$1.9K",
+   "/$3.4K",
+   "10",
+   "$0.75/1K"
+  ],
+  "used": 1900.0,
+  "total": 3400.0,
+  "clippers": 10,
+  "rate_text": "$0.75/1K",
+  "rate": 0.75,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipix",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Liftly Clipping | $3.5K Budget | $1.00 CPM",
+  "raw": [
+   "$2.8K",
+   "/$3.5K",
+   "37",
+   "$1/1K"
+  ],
+  "used": 2800.0,
+  "total": 3500.0,
+  "clippers": 37,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "VitaClips",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "Organic Tarzan Clipping",
+  "raw": [
+   "$2.2K",
+   "/$2.8K",
+   "26",
+   "$2/1K"
+  ],
+  "used": 2200.0,
+  "total": 2800.0,
+  "clippers": 26,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Content Rewards",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Content Rewards Logo Campaign",
+  "raw": [
+   "117",
+   "$2.5K pool"
+  ],
+  "kind": "pool"
+ },
+ {
+  "owner": "Clipr Agency",
+  "age": "4mo",
+  "age_days": 120,
+  "title": "I HATE MODELS CLIPPING CAMPAIGN",
+  "raw": [
+   "$1.9K",
+   "/$2.1K",
+   "264",
+   "$2.50/1K"
+  ],
+  "used": 1900.0,
+  "total": 2100.0,
+  "clippers": 264,
+  "rate_text": "$2.50/1K",
+  "rate": 2.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clipperazzi",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Pokemon Clipping !",
+  "raw": [
+   "$1.6K",
+   "/$1.8K",
+   "68",
+   "$1.50/1K"
+  ],
+  "used": 1600.0,
+  "total": 1800.0,
+  "clippers": 68,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Music Promo Clippers",
+  "age": "2mo",
+  "age_days": 60,
+  "title": "Waltz No. 7 x Campus Drivers - Kirill Richter",
+  "raw": [
+   "$1K",
+   "/$1.6K",
+   "752",
+   "$1.60/1K"
+  ],
+  "used": 1000.0,
+  "total": 1600.0,
+  "clippers": 752,
+  "rate_text": "$1.60/1K",
+  "rate": 1.6,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Artist Influence",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "The Weeknd - Hong Kong Performance Clipping",
+  "raw": [
+   "$821",
+   "/$1.5K",
+   "50",
+   "$1.50/1K"
+  ],
+  "used": 821.0,
+  "total": 1500.0,
+  "clippers": 50,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Sound Network",
+  "age": "2w",
+  "age_days": 14,
+  "title": "Red Clay Strays - Christmas Edits [8534]",
+  "raw": [
+   "$734",
+   "/$1K",
+   "36",
+   "Up to $1.00 per 1K views, by viewer country",
+   "Up to $1.00/1K"
+  ],
+  "used": 734.0,
+  "total": 1000.0,
+  "clippers": 36,
+  "rate_text": "Up to $1.00/1K",
+  "rate": 1.0,
+  "rate_varies": true,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clip Farm",
+  "age": "2d",
+  "age_days": 2,
+  "title": "Perplexity Rohith x Joe Rogan",
+  "raw": [
+   "$2.6K",
+   "/$15.8K",
+   "41",
+   "$2/1K"
+  ],
+  "used": 2600.0,
+  "total": 15800.0,
+  "clippers": 41,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "Clip Farm",
+  "age": "6d",
+  "age_days": 6,
+  "title": "Atomic Heart: The CUBE - Trailer Reaction",
+  "raw": [
+   "$8.8K",
+   "/$20K",
+   "163",
+   "$2/1K"
+  ],
+  "used": 8800.0,
+  "total": 20000.0,
+  "clippers": 163,
+  "rate_text": "$2/1K",
+  "rate": 2.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "ViewCount",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "Agent Arcade Slideshows",
+  "raw": [
+   "$3.1K",
+   "/$4K",
+   "8",
+   "$1/1K"
+  ],
+  "used": 3100.0,
+  "total": 4000.0,
+  "clippers": 8,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ },
+ {
+  "owner": "MPT",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Sam Wolfe",
+  "raw": [
+   "$253",
+   "/$1K",
+   "27",
+   "$10/Post"
+  ],
+  "used": 253.0,
+  "total": 1000.0,
+  "clippers": 27,
+  "rate_text": "$10/Post",
+  "rate": 10.0,
+  "rate_varies": false,
+  "kind": "cpm"
+ }
+]

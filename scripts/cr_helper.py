@@ -211,8 +211,8 @@ def cmd_discover(headless: bool) -> int:
     f.parent.mkdir(exist_ok=True)
     f.write_text(text)
     py = str(ROOT / ".venv" / "bin" / "python")
-    subprocess.run([py, "scripts/campaign_scout.py", "parse", str(f)], cwd=ROOT)
-    subprocess.run([py, "scripts/campaign_scout.py", "score"], cwd=ROOT)
+    subprocess.run([py, "scripts/campaign_rank.py", "parse", str(f)], cwd=ROOT)
+    subprocess.run([py, "scripts/campaign_rank.py", "score"], cwd=ROOT)
     return 0
 
 
