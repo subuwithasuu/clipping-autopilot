@@ -60,6 +60,9 @@ def facts() -> str:
         d = jl(f)
         if d:
             out.append(f"{f}: {json.dumps(d)[:500]}")
+    au = jl("state/audience.json")
+    if au:
+        out.append("YOUTUBE US AUDIENCE SHARE (target 40% for Perplexity), recent: " + ", ".join(f"{x['day']}={x['us_pct']}%" for x in au[-8:]))
     return "\n\n".join(out)
 
 

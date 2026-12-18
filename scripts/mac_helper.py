@@ -305,6 +305,8 @@ def main() -> int:
                                             .splitlines() or ["-"])[-1], res)
     if window.inside("trend_jobs_ist"):                                 # any time the Mac is on (owner 2026-12-18); runs in short mode too (it was skipped since Dec 5); logged in -> full pass, otherwise guest mode (ig_trends.py decides)
         step("ig_trends", lambda: (sh([PY, "scripts/ig_trends.py"], timeout=900).stdout.strip().splitlines() or ["-"])[-1], res)
+    if browser_ok and sw.get("youtube_studio_upload") is not None:     # read-only YouTube audience (US share vs the 40% campaign rule), once a day
+        step("yt_audience", lambda: (sh([PY, "scripts/yt_audience.py"], timeout=300, env={**os.environ, "YT_REAL_CHROME": "1"}).stdout.strip().splitlines() or ["-"])[-1][:160], res)
     if browser_ok:
         step("keepalive", keepalive, res)
     if short and browser_ok:
