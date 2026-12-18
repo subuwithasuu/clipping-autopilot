@@ -23,7 +23,7 @@ if engine == "chatterbox":
     torch.load = lambda *a, **k: _ld(*a, **{**k, "map_location": torch.device(dev)})
     m = ChatterboxTTS.from_pretrained(device=dev)
     for line in lines:
-        w = ta.functional.resample(m.generate(line, exaggeration=0.6, cfg_weight=0.4).cpu(), m.sr, SR)
+        w = ta.functional.resample(m.generate(line, exaggeration=0.5, cfg_weight=0.4).cpu(), m.sr, SR)
         parts.append(w.squeeze(0).numpy())
 elif engine == "kyutai":
     voice = sys.argv[4] if len(sys.argv) > 4 else "marius"
