@@ -130,8 +130,25 @@ def voice_edge(text: list, wav: Path, cfg: dict) -> bool:
         return False
 
 
+def voice_local(text: list, wav: Path, cfg: dict) -> bool:
+    """Owner-liked local human voices (2026-12-18): engine chatterbox | kyutai via scripts/voice_ext.py in the tool venv. False -> caller falls back."""
+    eng = cfg["voice"].get("engine")
+    py = Path.home() / "tools" / ("chatterbox" if eng == "chatterbox" else "kyutai") / ".venv" / "bin" / "python"
+    if eng not in ("chatterbox", "kyutai") or not py.exists():
+        return False
+    try:
+        subprocess.run([str(py), str(ROOT / "scripts" / "voice_ext.py"), eng, str(wav), json.dumps(text)] + ([cfg["voice"].get("kyutai_voice", "marius")] if eng == "kyutai" else []),
+                       check=True, timeout=3600)
+        return wav.exists()
+    except Exception as e:  # noqa: BLE001
+        print(f"{eng} voice failed, falling back:", str(e)[:120])
+        return False
+
+
 def voice(text: str, wav: Path, cfg: dict) -> None:
-    if cfg["voice"].get("engine") == "edge" and voice_edge(text, wav, cfg):
+    if voice_local(text, wav, cfg):
+        return
+    if cfg["voice"].get("engine") in ("edge", "chatterbox", "kyutai") and voice_edge(text, wav, cfg):
         return
     """Kokoro with human pacing: phrase-split at commas/dashes, pause after commas (0.22 s) and sentences (0.38 s), questions slower + a longer beat,
     per-phrase speed jitter around cfg speed (+-0.04), last phrase of a sentence 4% slower (falling delivery), 15 ms fades against clicks."""
