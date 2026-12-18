@@ -1,15 +1,14 @@
 {
- "at": "2026-12-17T22:47+00:00",
+ "at": "2026-12-18T11:00+00:00",
  "results": {
-  "pull": "Applied autostash.",
-  "kick": "tick fresh (0.8 h)",
+  "pull": "ok",
+  "kick": "tick fresh (1.0 h)",
   "blockers": "no blockers",
-  "power": "battery 46% <= 60%: clip-making paused until the charger is connected",
-  "fetch_sources": "outside browser window",
+  "power": "charging (80%)",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
   "youtube_login": "profile_present",
-  "health": "4 issue(s):",
+  "health": "1 issue(s):",
   "daily_report": "not yet",
-  "alerts": "4 owner alert(s) active"
+  "alerts": "1 owner alert(s) active"
  }
 }
