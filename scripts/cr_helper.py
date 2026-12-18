@@ -193,7 +193,10 @@ def cmd_discover(headless: bool) -> int:
         if not logged_in(page):
             ctx.close(); log("LOGIN needed"); return 2
         page.goto(f"{BASE}/c/discover?section=all", wait_until="domcontentloaded")
-        human_pause(4, 6)
+        try:        # cards load slowly (skeletons first); wait for real content, not a fixed pause
+            page.wait_for_function("[...document.querySelectorAll('main')].some(m => m.innerText.length > 1500)", timeout=45000)
+        except Exception:  # noqa: BLE001
+            pass
         for _ in range(2):
             more = page.get_by_role("button", name=re.compile("load more", re.I))
             if not more.count():
@@ -202,6 +205,8 @@ def cmd_discover(headless: bool) -> int:
             human_pause(4, 7)
         text = page.locator("main", has_text="All campaigns").last.inner_text()   # the page now has 2 <main>
         ctx.close()
+    if len(text) < 1500:             # skeleton only: never overwrite a good snapshot, fail loudly (was silent for 9 days)
+        log(f"discover: page text only {len(text)} chars, campaigns did not load"); return 3
     f = ROOT / "work" / "discover.txt"
     f.parent.mkdir(exist_ok=True)
     f.write_text(text)
