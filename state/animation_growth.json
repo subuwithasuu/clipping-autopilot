@@ -392,9 +392,42 @@
  "https://www.youtube.com/shorts/FU2Gkq_dDVI": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 1
+  "tries": 6
  },
  "https://www.youtube.com/shorts/4F-XwPa0FQQ": {
+  "status": "built",
+  "slug": "kingfisher_bullet_morph",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/4DUW_0CCQy4": {
+  "status": "built",
+  "slug": "grid_power_surge",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/3kEIknpaAgM": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/OVVzBuYccLI": {
+  "status": "built",
+  "slug": "milk_bottle_gold",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/OhkN-53BS_4": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/QU7iAcUF2Ko": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
+ },
+ "https://www.youtube.com/shorts/9zUBfQpFAAY": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 1
