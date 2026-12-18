@@ -1,22 +1,3 @@
-- [hook] (ref-OdXSUNqKkn4) formula bold_claim: Text overlay 'Never Give Up' appears instantly with emotional crying jumper visible (Combines high-emotion visual with an inspiring imperative statement immediately)
-- [psychology] (ref-OdXSUNqKkn4) trigger Deep empathy and inspiration; curiosity gap Will she overcome the struggle?; open loop Endless skipping determination; payoff Climactic emotional breakthrough at the end; retention Continuous motion and intense facial expressions; shareable because Universal message of resilience and grit
-- [script] (ref-OdXSUNqKkn4) hook > struggle > perseverance > payoff > loop
-- [animation] (ref-OdXSUNqKkn4) easing: power2.out; speed_ramps: Constant slow motion with subtle zoom; transitions: Hard cuts; kinetic_type: Static top and bottom branding, moving central video
-- [graphics] (ref-OdXSUNqKkn4) layout: Centered framed video box with blurred background fill; type_treatment: Bold sans-serif with emoji accent; palette_mood: Inspiring and dramatic; camera Static center shot with slow zoom in; captions Static branded footer handle
-- [sound] (ref-OdXSUNqKkn4) music: Inspirational cinematic string build-up; sfx: Subtle swooshes and motivational swell; voice: None
-- [hook] (ref-VDwibVnEVxY) formula curiosity_gap: Map zooms into Europe with animated flag characters arguing (Immediate visual conflict and recognizable geography)
-- [psychology] (ref-VDwibVnEVxY) trigger Curiosity and mild outrage; curiosity gap Why are these countries fighting over tiny borders?; open loop Will the smaller country win or lose?; payoff At the final second resolution; retention Fast zooms and changing map boundaries; shareable because Fascinating geographical trivia
-- [script] (ref-VDwibVnEVxY) hook > conflict setup > escalation > resolution > loop
-- [animation] (ref-VDwibVnEVxY) easing: power2.inOut; speed_ramps: subtle speed shifts on impact; transitions: smooth map pans and zooms; kinetic_type: pop-in with slight bounce
-- [graphics] (ref-VDwibVnEVxY) layout: centered map with overlaid character flags and captions; type_treatment: bold sans-serif with white fill and black stroke; palette_mood: educational yet playful; camera dynamic map pan and zoom; captions centered bottom subtitles with highlighted key words
-- [sound] (ref-VDwibVnEVxY) music: upbeat quirky synth loop; sfx: cartoon pops and swooshes; voice: energetic AI narration
-- [hook] (ref-W8d2uQxELf4) formula curiosity_gap: Speaker dynamically entering frame discussing a player with bold captions (Immediate high-energy movement and recognizable personality captures attention)
-- [psychology] (ref-W8d2uQxELf4) trigger Excitement and fandom engagement; curiosity gap What did the athlete say or do next?; open loop Will the player adopt the celebrity's signature move?; payoff Delivered at the mid-point climax of the clip; retention Rapid cutting between studio interview and game footage; shareable because Relatable sports culture moment and iconic celebration
-- [script] (ref-W8d2uQxELf4) hook > context > game footage > reaction > payoff > loop
-- [animation] (ref-W8d2uQxELf4) easing: ['power2.out']; speed_ramps: ['1x to 1.5x on cuts']; transitions: ['hard cut', 'quick zoom']; kinetic_type: ['word by word highlight']
-- [graphics] (ref-W8d2uQxELf4) layout: centered vertical video with lower third captions; type_treatment: bold yellow and white sans-serif subtitles; palette_mood: high-contrast sports broadcast aesthetic; camera handheld studio camera mixed with broadcast game angles; captions centered highlighted word-by-word yellow captions
-- [sound] (ref-W8d2uQxELf4) music: subtle bass-heavy beat; sfx: whooshes on cuts; voice: energetic male voiceover and interview audio
-- [hook] (ref-WW1e8kfe15s) formula mistake_warning: Stick figure on wavy line, text appears (chaos vs order visual conflict)
 - [psychology] (ref-WW1e8kfe15s) trigger regret avoidance; curiosity gap late lessons; open loop multitasking trap; payoff reel end; retention visual contrast; shareable because relatable pain
 - [script] (ref-WW1e8kfe15s) hook > problem > contrast > payoff > cta
 - [animation] (ref-WW1e8kfe15s) easing: ['easeOutBack', 'linear']; speed_ramps: beat cuts; transitions: wipe, fade; kinetic_type: scale pop
@@ -238,3 +219,22 @@
 - [animation] (ref-tkj2S8AgjvQ) easing: ['ease-out', 'bounce']; speed_ramps: none; transitions: hard cut; kinetic_type: Subtitles pop in center bottom
 - [graphics] (ref-tkj2S8AgjvQ) layout: Centered character, vertical 9:16; type_treatment: Bold white Hindi text with black outline; palette_mood: Warm earth tones shifting to cool blue; camera Static medium shot; captions Centered bold subtitles
 - [sound] (ref-tkj2S8AgjvQ) music: Background instrumental; sfx: Ambient street/court sounds; voice: Narrator voiceover
+- [hook] (ref-SyAeLp_QqFc) formula story_open_loop: character rides bike rival appears (immediate conflict setup)
+- [psychology] (ref-SyAeLp_QqFc) trigger nostalgia and betrayal; curiosity gap why partners split; open loop friendship turned rivalry; payoff end of reel; retention fast cuts split screen; shareable because business drama story
+- [script] (ref-SyAeLp_QqFc) hook conflict split question
+- [animation] (ref-SyAeLp_QqFc) easing: ['back.out', 'power2.inOut']; speed_ramps: fast to slow; transitions: whip pan wipe; kinetic_type: bold pop-in words
+- [graphics] (ref-SyAeLp_QqFc) layout: vertical split screen; type_treatment: bold caps outline; palette_mood: warm retro red accents; camera static digital zoom; captions centered bold colored text
+- [sound] (ref-SyAeLp_QqFc) music: upbeat dramatic instrumental; sfx: engine rev whoosh; voice: energetic Hindi-English narration
+- [hook] (ref-PvH9v5vo26A) formula shock_fact: Clay mom holds baby, T-Rex looms, fish on plate (Immediate danger visual plus clickbait title)
+- [psychology] (ref-PvH9v5vo26A) trigger Parental fear and shock; curiosity gap Title implies baby eaten; open loop Will the baby survive?; payoff Final seconds of clip; retention Split screen focus blur; shareable because Outrageous premise
+- [script] (ref-PvH9v5vo26A) Hook > Threat > Reaction > Payoff > Loop
+- [animation] (ref-PvH9v5vo26A) easing: ['power2.inOut', 'bounce.out']; speed_ramps: Fast cuts on reaction; transitions: Hard cuts, split screen wipe; kinetic_type: Pop in, shake on impact
+- [graphics] (ref-PvH9v5vo26A) layout: Vertical 9:16, center frame focus, blurred sides; type_treatment: Bold caps, emoji heavy; palette_mood: High contrast, neon green vs earth tones; camera Static center, zoom on reaction faces; captions Large white text with black outline, centered bottom
+- [sound] (ref-PvH9v5vo26A) music: Tense orchestral sting; sfx: Roar, crunch, crying; voice: Narrator or text-to-speech
+- [craft] (ref-PvH9v5vo26A) material Clay / plasticine; lighting Bright, even studio; stop-motion Slightly choppy frame rate; depth Foreground figures, green background
+- [hook] (ref-e41cM-RboPw) formula story_open_loop: Scared stick figure in spotlight, then mysterious keys appear. (Immediate visual conflict and unexplained objects.)
+- [psychology] (ref-e41cM-RboPw) trigger Fear and confusion; curiosity gap What happened on Jupiter?; open loop Incident details withheld until end; payoff Late in the video; retention Visual mystery and character reactions; shareable because Weird story worth discussing
+- [script] (ref-e41cM-RboPw) hook > mystery > reaction > reveal > loop
+- [animation] (ref-e41cM-RboPw) easing: ['Power2.easeInOut', 'Back.easeOut']; speed_ramps: Fast cuts between reactions; transitions: Hard cuts, quick zooms; kinetic_type: Words pop in sync with voice
+- [graphics] (ref-e41cM-RboPw) layout: Centered vertical composition, spotlight vignette; type_treatment: Hand-drawn, irregular baselines; palette_mood: Dark, high contrast, yellow accent; camera Static center, digital zoom punches; captions White bold with black outline, center aligned
+- [sound] (ref-e41cM-RboPw) music: Tense ambient drone; sfx: Key jingles, gasps; voice: Narrator storytelling

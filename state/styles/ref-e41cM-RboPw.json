@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Fear and confusion",
+  "curiosity_gap": "What happened on Jupiter?",
+  "open_loop": "Incident details withheld until end",
+  "payoff_timing": "Late in the video",
+  "retention_mechanics": "Visual mystery and character reactions",
+  "social_proof": "High view count relative to subs",
+  "shareable_because": "Weird story worth discussing"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Scared stick figure in spotlight, then mysterious keys appear.",
+  "why": "Immediate visual conflict and unexplained objects."
+ },
+ "animation": {
+  "easing": [
+   "Power2.easeInOut",
+   "Back.easeOut"
+  ],
+  "speed_ramps": "Fast cuts between reactions",
+  "transitions": "Hard cuts, quick zooms",
+  "kinetic_type": "Words pop in sync with voice"
+ },
+ "graphics": {
+  "layout": "Centered vertical composition, spotlight vignette",
+  "type_treatment": "Hand-drawn, irregular baselines",
+  "palette_mood": "Dark, high contrast, yellow accent"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector",
+  "lighting": "Fake spotlight gradient",
+  "stop_motion_feel": false,
+  "depth": "Flat 2D with parallax background"
+ },
+ "sound": {
+  "music": "Tense ambient drone",
+  "sfx": "Key jingles, gasps",
+  "voice": "Narrator storytelling"
+ },
+ "script_structure": "hook > mystery > reaction > reveal > loop",
+ "camera": "Static center, digital zoom punches",
+ "caption_style": "White bold with black outline, center aligned",
+ "id": "ref-e41cM-RboPw",
+ "name": "Stick Figure Mystery",
+ "colors": {
+  "bg": "#1a1a1a",
+  "accent": "#ffd700",
+  "text": "#ffffff",
+  "extra": [
+   "#000000",
+   "#cccccc"
+  ]
+ },
+ "fonts": {
+  "head": "Permanent Marker",
+  "body": "Roboto"
+ },
+ "easing": [
+  "Power2.easeInOut",
+  "Back.easeOut"
+ ],
+ "pace": "Fast cut rhythm, sync to narration",
+ "signature": [
+  "Minimalist stick figures",
+  "High contrast",
+  "Viral storytelling"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/e41cM-RboPw"
+}
