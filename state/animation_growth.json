@@ -441,8 +441,21 @@
   "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/TnHIbQcJals": {
-  "status": "failed",
-  "why": "nothing moves",
-  "tries": 1
+  "status": "built",
+  "slug": "tornado_shelter",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/UeKKEjaZKCE": {
+  "status": "built",
+  "slug": "stone_pillar_rise",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/YNKNeq_qkp0": {
+  "status": "built",
+  "slug": "hanger_reveal",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  }
 }
