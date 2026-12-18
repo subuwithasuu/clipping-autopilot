@@ -1,7 +1,7 @@
 {
- "reels_studied": 121,
- "recipes": 164,
- "script_lines_read": 1242,
+ "reels_studied": 128,
+ "recipes": 174,
+ "script_lines_read": 1260,
  "palettes_multicolour": [
   {
    "id": "ref-0KdXL8zvEHM",
@@ -135,14 +135,14 @@
    "hue_families": 4
   },
   {
-   "id": "ref-ZVlXedCgbpk",
+   "id": "ref-Xdq0VD5Ow2A",
    "colors": [
-    "#1e1e24",
-    "#f59e0b",
-    "#ffffff",
-    "#ef4444",
-    "#3b82f6",
-    "#10b981"
+    "#F5DEB3",
+    "#FF0000",
+    "#FFFFFF",
+    "#87CEEB",
+    "#4B0082",
+    "#D2691E"
    ],
    "hue_families": 4
   }
@@ -150,7 +150,7 @@
  "motion_vocabulary": [
   [
    "zoom punch",
-   83
+   85
   ],
   [
    "whip pan",
@@ -161,16 +161,16 @@
    22
   ],
   [
+   "hard cut",
+   16
+  ],
+  [
    "bounce",
-   14
+   15
   ],
   [
    "morph",
    13
-  ],
-  [
-   "hard cut",
-   11
   ],
   [
    "wipe",
@@ -233,6 +233,10 @@
    3
   ],
   [
+   "pop in",
+   3
+  ],
+  [
    "speed ramp",
    3
   ],
@@ -241,11 +245,7 @@
    3
   ],
   [
-   "slide wipe",
-   3
-  ],
-  [
-   "typewriter reveal",
+   "text fade",
    3
   ]
  ],
@@ -324,101 +324,15 @@
   ]
  ],
  "rules": [
-  "Use high-contrast multi-color palettes: Palette A (#1A162B, #F39C12, #FFFFFF, #E74C3C, #2ECC71, #34495E), Palette B (#111111, #F5A623, #FFFFFF, #E74C3C, #3498DB, #2ECC71), or Palette C (#121216, #00E5FF, #FFFFFF, #FF1744",
-  "Animate with fast zoom punches (83 occurrences in study), whip pans, and parallax slides executed under 0.4 seconds per transition with strong spring easing.",
-  "Apply kinetic text featuring heavy black strokes, words scaling up on appearance, or centering inside rounded pill boxes that pop on word delivery.",
-  "Structure scripts with a hook in the first 2 seconds, followed by a problem, mechanism/proof, and a loop-driven payoff.",
-  "Keep script lines between 3 to 9 words maximum to maintain rapid readability and match tight visual cuts.",
-  "Cut rhythm must match visual beats every 1.5 to 2.5 seconds using hard cuts, wipes, or morphs to sustain retention.",
-  "Include distinct audio layers: light background music or low-fi hums paired with crisp text-pop and bass-drop sound effects on major visual reveals.",
-  "Deliver voiceovers with a high-energy, narrative cadence that opens an immediate knowledge loop regarding technical mechanisms, case files, or life hacks.",
-  "Combine nostalgic or playful micro-animations (retro pixels, low-poly 3D models) with high-stakes explanatory topics to maximize viewer engagement.",
-  "Ensure every reel ends with a satisfying mechanical resolution or open loop designed to drive profile visits and looped replays."
+  "Never blue-only; use 3 palettes: #1A162B/#F39C12/#E74C3C; #111111/#4285F4/#EA4335; #2D1B4E/#FFD700/#FF0000",
+  "Motions: zoom punch, whip pan, bounce; 0.3-0.6s; ease-out",
+  "Text: pill box, white font, instant fade, scale pop",
+  "Hook <2s; open loop; lines \u22648 words; payoff last",
+  "Cut every 0.8-1.2s; hard cuts, no fades",
+  "SFX: pop per word, bass drop on reveal, low hum",
+  "Voice: energetic, crisp, 140-160 wpm, no breathy pauses",
+  "No presenter; graphics carry all narrative weight"
  ],
- "technique_catalogue": [
-  {
-   "technique": "Zoom Punch",
-   "how_built": "Scale element from 1.2 to 1 using GSAP scale property on a wrapper div with overflow hidden.",
-   "timing": "duration 0.2s, power2.out, delay 0s",
-   "use_when": "Emphasizing a key point, transition, or beat drop."
-  },
-  {
-   "technique": "Whip Pan",
-   "how_built": "Translate x-axis rapidly from 100vw to 0 using GSAP x percent with motion blur filter simulation.",
-   "timing": "duration 0.3s, power2.inOut, delay 0s",
-   "use_when": "Moving quickly between different scenes or comparison subjects."
-  },
-  {
-   "technique": "Parallax Layering",
-   "how_built": "Move multiple absolute positioned elements at varying speeds along the y-axis on mouse or scroll trigger.",
-   "timing": "duration 0.8s, power3.inOut, delay 0.1s",
-   "use_when": "Creating depth and immersive storytelling in background graphics."
-  },
-  {
-   "technique": "Bounce Pop",
-   "how_built": "Scale element from 0 to 1 using GSAP scale with an overshoot back easing function.",
-   "timing": "duration 0.5s, back.out(1.7), delay 0s",
-   "use_when": "Introducing badges, stickers, or important UI callouts."
-  },
-  {
-   "technique": "Morph Shape",
-   "how_built": "Interpolate SVG path data d attribute smoothly using GSAP MorphSVGPlugin.",
-   "timing": "duration 0.6s, power2.inOut, delay 0.2s",
-   "use_when": "Transforming icons or abstract shapes into new visual metaphors."
-  },
-  {
-   "technique": "Hard Cut",
-   "how_built": "Toggle CSS display block and none or visibility instantly without transition properties.",
-   "timing": "duration 0s, linear, delay 0s",
-   "use_when": "Rapid-fire pacing matching aggressive beat cuts."
-  },
-  {
-   "technique": "Slide Wipe",
-   "how_built": "Translate element along x-axis from -100% to 0% with CSS overflow hidden container reveal.",
-   "timing": "duration 0.4s, easeOutBack, delay 0s",
-   "use_when": "Revealing text blocks or UI cards horizontally."
-  },
-  {
-   "technique": "Text Scale Pop",
-   "how_built": "Animate individual text span tags scale and opacity from 0 to 1 sequentially with stagger.",
-   "timing": "duration 0.3s, back.out(1.7), delay 0.05s",
-   "use_when": "Highlighting kinetic typography words for high viewer retention."
-  },
-  {
-   "technique": "Slow-Mo Ramp",
-   "how_built": "Interpolate timeline timeScale property smoothly from high speed down to 0.2 over duration.",
-   "timing": "duration 1.2s, power1.inOut, delay 0s",
-   "use_when": "Dramatic slowdowns on critical product features or reveals."
-  },
-  {
-   "technique": "Glow Pulse",
-   "how_built": "Animate CSS box-shadow blur radius and opacity back and forth using GSAP repeating yoyo timeline.",
-   "timing": "duration 0.8s, easeInOutQuad, delay 0s",
-   "use_when": "Drawing attention to CTA buttons or glowing neon graphic elements."
-  },
-  {
-   "technique": "Isometric Pan",
-   "how_built": "Animate CSS transform rotateX, rotateZ, and translation on an isometric container.",
-   "timing": "duration 1.0s, power2.out, delay 0s",
-   "use_when": "Showcasing 3D UI layouts, maps, or architectural motion graphics."
-  },
-  {
-   "technique": "Particle Flow",
-   "how_built": "Generate HTML canvas particle array updated per requestAnimationFrame with velocity vectors.",
-   "timing": "duration 2.0s, linear, delay 0s",
-   "use_when": "Adding atmospheric background motion and ambient visual texture."
-  },
-  {
-   "technique": "Typewriter Reveal",
-   "how_built": "Animate CSS clip-path inset or character count string length from 0 to 100% linearly.",
-   "timing": "duration 0.5s, linear, delay 0.02s",
-   "use_when": "Displaying conversational captions or code typing sequences."
-  },
-  {
-   "technique": "Fade Dissolve",
-   "how_built": "Transition CSS opacity from 0 to 1 on container element with absolute positioning overlap.",
-   "timing": "duration 0.4s, power2.out, delay 0s",
-   "use_when": "Smooth, subtle scene transitions without jarring motion."
-  }
- ]
+ "technique_catalogue": [],
+ "catalogue_error": "no vision model: nvidia: 'NoneType' object has no attribute 'strip'; nvidia: HTTP Error 404: Not Found; openrouter: HTTP"
 }

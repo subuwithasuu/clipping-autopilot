@@ -603,5 +603,41 @@
   ],
   "mean_before": null,
   "mean_after": 7.06
+ },
+ {
+  "at": "2026-12-18T11:38+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261210-0951.mp4",
+    "phase": "after",
+    "total": 6.0,
+    "weakest": "motion",
+    "fix": "Use a consistent 3D visual style throughout all frames and integrate the kinetic text directly into the 3D environment rather than cutting to plain text cards."
+   },
+   {
+    "reel": "growth_20261210-1307.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "Ensure exact vertical alignment of secondary caption lines to prevent minor jitter during fast cuts."
+   },
+   {
+    "reel": "growth_20261214-2000.mp4",
+    "phase": "after",
+    "total": 4.25,
+    "weakest": "motion",
+    "fix": "Implement smooth easing (power2.inOut) for all kinetic text appearances and lock captions into a consistent vertical safe zone."
+   },
+   {
+    "reel": "growth_20261216-1429.mp4",
+    "phase": "after",
+    "total": 7.75,
+    "weakest": "composition",
+    "fix": "Anchor floating 3D graphics to a consistent central axis and remove the redundant bottom caption line when large headline text is present."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 6.5
  }
 ]

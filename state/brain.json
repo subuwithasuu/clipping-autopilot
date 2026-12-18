@@ -1098,21 +1098,53 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": false
+  },
+  {
+   "at": "2026-12-18T11:37+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0951 animation score 6.0/10 (weakest: motion)",
+   "next_action": "animation: fix Use a consistent 3D visual style throughout all frames and integrate the kinetic text directly into the 3D environment r",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-18T11:37+00:00",
+   "stage": "score",
+   "result": "growth_20261210-1307 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix Ensure exact vertical alignment of secondary caption lines to prevent minor jitter during fast cuts.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-18T11:37+00:00",
+   "stage": "score",
+   "result": "growth_20261214-2000 animation score 4.25/10 (weakest: motion)",
+   "next_action": "animation: fix Implement smooth easing (power2.inOut) for all kinetic text appearances and lock captions into a consistent vertical saf",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-18T11:38+00:00",
+   "stage": "score",
+   "result": "growth_20261216-1429 animation score 7.75/10 (weakest: composition)",
+   "next_action": "animation: fix Anchor floating 3D graphics to a consistent central axis and remove the redundant bottom caption line when large headlin",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
   "none": 1.0,
   "hanazi": 0.86,
   "ref-fDa0DayIpsie": 1.03,
-  "ref-fDedej7cjpIf": 0.97,
+  "ref-fDedej7cjpIf": 0.98,
   "ref-6rNkFGbzBd4": 0.99,
   "ref-fDcvVpQof2x": 1.0,
   "ref-fDgINKMTxm68": 1.0,
   "ref-fDYoJ7h4RXct": 1.12,
   "ref-fDXdtUc2D77x": 1.06,
-  "ref-Df7WCLIhioY": 1.05,
-  "ref-fDetbkyuOUL8": 1.07,
-  "ref-DfXWSw-B7du": 1.0,
-  "ref-fDd5k6mwToFt": 0.99
+  "ref-Df7WCLIhioY": 1.04,
+  "ref-fDetbkyuOUL8": 1.08,
+  "ref-DfXWSw-B7du": 0.95,
+  "ref-fDd5k6mwToFt": 1.01
  }
 }

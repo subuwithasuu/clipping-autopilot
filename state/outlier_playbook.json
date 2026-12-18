@@ -1,21 +1,21 @@
 {
- "generated": "2026-12-17T11:54+00:00",
- "n_recipes": 164,
- "outliers_ranked": 33,
+ "generated": "2026-12-18T11:36+00:00",
+ "n_recipes": 174,
+ "outliers_ranked": 36,
  "hooks": [
   {
-   "item": "curiosity_gap",
-   "weight": 96.63,
-   "example": "Airplane engine falls off, text asks who pulls the plane with timer"
-  },
-  {
    "item": "story_open_loop",
-   "weight": 84.7,
+   "weight": 98.07,
    "example": "two cliffs appear, text SAME DREAM pops, figures enter"
   },
   {
+   "item": "curiosity_gap",
+   "weight": 97.63,
+   "example": "Airplane engine falls off, text asks who pulls the plane with timer"
+  },
+  {
    "item": "shock_fact",
-   "weight": 15.51,
+   "weight": 19.57,
    "example": "Blade in fire hotter than melting point"
   },
   {
@@ -63,19 +63,19 @@
  "animation": [
   {
    "item": "Hard cuts",
-   "weight": 42.62
+   "weight": 44.62
   },
   {
    "item": "None",
-   "weight": 19.73
+   "weight": 20.73
+  },
+  {
+   "item": "hard cut",
+   "weight": 17.43
   },
   {
    "item": "Fast cuts",
    "weight": 14.5
-  },
-  {
-   "item": "hard cut",
-   "weight": 13.43
   },
   {
    "item": "None visible",
@@ -83,7 +83,7 @@
   },
   {
    "item": "pop in",
-   "weight": 8.27
+   "weight": 9.27
   }
  ],
  "format": [
@@ -104,12 +104,12 @@
    "weight": 5.87
   },
   {
-   "item": "Vertical split screen",
-   "weight": 5.64
+   "item": "Video Essay / Educational Demonstration",
+   "weight": 5.68
   },
   {
-   "item": "Title card",
-   "weight": 5.62
+   "item": "Vertical split screen",
+   "weight": 5.64
   }
  ],
  "pace": [
@@ -127,7 +127,7 @@
   },
   {
    "item": "fast cut rhythm",
-   "weight": 6.55
+   "weight": 7.55
   }
  ],
  "craft": [
@@ -148,15 +148,15 @@
   "emotional_trigger": [
    {
     "item": "Curiosity",
-    "weight": 10.4
+    "weight": 11.4
    },
    {
     "item": "fascination",
     "weight": 8.0
    },
    {
-    "item": "regret avoidance",
-    "weight": 5.87
+    "item": "curiosity",
+    "weight": 6.0
    }
   ],
   "curiosity_gap": [
@@ -190,7 +190,7 @@
   "payoff_timing": [
    {
     "item": "End of clip",
-    "weight": 13.0
+    "weight": 15.0
    },
    {
     "item": "final seconds",
@@ -245,13 +245,13 @@
   ]
  },
  "rules": [
-  "Open with a high-weight curiosity gap or story open loop that creates an immediate psychological tension requiring a resolution.",
-  "Structure the script as Hook > Escalation > Climax > Resolution > Seamless Loop to maximize retention and replayability.",
-  "Use hard, fast rhythmic cuts to maintain a high-energy pace and prevent viewer drop-off.",
-  "Center all primary action and text in a vertical frame using all-caps tracked typography for maximum mobile readability.",
-  "Delay the payoff until the final seconds of the clip to force the viewer to watch the entire duration.",
-  "Implement visual contrast and sudden 'pop-in' animations to trigger fascination and maintain visual stimulation.",
-  "Leverage loss aversion or regret avoidance in the hook to increase the perceived cost of scrolling past.",
-  "Use specific, concrete visual prompts rather than abstract concepts to bridge the curiosity gap quickly."
+  "Start every script with an extreme open loop or visual curiosity gap that establishes an immediate unresolved conflict within the first fram",
+  "Structure the narrative using a tight hook-to-payoff arc that delays resolution to the final seconds to maximize watch time.",
+  "Employ rapid, hard-cut pacing combined with a centered vertical framing to maintain continuous visual tension on mobile feeds.",
+  "Trigger high-retention curiosity gaps by posing impossible physics scenarios or missing visual elements that force the viewer to wait for th",
+  "Design scripts to end on a seamless loop mechanism that loops back into the opening hook to artificially double completion rates.",
+  "Leverage clay stop-motion or stark visual contrast elements to instantly capture attention amidst high-feed scroll velocity.",
+  "Tap into relatable psychological pain points or universally recognizable tension archetypes to drive immediate comment engagement and shares",
+  "Keep the core focal action strictly centered in a vertical split or standard vertical frame to prevent edge-cropping on short-form platforms"
  ]
 }

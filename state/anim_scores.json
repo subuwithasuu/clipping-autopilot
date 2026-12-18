@@ -1024,5 +1024,77 @@
   },
   "fix": "Incorporate smooth 3D cross-dissolves and easing curves between cutaways to elevate overall motion polish.",
   "ref": "ref-fDd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261210-0951",
+  "style": "ref-Df7WCLIhioY",
+  "at": "2026-12-18T11:37+00:00",
+  "motion": 5.0,
+  "legibility": 8.0,
+  "composition": 5.0,
+  "polish": 6.0,
+  "total": 6.0,
+  "reasons": {
+   "motion": "The frames alternate between simple kinetic text on a dark grid and crude 3D character/object animations, lacking fluid or sophisticated motion design.",
+   "legibility": "Main text is large, bold, and high-contrast, making it easily readable against the dark background.",
+   "composition": "Layouts feel disjointed, flipping randomly between text-only screens and centered 3D renders without a cohesive visual hierarchy.",
+   "polish": "The 3D assets look amateurish and unrefined, and the jarring style switches between frames hurt overall production quality."
+  },
+  "fix": "Use a consistent 3D visual style throughout all frames and integrate the kinetic text directly into the 3D environment rather than cutting to plain text cards.",
+  "ref": "ref-Df7WCLIhioY"
+ },
+ {
+  "id": "growth_20261210-1307",
+  "style": "ref-fDetbkyuOUL8",
+  "at": "2026-12-18T11:37+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Smooth 3D asset transitions and animated kinetic typography create strong visual engagement.",
+   "legibility": "High-contrast white text with highlighted yellow boxes is easy to read against dark backgrounds.",
+   "composition": "Centered focal points with well-balanced 3D elements and clear text hierarchy.",
+   "polish": "Clean render quality and consistent styling throughout the sequence."
+  },
+  "fix": "Ensure exact vertical alignment of secondary caption lines to prevent minor jitter during fast cuts.",
+  "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "at": "2026-12-18T11:37+00:00",
+  "motion": 4.0,
+  "legibility": 5.0,
+  "composition": 4.0,
+  "polish": 4.0,
+  "total": 4.25,
+  "reasons": {
+   "motion": "Low motion variety; mostly static text overlays and repetitive background/character swaps without smooth easing or speed ramps.",
+   "legibility": "Text has decent contrast and sizing, but awkward line breaks and overlapping elements reduce readability in several frames.",
+   "composition": "Cluttered focal points with inconsistent positioning of captions and 3D graphics across vertical frames, lacking a unified grid.",
+   "polish": "Inconsistent background styles, jarring cuts between disparate visual assets, and amateurish alignment give it a rough finish."
+  },
+  "fix": "Implement smooth easing (power2.inOut) for all kinetic text appearances and lock captions into a consistent vertical safe zone.",
+  "ref": "ref-DfXWSw-B7du"
+ },
+ {
+  "id": "growth_20261216-1429",
+  "style": "ref-fDd5k6mwToFt",
+  "at": "2026-12-18T11:38+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 8.0,
+  "total": 7.75,
+  "reasons": {
+   "motion": "Good variety of 3D assets (coins, planets, trophies, characters) that rotate and transition fluidly between frames.",
+   "legibility": "Clear sans-serif font with strong contrast, dual caption placement creates some redundancy though.",
+   "composition": "Assets float randomly in the upper frame without anchoring to a clear grid or focal point, slightly disconnected from background.",
+   "polish": "Clean rendering of 3D elements and consistent purple duotone color grading throughout."
+  },
+  "fix": "Anchor floating 3D graphics to a consistent central axis and remove the redundant bottom caption line when large headline text is present.",
+  "ref": "ref-fDd5k6mwToFt"
  }
 ]

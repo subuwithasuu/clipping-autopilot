@@ -1,20 +1,20 @@
 # Outlier playbook (auto, ranked by outlier evidence)
-164 recipes, 33 outliers. Updated 2026-12-17T11:54+00:00
+174 recipes, 36 outliers. Updated 2026-12-18T11:36+00:00
 
 ## Rules
-- Open with a high-weight curiosity gap or story open loop that creates an immediate psychological tension requiring a resolution.
-- Structure the script as Hook > Escalation > Climax > Resolution > Seamless Loop to maximize retention and replayability.
-- Use hard, fast rhythmic cuts to maintain a high-energy pace and prevent viewer drop-off.
-- Center all primary action and text in a vertical frame using all-caps tracked typography for maximum mobile readability.
-- Delay the payoff until the final seconds of the clip to force the viewer to watch the entire duration.
-- Implement visual contrast and sudden 'pop-in' animations to trigger fascination and maintain visual stimulation.
-- Leverage loss aversion or regret avoidance in the hook to increase the perceived cost of scrolling past.
-- Use specific, concrete visual prompts rather than abstract concepts to bridge the curiosity gap quickly.
+- Start every script with an extreme open loop or visual curiosity gap that establishes an immediate unresolved conflict within the first fram
+- Structure the narrative using a tight hook-to-payoff arc that delays resolution to the final seconds to maximize watch time.
+- Employ rapid, hard-cut pacing combined with a centered vertical framing to maintain continuous visual tension on mobile feeds.
+- Trigger high-retention curiosity gaps by posing impossible physics scenarios or missing visual elements that force the viewer to wait for th
+- Design scripts to end on a seamless loop mechanism that loops back into the opening hook to artificially double completion rates.
+- Leverage clay stop-motion or stark visual contrast elements to instantly capture attention amidst high-feed scroll velocity.
+- Tap into relatable psychological pain points or universally recognizable tension archetypes to drive immediate comment engagement and shares
+- Keep the core focal action strictly centered in a vertical split or standard vertical frame to prevent edge-cropping on short-form platforms
 
 ## hooks
-- (96.63) curiosity_gap
-- (84.7) story_open_loop
-- (15.51) shock_fact
+- (98.07) story_open_loop
+- (97.63) curiosity_gap
+- (19.57) shock_fact
 - (14.27) direct_question
 
 ## script_structures
@@ -24,10 +24,10 @@
 - (5.3) hook > escalation > climax > resolution > loop
 
 ## animation
-- (42.62) Hard cuts
-- (19.73) None
+- (44.62) Hard cuts
+- (20.73) None
+- (17.43) hard cut
 - (14.5) Fast cuts
-- (13.43) hard cut
 
 ## format
 - (10.11) Center vertical
@@ -39,7 +39,7 @@
 - (15.04) Fast cuts
 - (10.53) Fast rhythmic cuts
 - (9.02) Fast cut rhythm
-- (6.55) fast cut rhythm
+- (7.55) fast cut rhythm
 
 ## craft
 - (5.62) Clay
