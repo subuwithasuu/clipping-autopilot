@@ -457,5 +457,47 @@
   "slug": "hanger_reveal",
   "score": 7.7,
   "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/Y7m6W5PPQoU": {
+  "status": "built",
+  "slug": "chat_bubble_pop",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/oXDRgJ-Yne8": {
+  "status": "failed",
+  "why": "vision score 4.7 < 7.0: Increase contrast significantly between the inner UI elements and the dark navy background to improve readability.",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/KcOT-86gw-U": {
+  "status": "built",
+  "slug": "tenure_redline",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/7W_8hXdY0Wo": {
+  "status": "failed",
+  "why": "nothing moves",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/M0v05PZ9dsg": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/H6hyrQUXMkU": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/DABxbg428sA": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/v7Lhfu1VMNI": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
  }
 }

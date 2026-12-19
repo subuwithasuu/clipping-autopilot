@@ -39,5 +39,7 @@
  "blueprint_house_fold": 7.7,
  "tornado_shelter": 7.7,
  "stone_pillar_rise": 7.7,
- "hanger_reveal": 7.7
+ "hanger_reveal": 7.7,
+ "tenure_redline": 7.7,
+ "chat_bubble_pop": 7.7
 }
