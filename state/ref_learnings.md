@@ -1,17 +1,3 @@
-- [psychology] (ref-WW1e8kfe15s) trigger regret avoidance; curiosity gap late lessons; open loop multitasking trap; payoff reel end; retention visual contrast; shareable because relatable pain
-- [script] (ref-WW1e8kfe15s) hook > problem > contrast > payoff > cta
-- [animation] (ref-WW1e8kfe15s) easing: ['easeOutBack', 'linear']; speed_ramps: beat cuts; transitions: wipe, fade; kinetic_type: scale pop
-- [graphics] (ref-WW1e8kfe15s) layout: centered; type_treatment: all caps tracked; palette_mood: noir high contrast; camera static slight zoom; captions center white bold
-- [sound] (ref-WW1e8kfe15s) music: lo-fi drone; sfx: tick pop whoosh; voice: calm narration
-- [hook] (ref-1XlAwhPiW2k) formula story_open_loop: two cliffs appear, text SAME DREAM pops, figures enter (incomplete visual story demands resolution)
-- [psychology] (ref-1XlAwhPiW2k) trigger relationship guilt; curiosity gap who finishes bridge; open loop will cliffs connect; payoff final panel reveal; retention split screen comparison; shareable because tag your partner
-- [script] (ref-1XlAwhPiW2k) hook > contrast > payoff > moral > loop
-- [animation] (ref-1XlAwhPiW2k) easing: ['easeOutBack', 'easeInOutQuad']; speed_ramps: slow draw, fast cut; transitions: wipe, hard cut; kinetic_type: bold pop-in center
-- [graphics] (ref-1XlAwhPiW2k) layout: vertical split top/bottom panels; type_treatment: hand-drawn caps centered; palette_mood: warm parchment nostalgic; camera static vertical crop; captions bold center highlight keywords
-- [sound] (ref-1XlAwhPiW2k) music: light acoustic guitar; sfx: pencil scratch, wood thud; voice: calm narrator
-- [hook] (ref-QZlcJuP7aHI) formula curiosity_gap: Hands hold Toy Story drawing (Mystery mechanism)
-- [psychology] (ref-QZlcJuP7aHI) trigger Nostalgia; curiosity gap Hidden flip mechanism; open loop Image transformation; payoff Video end; retention Visual surprise; shareable because Cool craft trick
-- [script] (ref-QZlcJuP7aHI) Hook > Reveal > Loop
 - [animation] (ref-QZlcJuP7aHI) easing: ['easeInOutQuad']; speed_ramps: Fast flip; transitions: Hard cut; kinetic_type: None
 - [graphics] (ref-QZlcJuP7aHI) layout: Center vertical; type_treatment: Handwritten font; palette_mood: Warm craft; camera Static top-down; captions Centered bold
 - [sound] (ref-QZlcJuP7aHI) music: Upbeat acoustic; sfx: Paper rustle; voice: Voiceover
@@ -238,3 +224,17 @@
 - [animation] (ref-e41cM-RboPw) easing: ['Power2.easeInOut', 'Back.easeOut']; speed_ramps: Fast cuts between reactions; transitions: Hard cuts, quick zooms; kinetic_type: Words pop in sync with voice
 - [graphics] (ref-e41cM-RboPw) layout: Centered vertical composition, spotlight vignette; type_treatment: Hand-drawn, irregular baselines; palette_mood: Dark, high contrast, yellow accent; camera Static center, digital zoom punches; captions White bold with black outline, center aligned
 - [sound] (ref-e41cM-RboPw) music: Tense ambient drone; sfx: Key jingles, gasps; voice: Narrator storytelling
+- [hook] (ref-hoEMiLdrZeA) formula stakes: clay dog lunges toward infant figurine amid colorful floral background (threat to a vulnerable baby instantly triggers high anxiety and attention)
+- [psychology] (ref-hoEMiLdrZeA) trigger shock and protective instinct; curiosity gap will the dog actually harm the baby?; open loop unresolved tension between animal and infant; payoff late climax in final seconds; retention rapid clay-molding process reveals; shareable because extreme visual drama in miniature form
+- [script] (ref-hoEMiLdrZeA) hook > action > escalation > resolution > loop
+- [animation] (ref-hoEMiLdrZeA) easing: ['power2.out']; speed_ramps: ['variable stop-motion frame rate']; transitions: ['jump cuts between clay sculpting stages']; kinetic_type: ['none']
+- [graphics] (ref-hoEMiLdrZeA) layout: centered vertical miniature diorama; type_treatment: ['minimalist title overlay']; palette_mood: vibrant natural green contrasting earthy clay; camera fixed macro tripod shot with occasional hand manipulation; captions minimalist bold sans-serif
+- [sound] (ref-hoEMiLdrZeA) music: suspenseful cinematic percussion; sfx: ['clay squishing', 'dog growl sound effects']; voice: ['none']
+- [craft] (ref-hoEMiLdrZeA) material brown clay / plasticine; lighting direct overhead studio lighting; stop-motion hand-sculpted tactile frame-by-frame animation; depth shallow depth of field with blurred foreground/background
+- [hook] (ref-ZPpoVSvx89s) formula curiosity_gap: Hand holding a cardboard circle, flipping it to reveal different character art instantly with satisfying ASMR sound. (Visual transformation immediately engages the brain with a puzzle-solving urge.)
+- [psychology] (ref-ZPpoVSvx89s) trigger nostalgia and playful wonder; curiosity gap will the next card flip match correctly?; open loop anticipating the full puzzle transformation; payoff every 2.5 seconds; retention fast physical reveals and satisfying mechanical flips; shareable because satisfying handmade DIY challenge looks easy to try
+- [script] (ref-ZPpoVSvx89s) hook > challenge > reveal > twist > loop
+- [animation] (ref-ZPpoVSvx89s) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: constant real-time hand speed with snappy cuts; transitions: match cut on flip action; kinetic_type: bouncing scale-up pop-in
+- [graphics] (ref-ZPpoVSvx89s) layout: top-down flat lay crafting desk; type_treatment: bold outlined cutout letters; palette_mood: warm earthy creative craft studio; camera static top-down macro shot; captions centered bold yellow popup text
+- [sound] (ref-ZPpoVSvx89s) music: upbeat acoustic ukulele craft beat; sfx: crisp paper rustle and card snap; voice: none, pure visual ASMR
+- [craft] (ref-ZPpoVSvx89s) material kraft cardboard and colored paper; lighting bright even overhead daylight; stop-motion tactile handmade stop motion precision; depth layered cardboard cutouts with drop shadows

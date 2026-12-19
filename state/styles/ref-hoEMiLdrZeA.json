@@ -1,0 +1,83 @@
+{
+ "psychology": {
+  "emotional_trigger": "shock and protective instinct",
+  "curiosity_gap": "will the dog actually harm the baby?",
+  "open_loop": "unresolved tension between animal and infant",
+  "payoff_timing": "late climax in final seconds",
+  "retention_mechanics": "rapid clay-molding process reveals",
+  "social_proof": "millions of views on niche content",
+  "shareable_because": "extreme visual drama in miniature form"
+ },
+ "hook": {
+  "formula": "stakes",
+  "first_3s": "clay dog lunges toward infant figurine amid colorful floral background",
+  "why": "threat to a vulnerable baby instantly triggers high anxiety and attention"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "variable stop-motion frame rate"
+  ],
+  "transitions": [
+   "jump cuts between clay sculpting stages"
+  ],
+  "kinetic_type": [
+   "none"
+  ]
+ },
+ "graphics": {
+  "layout": "centered vertical miniature diorama",
+  "type_treatment": [
+   "minimalist title overlay"
+  ],
+  "palette_mood": "vibrant natural green contrasting earthy clay"
+ },
+ "craft": {
+  "applies": true,
+  "material": "brown clay / plasticine",
+  "lighting": "direct overhead studio lighting",
+  "stop_motion_feel": "hand-sculpted tactile frame-by-frame animation",
+  "depth": "shallow depth of field with blurred foreground/background"
+ },
+ "sound": {
+  "music": "suspenseful cinematic percussion",
+  "sfx": [
+   "clay squishing",
+   "dog growl sound effects"
+  ],
+  "voice": [
+   "none"
+  ]
+ },
+ "script_structure": "hook > action > escalation > resolution > loop",
+ "camera": "fixed macro tripod shot with occasional hand manipulation",
+ "caption_style": "minimalist bold sans-serif",
+ "id": "ref-hoEMiLdrZeA",
+ "name": "Clay Dog Attack",
+ "colors": {
+  "bg": "#00FF00",
+  "accent": "#FF69B4",
+  "text": "#FFFFFF",
+  "extra": [
+   "#8B4513",
+   "#FFFF00",
+   "#FFA500"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "fast stop-motion jitter",
+ "signature": [
+  "MiniatureClay",
+  "StopMotion",
+  "claymation"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/hoEMiLdrZeA"
+}

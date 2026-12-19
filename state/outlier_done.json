@@ -265,5 +265,25 @@
   "title": "The Jupiter 2011 Incident",
   "niche": "stick figure animation story",
   "ok": true
+ },
+ "hoEMiLdrZeA": {
+  "outlier": 134173.1,
+  "views": 4019600,
+  "title": "The dog Attacks the baby  #MiniatureClay #StopMotion #claymation #shorts",
+  "niche": "claymation stop motion short",
+  "ok": true
+ },
+ "W_jwWUnCaA0": {
+  "outlier": 0,
+  "ok": false,
+  "tries": 1,
+  "err": "no vision model: nvidia: HTTP Error 503: Service Unavailable; nvidia: HTTP Error 404: Not Found; ope"
+ },
+ "ZPpoVSvx89s": {
+  "outlier": 6878.8,
+  "views": 8820563,
+  "title": "Toy Story 5 Amazing \ud83d\ude0d Round Cardboard Flip-Puzzle Game Challenge",
+  "niche": "paper craft animation",
+  "ok": true
  }
 }

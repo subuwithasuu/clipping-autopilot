@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "nostalgia and playful wonder",
+  "curiosity_gap": "will the next card flip match correctly?",
+  "open_loop": "anticipating the full puzzle transformation",
+  "payoff_timing": "every 2.5 seconds",
+  "retention_mechanics": "fast physical reveals and satisfying mechanical flips",
+  "social_proof": "millions of viewers watching paper craft",
+  "shareable_because": "satisfying handmade DIY challenge looks easy to try"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Hand holding a cardboard circle, flipping it to reveal different character art instantly with satisfying ASMR sound.",
+  "why": "Visual transformation immediately engages the brain with a puzzle-solving urge."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "constant real-time hand speed with snappy cuts",
+  "transitions": "match cut on flip action",
+  "kinetic_type": "bouncing scale-up pop-in"
+ },
+ "graphics": {
+  "layout": "top-down flat lay crafting desk",
+  "type_treatment": "bold outlined cutout letters",
+  "palette_mood": "warm earthy creative craft studio"
+ },
+ "craft": {
+  "applies": true,
+  "material": "kraft cardboard and colored paper",
+  "lighting": "bright even overhead daylight",
+  "stop_motion_feel": "tactile handmade stop motion precision",
+  "depth": "layered cardboard cutouts with drop shadows"
+ },
+ "sound": {
+  "music": "upbeat acoustic ukulele craft beat",
+  "sfx": "crisp paper rustle and card snap",
+  "voice": "none, pure visual ASMR"
+ },
+ "script_structure": "hook > challenge > reveal > twist > loop",
+ "camera": "static top-down macro shot",
+ "caption_style": "centered bold yellow popup text",
+ "id": "ref-ZPpoVSvx89s",
+ "name": "Cardboard Flip Puzzle",
+ "colors": {
+  "bg": "#C2B280",
+  "accent": "#E63946",
+  "text": "#FFFFFF",
+  "extra": [
+   "#457B9D",
+   "#2A9D8F",
+   "#F4A261"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "rapid-fire 1.5s cuts",
+ "signature": [
+  "cardboard flip magic",
+  "satisfying paper craft",
+  "diy toy challenge"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/ZPpoVSvx89s"
+}
