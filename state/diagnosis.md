@@ -112,3 +112,53 @@ Clips measured: 6. Evidence is thin (few clips): treat as hypotheses.
 - Introduce a distinct visual change, cut, or zoom every 2 to 3 seconds to prevent audience drop-off.
 - Remove permanent top banners and oversized multi-line text walls that clutter screen real estate.
 (3) SYSTEMATIC: no
+
+
+# 3-day visual review 2026-12-19
+
+### WEAK boxabl_8JMrfSFQdpo_443 (3.3s watch, 19 views)
+- **Hook:** Excellent text hook in 0-1s ("HOW THIS FACTOR..."), but zero visual B-roll context, leading to rapid drop-off.
+- **Framing & Pace:** Starts as a static text card (0-3s), causing the 3.3s average watch time. First visual cut happens too late at 3s.
+- **Visual Movement:** Static text for the first 3 seconds, followed by slow panning medium shots that lack high-frequency visual resets.
+- **On-Screen Text:** Large, legible white/blue sans-serif font centered safely, but lower-third graphic boxes overlap and clutter the frame later.
+- **Verdict:** Front-load B-roll into the first second behind the text to fix the 3.3s retention leak.
+
+### WEAK boxabl_0Cdqs2Q1Vis_545 (3.8s watch, 100 views)
+- **Framing & Movement:** Static graphic background for 2s before cutting to a medium shot, then zero visual pacing or scene changes between 3s and 10s.
+- **Hook:** Strong value proposition present in frames 0-1s, but rendered unengaging by static graphic text on plain grid background.
+- **Text & Overlap:** Persistent top-banner text conflicts with bottom dialogue captions and overlapping floating graph popups.
+- **Pace:** Sluggish visual cadence; holds stagnant talking-head and close-up shower shots far too long (3-4+ seconds per frame).
+- **Verdict:** Poor retention (3.8s avg) caused by a boring text-card intro and lack of dynamic B-roll cuts every 2 seconds.
+
+### WEAK boxabl_JbS_VhA0rRo_23 (4.3s watch, 99 views)
+- **Hook & Framing:** Hook visible in 0-1s ("19 FOOT WIDTH TRICK"), but framing at 0s is a static shelf close-up instead of a strong human presenter.
+- **Pacing & Movement:** High drop-off at 4.3s matches the boring blue graphic inserts at 3s and 6s lacking visual variety or motion.
+- **On-Screen Text:** Top banner is clean and large, but bottom subtitle text overlaps awkwardly with speaker backgrounds and changes size inconsistently.
+
+### STRONG wojo_clip_3 (7.1s watch, 128 views)
+- **Framing & Movement:** Static medium shots with no visual punch-ins or angles changing every 2–3 seconds to maintain attention.
+- **Hook & Text:** Strong text-on-screen hook present from 0-1s ("Why Mid-Sized Business Owners Resist...").
+- **Text Layout:** Large, bold white-and-black font, but stacked 4 lines deep over the chest, dominating the frame.
+- **Pacing:** Heavy reliance on dialogue alone without B-roll or dynamic cuts to break up the 7.1s average watch time drop-off.
+
+### STRONG wojo_clip_2 (7.5s watch, 179 views)
+- Framed as medium close-ups with static camera angles, lacking dynamic scale variation.
+- Visual movement stalls as speakers remain stationary for extended periods between cuts.
+- On-screen text is overly large, stacked four lines deep at 0s-1s, causing heavy clutter.
+- Pacing is sluggish, with slow cuts failing to maintain the 2-3s visual reset rule.
+- Strong text-based hook is visible at 0s-1s, but poor formatting hurts readability.
+
+### STRONG wojo_clip_1 (8.0s watch, 153 views)
+- Framing: Static wide/medium shot (0s-3s) jumping abruptly to an unmotivated tight crop (6s-10s).
+- Movement: Zero camera motion or angle switches every 2-3s; visually static with only talking head gestures.
+- Text: Large, high-contrast captions, but 0s-3s blocks over four stacked lines, hurting instant readability.
+- Pace: Drags heavily; the lack of cuts, B-roll, or visual shifts makes 10 seconds feel stagnant.
+- Hook: Yes, "Grant Cardone shared my video" is fully visible in frames 0-1s, driving the 8s retention.
+
+## Likely reasons + rules
+(1) Weak reels lose viewers primarily due to static, unengaging graphic or object intros at 0-3s that lack dynamic human presence or B-roll, causing immediate drop-offs under 4.5 seconds. They also suffer from sluggish pacing with stagnant visual frames held for too long without rapid cuts. Additionally, cluttered layouts with overlapping text boxes and competing banners kill readability.
+(2) 
+- Never start a reel on a static text card, graphic, or object close-up; always lead the first 0-3 seconds with dynamic B-roll or an engaging human presenter.
+- Cut or reset the visual frame (via B-roll, punch-ins, or angle changes) at least every 2 seconds to maintain high viewer retention.
+- Strip out all overlapping lower-third graphics, floating popups, and top banners that compete with the main dialogue captions.
+(3) SYSTEMATIC: yes
