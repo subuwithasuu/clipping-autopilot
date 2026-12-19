@@ -1,14 +1,14 @@
 {
- "at": "2026-12-19T12:19+00:00",
+ "at": "2026-12-19T12:53+00:00",
  "results": {
   "pull": "Applied autostash.",
-  "kick": "tick fresh (0.3 h)",
+  "kick": "tick fresh (0.8 h)",
   "blockers": "grow_animations: grow.yml already in_progress, waiting",
-  "power": "charging (80%)",
+  "power": "battery 78% (> 60%)",
   "ref_fetch": "ref_intake fetch: 0 file(s) into state/ref_inbox",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
   "discover": "read today already",
-  "new_campaign_rules": "17:49:13 0 new campaign(s) set up",
+  "new_campaign_rules": "18:23:01 0 new campaign(s) set up",
   "ig_trends": "done this week",
   "yt_audience": "done today",
   "keepalive": "done this week",
