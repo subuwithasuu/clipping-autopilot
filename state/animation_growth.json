@@ -498,26 +498,41 @@
  "https://www.youtube.com/shorts/v7Lhfu1VMNI": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 5
+  "tries": 6
  },
  "https://www.youtube.com/shorts/UjXxWtYbz3c": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 3
+  "tries": 6
  },
  "https://www.youtube.com/shorts/iqnj432fVk8": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 3
+  "tries": 6
  },
  "https://www.youtube.com/shorts/MuZyJBkxp5U": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/RV-m6Okdy8Q": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
+ },
+ "https://www.youtube.com/shorts/0dTrXDejJUo": {
+  "status": "failed",
+  "why": "vision score 5.3 < 7.0: Increase font size for the list items and use higher contrast colors so the text is easily legible against the dark background.",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/OdXSUNqKkn4": {
+  "status": "failed",
+  "why": "nothing moves",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/ZD8_pQQb0wQ": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
  }
 }
