@@ -1,9 +1,9 @@
 {
- "at": "2026-12-19T11:00+00:00",
+ "at": "2026-12-19T11:15+00:00",
  "results": {
   "pull": "Applied autostash.",
-  "kick": "tick fresh (1.0 h)",
-  "blockers": "grow_animations: re-dispatched grow.yml (last run 5.5 h ago, error: groq/None: HTTP 429: b'{\"error\":{\"message\":\"Rate limit reach)",
+  "kick": "tick fresh (0.2 h)",
+  "blockers": "grow_animations: grow.yml already in_progress, waiting",
   "power": "charging (80%)",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
   "ig_trends": "done this week",
