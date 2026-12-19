@@ -497,7 +497,7 @@
  },
  "https://www.youtube.com/shorts/v7Lhfu1VMNI": {
   "status": "failed",
-  "why": "no candidate produced",
+  "why": "vision score 4.3 < 7.0: Replace the vector owl graphic with actual video footage of the cat getting hit by a water balloon to match the viral reference.",
   "tries": 6
  },
  "https://www.youtube.com/shorts/UjXxWtYbz3c": {
@@ -521,16 +521,22 @@
   "tries": 6
  },
  "https://www.youtube.com/shorts/0dTrXDejJUo": {
-  "status": "failed",
-  "why": "vision score 5.3 < 7.0: Increase font size for the list items and use higher contrast colors so the text is easily legible against the dark background.",
-  "tries": 4
+  "status": "built",
+  "slug": "clip_reel_slash",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/OdXSUNqKkn4": {
   "status": "failed",
-  "why": "nothing moves",
+  "why": "vision score 5.0 < 7.0: Replace generic placeholder box and random circle with smooth pop-in typography matching the reference video's clean text hierarchy.",
   "tries": 3
  },
  "https://www.youtube.com/shorts/ZD8_pQQb0wQ": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/82l8j2jzG2U": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 1
