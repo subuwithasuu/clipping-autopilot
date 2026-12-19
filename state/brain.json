@@ -1131,6 +1131,14 @@
    "next_action": "animation: fix Anchor floating 3D graphics to a consistent central axis and remove the redundant bottom caption line when large headlin",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-19T08:01+00:00",
+   "stage": "early_signals",
+   "result": "6 clips, median watch 16%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
   }
  ],
  "weights": {
