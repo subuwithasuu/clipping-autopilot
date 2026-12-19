@@ -639,5 +639,41 @@
   ],
   "mean_before": null,
   "mean_after": 6.5
+ },
+ {
+  "at": "2026-12-19T11:00+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261210-0951.mp4",
+    "phase": "after",
+    "total": 7.5,
+    "weakest": "motion",
+    "fix": "ensure consistent subtitle casing and remove trailing punctuation glitches in caption text boxes"
+   },
+   {
+    "reel": "growth_20261210-1307.mp4",
+    "phase": "after",
+    "total": 7.75,
+    "weakest": "composition",
+    "fix": "Refine composition by aligning 3D assets to a strict vertical center grid to prevent cluttered edges."
+   },
+   {
+    "reel": "growth_20261214-2000.mp4",
+    "phase": "after",
+    "total": 6.25,
+    "weakest": "composition",
+    "fix": "Standardize all background plates and 3D assets to a single consistent color palette and style matching the technical blueprint benchmark."
+   },
+   {
+    "reel": "growth_20261216-1429.mp4",
+    "phase": "after",
+    "total": 4.5,
+    "weakest": "composition",
+    "fix": "Unify the background plate style and anchor 3D elements to a consistent central axis with readable, margin-safe typography."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 6.5
  }
 ]

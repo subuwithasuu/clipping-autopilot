@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-18T11:36+00:00",
- "n_recipes": 174,
- "outliers_ranked": 36,
+ "generated": "2026-12-19T10:59+00:00",
+ "n_recipes": 176,
+ "outliers_ranked": 38,
  "hooks": [
+  {
+   "item": "curiosity_gap",
+   "weight": 102.47,
+   "example": "Airplane engine falls off, text asks who pulls the plane with timer"
+  },
   {
    "item": "story_open_loop",
    "weight": 98.07,
    "example": "two cliffs appear, text SAME DREAM pops, figures enter"
-  },
-  {
-   "item": "curiosity_gap",
-   "weight": 97.63,
-   "example": "Airplane engine falls off, text asks who pulls the plane with timer"
   },
   {
    "item": "shock_fact",
@@ -29,12 +29,16 @@
    "example": "Character lies on tracks"
   },
   {
-   "item": "secret_reveal",
-   "weight": 11.43,
-   "example": "Satellite zoom into parking lot"
+   "item": "stakes",
+   "weight": 11.76,
+   "example": "red hospital voiceover danger"
   }
  ],
  "script_structures": [
+  {
+   "item": "hook > action > escalation > resolution > loop",
+   "weight": 6.13
+  },
   {
    "item": "hook > problem > contrast > payoff > cta",
    "weight": 5.87
@@ -54,10 +58,6 @@
   {
    "item": "hook > theft > reaction > payoff",
    "weight": 5.27
-  },
-  {
-   "item": "hook > mystery > memory > loop setup",
-   "weight": 5.17
   }
  ],
  "animation": [
@@ -96,20 +96,20 @@
    "weight": 9.39
   },
   {
+   "item": "centered vertical miniature diorama",
+   "weight": 6.13
+  },
+  {
+   "item": "[\"minimalist title overlay\"]",
+   "weight": 6.13
+  },
+  {
    "item": "centered",
    "weight": 5.87
   },
   {
    "item": "all caps tracked",
    "weight": 5.87
-  },
-  {
-   "item": "Video Essay / Educational Demonstration",
-   "weight": 5.68
-  },
-  {
-   "item": "Vertical split screen",
-   "weight": 5.64
   }
  ],
  "pace": [
@@ -132,16 +132,16 @@
  ],
  "craft": [
   {
+   "item": "brown clay / plasticine",
+   "weight": 6.13
+  },
+  {
    "item": "Clay",
    "weight": 5.62
   },
   {
    "item": "Clay stop motion",
    "weight": 5.35
-  },
-  {
-   "item": "claymation",
-   "weight": 5.27
   }
  ],
  "psychology": {
@@ -155,11 +155,15 @@
     "weight": 8.0
    },
    {
-    "item": "curiosity",
-    "weight": 6.0
+    "item": "shock and protective instinct",
+    "weight": 6.13
    }
   ],
   "curiosity_gap": [
+   {
+    "item": "will the dog actually harm the baby?",
+    "weight": 6.13
+   },
    {
     "item": "late lessons",
     "weight": 5.87
@@ -167,13 +171,13 @@
    {
     "item": "What happens next?",
     "weight": 5.65
-   },
-   {
-    "item": "Missing carrots",
-    "weight": 5.62
    }
   ],
   "open_loop": [
+   {
+    "item": "unresolved tension between animal and infant",
+    "weight": 6.13
+   },
    {
     "item": "multitasking trap",
     "weight": 5.87
@@ -181,10 +185,6 @@
    {
     "item": "Will they eat?",
     "weight": 5.62
-   },
-   {
-    "item": "Theft unresolved",
-    "weight": 5.35
    }
   ],
   "payoff_timing": [
@@ -207,12 +207,12 @@
     "weight": 6.87
    },
    {
-    "item": "Seamless loop",
-    "weight": 5.62
+    "item": "rapid clay-molding process reveals",
+    "weight": 6.13
    },
    {
-    "item": "Visual surprise",
-    "weight": 5.49
+    "item": "Seamless loop",
+    "weight": 5.62
    }
   ],
   "social_proof": [
@@ -231,27 +231,27 @@
   ],
   "shareable_because": [
    {
+    "item": "extreme visual drama in miniature form",
+    "weight": 6.13
+   },
+   {
     "item": "relatable pain",
     "weight": 5.87
    },
    {
     "item": "Adorable animals",
     "weight": 5.62
-   },
-   {
-    "item": "Funny animal antics",
-    "weight": 5.35
    }
   ]
  },
  "rules": [
-  "Start every script with an extreme open loop or visual curiosity gap that establishes an immediate unresolved conflict within the first fram",
-  "Structure the narrative using a tight hook-to-payoff arc that delays resolution to the final seconds to maximize watch time.",
-  "Employ rapid, hard-cut pacing combined with a centered vertical framing to maintain continuous visual tension on mobile feeds.",
-  "Trigger high-retention curiosity gaps by posing impossible physics scenarios or missing visual elements that force the viewer to wait for th",
-  "Design scripts to end on a seamless loop mechanism that loops back into the opening hook to artificially double completion rates.",
-  "Leverage clay stop-motion or stark visual contrast elements to instantly capture attention amidst high-feed scroll velocity.",
-  "Tap into relatable psychological pain points or universally recognizable tension archetypes to drive immediate comment engagement and shares",
-  "Keep the core focal action strictly centered in a vertical split or standard vertical frame to prevent edge-cropping on short-form platforms"
+  "Open with a specificity-numbered loss or identity threat in the first 1.5 seconds, then cut to a curiosity-gap question that demands a visua",
+  "Structure every reel as hook > tension > payoff, using one all-caps tracked title line per beat and no explanatory voiceover.",
+  "Use hard cuts on every beat change, holding each shot no longer than 1.2 seconds to force fast rhythmic cuts.",
+  "Keep the frame center vertical with a minimalist title overlay, never shifting the safe zone so the loop seam resets exactly.",
+  "Open an unresolved loop by showing two opposing figures or objects entering the frame, then withhold the collision until the final seconds.",
+  "Trigger protective instinct or shock by placing a vulnerable identity subject near a threat, then resolve only if the viewer watches to the ",
+  "Animate clay or plasticine with rapid reveals and pop-in entrances, syncing each morph to a cut so motion carries the narrative without dial",
+  "End the payoff in the final panel and cut back to the first frame instantly, creating a seamless loop that restarts the curiosity gap."
  ]
 }

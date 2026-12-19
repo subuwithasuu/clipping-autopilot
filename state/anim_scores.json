@@ -1096,5 +1096,77 @@
   },
   "fix": "Anchor floating 3D graphics to a consistent central axis and remove the redundant bottom caption line when large headline text is present.",
   "ref": "ref-fDd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261210-0951",
+  "style": "ref-Df7WCLIhioY",
+  "at": "2026-12-19T10:59+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 7.0,
+  "total": 7.5,
+  "reasons": {
+   "motion": "good rhythmic cuts between 3D rendered scenes and text slides, though motion within individual frames is relatively basic.",
+   "legibility": "bold white and yellow typography stands out well against dark grid and pastel 3D backgrounds.",
+   "composition": "clean vertical framing with clear focal points and consistent HUD-style metadata tags.",
+   "polish": "solid thematic execution matching retro engine aesthetics, but occasional subtitle text formatting artifacts slightly hurt the finish."
+  },
+  "fix": "ensure consistent subtitle casing and remove trailing punctuation glitches in caption text boxes",
+  "ref": "ref-Df7WCLIhioY"
+ },
+ {
+  "id": "growth_20261210-1307",
+  "style": "ref-fDetbkyuOUL8",
+  "at": "2026-12-19T10:59+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 8.0,
+  "total": 7.75,
+  "reasons": {
+   "motion": "Rapid cuts between 3D animated scenes and kinetic typography maintain high engagement and fast pacing.",
+   "legibility": "Clear sans-serif font with high contrast and well-positioned caption blocks, though text overlaps slightly in complexity.",
+   "composition": "Vertical alignment is mostly centered, but some 3D elements feel slightly cluttered or misframed against background cards.",
+   "polish": "Clean execution of 3D assets and consistent typography styles throughout the reel."
+  },
+  "fix": "Refine composition by aligning 3D assets to a strict vertical center grid to prevent cluttered edges.",
+  "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "at": "2026-12-19T11:00+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 5.0,
+  "polish": 6.0,
+  "total": 6.25,
+  "reasons": {
+   "motion": "Uses dynamic cuts and changing 3D graphics (character holding a lightbulb, microchips), but background transitions are abrupt and lack smooth easing or unified speed ramps.",
+   "legibility": "Clear, bold sans-serif tracking with good contrast against darker backgrounds, though smaller caption text at the bottom is slightly low-res.",
+   "composition": "Cluttered with overlapping elements: prominent central bold typography over various mismatched background plates (city, interior, starry night, warehouse), creating an incoherent spatial hierarchy.",
+   "polish": "The aesthetic mixes stock photo backgrounds, random 3D cartoon avatars, and tech overlays with inconsistent color grading and vignette framing."
+  },
+  "fix": "Standardize all background plates and 3D assets to a single consistent color palette and style matching the technical blueprint benchmark.",
+  "ref": "ref-DfXWSw-B7du"
+ },
+ {
+  "id": "growth_20261216-1429",
+  "style": "ref-fDd5k6mwToFt",
+  "at": "2026-12-19T11:00+00:00",
+  "motion": 5.0,
+  "legibility": 5.0,
+  "composition": 4.0,
+  "polish": 4.0,
+  "total": 4.5,
+  "reasons": {
+   "motion": "Static 3D icons floating against abruptly changing background plates with minimal actual animation or smooth easing.",
+   "legibility": "Main title text is extremely large, spans past screen edges, and competes with dense lower captions.",
+   "composition": "Unbalanced framing with floating random 3D objects placed awkwardly in the upper half above low-positioned text.",
+   "polish": "Jarring jump cuts between unrelated background environments and uneven asset scaling break professional visual consistency."
+  },
+  "fix": "Unify the background plate style and anchor 3D elements to a consistent central axis with readable, margin-safe typography.",
+  "ref": "ref-fDd5k6mwToFt"
  }
 ]

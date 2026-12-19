@@ -7,7 +7,7 @@
  "hanazi": {
   "n": 2,
   "mean_score": 4.75,
-  "lift": 0.86,
+  "lift": 0.87,
   "source": "anim_proxy"
  },
  "ref-fDa0DayIpsie": {
@@ -27,7 +27,7 @@
  "ref-6rNkFGbzBd4": {
   "n": 1,
   "mean_score": 7.0,
-  "lift": 0.99,
+  "lift": 1.0,
   "source": "anim_proxy",
   "promoted": false
  },
@@ -48,42 +48,42 @@
  "ref-fDYoJ7h4RXct": {
   "n": 5,
   "mean_score": 8.6,
-  "lift": 1.12,
+  "lift": 1.13,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-fDXdtUc2D77x": {
   "n": 7,
   "mean_score": 7.821,
-  "lift": 1.06,
+  "lift": 1.07,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-Df7WCLIhioY": {
-  "n": 10,
-  "mean_score": 7.55,
-  "lift": 1.04,
+  "n": 11,
+  "mean_score": 7.545,
+  "lift": 1.05,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-fDetbkyuOUL8": {
-  "n": 10,
-  "mean_score": 7.9,
+  "n": 11,
+  "mean_score": 7.886,
   "lift": 1.08,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-DfXWSw-B7du": {
-  "n": 5,
-  "mean_score": 6.6,
-  "lift": 0.95,
+  "n": 6,
+  "mean_score": 6.542,
+  "lift": 0.94,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-fDd5k6mwToFt": {
-  "n": 3,
-  "mean_score": 7.25,
-  "lift": 1.01,
+  "n": 4,
+  "mean_score": 6.562,
+  "lift": 0.95,
   "source": "anim_proxy",
   "promoted": false
  }

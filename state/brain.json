@@ -1155,21 +1155,53 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": false
+  },
+  {
+   "at": "2026-12-19T10:59+00:00",
+   "stage": "score",
+   "result": "growth_20261210-0951 animation score 7.5/10 (weakest: motion)",
+   "next_action": "animation: fix ensure consistent subtitle casing and remove trailing punctuation glitches in caption text boxes",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-19T10:59+00:00",
+   "stage": "score",
+   "result": "growth_20261210-1307 animation score 7.75/10 (weakest: composition)",
+   "next_action": "animation: fix Refine composition by aligning 3D assets to a strict vertical center grid to prevent cluttered edges.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-19T11:00+00:00",
+   "stage": "score",
+   "result": "growth_20261214-2000 animation score 6.25/10 (weakest: composition)",
+   "next_action": "animation: fix Standardize all background plates and 3D assets to a single consistent color palette and style matching the technical bl",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-19T11:00+00:00",
+   "stage": "score",
+   "result": "growth_20261216-1429 animation score 4.5/10 (weakest: composition)",
+   "next_action": "animation: fix Unify the background plate style and anchor 3D elements to a consistent central axis with readable, margin-safe typograp",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
   "none": 1.0,
-  "hanazi": 0.86,
+  "hanazi": 0.87,
   "ref-fDa0DayIpsie": 1.03,
   "ref-fDedej7cjpIf": 0.98,
-  "ref-6rNkFGbzBd4": 0.99,
+  "ref-6rNkFGbzBd4": 1.0,
   "ref-fDcvVpQof2x": 1.0,
   "ref-fDgINKMTxm68": 1.0,
-  "ref-fDYoJ7h4RXct": 1.12,
-  "ref-fDXdtUc2D77x": 1.06,
-  "ref-Df7WCLIhioY": 1.04,
+  "ref-fDYoJ7h4RXct": 1.13,
+  "ref-fDXdtUc2D77x": 1.07,
+  "ref-Df7WCLIhioY": 1.05,
   "ref-fDetbkyuOUL8": 1.08,
-  "ref-DfXWSw-B7du": 0.95,
-  "ref-fDd5k6mwToFt": 1.01
+  "ref-DfXWSw-B7du": 0.94,
+  "ref-fDd5k6mwToFt": 0.95
  }
 }
