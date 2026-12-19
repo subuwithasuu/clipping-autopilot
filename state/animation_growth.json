@@ -466,8 +466,8 @@
  },
  "https://www.youtube.com/shorts/oXDRgJ-Yne8": {
   "status": "failed",
-  "why": "vision score 4.7 < 7.0: Increase contrast significantly between the inner UI elements and the dark navy background to improve readability.",
-  "tries": 5
+  "why": "vision score 4.0 < 7.0: Add visible motion to the elements since all 4 static frames look identical. | vision score 6.3 < 7.0: Add a distinct transition effect or background dimming when shifting focus from Item 0/1 to Item 2 so the hierarchy change is immediately clear.",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/KcOT-86gw-U": {
   "status": "built",
@@ -478,26 +478,46 @@
  "https://www.youtube.com/shorts/7W_8hXdY0Wo": {
   "status": "failed",
   "why": "nothing moves",
-  "tries": 5
+  "tries": 6
  },
  "https://www.youtube.com/shorts/M0v05PZ9dsg": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/H6hyrQUXMkU": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 4
+  "why": "vision score 4.0 < 7.0: Replace placeholder white rectangles and generic numbering with animated character silhouettes, glowing character outlines, and thematic labels like the viral reference.",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/DABxbg428sA": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 3
+  "tries": 6
  },
  "https://www.youtube.com/shorts/v7Lhfu1VMNI": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 1
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/UjXxWtYbz3c": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/iqnj432fVk8": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/MuZyJBkxp5U": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/RV-m6Okdy8Q": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
  }
 }
