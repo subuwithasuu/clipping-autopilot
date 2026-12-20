@@ -981,7 +981,8 @@
    "result": "growth_20261216-1429 animation score 6.5/10 (weakest: motion)",
    "next_action": "animation: fix Replace the distracting dot grid background overlay with consistent high-end 3D macro renders matching the core industri",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-16T14:39+00:00",
@@ -1007,7 +1008,8 @@
    "result": "growth_20261210-0951 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Increase the font size of the bottom caption text boxes to improve mobile readability.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-16T16:20+00:00",
@@ -1015,7 +1017,8 @@
    "result": "growth_20261210-1307 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Ensure all subtitle lines use uniform font weight and sizing to prevent minor visual shifts between frames.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-16T17:02+00:00",
@@ -1049,7 +1052,8 @@
    "result": "growth_20261210-0951 animation score 6.25/10 (weakest: motion)",
    "next_action": "animation: fix Unify the visual style by embedding the kinetic text directly into the 3D animated scenes rather than alternating betwee",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-17T11:57+00:00",
@@ -1057,7 +1061,8 @@
    "result": "growth_20261210-1307 animation score 7.25/10 (weakest: motion)",
    "next_action": "animation: fix Incorporate smoother easing and dynamic scaling on the 3D assets to elevate visual depth and movement quality.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-17T11:57+00:00",
@@ -1065,7 +1070,8 @@
    "result": "growth_20261214-2000 animation score 7.25/10 (weakest: motion)",
    "next_action": "animation: fix Standardize background visuals and color grading to create a cohesive, distraction-free environment for the foreground t",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-17T11:58+00:00",
@@ -1073,7 +1079,8 @@
    "result": "growth_20261216-1429 animation score 7.5/10 (weakest: motion)",
    "next_action": "animation: fix Incorporate smooth 3D cross-dissolves and easing curves between cutaways to elevate overall motion polish.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-18T08:02+00:00",
@@ -1106,7 +1113,8 @@
    "result": "growth_20261210-0951 animation score 6.0/10 (weakest: motion)",
    "next_action": "animation: fix Use a consistent 3D visual style throughout all frames and integrate the kinetic text directly into the 3D environment r",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-18T11:37+00:00",
@@ -1114,7 +1122,8 @@
    "result": "growth_20261210-1307 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Ensure exact vertical alignment of secondary caption lines to prevent minor jitter during fast cuts.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-18T11:37+00:00",
@@ -1122,7 +1131,8 @@
    "result": "growth_20261214-2000 animation score 4.25/10 (weakest: motion)",
    "next_action": "animation: fix Implement smooth easing (power2.inOut) for all kinetic text appearances and lock captions into a consistent vertical saf",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-18T11:38+00:00",
@@ -1130,7 +1140,8 @@
    "result": "growth_20261216-1429 animation score 7.75/10 (weakest: composition)",
    "next_action": "animation: fix Anchor floating 3D graphics to a consistent central axis and remove the redundant bottom caption line when large headlin",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-19T08:01+00:00",
@@ -1163,7 +1174,8 @@
    "result": "growth_20261210-0951 animation score 7.5/10 (weakest: motion)",
    "next_action": "animation: fix ensure consistent subtitle casing and remove trailing punctuation glitches in caption text boxes",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-19T10:59+00:00",
@@ -1171,7 +1183,8 @@
    "result": "growth_20261210-1307 animation score 7.75/10 (weakest: composition)",
    "next_action": "animation: fix Refine composition by aligning 3D assets to a strict vertical center grid to prevent cluttered edges.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-19T11:00+00:00",
@@ -1179,7 +1192,8 @@
    "result": "growth_20261214-2000 animation score 6.25/10 (weakest: composition)",
    "next_action": "animation: fix Standardize all background plates and 3D assets to a single consistent color palette and style matching the technical bl",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-19T11:00+00:00",
@@ -1187,7 +1201,8 @@
    "result": "growth_20261216-1429 animation score 4.5/10 (weakest: composition)",
    "next_action": "animation: fix Unify the background plate style and anchor 3D elements to a consistent central axis with readable, margin-safe typograp",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 50607547858"
   },
   {
    "at": "2026-12-20T08:02+00:00",
