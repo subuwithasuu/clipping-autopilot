@@ -1,20 +1,20 @@
 {
- "at": "2026-12-20T15:24+00:00",
+ "at": "2026-12-20T15:57+00:00",
  "results": {
-  "pull": "Applied autostash.",
-  "kick": "tick fresh (0.4 h)",
+  "pull": "ok",
+  "kick": "tick fresh (0.9 h)",
   "blockers": "grow_animations: grow.yml already in_progress, waiting",
-  "power": "charging (67%)",
+  "power": "charging (80%)",
   "ref_fetch": "ref_intake fetch: 0 file(s) into state/ref_inbox",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
   "discover": "read today already",
-  "new_campaign_rules": "20:53:42 0 new campaign(s) set up",
+  "new_campaign_rules": "21:26:38 0 new campaign(s) set up",
   "ig_trends": "done this week",
   "yt_audience": "done today",
-  "keepalive": "done this week",
+  "keepalive": "opened youtube.com in Profile 2",
   "mac_done": "already told",
   "youtube_login": "profile_present",
-  "health": "2 issue(s):",
+  "health": "1 issue(s):",
   "daily_report": "not yet",
   "alerts": "4 owner alert(s) active"
  }
