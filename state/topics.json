@@ -1,121 +1,105 @@
 [
  {
-  "name": "vlogmas content format",
-  "kind": "format",
+  "name": "marvel avengers doomsday",
+  "kind": "event",
   "keywords": [
-   "christmas vlog",
-   "daily vlogmas",
-   "vlogmas",
-   "vlogmas day"
+   "avengers doomsday",
+   "lewis pullman",
+   "marvel",
+   "robert downey jr",
+   "sentry"
   ],
   "momentum": 7.0,
   "weeks_seen": 1,
   "this_week": 6
  },
  {
-  "name": "iphone duo & foldable apple devices",
+  "name": "iphone duo",
   "kind": "product",
   "keywords": [
-   "apple iphone",
-   "cnet fold test",
-   "folding iphone",
-   "iphone duo"
+   "apple",
+   "foldable iphone",
+   "iphone duo",
+   "iphone fold"
   ],
-  "momentum": 6.0,
+  "momentum": 5.0,
   "weeks_seen": 1,
-  "this_week": 5
+  "this_week": 4
  },
  {
-  "name": "grand theft auto",
+  "name": "chipotle hack",
+  "kind": "format",
+  "keywords": [
+   "chipotle bowl",
+   "chipotle hack",
+   "ordering hack",
+   "zackdfilms"
+  ],
+  "momentum": 5.0,
+  "weeks_seen": 1,
+  "this_week": 4
+ },
+ {
+  "name": "jamal china dance",
+  "kind": "meme",
+  "keywords": [
+   "china",
+   "china dance",
+   "ishowspeed",
+   "jamal"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1,
+  "this_week": 3
+ },
+ {
+  "name": "samsung galaxy s27 ultra",
+  "kind": "product",
+  "keywords": [
+   "cobalt violet",
+   "galaxy s27",
+   "s27 ultra",
+   "samsung galaxy"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1,
+  "this_week": 2
+ },
+ {
+  "name": "minecraft",
   "kind": "game",
   "keywords": [
-   "grand theft auto",
-   "gta 5",
+   "aphmau",
+   "block",
+   "block game",
+   "eystreem",
+   "grian minecraft",
+   "minecraft",
+   "minecraft aphmau",
+   "minecraft hardcore",
+   "minecraft mod",
+   "minecraft nether",
+   "minecraft roleplay",
+   "minecraft smp"
+  ],
+  "momentum": 1.68,
+  "weeks_seen": 5,
+  "this_week": 7
+ },
+ {
+  "name": "grand theft auto vi",
+  "kind": "game",
+  "keywords": [
+   "grand theft auto 6",
    "gta 6",
+   "gta 6 meme",
    "gta vi",
-   "rockstar games"
+   "gta6",
+   "rockstar"
   ],
-  "momentum": 4.0,
-  "weeks_seen": 1,
-  "this_week": 3
- },
- {
-  "name": "nvidia rtx 5090",
-  "kind": "product",
-  "keywords": [
-   "jensen huang",
-   "nvidia",
-   "nvidia 5090",
-   "rtx 5090"
-  ],
-  "momentum": 4.0,
-  "weeks_seen": 1,
-  "this_week": 3
- },
- {
-  "name": "jaxon smith-njigba",
-  "kind": "person",
-  "keywords": [
-   "jaxon smith njigba",
-   "jsn",
-   "nfl",
-   "seattle seahawks"
-  ],
-  "momentum": 3.0,
-  "weeks_seen": 1,
-  "this_week": 2
- },
- {
-  "name": "ncaa college volleyball",
-  "kind": "event",
-  "keywords": [
-   "college volleyball",
-   "ncaa volleyball",
-   "ncaa volleyball bracket",
-   "volleyball tournament"
-  ],
-  "momentum": 3.0,
-  "weeks_seen": 1,
-  "this_week": 2
- },
- {
-  "name": "ishowspeed",
-  "kind": "person",
-  "keywords": [
-   "ishowspeed",
-   "ishowspeed china",
-   "speed",
-   "speed stream"
-  ],
-  "momentum": 2.0,
-  "weeks_seen": 1,
-  "this_week": 1
- },
- {
-  "name": "kai cenat",
-  "kind": "person",
-  "keywords": [
-   "amp kai",
-   "kai cenat",
-   "kai cenat funny",
-   "kai cenat live"
-  ],
-  "momentum": 2.0,
-  "weeks_seen": 1,
-  "this_week": 1
- },
- {
-  "name": "pgl major esports",
-  "kind": "event",
-  "keywords": [
-   "cs2 esports",
-   "cs2 major",
-   "pgl major",
-   "pgl singapore"
-  ],
-  "momentum": 2.0,
-  "weeks_seen": 1,
-  "this_week": 1
+  "momentum": 1.25,
+  "weeks_seen": 2,
+  "this_week": 4
  },
  {
   "name": "roblox",
@@ -126,53 +110,16 @@
    "brookhaven roblox",
    "dress to impress",
    "dress to impress roblox",
+   "foltyn",
    "foltyn roblox",
    "roblox",
    "roblox funny",
    "roblox funny moments",
    "roblox gameplay",
-   "roblox ragdoll",
-   "roblox simulator"
+   "roblox ragdoll"
   ],
   "momentum": 1.0,
-  "weeks_seen": 4,
-  "this_week": 3
- },
- {
-  "name": "college football rivalries",
-  "kind": "event",
-  "keywords": [
-   "alabama vs auburn",
-   "college football",
-   "iron bowl",
-   "michigan vs ohio state",
-   "nc state vs unc",
-   "ncaa football",
-   "oregon vs oregon state"
-  ],
-  "momentum": 1.0,
-  "weeks_seen": 2,
-  "this_week": 2
- },
- {
-  "name": "minecraft",
-  "kind": "game",
-  "keywords": [
-   "aphmau",
-   "block",
-   "eystreem",
-   "grian minecraft",
-   "minecraft",
-   "minecraft aphmau",
-   "minecraft hardcore",
-   "minecraft mod",
-   "minecraft nether",
-   "minecraft roleplay",
-   "minecraft smp",
-   "minecraft war"
-  ],
-  "momentum": 0.8,
-  "weeks_seen": 4,
+  "weeks_seen": 5,
   "this_week": 3
  }
 ]

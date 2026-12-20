@@ -116,7 +116,8 @@
    "2026-11-29": 5,
    "2026-12-06": 2,
    "2026-12-10": 2,
-   "2026-12-13": 3
+   "2026-12-13": 3,
+   "2026-12-20": 3
   },
   "kind": "game",
   "keywords": [
@@ -125,28 +126,30 @@
    "brookhaven roblox",
    "dress to impress",
    "dress to impress roblox",
+   "foltyn",
    "foltyn roblox",
    "roblox",
    "roblox funny",
    "roblox funny moments",
    "roblox gameplay",
-   "roblox ragdoll",
-   "roblox simulator"
+   "roblox ragdoll"
   ],
   "momentum": 1.0,
-  "weeks_seen": 4
+  "weeks_seen": 5
  },
  "minecraft": {
   "weeks": {
    "2026-11-29": 4,
    "2026-12-06": 5,
    "2026-12-10": 3,
-   "2026-12-13": 3
+   "2026-12-13": 3,
+   "2026-12-20": 7
   },
   "kind": "game",
   "keywords": [
    "aphmau",
    "block",
+   "block game",
    "eystreem",
    "grian minecraft",
    "minecraft",
@@ -155,11 +158,10 @@
    "minecraft mod",
    "minecraft nether",
    "minecraft roleplay",
-   "minecraft smp",
-   "minecraft war"
+   "minecraft smp"
   ],
-  "momentum": 0.8,
-  "weeks_seen": 4
+  "momentum": 1.68,
+  "weeks_seen": 5
  },
  "thanksgiving & holiday season": {
   "weeks": {
@@ -403,7 +405,7 @@
    "ncaa football",
    "oregon vs oregon state"
   ],
-  "momentum": 1.0,
+  "momentum": 0.33,
   "weeks_seen": 2
  },
  "celta de vigo vs villarreal": {
@@ -464,7 +466,8 @@
  },
  "grand theft auto vi": {
   "weeks": {
-   "2026-12-06": 3
+   "2026-12-06": 3,
+   "2026-12-20": 4
   },
   "kind": "game",
   "keywords": [
@@ -472,10 +475,11 @@
    "gta 6",
    "gta 6 meme",
    "gta vi",
+   "gta6",
    "rockstar"
   ],
-  "momentum": 0.25,
-  "weeks_seen": 1
+  "momentum": 1.25,
+  "weeks_seen": 2
  },
  "playstation 5": {
   "weeks": {
@@ -734,7 +738,7 @@
    "gta vi",
    "rockstar games"
   ],
-  "momentum": 4.0,
+  "momentum": 0.25,
   "weeks_seen": 1
  },
  "iphone duo & foldable apple devices": {
@@ -748,7 +752,7 @@
    "folding iphone",
    "iphone duo"
   ],
-  "momentum": 6.0,
+  "momentum": 0.17,
   "weeks_seen": 1
  },
  "nvidia rtx 5090": {
@@ -762,7 +766,7 @@
    "nvidia 5090",
    "rtx 5090"
   ],
-  "momentum": 4.0,
+  "momentum": 0.25,
   "weeks_seen": 1
  },
  "vlogmas content format": {
@@ -776,7 +780,7 @@
    "vlogmas",
    "vlogmas day"
   ],
-  "momentum": 7.0,
+  "momentum": 0.14,
   "weeks_seen": 1
  },
  "jaxon smith-njigba": {
@@ -790,7 +794,7 @@
    "nfl",
    "seattle seahawks"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "ncaa college volleyball": {
@@ -804,7 +808,7 @@
    "ncaa volleyball bracket",
    "volleyball tournament"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "ishowspeed": {
@@ -818,7 +822,7 @@
    "speed",
    "speed stream"
   ],
-  "momentum": 2.0,
+  "momentum": 0.5,
   "weeks_seen": 1
  },
  "kai cenat": {
@@ -832,7 +836,7 @@
    "kai cenat funny",
    "kai cenat live"
   ],
-  "momentum": 2.0,
+  "momentum": 0.5,
   "weeks_seen": 1
  },
  "pgl major esports": {
@@ -846,7 +850,78 @@
    "pgl major",
    "pgl singapore"
   ],
-  "momentum": 2.0,
+  "momentum": 0.5,
+  "weeks_seen": 1
+ },
+ "marvel avengers doomsday": {
+  "weeks": {
+   "2026-12-20": 6
+  },
+  "kind": "event",
+  "keywords": [
+   "avengers doomsday",
+   "lewis pullman",
+   "marvel",
+   "robert downey jr",
+   "sentry"
+  ],
+  "momentum": 7.0,
+  "weeks_seen": 1
+ },
+ "iphone duo": {
+  "weeks": {
+   "2026-12-20": 4
+  },
+  "kind": "product",
+  "keywords": [
+   "apple",
+   "foldable iphone",
+   "iphone duo",
+   "iphone fold"
+  ],
+  "momentum": 5.0,
+  "weeks_seen": 1
+ },
+ "samsung galaxy s27 ultra": {
+  "weeks": {
+   "2026-12-20": 2
+  },
+  "kind": "product",
+  "keywords": [
+   "cobalt violet",
+   "galaxy s27",
+   "s27 ultra",
+   "samsung galaxy"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1
+ },
+ "chipotle hack": {
+  "weeks": {
+   "2026-12-20": 4
+  },
+  "kind": "format",
+  "keywords": [
+   "chipotle bowl",
+   "chipotle hack",
+   "ordering hack",
+   "zackdfilms"
+  ],
+  "momentum": 5.0,
+  "weeks_seen": 1
+ },
+ "jamal china dance": {
+  "weeks": {
+   "2026-12-20": 3
+  },
+  "kind": "meme",
+  "keywords": [
+   "china",
+   "china dance",
+   "ishowspeed",
+   "jamal"
+  ],
+  "momentum": 4.0,
   "weeks_seen": 1
  }
 }
