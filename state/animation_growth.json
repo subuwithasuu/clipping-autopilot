@@ -560,29 +560,44 @@
  "https://www.youtube.com/shorts/CzoTLNTc8I4": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/5zs-9qUVG34": {
   "status": "failed",
-  "why": "vision score 4.0 < 7.0: The motion is nearly imperceptible across frames; add significant scaling or translation to make the animated elements clearly active.",
-  "tries": 4
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/xTCL1I6U2q4": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 4
+  "why": "vision score 4.7 < 7.0: Increase contrast between the text and background and refine the overlapping elements to look intentional.",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/KxxhFOALQ3w": {
   "status": "failed",
-  "why": "vision score 7.0 below the library median 7.7 (quality ratchet): Remove the default placeholder text 'KICKER' and 'TEST HEADLINE' to make the UI look production-ready.",
-  "tries": 2
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/AIrRuwFM0vw": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/-Mlx7AayZTI": {
+  "status": "failed",
+  "why": "vision score 5.0 < 7.0: Improve contrast between the background and elements by using distinct color palettes instead of monochromatic greens, and add padding around the headline.",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/9HP0WLBNUHs": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/NsDJCBVY-9E": {
+  "status": "failed",
+  "why": "vision score 5.3 < 7.0: Increase the font size and contrast of the 'Kicker' text in the bottom left corner so it is easily readable against the dark background.",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/Gyo9v-AcYLk": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 1

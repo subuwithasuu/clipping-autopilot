@@ -1226,39 +1226,8 @@
    "result": "3 new outlier recipe(s)",
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
-   "done": false
-  },
-  {
-   "at": "2026-12-20T11:07+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0951 animation score 7.5/10 (weakest: motion)",
-   "next_action": "animation: fix Incorporate consistent graphic elements or subtle kinetic text overlays across all scenes to unify the typographic cards",
-   "to": "produce",
-   "done": false
-  },
-  {
-   "at": "2026-12-20T11:07+00:00",
-   "stage": "score",
-   "result": "growth_20261210-1307 animation score 7.25/10 (weakest: motion)",
-   "next_action": "animation: fix Add smooth camera easing (power2.out) and motion blur during scene transitions to elevate motion and polish.",
-   "to": "produce",
-   "done": false
-  },
-  {
-   "at": "2026-12-20T11:07+00:00",
-   "stage": "score",
-   "result": "growth_20261214-2000 animation score 4.25/10 (weakest: motion)",
-   "next_action": "animation: fix Standardize a clean, persistent caption box at the lower-third with smooth typewriter or slide-in easing instead of erra",
-   "to": "produce",
-   "done": false
-  },
-  {
-   "at": "2026-12-20T11:08+00:00",
-   "stage": "score",
-   "result": "growth_20261216-1429 animation score 5.0/10 (weakest: motion)",
-   "next_action": "animation: fix Replace the random stock backgrounds with a consistent, high-tech dark-mode environment to unify the 3D assets and impro",
-   "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   }
  ],
  "weights": {
