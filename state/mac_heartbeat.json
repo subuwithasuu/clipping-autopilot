@@ -1,15 +1,15 @@
 {
- "at": "2026-12-19T22:55+00:00",
+ "at": "2026-12-20T11:01+00:00",
  "results": {
-  "pull": "ok",
-  "kick": "tick fresh (0.9 h)",
-  "blockers": "no blockers",
+  "pull": "Applied autostash.",
+  "kick": "tick fresh (1.0 h)",
+  "blockers": "grow_animations: re-dispatched grow.yml (last run 5.7 h ago, error: groq/None: HTTP 429: b'{\"error\":{\"message\":\"Rate limit reach)",
   "power": "charging (80%)",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
   "ig_trends": "done this week",
   "youtube_login": "profile_present",
-  "health": "1 issue(s):",
+  "health": "2 issue(s):",
   "daily_report": "not yet",
-  "alerts": "2 owner alert(s) active"
+  "alerts": "3 owner alert(s) active"
  }
 }
