@@ -49,3 +49,6 @@ Owner typed in chat: use Edge TTS (en-US-AndrewMultilingualNeural) for the GROWT
 1. Podcast/clipping clips: ONLY the source's own voice (campaign original audio); never our TTS voice. SFX/bed may sit under it (pipeline/sound.py, only where campaign rules allow music).
 2. No source voice (faceless growth reels): our chosen voice (Chatterbox neutral, config growth.yaml voice.engine), with whooshes on layout changes, pops on numbers, bed ducked under the voice (sound.mix_growth).
 3. Long-form YouTube documentary: narrated with the chosen voice; NOT BUILT yet (Chatterbox is ~40x real time on the Mac: use Kyutai or a split render for long scripts).
+
+## Reel chat link
+Briefs to the reel chat and its results follow `docs/reel_link.md`. Every owner comment on a reel becomes a rule line in `docs/reel_lessons.md` the same day and is sent to the reel chat with the next brief.

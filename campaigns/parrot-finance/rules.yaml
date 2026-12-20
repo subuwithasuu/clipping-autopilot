@@ -47,6 +47,8 @@ clip:
   max_seconds: 90
   required_mentions:
   - '@ParrotFinance'
+  youtube_mentions:
+  - '@Parrot_Finance1'
   required_hashtags:
   - '#ParrotPartner'
   caption_style: 'CTA required in caption: "Link in bio to download Parrot". Must tag @ParrotFinance in the caption. Must

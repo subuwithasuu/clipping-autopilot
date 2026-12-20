@@ -38,6 +38,16 @@ FIELDS = ["platform", "url", "posted_at", "clip_id", "source_video", "start_s", 
           "hook_text", "ab_group", "music_track", "music_licence", "quality_gate"]
 
 
+
+def yt_caption(item):
+    """YouTube needs its own brand handle (rules clip.youtube_mentions replaces clip.required_mentions, same order)."""
+    f = ROOT / "campaigns" / item["campaign"] / "rules.yaml"
+    clip = ((yaml.safe_load(f.read_text()) or {}).get("clip") or {}) if f.exists() else {}
+    cap = item["caption"]
+    for a, b in zip(clip.get("required_mentions") or [], clip.get("youtube_mentions") or []):
+        cap = cap.replace(a, b)
+    return cap
+
 def load(p: Path, d):
     return json.loads(p.read_text()) if p.exists() else d
 
@@ -192,10 +202,11 @@ def main() -> int:
     try:
         if not api and not manual:
             raise SkipYT()
-        title = re.split(r"(?<=[.!?])\s", item["caption"].strip())[0][:95]
+        ytc = yt_caption(item)
+        title = re.split(r"(?<=[.!?])\s", ytc.strip())[0][:95]
         r = subprocess.run([str(ROOT / ".venv" / "bin" / "python"),
                             "scripts/youtube_api_upload.py" if api else "scripts/youtube_upload.py", item["file"], title,
-                            item["caption"]], capture_output=True, text=True, timeout=1200, cwd=ROOT)
+                            ytc], capture_output=True, text=True, timeout=1200, cwd=ROOT)
         if r.returncode or "youtube.com/shorts/" not in r.stdout:
             raise RuntimeError((r.stderr or r.stdout)[-300:])
         links["youtube"] = r.stdout.strip().splitlines()[-1]
@@ -216,7 +227,7 @@ def main() -> int:
                        "download": f"https://github.com/{REPO}/releases/download/{rel}/{item['id']}.mp4",
                        "thumbnail": f"https://github.com/{REPO}/releases/download/{rel}/{item['id']}_thumb.jpg",
                        "title": (re.split(r"(?<=[.!?])\s", item["caption"].strip())[0][:90] + " #Shorts"),
-                       "description": item["caption"], "tags": tags, "posted_at": now.isoformat(timespec="minutes")})
+                       "description": yt_caption(item), "tags": tags, "posted_at": now.isoformat(timespec="minutes")})
             (STATE / "youtube_manual.json").write_text(json.dumps(yq, indent=1))
     stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
     camp_dir = ROOT / "campaigns" / (item["campaign"] if item["kind"] == "campaign" else "_growth")
