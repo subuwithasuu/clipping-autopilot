@@ -564,12 +564,12 @@
  },
  "https://www.youtube.com/shorts/5zs-9qUVG34": {
   "status": "failed",
-  "why": "no candidate produced",
+  "why": "nothing moves",
   "tries": 6
  },
  "https://www.youtube.com/shorts/xTCL1I6U2q4": {
   "status": "failed",
-  "why": "vision score 4.7 < 7.0: Increase contrast between the text and background and refine the overlapping elements to look intentional.",
+  "why": "no candidate produced",
   "tries": 6
  },
  "https://www.youtube.com/shorts/KxxhFOALQ3w": {
@@ -583,6 +583,12 @@
   "tries": 6
  },
  "https://www.youtube.com/shorts/-Mlx7AayZTI": {
+  "status": "built",
+  "slug": "crane_house_drop",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/9HP0WLBNUHs": {
   "status": "failed",
   "why": "vision score 5.0 < 7.0: Improve contrast between the background and elements by using distinct color palettes instead of monochromatic greens, and add padding around the headline.",
   "tries": 5
@@ -600,6 +606,21 @@
  "https://www.youtube.com/shorts/Gyo9v-AcYLk": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 1
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/NsDJCBVY-9E": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/Gyo9v-AcYLk": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/M_gGDYah6QA": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
  }
 }
