@@ -1188,6 +1188,14 @@
    "next_action": "animation: fix Unify the background plate style and anchor 3D elements to a consistent central axis with readable, margin-safe typograp",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-20T08:02+00:00",
+   "stage": "early_signals",
+   "result": "6 clips, median watch 16%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
   }
  ],
  "weights": {
