@@ -1,6 +1,6 @@
 # Draft message to Parrot (owner sends it; I do not send anything)
 
-Where: Content Rewards campaign page / the brand's contact (Lucy, Parrot Finance) or the campaign chat.
+Where: Content Rewards campaign page / the brand's contact or the campaign chat.
 
 ---
 Hi Parrot team,
