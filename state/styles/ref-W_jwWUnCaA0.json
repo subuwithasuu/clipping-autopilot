@@ -1,0 +1,70 @@
+{
+ "psychology": {
+  "emotional_trigger": "Protective rage",
+  "curiosity_gap": "How will the dinosaur fight back?",
+  "open_loop": "Snake attacks the baby",
+  "payoff_timing": "Climactic fiery revenge at the end",
+  "retention_mechanics": "Fast transformation loops and visual threats",
+  "social_proof": "Millions of views on ASMR clay crafting",
+  "shareable_because": "Satisfying stop-motion craft appeal"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Hands sculpting a menacing clay snake confronting a mother dinosaur and baby",
+  "why": "Visual stakes are instantly established with tactile sculpting action"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": "Time-lapse sculpting mixed with real-time stop motion",
+  "transitions": "Hard jump cuts between sculpting stages",
+  "kinetic_type": "None"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 overhead craft table view",
+  "type_treatment": "None",
+  "palette_mood": "Playful and earthy craft workshop"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Modeling clay and plasticine",
+  "lighting": "Bright diffused tabletop studio lighting",
+  "stop_motion_feel": "Handmade frame-by-frame animation",
+  "depth": "Shallow depth of field with blurred floral background"
+ },
+ "sound": {
+  "music": "Upbeat quirky comedic percussion",
+  "sfx": "Squelching clay sounds and cartoon roars",
+  "voice": "None"
+ },
+ "script_structure": "setup > threat > conflict > climax > resolution",
+ "camera": "Static overhead tripod shot",
+ "caption_style": "None",
+ "id": "ref-W_jwWUnCaA0",
+ "name": "Claymation Dinosaur Revenge",
+ "colors": {
+  "bg": "#F5F5F5",
+  "accent": "#E65100",
+  "text": "#212121",
+  "extra": [
+   "#4CAF50",
+   "#795548",
+   "#FFC107"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "Rapid time-lapse building to dynamic stop-motion action",
+ "signature": [
+  "ASMR clay shaping",
+  "Dramatic dino narrative",
+  "Satisfying destruction"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/W_jwWUnCaA0"
+}

@@ -1,0 +1,78 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement and suspense",
+  "curiosity_gap": "Will the rabbit escape with the stolen food?",
+  "open_loop": "Rabbit grabs carrot and flees instantly",
+  "payoff_timing": "Sudden comedic resolution at the end",
+  "retention_mechanics": "Fast puppet movement and surprise actions",
+  "social_proof": "High view count relative to subscriber base",
+  "shareable_because": "Relatable slapstick comedy and charming stop motion"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Clay rabbit sneaks up to characters and grabs a carrot",
+  "why": "Immediate visual action triggers instant curiosity"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "bounce.out"
+  ],
+  "speed_ramps": [
+   "Standard stop-motion frame rate"
+  ],
+  "transitions": [
+   "Hard cuts between puppet poses"
+  ],
+  "kinetic_type": [
+   "Pop-in text overlays"
+  ]
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 centered tabletop diorama",
+  "type_treatment": "Bold white sans-serif with stroke",
+  "palette_mood": "Playful earthy handmade aesthetic"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Brown modeling clay",
+  "lighting": "Soft overhead natural studio light",
+  "stop_motion_feel": "Authentic lower frame rate jitter",
+  "depth": "Shallow depth of field with blurred background"
+ },
+ "sound": {
+  "music": "Bouncy whimsical cartoon instrumental",
+  "sfx": "Squeaks and comedic pop sounds",
+  "voice": "None, pure visual storytelling"
+ },
+ "script_structure": "hook > action > escalation > climax > loop",
+ "camera": "Fixed tripod tabletop shot with slight reframing",
+ "caption_style": "Minimal centered lowercase title text",
+ "id": "ref-nWhKL-pwwQs",
+ "name": "Claymation Carrot Heist",
+ "colors": {
+  "bg": "#2C1B12",
+  "accent": "#00FF66",
+  "text": "#FFFFFF",
+  "extra": [
+   "#E58328",
+   "#8A5A36",
+   "#D14949"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "bounce.out"
+ ],
+ "pace": "Brisk energetic stop-motion cadence",
+ "signature": [
+  "Claymation short",
+  "Visual storytelling",
+  "Slapstick comedy"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/nWhKL-pwwQs"
+}

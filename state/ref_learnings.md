@@ -1,24 +1,3 @@
-- [sound] (ref-ZIcRoIX7a2g) music: epic orchestral drums; sfx: sword clash explosion; voice: deep narrator
-- [hook] (ref-0KdXL8zvEHM) formula curiosity_gap: Airplane engine falls off, text asks who pulls the plane with timer (Combines a dramatic mechanical failure with an impossible puzzle question)
-- [psychology] (ref-0KdXL8zvEHM) trigger Self-reflection; curiosity gap Which character reaches the safe zone first?; open loop Comparing three different motivational mindsets; payoff Final tier reveals the winning mindset; retention Split-screen simultaneous racing action; shareable because Viewers tag friends based on personality types
-- [script] (ref-0KdXL8zvEHM) hook > split race > tension buildup > winner reveal > loop
-- [animation] (ref-0KdXL8zvEHM) easing: ['power2.inOut']; speed_ramps: ['Constant slow pull with timer tension']; transitions: ['Hard cuts between full view and split-screen tiers']; kinetic_type: ['Pop-in bold titles with yellow highlights']
-- [graphics] (ref-0KdXL8zvEHM) layout: Vertical three-tier split screen race tracks; type_treatment: High contrast heavy sans-serif with outline; palette_mood: Dark atmospheric evening with neon character pops; camera Fixed vertical overview framing three parallel tracks; captions Minimal bottom-anchored prompt
-- [sound] (ref-0KdXL8zvEHM) music: Tense rhythmic countdown beat; sfx: ['Rope tension straining', 'Engine sputtering', 'Success chime']; voice: None
-- [hook] (ref-p-9dT_-y-Pc) formula story_open_loop: hands pull orange strip (mystery next panel)
-- [psychology] (ref-p-9dT_-y-Pc) trigger redemption arc; curiosity gap why everyone laughed; open loop life change teased; payoff final panel reveal; retention sequential strip pull; shareable because uplifting moral story
-- [script] (ref-p-9dT_-y-Pc) hook reveal payoff loop
-- [animation] (ref-p-9dT_-y-Pc) easing: ['Power2.easeOut', 'Back.easeOut']; speed_ramps: fast pull slow settle; transitions: panel wipe down; kinetic_type: bold yellow header static body
-- [graphics] (ref-p-9dT_-y-Pc) layout: vertical center strip blurred sides; type_treatment: all caps drop shadow; palette_mood: warm orange clean white; camera static top down hands; captions centered bold white black outline
-- [sound] (ref-p-9dT_-y-Pc) music: uplifting acoustic; sfx: paper rustle pull whoosh; voice: calm narration
-- [craft] (ref-p-9dT_-y-Pc) material printed paper cardstock; lighting flat even indoor; stop-motion manual hand advancement; depth slight parallax layers
-- [hook] (ref-GE-dmGEKe8g) formula curiosity_gap: Board ants, stuck text, face (Mystery setup)
-- [psychology] (ref-GE-dmGEKe8g) trigger Curiosity; curiosity gap Stuck agent mystery; open loop No postmortem reveal; payoff End of reel; retention Progress counter; shareable because Tech metaphor
-- [script] (ref-GE-dmGEKe8g) Hook > problem > reveal > payoff
-- [animation] (ref-GE-dmGEKe8g) easing: easeOutBack; speed_ramps: Fast cuts; transitions: Wipe, slide; kinetic_type: Pop in
-- [graphics] (ref-GE-dmGEKe8g) layout: Vertical split screen; type_treatment: Bold caps, stamp style; palette_mood: Warm brown, retro; camera Static screen record + facecam; captions Bold white with black outline
-- [sound] (ref-GE-dmGEKe8g) music: Upbeat lo-fi; sfx: Stamp, click; voice: Male narrator
-- [hook] (ref-M1XOJrJHD0g) formula shock_fact: 0s stick touches skin 1s stick penetrates 2s text out (visceral visual surprise)
 - [psychology] (ref-M1XOJrJHD0g) trigger curiosity; curiosity gap what is being pierced; open loop incomplete action; payoff end of sequence; retention satisfying physical interaction; shareable because oddly satisfying visuals
 - [script] (ref-M1XOJrJHD0g) hook > visual metaphor > label > payoff
 - [animation] (ref-M1XOJrJHD0g) easing: ['easeInOutQuad']; speed_ramps: slow push in; transitions: hard cut between angles; kinetic_type: center aligned white fade
@@ -238,3 +217,24 @@
 - [animation] (ref-xmIFF9ah5hY) easing: ['power2.out']; speed_ramps: ['1x to 1.5x cuts']; transitions: ['hard cuts', 'smooth push in']; kinetic_type: ['fade in', 'slide up']
 - [graphics] (ref-xmIFF9ah5hY) layout: vertical split screen top and bottom; type_treatment: bold centered headline with emoji; palette_mood: warm nostalgic archival; camera static tripod medium shot bottom, archival footage top; captions minimal white text with yellow accent
 - [sound] (ref-xmIFF9ah5hY) music: upbeat lo-fi instrumental beat; sfx: whoosh on cuts; voice: energetic conversational male narrator
+- [hook] (ref-W_jwWUnCaA0) formula story_open_loop: Hands sculpting a menacing clay snake confronting a mother dinosaur and baby (Visual stakes are instantly established with tactile sculpting action)
+- [psychology] (ref-W_jwWUnCaA0) trigger Protective rage; curiosity gap How will the dinosaur fight back?; open loop Snake attacks the baby; payoff Climactic fiery revenge at the end; retention Fast transformation loops and visual threats; shareable because Satisfying stop-motion craft appeal
+- [script] (ref-W_jwWUnCaA0) setup > threat > conflict > climax > resolution
+- [animation] (ref-W_jwWUnCaA0) easing: ['power2.out']; speed_ramps: Time-lapse sculpting mixed with real-time stop motion; transitions: Hard jump cuts between sculpting stages; kinetic_type: None
+- [graphics] (ref-W_jwWUnCaA0) layout: Vertical 9:16 overhead craft table view; type_treatment: None; palette_mood: Playful and earthy craft workshop; camera Static overhead tripod shot; captions None
+- [sound] (ref-W_jwWUnCaA0) music: Upbeat quirky comedic percussion; sfx: Squelching clay sounds and cartoon roars; voice: None
+- [craft] (ref-W_jwWUnCaA0) material Modeling clay and plasticine; lighting Bright diffused tabletop studio lighting; stop-motion Handmade frame-by-frame animation; depth Shallow depth of field with blurred floral background
+- [hook] (ref-dFfirYSzgKo) formula story_open_loop: Monkey grabs lychee fruit from clay tree while boy aims bow (establishes immediate conflict and narrative tension)
+- [psychology] (ref-dFfirYSzgKo) trigger nostalgic amusement; curiosity gap what happens when the monkey steals?; open loop will the arrow hit the target?; payoff at 4.5 seconds; retention fast character animation changes; shareable because relatable playful storytelling
+- [script] (ref-dFfirYSzgKo) hook > action > escalation > climax > loop
+- [animation] (ref-dFfirYSzgKo) easing: ['power1.inOut', 'bounce.out']; speed_ramps: constant stop-motion frame rate; transitions: jump cuts between sculpted states; kinetic_type: none
+- [graphics] (ref-dFfirYSzgKo) layout: centered diorama view; type_treatment: minimalist title card; palette_mood: vibrant craft workshop; camera static tripod macro shot; captions bold outlined title overlay
+- [sound] (ref-dFfirYSzgKo) music: upbeat whimsical instrumental; sfx: clay squishes and arrow twangs; voice: none
+- [craft] (ref-dFfirYSzgKo) material modeling clay; lighting bright tabletop studio light; stop-motion hand-crafted frame jitter; depth shallow depth of field
+- [hook] (ref-nWhKL-pwwQs) formula story_open_loop: Clay rabbit sneaks up to characters and grabs a carrot (Immediate visual action triggers instant curiosity)
+- [psychology] (ref-nWhKL-pwwQs) trigger Amusement and suspense; curiosity gap Will the rabbit escape with the stolen food?; open loop Rabbit grabs carrot and flees instantly; payoff Sudden comedic resolution at the end; retention Fast puppet movement and surprise actions; shareable because Relatable slapstick comedy and charming stop motion
+- [script] (ref-nWhKL-pwwQs) hook > action > escalation > climax > loop
+- [animation] (ref-nWhKL-pwwQs) easing: ['power2.inOut', 'bounce.out']; speed_ramps: ['Standard stop-motion frame rate']; transitions: ['Hard cuts between puppet poses']; kinetic_type: ['Pop-in text overlays']
+- [graphics] (ref-nWhKL-pwwQs) layout: Vertical 9:16 centered tabletop diorama; type_treatment: Bold white sans-serif with stroke; palette_mood: Playful earthy handmade aesthetic; camera Fixed tripod tabletop shot with slight reframing; captions Minimal centered lowercase title text
+- [sound] (ref-nWhKL-pwwQs) music: Bouncy whimsical cartoon instrumental; sfx: Squeaks and comedic pop sounds; voice: None, pure visual storytelling
+- [craft] (ref-nWhKL-pwwQs) material Brown modeling clay; lighting Soft overhead natural studio light; stop-motion Authentic lower frame rate jitter; depth Shallow depth of field with blurred background

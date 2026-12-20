@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "nostalgic amusement",
+  "curiosity_gap": "what happens when the monkey steals?",
+  "open_loop": "will the arrow hit the target?",
+  "payoff_timing": "at 4.5 seconds",
+  "retention_mechanics": "fast character animation changes",
+  "social_proof": "high view count on new channel",
+  "shareable_because": "relatable playful storytelling"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Monkey grabs lychee fruit from clay tree while boy aims bow",
+  "why": "establishes immediate conflict and narrative tension"
+ },
+ "animation": {
+  "easing": [
+   "power1.inOut",
+   "bounce.out"
+  ],
+  "speed_ramps": "constant stop-motion frame rate",
+  "transitions": "jump cuts between sculpted states",
+  "kinetic_type": "none"
+ },
+ "graphics": {
+  "layout": "centered diorama view",
+  "type_treatment": "minimalist title card",
+  "palette_mood": "vibrant craft workshop"
+ },
+ "craft": {
+  "applies": true,
+  "material": "modeling clay",
+  "lighting": "bright tabletop studio light",
+  "stop_motion_feel": "hand-crafted frame jitter",
+  "depth": "shallow depth of field"
+ },
+ "sound": {
+  "music": "upbeat whimsical instrumental",
+  "sfx": "clay squishes and arrow twangs",
+  "voice": "none"
+ },
+ "script_structure": "hook > action > escalation > climax > loop",
+ "camera": "static tripod macro shot",
+ "caption_style": "bold outlined title overlay",
+ "id": "ref-dFfirYSzgKo",
+ "name": "Claymation Monkey Hunt",
+ "colors": {
+  "bg": "#00FF00",
+  "accent": "#8B4513",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF0000",
+   "#FFA500",
+   "#FF69B4"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power1.inOut",
+  "bounce.out"
+ ],
+ "pace": "rapid stop-motion cadence",
+ "signature": [
+  "miniature clay figures",
+  "stop motion action",
+  "handmade storytelling"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/dFfirYSzgKo"
+}

@@ -264,7 +264,8 @@
   "views": 1453883,
   "title": "The Jupiter 2011 Incident",
   "niche": "stick figure animation story",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "hoEMiLdrZeA": {
   "outlier": 134173.1,
@@ -274,16 +275,31 @@
   "ok": true
  },
  "W_jwWUnCaA0": {
-  "outlier": 0,
-  "ok": false,
-  "tries": 1,
-  "err": "no vision model: nvidia: HTTP Error 503: Service Unavailable; nvidia: HTTP Error 404: Not Found; ope"
+  "outlier": 16366.0,
+  "views": 5659898,
+  "title": "Mother Dinosaur's Revenge! \ud83d\ude2d\ud83d\udd25 #Dinosaur #ClayArt  #MonsterSnake #Shorts #ViralShorts #3DAnimation",
+  "niche": "claymation stop motion short",
+  "ok": true
  },
  "ZPpoVSvx89s": {
   "outlier": 6878.8,
   "views": 8820563,
   "title": "Toy Story 5 Amazing \ud83d\ude0d Round Cardboard Flip-Puzzle Game Challenge",
   "niche": "paper craft animation",
+  "ok": true
+ },
+ "dFfirYSzgKo": {
+  "outlier": 8760.1,
+  "views": 3755056,
+  "title": "Monkey Stole the Lychee, Boy Shot an Arrow! #MiniatureClay #StopMotion #claymation",
+  "niche": "claymation stop motion short",
+  "ok": true
+ },
+ "nWhKL-pwwQs": {
+  "outlier": 7985.8,
+  "views": 2620536,
+  "title": "The Rabbit Stole His Carrot \ud83e\udd55\ud83d\ude2d\ud83d\ude31 #ClayAnimation #ClayArt #AIAnimation #ViralShorts #Shorts",
+  "niche": "claymation stop motion short",
   "ok": true
  }
 }
