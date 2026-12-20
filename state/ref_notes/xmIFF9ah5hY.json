@@ -1,0 +1,48 @@
+{
+ "src": "state/refs/xmIFF9ah5hY",
+ "name": "Ad Masterpiece Analysis",
+ "notes": {
+  "hook_by_second": [
+   "Creator introduces iconic ad",
+   "Footage of overloaded truck appears",
+   "Zoom in on product placement",
+   "Narrator explains clever joke",
+   "Climax of classic commercial plays"
+  ],
+  "script_lines": [
+   "Pyramids can be rebuilt but not this masterpiece",
+   "Look at the sheer number of people",
+   "This is legendary advertising at its absolute peak",
+   "Nothing holds like this classic brand"
+  ],
+  "cut_times": [
+   0,
+   2,
+   5,
+   8,
+   12
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#ffffff",
+   "#f59e0b",
+   "#1e293b",
+   "#3b82f6"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "hard cut",
+   "slide up"
+  ],
+  "kinetic_text": "centered bold sans-serif with subtle drop shadow",
+  "sfx_and_music": "lo-fi beat underneath clear voiceover with transition swooshes",
+  "why_viral": "taps into deep cultural nostalgia paired with expert rapid analysis"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Creator speaks while classic ad plays above in split screen",
+  "why": "combines authoritative commentary with recognizable nostalgic visual"
+ },
+ "script_structure": "hook > context > breakdown > payoff > CTA",
+ "transcript": ""
+}

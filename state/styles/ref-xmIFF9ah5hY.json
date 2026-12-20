@@ -1,0 +1,78 @@
+{
+ "psychology": {
+  "emotional_trigger": "nostalgia and awe",
+  "curiosity_gap": "why this ad is legendary",
+  "open_loop": "discovering the ad's hidden meaning",
+  "payoff_timing": "at final clip reveal",
+  "retention_mechanics": "split-screen talking head and classic footage",
+  "social_proof": "cultural recognition",
+  "shareable_because": "celebrates iconic advertising history"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Creator speaks while classic ad plays above in split screen",
+  "why": "combines authoritative commentary with recognizable nostalgic visual"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "1x to 1.5x cuts"
+  ],
+  "transitions": [
+   "hard cuts",
+   "smooth push in"
+  ],
+  "kinetic_type": [
+   "fade in",
+   "slide up"
+  ]
+ },
+ "graphics": {
+  "layout": "vertical split screen top and bottom",
+  "type_treatment": "bold centered headline with emoji",
+  "palette_mood": "warm nostalgic archival"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "studio interior key light",
+  "stop_motion_feel": false,
+  "depth": "flat digital planes"
+ },
+ "sound": {
+  "music": "upbeat lo-fi instrumental beat",
+  "sfx": "whoosh on cuts",
+  "voice": "energetic conversational male narrator"
+ },
+ "script_structure": "hook > context > breakdown > payoff > CTA",
+ "camera": "static tripod medium shot bottom, archival footage top",
+ "caption_style": "minimal white text with yellow accent",
+ "id": "ref-xmIFF9ah5hY",
+ "name": "Ad Masterpiece Analysis",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#f59e0b",
+  "text": "#ffffff",
+  "extra": [
+   "#1e293b",
+   "#3b82f6",
+   "#e2e8f0"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "fast snappy cuts every 2 seconds",
+ "signature": [
+  "split screen format",
+  "archival mashup",
+  "energetic reaction"
+ ],
+ "source": "reference reel state/refs/xmIFF9ah5hY"
+}

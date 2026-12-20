@@ -1,0 +1,69 @@
+{
+ "psychology": {
+  "emotional_trigger": "Outrage and disbelief",
+  "curiosity_gap": "What happens after her claim?",
+  "open_loop": "How will the interviewer respond?",
+  "payoff_timing": "Middle to end of clip",
+  "retention_mechanics": "Rapid-fire captions and split-screen debate format",
+  "social_proof": "Verified channel handle at top",
+  "shareable_because": "Provocative debate moment invites strong opinions"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Blurred background with centered split video showing a debate, text overlay 'She Says RACE Isn't Real... Then THIS Happens'",
+  "why": "Sets up a controversial premise and promises an immediate escalation or twist"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": "None",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Word-by-word highlight pop"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 split video with blurred background fill and top branding",
+  "type_treatment": "Bold sans-serif with yellow active word highlight",
+  "palette_mood": "High contrast serious debate"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video",
+  "lighting": "Natural outdoor daylight",
+  "stop_motion_feel": false,
+  "depth": "Flat composite with blurred backdrop"
+ },
+ "sound": {
+  "music": "Subtle tension underscore",
+  "sfx": "Minimalist pop on word highlights",
+  "voice": "Clear dialogue audio from live mic"
+ },
+ "script_structure": "hook > conflict > escalation > loop",
+ "camera": "Static locked-off two-shot split",
+ "caption_style": "Centered bottom-third, capitalized yellow highlights",
+ "id": "ref-oGPWhj7I2Kg",
+ "name": "Debate Confrontation Breakdown",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FFCC00",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1A1A1A",
+   "#333333"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "Fast word-level caption timing",
+ "signature": [
+  "Split screen layout",
+  "Yellow highlight captions",
+  "Controversial debate clips"
+ ],
+ "source": "reference reel state/refs/oGPWhj7I2Kg"
+}

@@ -1,0 +1,47 @@
+{
+ "src": "state/refs/oGPWhj7I2Kg",
+ "name": "Debate Confrontation Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "0s: Split video appears with text overlay",
+   "1s: Audio starts with speaker making a claim",
+   "2s: Captions animate word by word",
+   "3s: Interviewer reacts on camera",
+   "4s: Conversation escalates"
+  ],
+  "script_lines": [
+   "She says race isn't real, then this happens.",
+   "I was black.",
+   "Did actually then.",
+   "Density."
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.5s",
+   "3.0s",
+   "4.5s"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFFFFF",
+   "#FFCC00",
+   "#1A1A1A",
+   "#555555"
+  ],
+  "motion_types": [
+   "static split screen",
+   "blurred background zoom",
+   "word pop caption animation"
+  ],
+  "kinetic_text": "One to three words centered, white with active word highlighted in yellow",
+  "sfx_and_music": "Low ambient tension track with subtle word-pop transients",
+  "why_viral": "Leverages a provocative debate clip and high-contrast vertical framing to instantly capture attention"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Blurred background with centered split video showing a debate, text overlay 'She Says RACE Isn't Real... Then THIS Happens'",
+  "why": "Sets up a controversial premise and promises an immediate escalation or twist"
+ },
+ "script_structure": "hook > conflict > escalation > loop",
+ "transcript": ""
+}

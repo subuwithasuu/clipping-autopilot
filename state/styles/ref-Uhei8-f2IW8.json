@@ -1,0 +1,78 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement at instant karma",
+  "curiosity_gap": "What happens when it talks back?",
+  "open_loop": "Will the AI actually answer?",
+  "payoff_timing": "Under 3 seconds",
+  "retention_mechanics": "Fast dialogue cuts",
+  "social_proof": "Trending meme format",
+  "shareable_because": "Relatable phone UI fail"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "AI character asks a question, phone UI instantly interrupts",
+  "why": "Combines cute character with abrupt technical interruption"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "1x to 2x UI slide"
+  ],
+  "transitions": [
+   "hard cut"
+  ],
+  "kinetic_type": [
+   "static subtitles"
+  ]
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 split with top text header and bottom UI",
+  "type_treatment": "Clean sans-serif with emojis",
+  "palette_mood": "Playful and clean"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Bright studio daylight",
+  "stop_motion_feel": false,
+  "depth": "Shallow focus cartoon background"
+ },
+ "sound": {
+  "music": "Upbeat meme instrumental",
+  "sfx": [
+   "keyboard tap",
+   "phone close sound"
+  ],
+  "voice": "Synthesized character voice"
+ },
+ "script_structure": "hook > action > interruption > payoff > loop",
+ "camera": "Fixed static center framing",
+ "caption_style": "Top header bar with bold title and emojis",
+ "id": "ref-Uhei8-f2IW8",
+ "name": "Meme AI Interruption",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#FF3B30",
+  "text": "#000000",
+  "extra": [
+   "#F0F0F0",
+   "#34C759"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "Fast, under 5 seconds total",
+ "signature": [
+  "Quick interruption",
+  "Clean phone UI overlay",
+  "Meme character dialogue"
+ ],
+ "source": "reference reel state/refs/Uhei8-f2IW8"
+}

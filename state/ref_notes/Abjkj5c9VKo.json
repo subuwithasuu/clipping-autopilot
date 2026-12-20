@@ -1,0 +1,50 @@
+{
+ "src": "state/refs/Abjkj5c9VKo",
+ "name": "Cross Section Explainer",
+ "notes": {
+  "hook_by_second": [
+   "Character appears in backyard cutaway view",
+   "Camera pans down into underground plumbing",
+   "Text pops up introducing the core concept",
+   "Transition to indoor bathroom cross-section",
+   "Narrator explains the inner workings"
+  ],
+  "script_lines": [
+   "Have you ever wondered what happens beneath your feet?",
+   "Let us look inside this everyday plumbing system.",
+   "Water flows through these hidden curved pipes.",
+   "Here is how the entire mechanism operates seamlessly."
+  ],
+  "cut_times": [
+   0.0,
+   2.5,
+   5.0,
+   7.5,
+   10.0
+  ],
+  "palette_hexes": [
+   "#1e293b",
+   "#38bdf8",
+   "#ffffff",
+   "#64748b",
+   "#f97316",
+   "#cbd5e1"
+  ],
+  "motion_types": [
+   "vertical pan",
+   "zoom punch",
+   "kinetic text pop",
+   "water flow animation"
+  ],
+  "kinetic_text": "Words scale up slightly and change color as spoken",
+  "sfx_and_music": "Quirky upbeat track with subtle water bubbling sound effects",
+  "why_viral": "Combines unusual cutaway visuals with satisfying educational reveals that hook viewers instantly"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated character sitting on a cross-section toilet model underground",
+  "why": "Immediately establishes a bizarre, highly visual cross-section scenario that breaks pattern"
+ },
+ "script_structure": "hook > problem > cross-section breakdown > mechanism explanation > payoff",
+ "transcript": ""
+}

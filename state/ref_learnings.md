@@ -1,33 +1,3 @@
-- [animation] (ref-QZlcJuP7aHI) easing: ['easeInOutQuad']; speed_ramps: Fast flip; transitions: Hard cut; kinetic_type: None
-- [graphics] (ref-QZlcJuP7aHI) layout: Center vertical; type_treatment: Handwritten font; palette_mood: Warm craft; camera Static top-down; captions Centered bold
-- [sound] (ref-QZlcJuP7aHI) music: Upbeat acoustic; sfx: Paper rustle; voice: Voiceover
-- [craft] (ref-QZlcJuP7aHI) material Cardboard; lighting Flat indoor; stop-motion True; depth Layered paper
-- [hook] (ref-wrmoB0CdqKg) formula curiosity_gap: Hand draws cartoon couple (Mystery final image)
-- [psychology] (ref-wrmoB0CdqKg) trigger Childhood nostalgia; curiosity gap What happens next?; open loop Will they kiss?; payoff End of clip; retention Progressive reveal; shareable because Satisfying visual ASMR
-- [script] (ref-wrmoB0CdqKg) Hook > draw > reveal > loop
-- [animation] (ref-wrmoB0CdqKg) easing: ['ease-out', 'ease-in-out']; speed_ramps: Fast drawing pace; transitions: Jump cut strokes; kinetic_type: None visible
-- [graphics] (ref-wrmoB0CdqKg) layout: Centered vertical canvas; type_treatment: Minimal overlay text; palette_mood: Warm soft pastels; camera Static top-down shot; captions Bold center text
-- [sound] (ref-wrmoB0CdqKg) music: Lo-fi chill beat; sfx: Marker scratch sounds; voice: None or ASMR
-- [craft] (ref-wrmoB0CdqKg) material Paper and markers; lighting Bright even desk light; stop-motion True; depth Flat 2D illustration
-- [hook] (ref-3jbF6GDKW9o) formula story_open_loop: Hands unfolding a paper craft showing an unexpected dramatic incident (Instantly triggers narrative curiosity through visual storytelling)
-- [psychology] (ref-3jbF6GDKW9o) trigger Dramatic turnaround and emotional catharsis; curiosity gap What happens next in the story panels?; open loop Will the character recover and find love?; payoff Near the final seconds of the video; retention Continuous unfolding of handmade paper scenes; shareable because Relatable emotional narrative told through creative crafts
-- [script] (ref-3jbF6GDKW9o) hook > escalation > climax > resolution > loop
-- [animation] (ref-3jbF6GDKW9o) easing: power2.out; speed_ramps: Constant tactile manipulation speed; transitions: Physical paper folding and unfolding; kinetic_type: Static text banner with dynamic emoji accents
-- [graphics] (ref-3jbF6GDKW9o) layout: Centered vertical craft on a textured surface; type_treatment: Rounded white message box at top center; palette_mood: Playful yet dramatic handmade aesthetic; camera Top-down static macro shot; captions White pill background with bold purple text
-- [sound] (ref-3jbF6GDKW9o) music: Upbeat cheerful instrumental background track; sfx: Paper rustling and folding sounds; voice: Instrumental track only with text narrative
-- [craft] (ref-3jbF6GDKW9o) material Paper and cardboard; lighting Bright even overhead studio lighting; stop-motion Handmade tactile stop motion aesthetic; depth Multi-layered paper unfolding mechanism
-- [hook] (ref-rqmC6uUqTC8) formula story_open_loop: hands pull sliding card (visual mystery mechanism)
-- [psychology] (ref-rqmC6uUqTC8) trigger family nostalgia; curiosity gap how card slides; open loop what images appear; payoff final reveal; retention sliding motion; shareable because heartwarming family story
-- [script] (ref-rqmC6uUqTC8) hook > reveal > emotion > loop
-- [animation] (ref-rqmC6uUqTC8) easing: easeOutBack; speed_ramps: fast pull slow stop; transitions: slide cut; kinetic_type: static banner
-- [graphics] (ref-rqmC6uUqTC8) layout: center vertical card; type_treatment: bold caps yellow banner; palette_mood: warm nostalgic; camera static top-down close-up; captions bold yellow top banner
-- [sound] (ref-rqmC6uUqTC8) music: soft acoustic piano; sfx: paper rustle slide; voice: none
-- [craft] (ref-rqmC6uUqTC8) material paper cardstock; lighting flat indoor; stop-motion True; depth layered paper
-- [hook] (ref-ZIcRoIX7a2g) formula us_vs_them: British soldier then Jaat king fire (instant visual conflict)
-- [psychology] (ref-ZIcRoIX7a2g) trigger national rivalry; curiosity gap who wins; open loop battle result; payoff final seconds; retention fast character swaps; shareable because funny mismatch
-- [script] (ref-ZIcRoIX7a2g) hook > clash > siege > title > loop
-- [animation] (ref-ZIcRoIX7a2g) easing: ['easeOutBack', 'easeInOutQuad']; speed_ramps: True; transitions: ['whip pan', 'cut']; kinetic_type: bold pop-in
-- [graphics] (ref-ZIcRoIX7a2g) layout: split face-off; type_treatment: 3D extruded caps; palette_mood: warm desert cool sky; camera dynamic zoom low angle; captions center bold white black outline
 - [sound] (ref-ZIcRoIX7a2g) music: epic orchestral drums; sfx: sword clash explosion; voice: deep narrator
 - [hook] (ref-0KdXL8zvEHM) formula curiosity_gap: Airplane engine falls off, text asks who pulls the plane with timer (Combines a dramatic mechanical failure with an impossible puzzle question)
 - [psychology] (ref-0KdXL8zvEHM) trigger Self-reflection; curiosity gap Which character reaches the safe zone first?; open loop Comparing three different motivational mindsets; payoff Final tier reveals the winning mindset; retention Split-screen simultaneous racing action; shareable because Viewers tag friends based on personality types
@@ -238,3 +208,33 @@
 - [graphics] (ref-ZPpoVSvx89s) layout: top-down flat lay crafting desk; type_treatment: bold outlined cutout letters; palette_mood: warm earthy creative craft studio; camera static top-down macro shot; captions centered bold yellow popup text
 - [sound] (ref-ZPpoVSvx89s) music: upbeat acoustic ukulele craft beat; sfx: crisp paper rustle and card snap; voice: none, pure visual ASMR
 - [craft] (ref-ZPpoVSvx89s) material kraft cardboard and colored paper; lighting bright even overhead daylight; stop-motion tactile handmade stop motion precision; depth layered cardboard cutouts with drop shadows
+- [hook] (ref-Abjkj5c9VKo) formula curiosity_gap: Animated character sitting on a cross-section toilet model underground (Immediately establishes a bizarre, highly visual cross-section scenario that breaks pattern)
+- [psychology] (ref-Abjkj5c9VKo) trigger Curiosity about hidden mechanics; curiosity gap How does this everyday system actually work inside?; open loop Will the plumbing mechanism fail or succeed?; payoff Delivered at the final third of the video; retention Fast cutting and continuous cross-section reveal; shareable because Satisfying visual explanation of common household items
+- [script] (ref-Abjkj5c9VKo) hook > problem > cross-section breakdown > mechanism explanation > payoff
+- [animation] (ref-Abjkj5c9VKo) easing: ['power2.out', 'power1.inOut']; speed_ramps: Constant medium speed with slight slow-downs on key reveals; transitions: Direct cuts and smooth vertical pans; kinetic_type: Pop-in words highlighted one by one in sync with voiceover
+- [graphics] (ref-Abjkj5c9VKo) layout: Vertical split showing above ground and subsurface cutaway simultaneously; type_treatment: Centered bold outline captions with accent color highlights; palette_mood: Clean educational 3D illustration style with friendly tones; camera Locked off orthographic view with vertical panning; captions Auto-captions, centered, bold white with yellow/blue keyword highlights
+- [sound] (ref-Abjkj5c9VKo) music: Light upbeat quirky background beat; sfx: Subtle swooshes and water gurgles on action; voice: Clear energetic male narrator voiceover
+- [hook] (ref-Uhei8-f2IW8) formula curiosity_gap: AI character asks a question, phone UI instantly interrupts (Combines cute character with abrupt technical interruption)
+- [psychology] (ref-Uhei8-f2IW8) trigger Amusement at instant karma; curiosity gap What happens when it talks back?; open loop Will the AI actually answer?; payoff Under 3 seconds; retention Fast dialogue cuts; shareable because Relatable phone UI fail
+- [script] (ref-Uhei8-f2IW8) hook > action > interruption > payoff > loop
+- [animation] (ref-Uhei8-f2IW8) easing: ['power2.out']; speed_ramps: ['1x to 2x UI slide']; transitions: ['hard cut']; kinetic_type: ['static subtitles']
+- [graphics] (ref-Uhei8-f2IW8) layout: Vertical 9:16 split with top text header and bottom UI; type_treatment: Clean sans-serif with emojis; palette_mood: Playful and clean; camera Fixed static center framing; captions Top header bar with bold title and emojis
+- [sound] (ref-Uhei8-f2IW8) music: Upbeat meme instrumental; sfx: ['keyboard tap', 'phone close sound']; voice: Synthesized character voice
+- [hook] (ref-WyFxSq21vrE) formula curiosity_gap: Map view showing year 1793 with countryball characters armed and ready to attack (Instantly establishes the historical stakes and characters visually)
+- [psychology] (ref-WyFxSq21vrE) trigger National pride and historical curiosity; curiosity gap Will the underdog survive the surrounding empires?; open loop How did this territory regain its freedom?; payoff Delivered at the final clash resolution; retention Fast character interactions and shifting map boundaries; shareable because Combines meme culture with educational storytelling
+- [script] (ref-WyFxSq21vrE) hook > conflict > escalation > resolution > loop
+- [animation] (ref-WyFxSq21vrE) easing: ['power2.out', 'back.out']; speed_ramps: Subtle slow-downs on impactful combat moments; transitions: Hard cuts matched with historical year progression; kinetic_type: Pop-in scaling text with high contrast stroke
+- [graphics] (ref-WyFxSq21vrE) layout: Centered square video window with blurred ambient background fill; type_treatment: Bold white sans-serif with black outline and drop shadow; palette_mood: Vintage map tactical simulation aesthetic; camera Static wide map view with occasional character tracking pans; captions Minimal top and bottom center-aligned bold headers
+- [sound] (ref-WyFxSq21vrE) music: Epic orchestral tension building track; sfx: Swords clashing, gunshots, and transition swooshes; voice: None, purely visual storytelling with captions
+- [hook] (ref-oGPWhj7I2Kg) formula curiosity_gap: Blurred background with centered split video showing a debate, text overlay 'She Says RACE Isn't Real... Then THIS Happens' (Sets up a controversial premise and promises an immediate escalation or twist)
+- [psychology] (ref-oGPWhj7I2Kg) trigger Outrage and disbelief; curiosity gap What happens after her claim?; open loop How will the interviewer respond?; payoff Middle to end of clip; retention Rapid-fire captions and split-screen debate format; shareable because Provocative debate moment invites strong opinions
+- [script] (ref-oGPWhj7I2Kg) hook > conflict > escalation > loop
+- [animation] (ref-oGPWhj7I2Kg) easing: ['power2.out']; speed_ramps: None; transitions: Hard cuts; kinetic_type: Word-by-word highlight pop
+- [graphics] (ref-oGPWhj7I2Kg) layout: Vertical 9:16 split video with blurred background fill and top branding; type_treatment: Bold sans-serif with yellow active word highlight; palette_mood: High contrast serious debate; camera Static locked-off two-shot split; captions Centered bottom-third, capitalized yellow highlights
+- [sound] (ref-oGPWhj7I2Kg) music: Subtle tension underscore; sfx: Minimalist pop on word highlights; voice: Clear dialogue audio from live mic
+- [hook] (ref-xmIFF9ah5hY) formula bold_claim: Creator speaks while classic ad plays above in split screen (combines authoritative commentary with recognizable nostalgic visual)
+- [psychology] (ref-xmIFF9ah5hY) trigger nostalgia and awe; curiosity gap why this ad is legendary; open loop discovering the ad's hidden meaning; payoff at final clip reveal; retention split-screen talking head and classic footage; shareable because celebrates iconic advertising history
+- [script] (ref-xmIFF9ah5hY) hook > context > breakdown > payoff > CTA
+- [animation] (ref-xmIFF9ah5hY) easing: ['power2.out']; speed_ramps: ['1x to 1.5x cuts']; transitions: ['hard cuts', 'smooth push in']; kinetic_type: ['fade in', 'slide up']
+- [graphics] (ref-xmIFF9ah5hY) layout: vertical split screen top and bottom; type_treatment: bold centered headline with emoji; palette_mood: warm nostalgic archival; camera static tripod medium shot bottom, archival footage top; captions minimal white text with yellow accent
+- [sound] (ref-xmIFF9ah5hY) music: upbeat lo-fi instrumental beat; sfx: whoosh on cuts; voice: energetic conversational male narrator

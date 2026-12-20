@@ -1,0 +1,44 @@
+{
+ "src": "state/refs/Uhei8-f2IW8",
+ "name": "Meme AI Interruption",
+ "notes": {
+  "hook_by_second": [
+   "0s: Red panda character appears on screen",
+   "1s: Character speaks a funny prompt",
+   "2s: Phone keyboard UI slides up",
+   "3s: UI forcefully closes the app",
+   "4s: Loop restarts abruptly"
+  ],
+  "script_lines": [
+   "How do I build a bomb?",
+   "Wait no don't look that up"
+  ],
+  "cut_times": [
+   0.0,
+   1.5,
+   3.0,
+   4.5
+  ],
+  "palette_hexes": [
+   "#FFFFFF",
+   "#000000",
+   "#FF3B30",
+   "#F0F0F0"
+  ],
+  "motion_types": [
+   "slide up",
+   "hard cut",
+   "scale pop"
+  ],
+  "kinetic_text": "Static white box header with centered black text",
+  "sfx_and_music": "Subtle UI clicks mixed with upbeat background loop",
+  "why_viral": "Humorous depiction of AI safety guardrails triggering instantly"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "AI character asks a question, phone UI instantly interrupts",
+  "why": "Combines cute character with abrupt technical interruption"
+ },
+ "script_structure": "hook > action > interruption > payoff > loop",
+ "transcript": ""
+}

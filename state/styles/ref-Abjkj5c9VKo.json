@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity about hidden mechanics",
+  "curiosity_gap": "How does this everyday system actually work inside?",
+  "open_loop": "Will the plumbing mechanism fail or succeed?",
+  "payoff_timing": "Delivered at the final third of the video",
+  "retention_mechanics": "Fast cutting and continuous cross-section reveal",
+  "social_proof": "High view counts on educational animation shorts",
+  "shareable_because": "Satisfying visual explanation of common household items"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated character sitting on a cross-section toilet model underground",
+  "why": "Immediately establishes a bizarre, highly visual cross-section scenario that breaks pattern"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power1.inOut"
+  ],
+  "speed_ramps": "Constant medium speed with slight slow-downs on key reveals",
+  "transitions": "Direct cuts and smooth vertical pans",
+  "kinetic_type": "Pop-in words highlighted one by one in sync with voiceover"
+ },
+ "graphics": {
+  "layout": "Vertical split showing above ground and subsurface cutaway simultaneously",
+  "type_treatment": "Centered bold outline captions with accent color highlights",
+  "palette_mood": "Clean educational 3D illustration style with friendly tones"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Flat studio lighting",
+  "stop_motion_feel": false,
+  "depth": "Layered 2.5D orthographic cross-section"
+ },
+ "sound": {
+  "music": "Light upbeat quirky background beat",
+  "sfx": "Subtle swooshes and water gurgles on action",
+  "voice": "Clear energetic male narrator voiceover"
+ },
+ "script_structure": "hook > problem > cross-section breakdown > mechanism explanation > payoff",
+ "camera": "Locked off orthographic view with vertical panning",
+ "caption_style": "Auto-captions, centered, bold white with yellow/blue keyword highlights",
+ "id": "ref-Abjkj5c9VKo",
+ "name": "Cross Section Explainer",
+ "colors": {
+  "bg": "#1e293b",
+  "accent": "#38bdf8",
+  "text": "#ffffff",
+  "extra": [
+   "#64748b",
+   "#cbd5e1",
+   "#f97316"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power1.inOut"
+ ],
+ "pace": "Fast cuts every 2-3 seconds to maintain high retention",
+ "signature": [
+  "Cross-section view",
+  "Animated narrator",
+  "Educational reveal"
+ ],
+ "source": "reference reel state/refs/Abjkj5c9VKo"
+}

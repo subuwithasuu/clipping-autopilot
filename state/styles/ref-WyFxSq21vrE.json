@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "National pride and historical curiosity",
+  "curiosity_gap": "Will the underdog survive the surrounding empires?",
+  "open_loop": "How did this territory regain its freedom?",
+  "payoff_timing": "Delivered at the final clash resolution",
+  "retention_mechanics": "Fast character interactions and shifting map boundaries",
+  "social_proof": "High engagement on historical animation niches",
+  "shareable_because": "Combines meme culture with educational storytelling"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Map view showing year 1793 with countryball characters armed and ready to attack",
+  "why": "Instantly establishes the historical stakes and characters visually"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": "Subtle slow-downs on impactful combat moments",
+  "transitions": "Hard cuts matched with historical year progression",
+  "kinetic_type": "Pop-in scaling text with high contrast stroke"
+ },
+ "graphics": {
+  "layout": "Centered square video window with blurred ambient background fill",
+  "type_treatment": "Bold white sans-serif with black outline and drop shadow",
+  "palette_mood": "Vintage map tactical simulation aesthetic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector illustration",
+  "lighting": "Flat 2D lighting with soft character drop shadows",
+  "stop_motion_feel": false,
+  "depth": "Layered 2.5D map background with foreground characters"
+ },
+ "sound": {
+  "music": "Epic orchestral tension building track",
+  "sfx": "Swords clashing, gunshots, and transition swooshes",
+  "voice": "None, purely visual storytelling with captions"
+ },
+ "script_structure": "hook > conflict > escalation > resolution > loop",
+ "camera": "Static wide map view with occasional character tracking pans",
+ "caption_style": "Minimal top and bottom center-aligned bold headers",
+ "id": "ref-WyFxSq21vrE",
+ "name": "Countryball History Animation",
+ "colors": {
+  "bg": "#2c3e50",
+  "accent": "#e74c3c",
+  "text": "#ffffff",
+  "extra": [
+   "#3498db",
+   "#f1c40f",
+   "#27ae60"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "Fast, driven by rhythmic audio beats and action cuts",
+ "signature": [
+  "Animated countryball characters",
+  "Historical timeline progression",
+  "Dynamic combat interactions"
+ ],
+ "source": "reference reel state/refs/WyFxSq21vrE"
+}

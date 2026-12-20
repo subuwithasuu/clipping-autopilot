@@ -1,0 +1,45 @@
+{
+ "src": "state/refs/WyFxSq21vrE",
+ "name": "Countryball History Animation",
+ "notes": {
+  "hook_by_second": [
+   "1793 text appears over map with multiple armed countryballs",
+   "Camera frames central character surrounded by enemies",
+   "Tension builds as weapons are pointed",
+   "Year shifts forward rapidly",
+   "Action erupts with sword fight animation"
+  ],
+  "script_lines": [
+   "1793",
+   "123 years later",
+   "Greater Poland"
+  ],
+  "cut_times": [
+   "0.0s",
+   "3.2s",
+   "5.8s"
+  ],
+  "palette_hexes": [
+   "#2c3e50",
+   "#e74c3c",
+   "#ffffff",
+   "#3498db",
+   "#f1c40f"
+  ],
+  "motion_types": [
+   "scale pop",
+   "weapon swing",
+   "map pan"
+  ],
+  "kinetic_text": "Instant appearance with slight bounce scale",
+  "sfx_and_music": "Cinematic orchestral loop with sword metal impact sfx",
+  "why_viral": "Leverages recognizable internet meme formats for complex historical narratives"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Map view showing year 1793 with countryball characters armed and ready to attack",
+  "why": "Instantly establishes the historical stakes and characters visually"
+ },
+ "script_structure": "hook > conflict > escalation > resolution > loop",
+ "transcript": ""
+}
