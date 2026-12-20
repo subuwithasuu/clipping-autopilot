@@ -528,17 +528,38 @@
  },
  "https://www.youtube.com/shorts/OdXSUNqKkn4": {
   "status": "failed",
-  "why": "vision score 5.0 < 7.0: Replace generic placeholder box and random circle with smooth pop-in typography matching the reference video's clean text hierarchy.",
-  "tries": 3
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/ZD8_pQQb0wQ": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/82l8j2jzG2U": {
+  "status": "built",
+  "slug": "makeover_subtitle_slam",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/VDwibVnEVxY": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 1
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/W8d2uQxELf4": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/G8_HVLtYpxw": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/CzoTLNTc8I4": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
  }
 }
