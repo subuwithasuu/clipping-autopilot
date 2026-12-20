@@ -28,7 +28,7 @@
   "gemini:ok": 2
  },
  "2026-12-20": {
-  "gemini:ok": 15,
+  "gemini:ok": 17,
   "groq:429": 6,
   "groq:ok": 4,
   "groq:fail": 2,

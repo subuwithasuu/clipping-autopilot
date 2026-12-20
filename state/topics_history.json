@@ -117,7 +117,7 @@
    "2026-12-06": 2,
    "2026-12-10": 2,
    "2026-12-13": 3,
-   "2026-12-20": 3
+   "2026-12-20": 2
   },
   "kind": "game",
   "keywords": [
@@ -129,12 +129,12 @@
    "foltyn",
    "foltyn roblox",
    "roblox",
+   "roblox family",
    "roblox funny",
    "roblox funny moments",
-   "roblox gameplay",
-   "roblox ragdoll"
+   "roblox gameplay"
   ],
-  "momentum": 1.0,
+  "momentum": 0.75,
   "weeks_seen": 5
  },
  "minecraft": {
@@ -143,7 +143,7 @@
    "2026-12-06": 5,
    "2026-12-10": 3,
    "2026-12-13": 3,
-   "2026-12-20": 7
+   "2026-12-20": 6
   },
   "kind": "game",
   "keywords": [
@@ -160,7 +160,7 @@
    "minecraft roleplay",
    "minecraft smp"
   ],
-  "momentum": 1.68,
+  "momentum": 1.47,
   "weeks_seen": 5
  },
  "thanksgiving & holiday season": {
@@ -472,6 +472,7 @@
   "kind": "game",
   "keywords": [
    "grand theft auto 6",
+   "grand theft auto vi",
    "gta 6",
    "gta 6 meme",
    "gta vi",
@@ -870,16 +871,18 @@
  },
  "iphone duo": {
   "weeks": {
-   "2026-12-20": 4
+   "2026-12-20": 3
   },
   "kind": "product",
   "keywords": [
    "apple",
+   "foldable",
    "foldable iphone",
    "iphone duo",
+   "iphone duo durability",
    "iphone fold"
   ],
-  "momentum": 5.0,
+  "momentum": 4.0,
   "weeks_seen": 1
  },
  "samsung galaxy s27 ultra": {
@@ -890,8 +893,11 @@
   "keywords": [
    "cobalt violet",
    "galaxy s27",
+   "galaxy s27 ultra",
    "s27 ultra",
-   "samsung galaxy"
+   "samsung",
+   "samsung galaxy",
+   "smartphone"
   ],
   "momentum": 3.0,
   "weeks_seen": 1
@@ -904,6 +910,7 @@
   "keywords": [
    "chipotle bowl",
    "chipotle hack",
+   "chipotle ordering hack",
    "ordering hack",
    "zackdfilms"
   ],
@@ -919,7 +926,37 @@
    "china",
    "china dance",
    "ishowspeed",
-   "jamal"
+   "ishowspeed china",
+   "jamal",
+   "jamal china dance"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1
+ },
+ "chatgpt and ai tools": {
+  "weeks": {
+   "2026-12-20": 4
+  },
+  "kind": "product",
+  "keywords": [
+   "ai technology",
+   "anthropic",
+   "chatgpt",
+   "claude"
+  ],
+  "momentum": 5.0,
+  "weeks_seen": 1
+ },
+ "avengers doomsday": {
+  "weeks": {
+   "2026-12-20": 3
+  },
+  "kind": "subject",
+  "keywords": [
+   "avengers doomsday",
+   "lewis pullman",
+   "mjolnir",
+   "robert downey jr"
   ],
   "momentum": 4.0,
   "weeks_seen": 1

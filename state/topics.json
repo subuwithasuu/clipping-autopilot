@@ -14,24 +14,12 @@
   "this_week": 6
  },
  {
-  "name": "iphone duo",
-  "kind": "product",
-  "keywords": [
-   "apple",
-   "foldable iphone",
-   "iphone duo",
-   "iphone fold"
-  ],
-  "momentum": 5.0,
-  "weeks_seen": 1,
-  "this_week": 4
- },
- {
   "name": "chipotle hack",
   "kind": "format",
   "keywords": [
    "chipotle bowl",
    "chipotle hack",
+   "chipotle ordering hack",
    "ordering hack",
    "zackdfilms"
   ],
@@ -40,13 +28,56 @@
   "this_week": 4
  },
  {
+  "name": "chatgpt and ai tools",
+  "kind": "product",
+  "keywords": [
+   "ai technology",
+   "anthropic",
+   "chatgpt",
+   "claude"
+  ],
+  "momentum": 5.0,
+  "weeks_seen": 1,
+  "this_week": 4
+ },
+ {
+  "name": "iphone duo",
+  "kind": "product",
+  "keywords": [
+   "apple",
+   "foldable",
+   "foldable iphone",
+   "iphone duo",
+   "iphone duo durability",
+   "iphone fold"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1,
+  "this_week": 3
+ },
+ {
   "name": "jamal china dance",
   "kind": "meme",
   "keywords": [
    "china",
    "china dance",
    "ishowspeed",
-   "jamal"
+   "ishowspeed china",
+   "jamal",
+   "jamal china dance"
+  ],
+  "momentum": 4.0,
+  "weeks_seen": 1,
+  "this_week": 3
+ },
+ {
+  "name": "avengers doomsday",
+  "kind": "subject",
+  "keywords": [
+   "avengers doomsday",
+   "lewis pullman",
+   "mjolnir",
+   "robert downey jr"
   ],
   "momentum": 4.0,
   "weeks_seen": 1,
@@ -58,8 +89,11 @@
   "keywords": [
    "cobalt violet",
    "galaxy s27",
+   "galaxy s27 ultra",
    "s27 ultra",
-   "samsung galaxy"
+   "samsung",
+   "samsung galaxy",
+   "smartphone"
   ],
   "momentum": 3.0,
   "weeks_seen": 1,
@@ -82,15 +116,16 @@
    "minecraft roleplay",
    "minecraft smp"
   ],
-  "momentum": 1.68,
+  "momentum": 1.47,
   "weeks_seen": 5,
-  "this_week": 7
+  "this_week": 6
  },
  {
   "name": "grand theft auto vi",
   "kind": "game",
   "keywords": [
    "grand theft auto 6",
+   "grand theft auto vi",
    "gta 6",
    "gta 6 meme",
    "gta vi",
@@ -113,13 +148,13 @@
    "foltyn",
    "foltyn roblox",
    "roblox",
+   "roblox family",
    "roblox funny",
    "roblox funny moments",
-   "roblox gameplay",
-   "roblox ragdoll"
+   "roblox gameplay"
   ],
-  "momentum": 1.0,
+  "momentum": 0.75,
   "weeks_seen": 5,
-  "this_week": 3
+  "this_week": 2
  }
 ]
