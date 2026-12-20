@@ -1168,5 +1168,77 @@
   },
   "fix": "Unify the background plate style and anchor 3D elements to a consistent central axis with readable, margin-safe typography.",
   "ref": "ref-fDd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261210-0951",
+  "style": "ref-Df7WCLIhioY",
+  "at": "2026-12-20T11:07+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 8.0,
+  "total": 7.5,
+  "reasons": {
+   "motion": "Alternates between animated 3D character/environment scenes and kinetic text cards, creating decent visual rhythm and dynamic movement.",
+   "legibility": "Main captions use bold, high-contrast white and yellow text with clear sizing, easily readable against dark backgrounds.",
+   "composition": "Frames alternate between abstract typographic layouts and 3D isometric scenes featuring cute characters, maintaining central focus.",
+   "polish": "Clean execution with consistent typography style, though the jump between entirely text-based slides and 3D renders feels a bit disjointed."
+  },
+  "fix": "Incorporate consistent graphic elements or subtle kinetic text overlays across all scenes to unify the typographic cards with the 3D animated environments.",
+  "ref": "ref-Df7WCLIhioY"
+ },
+ {
+  "id": "growth_20261210-1307",
+  "style": "ref-fDetbkyuOUL8",
+  "at": "2026-12-20T11:07+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.25,
+  "reasons": {
+   "motion": "Good use of 3D animated scenes alternating with typography cards, but transitions between frames feel somewhat abrupt rather than smooth.",
+   "legibility": "Clear sans-serif typography with strong contrast against dark backgrounds, though caption lines overlap slightly in layout hierarchy.",
+   "composition": "Centered vertical layout is clean and follows mobile-first design principles, though 3D object positioning is basic.",
+   "polish": "Consistent styling and color palette, but minor aliasing on 3D elements and repetitive caption placement reduce professional finish."
+  },
+  "fix": "Add smooth camera easing (power2.out) and motion blur during scene transitions to elevate motion and polish.",
+  "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "at": "2026-12-20T11:07+00:00",
+  "motion": 4.0,
+  "legibility": 5.0,
+  "composition": 4.0,
+  "polish": 4.0,
+  "total": 4.25,
+  "reasons": {
+   "motion": "The reel relies mostly on static background plates with sudden hard cuts of 3D objects and overlapping text, lacking smooth or purposeful kinetic motion.",
+   "legibility": "Text hierarchy is confusing with overlapping percentages, awkward line breaks like '50 / PERCENT PROFIT', and poor contrast against variable video backgrounds.",
+   "composition": "Elements feel cluttered and randomly placed; the background footage switches abruptly between unrelated scenes (cityscape, room interior, night sky, warehouse) without narrative cohesion.",
+   "polish": "The production value feels amateurish due to jarring cutaways, awkward AI 3D character models, and messy caption alignment that stutters across frames."
+  },
+  "fix": "Standardize a clean, persistent caption box at the lower-third with smooth typewriter or slide-in easing instead of erratic full-screen text cuts.",
+  "ref": "ref-DfXWSw-B7du"
+ },
+ {
+  "id": "growth_20261216-1429",
+  "style": "ref-fDd5k6mwToFt",
+  "at": "2026-12-20T11:08+00:00",
+  "motion": 4.0,
+  "legibility": 7.0,
+  "composition": 5.0,
+  "polish": 4.0,
+  "total": 5.0,
+  "reasons": {
+   "motion": "Movement is limited to basic asset pops and static background shifts; lacks the fluid easing and speed ramps of the benchmark.",
+   "legibility": "Text is generally clear and centered, though the purple-on-purple color scheme in some frames reduces contrast.",
+   "composition": "Visuals feel like floating assets over unrelated stock backgrounds, creating a disjointed depth and lack of cohesive focal point.",
+   "polish": "Inconsistent visual style; jumps between low-poly 3D characters, generic 3D icons, and filtered stock footage without a unifying art direction."
+  },
+  "fix": "Replace the random stock backgrounds with a consistent, high-tech dark-mode environment to unify the 3D assets and improve professional polish.",
+  "ref": "ref-fDd5k6mwToFt"
  }
 ]

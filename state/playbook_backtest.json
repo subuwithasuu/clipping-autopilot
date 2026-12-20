@@ -675,5 +675,41 @@
   ],
   "mean_before": null,
   "mean_after": 6.5
+ },
+ {
+  "at": "2026-12-20T11:08+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261210-0951.mp4",
+    "phase": "after",
+    "total": 7.5,
+    "weakest": "motion",
+    "fix": "Incorporate consistent graphic elements or subtle kinetic text overlays across all scenes to unify the typographic cards with the 3D animated environments."
+   },
+   {
+    "reel": "growth_20261210-1307.mp4",
+    "phase": "after",
+    "total": 7.25,
+    "weakest": "motion",
+    "fix": "Add smooth camera easing (power2.out) and motion blur during scene transitions to elevate motion and polish."
+   },
+   {
+    "reel": "growth_20261214-2000.mp4",
+    "phase": "after",
+    "total": 4.25,
+    "weakest": "motion",
+    "fix": "Standardize a clean, persistent caption box at the lower-third with smooth typewriter or slide-in easing instead of erratic full-screen text cuts."
+   },
+   {
+    "reel": "growth_20261216-1429.mp4",
+    "phase": "after",
+    "total": 5.0,
+    "weakest": "motion",
+    "fix": "Replace the random stock backgrounds with a consistent, high-tech dark-mode environment to unify the 3D assets and improve professional polish."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 6.0
  }
 ]

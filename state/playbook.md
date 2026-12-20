@@ -1,39 +1,39 @@
 # Outlier playbook (auto, ranked by outlier evidence)
-176 recipes, 38 outliers. Updated 2026-12-19T10:59+00:00
+183 recipes, 40 outliers. Updated 2026-12-20T11:07+00:00
 
 ## Rules
-- Open with a specificity-numbered loss or identity threat in the first 1.5 seconds, then cut to a curiosity-gap question that demands a visua
-- Structure every reel as hook > tension > payoff, using one all-caps tracked title line per beat and no explanatory voiceover.
-- Use hard cuts on every beat change, holding each shot no longer than 1.2 seconds to force fast rhythmic cuts.
-- Keep the frame center vertical with a minimalist title overlay, never shifting the safe zone so the loop seam resets exactly.
-- Open an unresolved loop by showing two opposing figures or objects entering the frame, then withhold the collision until the final seconds.
-- Trigger protective instinct or shock by placing a vulnerable identity subject near a threat, then resolve only if the viewer watches to the 
-- Animate clay or plasticine with rapid reveals and pop-in entrances, syncing each morph to a cut so motion carries the narrative without dial
-- End the payoff in the final panel and cut back to the first frame instantly, creating a seamless loop that restarts the curiosity gap.
+- Open every reel with an unresolved story hook or a visual curiosity gap backed by rapid hard cuts within a centered vertical frame to force 
+- Structure the script precisely as hook, action, escalation, climax, and loop to create a seamless infinite playback mechanism.
+- Trigger high curiosity and cognitive tension using open loops that remain entirely unresolved until the final seconds of the clip.
+- Deploy fast rhythmic cuts and dynamic visual contrast to sustain viewer engagement through the middle escalation phase.
+- Leverage tactile craft elements like clay stop-motion or miniature dioramas to generate extreme visual drama and distinct pattern interrupts
+- Deliver the core payoff strictly in the final panel reveal to maximize algorithmic completion rates from looped viewing.
+- Trigger protective instincts and fascination by engineering high-stakes scenarios involving relatable or vulnerable subjects.
+- Maintain a strict centered vertical framing with minimalist title overlays to optimize mobile screen real estate and readability.
 
 ## hooks
-- (102.47) curiosity_gap
-- (98.07) story_open_loop
+- (109.1) story_open_loop
+- (106.47) curiosity_gap
 - (19.57) shock_fact
 - (14.27) direct_question
 
 ## script_structures
+- (9.84) hook > action > escalation > climax > loop
 - (6.13) hook > action > escalation > resolution > loop
 - (5.87) hook > problem > contrast > payoff > cta
 - (5.62) Hook > Problem > Reveal > Loop
-- (5.35) Hook conflict attempt payoff
 
 ## animation
-- (44.62) Hard cuts
-- (20.73) None
+- (45.62) Hard cuts
+- (26.94) None
 - (17.43) hard cut
 - (14.5) Fast cuts
 
 ## format
 - (10.11) Center vertical
+- (9.89) animated_explainer_story
 - (9.39) Centered vertical frame
 - (6.13) centered vertical miniature diorama
-- (6.13) ["minimalist title overlay"]
 
 ## pace
 - (15.04) Fast cuts
