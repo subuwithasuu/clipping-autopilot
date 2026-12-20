@@ -1,8 +1,15 @@
 {
- "checked": "2026-12-20T04:52+00:00",
+ "checked": "2026-12-20T11:01+00:00",
  "where": "github",
  "ok": false,
  "issues": [
+  {
+   "id": "llm-exhausted",
+   "who": "you",
+   "title": "Every free AI provider is out of quota",
+   "detail": "None; groq failed: HTTP 400: b'{\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See \\'failed_ge; groq failed: HTTP 429: b'{\"error\":{\"message\":\"Rate limit reached for model `ope",
+   "fix": "Wait for the daily quota reset, or add another free key (scripts/owner_setup.zsh)"
+  },
   {
    "id": "youtube-upload",
    "who": "auto",
