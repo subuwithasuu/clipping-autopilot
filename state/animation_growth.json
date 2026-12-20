@@ -545,21 +545,46 @@
  "https://www.youtube.com/shorts/VDwibVnEVxY": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 5
- },
- "https://www.youtube.com/shorts/VDwibVnEVxY": {
-  "status": "failed",
-  "why": "nothing moves",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/W8d2uQxELf4": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/G8_HVLtYpxw": {
   "status": "failed",
-  "why": "vision score 3.3 < 7.0: Remove the overlapping 'DAY' text stack behind the figures and replace it with clean column headers matching the reference layout.",
+  "why": "no candidate produced",
+  "tries": 6
+ },
+ "https://www.youtube.com/shorts/CzoTLNTc8I4": {
+  "status": "failed",
+  "why": "no candidate produced",
   "tries": 4
+ },
+ "https://www.youtube.com/shorts/5zs-9qUVG34": {
+  "status": "failed",
+  "why": "vision score 4.0 < 7.0: The motion is nearly imperceptible across frames; add significant scaling or translation to make the animated elements clearly active.",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/xTCL1I6U2q4": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/KxxhFOALQ3w": {
+  "status": "failed",
+  "why": "vision score 7.0 below the library median 7.7 (quality ratchet): Remove the default placeholder text 'KICKER' and 'TEST HEADLINE' to make the UI look production-ready.",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/AIrRuwFM0vw": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/-Mlx7AayZTI": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
  }
 }
