@@ -590,37 +590,32 @@
  },
  "https://www.youtube.com/shorts/9HP0WLBNUHs": {
   "status": "failed",
-  "why": "vision score 5.0 < 7.0: Improve contrast between the background and elements by using distinct color palettes instead of monochromatic greens, and add padding around the headline.",
-  "tries": 5
- },
- "https://www.youtube.com/shorts/9HP0WLBNUHs": {
-  "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
- },
- "https://www.youtube.com/shorts/NsDJCBVY-9E": {
-  "status": "failed",
-  "why": "vision score 5.3 < 7.0: Increase the font size and contrast of the 'Kicker' text in the bottom left corner so it is easily readable against the dark background.",
-  "tries": 2
- },
- "https://www.youtube.com/shorts/Gyo9v-AcYLk": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 3
+  "tries": 6
  },
  "https://www.youtube.com/shorts/NsDJCBVY-9E": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/Gyo9v-AcYLk": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/M_gGDYah6QA": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
+ },
+ "https://www.youtube.com/shorts/lX9ywwbmNO4": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/ZIcRoIX7a2g": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
  }
 }
