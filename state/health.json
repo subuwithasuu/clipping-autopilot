@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-21T12:02+00:00",
+ "checked": "2026-12-21T14:59+00:00",
  "where": "github",
  "ok": false,
  "issues": [
@@ -23,6 +23,13 @@
    "title": "No new growth Reel for 3 days",
    "detail": "the cloud workflow growth-reel.yml keeps skipping (LLM quota, fact check or QC)",
    "fix": "Open Actions > Growth reel and read the last run's warning; usually free LLM quota, it recovers by itself."
+  },
+  {
+   "id": "stuck-draft_queue.json",
+   "who": "auto",
+   "title": "1 item(s) waiting 4+ days in draft_queue.json",
+   "detail": "parrot-reel-3",
+   "fix": "Check the posting task runs (Scheduled > clipping-post-approved) and Content Rewards draft status"
   }
  ]
 }
