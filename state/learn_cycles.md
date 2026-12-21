@@ -13,3 +13,4 @@
 - 2026-12-18T13:08+00:00: studied 128 reels (+7), catalogue 0, beats 43 (queued 18), discoveries: +10 recipes (total 174), +26 animation ideas, 12 trend topics, campaign ranking 2026-12-18; score 7d 7.57 vs prev 6.74 -> improving
 - 2026-12-19T12:36+00:00: studied 128 reels (+0), catalogue 14, beats 48 (queued 18), discoveries: +2 recipes (total 176), +18 animation ideas, 12 trend topics, campaign ranking 2026-12-19; score 7d 7.36 vs prev 6.92 -> improving
 - 2026-12-20T12:43+00:00: studied 133 reels (+5), catalogue 14, beats 50 (queued 18), discoveries: +7 recipes (total 183), +0 animation ideas, 8 trend topics, campaign ranking 2026-12-20; score 7d 7.12 vs prev 7.03 -> flat
+- 2026-12-21T15:54+00:00: studied 134 reels (+1), catalogue 14, beats 52 (queued 20), discoveries: +1 recipes (total 184), +2 animation ideas, 10 trend topics, campaign ranking 2026-12-21; score 7d 6.88 vs prev 7.62 -> worse
