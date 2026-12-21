@@ -1,6 +1,6 @@
 # Hook-first editing settings (see docs/editing-spec.md). Tuned weekly from results.
 styles: [cold_open, bold_line, open_loop, reaction_first]
-style_weights: { cold_open: 1.05, bold_line: 0.99, open_loop: 0.96, reaction_first: 1.0 }
+style_weights: { cold_open: 1.08, bold_line: 0.99, open_loop: 0.93, reaction_first: 1.0 }
 
 hook_window_seconds: { min: 1, max: 3 }
 transition: { type: flash, seconds: 0.2 }      # flash | whoosh_zoom | zoom

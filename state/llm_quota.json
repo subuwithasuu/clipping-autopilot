@@ -38,7 +38,7 @@
   "github:fail": 2
  },
  "2026-12-21": {
-  "gemini:ok": 3,
+  "gemini:ok": 5,
   "groq:ok": 11,
   "groq:429": 7,
   "groq:fail": 1,
