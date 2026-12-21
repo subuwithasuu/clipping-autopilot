@@ -1240,5 +1240,77 @@
   },
   "fix": "Replace the random stock backgrounds with a consistent, high-tech dark-mode environment to unify the 3D assets and improve professional polish.",
   "ref": "ref-fDd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261210-0951",
+  "style": "ref-Df7WCLIhioY",
+  "at": "2026-12-21T13:34+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 7.0,
+  "total": 7.5,
+  "reasons": {
+   "motion": "Good mix of 3D asset movement and kinetic text updates across cuts, though some frames rely on static text cards.",
+   "legibility": "Clear high-contrast white and yellow font on dark backgrounds, well positioned within safe zones.",
+   "composition": "Engaging 3D rendered environments with consistent characters and clear focal points in vertical format.",
+   "polish": "Clean aesthetic with consistent styling, minor artifacts on some subtitle text boxes."
+  },
+  "fix": "Add smooth easing or subtle camera motion between text cuts to increase perceived motion quality.",
+  "ref": "ref-Df7WCLIhioY"
+ },
+ {
+  "id": "growth_20261210-1307",
+  "style": "ref-fDetbkyuOUL8",
+  "at": "2026-12-21T13:34+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.25,
+  "reasons": {
+   "motion": "Good pace with frequent 3D scene changes and animated kinetic captions, though some transitions feel a bit abrupt.",
+   "legibility": "Clear, high-contrast white text with highlighted keywords near the lower-middle safe area, highly readable.",
+   "composition": "Decent 3D asset integration with centered framing, though backgrounds are somewhat sparse and plain.",
+   "polish": "Clean typography and consistent style throughout, but lacks advanced post-processing or lighting depth."
+  },
+  "fix": "Enhance the 3D backgrounds with richer lighting, dynamic shadows, and particle effects to add depth and polish to the composition.",
+  "ref": "ref-fDetbkyuOUL8"
+ },
+ {
+  "id": "growth_20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "at": "2026-12-21T13:34+00:00",
+  "motion": 4.0,
+  "legibility": 5.0,
+  "composition": 4.0,
+  "polish": 4.0,
+  "total": 4.25,
+  "reasons": {
+   "motion": "The video relies primarily on static background plates with sudden hard cuts between different stock scenes and 3D assets, lacking smooth easing or dynamic camera movement.",
+   "legibility": "Text has strong contrast in places but suffers from awkward line breaks, inconsistent sizing, and floating caption boxes that overlap important background details.",
+   "composition": "The 9:16 framing feels disjointed due to random shifts between abstract graphics, text blocks, and unrelated 3D character renders without a coherent visual theme.",
+   "polish": "The overall finish looks rushed with clunky transitions, mismatched color palettes between the purple-tinted and blue-toned scenes, and unrefined graphic elements."
+  },
+  "fix": "Establish a unified visual palette and use smooth kinetic typography with consistent positioning rather than jarring cuts between unrelated background clips.",
+  "ref": "ref-DfXWSw-B7du"
+ },
+ {
+  "id": "growth_20261216-1429",
+  "style": "ref-fDd5k6mwToFt",
+  "at": "2026-12-21T13:34+00:00",
+  "motion": 6.0,
+  "legibility": 7.0,
+  "composition": 6.0,
+  "polish": 7.0,
+  "total": 6.5,
+  "reasons": {
+   "motion": "Uses standard 3D asset transitions and word highlights, but movements feel somewhat disjointed between cuts rather than smoothly choreographed.",
+   "legibility": "Main title text is large and clear, though secondary caption pill text is small and positioned near the bottom edge.",
+   "composition": "Elements are centered vertically but background plates and 3D assets feel pasted together rather than forming a cohesive unified space.",
+   "polish": "Clean fonts, consistent color grading, and crisp 3D renders, though asset styles shift between frames."
+  },
+  "fix": "Standardize 3D asset style and maintain consistent spatial depth between background plates and foreground graphics across all cuts.",
+  "ref": "ref-fDd5k6mwToFt"
  }
 ]

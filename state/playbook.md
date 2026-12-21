@@ -1,19 +1,19 @@
 # Outlier playbook (auto, ranked by outlier evidence)
-183 recipes, 40 outliers. Updated 2026-12-20T11:07+00:00
+184 recipes, 40 outliers. Updated 2026-12-21T13:33+00:00
 
 ## Rules
-- Open every reel with an unresolved story hook or a visual curiosity gap backed by rapid hard cuts within a centered vertical frame to force 
-- Structure the script precisely as hook, action, escalation, climax, and loop to create a seamless infinite playback mechanism.
-- Trigger high curiosity and cognitive tension using open loops that remain entirely unresolved until the final seconds of the clip.
-- Deploy fast rhythmic cuts and dynamic visual contrast to sustain viewer engagement through the middle escalation phase.
-- Leverage tactile craft elements like clay stop-motion or miniature dioramas to generate extreme visual drama and distinct pattern interrupts
-- Deliver the core payoff strictly in the final panel reveal to maximize algorithmic completion rates from looped viewing.
-- Trigger protective instincts and fascination by engineering high-stakes scenarios involving relatable or vulnerable subjects.
-- Maintain a strict centered vertical framing with minimalist title overlays to optimize mobile screen real estate and readability.
+- Open with two conflicting visuals and a one-word mystery label.
+- Structure every reel as hook, escalating tension, payoff, seamless loop.
+- Use hard cuts every 0.8–1.2 seconds to reset attention.
+- Keep subject centered in a 9:16 vertical frame with no dead space.
+- Pose an unanswered question in text within the first 2 seconds.
+- End on an unresolved action so viewers rewatch to close it.
+- Show a countdown timer and warn of losing the prize at zero.
+- Address a specific viewer identity like dog owners in the first line.
 
 ## hooks
 - (109.1) story_open_loop
-- (106.47) curiosity_gap
+- (107.47) curiosity_gap
 - (19.57) shock_fact
 - (14.27) direct_question
 

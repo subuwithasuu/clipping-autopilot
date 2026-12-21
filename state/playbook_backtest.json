@@ -711,5 +711,41 @@
   ],
   "mean_before": null,
   "mean_after": 6.0
+ },
+ {
+  "at": "2026-12-21T13:34+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261210-0951.mp4",
+    "phase": "after",
+    "total": 7.5,
+    "weakest": "motion",
+    "fix": "Add smooth easing or subtle camera motion between text cuts to increase perceived motion quality."
+   },
+   {
+    "reel": "growth_20261210-1307.mp4",
+    "phase": "after",
+    "total": 7.25,
+    "weakest": "motion",
+    "fix": "Enhance the 3D backgrounds with richer lighting, dynamic shadows, and particle effects to add depth and polish to the composition."
+   },
+   {
+    "reel": "growth_20261214-2000.mp4",
+    "phase": "after",
+    "total": 4.25,
+    "weakest": "motion",
+    "fix": "Establish a unified visual palette and use smooth kinetic typography with consistent positioning rather than jarring cuts between unrelated background clips."
+   },
+   {
+    "reel": "growth_20261216-1429.mp4",
+    "phase": "after",
+    "total": 6.5,
+    "weakest": "motion",
+    "fix": "Standardize 3D asset style and maintain consistent spatial depth between background plates and foreground graphics across all cuts."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 6.38
  }
 ]
