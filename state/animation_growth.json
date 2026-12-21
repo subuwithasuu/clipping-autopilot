@@ -610,12 +610,38 @@
  },
  "https://www.youtube.com/shorts/lX9ywwbmNO4": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 4
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/ZIcRoIX7a2g": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 3
+  "tries": 6
+ },
+ "https://www.youtube.com/shorts/yp4WpUeV7UI": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/MGwUTRtfHto": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/M1XOJrJHD0g": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/GE-dmGEKe8g": {
+  "status": "failed",
+  "why": "vision score 6.3 < 7.0: Replace placeholder headline and generic circles with thematic content matching the viral ant animation style.",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/arTXHkKv7_Y": {
+  "status": "built",
+  "slug": "habit_split_race",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  }
 }
