@@ -605,7 +605,7 @@
  },
  "https://www.youtube.com/shorts/M_gGDYah6QA": {
   "status": "failed",
-  "why": "no candidate produced",
+  "why": "nothing moves | vision score 4.3 < 7.0: Prevent the lightning bolt icon from overlapping the '0' in '100%' by repositioning it above the text.",
   "tries": 6
  },
  "https://www.youtube.com/shorts/lX9ywwbmNO4": {
