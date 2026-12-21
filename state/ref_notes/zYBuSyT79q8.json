@@ -1,0 +1,46 @@
+{
+ "src": "state/refs/zYBuSyT79q8",
+ "name": "Panel Podcast Clip",
+ "notes": {
+  "hook_by_second": [
+   "0s: Panel sitting quietly, guest prepares to speak",
+   "1s: Guest begins singing unexpected deep vocals",
+   "2s: Host reacts with surprised facial expression",
+   "3s: Captions pop up word-by-word matching lyrics",
+   "4s: Camera slightly zooms or punches in on reaction"
+  ],
+  "script_lines": [
+   "If a girl...",
+   "Um well...",
+   "Open 50 locks..."
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.5s",
+   "3.0s",
+   "4.5s"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFFFFF",
+   "#FFD700",
+   "#888888",
+   "#1A1A1A"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "pop-in kinetic type",
+   "blurred background parallax"
+  ],
+  "kinetic_text": "Bottom-third centered, yellow accent on key words, instantaneous scale pop animation",
+  "sfx_and_music": "Clean vocal audio isolated with room reverb, light bass accent",
+  "why_viral": "High contrast between visual expectation and audio delivery creates instant re-watch value"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Panelists sitting on stage, central blonde guest starts singing unexpectedly with deep soulful voice",
+  "why": "Creates an immediate cognitive dissonance between visual appearance and audio output"
+ },
+ "script_structure": "hook > tension > reveal > reaction > loop",
+ "transcript": ""
+}

@@ -1,9 +1,3 @@
-- [psychology] (ref-M1XOJrJHD0g) trigger curiosity; curiosity gap what is being pierced; open loop incomplete action; payoff end of sequence; retention satisfying physical interaction; shareable because oddly satisfying visuals
-- [script] (ref-M1XOJrJHD0g) hook > visual metaphor > label > payoff
-- [animation] (ref-M1XOJrJHD0g) easing: ['easeInOutQuad']; speed_ramps: slow push in; transitions: hard cut between angles; kinetic_type: center aligned white fade
-- [graphics] (ref-M1XOJrJHD0g) layout: vertical center focus; type_treatment: minimal lowercase sans serif; palette_mood: clinical yet playful; camera static macro shot; captions single word phrase centered
-- [sound] (ref-M1XOJrJHD0g) music: ambient curious; sfx: squelch pop; voice: calm explanatory
-- [craft] (ref-M1XOJrJHD0g) material clay playdough; lighting soft studio; stop-motion True; depth shallow depth of field
 - [hook] (ref-MGwUTRtfHto) formula story_open_loop: Woman in yellow walks through bright apartment interior (Visual appeal of spacious, modern living space)
 - [psychology] (ref-MGwUTRtfHto) trigger Aspiration for home ownership; curiosity gap What is the full layout?; open loop Location and price revealed at end; payoff Final frame contact card; retention Continuous walking shot; shareable because Useful for property hunters
 - [script] (ref-MGwUTRtfHto) hook > tour > location > cta
@@ -238,3 +232,9 @@
 - [graphics] (ref-nWhKL-pwwQs) layout: Vertical 9:16 centered tabletop diorama; type_treatment: Bold white sans-serif with stroke; palette_mood: Playful earthy handmade aesthetic; camera Fixed tripod tabletop shot with slight reframing; captions Minimal centered lowercase title text
 - [sound] (ref-nWhKL-pwwQs) music: Bouncy whimsical cartoon instrumental; sfx: Squeaks and comedic pop sounds; voice: None, pure visual storytelling
 - [craft] (ref-nWhKL-pwwQs) material Brown modeling clay; lighting Soft overhead natural studio light; stop-motion Authentic lower frame rate jitter; depth Shallow depth of field with blurred background
+- [hook] (ref-zYBuSyT79q8) formula curiosity_gap: Panelists sitting on stage, central blonde guest starts singing unexpectedly with deep soulful voice (Creates an immediate cognitive dissonance between visual appearance and audio output)
+- [psychology] (ref-zYBuSyT79q8) trigger Amusement and curiosity; curiosity gap What happens when she sings?; open loop Will her voice match expectations?; payoff Mid-video vocal drop; retention Fast captions and dynamic framing; shareable because Relatable shock humor
+- [script] (ref-zYBuSyT79q8) hook > tension > reveal > reaction > loop
+- [animation] (ref-zYBuSyT79q8) easing: ['power2.out', 'back.out']; speed_ramps: Subtle slow-motion on reaction beats; transitions: Hard cuts matched to audio beats; kinetic_type: Word-by-word pop-in with accent color highlight
+- [graphics] (ref-zYBuSyT79q8) layout: Centered boxed video with blurred mirrored background fill; type_treatment: Bold sans-serif with stroke and drop shadow; palette_mood: Monochrome archive with gold accent highlights; camera Static wide shot with blurred vertical pillarbox framing; captions Centered dynamic kinetic subtitles, 1-3 words visible at once, highlighted yellow active words
+- [sound] (ref-zYBuSyT79q8) music: Acapella vocal performance; sfx: Subtle bass drops on key words; voice: Live microphone dialogue and singing

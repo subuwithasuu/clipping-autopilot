@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement and curiosity",
+  "curiosity_gap": "What happens when she sings?",
+  "open_loop": "Will her voice match expectations?",
+  "payoff_timing": "Mid-video vocal drop",
+  "retention_mechanics": "Fast captions and dynamic framing",
+  "social_proof": "Panel reaction shots",
+  "shareable_because": "Relatable shock humor"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Panelists sitting on stage, central blonde guest starts singing unexpectedly with deep soulful voice",
+  "why": "Creates an immediate cognitive dissonance between visual appearance and audio output"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": "Subtle slow-motion on reaction beats",
+  "transitions": "Hard cuts matched to audio beats",
+  "kinetic_type": "Word-by-word pop-in with accent color highlight"
+ },
+ "graphics": {
+  "layout": "Centered boxed video with blurred mirrored background fill",
+  "type_treatment": "Bold sans-serif with stroke and drop shadow",
+  "palette_mood": "Monochrome archive with gold accent highlights"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video",
+  "lighting": "Stage lighting",
+  "stop_motion_feel": false,
+  "depth": "Shallow depth of field"
+ },
+ "sound": {
+  "music": "Acapella vocal performance",
+  "sfx": "Subtle bass drops on key words",
+  "voice": "Live microphone dialogue and singing"
+ },
+ "script_structure": "hook > tension > reveal > reaction > loop",
+ "camera": "Static wide shot with blurred vertical pillarbox framing",
+ "caption_style": "Centered dynamic kinetic subtitles, 1-3 words visible at once, highlighted yellow active words",
+ "id": "ref-zYBuSyT79q8",
+ "name": "Panel Podcast Clip",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1A1A1A",
+   "#333333"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "Fast rhythm, cuts every 1-2 seconds",
+ "signature": [
+  "Dynamic kinetic captions",
+  "Boxed aspect ratio framing",
+  "Anticipation building edits"
+ ],
+ "source": "reference reel state/refs/zYBuSyT79q8"
+}
