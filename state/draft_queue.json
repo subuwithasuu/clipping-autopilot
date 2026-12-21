@@ -23,5 +23,104 @@
   "uploaded": true,
   "draft_submitted_at": "2026-12-05T13:35+00:00",
   "note": "CR Drafts shows Pending 0; hook text is burned into the video so the page-text match never fires"
+ },
+ {
+  "id": "parrot-reel-1",
+  "campaign": "parrot-finance",
+  "file": "/Users/shubhamkandpal/Desktop/reel-studio/outputs/2026-12-20-parrot-reel-1-gated-community/renders/final/parrot_reel1_clean_1080x1920.mp4",
+  "caption": "Wall Street is a gated community.\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
+  "hook": "WALL STREET IS A GATED COMMUNITY \ud83d\udeaa",
+  "status": "hold",
+  "note": "held until pitchroomdaily is connected to Content Rewards; set status ready to upload"
+ },
+ {
+  "id": "parrot-reel-2",
+  "campaign": "parrot-finance",
+  "file": "/Users/shubhamkandpal/Desktop/reel-studio/outputs/2026-12-20-parrot-reel-2-how-it-works/renders/final/parrot_reel2_clean_1080x1920.mp4",
+  "caption": "Your brokerage + their portfolios, in one app.\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
+  "hook": "HERE'S HOW IT WORKS \ud83d\udcf2",
+  "status": "hold",
+  "note": "held until pitchroomdaily is connected to Content Rewards; set status ready to upload"
+ },
+ {
+  "id": "parrot-reel-3",
+  "campaign": "parrot-finance",
+  "file": "/Users/shubhamkandpal/Desktop/reel-studio/outputs/2026-12-20-parrot-reel-3-numbers/renders/final/parrot_reel-3-numbers_clean_1080x1920.mp4",
+  "caption": "25,000 users in a year. How does Parrot make money?\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
+  "hook": "25,000 USERS / IN A YEAR",
+  "status": "hold",
+  "note": "held until pitchroomdaily is connected to Content Rewards; set status ready to upload"
+ },
+ {
+  "id": "parrot-reel-4",
+  "campaign": "parrot-finance",
+  "file": "/Users/shubhamkandpal/Desktop/reel-studio/outputs/2026-12-20-parrot-reel-4-why-10-million/renders/final/parrot_reel-4-why-10-million_clean_1080x1920.mp4",
+  "caption": "Why is it worth $10 million? The answer was about connected assets.\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
+  "hook": "WHY IS IT WORTH / $10 MILLION?",
+  "status": "hold",
+  "note": "held until pitchroomdaily is connected to Content Rewards; set status ready to upload"
+ },
+ {
+  "id": "parrot-reel-5",
+  "campaign": "parrot-finance",
+  "file": "/Users/shubhamkandpal/Desktop/reel-studio/outputs/2026-12-20-parrot-reel-5-valuation-math/renders/final/parrot_reel-5-valuation-math_clean_1080x1920.mp4",
+  "caption": "A $10M valuation \"doesn't exist\" yet. Here is the math.\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
+  "hook": "A $10M VALUATION / DOESN'T EXIST YET",
+  "status": "hold",
+  "note": "held until pitchroomdaily is connected to Content Rewards; set status ready to upload"
+ },
+ {
+  "id": "parrot-reel-6",
+  "campaign": "parrot-finance",
+  "file": "/Users/shubhamkandpal/Desktop/reel-studio/outputs/2026-12-20-parrot-reel-6-the-deal/renders/final/parrot_reel-6-the-deal_clean_1080x1920.mp4",
+  "caption": "4%? 7%? 6%? How the deal got done.\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
+  "hook": "4%? 7%? 6%? / THE DEAL",
+  "status": "hold",
+  "note": "held until pitchroomdaily is connected to Content Rewards; set status ready to upload"
+ },
+ {
+  "id": "parrot-reel-7",
+  "campaign": "parrot-finance",
+  "file": "/Users/shubhamkandpal/Desktop/reel-studio/outputs/2026-12-20-parrot-reel-7-data-source/renders/final/parrot_reel-7-data-source_clean_1080x1920.mp4",
+  "caption": "Where does the data come from?\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
+  "hook": "WHERE DOES / THE DATA COME FROM?",
+  "status": "hold",
+  "note": "held until pitchroomdaily is connected to Content Rewards; set status ready to upload"
+ },
+ {
+  "id": "parrot-reel-8",
+  "campaign": "parrot-finance",
+  "file": "/Users/shubhamkandpal/Desktop/reel-studio/outputs/2026-12-20-parrot-reel-8-index-bet/renders/final/parrot_reel-8-index-bet_clean_1080x1920.mp4",
+  "caption": "The famous index-vs-hedge-fund bet, as an investor's question.\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
+  "hook": "THE FAMOUS INDEX- / VS-HEDGE-FUND BET",
+  "status": "hold",
+  "note": "held until pitchroomdaily is connected to Content Rewards; set status ready to upload"
+ },
+ {
+  "id": "parrot-reel-9",
+  "campaign": "parrot-finance",
+  "file": "/Users/shubhamkandpal/Desktop/reel-studio/outputs/2026-12-20-parrot-reel-9-raised-2-5m/renders/final/parrot_reel-9-raised-2-5m_clean_1080x1920.mp4",
+  "caption": "They had already raised $2.5M.\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
+  "hook": "THEY'D ALREADY / RAISED $2.5M",
+  "status": "hold",
+  "note": "held until pitchroomdaily is connected to Content Rewards; set status ready to upload"
+ },
+ {
+  "id": "parrot-reel-10",
+  "campaign": "parrot-finance",
+  "file": "/Users/shubhamkandpal/Desktop/reel-studio/outputs/2026-12-20-parrot-reel-10-the-ask/renders/final/parrot_reel-10-the-ask_clean_1080x1920.mp4",
+  "caption": "$250K for 2.5%: the ask.\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
+  "hook": "$250K FOR 2.5% / THE ASK",
+  "status": "hold",
+  "note": "held until pitchroomdaily is connected to Content Rewards; set status ready to upload"
+ },
+ {
+  "id": "parrot-reel-11",
+  "campaign": "parrot-finance",
+  "file": "/Users/shubhamkandpal/Desktop/reel-studio/outputs/2026-12-20-parrot-reel-11-meet-founders/renders/final/parrot_reel-11-meet-founders_clean_1080x1920.mp4",
+  "caption": "Meet the founders.\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
+  "hook": "MEET THE / FOUNDERS",
+  "status": "hold",
+  "note": "held until pitchroomdaily is connected to Content Rewards; set status ready to upload"
  }
 ]
