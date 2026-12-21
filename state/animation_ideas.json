@@ -2394,5 +2394,31 @@
    "state/refs/zYBuSyT79q8/hq3.jpg",
    "state/refs/zYBuSyT79q8/hqdefault.jpg"
   ]
+ },
+ {
+  "date": "2026-12-21",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "cross_section_reveal",
+  "animation_idea": "A vertical container scales and clips open using power3.inOut as a fast zoom-down transition. Underground layers slide into view floor-by-floor with synchronized sans-serif labels, mapping directly to the underground building structure.",
+  "look": "Earthy brown tones and sky blue vector blocks with sharp white sans-serif typography",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Mirrors the deep z-axis perspective and vertical cross-section layout from Underground Building Reveal"
+ },
+ {
+  "date": "2026-12-21",
+  "url": "outlier-recipes",
+  "views": null,
+  "outlier": 99,
+  "source": "beat_needs",
+  "format_name": "character_silhouette_action",
+  "animation_idea": "A vector silhouette character runs across the screen with a speed ramped motion before abruptly stopping on a hard cut. Bold orange and white all-caps text scales up via power2.inOut to punctuate the narrative shift.",
+  "look": "Dark sunset gradient background with high-contrast backlit character silhouettes",
+  "first_2s": "",
+  "headline_pattern": "",
+  "refs": "Replicates the side-view character staging, silhouette lighting, and dramatic tension from Stick Figure Tragedy"
  }
 ]

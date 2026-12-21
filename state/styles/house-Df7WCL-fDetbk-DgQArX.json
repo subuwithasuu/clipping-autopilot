@@ -1,0 +1,35 @@
+{
+ "id": "house-Df7WCL-fDetbk-DgQArX",
+ "name": "House: Pixel Engine Mechanics + Prison Invention History Reel + Apple Store Tilt Trick",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FFD700",
+  "text": "#333333",
+  "extra": [
+   "#333333",
+   "#555555",
+   "#888888"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "Inter"
+ },
+ "easing": [
+  "power1.inOut",
+  "power2.out",
+  "easeOutBack"
+ ],
+ "pace": "slows down drastically then speeds up",
+ "caption_style": "Pop-up kinetic words with color cycling",
+ "signature": [
+  "retro pixel style",
+  "educational engineering animation",
+  "smooth mechanical breakdown",
+  "Unexpected origin stories",
+  "Kinetic historical typography"
+ ],
+ "source": "mix of ref-Df7WCLIhioY, ref-fDetbkyuOUL8, ref-DgQArXFtNaC",
+ "variant_week": "2026-W52",
+ "created": "2026-12-21T12:21:19+00:00"
+}
