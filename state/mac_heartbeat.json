@@ -1,10 +1,10 @@
 {
- "at": "2026-12-21T11:01+00:00",
+ "at": "2026-12-21T11:16+00:00",
  "results": {
   "pull": "Applied autostash.",
-  "kick": "tick fresh (1.0 h)",
+  "kick": "tick fresh (0.2 h)",
   "blockers": "no blockers",
-  "power": "battery 74% (> 60%)",
+  "power": "charging (68%)",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
   "ig_trends": "done this week",
   "youtube_login": "profile_present",

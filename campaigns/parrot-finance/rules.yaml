@@ -39,6 +39,7 @@ platforms_allowed:
 - YouTube
 workflow:
   drafts_need_preapproval: true
+  draft_accounts: [pitchroomdaily]   # CR account rows ticked on a draft upload: Instagram only, no Facebook (set after pitchroomdaily is connected)
   submit_link_after_posting: true
 audience:
   target: US / tier-1 viewers
