@@ -620,28 +620,60 @@
  },
  "https://www.youtube.com/shorts/yp4WpUeV7UI": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 4
+  "why": "vision score 4.7 < 7.0: Replace the blue block and plain text with a brushstroke background and styled typography matching the reference video.",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/MGwUTRtfHto": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 4
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/M1XOJrJHD0g": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 4
+  "status": "built",
+  "slug": "cross_section_impact",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/GE-dmGEKe8g": {
   "status": "failed",
-  "why": "vision score 6.3 < 7.0: Replace placeholder headline and generic circles with thematic content matching the viral ant animation style.",
-  "tries": 4
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/arTXHkKv7_Y": {
   "status": "built",
   "slug": "habit_split_race",
   "score": 7.7,
   "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/2EYto4FTWZ8": {
+  "status": "built",
+  "slug": "giant_glass_tiers",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/IDDGRBmMeJk": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/R-NebINCNg8": {
+  "status": "failed",
+  "why": "nothing moves",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/X5eA0QYGJqk": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/qbfoXu4wK70": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/TczEzqoZ65k": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
  }
 }
