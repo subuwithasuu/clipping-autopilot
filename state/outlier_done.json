@@ -301,5 +301,23 @@
   "title": "The Rabbit Stole His Carrot \ud83e\udd55\ud83d\ude2d\ud83d\ude31 #ClayAnimation #ClayArt #AIAnimation #ViralShorts #Shorts",
   "niche": "claymation stop motion short",
   "ok": true
+ },
+ "ZyjUWYRwIEI": {
+  "outlier": 0,
+  "ok": false,
+  "tries": 1,
+  "err": "no vision model: nvidia: HTTP Error 503: Service Unavailable; nvidia: HTTP Error 404: Not Found; ope"
+ },
+ "MxODqse-t0w": {
+  "outlier": 0,
+  "ok": false,
+  "tries": 1,
+  "err": "no vision model: nvidia: HTTP Error 503: Service Unavailable; nvidia: HTTP Error 404: Not Found; ope"
+ },
+ "xfsXNIkHWUY": {
+  "outlier": 0,
+  "ok": false,
+  "tries": 1,
+  "err": "no vision model: nvidia: HTTP Error 503: Service Unavailable; nvidia: HTTP Error 404: Not Found; ope"
  }
 }
