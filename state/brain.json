@@ -1260,6 +1260,14 @@
    "next_action": "animation: fix Replace the random stock backgrounds with a consistent, high-tech dark-mode environment to unify the 3D assets and impro",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-21T08:02+00:00",
+   "stage": "early_signals",
+   "result": "6 clips, median watch 16%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
   }
  ],
  "weights": {
