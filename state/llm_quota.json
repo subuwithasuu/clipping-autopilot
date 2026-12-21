@@ -36,5 +36,16 @@
   "nvidia:fail": 2,
   "mistral:fail": 2,
   "github:fail": 2
+ },
+ "2026-12-21": {
+  "gemini:ok": 3,
+  "groq:ok": 11,
+  "groq:429": 7,
+  "groq:fail": 1,
+  "openrouter:429": 2,
+  "openrouter:fail": 1,
+  "nvidia:fail": 3,
+  "mistral:fail": 2,
+  "github:fail": 2
  }
 }
