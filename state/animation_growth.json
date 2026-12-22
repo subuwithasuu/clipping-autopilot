@@ -654,24 +654,35 @@
  "https://www.youtube.com/shorts/IDDGRBmMeJk": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/R-NebINCNg8": {
   "status": "failed",
-  "why": "nothing moves",
-  "tries": 3
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/X5eA0QYGJqk": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/qbfoXu4wK70": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/TczEzqoZ65k": {
+  "status": "built",
+  "slug": "bridge_ocean_holes",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/jISHpb2KQ0Q": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/u6nDxtxO5kg": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 2
