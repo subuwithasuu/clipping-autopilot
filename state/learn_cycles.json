@@ -364,5 +364,32 @@
   "new_ideas": 2,
   "topics": 10,
   "campaign_ranking": "2026-12-21"
+ },
+ {
+  "at": "2026-12-22T14:26+00:00",
+  "reels_studied": 141,
+  "new_reels": 7,
+  "catalogue": 14,
+  "rules": 10,
+  "beats_built": 55,
+  "techniques_queued": [
+   "paper_craft_layer_unfold",
+   "vertical_climbing_race_track",
+   "underground_cross_section_reveal",
+   "layered_paper_craft_unfold",
+   "vertical_climbing_lanes_race",
+   "cross_section_floor_reveal"
+  ],
+  "score_mean_7d": 6.71,
+  "score_mean_prev_7d": 7.64,
+  "scored_reels_7d": 30,
+  "trend": "worse",
+  "reverted": "house-flat-v-bauhau-hud",
+  "recipes": 191,
+  "new_recipes": 7,
+  "ideas": 202,
+  "new_ideas": 20,
+  "topics": 10,
+  "campaign_ranking": "2026-12-21"
  }
 ]
