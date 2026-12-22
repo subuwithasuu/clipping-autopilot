@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement at miniature disaster",
+  "curiosity_gap": "How did the cow ruin it?",
+  "open_loop": "Will she fix the spilled food?",
+  "payoff_timing": "Mid-video destruction climax",
+  "retention_mechanics": "Fast clay assembly satisfying pace",
+  "social_proof": "Millions of views on tiny clay channel",
+  "shareable_because": "Relatable kitchen disaster in adorable miniature"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Hands assembling miniature clay stove and pots rapidly",
+  "why": "Tactile ASMR clay building triggers instant visual fixation"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Constant stop-motion frame rate",
+  "transitions": "Hard jump cuts between stop-motion frames",
+  "kinetic_type": "None"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 centered tabletop view",
+  "type_treatment": "Minimal title overlay",
+  "palette_mood": "Playful and vibrant craft"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Clay and miniature props",
+  "lighting": "Bright studio tabletop lighting",
+  "stop_motion_feel": "Authentic handmade claymation frames",
+  "depth": "Shallow depth of field with blurred floral background"
+ },
+ "sound": {
+  "music": "Upbeat cheerful instrumental background track",
+  "sfx": "Clay squishing and tiny clinking sounds",
+  "voice": "None"
+ },
+ "script_structure": "hook > build > climax > chaos > loop",
+ "camera": "Fixed macro tripod angle",
+ "caption_style": "Simple bold TikTok caption font",
+ "id": "ref-ZyjUWYRwIEI",
+ "name": "Clay Cow Chaos",
+ "colors": {
+  "bg": "#00FF00",
+  "accent": "#FF4500",
+  "text": "#FFFFFF",
+  "extra": [
+   "#8B4513",
+   "#FFD700",
+   "#696969"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Fast relentless stop-motion rhythm",
+ "signature": [
+  "Miniature clay builds",
+  "Surprise animal chaos",
+  "Satisfying ASMR crafting"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/ZyjUWYRwIEI"
+}

@@ -75,7 +75,8 @@
   "views": 986559,
   "title": "2011 Jupiter incident ANIMATION",
   "niche": "stick figure animation story",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "HsUzw7L56Bc": {
   "outlier": 14893.8,
@@ -96,7 +97,8 @@
   "views": 929356,
   "title": "Fell on the Subway Tracks? Don't Climb Back Up #shorts",
   "niche": "animated explainer shorts",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "WW1e8kfe15s": {
   "outlier": 74365.5,
@@ -257,7 +259,8 @@
   "views": 2250078,
   "title": "Dinosaur Smelled the Fish\u2026 Then Ate the Baby! \ud83d\ude31\ud83d\ude2d #Shorts #ViralShorts #AIAnimation",
   "niche": "claymation stop motion short",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "e41cM-RboPw": {
   "outlier": 1068.1,
@@ -303,21 +306,24 @@
   "ok": true
  },
  "ZyjUWYRwIEI": {
-  "outlier": 0,
-  "ok": false,
-  "tries": 1,
-  "err": "no vision model: nvidia: HTTP Error 503: Service Unavailable; nvidia: HTTP Error 404: Not Found; ope"
+  "outlier": 56587.3,
+  "views": 14473592,
+  "title": "Cow Ruined Her Cooking! #shorts #MiniatureClay #StopMotion #claymation",
+  "niche": "claymation stop motion short",
+  "ok": true
  },
  "MxODqse-t0w": {
-  "outlier": 0,
-  "ok": false,
-  "tries": 1,
-  "err": "no vision model: nvidia: HTTP Error 503: Service Unavailable; nvidia: HTTP Error 404: Not Found; ope"
+  "outlier": 17251.3,
+  "views": 1107745,
+  "title": "He Was Lost. Google Wasn't \ud83d\udc80  #shorts #animation #truestory #storytime #google #facts #explainer",
+  "niche": "animated explainer shorts",
+  "ok": true
  },
  "xfsXNIkHWUY": {
-  "outlier": 0,
-  "ok": false,
-  "tries": 1,
-  "err": "no vision model: nvidia: HTTP Error 503: Service Unavailable; nvidia: HTTP Error 404: Not Found; ope"
+  "outlier": 11765.2,
+  "views": 8037165,
+  "title": "Snake Attack in School! \ud83d\ude31\ud83d\udc0d #Shorts #ClayArt #ViralShorts #EmotionalStory #3DAnimation",
+  "niche": "claymation stop motion short",
+  "ok": true
  }
 }

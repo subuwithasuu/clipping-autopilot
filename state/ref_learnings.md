@@ -1,23 +1,3 @@
-- [hook] (ref-5SSXNJ-FWuU) formula story_open_loop: Hands hold folded paper card with yellow note; card begins sliding down to reveal hidden photos. (Physical mystery of hidden layers creates immediate visual intrigue.)
-- [psychology] (ref-5SSXNJ-FWuU) trigger Nostalgia and friendship warmth; curiosity gap What images are hidden inside?; open loop Will the card fully extend?; payoff Final panel reveal at end; retention Satisfying pull-out motion; shareable because Relatable best friend sentiment
-- [script] (ref-5SSXNJ-FWuU) hook > reveal > payoff > loop
-- [animation] (ref-5SSXNJ-FWuU) easing: ['ease-out', 'back-out']; speed_ramps: Slow pull, quick snap at end; transitions: Slide reveal, cut between panels; kinetic_type: Static overlay text
-- [graphics] (ref-5SSXNJ-FWuU) layout: Centered vertical card, hands framing edges; type_treatment: Handwritten style on yellow rectangle; palette_mood: Warm wood tones, soft pastel photos; camera Static top-down, slight handheld shake; captions Centered yellow box, black handwritten font
-- [sound] (ref-5SSXNJ-FWuU) music: Lo-fi acoustic or sentimental piano; sfx: Paper rustling, subtle pop on reveal; voice: None
-- [craft] (ref-5SSXNJ-FWuU) material Cardstock paper, printed photos; lighting Soft indoor, slight shadows; stop-motion True; depth Layered paper planes
-- [hook] (ref-l2C2VQF8uKo) formula story_open_loop: Classroom then character (Strange premise fast)
-- [psychology] (ref-l2C2VQF8uKo) trigger Wonder; curiosity gap Why ground sings; open loop Friday mystery; payoff Story end; retention Visual mystery; shareable because Weird town idea
-- [script] (ref-l2C2VQF8uKo) hook > mystery > loop
-- [animation] (ref-l2C2VQF8uKo) easing: ['ease-out']; speed_ramps: Fast zooms; transitions: Hard cuts; kinetic_type: Center bold text
-- [graphics] (ref-l2C2VQF8uKo) layout: Centered character; type_treatment: White outline caps; palette_mood: Saturated playful; camera Static medium; captions Center bold subs
-- [sound] (ref-l2C2VQF8uKo) music: Whimsical track; sfx: Pop sounds; voice: Story narrator
-- [hook] (ref-ZVlXedCgbpk) formula curiosity_gap: Animated character standing at a tofu store front with pop-up title card (Instantly poses an intriguing business question using recognizable cartoons)
-- [psychology] (ref-ZVlXedCgbpk) trigger Curiosity about business success; curiosity gap Why does this specific tofu store always stay crowded?; open loop Revealing the secret business strategy behind the stall; payoff Near the final third of the short; retention Fast character animation and pop-up info cards; shareable because Provides surprising business insights through entertaining cartoons
-- [script] (ref-ZVlXedCgbpk) hook > mystery > explanation > payoff > loop
-- [animation] (ref-ZVlXedCgbpk) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Variable character movement speed; transitions: Quick cuts and pop-in elements; kinetic_type: Bouncing word highlights
-- [graphics] (ref-ZVlXedCgbpk) layout: Vertical 9:16 animated cartoon scene with text overlays; type_treatment: Bold sans-serif with contrasting background boxes; palette_mood: Vibrant, playful, and engaging; camera Static frame with occasional character zoom punches; captions Centered bottom white text with black outline and highlighted keywords
-- [sound] (ref-ZVlXedCgbpk) music: Upbeat quirky lo-fi background beat; sfx: Pop, whoosh, and ding sound effects; voice: Clear energetic male voiceover narration
-- [hook] (ref-gHcKaYu5LWM) formula shock_fact: Elephant stares at tiny ant (Size contrast grabs attention)
 - [psychology] (ref-gHcKaYu5LWM) trigger Amusement; curiosity gap Tiny vs giant conflict; open loop Will elephant react?; payoff Clip end; retention Fast cuts; shareable because Cute animal conflict
 - [script] (ref-gHcKaYu5LWM) Hook > Conflict > Reaction > Payoff
 - [animation] (ref-gHcKaYu5LWM) easing: ['easeOutBack']; speed_ramps: Quick ant movements; transitions: Hard cuts; kinetic_type: Pop in title
@@ -238,3 +218,23 @@
 - [animation] (ref-y1YqwdJCyUg) easing: power2.out; speed_ramps: Standard talk-speed with punch-in highlights; transitions: Hard cuts matched to audio beats; kinetic_type: Word-by-word highlight pop
 - [graphics] (ref-y1YqwdJCyUg) layout: Centered subject with lower-third captions and logo top right; type_treatment: Bold sans-serif with yellow highlight boxes; palette_mood: Professional studio dark mode; camera Static tripod shot with digital punch-ins; captions Centered boxed highlight kinetic captions
 - [sound] (ref-y1YqwdJCyUg) music: Low subtle background beat; sfx: Whooshes on text and cuts; voice: Clear podcast microphone audio
+- [hook] (ref-ZyjUWYRwIEI) formula curiosity_gap: Hands assembling miniature clay stove and pots rapidly (Tactile ASMR clay building triggers instant visual fixation)
+- [psychology] (ref-ZyjUWYRwIEI) trigger Amusement at miniature disaster; curiosity gap How did the cow ruin it?; open loop Will she fix the spilled food?; payoff Mid-video destruction climax; retention Fast clay assembly satisfying pace; shareable because Relatable kitchen disaster in adorable miniature
+- [script] (ref-ZyjUWYRwIEI) hook > build > climax > chaos > loop
+- [animation] (ref-ZyjUWYRwIEI) easing: power2.out; speed_ramps: Constant stop-motion frame rate; transitions: Hard jump cuts between stop-motion frames; kinetic_type: None
+- [graphics] (ref-ZyjUWYRwIEI) layout: Vertical 9:16 centered tabletop view; type_treatment: Minimal title overlay; palette_mood: Playful and vibrant craft; camera Fixed macro tripod angle; captions Simple bold TikTok caption font
+- [sound] (ref-ZyjUWYRwIEI) music: Upbeat cheerful instrumental background track; sfx: Clay squishing and tiny clinking sounds; voice: None
+- [craft] (ref-ZyjUWYRwIEI) material Clay and miniature props; lighting Bright studio tabletop lighting; stop-motion Authentic handmade claymation frames; depth Shallow depth of field with blurred floral background
+- [hook] (ref-MxODqse-t0w) formula curiosity_gap: Animated face close up with text revealing a lost boy (Instantly establishes high stakes and mystery)
+- [psychology] (ref-MxODqse-t0w) trigger Fear of being lost; curiosity gap How did Google find him?; open loop Will he reunite with family?; payoff At the 45-second mark; retention Fast paced zooming animations; shareable because Incredible true survival story
+- [script] (ref-MxODqse-t0w) hook > problem > journey > climax > resolution > loop
+- [animation] (ref-MxODqse-t0w) easing: ['power2.out', 'back.out']; speed_ramps: Variable 0.5x to 2x cuts; transitions: Whip pans and quick zooms; kinetic_type: Pop-in word-by-word subtitles
+- [graphics] (ref-MxODqse-t0w) layout: Centered vertical 9:16 framing; type_treatment: Bold outlined sans-serif text; palette_mood: Dark mysterious animation style; camera Dynamic virtual camera tracking characters; captions Centered bold white words with yellow highlights
+- [sound] (ref-MxODqse-t0w) music: Suspenseful ambient background track; sfx: Whooshes, pops, and footstep thuds; voice: Deep narrative voiceover delivery
+- [hook] (ref-xfsXNIkHWUY) formula stakes: Clay figures set up in a school scene with a lurking snake. (Immediate visual threat creates high tension.)
+- [psychology] (ref-xfsXNIkHWUY) trigger Fear for children; curiosity gap Will the kids escape?; open loop Snake attacks classroom; payoff Climax at 85%; retention Hand manipulation curiosity; shareable because Nostalgic clay art
+- [script] (ref-xfsXNIkHWUY) hook > escalation > climax > resolution > loop
+- [animation] (ref-xfsXNIkHWUY) easing: ['power2.out']; speed_ramps: ['1x to 2x fast cuts']; transitions: ['Jump cut stop-motion']; kinetic_type: ['Pop-in text']
+- [graphics] (ref-xfsXNIkHWUY) layout: Vertical 9:16 tabletop; type_treatment: Clean sans-serif subtitle; palette_mood: Earthy handmade; camera Fixed top-down macro shot; captions Minimal bottom-third subtitle
+- [sound] (ref-xfsXNIkHWUY) music: Suspenseful orchestral building; sfx: Slithering and clay molding sounds; voice: None, visual storytelling
+- [craft] (ref-xfsXNIkHWUY) material Grey modeling clay; lighting Bright overhead studio light; stop-motion Tactile frame-by-frame; depth Shallow depth of field

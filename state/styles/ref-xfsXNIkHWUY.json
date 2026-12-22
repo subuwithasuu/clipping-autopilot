@@ -1,0 +1,76 @@
+{
+ "psychology": {
+  "emotional_trigger": "Fear for children",
+  "curiosity_gap": "Will the kids escape?",
+  "open_loop": "Snake attacks classroom",
+  "payoff_timing": "Climax at 85%",
+  "retention_mechanics": "Hand manipulation curiosity",
+  "social_proof": "High view velocity",
+  "shareable_because": "Nostalgic clay art"
+ },
+ "hook": {
+  "formula": "stakes",
+  "first_3s": "Clay figures set up in a school scene with a lurking snake.",
+  "why": "Immediate visual threat creates high tension."
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "1x to 2x fast cuts"
+  ],
+  "transitions": [
+   "Jump cut stop-motion"
+  ],
+  "kinetic_type": [
+   "Pop-in text"
+  ]
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 tabletop",
+  "type_treatment": "Clean sans-serif subtitle",
+  "palette_mood": "Earthy handmade"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Grey modeling clay",
+  "lighting": "Bright overhead studio light",
+  "stop_motion_feel": "Tactile frame-by-frame",
+  "depth": "Shallow depth of field"
+ },
+ "sound": {
+  "music": "Suspenseful orchestral building",
+  "sfx": "Slithering and clay molding sounds",
+  "voice": "None, visual storytelling"
+ },
+ "script_structure": "hook > escalation > climax > resolution > loop",
+ "camera": "Fixed top-down macro shot",
+ "caption_style": "Minimal bottom-third subtitle",
+ "id": "ref-xfsXNIkHWUY",
+ "name": "Claymation School Danger",
+ "colors": {
+  "bg": "#E5E5E5",
+  "accent": "#4ADE80",
+  "text": "#1F2937",
+  "extra": [
+   "#F472B6",
+   "#FACC15",
+   "#A78BFA"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "Rapid stop-motion rhythm",
+ "signature": [
+  "Hand-crafted clay",
+  "High stakes narrative",
+  "Tactile ASMR feel"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/xfsXNIkHWUY"
+}

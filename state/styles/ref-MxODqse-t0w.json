@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Fear of being lost",
+  "curiosity_gap": "How did Google find him?",
+  "open_loop": "Will he reunite with family?",
+  "payoff_timing": "At the 45-second mark",
+  "retention_mechanics": "Fast paced zooming animations",
+  "social_proof": "High view count on small channel",
+  "shareable_because": "Incredible true survival story"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated face close up with text revealing a lost boy",
+  "why": "Instantly establishes high stakes and mystery"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": "Variable 0.5x to 2x cuts",
+  "transitions": "Whip pans and quick zooms",
+  "kinetic_type": "Pop-in word-by-word subtitles"
+ },
+ "graphics": {
+  "layout": "Centered vertical 9:16 framing",
+  "type_treatment": "Bold outlined sans-serif text",
+  "palette_mood": "Dark mysterious animation style"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 2D vector art",
+  "lighting": "Flat vector shading with highlights",
+  "stop_motion_feel": false,
+  "depth": "Layered parallax background"
+ },
+ "sound": {
+  "music": "Suspenseful ambient background track",
+  "sfx": "Whooshes, pops, and footstep thuds",
+  "voice": "Deep narrative voiceover delivery"
+ },
+ "script_structure": "hook > problem > journey > climax > resolution > loop",
+ "camera": "Dynamic virtual camera tracking characters",
+ "caption_style": "Centered bold white words with yellow highlights",
+ "id": "ref-MxODqse-t0w",
+ "name": "Lost Child Rescue",
+ "colors": {
+  "bg": "#1A2332",
+  "accent": "#F59E0B",
+  "text": "#FFFFFF",
+  "extra": [
+   "#38BDF8",
+   "#EF4444"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "Rapid cuts every 1.5 to 2 seconds",
+ "signature": [
+  "Animated storytelling format",
+  "Dramatic zoom on keywords",
+  "Mystery resolution payoff"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/MxODqse-t0w"
+}
