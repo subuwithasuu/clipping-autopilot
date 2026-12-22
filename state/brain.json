@@ -1235,7 +1235,8 @@
    "result": "growth_20261210-0951 animation score 7.5/10 (weakest: motion)",
    "next_action": "animation: fix Incorporate consistent graphic elements or subtle kinetic text overlays across all scenes to unify the typographic cards",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51032506378"
   },
   {
    "at": "2026-12-20T11:07+00:00",
@@ -1243,7 +1244,8 @@
    "result": "growth_20261210-1307 animation score 7.25/10 (weakest: motion)",
    "next_action": "animation: fix Add smooth camera easing (power2.out) and motion blur during scene transitions to elevate motion and polish.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51032506378"
   },
   {
    "at": "2026-12-20T11:07+00:00",
@@ -1251,7 +1253,8 @@
    "result": "growth_20261214-2000 animation score 4.25/10 (weakest: motion)",
    "next_action": "animation: fix Standardize a clean, persistent caption box at the lower-third with smooth typewriter or slide-in easing instead of erra",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51032506378"
   },
   {
    "at": "2026-12-20T11:08+00:00",
@@ -1259,7 +1262,8 @@
    "result": "growth_20261216-1429 animation score 5.0/10 (weakest: motion)",
    "next_action": "animation: fix Replace the random stock backgrounds with a consistent, high-tech dark-mode environment to unify the 3D assets and impro",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51032506378"
   },
   {
    "at": "2026-12-21T08:02+00:00",
@@ -1283,7 +1287,8 @@
    "result": "growth_20261210-0951 animation score 7.5/10 (weakest: motion)",
    "next_action": "animation: fix Add smooth easing or subtle camera motion between text cuts to increase perceived motion quality.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51032506378"
   },
   {
    "at": "2026-12-21T13:34+00:00",
@@ -1291,7 +1296,8 @@
    "result": "growth_20261210-1307 animation score 7.25/10 (weakest: motion)",
    "next_action": "animation: fix Enhance the 3D backgrounds with richer lighting, dynamic shadows, and particle effects to add depth and polish to the co",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51032506378"
   },
   {
    "at": "2026-12-21T13:34+00:00",
@@ -1299,7 +1305,8 @@
    "result": "growth_20261214-2000 animation score 4.25/10 (weakest: motion)",
    "next_action": "animation: fix Establish a unified visual palette and use smooth kinetic typography with consistent positioning rather than jarring cut",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51032506378"
   },
   {
    "at": "2026-12-21T13:34+00:00",
@@ -1307,7 +1314,8 @@
    "result": "growth_20261216-1429 animation score 6.5/10 (weakest: motion)",
    "next_action": "animation: fix Standardize 3D asset style and maintain consistent spatial depth between background plates and foreground graphics acros",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51032506378"
   },
   {
    "at": "2026-12-22T09:01+00:00",
@@ -1323,6 +1331,14 @@
    "result": "6 clips, median watch 16%; looks nudged {}",
    "next_action": "diagnose weak clips (review3) and tell the picker",
    "to": "diagnose",
+   "done": false
+  },
+  {
+   "at": "2026-12-22T10:53+00:00",
+   "stage": "produce",
+   "result": "growth reel growth_20261222-1036",
+   "next_action": "publish: post in a US window",
+   "to": "publish",
    "done": false
   }
  ],

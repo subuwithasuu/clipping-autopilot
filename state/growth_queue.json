@@ -1238,5 +1238,56 @@
    "instagram": "https://www.instagram.com/reel/DhBF045BoqT/",
    "facebook": "https://www.facebook.com/reel/1174446378403060"
   }
+ },
+ {
+  "id": "growth_20261222-1036",
+  "topic": "Pricing Margin Math with AI Tools",
+  "hook": "Zoom hit 71% margin in 2022",
+  "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261222-1036/reel.mp4",
+  "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261222-1036/caption.txt",
+  "status": "ready",
+  "created": "20261222-1036",
+  "style": "ref-UHOZRdaz4iQ",
+  "segments": [
+   {
+    "t": 0.0,
+    "end": 3.8,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 3.8,
+    "end": 5.36,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 5.36,
+    "end": 8.2,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 8.2,
+    "end": 11.3,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 11.3,
+    "end": 15.14,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 15.14,
+    "end": 17.52,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 17.52,
+    "end": 22.2,
+    "layout": "kinetic_text"
+   }
+  ],
+  "face_share": 0.0,
+  "look": "clean_blue",
+  "caption": "Boost your SaaS margins with AI. Follow @scalemindsetdaily for one business idea a day.\n\n#SaaS #BusinessMath #AItools #PricingStrategy #ScaleMindsetDaily\n\nMusic: Hip-Hop 2 by Deff Syndicate (Jamendo), CC BY",
+  "uploaded": true
  }
 ]
