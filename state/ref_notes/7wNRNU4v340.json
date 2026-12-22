@@ -1,0 +1,50 @@
+{
+ "src": "state/refs/7wNRNU4v340",
+ "name": "Animated Comedy Sketch",
+ "notes": {
+  "hook_by_second": [
+   "Character speaks first line",
+   "Second character reacts",
+   "Subtitles highlight active words",
+   "Camera slightly zooms in",
+   "Scene cuts to new background"
+  ],
+  "script_lines": [
+   "Get over here right now",
+   "What are you gonna do about it?",
+   "Just wait until you see this",
+   "That is not going to work",
+   "Watch me do it anyway"
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.2",
+   "5.0",
+   "6.8"
+  ],
+  "palette_hexes": [
+   "#8B4513",
+   "#654321",
+   "#FFFFFF",
+   "#00FF00",
+   "#FFD700",
+   "#A9A9A9"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "pop-in",
+   "character squash and stretch"
+  ],
+  "kinetic_text": "Centered word-by-word highlight pop",
+  "sfx_and_music": "Comedic slapstick sfx with upbeat cartoon instrumental",
+  "why_viral": "Relatable humor combined with expressive animation keeps viewers hooked till the end."
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Characters talking in a military setting with bold subtitles appearing.",
+  "why": "Immediate narrative dialogue engages the viewer instantly."
+ },
+ "script_structure": "hook > setup > escalation > punchline > loop",
+ "transcript": ""
+}

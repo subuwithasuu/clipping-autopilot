@@ -1,0 +1,45 @@
+{
+ "src": "state/refs/kyjYyb-oEfc",
+ "name": "Speed Chess Flex",
+ "notes": {
+  "hook_by_second": [
+   "Text displays bold claim while pieces fly",
+   "Hands rapidly clear board",
+   "Clock gets slammed",
+   "Piece drops for checkmate",
+   "Screen holds final frame"
+  ],
+  "script_lines": [
+   "Bro's aura built different"
+  ],
+  "cut_times": [
+   "0.0s",
+   "0.5s",
+   "1.2s",
+   "2.0s",
+   "2.8s"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFE599",
+   "#FFFFFF",
+   "#4CAF50",
+   "#000000"
+  ],
+  "motion_types": [
+   "Hard cuts",
+   "Fast hand motion",
+   "Fixed frame crop"
+  ],
+  "kinetic_text": "Static banner, pulsing emoji",
+  "sfx_and_music": "Heavy bass beat with slaps",
+  "why_viral": "Combines fast pacing, relatable meme text, and high-skill visual flex"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Player slamming pieces rapidly with bold caption on screen",
+  "why": "Immediate visual stimulation and controversial text grip attention"
+ },
+ "script_structure": "hook > action > escalation > climax",
+ "transcript": ""
+}

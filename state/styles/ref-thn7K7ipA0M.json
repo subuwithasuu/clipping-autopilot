@@ -1,0 +1,73 @@
+{
+ "psychology": {
+  "emotional_trigger": "Intrigue about relationship dynamics",
+  "curiosity_gap": "What makes a woman not fall for a man?",
+  "open_loop": "Unfinished statement regarding women's attraction",
+  "payoff_timing": "At the end of the sentence",
+  "retention_mechanics": "Bold scrolling text overlay",
+  "social_proof": "Philosophical icon imagery",
+  "shareable_because": "Relatable relationship psychology quote"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Bold red text banner pops on screen with philosophical premise",
+  "why": "Creates an instant gap by starting mid-thought about relationships"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "none"
+  ],
+  "transitions": [
+   "straight cuts"
+  ],
+  "kinetic_type": "static highlighted quote box"
+ },
+ "graphics": {
+  "layout": "centered photo with large red text block overlay",
+  "type_treatment": "bold sans-serif white text on crimson badge",
+  "palette_mood": "serious and thoughtful"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "natural daylight",
+  "stop_motion_feel": false,
+  "depth": "flat graphic over photo"
+ },
+ "sound": {
+  "music": "ambient background tone",
+  "sfx": "none",
+  "voice": "calm male philosophical narration"
+ },
+ "script_structure": "hook > quote > reflection",
+ "camera": "static photo with zoom effect",
+ "caption_style": "embedded text boxes",
+ "id": "ref-thn7K7ipA0M",
+ "name": "Philosophical Relationship Quote Reel",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#B81424",
+  "text": "#FFFFFF",
+  "extra": [
+   "#000000",
+   "#D8D8D8"
+  ]
+ },
+ "fonts": {
+  "head": "Poppins",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "slow contemplative",
+ "signature": [
+  "quote overlay",
+  "philosophical image",
+  "calm voiceover"
+ ],
+ "source": "reference reel state/refs/thn7K7ipA0M"
+}

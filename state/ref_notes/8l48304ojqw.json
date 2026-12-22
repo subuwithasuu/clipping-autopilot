@@ -1,0 +1,46 @@
+{
+ "src": "state/refs/8l48304ojqw",
+ "name": "Emotional Podcast Clip",
+ "notes": {
+  "hook_by_second": [
+   "Woman talking about going back home",
+   "Cut to wider view showing emotional state",
+   "Split screen introduced showing second speaker",
+   "Intense dialogue exchange",
+   "Continued emotional confrontation"
+  ],
+  "script_lines": [
+   "I went back home.",
+   "We talked about everything.",
+   "It was hard seeing our friends again."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0",
+   "4.5"
+  ],
+  "palette_hexes": [
+   "#00FFCC",
+   "#FF00FF",
+   "#FFFFFF",
+   "#2C2C2C",
+   "#1A1A1A"
+  ],
+  "motion_types": [
+   "pop",
+   "split-screen",
+   "hard cut"
+  ],
+  "kinetic_text": "Word by word color fill pop",
+  "sfx_and_music": "Subtle emotional underscoring with vocal emphasis pops",
+  "why_viral": "Raw human vulnerability combined with dynamic split-screen editing hooks viewers immediately."
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Crying woman speaking mid-sentence with bold animated captions appearing instantly",
+  "why": "Immediate emotional intensity and high-contrast text capture attention instantly"
+ },
+ "script_structure": "hook > conflict > revelation > emotion > loop",
+ "transcript": ""
+}

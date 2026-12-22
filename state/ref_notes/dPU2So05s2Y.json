@@ -1,0 +1,46 @@
+{
+ "src": "state/refs/dPU2So05s2Y",
+ "name": "Celebrity Land Wisdom Reel",
+ "notes": {
+  "hook_by_second": [
+   "Celebrity talking with text banner",
+   "Wider shot introducing interview",
+   "Land b-roll footage integration",
+   "Transitioning to photo graphic",
+   "Continuing conversation shot"
+  ],
+  "script_lines": [
+   "Buying land is a decision, building wealth is a journey.",
+   "This is the biggest asset class.",
+   "Family and future planning discussion."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0",
+   "4.5"
+  ],
+  "palette_hexes": [
+   "#0B132B",
+   "#1C2541",
+   "#F4D35E",
+   "#FFFFFF",
+   "#5BC0BE"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "hard cut",
+   "static frame"
+  ],
+  "kinetic_text": "static top banner with animated lower captions",
+  "sfx_and_music": "subtle whoosh, soft ambient background track",
+  "why_viral": "Leverages celebrity face value paired with universally appealing financial advice."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Celebrity speaking on couch with bold text overlay at top",
+  "why": "Establishes authority instantly with a philosophical quote about buying land"
+ },
+ "script_structure": "hook > context > elaboration > payoff > loop",
+ "transcript": ""
+}

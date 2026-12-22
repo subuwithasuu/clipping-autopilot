@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Aspiration and financial wisdom",
+  "curiosity_gap": "What advice does this celebrity have about real estate?",
+  "open_loop": "Will land investment truly transform future wealth?",
+  "payoff_timing": "At the middle of the clip when b-roll of land appears",
+  "retention_mechanics": "Dynamic framing with blurred background and changing visual elements",
+  "social_proof": "Featured celebrity expert speaking on camera",
+  "shareable_because": "Offers insightful advice applicable to aspiring investors"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Celebrity speaking on couch with bold text overlay at top",
+  "why": "Establishes authority instantly with a philosophical quote about buying land"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "subtle",
+  "transitions": "hard cuts",
+  "kinetic_type": "word by word highlight"
+ },
+ "graphics": {
+  "layout": "centered vertical framed video with blurred background",
+  "type_treatment": "rounded background highlight box for titles",
+  "palette_mood": "professional, serious, upscale"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "studio warm",
+  "stop_motion_feel": false,
+  "depth": "flat framed with blurred duplicate background"
+ },
+ "sound": {
+  "music": "low ambient underscore",
+  "sfx": "whoosh on cuts",
+  "voice": "confident male interview speech"
+ },
+ "script_structure": "hook > context > elaboration > payoff > loop",
+ "camera": "static medium shot with split visual inserts",
+ "caption_style": "minimalist English subtitles at bottom",
+ "id": "ref-dPU2So05s2Y",
+ "name": "Celebrity Land Wisdom Reel",
+ "colors": {
+  "bg": "#0B132B",
+  "accent": "#F4D35E",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1C2541",
+   "#5BC0BE",
+   "#3A506B"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "moderate, steady cuts every 2 seconds",
+ "signature": [
+  "Celebrity framed center",
+  "Blurred vertical backdrop",
+  "Top text banner"
+ ],
+ "source": "reference reel state/refs/dPU2So05s2Y"
+}

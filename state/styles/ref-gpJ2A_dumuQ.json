@@ -1,0 +1,75 @@
+{
+ "psychology": {
+  "emotional_trigger": "Ambition and drive",
+  "curiosity_gap": "What level of obsession is required?",
+  "open_loop": "Will the speaker reveal the secret?",
+  "payoff_timing": "End of video climax",
+  "retention_mechanics": "Fast speaker pace with framing box",
+  "social_proof": "Large stage speaker setting",
+  "shareable_because": "Inspiring message about success"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Speaker on stage holding mic with title banner visible",
+  "why": "Immediate bold statement sets high stakes"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "1x standard"
+  ],
+  "transitions": [
+   "Hard cuts"
+  ],
+  "kinetic_type": [
+   "Static burned-in header"
+  ]
+ },
+ "graphics": {
+  "layout": "Framed horizontal video inside vertical container",
+  "type_treatment": "Bold yellow drop-shadow header",
+  "palette_mood": "Energetic and professional"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video",
+  "lighting": "Stage spotlight",
+  "stop_motion_feel": false,
+  "depth": "Flat 2D framed"
+ },
+ "sound": {
+  "music": "Cinematic motivational background track",
+  "sfx": "None",
+  "voice": "Clear energetic male voice"
+ },
+ "script_structure": "hook > elaboration > climax > loop",
+ "camera": "Static wide shot with blurred background duplicate",
+ "caption_style": "Minimalistic bottom branding",
+ "id": "ref-gpJ2A_dumuQ",
+ "name": "Motivational Speech Clip",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#2E8B57",
+   "#FFFFFF"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "Medium fast",
+ "signature": [
+  "Stage speech format",
+  "Framed container",
+  "Yellow header text"
+ ],
+ "source": "reference reel state/refs/gpJ2A_dumuQ"
+}

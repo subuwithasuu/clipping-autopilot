@@ -1,0 +1,48 @@
+{
+ "src": "state/refs/y1YqwdJCyUg",
+ "name": "Podcast Product Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "Speaker starts talking about differences",
+   "Yellow text box highlights key phrase",
+   "Cut to product B-roll showing balls",
+   "Hand picks up test cricket ball",
+   "Speaker returns explaining quality"
+  ],
+  "script_lines": [
+   "There is a huge difference in what pros use",
+   "Let me show you the white ones",
+   "Notice the quality of this specific batch",
+   "This is why the professionals trust this brand"
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0",
+   "4.5",
+   "6.0"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFCC00",
+   "#FFFFFF",
+   "#333333",
+   "#E5E5E5"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "hard cut",
+   "text pop"
+  ],
+  "kinetic_text": "Words appear highlighted in yellow boxes sequentially",
+  "sfx_and_music": "Subtle low bass hum with crisp vocal audio",
+  "why_viral": "Combines authority figures with satisfying B-roll product reveals"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Guest speaking passionately with dynamic yellow captions popping up instantly",
+  "why": "Immediately raises a question about professional standards"
+ },
+ "script_structure": "hook > explanation > b-roll proof > conclusion",
+ "transcript": ""
+}

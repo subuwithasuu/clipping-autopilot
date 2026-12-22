@@ -1,0 +1,40 @@
+{
+ "src": "state/refs/gpJ2A_dumuQ",
+ "name": "Motivational Speech Clip",
+ "notes": {
+  "hook_by_second": [
+   "Speaker starts talking about success",
+   "Gestures with hand on stage",
+   "Explains core concept"
+  ],
+  "script_lines": [
+   "Success needs obsession",
+   "You must be fully dedicated",
+   "There is no alternative path"
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.5s",
+   "3.0s"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFD700",
+   "#FFFFFF",
+   "#2E8B57"
+  ],
+  "motion_types": [
+   "Static container zoom"
+  ],
+  "kinetic_text": "Static header text overlay",
+  "sfx_and_music": "Motivational background beat",
+  "why_viral": "High energy delivery combined with universal ambition theme"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Speaker on stage holding mic with title banner visible",
+  "why": "Immediate bold statement sets high stakes"
+ },
+ "script_structure": "hook > elaboration > climax > loop",
+ "transcript": ""
+}

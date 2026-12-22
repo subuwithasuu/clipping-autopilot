@@ -1,0 +1,69 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement",
+  "curiosity_gap": "How is he moving so fast?",
+  "open_loop": "Will he win the match?",
+  "payoff_timing": "Final checkmate move",
+  "retention_mechanics": "Fast hand movements",
+  "social_proof": "High engagement meme format",
+  "shareable_because": "Relatable viral humor"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Player slamming pieces rapidly with bold caption on screen",
+  "why": "Immediate visual stimulation and controversial text grip attention"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": "Fast cuts on every move",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Static text banner with dynamic framing"
+ },
+ "graphics": {
+  "layout": "Centered framed video with top text banner",
+  "type_treatment": "Bold sans-serif header",
+  "palette_mood": "High contrast meme aesthetic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video",
+  "lighting": "Natural room light",
+  "stop_motion_feel": false,
+  "depth": "Flat 2D framed composition"
+ },
+ "sound": {
+  "music": "Meme phonk bassline",
+  "sfx": "Chess clock slapping sound",
+  "voice": "None"
+ },
+ "script_structure": "hook > action > escalation > climax",
+ "camera": "Static overhead tripod shot",
+ "caption_style": "Black bar with white/yellow retro text",
+ "id": "ref-kyjYyb-oEfc",
+ "name": "Speed Chess Flex",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FFE599",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4CAF50",
+   "#000000"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "Rapid-fire cutting",
+ "signature": [
+  "Speed chess",
+  "Aura meme",
+  "Rapid cuts"
+ ],
+ "source": "reference reel state/refs/kyjYyb-oEfc"
+}

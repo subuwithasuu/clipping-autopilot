@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement",
+  "curiosity_gap": "What happens next in the conversation?",
+  "open_loop": "Will the character escape trouble?",
+  "payoff_timing": "End of sketch punchline",
+  "retention_mechanics": "Fast character expressions and dialogue rhythm",
+  "social_proof": "Relatable comedic situations",
+  "shareable_because": "Humorous unexpected dialogue"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Characters talking in a military setting with bold subtitles appearing.",
+  "why": "Immediate narrative dialogue engages the viewer instantly."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "elastic.out"
+  ],
+  "speed_ramps": "Constant with dialogue sync",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Pop-in word by word"
+ },
+ "graphics": {
+  "layout": "Centered 9:16 cartoon animation with blurred sides",
+  "type_treatment": "Bold white outline captions at bottom center",
+  "palette_mood": "Playful and comical"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 2D/3D cartoon",
+  "lighting": "Flat cell shading",
+  "stop_motion_feel": false,
+  "depth": "Layered parallax backgrounds"
+ },
+ "sound": {
+  "music": "Light comedic background track",
+  "sfx": "Cartoon sound effects and Foley",
+  "voice": "Exaggerated voice acting"
+ },
+ "script_structure": "hook > setup > escalation > punchline > loop",
+ "camera": "Static medium shot with occasional zoom",
+ "caption_style": "Animated white text with black outline highlighting active words",
+ "id": "ref-7wNRNU4v340",
+ "name": "Animated Comedy Sketch",
+ "colors": {
+  "bg": "#8B4513",
+  "accent": "#00FF00",
+  "text": "#FFFFFF",
+  "extra": [
+   "#654321",
+   "#FFD700",
+   "#A9A9A9"
+  ]
+ },
+ "fonts": {
+  "head": "Bangers",
+  "body": "Montserrat"
+ },
+ "easing": [
+  "power2.out",
+  "elastic.out"
+ ],
+ "pace": "Fast cut rhythm",
+ "signature": [
+  "Animated comedy sketches",
+  "Character driven dialogue",
+  "Punchline loops"
+ ],
+ "source": "reference reel state/refs/7wNRNU4v340"
+}

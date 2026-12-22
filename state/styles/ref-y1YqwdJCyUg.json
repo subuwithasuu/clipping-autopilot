@@ -1,0 +1,65 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity about insider secrets",
+  "curiosity_gap": "Why professionals use specific equipment",
+  "open_loop": "Revealing the exact quality difference",
+  "payoff_timing": "Middle of the video",
+  "retention_mechanics": "Quick cuts between speaker and B-roll",
+  "social_proof": "Expert athlete endorsement",
+  "shareable_because": "Provides insider knowledge for fans"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Guest speaking passionately with dynamic yellow captions popping up instantly",
+  "why": "Immediately raises a question about professional standards"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Standard talk-speed with punch-in highlights",
+  "transitions": "Hard cuts matched to audio beats",
+  "kinetic_type": "Word-by-word highlight pop"
+ },
+ "graphics": {
+  "layout": "Centered subject with lower-third captions and logo top right",
+  "type_treatment": "Bold sans-serif with yellow highlight boxes",
+  "palette_mood": "Professional studio dark mode"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video recording",
+  "lighting": "Studio three-point lighting",
+  "stop_motion_feel": false,
+  "depth": "Shallow depth of field"
+ },
+ "sound": {
+  "music": "Low subtle background beat",
+  "sfx": "Whooshes on text and cuts",
+  "voice": "Clear podcast microphone audio"
+ },
+ "script_structure": "hook > explanation > b-roll proof > conclusion",
+ "camera": "Static tripod shot with digital punch-ins",
+ "caption_style": "Centered boxed highlight kinetic captions",
+ "id": "ref-y1YqwdJCyUg",
+ "name": "Podcast Product Breakdown",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FFCC00",
+  "text": "#FFFFFF",
+  "extra": [
+   "#333333",
+   "#E5E5E5"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Fast-paced conversational cuts",
+ "signature": [
+  "Yellow accent boxes",
+  "Podcast clip format",
+  "B-roll product insert"
+ ],
+ "source": "reference reel state/refs/y1YqwdJCyUg"
+}

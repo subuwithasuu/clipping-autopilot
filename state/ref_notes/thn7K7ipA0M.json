@@ -1,0 +1,37 @@
+{
+ "src": "state/refs/thn7K7ipA0M",
+ "name": "Philosophical Relationship Quote Reel",
+ "notes": {
+  "hook_by_second": [
+   "Photo appears with red text banner",
+   "Narration starts mid-sentence",
+   "Text highlights key words",
+   "Visual remains steady",
+   "Audio continues smoothly"
+  ],
+  "script_lines": [
+   "A woman is not devoted to a man when..."
+  ],
+  "cut_times": [
+   "0s"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#B81424",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "subtle zoom"
+  ],
+  "kinetic_text": "static badge appearance",
+  "sfx_and_music": "ambient background track",
+  "why_viral": "taps into universal relationship psychology curiosity"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Bold red text banner pops on screen with philosophical premise",
+  "why": "Creates an instant gap by starting mid-thought about relationships"
+ },
+ "script_structure": "hook > quote > reflection",
+ "transcript": ""
+}
