@@ -1357,12 +1357,36 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": false
+  },
+  {
+   "at": "2026-12-22T13:00+00:00",
+   "stage": "score",
+   "result": "growth_20261214-2000 animation score 4.5/10 (weakest: motion)",
+   "next_action": "animation: fix Replace the random stock backgrounds with a consistent, themed visual metaphor (e.g., a clean financial dashboard or a s",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-22T13:00+00:00",
+   "stage": "score",
+   "result": "growth_20261216-1429 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix Increase text size slightly on smaller subtitle lines to maximize readability on mobile screens.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-22T13:00+00:00",
+   "stage": "score",
+   "result": "growth_20261222-1036 animation score 7.0/10 (weakest: motion)",
+   "next_action": "animation: fix Add smooth easing or scale animations to the 3D graphic elements and text overlays to make transitions between frames fe",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
   "none": 1.0,
   "hanazi": 0.87,
-  "ref-fDa0DayIpsie": 1.03,
+  "ref-fDa0DayIpsie": 1.04,
   "ref-fDedej7cjpIf": 0.98,
   "ref-6rNkFGbzBd4": 1.0,
   "ref-fDcvVpQof2x": 1.01,
@@ -1371,7 +1395,8 @@
   "ref-fDXdtUc2D77x": 1.08,
   "ref-Df7WCLIhioY": 1.06,
   "ref-fDetbkyuOUL8": 1.09,
-  "ref-DfXWSw-B7du": 0.89,
-  "ref-fDd5k6mwToFt": 0.93
+  "ref-DfXWSw-B7du": 0.87,
+  "ref-fDd5k6mwToFt": 0.95,
+  "ref-UHOZRdaz4iQ": 1.0
  }
 }

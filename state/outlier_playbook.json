@@ -1,21 +1,26 @@
 {
- "generated": "2026-12-21T13:33+00:00",
- "n_recipes": 184,
+ "generated": "2026-12-22T12:59+00:00",
+ "n_recipes": 191,
  "outliers_ranked": 40,
  "hooks": [
   {
-   "item": "story_open_loop",
-   "weight": 109.1,
-   "example": "two cliffs appear, text SAME DREAM pops, figures enter"
-  },
-  {
    "item": "curiosity_gap",
-   "weight": 107.47,
+   "weight": 117.37,
    "example": "Airplane engine falls off, text asks who pulls the plane with timer"
   },
   {
+   "item": "story_open_loop",
+   "weight": 111.1,
+   "example": "two cliffs appear, text SAME DREAM pops, figures enter"
+  },
+  {
+   "item": "stakes",
+   "weight": 16.83,
+   "example": "red hospital voiceover danger"
+  },
+  {
    "item": "shock_fact",
-   "weight": 19.57,
+   "weight": 15.51,
    "example": "Blade in fire hotter than melting point"
   },
   {
@@ -24,17 +29,16 @@
    "example": "Green man offers diamond to girl, she refuses"
   },
   {
-   "item": "mistake_warning",
-   "weight": 11.94,
-   "example": "Character lies on tracks"
-  },
-  {
-   "item": "stakes",
-   "weight": 11.76,
-   "example": "red hospital voiceover danger"
+   "item": "secret_reveal",
+   "weight": 11.43,
+   "example": "Satellite zoom into parking lot"
   }
  ],
  "script_structures": [
+  {
+   "item": "hook > escalation > climax > resolution > loop",
+   "weight": 10.37
+  },
   {
    "item": "hook > action > escalation > climax > loop",
    "weight": 9.84
@@ -48,26 +52,22 @@
    "weight": 5.87
   },
   {
+   "item": "hook > build > climax > chaos > loop",
+   "weight": 5.75
+  },
+  {
    "item": "Hook > Problem > Reveal > Loop",
    "weight": 5.62
-  },
-  {
-   "item": "Hook conflict attempt payoff",
-   "weight": 5.35
-  },
-  {
-   "item": "hook > escalation > climax > resolution > loop",
-   "weight": 5.3
   }
  ],
  "animation": [
   {
    "item": "Hard cuts",
-   "weight": 45.62
+   "weight": 44.55
   },
   {
    "item": "None",
-   "weight": 26.94
+   "weight": 33.69
   },
   {
    "item": "hard cut",
@@ -100,22 +100,22 @@
    "weight": 9.39
   },
   {
+   "item": "Vertical split screen",
+   "weight": 6.64
+  },
+  {
    "item": "centered vertical miniature diorama",
    "weight": 6.13
   },
   {
    "item": "[\"minimalist title overlay\"]",
    "weight": 6.13
-  },
-  {
-   "item": "centered",
-   "weight": 5.87
   }
  ],
  "pace": [
   {
    "item": "Fast cuts",
-   "weight": 15.04
+   "weight": 10.97
   },
   {
    "item": "Fast rhythmic cuts",
@@ -123,7 +123,7 @@
   },
   {
    "item": "Fast cut rhythm",
-   "weight": 9.02
+   "weight": 10.02
   },
   {
    "item": "fast cut rhythm",
@@ -136,12 +136,12 @@
    "weight": 6.13
   },
   {
-   "item": "Clay",
-   "weight": 5.62
+   "item": "Clay and miniature props",
+   "weight": 5.75
   },
   {
-   "item": "Clay stop motion",
-   "weight": 5.35
+   "item": "Clay",
+   "weight": 5.62
   }
  ],
  "psychology": {
@@ -155,8 +155,8 @@
     "weight": 8.0
    },
    {
-    "item": "shock and protective instinct",
-    "weight": 6.13
+    "item": "Amusement",
+    "weight": 7.38
    }
   ],
   "curiosity_gap": [
@@ -169,8 +169,8 @@
     "weight": 5.87
    },
    {
-    "item": "What happens next?",
-    "weight": 5.65
+    "item": "How did the cow ruin it?",
+    "weight": 5.75
    }
   ],
   "open_loop": [
@@ -183,8 +183,8 @@
     "weight": 5.87
    },
    {
-    "item": "Will they eat?",
-    "weight": 5.62
+    "item": "Will she fix the spilled food?",
+    "weight": 5.75
    }
   ],
   "payoff_timing": [
@@ -211,14 +211,14 @@
     "weight": 6.13
    },
    {
-    "item": "Seamless loop",
-    "weight": 5.62
+    "item": "Fast clay assembly satisfying pace",
+    "weight": 5.75
    }
   ],
   "social_proof": [
    {
     "item": "High view count",
-    "weight": 27.44
+    "weight": 23.38
    },
    {
     "item": "viral view count",
@@ -239,19 +239,19 @@
     "weight": 5.87
    },
    {
-    "item": "Adorable animals",
-    "weight": 5.62
+    "item": "Relatable kitchen disaster in adorable miniature",
+    "weight": 5.75
    }
   ]
  },
  "rules": [
-  "Open with two conflicting visuals and a one-word mystery label.",
-  "Structure every reel as hook, escalating tension, payoff, seamless loop.",
-  "Use hard cuts every 0.8\u20131.2 seconds to reset attention.",
-  "Keep subject centered in a 9:16 vertical frame with no dead space.",
-  "Pose an unanswered question in text within the first 2 seconds.",
-  "End on an unresolved action so viewers rewatch to close it.",
-  "Show a countdown timer and warn of losing the prize at zero.",
-  "Address a specific viewer identity like dog owners in the first line."
+  "Open every script with an extreme curiosity gap or story open loop that instantly presents an unresolved visual puzzle within the first two ",
+  "Structure the narrative rhythm strictly around a hook leading directly into escalating tension, a rapid climax, and an immediate seamless lo",
+  "Utilize hard, fast rhythmic cuts and dynamic pacing to maintain maximum viewer attention throughout the short.",
+  "Frame all visual content entirely within a centered vertical layout to optimize mobile screen real estate and viewer focus.",
+  "Trigger deep audience fascination by weaponizing open loops and delayed payoffs that resolve only in the absolute final seconds of the clip.",
+  "Deploy high-contrast miniature aesthetics\u2014such as rapid clay-molding processes or clay and miniature props\u2014to drive satisfying retention mec",
+  "Design emotional triggers around intense visual drama in miniature form and relatable miniature disasters to maximize shareability.",
+  "Scale viral potential by anchoring the script structure on a high-weight hook formula that leverages bizarre, high-stakes scenarios without "
  ]
 }

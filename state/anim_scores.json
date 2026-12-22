@@ -1312,5 +1312,59 @@
   },
   "fix": "Standardize 3D asset style and maintain consistent spatial depth between background plates and foreground graphics across all cuts.",
   "ref": "ref-fDd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "at": "2026-12-22T13:00+00:00",
+  "motion": 3.0,
+  "legibility": 7.0,
+  "composition": 4.0,
+  "polish": 4.0,
+  "total": 4.5,
+  "reasons": {
+   "motion": "Very low variety; mostly static text overlays on unrelated stock backgrounds with minimal transition energy.",
+   "legibility": "Text is large and high-contrast, though some placements overlap background elements awkwardly.",
+   "composition": "Poor; the backgrounds (purple void, random 3D character, night park, warehouse) feel disconnected from the financial topic and each other.",
+   "polish": "Inconsistent visual style; jumps between low-poly 3D, stock footage, and flat text without a unifying art direction."
+  },
+  "fix": "Replace the random stock backgrounds with a consistent, themed visual metaphor (e.g., a clean financial dashboard or a single cohesive 3D environment) to create a professional narrative flow.",
+  "ref": "ref-DfXWSw-B7du"
+ },
+ {
+  "id": "growth_20261216-1429",
+  "style": "ref-fDd5k6mwToFt",
+  "at": "2026-12-22T13:00+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Smooth transitions between 3D rendered elements with dynamic scaling and particle backgrounds.",
+   "legibility": "Clear bold sans-serif fonts with high contrast captions and purple pill highlights against dark backdrops.",
+   "composition": "Balanced vertical layout featuring 3D visual anchors centrally positioned above readable text blocks.",
+   "polish": "Cohesive color grading throughout with professional 3D assets and polished kinetic typography pacing."
+  },
+  "fix": "Increase text size slightly on smaller subtitle lines to maximize readability on mobile screens.",
+  "ref": "ref-fDd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261222-1036",
+  "style": "ref-UHOZRdaz4iQ",
+  "at": "2026-12-22T13:00+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.0,
+  "reasons": {
+   "motion": "Simple cuts between background video clips and occasional 3D icons, but lacks smooth transitions or dynamic keyframed motion.",
+   "legibility": "Large, bold white font with clear color highlighting on key numbers makes text very easy to read on mobile.",
+   "composition": "Centered text and assets follow vertical layout rules, though backgrounds sometimes feel disconnected from the topic.",
+   "polish": "Clean graphic overlays and consistent typography, but background lighting and visual themes shift jarringly between scenes."
+  },
+  "fix": "Add smooth easing or scale animations to the 3D graphic elements and text overlays to make transitions between frames feel more dynamic and polished.",
+  "ref": ""
  }
 ]

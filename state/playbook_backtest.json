@@ -747,5 +747,34 @@
   ],
   "mean_before": null,
   "mean_after": 6.38
+ },
+ {
+  "at": "2026-12-22T13:00+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261214-2000.mp4",
+    "phase": "after",
+    "total": 4.5,
+    "weakest": "motion",
+    "fix": "Replace the random stock backgrounds with a consistent, themed visual metaphor (e.g., a clean financial dashboard or a single cohesive 3D environment) to create a professional narrative flow."
+   },
+   {
+    "reel": "growth_20261216-1429.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "Increase text size slightly on smaller subtitle lines to maximize readability on mobile screens."
+   },
+   {
+    "reel": "growth_20261222-1036.mp4",
+    "phase": "after",
+    "total": 7.0,
+    "weakest": "motion",
+    "fix": "Add smooth easing or scale animations to the 3D graphic elements and text overlays to make transitions between frames feel more dynamic and polished."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 6.5
  }
 ]
