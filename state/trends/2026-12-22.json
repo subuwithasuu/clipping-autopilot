@@ -6,59 +6,11 @@
    "title": "Don't rely on overconfidence \ud83d\udc80\ud83d\udd25#selfimprovement\u200b #motivation\u200b #success\u200b",
    "channel": "Saleya Yt",
    "niche": "self improvement",
-   "views": 4097829,
-   "subs": 1270,
-   "age_days": 1.9,
+   "views": 4123164,
+   "subs": 1280,
+   "age_days": 2.0,
    "duration": 15,
-   "outlier": 60350.6,
-   "analysis": {
-    "format_name": "animated_morality_tale",
-    "one_line": "An animated stick figure cartoon illustrating a parable about overconfidence and karma.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 5.0,
-      "layout": "graphic_full",
-      "what": "Blue stick figure carefully crosses a glass bridge over a gap, while green stick figure laughs confidently."
-     },
-     {
-      "from_s": 5.0,
-      "to_s": 10.0,
-      "layout": "graphic_full",
-      "what": "Green stick figure arrogantly struts across the bridge, trips on the rail, and falls."
-     },
-     {
-      "from_s": 10.0,
-      "to_s": 14.2,
-      "layout": "graphic_full",
-      "what": "Close up of green stick figure screaming in terror as he dangles and falls down into the abyss."
-     }
-    ],
-    "first_2s": "POV text headline at the top with skull and fire emojis, showing two stick figures at a broken cliff edge.",
-    "hook_mechanic": "Visual curiosity gap featuring a perilous gap, contrasting fearful caution vs overconfident arrogance.",
-    "graphics_style": "2D cartoon stick figure animation with bright cartoon backgrounds, clean vector style lines, and expressive facial reactions.",
-    "caption_style": "Static text headline at the top of the frame throughout the video, emojis at the bottom.",
-    "cuts_per_10s": 2.1,
-    "sound": "Dramatic musical build-up with suspenseful pulsing bass leading to a sudden fall sound effect.",
-    "why_it_holds": "Fast character pacing, instant narrative payoff, relatable cautionary tale about arrogance.",
-    "fits_podcast_clips": false,
-    "animation_idea": "A stick figure confidently marching forward, stumbling over a small obstacle, and dropping into an infinite loop abyss triggered by pride.",
-    "headline_pattern": "POV: [Action/Concept] \ud83d\udc80\ud83d\udd25",
-    "look": "Font: Roboto, Colors: #000000, #FFFFFF, #228B22, #0000FF, Outline: thin dark outlines on characters, Stickers: \ud83d\udc80\ud83d\udd25 emojis at top and bottom.",
-    "recipe": "graphic_full graphic_full graphic_full"
-   }
-  },
-  {
-   "id": "kyjYyb-oEfc",
-   "url": "https://www.youtube.com/shorts/kyjYyb-oEfc",
-   "title": "Bro's aura built different \ud83d\udc80 #discipline #selfimprovement #mindset #motivation #grind #edit",
-   "channel": "RKBX- EDITZ",
-   "niche": "self improvement",
-   "views": 17831407,
-   "subs": 42400,
-   "age_days": 2.8,
-   "duration": 19,
-   "outlier": 30775.1,
+   "outlier": 57990.0,
    "analysis": null
   },
   {
@@ -67,46 +19,46 @@
    "title": "ai is doing interview prep \ud83d\ude06 Comment \u201capp\u201d for the link. #interviewpilot #interviewpilotpartner",
    "channel": "Monika Saroj",
    "niche": "AI tools",
-   "views": 11897518,
-   "subs": 5130,
-   "age_days": 7.1,
+   "views": 12037153,
+   "subs": 5210,
+   "age_days": 7.2,
    "duration": 25,
-   "outlier": 23364.8,
+   "outlier": 23189.4,
    "analysis": {
-    "format_name": "prank video",
-    "one_line": "a person catches their sister using an ai tool during a job interview, pranking her live on camera.",
+    "format_name": "prank reveal interview",
+    "one_line": "A man catches his sister cheating in an online job interview using an AI app on her phone.",
     "segments": [
      {
       "from_s": 0.0,
-      "to_s": 5.0,
+      "to_s": 2.0,
       "layout": "speaker_full",
-      "what": "brother walks up behind sister in her room and tells her to put her hands up and down repeatedly"
+      "what": "Brother sneaks up behind sister on a video call and commands her hands up."
      },
      {
-      "from_s": 5.0,
-      "to_s": 12.0,
-      "layout": "other",
-      "what": "wider shot of the desk setup showing the laptop video call and the sister waving hands"
+      "from_s": 2.0,
+      "to_s": 13.0,
+      "layout": "speaker_full",
+      "what": "Sister raises and lowers hands on command while interviewer looks confused on laptop."
      },
      {
-      "from_s": 12.0,
+      "from_s": 13.0,
       "to_s": 24.0,
-      "layout": "speaker_card",
-      "what": "zoom in on the laptop screen and phone showing the ai interview pilot app generating an answer"
+      "layout": "other",
+      "what": "Close-up pan showing the phone running Interview Pilot app generating answers during the call."
      }
     ],
-    "first_2s": "the brother walks into the room yelling 'hands up' while the sister is in a video interview",
-    "hook_mechanic": "text overlay about catching a sister using ai mid-interview paired with sudden action",
-    "graphics_style": "minimalist phone screen UI mockups and app overlays showing live text generation",
-    "caption_style": "yellow bold sans-serif words appearing one by one in the lower center with black outline",
-    "cuts_per_10s": 1.5,
-    "sound": "original room audio with speaking and instructions, upbeat meme-style background effects",
-    "why_it_holds": "relatable tech humor combined with the cringe and suspense of almost getting caught cheating",
+    "first_2s": "A messy bedroom background with a girl in front of a laptop; text overlay reads 'caught my sister using AI mid-interview skull emoji'.",
+    "hook_mechanic": "High-stakes revelation about cheating on a job interview using AI, combined with the brother surprising his sister on camera.",
+    "graphics_style": "Real-world camera footage with dynamic smartphone screen close-ups showing live AI transcription and answer generation.",
+    "caption_style": "White bold text with yellow highlight words and black outline positioned centrally on screen.",
+    "cuts_per_10s": 0.5,
+    "sound": "Raw room audio with conversational dialogue and commands.",
+    "why_it_holds": "Relatable and funny modern workplace prank involving AI cheating during a high-stakes video interview.",
     "fits_podcast_clips": false,
-    "animation_idea": "an animated ai robot hand typing out answers on screen triggered whenever the word api is spoken",
-    "headline_pattern": "caught my sister using [tool] mid-[event] [emoji]",
-    "look": "font: Montserrat, colors: #ffff00 for text, #ffffff for ui elements, drop shadow on text",
-    "recipe": "speaker_full showing action and dialogue, followed by speaker_card zooming in on the phone screen"
+    "animation_idea": "An AI assistant floating bubble expanding on the phone screen with text typing out rapidly when a question is asked.",
+    "headline_pattern": "caught my [person] using [tool] [event] [emoji]",
+    "look": "Fonts: Montserrat bold; Colors: #FFFFFF, #FFD700; Outline: heavy black stroke; Stickers: skull emoji.",
+    "recipe": "speaker_full for the setup and prank reaction, followed by other for a close-up reveal of the smartphone app interface."
    }
   },
   {
@@ -115,41 +67,12 @@
    "title": "Pov:- bro smartwork iQ 999+\ud83e\udd2f #selfimprovement\u200b\u200b #motivation\u200b\u200b #success\u200b\u200b #quotes\u200b\u200b #advice\u200b\u200b #shorts",
    "channel": "Shan 1m",
    "niche": "self improvement",
-   "views": 22899719,
-   "subs": 16000,
-   "age_days": 8.4,
+   "views": 23006347,
+   "subs": 16700,
+   "age_days": 8.5,
    "duration": 10,
-   "outlier": 21587.3,
-   "analysis": {
-    "format_name": "animated stickman meme skit",
-    "one_line": "An animated stick figure outsmarts a police officer to get free food and lodging in prison, told through rapid visual gags.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 3.0,
-      "layout": "graphic_full",
-      "what": "A stick figure in rags swaps hats with a police officer, causing the officer to turn red in anger and lock him up."
-     },
-     {
-      "from_s": 3.0,
-      "to_s": 9.0,
-      "layout": "graphic_full",
-      "what": "The prisoner relaxing on a cell bed, eating fast food delivered by the frustrated guard, polishing a skull."
-     }
-    ],
-    "first_2s": "A stick figure prisoner puts his hat on a police officer, immediately cutting to a confrontation where the officer turns bright red.",
-    "hook_mechanic": "Text overlay 'POV:- BRO SMARTWORK IQ 999+' combined with a fast hat-swap trick setting up an unexpected outcome.",
-    "graphics_style": "2D stick figure animation with sketchy outlines, grayscale characters, a red-faced angry cop, and textured cell background.",
-    "caption_style": "Top header bar with channel branding and persistent POV text in bold sans-serif with neon glow.",
-    "cuts_per_10s": 3.3,
-    "sound": "Upbeat trending ethnic percussion background beat with punchy sound effects for actions.",
-    "why_it_holds": "Fast visual storytelling, humorous role reversal, and relatable meme format keep viewers hooked to see how the scam plays out.",
-    "fits_podcast_clips": false,
-    "animation_idea": "A stick figure placing a hat on an officer, triggering the officer to flash bright red #FF0000 with steam effects coming from ears.",
-    "headline_pattern": "POV:- BRO SMARTWORK IQ 999+",
-    "look": "Font: Montserrat, Colours: #FFFFFF, #FF0000, #333333, with drop shadow and watermark stickers.",
-    "recipe": "graphic_full for the entire duration with animated stick figures and visual gag transitions."
-   }
+   "outlier": 21022.8,
+   "analysis": null
   },
   {
    "id": "naSuSMz__a8",
@@ -157,46 +80,40 @@
    "title": "interview prep in a smarter way lol Comment \u201capp\u201dfor the link #interviewpilot #interviewpilotpartner",
    "channel": "Monika Saroj",
    "niche": "AI tools",
-   "views": 9946976,
-   "subs": 5130,
-   "age_days": 6.8,
+   "views": 10083118,
+   "subs": 5210,
+   "age_days": 6.9,
    "duration": 25,
-   "outlier": 20301.1,
+   "outlier": 20178.4,
    "analysis": {
-    "format_name": "POV Comedy Skit",
-    "one_line": "A comedic sketch showing a candidate cheating in a virtual interview using an AI app while faking hand gestures.",
+    "format_name": "POV interview comedy sketch",
+    "one_line": "A funny Gen Z job interview POV using an AI cheat app to answer technical questions.",
     "segments": [
      {
-      "from_s": 0,
-      "to_s": 2,
+      "from_s": 0.0,
+      "to_s": 12.0,
       "layout": "other",
-      "what": "POV text overlay with someone holding hand sanitizer and getting ready."
+      "what": "Candidate acts ridiculous and raises hands in mock surrender to the interviewer."
      },
      {
-      "from_s": 2,
-      "to_s": 12,
-      "layout": "speaker_full",
-      "what": "Candidate in a chair raising hands up and down according to instructions."
-     },
-     {
-      "from_s": 12,
-      "to_s": 25,
-      "layout": "speaker_card",
-      "what": "Laptop interview setup with phone displaying an AI response app."
+      "from_s": 12.0,
+      "to_s": 24.0,
+      "layout": "other",
+      "what": "Candidate uses an AI interview cheat app on phone to answer about API."
      }
     ],
-    "first_2s": "Hand sanitizer bottle in foreground with text overlay reading 'POV: GenZ during the interview \ud83d\udc80'.",
-    "hook_mechanic": "Visual incongruity and absurd premise of an online interview where the candidate must keep hands up.",
-    "graphics_style": "Real-time UI of mobile app Interview Pilot with white text cards on dark background.",
-    "caption_style": "Auto-generated yellow/white subtitles centered with word-by-word highlights.",
-    "cuts_per_10s": 2,
-    "sound": "Humorous vocal direction instructions and interview dialogue with sound effects.",
-    "why_it_holds": "Relatable comedic exaggeration of tech interview anxiety and AI cheating tools.",
+    "first_2s": "POV text overlay with a person raising hands in surrender during a virtual interview.",
+    "hook_mechanic": "Relatable humor about exaggerated Gen Z interview behavior combined with unexpected AI cheating.",
+    "graphics_style": "Simple smartphone screen recording of an AI interview app with high contrast yellow and black accents.",
+    "caption_style": "Bold white captions with yellow highlights centered on screen.",
+    "cuts_per_10s": 2.5,
+    "sound": "Humorous interview dialogue paired with comedic sound effects.",
+    "why_it_holds": "High curiosity about how the interview situation resolves and the comedic contrast between old-school interviews and AI cheating.",
     "fits_podcast_clips": false,
-    "animation_idea": "A phone screen glowing bright neon green with floating AI sparkles as the text types itself out automatically on command.",
-    "headline_pattern": "POV: [Subject] during the [Event] \ud83d\udc80",
-    "look": "Montserrat font in white (#FFFFFF) with black outlines and drop shadows, combined with humorous emojis.",
-    "recipe": "other -> speaker_full -> speaker_card"
+    "animation_idea": "A miniature robot stepping out of the smartphone screen and typing code onto the laptop when the AI app generates an answer.",
+    "headline_pattern": "POV: [Subject] during the [Event] [Emoji]",
+    "look": "Interviewer video call on laptop with blue wall background, white text with black outline, Arial-like sans-serif font.",
+    "recipe": "other -> other"
    }
   },
   {
@@ -205,71 +122,12 @@
    "title": "The Power of Branding: How a 50-Cent Juice Sold for $6 |#shorts",
    "channel": "Love Singh",
    "niche": "marketing tips",
-   "views": 16464335,
-   "subs": 29300,
-   "age_days": 5.0,
+   "views": 16531624,
+   "subs": 29500,
+   "age_days": 5.1,
    "duration": 52,
-   "outlier": 19276.6,
-   "analysis": {
-    "format_name": "branding_demonstration",
-    "one_line": "A vintage speaker demonstrates how packaging changes product value using three glasses of the same juice.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 7.0,
-      "layout": "speaker_full",
-      "what": "Speaker talks about a 50-cent glass vs $6 glass of juice."
-     },
-     {
-      "from_s": 7.0,
-      "to_s": 12.0,
-      "layout": "graphic_full",
-      "what": "Plastic cup with orange juice representing 50 cents."
-     },
-     {
-      "from_s": 12.0,
-      "to_s": 18.0,
-      "layout": "speaker_full",
-      "what": "Speaker pours next glass."
-     },
-     {
-      "from_s": 18.0,
-      "to_s": 20.0,
-      "layout": "graphic_full",
-      "what": "Glass with orange slice representing $2."
-     },
-     {
-      "from_s": 20.0,
-      "to_s": 30.0,
-      "layout": "speaker_full",
-      "what": "Speaker pours final fancy glass."
-     },
-     {
-      "from_s": 30.0,
-      "to_s": 33.0,
-      "layout": "graphic_full",
-      "what": "Fancy cocktail glass representing $6."
-     },
-     {
-      "from_s": 33.0,
-      "to_s": 52.0,
-      "layout": "speaker_full",
-      "what": "Speaker concludes the business lesson on branding."
-     }
-    ],
-    "first_2s": "A vintage video of a man speaking at a desk with bold text at the top and bottom.",
-    "hook_mechanic": "Visual transformation question: How do you turn a 50-cent drink into a $6 drink without changing the drink?",
-    "graphics_style": "Minimalist b-roll shots of drinks with price labels overlaid.",
-    "caption_style": "Yellow highlighted word-by-word captions centered at the bottom.",
-    "cuts_per_10s": 0.7,
-    "sound": "Vintage TV studio audio with clean voiceover and pouring sound effects.",
-    "why_it_holds": "A clear physical demonstration of a business concept keeps curiosity high until the reveal.",
-    "fits_podcast_clips": true,
-    "animation_idea": "A floating price tag above the product that morphs from 0.50 to 6.00 as zoom-in effect triggers on the glass.",
-    "headline_pattern": "The Power of Branding\n50-Cent Juice, Sold for $6",
-    "look": "Font: Montserrat. Colors: White text with yellow highlights (#FFD700), dark background overlay.",
-    "recipe": "Speaker introduces business puzzle -> b-roll demonstration of concept -> speaker explains core lesson."
-   }
+   "outlier": 18977.8,
+   "analysis": null
   },
   {
    "id": "7yHxvLzSvNo",
@@ -278,10 +136,10 @@
    "channel": "PsychelabYT",
    "niche": "self improvement",
    "views": 2874458,
-   "subs": 819,
-   "age_days": 4.7,
+   "subs": 820,
+   "age_days": 4.8,
    "duration": 17,
-   "outlier": 19194.6,
+   "outlier": 18867.9,
    "analysis": null
   },
   {
@@ -290,40 +148,46 @@
    "title": "Feline Fitness Tips #cat#meowbroisnewbie#petshub#pets #cute #cutecat#funny\ud83d\ude02\ud83d\ude02",
    "channel": "BOTBOT Funny",
    "niche": "fitness tips",
-   "views": 1719088,
-   "subs": 8230,
-   "age_days": 1.1,
+   "views": 1740611,
+   "subs": 8490,
+   "age_days": 1.2,
    "duration": 10,
-   "outlier": 17533.0,
+   "outlier": 16245.8,
    "analysis": {
     "format_name": "Viral Animal Sketch Animation",
-    "one_line": "AI-generated or edited funny cat videos blowing bubblegum and getting messy, alternating with real-life interaction.",
+    "one_line": "AI-generated or edited funny cat videos blowing and popping bubblegum with surreal interaction effects.",
     "segments": [
      {
       "from_s": 0.0,
-      "to_s": 4.0,
+      "to_s": 2.0,
       "layout": "other",
-      "what": "Two Siamese cats sitting on a carpet, one blowing a pink bubblegum."
+      "what": "Two Siamese cats sitting on a carpet, one blowing a pink bubblegum bubble."
      },
      {
-      "from_s": 4.0,
-      "to_s": 10.0,
+      "from_s": 2.0,
+      "to_s": 4.5,
       "layout": "other",
-      "what": "A cat interacting with a woman outside, blowing a blue bubble that pops on its face."
+      "what": "One cat passes a small blue candy or gum to the other cat."
+     },
+     {
+      "from_s": 4.5,
+      "to_s": 9.0,
+      "layout": "other",
+      "what": "A cat sitting next to a woman outside, blowing a blue bubble that explodes messily over its face."
      }
     ],
-    "first_2s": "A cat sitting like a human on a carpet, blowing a pink bubblegum that pops.",
-    "hook_mechanic": "Unexpected surreal humor showing a cat blowing bubblegum right at the start.",
-    "graphics_style": "CGI animal edits and bubblegum overlay effects.",
-    "caption_style": "No captions used in this visual-driven video.",
-    "cuts_per_10s": 2.0,
-    "sound": "Bubble blowing sound effects, squishy pop sounds, and cartoonish laughter at the end.",
-    "why_it_holds": "High cuteness factor mixed with surprising and funny visual gags that keep viewers watching till the punchline.",
+    "first_2s": "Two Siamese cats sitting upright on a rug; one cat is actively blowing a large pink bubblegum bubble that expands and contracts.",
+    "hook_mechanic": "Visual absurdity of realistic cats acting like humans blowing bubblegum, immediately stopping the scroll.",
+    "graphics_style": "CGI-augmented video realism with hyper-saturated bubble gum colors and funny facial deformation effects.",
+    "caption_style": "No captions are present in this video clip.",
+    "cuts_per_10s": 3.0,
+    "sound": "Quirky cartoon sound effects, gum blowing sounds, balloon popping noise, and cat laughing audio.",
+    "why_it_holds": "High curiosity and absurdity; viewers want to see if the bubble will pop and what happens next.",
     "fits_podcast_clips": false,
-    "animation_idea": "A realistic cat avatar blowing an expanding 3D bubblegum bubble that suddenly bursts with colorful slime splatter on impact.",
-    "headline_pattern": "None",
-    "look": "Natural room lighting and outdoor greenery.",
-    "recipe": "other -> other"
+    "animation_idea": "A 3D pink bubblegum sphere expanding in front of a cat's mouth until it pops into splatters across the screen, triggered at the start of the video.",
+    "headline_pattern": "No text headline or title overlay is used.",
+    "look": "Natural lighting, earthy brown rug background, vivid pink and blue bubblegum colors, clean high-definition camera look.",
+    "recipe": "other (cat video clip), other (cat action sequence), other (funny consequence or pop reaction)"
    }
   },
   {
@@ -332,53 +196,12 @@
    "title": "RUSSIA WANTED ALASKA BACK\u2026 \ud83c\uddf7\ud83c\uddfa\ud83c\uddfa\ud83c\uddf8\ud83d\udc80",
    "channel": "Vexorian",
    "niche": "history animation",
-   "views": 17862421,
-   "subs": 102000,
+   "views": 17917850,
+   "subs": 105000,
    "age_days": 3.8,
    "duration": 30,
-   "outlier": 14876.2,
-   "analysis": {
-    "format_name": "Countryballs Animated Battle Short",
-    "one_line": "Fast-paced Countryballs geopolitical dispute animation with swords and comedic dialogue.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 7.0,
-      "layout": "graphic_full",
-      "what": "Russia ball demands Alaska back from USA ball, citing purchase price."
-     },
-     {
-      "from_s": 7.0,
-      "to_s": 14.0,
-      "layout": "graphic_full",
-      "what": "Allies join on both sides, setting up a sword fight."
-     },
-     {
-      "from_s": 14.0,
-      "to_s": 27.0,
-      "layout": "graphic_full",
-      "what": "Fast sword-fighting choreography between countries culminating in a final duel."
-     },
-     {
-      "from_s": 27.0,
-      "to_s": 29.0,
-      "layout": "graphic_full",
-      "what": "Final cliffhanger screen asking Who Wins?"
-     }
-    ],
-    "first_2s": "A Russia Countryball appears on a stylized world map speaking to the USA Countryball with bold pop-up text saying HEY, AMERICA!.",
-    "hook_mechanic": "Provocative historical demand (Russia wanting Alaska back) combined with cute circular characters holding swords.",
-    "graphics_style": "2D vector cartoon Countryballs on a colored world map background with fast camera pans, sword clash particle effects, and dynamic zooming.",
-    "caption_style": "Bold white sans-serif uppercase text centered on screen with black outline, word-by-word highlight animation.",
-    "cuts_per_10s": 5.0,
-    "sound": "Punchy sound effects for dialogue pops, sword draws, clashing steel, and dramatic cinematic percussion beats.",
-    "why_it_holds": "Constant motion, escalating conflict, recognizable characters, and quick comedic punchlines keep viewers hooked until the cliffhanger.",
-    "fits_podcast_clips": false,
-    "animation_idea": "Two vector ball characters slide in from opposite sides of the screen on a map background, swords extending instantly as dialogue hits keywords like Alaska or seven million, triggered by audio amplitude peaks.",
-    "headline_pattern": "Single centered uppercase word changing every 0.5 to 1 second matching speech rhythm.",
-    "look": "Font Montserrat in white with heavy black stroke and subtle drop shadow, colorful country flag circular textures (#E53935 red, #1E88E5 blue, #FDD835 yellow).",
-    "recipe": "graphic_full for the entire duration with dynamic zooming map backgrounds and animated speech text."
-   }
+   "outlier": 14393.7,
+   "analysis": null
   },
   {
    "id": "y-gWqIAd34o",
@@ -386,34 +209,52 @@
    "title": "They Erased Poland From the Map \ud83c\uddf5\ud83c\uddf1 #countryballs #shorts",
    "channel": "Realm Drama",
    "niche": "history animation",
-   "views": 4104509,
-   "subs": 7300,
+   "views": 4106086,
+   "subs": 7450,
    "age_days": 3.3,
    "duration": 20,
-   "outlier": 14707.2,
+   "outlier": 14207.3,
    "analysis": {
-    "format_name": "History Countryball Animation",
-    "one_line": "An animated historical map video using countryballs to depict the partitions and eventual resurrection of Poland.",
+    "format_name": "Countryballs Animated Map Story",
+    "one_line": "An animated historical map video using Polandball characters to dramatize the partitions of Poland and its eventual resurgence.",
     "segments": [
      {
       "from_s": 0.0,
-      "to_s": 17.0,
+      "to_s": 2.0,
       "layout": "graphic_full",
-      "what": "Animated map of Europe showing countryballs of Poland, Prussia, Russia, and Austria dividing Polish territory in 1795, progressing through time to 1918 when Poland gains wings and returns."
+      "what": "Map of Europe in 1795 with Poland, Prussia, Austria, and Russia portrayed as countryball characters."
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 7.0,
+      "layout": "graphic_full",
+      "what": "Prussia, Austria, and Russia divide Polish territory while Polandball loses its crown."
+     },
+     {
+      "from_s": 7.0,
+      "to_s": 11.0,
+      "layout": "graphic_full",
+      "what": "Time progression from 1795 to 1836 with Polish resistance ripples."
+     },
+     {
+      "from_s": 11.0,
+      "to_s": 19.0,
+      "layout": "graphic_full",
+      "what": "Year 1918 appears, Polandball grows massive wings and reclaims its territory with a crown."
      }
     ],
-    "first_2s": "Poland countryball with a crown in the center flanked by Prussia and Russia on a 1795 map background, text overlay reading POLAND. WE'RE SPLITTING YOU UP.",
-    "hook_mechanic": "Direct confrontation dialogue and dramatic country division visuals right at the start.",
-    "graphics_style": "2D vector cartoon map style with countryballs, vibrant primary colors, smooth scaling and motion paths.",
-    "caption_style": "Large bold white sans-serif text with black outline centered on screen, appearing word-by-word with high contrast.",
-    "cuts_per_10s": 2.5,
-    "sound": "Immersive historical soundscape with dramatic orchestral hits, shattering glass effects, and cinematic buildup.",
-    "why_it_holds": "Combines high-stakes historical drama, anthropomorphized countryballs, fast-paced territory changes, and a triumphant underdog narrative.",
+    "first_2s": "A map of Europe in 1795 featuring Polandball flanked by Prussia, Russia, and Austria with bold text reading 'POLAND. WE'RE SPLITTING YOU UP.'",
+    "hook_mechanic": "Direct confrontation dialogue between personified countries on a map, creating immediate dramatic tension and high-stakes conflict.",
+    "graphics_style": "Vibrant 2D vector animation featuring custom countryball characters with expressive eyes, accessories like crowns and spiked helmets, moving over a stylized parchment-style historical map.",
+    "caption_style": "Bold black sans-serif uppercase text with white outlines centered on screen word-by-word with high contrast.",
+    "cuts_per_10s": 4.5,
+    "sound": "Dramatic orchestral bass drops, tension-building sound effects, and epic cinematic percussion during the final transformation.",
+    "why_it_holds": "It combines historical storytelling with engaging internet meme culture (countryballs), rapid dialogue, dramatic sound design, and a satisfying underdog redemption arc.",
     "fits_podcast_clips": false,
-    "animation_idea": "A vector Poland countryball in the center of the screen sprouts giant white feathered wings and a golden crown while map borders shift and dissolve outward as the year changes to 1918.",
-    "headline_pattern": "Year indicator at bottom left (e.g., 1795, 1836, 1917, 1918) remaining static or updating dynamically to mark chronological progression.",
-    "look": "Font is Montserrat Bold, colors include cyan blue background (#2373a5), green landmass (#41a35a), bright red (#ff3355) and yellow (#ffcc00), strong black stroke outlines.",
-    "recipe": "graphic_full: animated vector maps and countryballs illustrating historical partition and resurrection over time with dynamic sound effects."
+    "animation_idea": "A central countryball wearing a crown loses its crown and gets split into three smaller pieces on a map as neighboring balls shove it, triggered by the dialogue about splitting territory.",
+    "headline_pattern": "Year displayed in bold white numbers at the bottom center throughout the timeline progression.",
+    "look": "Fonts: Montserrat or Impact (bold sans-serif). Colours: #FF3366 (pink territory), #3366CC (blue territory), #FFCC00 (yellow territory), #FFFFFF (white). Outline: Thick black outlines on all text and characters. Stickers: Countryball characters with expressions and hats.",
+    "recipe": "graphic_full animation of historical countryballs enacting geopolitical events on an animated map with kinetic text and sound effects."
    }
   },
   {
@@ -422,11 +263,59 @@
    "title": "Success needs obsession \ud83d\udd25\u2728\ud83d\udcaf #physicswallah #alakhsir #neet #jee #upsc #shorts  @PhysicsWallah",
    "channel": "\ud835\udc14\ud835\udc23\ud835\udc23\ud835\udc30\ud835\udc1a\ud835\udc25 \ud835\udc04\ud835\udc1d\ud835\udc2e\ud835\udc15\ud835\udc1e\ud835\udc2b\ud835\udc2c\ud835\udc1e ",
    "niche": "motivation speech",
-   "views": 3203814,
-   "subs": 10500,
+   "views": 3298400,
+   "subs": 10600,
    "age_days": 3.0,
    "duration": 49,
-   "outlier": 10557.1
+   "outlier": 10525.9,
+   "analysis": {
+    "format_name": "Speaker Full with B-Roll Insert",
+    "one_line": "An inspiring speech about work obsession is delivered on stage with cutaways to the audience and bold yellow captions.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 3.4,
+      "layout": "speaker_full",
+      "what": "Speaker on stage with a mic telling a personal story about his wife, yellow captions centered above him."
+     },
+     {
+      "from_s": 3.4,
+      "to_s": 6.0,
+      "layout": "other",
+      "what": "Cutaway to the crowd recording with phones in an auditorium."
+     },
+     {
+      "from_s": 6.0,
+      "to_s": 33.8,
+      "layout": "speaker_full",
+      "what": "Speaker back on stage explaining his wife's question about working so hard."
+     },
+     {
+      "from_s": 33.8,
+      "to_s": 35.0,
+      "layout": "other",
+      "what": "Quick cutaway to the listening audience."
+     },
+     {
+      "from_s": 35.0,
+      "to_s": 48.0,
+      "layout": "speaker_full",
+      "what": "Speaker passionately explaining his obsession with work and love for his craft."
+     }
+    ],
+    "first_2s": "The speaker stands in a white shirt holding a microphone on stage, with bold yellow text 'SUCCESS NEEDS OBSESSION' locked to the top.",
+    "hook_mechanic": "A relatable personal anecdote about his wife visiting him at the office creates immediate curiosity about work-life balance and obsession.",
+    "graphics_style": "Minimalistic static headline bar at the top with yellow-orange gradient text on a dark outline, plus occasional audience reaction shots.",
+    "caption_style": "Centered, bold uppercase white/yellow text appearing dynamically word-by-word with clean sans-serif typography.",
+    "cuts_per_10s": 1.5,
+    "sound": "Clean lavalier microphone speech with an inspirational, subtle ambient background instrumental track.",
+    "why_it_holds": "High emotional stakes, authentic storytelling delivery, rhythmic cutting between speaker and audience, and strong emotional contrast.",
+    "fits_podcast_clips": true,
+    "animation_idea": "A scale weighing 'Family' on one side and 'Obsession/Work' on the other, tipping dramatically toward work when the climax line is delivered.",
+    "headline_pattern": "SUCCESS NEEDS OBSESSION",
+    "look": "Font: Montserrat Black, Colors: #FFD700 yellow text, #000000 outline, white speaker background framing.",
+    "recipe": "Speaker_full for 80 percent of the time with occasional audience cutaways (other) for pacing."
+   }
   },
   {
    "id": "y1YqwdJCyUg",
@@ -434,11 +323,11 @@
    "title": "Why Are IPL Cricket Balls So Expensive? | Ft. Sheldon Jackson | Konvo with Kathan",
    "channel": "Konvo With Kathan Clips ",
    "niche": "podcast clips",
-   "views": 2143520,
-   "subs": 4050,
+   "views": 2172137,
+   "subs": 4060,
    "age_days": 3.3,
    "duration": 42,
-   "outlier": 10309.7
+   "outlier": 10179.0
   },
   {
    "id": "8l48304ojqw",
@@ -446,11 +335,11 @@
    "title": "Harper opens up about the night her family held an intervention \ud83d\udc94 \"I really think you should g",
    "channel": "Tyler Ander",
    "niche": "podcast clips",
-   "views": 3280281,
-   "subs": 3480,
-   "age_days": 5.9,
+   "views": 3299399,
+   "subs": 3490,
+   "age_days": 6.0,
    "duration": 59,
-   "outlier": 9448.0
+   "outlier": 9359.0
   },
   {
    "id": "wsHp9yMJVTo",
@@ -458,11 +347,23 @@
    "title": "Why Did This Chinese Spy Always Keep the Lights Off? #history #spy #shorts",
    "channel": "Lore Konnect",
    "niche": "history animation",
-   "views": 5007460,
-   "subs": 6850,
-   "age_days": 6.9,
+   "views": 5014653,
+   "subs": 6870,
+   "age_days": 7.0,
    "duration": 60,
-   "outlier": 8718.1
+   "outlier": 8616.1
+  },
+  {
+   "id": "vM4GSJG7eVs",
+   "url": "https://www.youtube.com/shorts/vM4GSJG7eVs",
+   "title": "Why Always Saying NO Keeps You Struggling #mindset  #selfimprovement  #podcastclips 5",
+   "channel": "Decade Mind Clips",
+   "niche": "self improvement",
+   "views": 1528681,
+   "subs": 1630,
+   "age_days": 4.8,
+   "duration": 36,
+   "outlier": 7876.5
   },
   {
    "id": "TczEzqoZ65k",
@@ -470,11 +371,11 @@
    "title": "He Cut 1,000 Holes in a Brand-New Bridge\ud83d\ude33",
    "channel": "Dave V Clips",
    "niche": "history animation",
-   "views": 6162139,
-   "subs": 5220,
+   "views": 6177423,
+   "subs": 5230,
    "age_days": 12.4,
    "duration": 68,
-   "outlier": 6900.0
+   "outlier": 6865.0
   },
   {
    "id": "R-NebINCNg8",
@@ -482,11 +383,11 @@
    "title": "THEY CALLED GERMANY WEAK\u2026 \ud83c\udde9\ud83c\uddea\ud83d\udc80 #countryballs #shorts",
    "channel": "ImperialAnimationz",
    "niche": "history animation",
-   "views": 13168129,
-   "subs": 68700,
-   "age_days": 8.0,
+   "views": 13211826,
+   "subs": 69200,
+   "age_days": 8.1,
    "duration": 31,
-   "outlier": 6264.0
+   "outlier": 6198.7
   },
   {
    "id": "qbfoXu4wK70",
@@ -494,11 +395,11 @@
    "title": "Pretty Accurate \u2757#shorts #rajshamani #podcastclips #mindset #mindsetshift",
    "channel": "Thinkers Raj",
    "niche": "podcast clips",
-   "views": 2304364,
+   "views": 2314912,
    "subs": 1930,
-   "age_days": 8.9,
+   "age_days": 9.0,
    "duration": 15,
-   "outlier": 5898.4
+   "outlier": 5871.3
   },
   {
    "id": "dPU2So05s2Y",
@@ -506,11 +407,11 @@
    "title": "\u0c2d\u0c42\u0c2e\u0c3f \u0c15\u0c4a\u0c28\u0c21\u0c02 \u0c12\u0c15 \u0c28\u0c3f\u0c30\u0c4d\u0c23\u0c2f\u0c02\u2026 \u0c38\u0c02\u0c2a\u0c26 \u0c38\u0c43\u0c37\u0c4d\u0c1f\u0c3f\u0c02\u0c1a\u0c21\u0c02 \u0c12\u0c15 \u0c2a\u0c4d\u0c30\u0c2f\u0c3e\u0c23\u0c02! #akkineninagarjuna #realestate #viral #trending",
    "channel": "Gowithcsr",
    "niche": "real estate",
-   "views": 1915218,
+   "views": 1948681,
    "subs": 14600,
-   "age_days": 2.9,
+   "age_days": 3.0,
    "duration": 69,
-   "outlier": 5412.8
+   "outlier": 5357.3
   },
   {
    "id": "4J2lzlwb0Y4",
@@ -518,11 +419,11 @@
    "title": "emang bisa??? #gym #motivation #workout",
    "channel": "Rghaizann",
    "niche": "fitness tips",
-   "views": 1591049,
-   "subs": 4580,
+   "views": 1633711,
+   "subs": 4690,
    "age_days": 5.0,
    "duration": 30,
-   "outlier": 4740.7
+   "outlier": 4732.1
   },
   {
    "id": "X5eA0QYGJqk",
@@ -530,11 +431,11 @@
    "title": "The first Gun was just a Pipe",
    "channel": "VK SINGH",
    "niche": "history animation",
-   "views": 6023606,
-   "subs": 39500,
-   "age_days": 6.8,
+   "views": 6045524,
+   "subs": 39600,
+   "age_days": 6.9,
    "duration": 103,
-   "outlier": 4437.7
+   "outlier": 4395.4
   },
   {
    "id": "xyM6JPad6tY",
@@ -542,11 +443,11 @@
    "title": "\u0915\u094d\u092f\u094b\u0902 \u0932\u0921\u093c\u0915\u094b\u0902 \u092f\u0947 \u092c\u093e\u0924 \u0938\u091a \u0939\u0948 \u0928\u093e \ud83d\ude02hindi podcast #hindi #podcast #trending",
    "channel": "Sachchi Kahaniya Podcasts",
    "niche": "podcast clips",
-   "views": 5221473,
-   "subs": 10300,
+   "views": 5229786,
+   "subs": 10400,
    "age_days": 12.1,
    "duration": 17,
-   "outlier": 4264.6
+   "outlier": 4222.1
   },
   {
    "id": "SyAeLp_QqFc",
@@ -554,11 +455,11 @@
    "title": "From Friends to Rivals - The Hero Honda Story! #explainer #animation #shorts #herohonda #viralshorts",
    "channel": "Curious Clippy",
    "niche": "animated explainer",
-   "views": 1442142,
-   "subs": 2210,
+   "views": 1455722,
+   "subs": 2220,
    "age_days": 8.0,
    "duration": 60,
-   "outlier": 3853.6
+   "outlier": 3841.5
   },
   {
    "id": "K6hbQJ_oHwY",
@@ -566,11 +467,11 @@
    "title": "\ud83d\udd25 5 WEIGHT LOSS TIPS YOU NEED TO KNOW! \ud83d\udca5 #shorts #shortvideo #youtubeshorts #youtube",
    "channel": "Ft_surya",
    "niche": "fitness tips",
-   "views": 844334,
-   "subs": 897,
-   "age_days": 7.2,
+   "views": 851264,
+   "subs": 904,
+   "age_days": 7.3,
    "duration": 21,
-   "outlier": 3707.2
+   "outlier": 3695.5
   },
   {
    "id": "YTMM_t6nic0",
@@ -578,11 +479,11 @@
    "title": "\u092c\u091a\u094d\u091a\u094b\u0902 \u0915\u094b i Fhone \u0915\u0948\u0938\u0947 \u0926\u093f\u0932\u0935\u093e\u090f? \ud83d\ude31 vikas divyakirti sir speech #shorts #motivation #video",
    "channel": "The Open World",
    "niche": "motivation speech",
-   "views": 3044155,
-   "subs": 7110,
-   "age_days": 9.8,
+   "views": 3080358,
+   "subs": 7200,
+   "age_days": 9.9,
    "duration": 58,
-   "outlier": 3688.9
+   "outlier": 3678.6
   },
   {
    "id": "4kFNw0BlnNI",
@@ -590,11 +491,11 @@
    "title": "Best Motivation Speech #motivation #motivational #qoute #tiktokgrowthchallenge",
    "channel": "Sparky2trappy ",
    "niche": "motivation speech",
-   "views": 2155440,
+   "views": 2183437,
    "subs": 11900,
-   "age_days": 5.7,
+   "age_days": 5.8,
    "duration": 15,
-   "outlier": 3469.0
+   "outlier": 3464.2
   },
   {
    "id": "jISHpb2KQ0Q",
@@ -602,11 +503,11 @@
    "title": "They Forgot About the British Empire\u2026 \ud83c\uddec\ud83c\udde7\ud83d\udc80",
    "channel": "ImperialAnimationz",
    "niche": "history animation",
-   "views": 7980211,
-   "subs": 68700,
-   "age_days": 9.0,
+   "views": 8009457,
+   "subs": 69200,
+   "age_days": 9.1,
    "duration": 27,
-   "outlier": 3383.8
+   "outlier": 3353.4
   },
   {
    "id": "xmIFF9ah5hY",
@@ -614,11 +515,11 @@
    "title": "Secret Behind Fevicol Brand Strategy ! #business #viral #shortsindia #fevicol #brand #marketing",
    "channel": "Growithashish",
    "niche": "marketing tips",
-   "views": 4978597,
-   "subs": 20300,
-   "age_days": 11.0,
+   "views": 4996222,
+   "subs": 20400,
+   "age_days": 11.1,
    "duration": 66,
-   "outlier": 3183.2
+   "outlier": 3163.0
   },
   {
    "id": "nXNL83Y7ZWU",
@@ -626,23 +527,23 @@
    "title": "How CM Vijay Z+ Convoy Protects Him! \ud83e\udd2f\ud83d\udd25 | Tamil 3D Explainer",
    "channel": "Build It 3D Tamil",
    "niche": "animated explainer",
-   "views": 2262206,
-   "subs": 6610,
-   "age_days": 8.8,
+   "views": 2273295,
+   "subs": 6630,
+   "age_days": 8.9,
    "duration": 100,
-   "outlier": 3147.2
+   "outlier": 3128.8
   },
   {
-   "id": "YVTX6-dbSqI",
-   "url": "https://www.youtube.com/shorts/YVTX6-dbSqI",
-   "title": "Bike Aura+999\ud83c\udf77\u2620\ufe0f #motivationalquotesX#mindsetminute#motivation#selfimprovement",
-   "channel": "ASSAM RJ",
+   "id": "lW_Y4AAh1K0",
+   "url": "https://www.youtube.com/shorts/lW_Y4AAh1K0",
+   "title": "your mistakes make you better \ud83e\udde0 #shorts #selfimprovement",
+   "channel": "mindtraper",
    "niche": "self improvement",
-   "views": 1645132,
-   "subs": 4570,
-   "age_days": 8.0,
-   "duration": 12,
-   "outlier": 3049.1
+   "views": 1918592,
+   "subs": 4130,
+   "age_days": 10.2,
+   "duration": 21,
+   "outlier": 2932.1
   },
   {
    "id": "AIrRuwFM0vw",
@@ -650,11 +551,11 @@
    "title": "The billionaire blue print. #nikhilkamath #entrepreneur #wtfpodcast #podcast #ai #entrepreneurship",
    "channel": "secondtake",
    "niche": "entrepreneur podcast",
-   "views": 1869872,
-   "subs": 2370,
-   "age_days": 13.8,
+   "views": 1877862,
+   "subs": 2380,
+   "age_days": 13.9,
    "duration": 30,
-   "outlier": 2787.4
+   "outlier": 2776.9
   },
   {
    "id": "q0igVnGOhgM",
@@ -662,11 +563,11 @@
    "title": "6 Important Rules of Life #selfimprovement",
    "channel": "Arin Unfiltered",
    "niche": "self improvement",
-   "views": 2132139,
-   "subs": 11400,
+   "views": 2155423,
+   "subs": 11700,
    "age_days": 7.4,
    "duration": 36,
-   "outlier": 2714.5
+   "outlier": 2678.8
   },
   {
    "id": "gnZSiXzDIpc",
@@ -674,23 +575,11 @@
    "title": "Warning \u26a0\ufe0f from GodFather of Ai #learning #ai",
    "channel": "CuriousGuy ",
    "niche": "AI tools",
-   "views": 997543,
-   "subs": 2130,
+   "views": 1016486,
+   "subs": 2170,
    "age_days": 8.1,
    "duration": 135,
-   "outlier": 2680.1
-  },
-  {
-   "id": "6vO1_g6LW2k",
-   "url": "https://www.youtube.com/shorts/6vO1_g6LW2k",
-   "title": "Psychology Facts\u00a0\u00a0#psychology #intrestingfacts #randomfact #storytime #getthefacts #redditstories",
-   "channel": "The truth vault",
-   "niche": "psychology facts",
-   "views": 431619,
-   "subs": 6920,
-   "age_days": 2.0,
-   "duration": 65,
-   "outlier": 2629.0
+   "outlier": 2678.5
   },
   {
    "id": "nej9D8BMFMY",
@@ -698,23 +587,11 @@
    "title": "3 Name Letters That Face the Most Heartbreak \ud83d\udc94\ud83e\udec0 || #shorts  #shortviral #trending #motivation",
    "channel": "Munvex Decode ",
    "niche": "psychology facts",
-   "views": 862599,
+   "views": 872432,
    "subs": 28500,
    "age_days": 2.0,
    "duration": 39,
-   "outlier": 2611.2
-  },
-  {
-   "id": "lJzkFalB2eY",
-   "url": "https://www.youtube.com/shorts/lJzkFalB2eY",
-   "title": "Why You Never Miss the Letter E (Hidden Keyboard Trick)\ud83d\ude33 #smartphone #3danimation",
-   "channel": "X-planed",
-   "niche": "tech explained",
-   "views": 154308,
-   "subs": 368,
-   "age_days": 1.9,
-   "duration": 45,
-   "outlier": 2599.1
+   "outlier": 2534.7
   },
   {
    "id": "oGPWhj7I2Kg",
@@ -722,11 +599,35 @@
    "title": "Can Anyone Identify As BLACK? \ud83d\ude33",
    "channel": "DebatesRaw",
    "niche": "podcast clips",
-   "views": 7621495,
-   "subs": 124000,
+   "views": 7634105,
+   "subs": 125000,
    "age_days": 8.5,
    "duration": 66,
-   "outlier": 2556.1
+   "outlier": 2525.6
+  },
+  {
+   "id": "6vO1_g6LW2k",
+   "url": "https://www.youtube.com/shorts/6vO1_g6LW2k",
+   "title": "Psychology Facts\u00a0\u00a0#psychology #intrestingfacts #randomfact #storytime #getthefacts #redditstories",
+   "channel": "The truth vault",
+   "niche": "psychology facts",
+   "views": 436500,
+   "subs": 7090,
+   "age_days": 2.1,
+   "duration": 65,
+   "outlier": 2521.9
+  },
+  {
+   "id": "lJzkFalB2eY",
+   "url": "https://www.youtube.com/shorts/lJzkFalB2eY",
+   "title": "Why You Never Miss the Letter E (Hidden Keyboard Trick)\ud83d\ude33 #smartphone #3danimation",
+   "channel": "X-planed",
+   "niche": "tech explained",
+   "views": 156252,
+   "subs": 372,
+   "age_days": 2.0,
+   "duration": 45,
+   "outlier": 2521.7
   },
   {
    "id": "Abjkj5c9VKo",
@@ -734,11 +635,11 @@
    "title": "\ud83d\udebd That bend under your toilet has a job\u2014and you\u2019d notice if it disappeared \ud83e\udd22",
    "channel": "NowYouAre",
    "niche": "animated explainer",
-   "views": 1350277,
-   "subs": 15000,
-   "age_days": 4.6,
+   "views": 1361853,
+   "subs": 15100,
+   "age_days": 4.7,
    "duration": 95,
-   "outlier": 2401.8
+   "outlier": 2372.0
   },
   {
    "id": "lYAVsUt427g",
@@ -746,11 +647,11 @@
    "title": "Room Heater Chalane Se Bimar Kyun Padte Hain? Science Explained!",
    "channel": "Infinity Tales ",
    "niche": "science explained",
-   "views": 806950,
-   "subs": 1370,
-   "age_days": 9.3,
+   "views": 810781,
+   "subs": 1380,
+   "age_days": 9.4,
    "duration": 65,
-   "outlier": 2348.5
+   "outlier": 2330.5
   },
   {
    "id": "WyFxSq21vrE",
@@ -758,23 +659,23 @@
    "title": "THEY ERASED POLAND\u2026 \ud83c\uddf5\ud83c\uddf1\ud83d\udc80",
    "channel": "ImperialAnimationz",
    "niche": "history animation",
-   "views": 4157284,
-   "subs": 68700,
-   "age_days": 6.9,
+   "views": 4170335,
+   "subs": 69200,
+   "age_days": 7.0,
    "duration": 29,
-   "outlier": 2299.4
+   "outlier": 2271.3
   },
   {
-   "id": "L3mNyTRIe28",
-   "url": "https://www.youtube.com/shorts/L3mNyTRIe28",
-   "title": "Infinity Vision Explained: Marvel's Answer to Losing IMAX #avengers #infinityvision #doomsday",
-   "channel": "shubham mirdha",
-   "niche": "tech explained",
-   "views": 1075670,
-   "subs": 2040,
-   "age_days": 11.0,
-   "duration": 137,
-   "outlier": 2171.7
+   "id": "Tjj59FWjnMw",
+   "url": "https://www.youtube.com/shorts/Tjj59FWjnMw",
+   "title": "( Shocking Ability Of AI ) #devendragour #ytshorts #facts #technology #ai #news #psychology",
+   "channel": "Devendra Gour",
+   "niche": "AI tools",
+   "views": 2366170,
+   "subs": 134000,
+   "age_days": 2.9,
+   "duration": 63,
+   "outlier": 2215.5
   }
  ],
  "watched": [
@@ -784,59 +685,11 @@
    "title": "Don't rely on overconfidence \ud83d\udc80\ud83d\udd25#selfimprovement\u200b #motivation\u200b #success\u200b",
    "channel": "Saleya Yt",
    "niche": "self improvement",
-   "views": 4097829,
-   "subs": 1270,
-   "age_days": 1.9,
+   "views": 4123164,
+   "subs": 1280,
+   "age_days": 2.0,
    "duration": 15,
-   "outlier": 60350.6,
-   "analysis": {
-    "format_name": "animated_morality_tale",
-    "one_line": "An animated stick figure cartoon illustrating a parable about overconfidence and karma.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 5.0,
-      "layout": "graphic_full",
-      "what": "Blue stick figure carefully crosses a glass bridge over a gap, while green stick figure laughs confidently."
-     },
-     {
-      "from_s": 5.0,
-      "to_s": 10.0,
-      "layout": "graphic_full",
-      "what": "Green stick figure arrogantly struts across the bridge, trips on the rail, and falls."
-     },
-     {
-      "from_s": 10.0,
-      "to_s": 14.2,
-      "layout": "graphic_full",
-      "what": "Close up of green stick figure screaming in terror as he dangles and falls down into the abyss."
-     }
-    ],
-    "first_2s": "POV text headline at the top with skull and fire emojis, showing two stick figures at a broken cliff edge.",
-    "hook_mechanic": "Visual curiosity gap featuring a perilous gap, contrasting fearful caution vs overconfident arrogance.",
-    "graphics_style": "2D cartoon stick figure animation with bright cartoon backgrounds, clean vector style lines, and expressive facial reactions.",
-    "caption_style": "Static text headline at the top of the frame throughout the video, emojis at the bottom.",
-    "cuts_per_10s": 2.1,
-    "sound": "Dramatic musical build-up with suspenseful pulsing bass leading to a sudden fall sound effect.",
-    "why_it_holds": "Fast character pacing, instant narrative payoff, relatable cautionary tale about arrogance.",
-    "fits_podcast_clips": false,
-    "animation_idea": "A stick figure confidently marching forward, stumbling over a small obstacle, and dropping into an infinite loop abyss triggered by pride.",
-    "headline_pattern": "POV: [Action/Concept] \ud83d\udc80\ud83d\udd25",
-    "look": "Font: Roboto, Colors: #000000, #FFFFFF, #228B22, #0000FF, Outline: thin dark outlines on characters, Stickers: \ud83d\udc80\ud83d\udd25 emojis at top and bottom.",
-    "recipe": "graphic_full graphic_full graphic_full"
-   }
-  },
-  {
-   "id": "kyjYyb-oEfc",
-   "url": "https://www.youtube.com/shorts/kyjYyb-oEfc",
-   "title": "Bro's aura built different \ud83d\udc80 #discipline #selfimprovement #mindset #motivation #grind #edit",
-   "channel": "RKBX- EDITZ",
-   "niche": "self improvement",
-   "views": 17831407,
-   "subs": 42400,
-   "age_days": 2.8,
-   "duration": 19,
-   "outlier": 30775.1,
+   "outlier": 57990.0,
    "analysis": null
   },
   {
@@ -845,46 +698,46 @@
    "title": "ai is doing interview prep \ud83d\ude06 Comment \u201capp\u201d for the link. #interviewpilot #interviewpilotpartner",
    "channel": "Monika Saroj",
    "niche": "AI tools",
-   "views": 11897518,
-   "subs": 5130,
-   "age_days": 7.1,
+   "views": 12037153,
+   "subs": 5210,
+   "age_days": 7.2,
    "duration": 25,
-   "outlier": 23364.8,
+   "outlier": 23189.4,
    "analysis": {
-    "format_name": "prank video",
-    "one_line": "a person catches their sister using an ai tool during a job interview, pranking her live on camera.",
+    "format_name": "prank reveal interview",
+    "one_line": "A man catches his sister cheating in an online job interview using an AI app on her phone.",
     "segments": [
      {
       "from_s": 0.0,
-      "to_s": 5.0,
+      "to_s": 2.0,
       "layout": "speaker_full",
-      "what": "brother walks up behind sister in her room and tells her to put her hands up and down repeatedly"
+      "what": "Brother sneaks up behind sister on a video call and commands her hands up."
      },
      {
-      "from_s": 5.0,
-      "to_s": 12.0,
-      "layout": "other",
-      "what": "wider shot of the desk setup showing the laptop video call and the sister waving hands"
+      "from_s": 2.0,
+      "to_s": 13.0,
+      "layout": "speaker_full",
+      "what": "Sister raises and lowers hands on command while interviewer looks confused on laptop."
      },
      {
-      "from_s": 12.0,
+      "from_s": 13.0,
       "to_s": 24.0,
-      "layout": "speaker_card",
-      "what": "zoom in on the laptop screen and phone showing the ai interview pilot app generating an answer"
+      "layout": "other",
+      "what": "Close-up pan showing the phone running Interview Pilot app generating answers during the call."
      }
     ],
-    "first_2s": "the brother walks into the room yelling 'hands up' while the sister is in a video interview",
-    "hook_mechanic": "text overlay about catching a sister using ai mid-interview paired with sudden action",
-    "graphics_style": "minimalist phone screen UI mockups and app overlays showing live text generation",
-    "caption_style": "yellow bold sans-serif words appearing one by one in the lower center with black outline",
-    "cuts_per_10s": 1.5,
-    "sound": "original room audio with speaking and instructions, upbeat meme-style background effects",
-    "why_it_holds": "relatable tech humor combined with the cringe and suspense of almost getting caught cheating",
+    "first_2s": "A messy bedroom background with a girl in front of a laptop; text overlay reads 'caught my sister using AI mid-interview skull emoji'.",
+    "hook_mechanic": "High-stakes revelation about cheating on a job interview using AI, combined with the brother surprising his sister on camera.",
+    "graphics_style": "Real-world camera footage with dynamic smartphone screen close-ups showing live AI transcription and answer generation.",
+    "caption_style": "White bold text with yellow highlight words and black outline positioned centrally on screen.",
+    "cuts_per_10s": 0.5,
+    "sound": "Raw room audio with conversational dialogue and commands.",
+    "why_it_holds": "Relatable and funny modern workplace prank involving AI cheating during a high-stakes video interview.",
     "fits_podcast_clips": false,
-    "animation_idea": "an animated ai robot hand typing out answers on screen triggered whenever the word api is spoken",
-    "headline_pattern": "caught my sister using [tool] mid-[event] [emoji]",
-    "look": "font: Montserrat, colors: #ffff00 for text, #ffffff for ui elements, drop shadow on text",
-    "recipe": "speaker_full showing action and dialogue, followed by speaker_card zooming in on the phone screen"
+    "animation_idea": "An AI assistant floating bubble expanding on the phone screen with text typing out rapidly when a question is asked.",
+    "headline_pattern": "caught my [person] using [tool] [event] [emoji]",
+    "look": "Fonts: Montserrat bold; Colors: #FFFFFF, #FFD700; Outline: heavy black stroke; Stickers: skull emoji.",
+    "recipe": "speaker_full for the setup and prank reaction, followed by other for a close-up reveal of the smartphone app interface."
    }
   },
   {
@@ -893,41 +746,12 @@
    "title": "Pov:- bro smartwork iQ 999+\ud83e\udd2f #selfimprovement\u200b\u200b #motivation\u200b\u200b #success\u200b\u200b #quotes\u200b\u200b #advice\u200b\u200b #shorts",
    "channel": "Shan 1m",
    "niche": "self improvement",
-   "views": 22899719,
-   "subs": 16000,
-   "age_days": 8.4,
+   "views": 23006347,
+   "subs": 16700,
+   "age_days": 8.5,
    "duration": 10,
-   "outlier": 21587.3,
-   "analysis": {
-    "format_name": "animated stickman meme skit",
-    "one_line": "An animated stick figure outsmarts a police officer to get free food and lodging in prison, told through rapid visual gags.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 3.0,
-      "layout": "graphic_full",
-      "what": "A stick figure in rags swaps hats with a police officer, causing the officer to turn red in anger and lock him up."
-     },
-     {
-      "from_s": 3.0,
-      "to_s": 9.0,
-      "layout": "graphic_full",
-      "what": "The prisoner relaxing on a cell bed, eating fast food delivered by the frustrated guard, polishing a skull."
-     }
-    ],
-    "first_2s": "A stick figure prisoner puts his hat on a police officer, immediately cutting to a confrontation where the officer turns bright red.",
-    "hook_mechanic": "Text overlay 'POV:- BRO SMARTWORK IQ 999+' combined with a fast hat-swap trick setting up an unexpected outcome.",
-    "graphics_style": "2D stick figure animation with sketchy outlines, grayscale characters, a red-faced angry cop, and textured cell background.",
-    "caption_style": "Top header bar with channel branding and persistent POV text in bold sans-serif with neon glow.",
-    "cuts_per_10s": 3.3,
-    "sound": "Upbeat trending ethnic percussion background beat with punchy sound effects for actions.",
-    "why_it_holds": "Fast visual storytelling, humorous role reversal, and relatable meme format keep viewers hooked to see how the scam plays out.",
-    "fits_podcast_clips": false,
-    "animation_idea": "A stick figure placing a hat on an officer, triggering the officer to flash bright red #FF0000 with steam effects coming from ears.",
-    "headline_pattern": "POV:- BRO SMARTWORK IQ 999+",
-    "look": "Font: Montserrat, Colours: #FFFFFF, #FF0000, #333333, with drop shadow and watermark stickers.",
-    "recipe": "graphic_full for the entire duration with animated stick figures and visual gag transitions."
-   }
+   "outlier": 21022.8,
+   "analysis": null
   },
   {
    "id": "naSuSMz__a8",
@@ -935,46 +759,40 @@
    "title": "interview prep in a smarter way lol Comment \u201capp\u201dfor the link #interviewpilot #interviewpilotpartner",
    "channel": "Monika Saroj",
    "niche": "AI tools",
-   "views": 9946976,
-   "subs": 5130,
-   "age_days": 6.8,
+   "views": 10083118,
+   "subs": 5210,
+   "age_days": 6.9,
    "duration": 25,
-   "outlier": 20301.1,
+   "outlier": 20178.4,
    "analysis": {
-    "format_name": "POV Comedy Skit",
-    "one_line": "A comedic sketch showing a candidate cheating in a virtual interview using an AI app while faking hand gestures.",
+    "format_name": "POV interview comedy sketch",
+    "one_line": "A funny Gen Z job interview POV using an AI cheat app to answer technical questions.",
     "segments": [
      {
-      "from_s": 0,
-      "to_s": 2,
+      "from_s": 0.0,
+      "to_s": 12.0,
       "layout": "other",
-      "what": "POV text overlay with someone holding hand sanitizer and getting ready."
+      "what": "Candidate acts ridiculous and raises hands in mock surrender to the interviewer."
      },
      {
-      "from_s": 2,
-      "to_s": 12,
-      "layout": "speaker_full",
-      "what": "Candidate in a chair raising hands up and down according to instructions."
-     },
-     {
-      "from_s": 12,
-      "to_s": 25,
-      "layout": "speaker_card",
-      "what": "Laptop interview setup with phone displaying an AI response app."
+      "from_s": 12.0,
+      "to_s": 24.0,
+      "layout": "other",
+      "what": "Candidate uses an AI interview cheat app on phone to answer about API."
      }
     ],
-    "first_2s": "Hand sanitizer bottle in foreground with text overlay reading 'POV: GenZ during the interview \ud83d\udc80'.",
-    "hook_mechanic": "Visual incongruity and absurd premise of an online interview where the candidate must keep hands up.",
-    "graphics_style": "Real-time UI of mobile app Interview Pilot with white text cards on dark background.",
-    "caption_style": "Auto-generated yellow/white subtitles centered with word-by-word highlights.",
-    "cuts_per_10s": 2,
-    "sound": "Humorous vocal direction instructions and interview dialogue with sound effects.",
-    "why_it_holds": "Relatable comedic exaggeration of tech interview anxiety and AI cheating tools.",
+    "first_2s": "POV text overlay with a person raising hands in surrender during a virtual interview.",
+    "hook_mechanic": "Relatable humor about exaggerated Gen Z interview behavior combined with unexpected AI cheating.",
+    "graphics_style": "Simple smartphone screen recording of an AI interview app with high contrast yellow and black accents.",
+    "caption_style": "Bold white captions with yellow highlights centered on screen.",
+    "cuts_per_10s": 2.5,
+    "sound": "Humorous interview dialogue paired with comedic sound effects.",
+    "why_it_holds": "High curiosity about how the interview situation resolves and the comedic contrast between old-school interviews and AI cheating.",
     "fits_podcast_clips": false,
-    "animation_idea": "A phone screen glowing bright neon green with floating AI sparkles as the text types itself out automatically on command.",
-    "headline_pattern": "POV: [Subject] during the [Event] \ud83d\udc80",
-    "look": "Montserrat font in white (#FFFFFF) with black outlines and drop shadows, combined with humorous emojis.",
-    "recipe": "other -> speaker_full -> speaker_card"
+    "animation_idea": "A miniature robot stepping out of the smartphone screen and typing code onto the laptop when the AI app generates an answer.",
+    "headline_pattern": "POV: [Subject] during the [Event] [Emoji]",
+    "look": "Interviewer video call on laptop with blue wall background, white text with black outline, Arial-like sans-serif font.",
+    "recipe": "other -> other"
    }
   },
   {
@@ -983,71 +801,12 @@
    "title": "The Power of Branding: How a 50-Cent Juice Sold for $6 |#shorts",
    "channel": "Love Singh",
    "niche": "marketing tips",
-   "views": 16464335,
-   "subs": 29300,
-   "age_days": 5.0,
+   "views": 16531624,
+   "subs": 29500,
+   "age_days": 5.1,
    "duration": 52,
-   "outlier": 19276.6,
-   "analysis": {
-    "format_name": "branding_demonstration",
-    "one_line": "A vintage speaker demonstrates how packaging changes product value using three glasses of the same juice.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 7.0,
-      "layout": "speaker_full",
-      "what": "Speaker talks about a 50-cent glass vs $6 glass of juice."
-     },
-     {
-      "from_s": 7.0,
-      "to_s": 12.0,
-      "layout": "graphic_full",
-      "what": "Plastic cup with orange juice representing 50 cents."
-     },
-     {
-      "from_s": 12.0,
-      "to_s": 18.0,
-      "layout": "speaker_full",
-      "what": "Speaker pours next glass."
-     },
-     {
-      "from_s": 18.0,
-      "to_s": 20.0,
-      "layout": "graphic_full",
-      "what": "Glass with orange slice representing $2."
-     },
-     {
-      "from_s": 20.0,
-      "to_s": 30.0,
-      "layout": "speaker_full",
-      "what": "Speaker pours final fancy glass."
-     },
-     {
-      "from_s": 30.0,
-      "to_s": 33.0,
-      "layout": "graphic_full",
-      "what": "Fancy cocktail glass representing $6."
-     },
-     {
-      "from_s": 33.0,
-      "to_s": 52.0,
-      "layout": "speaker_full",
-      "what": "Speaker concludes the business lesson on branding."
-     }
-    ],
-    "first_2s": "A vintage video of a man speaking at a desk with bold text at the top and bottom.",
-    "hook_mechanic": "Visual transformation question: How do you turn a 50-cent drink into a $6 drink without changing the drink?",
-    "graphics_style": "Minimalist b-roll shots of drinks with price labels overlaid.",
-    "caption_style": "Yellow highlighted word-by-word captions centered at the bottom.",
-    "cuts_per_10s": 0.7,
-    "sound": "Vintage TV studio audio with clean voiceover and pouring sound effects.",
-    "why_it_holds": "A clear physical demonstration of a business concept keeps curiosity high until the reveal.",
-    "fits_podcast_clips": true,
-    "animation_idea": "A floating price tag above the product that morphs from 0.50 to 6.00 as zoom-in effect triggers on the glass.",
-    "headline_pattern": "The Power of Branding\n50-Cent Juice, Sold for $6",
-    "look": "Font: Montserrat. Colors: White text with yellow highlights (#FFD700), dark background overlay.",
-    "recipe": "Speaker introduces business puzzle -> b-roll demonstration of concept -> speaker explains core lesson."
-   }
+   "outlier": 18977.8,
+   "analysis": null
   },
   {
    "id": "7yHxvLzSvNo",
@@ -1056,10 +815,10 @@
    "channel": "PsychelabYT",
    "niche": "self improvement",
    "views": 2874458,
-   "subs": 819,
-   "age_days": 4.7,
+   "subs": 820,
+   "age_days": 4.8,
    "duration": 17,
-   "outlier": 19194.6,
+   "outlier": 18867.9,
    "analysis": null
   },
   {
@@ -1068,40 +827,46 @@
    "title": "Feline Fitness Tips #cat#meowbroisnewbie#petshub#pets #cute #cutecat#funny\ud83d\ude02\ud83d\ude02",
    "channel": "BOTBOT Funny",
    "niche": "fitness tips",
-   "views": 1719088,
-   "subs": 8230,
-   "age_days": 1.1,
+   "views": 1740611,
+   "subs": 8490,
+   "age_days": 1.2,
    "duration": 10,
-   "outlier": 17533.0,
+   "outlier": 16245.8,
    "analysis": {
     "format_name": "Viral Animal Sketch Animation",
-    "one_line": "AI-generated or edited funny cat videos blowing bubblegum and getting messy, alternating with real-life interaction.",
+    "one_line": "AI-generated or edited funny cat videos blowing and popping bubblegum with surreal interaction effects.",
     "segments": [
      {
       "from_s": 0.0,
-      "to_s": 4.0,
+      "to_s": 2.0,
       "layout": "other",
-      "what": "Two Siamese cats sitting on a carpet, one blowing a pink bubblegum."
+      "what": "Two Siamese cats sitting on a carpet, one blowing a pink bubblegum bubble."
      },
      {
-      "from_s": 4.0,
-      "to_s": 10.0,
+      "from_s": 2.0,
+      "to_s": 4.5,
       "layout": "other",
-      "what": "A cat interacting with a woman outside, blowing a blue bubble that pops on its face."
+      "what": "One cat passes a small blue candy or gum to the other cat."
+     },
+     {
+      "from_s": 4.5,
+      "to_s": 9.0,
+      "layout": "other",
+      "what": "A cat sitting next to a woman outside, blowing a blue bubble that explodes messily over its face."
      }
     ],
-    "first_2s": "A cat sitting like a human on a carpet, blowing a pink bubblegum that pops.",
-    "hook_mechanic": "Unexpected surreal humor showing a cat blowing bubblegum right at the start.",
-    "graphics_style": "CGI animal edits and bubblegum overlay effects.",
-    "caption_style": "No captions used in this visual-driven video.",
-    "cuts_per_10s": 2.0,
-    "sound": "Bubble blowing sound effects, squishy pop sounds, and cartoonish laughter at the end.",
-    "why_it_holds": "High cuteness factor mixed with surprising and funny visual gags that keep viewers watching till the punchline.",
+    "first_2s": "Two Siamese cats sitting upright on a rug; one cat is actively blowing a large pink bubblegum bubble that expands and contracts.",
+    "hook_mechanic": "Visual absurdity of realistic cats acting like humans blowing bubblegum, immediately stopping the scroll.",
+    "graphics_style": "CGI-augmented video realism with hyper-saturated bubble gum colors and funny facial deformation effects.",
+    "caption_style": "No captions are present in this video clip.",
+    "cuts_per_10s": 3.0,
+    "sound": "Quirky cartoon sound effects, gum blowing sounds, balloon popping noise, and cat laughing audio.",
+    "why_it_holds": "High curiosity and absurdity; viewers want to see if the bubble will pop and what happens next.",
     "fits_podcast_clips": false,
-    "animation_idea": "A realistic cat avatar blowing an expanding 3D bubblegum bubble that suddenly bursts with colorful slime splatter on impact.",
-    "headline_pattern": "None",
-    "look": "Natural room lighting and outdoor greenery.",
-    "recipe": "other -> other"
+    "animation_idea": "A 3D pink bubblegum sphere expanding in front of a cat's mouth until it pops into splatters across the screen, triggered at the start of the video.",
+    "headline_pattern": "No text headline or title overlay is used.",
+    "look": "Natural lighting, earthy brown rug background, vivid pink and blue bubblegum colors, clean high-definition camera look.",
+    "recipe": "other (cat video clip), other (cat action sequence), other (funny consequence or pop reaction)"
    }
   },
   {
@@ -1110,53 +875,12 @@
    "title": "RUSSIA WANTED ALASKA BACK\u2026 \ud83c\uddf7\ud83c\uddfa\ud83c\uddfa\ud83c\uddf8\ud83d\udc80",
    "channel": "Vexorian",
    "niche": "history animation",
-   "views": 17862421,
-   "subs": 102000,
+   "views": 17917850,
+   "subs": 105000,
    "age_days": 3.8,
    "duration": 30,
-   "outlier": 14876.2,
-   "analysis": {
-    "format_name": "Countryballs Animated Battle Short",
-    "one_line": "Fast-paced Countryballs geopolitical dispute animation with swords and comedic dialogue.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 7.0,
-      "layout": "graphic_full",
-      "what": "Russia ball demands Alaska back from USA ball, citing purchase price."
-     },
-     {
-      "from_s": 7.0,
-      "to_s": 14.0,
-      "layout": "graphic_full",
-      "what": "Allies join on both sides, setting up a sword fight."
-     },
-     {
-      "from_s": 14.0,
-      "to_s": 27.0,
-      "layout": "graphic_full",
-      "what": "Fast sword-fighting choreography between countries culminating in a final duel."
-     },
-     {
-      "from_s": 27.0,
-      "to_s": 29.0,
-      "layout": "graphic_full",
-      "what": "Final cliffhanger screen asking Who Wins?"
-     }
-    ],
-    "first_2s": "A Russia Countryball appears on a stylized world map speaking to the USA Countryball with bold pop-up text saying HEY, AMERICA!.",
-    "hook_mechanic": "Provocative historical demand (Russia wanting Alaska back) combined with cute circular characters holding swords.",
-    "graphics_style": "2D vector cartoon Countryballs on a colored world map background with fast camera pans, sword clash particle effects, and dynamic zooming.",
-    "caption_style": "Bold white sans-serif uppercase text centered on screen with black outline, word-by-word highlight animation.",
-    "cuts_per_10s": 5.0,
-    "sound": "Punchy sound effects for dialogue pops, sword draws, clashing steel, and dramatic cinematic percussion beats.",
-    "why_it_holds": "Constant motion, escalating conflict, recognizable characters, and quick comedic punchlines keep viewers hooked until the cliffhanger.",
-    "fits_podcast_clips": false,
-    "animation_idea": "Two vector ball characters slide in from opposite sides of the screen on a map background, swords extending instantly as dialogue hits keywords like Alaska or seven million, triggered by audio amplitude peaks.",
-    "headline_pattern": "Single centered uppercase word changing every 0.5 to 1 second matching speech rhythm.",
-    "look": "Font Montserrat in white with heavy black stroke and subtle drop shadow, colorful country flag circular textures (#E53935 red, #1E88E5 blue, #FDD835 yellow).",
-    "recipe": "graphic_full for the entire duration with dynamic zooming map backgrounds and animated speech text."
-   }
+   "outlier": 14393.7,
+   "analysis": null
   },
   {
    "id": "y-gWqIAd34o",
@@ -1164,70 +888,137 @@
    "title": "They Erased Poland From the Map \ud83c\uddf5\ud83c\uddf1 #countryballs #shorts",
    "channel": "Realm Drama",
    "niche": "history animation",
-   "views": 4104509,
-   "subs": 7300,
+   "views": 4106086,
+   "subs": 7450,
    "age_days": 3.3,
    "duration": 20,
-   "outlier": 14707.2,
+   "outlier": 14207.3,
    "analysis": {
-    "format_name": "History Countryball Animation",
-    "one_line": "An animated historical map video using countryballs to depict the partitions and eventual resurrection of Poland.",
+    "format_name": "Countryballs Animated Map Story",
+    "one_line": "An animated historical map video using Polandball characters to dramatize the partitions of Poland and its eventual resurgence.",
     "segments": [
      {
       "from_s": 0.0,
-      "to_s": 17.0,
+      "to_s": 2.0,
       "layout": "graphic_full",
-      "what": "Animated map of Europe showing countryballs of Poland, Prussia, Russia, and Austria dividing Polish territory in 1795, progressing through time to 1918 when Poland gains wings and returns."
+      "what": "Map of Europe in 1795 with Poland, Prussia, Austria, and Russia portrayed as countryball characters."
+     },
+     {
+      "from_s": 2.0,
+      "to_s": 7.0,
+      "layout": "graphic_full",
+      "what": "Prussia, Austria, and Russia divide Polish territory while Polandball loses its crown."
+     },
+     {
+      "from_s": 7.0,
+      "to_s": 11.0,
+      "layout": "graphic_full",
+      "what": "Time progression from 1795 to 1836 with Polish resistance ripples."
+     },
+     {
+      "from_s": 11.0,
+      "to_s": 19.0,
+      "layout": "graphic_full",
+      "what": "Year 1918 appears, Polandball grows massive wings and reclaims its territory with a crown."
      }
     ],
-    "first_2s": "Poland countryball with a crown in the center flanked by Prussia and Russia on a 1795 map background, text overlay reading POLAND. WE'RE SPLITTING YOU UP.",
-    "hook_mechanic": "Direct confrontation dialogue and dramatic country division visuals right at the start.",
-    "graphics_style": "2D vector cartoon map style with countryballs, vibrant primary colors, smooth scaling and motion paths.",
-    "caption_style": "Large bold white sans-serif text with black outline centered on screen, appearing word-by-word with high contrast.",
-    "cuts_per_10s": 2.5,
-    "sound": "Immersive historical soundscape with dramatic orchestral hits, shattering glass effects, and cinematic buildup.",
-    "why_it_holds": "Combines high-stakes historical drama, anthropomorphized countryballs, fast-paced territory changes, and a triumphant underdog narrative.",
+    "first_2s": "A map of Europe in 1795 featuring Polandball flanked by Prussia, Russia, and Austria with bold text reading 'POLAND. WE'RE SPLITTING YOU UP.'",
+    "hook_mechanic": "Direct confrontation dialogue between personified countries on a map, creating immediate dramatic tension and high-stakes conflict.",
+    "graphics_style": "Vibrant 2D vector animation featuring custom countryball characters with expressive eyes, accessories like crowns and spiked helmets, moving over a stylized parchment-style historical map.",
+    "caption_style": "Bold black sans-serif uppercase text with white outlines centered on screen word-by-word with high contrast.",
+    "cuts_per_10s": 4.5,
+    "sound": "Dramatic orchestral bass drops, tension-building sound effects, and epic cinematic percussion during the final transformation.",
+    "why_it_holds": "It combines historical storytelling with engaging internet meme culture (countryballs), rapid dialogue, dramatic sound design, and a satisfying underdog redemption arc.",
     "fits_podcast_clips": false,
-    "animation_idea": "A vector Poland countryball in the center of the screen sprouts giant white feathered wings and a golden crown while map borders shift and dissolve outward as the year changes to 1918.",
-    "headline_pattern": "Year indicator at bottom left (e.g., 1795, 1836, 1917, 1918) remaining static or updating dynamically to mark chronological progression.",
-    "look": "Font is Montserrat Bold, colors include cyan blue background (#2373a5), green landmass (#41a35a), bright red (#ff3355) and yellow (#ffcc00), strong black stroke outlines.",
-    "recipe": "graphic_full: animated vector maps and countryballs illustrating historical partition and resurrection over time with dynamic sound effects."
+    "animation_idea": "A central countryball wearing a crown loses its crown and gets split into three smaller pieces on a map as neighboring balls shove it, triggered by the dialogue about splitting territory.",
+    "headline_pattern": "Year displayed in bold white numbers at the bottom center throughout the timeline progression.",
+    "look": "Fonts: Montserrat or Impact (bold sans-serif). Colours: #FF3366 (pink territory), #3366CC (blue territory), #FFCC00 (yellow territory), #FFFFFF (white). Outline: Thick black outlines on all text and characters. Stickers: Countryball characters with expressions and hats.",
+    "recipe": "graphic_full animation of historical countryballs enacting geopolitical events on an animated map with kinetic text and sound effects."
+   }
+  },
+  {
+   "id": "gpJ2A_dumuQ",
+   "url": "https://www.youtube.com/shorts/gpJ2A_dumuQ",
+   "title": "Success needs obsession \ud83d\udd25\u2728\ud83d\udcaf #physicswallah #alakhsir #neet #jee #upsc #shorts  @PhysicsWallah",
+   "channel": "\ud835\udc14\ud835\udc23\ud835\udc23\ud835\udc30\ud835\udc1a\ud835\udc25 \ud835\udc04\ud835\udc1d\ud835\udc2e\ud835\udc15\ud835\udc1e\ud835\udc2b\ud835\udc2c\ud835\udc1e ",
+   "niche": "motivation speech",
+   "views": 3298400,
+   "subs": 10600,
+   "age_days": 3.0,
+   "duration": 49,
+   "outlier": 10525.9,
+   "analysis": {
+    "format_name": "Speaker Full with B-Roll Insert",
+    "one_line": "An inspiring speech about work obsession is delivered on stage with cutaways to the audience and bold yellow captions.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 3.4,
+      "layout": "speaker_full",
+      "what": "Speaker on stage with a mic telling a personal story about his wife, yellow captions centered above him."
+     },
+     {
+      "from_s": 3.4,
+      "to_s": 6.0,
+      "layout": "other",
+      "what": "Cutaway to the crowd recording with phones in an auditorium."
+     },
+     {
+      "from_s": 6.0,
+      "to_s": 33.8,
+      "layout": "speaker_full",
+      "what": "Speaker back on stage explaining his wife's question about working so hard."
+     },
+     {
+      "from_s": 33.8,
+      "to_s": 35.0,
+      "layout": "other",
+      "what": "Quick cutaway to the listening audience."
+     },
+     {
+      "from_s": 35.0,
+      "to_s": 48.0,
+      "layout": "speaker_full",
+      "what": "Speaker passionately explaining his obsession with work and love for his craft."
+     }
+    ],
+    "first_2s": "The speaker stands in a white shirt holding a microphone on stage, with bold yellow text 'SUCCESS NEEDS OBSESSION' locked to the top.",
+    "hook_mechanic": "A relatable personal anecdote about his wife visiting him at the office creates immediate curiosity about work-life balance and obsession.",
+    "graphics_style": "Minimalistic static headline bar at the top with yellow-orange gradient text on a dark outline, plus occasional audience reaction shots.",
+    "caption_style": "Centered, bold uppercase white/yellow text appearing dynamically word-by-word with clean sans-serif typography.",
+    "cuts_per_10s": 1.5,
+    "sound": "Clean lavalier microphone speech with an inspirational, subtle ambient background instrumental track.",
+    "why_it_holds": "High emotional stakes, authentic storytelling delivery, rhythmic cutting between speaker and audience, and strong emotional contrast.",
+    "fits_podcast_clips": true,
+    "animation_idea": "A scale weighing 'Family' on one side and 'Obsession/Work' on the other, tipping dramatically toward work when the climax line is delivered.",
+    "headline_pattern": "SUCCESS NEEDS OBSESSION",
+    "look": "Font: Montserrat Black, Colors: #FFD700 yellow text, #000000 outline, white speaker background framing.",
+    "recipe": "Speaker_full for 80 percent of the time with occasional audience cutaways (other) for pacing."
    }
   }
  ],
  "contrasts": [
   {
-   "hit": "https://www.youtube.com/shorts/kyjYyb-oEfc",
-   "hit_views": 17831407,
-   "flop": "https://www.youtube.com/shorts/ZglOzoRCPU4",
-   "flop_views": 23106,
-   "niche": "self improvement",
-   "hit_does": "Video 1 hooks the viewer immediately by showing a clever, stylized chess move, which appeals to a broad demographic.",
-   "flop_does": "Video 2 starts slowly with a man hanging on a pull-up bar, lacking an instant visual hook or universal appeal.",
-   "difference_that_matters": "The hit relies on a universally intriguing intellectual game with fast-paced cuts, while the flop focuses on a niche workout routine without an immediate hook.",
-   "rule": "Start every video with a fast-paced, universally recognized visual hook within the first 2 seconds."
-  },
-  {
-   "hit": "https://www.youtube.com/shorts/OusBsvGsXRE",
-   "hit_views": 11897518,
-   "flop": "https://www.youtube.com/shorts/1QtewnT0aLk",
-   "flop_views": 11617,
-   "niche": "AI tools",
-   "hit_does": "The hit video starts with an immediate disruption (a hand slamming down on the subject's head) that creates high tension and curiosity instantly.",
-   "flop_does": "The flop video begins by simply walking up and dropping a cleaning spray on the desk without any strong physical action or sudden disruption.",
-   "difference_that_matters": "Immediate physical action and surprise versus slow setup.",
-   "rule": "Start the first two seconds with a sudden physical disruption or high-tension action to hook viewers immediately."
-  },
-  {
    "hit": "https://www.youtube.com/shorts/IDDGRBmMeJk",
-   "hit_views": 22899719,
+   "hit_views": 23006347,
    "flop": "https://www.youtube.com/shorts/8u4JsADhc8o",
-   "flop_views": 24185,
+   "flop_views": 24525,
    "niche": "self improvement",
-   "hit_does": "The hit starts with a dramatic animated sketch featuring expressive stick figures in an engaging scenario, instantly hooking the viewer with character conflict and narrative curiosity.",
-   "flop_does": "The flop starts with a generic hand dropping balls onto a xylophone, which lacks a strong emotional hook, narrative context, or character-driven curiosity.",
-   "difference_that_matters": "The hit immediately establishes an engaging story with dynamic characters and conflict, whereas the flop relies on a sterile, repetitive ASMR/object-drop visual without initial narrative stakes.",
-   "rule": "Always open short-form videos with an immediate character-driven conflict, story hook, or emotional tension rather than a generic action or object demonstration."
+   "hit_does": "Video 1 features a fast-paced, high-stakes cartoon narrative involving conflict between police and a prisoner, immediately pulling the viewer into a dramatic scenario within the first two seconds.",
+   "flop_does": "Video 2 starts with a slow-paced physical demonstration of dropping a ball onto a xylophone, lacking dramatic tension or immediate storytelling engagement.",
+   "difference_that_matters": "Video 1 establishes an emotional narrative conflict instantly, whereas Video 2 relies on a mundane physical process without immediate hooks.",
+   "rule": "Start every short with an intense narrative conflict or dramatic action within the first two seconds to hook the viewer's attention."
+  },
+  {
+   "hit": "https://www.youtube.com/shorts/2EYto4FTWZ8",
+   "hit_views": 16531624,
+   "flop": "https://www.youtube.com/shorts/aiqvFRYODlo",
+   "flop_views": 900,
+   "niche": "marketing tips",
+   "hit_does": "Starts with a clear question to the audience and visually demonstrates the concept with a glass of juice",
+   "flop_does": "Starts with a generic statement about views and features a person talking into a microphone",
+   "difference_that_matters": "The hit immediately hooks the viewer with a tangible, visual puzzle and a direct question, whereas the flop opens with slow talking and abstract discussion",
+   "rule": "Start every video by immediately posing a visually intriguing question or demonstration rather than an abstract statement"
   }
  ],
  "rivals": [
@@ -1237,51 +1028,10 @@
    "url": "https://www.youtube.com/shorts/-Mlx7AayZTI",
    "title": "Santa delivered grandpa a house \ud83d\ude02 @BOXABL",
    "channel": "LosSantosClips",
-   "views": 3388012,
+   "views": 3425763,
    "duration": 21,
    "published": "2026-12-11",
-   "analysis": {
-    "format_name": "Viral Stunt Prank Skit",
-    "one_line": "A dramatic reveal video showing an elderly grandpa reacting to a prefabricated modular home being dropped into his backyard by a crane.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 4.0,
-      "layout": "speaker_full",
-      "what": "Grandpa in Santa hat looks up in shock as a large white Boxable unit descends with snow."
-     },
-     {
-      "from_s": 4.0,
-      "to_s": 10.0,
-      "layout": "speaker_full",
-      "what": "Grandpa reacts to the landed module in his yard and questions what is happening inside."
-     },
-     {
-      "from_s": 10.0,
-      "to_s": 17.0,
-      "layout": "speaker_full",
-      "what": "The door of the unit cuts open with sparks and reveals a fully decorated Christmas tree inside."
-     },
-     {
-      "from_s": 17.0,
-      "to_s": 20.0,
-      "layout": "speaker_full",
-      "what": "Grandpa falls back into the snow laughing and wishing Merry Christmas."
-     }
-    ],
-    "first_2s": "A wide shot of grandpa looking up at a crane dropping a mysterious white box from the sky, with bold caption 'POV: snow dumped on GRANDPA \ud83d\ude31\ud83c\udf84'.",
-    "hook_mechanic": "Visual absurdity of a giant modular housing unit descending from a crane into a residential backyard, coupled with an emotional elderly reaction.",
-    "graphics_style": "Minimalistic text overlays, bold white tracking captions with occasional colored or highlighted keywords, centered headline badge with rounded corners.",
-    "caption_style": "Centered single-word kinetic captions popping up word-by-word with clean sans-serif typography, capital letters, and high contrast against background.",
-    "cuts_per_10s": 1.5,
-    "sound": "Immersive sound effects of crane activity, snow impact thud, cutting torch sparks, dramatic orchestral sting, and elderly laughter.",
-    "why_it_holds": "High production value stunt prank creates immediate curiosity about what is inside the box, combined with wholesome emotional payoff at the end.",
-    "fits_podcast_clips": false,
-    "animation_idea": "A 3D isometric house drop-in animation where a tiny house blueprint lands on a map grid and expands into a fully furnished room upon voice command, built via SVG scaling and CSS transitions.",
-    "headline_pattern": "POV: [event description] [emoji] [emoji] fixed at the upper third of the screen throughout the video.",
-    "look": "Font: Montserrat Black. Colors: #FFFFFF white, #000000 black background card, #FF3B30 red accent. Clean modern aesthetic with crisp winter lighting.",
-    "recipe": "speaker_full for the entire video with kinetic text captions and high-impact dramatic cut scene at the climax."
-   }
+   "analysis": null
   },
   {
    "campaign": "boxabl",
@@ -1289,7 +1039,7 @@
    "url": "https://www.youtube.com/shorts/Ox7Saq6KMlU",
    "title": "This is one of the best solution to homelessness! @BOXABL #jre",
    "channel": "OffCutFr",
-   "views": 1409001,
+   "views": 1409537,
    "duration": 21,
    "published": "2026-12-12",
    "analysis": null
@@ -1300,57 +1050,10 @@
    "url": "https://www.youtube.com/shorts/til6eyL4F4c",
    "title": "My Ex Wife Moved In Next Door #boxabl @boxabl #robloxmemes",
    "channel": "Block Theory",
-   "views": 1288300,
+   "views": 1293902,
    "duration": 64,
    "published": "2026-12-18",
-   "analysis": {
-    "format_name": "Gameplay commentary story",
-    "one_line": "A story told through Roblox gameplay footage about houses bouncing on springs and making money.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 2.0,
-      "layout": "graphic_full",
-      "what": "Roblox house bouncing on giant springs with money counter at top."
-     },
-     {
-      "from_s": 2.0,
-      "to_s": 15.0,
-      "layout": "other",
-      "what": "Roblox neighborhood flyby showing houses and characters interacting."
-     },
-     {
-      "from_s": 15.0,
-      "to_s": 30.0,
-      "layout": "other",
-      "what": "Character interactions at fences with numbers floating above houses."
-     },
-     {
-      "from_s": 30.0,
-      "to_s": 44.0,
-      "layout": "other",
-      "what": "Characters trading items like casseroles and treadmills in front of houses."
-     },
-     {
-      "from_s": 44.0,
-      "to_s": 63.0,
-      "layout": "other",
-      "what": "Nighttime house bouncing rapidly, money climbing to 200,000, morning reveal."
-     }
-    ],
-    "first_2s": "A Roblox house bouncing violently on blue springs with a counter reading $496,000.",
-    "hook_mechanic": "Visual absurdity of houses bouncing on giant springs paired with dramatic wealth escalation.",
-    "graphics_style": "Low-poly 3D Roblox style with vibrant pastel colors, clean white fonts, and floating UI money badges.",
-    "caption_style": "No burnt-in captions; relies entirely on clear voiceover narration.",
-    "cuts_per_10s": 2.5,
-    "sound": "Upbeat bouncy game music with bouncy sound effects and narration.",
-    "why_it_holds": "Unusual gameplay combined with a funny personal rivalry story keeps viewers watching for the resolution.",
-    "fits_podcast_clips": false,
-    "animation_idea": "A floating money counter above a Roblox house that rapidly ticks upward as spring vibrations increase, triggering color shifts from blue to pink.",
-    "headline_pattern": "None",
-    "look": "Inter font, hex colors #FFFFFF white, #4A90E2 blue, #FFB6C1 pink, clean UI cards with dark semi-transparent backgrounds.",
-    "recipe": "graphic_full followed by other gameplay visuals matching narration."
-   }
+   "analysis": null
   },
   {
    "campaign": "parrot-finance",
@@ -1358,7 +1061,7 @@
    "url": "https://www.youtube.com/shorts/5dgyp92Hknc",
    "title": "Even This Parrot Knows How to Make Money! \ud83d\ude02 | Financial Education After 50",
    "channel": "Financial  Education After 50",
-   "views": 33290,
+   "views": 33293,
    "duration": 10,
    "published": "2026-12-18",
    "analysis": null
@@ -1369,50 +1072,50 @@
    "url": "https://www.youtube.com/shorts/RV-m6Okdy8Q",
    "title": "Investor tried stealing a $250K deal \ud83d\udc80 @Parrot_Finance1 #shorts",
    "channel": "High Stakes",
-   "views": 20626,
+   "views": 20630,
    "duration": 22,
    "published": "2026-11-23",
    "analysis": {
-    "format_name": "Shark Tank Deal Negotiation",
-    "one_line": "A high-tension negotiation clip from a business pitch show featuring dynamic speaker cuts, bold captions, and rapid counter-offers.",
+    "format_name": "Shark Tank Deal Hijacking Reaction Edit",
+    "one_line": "A high-tension reality TV clip featuring rapid investor bidding wars, highlighted with word-by-word kinetic captions and reaction cuts.",
     "segments": [
      {
       "from_s": 0.0,
       "to_s": 4.0,
       "layout": "speaker_full",
-      "what": "Investors and founder talking about 250k deal terms with title banner at top."
+      "what": "Initial founder pitch and investor negotiation opening with counter offers."
      },
      {
       "from_s": 4.0,
       "to_s": 10.0,
       "layout": "speaker_full",
-      "what": "Founder counters with 4% and 2% advisory shares, investor jumps in."
+      "what": "Quick cuts between competing sharks offering terms and founders reacting."
      },
      {
       "from_s": 10.0,
-      "to_s": 14.0,
+      "to_s": 15.0,
       "layout": "speaker_full",
-      "what": "Back and forth argument over who the deal was directed to."
+      "what": "Dispute over who the offer was intended for with dramatic closeups."
      },
      {
-      "from_s": 14.0,
-      "to_s": 20.0,
+      "from_s": 15.0,
+      "to_s": 21.0,
       "layout": "speaker_full",
-      "what": "Deal acceptance and excited reaction from founders."
+      "what": "Final deal acceptance and celebration by the founders."
      }
     ],
-    "first_2s": "A close-up shot of a male investor speaking with a bold black-and-green headline box at the top reading 'Rival Investor Tries Hijacking Their $250K Deal'.",
-    "hook_mechanic": "High-stakes drama involving a rival investor hijacking an ongoing deal, instantly creating conflict and curiosity.",
-    "graphics_style": "Minimalistic bottom text boxes and top header card with solid green highlight on 'Hijacking'.",
-    "caption_style": "Centered dynamic yellow/white words appearing one by one or phrase by phrase as spoken.",
-    "cuts_per_10s": 6.5,
-    "sound": "Original reality TV dialogue with dramatic pause pacing and upbeat reaction cheers.",
-    "why_it_holds": "Fast-paced editing, sharp interpersonal conflict, and high financial stakes keep the viewer hooked until the deal closes.",
+    "first_2s": "Shows the founder speaking while a bold headline reads 'Rival Investor Tries Hijacking Their $250K Deal' at the top in white text with a green highlight on 'Hijacking'.",
+    "hook_mechanic": "High-stakes drama headline combined with rapid multi-person negotiation setting up an immediate conflict.",
+    "graphics_style": "Minimal static top banner for the headline with dynamic word-by-word animated captions.",
+    "caption_style": "Centered word-by-word kinetic subtitles in white with black stroke, highlighting key numbers in green.",
+    "cuts_per_10s": 7.5,
+    "sound": "Original reality TV dialogue with dramatic tension build-up and cheering sound effect at the end.",
+    "why_it_holds": "Fast-paced editing of a high-stakes auction dynamic creates intense curiosity about who wins the deal.",
     "fits_podcast_clips": true,
-    "animation_idea": "A percentage meter bar filling up in red and green as the investors battle over the equity stakes.",
-    "headline_pattern": "Rival [Role] Tries [Action] Their $[Amount] [Asset]",
-    "look": "Inter font, primary colours white, yellow, and green, clean black header box with rounded corners.",
-    "recipe": "speaker_full for all cuts with dynamic kinetic captions and periodic top banner context."
+    "animation_idea": "An animated split-screen progress bar or bidding meter showing the competing offers climbing in real-time as each shark speaks, styled with neon green SVG numbers.",
+    "headline_pattern": "Rival [Role] Tries [Action] Their $[Amount] [Asset] centered at the top in bold sans-serif, staying on screen throughout the video.",
+    "look": "Font is Montserrat (Google Fonts), colors are white (#FFFFFF) and green (#2ECC71), with strong black outlines on captions.",
+    "recipe": "speaker_full with rapid character cuts and kinetic captions highlighting key monetary values."
    }
   },
   {
@@ -1424,72 +1127,7 @@
    "views": 9945,
    "duration": 25,
    "published": "2026-11-23",
-   "analysis": {
-    "format_name": "Shark Tank Reaction Breakdown",
-    "one_line": "A shark tank pitch clip featuring sharp cuts between sharks and founders, held together by dynamic auto-captions and an intriguing financial debate.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 1.0,
-      "layout": "speaker_full",
-      "what": "Shark speaking while expressing skepticism"
-     },
-     {
-      "from_s": 1.0,
-      "to_s": 2.0,
-      "layout": "speaker_full",
-      "what": "Second shark talking"
-     },
-     {
-      "from_s": 2.0,
-      "to_s": 3.0,
-      "layout": "speaker_full",
-      "what": "Three young female founders standing on stage listening"
-     },
-     {
-      "from_s": 3.0,
-      "to_s": 7.0,
-      "layout": "speaker_full",
-      "what": "First shark talking back and forth with hand gestures"
-     },
-     {
-      "from_s": 7.0,
-      "to_s": 12.0,
-      "layout": "speaker_full",
-      "what": "Shark explaining brokerage flow while camera cuts to other sharks listening"
-     },
-     {
-      "from_s": 12.0,
-      "to_s": 17.0,
-      "layout": "speaker_full",
-      "what": "Shark challenging the business model, founders listening closely"
-     },
-     {
-      "from_s": 17.0,
-      "to_s": 23.0,
-      "layout": "speaker_full",
-      "what": "Shark questioning if it is a real business, cut to female shark asking about protectability"
-     },
-     {
-      "from_s": 23.0,
-      "to_s": 25.0,
-      "layout": "speaker_full",
-      "what": "Female shark finishing her question about defensibility"
-     }
-    ],
-    "first_2s": "A close-up of a shark questioning young founders with bold white and green captions reading Why would I you little teenagers telling me it's free?",
-    "hook_mechanic": "Conflict hook combining age mockery and a controversial free business model claim that triggers instant curiosity.",
-    "graphics_style": "Minimal overlays with occasional highlighted keywords in green and subtle brand logos on founders' sweaters.",
-    "caption_style": "Centered multi-word kinetic captions with active keywords highlighted in bright green on a dark outline.",
-    "cuts_per_10s": 4.5,
-    "sound": "Original TV show dialogue with crisp speech and dramatic reality TV background tension music.",
-    "why_it_holds": "High stakes confrontation between experienced investors and young entrepreneurs combined with rapid speaker switches.",
-    "fits_podcast_clips": true,
-    "animation_idea": "An animated sliding stock trading graph with a glowing green arrow pointing down when commission flow is discussed, built using SVG paths and CSS keyframe translation.",
-    "headline_pattern": "He Mocked Their Age, Then Exposed Free Apps",
-    "look": "Inter font, white primary text with #2ecc71 green highlights, black outline, no emojis.",
-    "recipe": "speaker_full cuts between the host/investor and the founders reacting, driven by fast-paced dialogue."
-   }
+   "analysis": null
   },
   {
    "campaign": "perplexity-rogan",
@@ -1500,42 +1138,7 @@
    "views": 55319,
    "duration": 16,
    "published": "2026-12-16",
-   "analysis": {
-    "format_name": "Podcast Guest Trivia Reveal",
-    "one_line": "A Joe Rogan podcast clip where guests guess trivia and a fact-check graphic pops up to reveal the surprising winner.",
-    "segments": [
-     {
-      "from_s": 0.0,
-      "to_s": 2.0,
-      "layout": "speaker_full",
-      "what": "Guest talking with a headline banner at the top asking a trivia question."
-     },
-     {
-      "from_s": 2.0,
-      "to_s": 6.0,
-      "layout": "speaker_full",
-      "what": "Joe Rogan and guest going back and forth guessing the answer."
-     },
-     {
-      "from_s": 6.0,
-      "to_s": 16.0,
-      "layout": "speaker_card",
-      "what": "Joe Rogan reacting while a ranked list table graphic slides up from the bottom showing statistics."
-     }
-    ],
-    "first_2s": "A headline bar at the top with yellow and white text asking 'WHICH COUNTRY HAS THE MOST SERIAL KILLERS?' with an emoji, over a podcast guest speaking.",
-    "hook_mechanic": "Asking a provocative trivia question right at the start with bold colored text and an emoji.",
-    "graphics_style": "Clean modern UI dark-mode table screenshot with white text and highlight rows, sliding in dynamically.",
-    "caption_style": "Large bold central words highlighted in yellow and white, appearing word by word with slight scale pop.",
-    "cuts_per_10s": 3.0,
-    "sound": "Podcast studio audio with slight bass boost on emphasis and punchy sound effects for text/graphics.",
-    "why_it_holds": "Combines high-curiosity true crime trivia with recognizable podcast personalities and an immediate factual reveal.",
-    "fits_podcast_clips": true,
-    "animation_idea": "A 3D bar chart zooming out with the United States bar towering over all other countries instantly when the number 3803 is spoken.",
-    "headline_pattern": "WHICH [TOPIC] HAS THE [SUPERLATIVE] [NOUN]? \ud83d\ude33",
-    "look": "Montserrat font, bold weights, bright yellow (#FFD700) and white text on black backdrop with soft drop shadow.",
-    "recipe": "speaker_full for 6s, then speaker_card with a data table graphic slide-in for the remainder."
-   }
+   "analysis": null
   },
   {
    "campaign": "perplexity-rogan",
@@ -1548,69 +1151,98 @@
    "published": "2026-12-16",
    "analysis": {
     "format_name": "Podcast Trivia Reveal",
-    "one_line": "A podcast clip opens with a trivia question, cycling through graphic cutaways and statistics to reveal the shocking answer.",
+    "one_line": "A podcast clip featuring a trivia question answered with rapid B-roll cutaways and a data table.",
     "segments": [
      {
       "from_s": 0.0,
-      "to_s": 1.1,
+      "to_s": 1.0,
       "layout": "speaker_full",
-      "what": "Guest speaking on podcast"
+      "what": "Guest speaking in podcast studio"
      },
      {
-      "from_s": 1.1,
-      "to_s": 1.8,
+      "from_s": 1.0,
+      "to_s": 2.0,
       "layout": "graphic_full",
-      "what": "Montage of serial killer shows/portraits"
+      "what": "Famous serial killer photo montage"
      },
      {
-      "from_s": 1.8,
-      "to_s": 3.9,
+      "from_s": 2.0,
+      "to_s": 4.0,
       "layout": "speaker_full",
-      "what": "Joe Rogan talking"
+      "what": "Host asking trivia question"
      },
      {
-      "from_s": 3.9,
-      "to_s": 5.1,
+      "from_s": 4.0,
+      "to_s": 5.0,
       "layout": "graphic_full",
-      "what": "American eagle with flag background"
+      "what": "American eagle in front of US flag"
      },
      {
-      "from_s": 5.1,
-      "to_s": 6.3,
+      "from_s": 5.0,
+      "to_s": 6.0,
       "layout": "speaker_full",
-      "what": "Joe Rogan confirming USA"
+      "what": "Host reacting"
      },
      {
-      "from_s": 6.3,
-      "to_s": 13.5,
+      "from_s": 6.0,
+      "to_s": 13.0,
       "layout": "graphic_full",
-      "what": "Statistical table showing serial killer rankings by country"
+      "what": "Data table showing serial killer rankings"
      }
     ],
-    "first_2s": "A guest says 'lot of' with a caption 'serial killers' on screen while a trivia question headline 'WHICH COUNTRY HAS THE MOST SERIAL KILLERS?' appears at the top.",
-    "hook_mechanic": "Trivia question overlaid on the video combined with rapid cutaways to dramatic stock imagery before the answer is given.",
-    "graphics_style": "High-contrast photographic cutaways and a clean dark-mode statistical table graphic with white and yellow highlighting.",
-    "caption_style": "Dynamic word-by-word highlight captions in yellow and white, bold sans-serif, centered near the lower third.",
+    "first_2s": "A guest says 'we have a lot of', followed instantly by a full-screen montage of famous serial killers with the headline 'WHICH COUNTRY HAS THE MOST SERIAL KILLERS?' at the top.",
+    "hook_mechanic": "A provocative trivia question ('Which country has the most serial killers?') combined with immediate visual B-roll cuts.",
+    "graphics_style": "Minimalistic data tables and stock images (Netflix true crime style portraits, eagle stock photo), dark grey backgrounds with white text.",
+    "caption_style": "Large bold yellow sans-serif font centered on screen, word-by-word highlight animation.",
     "cuts_per_10s": 5.0,
-    "sound": "Podcast audio with crisp dialogue, upbeat subtle background music building tension, and sound effects on cuts.",
-    "why_it_holds": "Fast-paced visual changes, unexpected archival and stock imagery interrupting the talking head, and curiosity about the trivia ranking.",
+    "sound": "Podcast audio track with punchy sound effects on each cut.",
+    "why_it_holds": "Rapid visual transitions between speaker and illustrative B-roll maintain high pacing and satisfy curiosity quickly.",
     "fits_podcast_clips": true,
-    "animation_idea": "A 3D bar chart rising out of a world map, with the US bar shooting up past 3,000 while other countries remain tiny, triggered when Joe Rogan says 'We rule by over 3,000'.",
-    "headline_pattern": "WHICH COUNTRY HAS THE MOST SERIAL KILLERS? (White text on black background banner at the top, remaining for the whole clip)",
-    "look": "Font: Montserrat. Colors: #FFFFFF white, #FFD700 yellow, #111111 dark background. Thick black text outline and drop shadow on captions.",
-    "recipe": "speaker_full with kinetic captions, cutting rapidly to graphic_full stock images and data charts to illustrate the dialogue."
+    "animation_idea": "A 3D world map where red pin markers drop onto countries sequentially, scaling up with a pulse effect as the spoken rank number increases, built with SVG and CSS scale transitions.",
+    "headline_pattern": "WHICH COUNTRY HAS THE MOST SERIAL KILLERS?",
+    "look": "Montserrat font in bright yellow (#FFD700) and white, heavy drop shadow, centered on screen, no emojis.",
+    "recipe": "speaker_full cut to graphic_full B-roll and data tables, alternating rapidly with speaker_full."
    }
   },
   {
    "campaign": "perplexity-rogan",
-   "id": "gphOkTwy5-I",
-   "url": "https://www.youtube.com/shorts/gphOkTwy5-I",
-   "title": "Joe Rogan Settles 165-lb Man vs 160-lb Cougar #perplexity",
-   "channel": " Unfiltered Mics",
-   "views": 33583,
-   "duration": 22,
+   "id": "EhM3RpKAP9g",
+   "url": "https://www.youtube.com/shorts/EhM3RpKAP9g",
+   "title": "Joe Rogan Asks Perplexity The Darkest Question About True Crime? Must try! #perplexity",
+   "channel": "MindTalks",
+   "views": 33589,
+   "duration": 14,
    "published": "2026-12-17",
-   "analysis": null
+   "analysis": {
+    "format_name": "Podcast clip with data visualization",
+    "one_line": "Joe Rogan discusses global serial killer statistics with a dynamic on-screen chart overlay.",
+    "segments": [
+     {
+      "from_s": 0.0,
+      "to_s": 5.0,
+      "layout": "speaker_full",
+      "what": "Joe Rogan speaking in the podcast studio with large yellow captions below."
+     },
+     {
+      "from_s": 5.0,
+      "to_s": 13.5,
+      "layout": "speaker_card",
+      "what": "A data table overlay appears at the bottom half showing ranking of serial killers by country while Joe speaks."
+     }
+    ],
+    "first_2s": "Joe Rogan speaking with bold yellow and white captions on screen: 'Which country has the most serial killers?' with a skull emoji at the top.",
+    "hook_mechanic": "A provocative trivia question displayed as a top headline paired with a skull emoji, immediately sparking curiosity.",
+    "graphics_style": "Dark mode styled UI data table popup with white text, red accents, and high-contrast ranking numbers.",
+    "caption_style": "Large chunky uppercase font, yellow highlight on spoken words, centred in the lower third.",
+    "cuts_per_10s": 0.0,
+    "sound": "Clean podcast voice audio with crisp punchy sound effects on text and graphic pop-ins.",
+    "why_it_holds": "Combines a recognizable high-profile speaker with an interactive visual data reveal that answers the hook question.",
+    "fits_podcast_clips": true,
+    "animation_idea": "A 3D bar chart rising dynamically from the bottom of the screen as the numbers are read aloud, with the US bar towering over the rest.",
+    "headline_pattern": "Which country has the most serial killers? [skull emoji]",
+    "look": "Inter font, primary yellow #FFCC00, dark grey #1A1A1A, white text, subtle text drop shadows.",
+    "recipe": "Speaker full introduces the question, then speaker card transitions to a graphic overlay showing the data table as the answer is revealed."
+   }
   }
  ]
 }

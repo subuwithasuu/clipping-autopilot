@@ -2590,5 +2590,160 @@
    "state/refs/thn7K7ipA0M/hq3.jpg",
    "state/refs/thn7K7ipA0M/hqdefault.jpg"
   ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/EhM3RpKAP9g",
+  "views": 33589,
+  "outlier": null,
+  "animation_idea": "A 3D bar chart rising dynamically from the bottom of the screen as the numbers are read aloud, with the US bar towering over the rest.",
+  "headline_pattern": "Which country has the most serial killers? [skull emoji]",
+  "look": "Inter font, primary yellow #FFCC00, dark grey #1A1A1A, white text, subtle text drop shadows.",
+  "first_2s": "Joe Rogan speaking with bold yellow and white captions on screen: 'Which country has the most serial killers?' with a skull emoji at the top.",
+  "format_name": "Podcast clip with data visualization"
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/ofEV0OC6kVk",
+  "views": 3385651,
+  "outlier": 9774.8,
+  "source": "youtube",
+  "format_name": "Split Screen Meme Frame",
+  "animation_idea": "The central video window uses a subtle pulse scale and vignette mask to draw focus to the bride's muscles, triggered instantly as the clip begins. The layout remains static with a floating anchor skeleton at the bottom and a bold headline banner up top.",
+  "look": "Text style is clean sans-serif with heavy drop shadows, featuring a white headline box and a static 3D skeleton render below. Colours are monochrome black and white with stark red accents (#FF0000) inside the video overlay.",
+  "first_2s": "A bold white headline box reading 'Bro Married A Whole Bodyguard \ud83d\udc80' instantly appears above a rounded rectangular video frame showing a muscular bride, anchored by a realistic 3D skeleton at the bottom.",
+  "headline_pattern": "Bro [Action] A Whole [Noun] \ud83d\udc80",
+  "refs": [
+   "state/refs/ofEV0OC6kVk/hq1.jpg",
+   "state/refs/ofEV0OC6kVk/hq2.jpg",
+   "state/refs/ofEV0OC6kVk/hq3.jpg",
+   "state/refs/ofEV0OC6kVk/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/dPU2So05s2Y",
+  "views": 1951337,
+  "outlier": 5356.4,
+  "source": "youtube",
+  "format_name": "Blurred Background Vertical Video",
+  "animation_idea": "The central talking-head video scales down slightly while a secondary B-roll image card slides in from the bottom with a spring easing feel, triggered at the 3-second mark when the speaker introduces real estate visuals. The blurred backdrop smoothly mirrors and zooms the main video container to fill the 9:16 vertical viewport.",
+  "look": "Text is rendered in a bold sans-serif font with word-level highlight animation, utilizing a striking color palette of #FFD700 for highlighted keywords, #FFFFFF for standard text, and #0B1D3A for the deep blue blurred background.",
+  "first_2s": "A prominent speaker talking in a framed vertical container against a blurred, color-matched widescreen duplicate background, with a prominent Telugu headline anchored at the top.",
+  "headline_pattern": "Philosophical statement split across two lines ending with ellipses and exclamation points.",
+  "refs": [
+   "state/refs/dPU2So05s2Y/hq1.jpg",
+   "state/refs/dPU2So05s2Y/hq2.jpg",
+   "state/refs/dPU2So05s2Y/hq3.jpg",
+   "state/refs/dPU2So05s2Y/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/4J2lzlwb0Y4",
+  "views": 1637452,
+  "outlier": 4738.6,
+  "source": "youtube",
+  "format_name": "Dynamic Word-by-Word Kinetic Subtitles",
+  "animation_idea": "Text words appear sequentially synchronized with spoken audio, scaling up with a quick bounce effect on active keywords. The animation uses spring easing (cubic-bezier) triggered every 200ms to maintain high viewer retention.",
+  "look": "Bold sans-serif font (Montserrat or Inter Black), uppercase, drop shadow for readability, styled with a clean white fill and red accent (#E53935) on key words.",
+  "first_2s": "A creator looking at the camera with an introductory caption sliding in from the bottom center.",
+  "headline_pattern": "Masih [AGE/STATUS] Tapi Badan Nya..",
+  "refs": [
+   "state/refs/4J2lzlwb0Y4/hq1.jpg",
+   "state/refs/4J2lzlwb0Y4/hq2.jpg",
+   "state/refs/4J2lzlwb0Y4/hq3.jpg",
+   "state/refs/4J2lzlwb0Y4/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/xyM6JPad6tY",
+  "views": 5231221,
+  "outlier": 4221.6,
+  "source": "youtube",
+  "format_name": "Split Screen Interview Caption",
+  "animation_idea": "The dual-video layout snaps into place instantly while the black subtitle pill scales up with a bouncy ease when the speaker begins the question. The laughing emoji pops in slightly delayed with a spring effect to punctuate the punchline.",
+  "look": "Text is bold sans-serif in white, rendered inside rounded black pill containers with solid hex #000000 backgrounds and emoji accents.",
+  "first_2s": "Two stacked interview video feeds appear immediately with a bold Hindi caption centered in a black pill box and a laughing emoji on the right.",
+  "headline_pattern": "Direct rhetorical question addressed to the audience ending with an emoji",
+  "refs": [
+   "state/refs/xyM6JPad6tY/hq1.jpg",
+   "state/refs/xyM6JPad6tY/hq2.jpg",
+   "state/refs/xyM6JPad6tY/hq3.jpg",
+   "state/refs/xyM6JPad6tY/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/K6hbQJ_oHwY",
+  "views": 852192,
+  "outlier": 3697.2,
+  "source": "youtube",
+  "format_name": "Numbered List Progressive Reveal",
+  "animation_idea": "Items pop in one by one as the speaker announces each consecutive point in the list. Easing uses a snappy spring effect with a 0.3s duration per item.",
+  "look": "Bold sans-serif font with red text and black outline, header in yellow sans-serif. Colours: #ff0000, #ffff00, #000000",
+  "first_2s": "A numbered list from 1 to 5 appears centered over the speaker, with item 1 filled in red and items 2-5 ghosted in white.",
+  "headline_pattern": "Weight loss tips",
+  "refs": [
+   "state/refs/K6hbQJ_oHwY/hq1.jpg",
+   "state/refs/K6hbQJ_oHwY/hq2.jpg",
+   "state/refs/K6hbQJ_oHwY/hq3.jpg",
+   "state/refs/K6hbQJ_oHwY/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/YTMM_t6nic0",
+  "views": 3081378,
+  "outlier": 3678.1,
+  "source": "youtube",
+  "format_name": "Kinetic Word Highlight Subtitles",
+  "animation_idea": "Dynamic word-by-word subtitle rendering triggers synchronously with spoken audio, highlighting the active word in a vibrant yellow tone. The motion uses a snappy, spring-based easing feel with instant pop-in and slight scale bounce timed precisely to speech cadence.",
+  "look": "Bold sans-serif typography with thick rounded letterforms, rendered in bright yellow (#FFD700) for active highlighted words and white (#FFFFFF) for upcoming text against a subtle drop shadow.",
+  "first_2s": "The speaker appears mid-sentence with large, bold kinetic subtitles popping up instantly word-by-word at the lower-middle of the screen, immediately grabbing viewer attention.",
+  "headline_pattern": "Continuous word-synced active transcription highlighting",
+  "refs": [
+   "state/refs/YTMM_t6nic0/hq1.jpg",
+   "state/refs/YTMM_t6nic0/hq2.jpg",
+   "state/refs/YTMM_t6nic0/hq3.jpg",
+   "state/refs/YTMM_t6nic0/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/4kFNw0BlnNI",
+  "views": 2185046,
+  "outlier": 3449.5,
+  "source": "youtube",
+  "format_name": "Kinetic Word Highlight Subtitles",
+  "animation_idea": "Dynamic captions scale up current spoken words with a slight bounce on each syllable trigger. Transitions between phrases use a fast pop-in with ease-out timing around 150ms per word.",
+  "look": "Extra-bold sans-serif font with a heavy black outline and drop shadow, featuring bright yellow text `#FFEA00` for highlighted words and white `#FFFFFF` for standard text.",
+  "first_2s": "A looping row of yellow heart emojis at the top and the first bold caption phrase 'WOMEN HAVE TWO' popping up instantly over a black-and-white speaker video.",
+  "headline_pattern": "Controversial claim or setup statement revealed word-by-word in bold uppercase text.",
+  "refs": [
+   "state/refs/4kFNw0BlnNI/hq1.jpg",
+   "state/refs/4kFNw0BlnNI/hq2.jpg",
+   "state/refs/4kFNw0BlnNI/hq3.jpg",
+   "state/refs/4kFNw0BlnNI/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/lW_Y4AAh1K0",
+  "views": 1918854,
+  "outlier": 2931.2,
+  "source": "youtube",
+  "format_name": "Grayscale Vignette Video Frame",
+  "animation_idea": "The central video viewport zooms in slightly with a spring-like easing feel during dramatic beat drops or transitions. The side panels remain blurred grayscale duplicates of the main video, creating a consistent immersive backdrop.",
+  "look": "Text is bold sans-serif uppercase, with 'REALITY' in bright red and 'OF LIFE' in white. Colors used are #ff0000 (red), #ffffff (white), and #000000 (black).",
+  "first_2s": "A static centered video showing food preparation inside a letterboxed frame, flanked by blurred, desaturated side panels and the title header 'REALITY OF LIFE' at the top.",
+  "headline_pattern": "REALITY OF LIFE",
+  "refs": [
+   "state/refs/lW_Y4AAh1K0/hq1.jpg",
+   "state/refs/lW_Y4AAh1K0/hq2.jpg",
+   "state/refs/lW_Y4AAh1K0/hq3.jpg",
+   "state/refs/lW_Y4AAh1K0/hqdefault.jpg"
+  ]
  }
 ]

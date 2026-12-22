@@ -37,6 +37,7 @@ formats:
   recipe: speaker_full for the whole clip with a speaker_card pinned at the top (below the top 12% safe zone) holding
     one bold POV/headline line; captions as usual; graphic beats keep the banner visible
   evidence:
+  - https://www.youtube.com/shorts/gpJ2A_dumuQ
   - https://www.youtube.com/shorts/RV-m6Okdy8Q
   - https://www.youtube.com/shorts/RV-m6Okdy8Q
   - https://www.youtube.com/shorts/L25rG67lqDc
@@ -44,7 +45,6 @@ formats:
   - https://www.youtube.com/shorts/oXDRgJ-Yne8
   - https://www.youtube.com/shorts/oXDRgJ-Yne8
   - https://www.youtube.com/shorts/OhkN-53BS_4
-  - https://www.youtube.com/shorts/pIGDRClxS_w
 - id: question_title_open
   name: Big question title open
   trend_score: 1.0
@@ -55,13 +55,28 @@ formats:
   recipe: 0-2s graphic_full or kinetic_text with a huge "WHY ...?" question; cut to speaker_full answering; explainer
     graphic_full beats on each reason; end speaker_full on the answer line
   evidence:
+  - https://www.youtube.com/shorts/Sl-c1KnNiM0
+  - https://www.youtube.com/shorts/EhM3RpKAP9g
   - https://www.youtube.com/shorts/j0YJdAmCmh8
   - https://www.youtube.com/shorts/Sl-c1KnNiM0
   - https://www.youtube.com/shorts/j0YJdAmCmh8
   - https://www.youtube.com/shorts/Sl-c1KnNiM0
+- id: shark_reaction_breakdown
+  name: Shark Tank Reaction Breakdown
+  trend_score: 1.0
+  source: trend_scout
+  added: '2026-12-22'
+  last_seen: '2026-12-22'
+  when: When you want to dissect a pitch or reaction by cutting between investors and founders, using fast captions
+    to highlight key points
+  recipe: speaker_full cuts between speakers -> kinetic_text captions highlighting keywords -> occasional speaker_card
+    for punchy takeaways
+  evidence:
+  - https://www.youtube.com/shorts/RV-m6Okdy8Q
+  - https://www.youtube.com/shorts/L25rG67lqDc
 - id: emotional_podcast_montage
   name: Podcast B-Roll Intercut
-  trend_score: 0.906
+  trend_score: 0.821
   source: trend_scout
   added: '2026-12-10'
   last_seen: '2026-12-19'
@@ -79,7 +94,7 @@ formats:
   - https://www.youtube.com/shorts/3MriUymKN2A
 - id: rapid_punchline_chain
   name: Rapid-Fire Multi-Speaker Punchline Chain
-  trend_score: 0.906
+  trend_score: 0.821
   source: trend_scout
   added: '2026-12-05'
   last_seen: '2026-12-19'
@@ -93,7 +108,7 @@ formats:
   - https://www.youtube.com/shorts/8FXK3Rm_V1Y
 - id: split_screen_reaction
   name: Split Screen Media Breakdown and Reaction
-  trend_score: 0.848
+  trend_score: 0.743
   source: trend_scout
   added: '2026-12-13'
   last_seen: '2026-12-18'
@@ -106,18 +121,6 @@ formats:
   - https://www.youtube.com/shorts/0dTrXDejJUo
   - https://www.youtube.com/shorts/KxxhFOALQ3w
   - https://www.youtube.com/shorts/M_gGDYah6QA
-- id: shark_reaction_breakdown
-  name: Shark Tank Reaction Breakdown
-  trend_score: 0.65
-  source: trend_scout
-  added: '2026-12-22'
-  last_seen: '2026-12-22'
-  when: When you want to dissect a pitch or reaction by cutting between investors and founders, using fast captions
-    to highlight key points
-  recipe: speaker_full cuts between speakers -> kinetic_text captions highlighting keywords -> occasional speaker_card
-    for punchy takeaways
-  evidence:
-  - https://www.youtube.com/shorts/L25rG67lqDc
 - id: pip_breakdown
   name: Graphic breakdown with speaker in picture-in-picture
   trend_score: 0.6
@@ -134,7 +137,7 @@ formats:
     as a speaker_card when it is mentioned again
 - id: animated_visual_metaphors
   name: Podcast Interview with Animated Visual Metaphors
-  trend_score: 0.552
+  trend_score: 0.438
   source: trend_scout
   added: '2026-12-05'
   last_seen: '2026-12-13'
@@ -148,7 +151,7 @@ formats:
   - https://www.youtube.com/shorts/zg-clhoO3HQ
 - id: split_info_panel
   name: Split screen info panel
-  trend_score: 0.453
+  trend_score: 0.36
   source: seed
   when: only if the campaign requires the face on screen at all times, or two things must be seen together
   recipe: split for the whole clip; panel beats every 2-3s
@@ -158,7 +161,7 @@ formats:
   - https://www.youtube.com/shorts/QU7iAcUF2Ko
 - id: product_visual_breakdown
   name: Product Visual Breakdown
-  trend_score: 0.359
+  trend_score: 0.285
   source: trend_scout
   added: '2026-12-13'
   last_seen: '2026-12-13'
@@ -170,7 +173,7 @@ formats:
   - https://www.youtube.com/shorts/PHjFvM5KtQw
 - id: conspiracy_rant_broll
   name: Podcast conspiracy rant with b-roll insert
-  trend_score: 0.294
+  trend_score: 0.233
   source: trend_scout
   added: '2026-12-10'
   last_seen: '2026-12-10'
@@ -181,7 +184,7 @@ formats:
   - https://www.youtube.com/shorts/OhkN-53BS_4
 - id: hook_kinetic_then_face
   name: Kinetic hook, then face
-  trend_score: 0.144
+  trend_score: 0.114
   source: seed
   last_seen: 2026-11-29
   when: any clip with a strong one-line hook
