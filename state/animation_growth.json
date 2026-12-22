@@ -690,24 +690,49 @@
  "https://www.youtube.com/shorts/4lnrm8BcWRE": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/Ox7Saq6KMlU": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/CDh8SKT1XBA": {
   "status": "failed",
-  "why": "nothing moves",
-  "tries": 4
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/3MriUymKN2A": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/-L-X8yP-_wk": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/L25rG67lqDc": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/oLAel4v_t1E": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/pLAAi2zWjs0": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/QEelgOL1xT4": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/tkj2S8AgjvQ": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 1
