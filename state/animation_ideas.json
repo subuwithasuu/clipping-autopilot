@@ -2420,5 +2420,175 @@
   "first_2s": "",
   "headline_pattern": "",
   "refs": "Replicates the side-view character staging, silhouette lighting, and dramatic tension from Stick Figure Tragedy"
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/61UyCNt5HOw",
+  "views": 4097829,
+  "outlier": 60350.6,
+  "animation_idea": "A stick figure confidently marching forward, stumbling over a small obstacle, and dropping into an infinite loop abyss triggered by pride.",
+  "headline_pattern": "POV: [Action/Concept] \ud83d\udc80\ud83d\udd25",
+  "look": "Font: Roboto, Colors: #000000, #FFFFFF, #228B22, #0000FF, Outline: thin dark outlines on characters, Stickers: \ud83d\udc80\ud83d\udd25 emojis at top and bottom.",
+  "first_2s": "POV text headline at the top with skull and fire emojis, showing two stick figures at a broken cliff edge.",
+  "format_name": "animated_morality_tale"
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/dlxDTlg9-5E",
+  "views": 1719088,
+  "outlier": 17533.0,
+  "animation_idea": "A realistic cat avatar blowing an expanding 3D bubblegum bubble that suddenly bursts with colorful slime splatter on impact.",
+  "headline_pattern": "None",
+  "look": "Natural room lighting and outdoor greenery.",
+  "first_2s": "A cat sitting like a human on a carpet, blowing a pink bubblegum that pops.",
+  "format_name": "Viral Animal Sketch Animation"
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/G-Dz-JuUs6Y",
+  "views": 17862421,
+  "outlier": 14876.2,
+  "animation_idea": "Two vector ball characters slide in from opposite sides of the screen on a map background, swords extending instantly as dialogue hits keywords like Alaska or seven million, triggered by audio amplitude peaks.",
+  "headline_pattern": "Single centered uppercase word changing every 0.5 to 1 second matching speech rhythm.",
+  "look": "Font Montserrat in white with heavy black stroke and subtle drop shadow, colorful country flag circular textures (#E53935 red, #1E88E5 blue, #FDD835 yellow).",
+  "first_2s": "A Russia Countryball appears on a stylized world map speaking to the USA Countryball with bold pop-up text saying HEY, AMERICA!.",
+  "format_name": "Countryballs Animated Battle Short"
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/y-gWqIAd34o",
+  "views": 4104509,
+  "outlier": 14707.2,
+  "animation_idea": "A vector Poland countryball in the center of the screen sprouts giant white feathered wings and a golden crown while map borders shift and dissolve outward as the year changes to 1918.",
+  "headline_pattern": "Year indicator at bottom left (e.g., 1795, 1836, 1917, 1918) remaining static or updating dynamically to mark chronological progression.",
+  "look": "Font is Montserrat Bold, colors include cyan blue background (#2373a5), green landmass (#41a35a), bright red (#ff3355) and yellow (#ffcc00), strong black stroke outlines.",
+  "first_2s": "Poland countryball with a crown in the center flanked by Prussia and Russia on a 1795 map background, text overlay reading POLAND. WE'RE SPLITTING YOU UP.",
+  "format_name": "History Countryball Animation"
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/kyjYyb-oEfc",
+  "views": 17832538,
+  "outlier": 30763.0,
+  "source": "youtube",
+  "format_name": "Shorts Reaction Overlay Card",
+  "animation_idea": "The top banner and main video container fade in simultaneously with a slight scale-up bounce on frame load. The text boxes remain static while the underlying video loops with sharp, meme-style editing cuts.",
+  "look": "Bold sans-serif font, white text on black pill for the hook, dark text on pastel yellow background for the headline. Colors: #000000, #ffffe0, #ffffff",
+  "first_2s": "A high-contrast vertical video displaying a top black banner with white text reading 'subscribe now or stay poor forever', a yellow card below it reading 'Bro's aura built different \ud83d\uddff', and a centered video of a kid playing chess.",
+  "headline_pattern": "[Target/Subject]'s [attribute] built different \ud83d\uddff",
+  "refs": [
+   "state/refs/kyjYyb-oEfc/hq1.jpg",
+   "state/refs/kyjYyb-oEfc/hq2.jpg",
+   "state/refs/kyjYyb-oEfc/hq3.jpg",
+   "state/refs/kyjYyb-oEfc/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/7wNRNU4v340",
+  "views": 2982788,
+  "outlier": 21180.6,
+  "source": "youtube",
+  "format_name": "Dynamic Character Animation Short",
+  "animation_idea": "Characters and props perform comic, exaggerated movements triggered by punchlines in the spoken dialogue. Uses snappy, bouncy easing with quick 0.3s transitions to maintain high viewer retention.",
+  "look": "Text style uses thick rounded sans-serif subtitles with black outlines, vibrant cartoon color palette including #4A6B41 olive green, #8C5B32 brown brick, and #FFFFFF white.",
+  "first_2s": "Viewer sees animated cartoon characters in a military setting with bold bouncing subtitles appearing instantly on the first spoken word.",
+  "headline_pattern": "Dialogue-driven comedic setup leading to unexpected slapstick action.",
+  "refs": [
+   "state/refs/7wNRNU4v340/hq1.jpg",
+   "state/refs/7wNRNU4v340/hq2.jpg",
+   "state/refs/7wNRNU4v340/hq3.jpg",
+   "state/refs/7wNRNU4v340/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/gpJ2A_dumuQ",
+  "views": 3203928,
+  "outlier": 10552.9,
+  "source": "youtube",
+  "format_name": "Boxed Speaker Viral Split",
+  "animation_idea": "The central video box zooms in and pulses slightly on key spoken trigger words like 'obsession' using a snappy spring easing. Simultaneously, the blurred background scales up and pans slowly to maintain continuous motion depth.",
+  "look": "Bold condensed sans-serif uppercase font with a strong black drop shadow and yellow gradient fill (#FFD700 to #FFA500), paired with a blurred green (#1E824C) and white background.",
+  "first_2s": "A speaker inside a framed box with blurred vertical background extensions and a bold yellow title banner at the top reading 'SUCCESS NEEDS OBSESSION'.",
+  "headline_pattern": "SUCCESS NEEDS [NOUN]",
+  "refs": [
+   "state/refs/gpJ2A_dumuQ/hq1.jpg",
+   "state/refs/gpJ2A_dumuQ/hq2.jpg",
+   "state/refs/gpJ2A_dumuQ/hq3.jpg",
+   "state/refs/gpJ2A_dumuQ/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/y1YqwdJCyUg",
+  "views": 2143520,
+  "outlier": 10305.7,
+  "source": "youtube",
+  "format_name": "Dynamic Audio-Synced Kinetic Captions",
+  "animation_idea": "The captions scale up and pop in word-by-word, triggered precisely by the spoken audio peaks, transitioning with a snappy cubic-bezier ease over 200ms per word. The active spoken word highlights in solid yellow while previous words remain white to maintain high reading velocity.",
+  "look": "Bold sans-serif font, heavy uppercase styling with drop shadows, featuring a color palette of solid white (#FFFFFF) and vibrant yellow (#FFD700) on transparent background.",
+  "first_2s": "A close-up shot of cricket balls on grass with bold yellow and white text overlaying '\u20b930,000 FOR ONE IPL BALL?' instantly capturing attention.",
+  "headline_pattern": "Specific high-value price point or extreme claim combined with a curiosity-inducing question.",
+  "refs": [
+   "state/refs/y1YqwdJCyUg/hq1.jpg",
+   "state/refs/y1YqwdJCyUg/hq2.jpg",
+   "state/refs/y1YqwdJCyUg/hq3.jpg",
+   "state/refs/y1YqwdJCyUg/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/8l48304ojqw",
+  "views": 3280281,
+  "outlier": 9445.9,
+  "source": "youtube",
+  "format_name": "Dynamic Podcast Subtitle Popups",
+  "animation_idea": "Key words pop up in sync with spoken audio using a bouncy spring scale and slight rotation. Triggered on every new substantive word with a fast ease-out and duration under 300ms.",
+  "look": "Extra-bold chunky sans-serif font with a sharp dark outline and drop shadow. Colors: neon pink #FF2EA6 text, black #000000 outline, white #FFFFFF highlights.",
+  "first_2s": "A crying woman speaking on a podcast with instantly appearing, bouncy highlighted subtitles centered at the bottom.",
+  "headline_pattern": "Conversational emotional confession hook",
+  "refs": [
+   "state/refs/8l48304ojqw/hq1.jpg",
+   "state/refs/8l48304ojqw/hq2.jpg",
+   "state/refs/8l48304ojqw/hq3.jpg",
+   "state/refs/8l48304ojqw/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/vM4GSJG7eVs",
+  "views": 1488988,
+  "outlier": 7875.8,
+  "source": "youtube",
+  "format_name": "Dynamic Kinetic Captions",
+  "animation_idea": "Single words or short phrases pop into center screen with a slight scale-up bounce. Triggered by the speaker's vocal emphasis, using an elastic ease-out for a snappy, high-energy feel.",
+  "look": "Bold sans-serif uppercase, heavy weight, white (#FFFFFF) or bright yellow (#FFFF00) for emphasis.",
+  "first_2s": "Speaker appears on screen with the phrase 'THE AUTOMATIC' popping in center-frame in white bold text.",
+  "headline_pattern": "[Key Concept/Emphasis Word]",
+  "refs": [
+   "state/refs/vM4GSJG7eVs/hq1.jpg",
+   "state/refs/vM4GSJG7eVs/hq2.jpg",
+   "state/refs/vM4GSJG7eVs/hq3.jpg",
+   "state/refs/vM4GSJG7eVs/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "url": "https://www.youtube.com/shorts/thn7K7ipA0M",
+  "views": 1644836,
+  "outlier": 6906.3,
+  "source": "youtube",
+  "format_name": "Multi Layered Quote Card",
+  "animation_idea": "The background text layer scales up and fades out behind the central crisp caption box to create depth. Triggered immediately at video start with a smooth cubic-bezier ease-out over 0.6 seconds.",
+  "look": "Bold sans-serif font in white text, clean rounded rectangular cards in deep crimson red (#a3142f) with soft drop shadows.",
+  "first_2s": "A prominent red text card appears instantly in the center displaying the opening philosophical statement, backed by oversized translucent duplicate text.",
+  "headline_pattern": "\u0938\u094d\u0924\u094d\u0930\u0940 \u0915\u093f\u0938\u0940 \u092a\u0941\u0930\u0941\u0937 \u0915\u0940 \u0926\u0940\u0935\u093e\u0928\u0940 \u0924\u092c \u0928\u0939\u0940 \u0939\u094b\u0924\u0940 \u091c\u092c ...",
+  "refs": [
+   "state/refs/thn7K7ipA0M/hq1.jpg",
+   "state/refs/thn7K7ipA0M/hq2.jpg",
+   "state/refs/thn7K7ipA0M/hq3.jpg",
+   "state/refs/thn7K7ipA0M/hqdefault.jpg"
+  ]
  }
 ]

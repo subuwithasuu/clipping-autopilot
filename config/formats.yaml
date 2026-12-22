@@ -10,9 +10,58 @@
 #   split          top graphic / bottom speaker (only when a campaign or the content needs both all the time)
 half_life_days: 21
 formats:
+- id: explainer_cutaways
+  name: Talking head with full-screen explainer cutaways
+  trend_score: 1.0
+  source: seed
+  last_seen: '2026-12-22'
+  when: the speaker explains a mechanism, process, or numbers
+  recipe: speaker_full most of the time; each concept gets a 1.5-3s graphic_full (flow, compare, stat) while the
+    voice continues; never more than 8s without a visual change
+  evidence:
+  - https://www.youtube.com/shorts/2EYto4FTWZ8
+  - https://www.youtube.com/shorts/2EYto4FTWZ8
+  - https://www.youtube.com/shorts/Gyo9v-AcYLk
+  - https://www.youtube.com/shorts/zg-clhoO3HQ
+  - https://www.youtube.com/shorts/oXDRgJ-Yne8
+  - https://www.youtube.com/shorts/zg-clhoO3HQ
+  - https://www.youtube.com/shorts/k-vO0dfW1ic
+  - https://www.youtube.com/shorts/rGs_UyfJ5nA
+- id: headline_banner
+  name: Persistent headline banner
+  trend_score: 1.0
+  source: web
+  added: 2026-11-29
+  last_seen: '2026-12-22'
+  when: story or opinion clips where context helps a viewer who lands mid-clip
+  recipe: speaker_full for the whole clip with a speaker_card pinned at the top (below the top 12% safe zone) holding
+    one bold POV/headline line; captions as usual; graphic beats keep the banner visible
+  evidence:
+  - https://www.youtube.com/shorts/RV-m6Okdy8Q
+  - https://www.youtube.com/shorts/RV-m6Okdy8Q
+  - https://www.youtube.com/shorts/L25rG67lqDc
+  - https://www.youtube.com/shorts/oLAel4v_t1E
+  - https://www.youtube.com/shorts/oXDRgJ-Yne8
+  - https://www.youtube.com/shorts/oXDRgJ-Yne8
+  - https://www.youtube.com/shorts/OhkN-53BS_4
+  - https://www.youtube.com/shorts/pIGDRClxS_w
+- id: question_title_open
+  name: Big question title open
+  trend_score: 1.0
+  source: web
+  added: 2026-11-29
+  last_seen: '2026-12-22'
+  when: the clip answers a clear why/how question (searchable keyword in the question)
+  recipe: 0-2s graphic_full or kinetic_text with a huge "WHY ...?" question; cut to speaker_full answering; explainer
+    graphic_full beats on each reason; end speaker_full on the answer line
+  evidence:
+  - https://www.youtube.com/shorts/j0YJdAmCmh8
+  - https://www.youtube.com/shorts/Sl-c1KnNiM0
+  - https://www.youtube.com/shorts/j0YJdAmCmh8
+  - https://www.youtube.com/shorts/Sl-c1KnNiM0
 - id: emotional_podcast_montage
   name: Podcast B-Roll Intercut
-  trend_score: 1.0
+  trend_score: 0.906
   source: trend_scout
   added: '2026-12-10'
   last_seen: '2026-12-19'
@@ -30,7 +79,7 @@ formats:
   - https://www.youtube.com/shorts/3MriUymKN2A
 - id: rapid_punchline_chain
   name: Rapid-Fire Multi-Speaker Punchline Chain
-  trend_score: 1.0
+  trend_score: 0.906
   source: trend_scout
   added: '2026-12-05'
   last_seen: '2026-12-19'
@@ -42,43 +91,9 @@ formats:
   - https://www.youtube.com/shorts/AIrRuwFM0vw
   - https://www.youtube.com/shorts/RV-m6Okdy8Q
   - https://www.youtube.com/shorts/8FXK3Rm_V1Y
-- id: explainer_cutaways
-  name: Talking head with full-screen explainer cutaways
-  trend_score: 0.968
-  source: seed
-  last_seen: '2026-12-18'
-  when: the speaker explains a mechanism, process, or numbers
-  recipe: speaker_full most of the time; each concept gets a 1.5-3s graphic_full (flow, compare, stat) while the
-    voice continues; never more than 8s without a visual change
-  evidence:
-  - https://www.youtube.com/shorts/2EYto4FTWZ8
-  - https://www.youtube.com/shorts/Gyo9v-AcYLk
-  - https://www.youtube.com/shorts/zg-clhoO3HQ
-  - https://www.youtube.com/shorts/oXDRgJ-Yne8
-  - https://www.youtube.com/shorts/zg-clhoO3HQ
-  - https://www.youtube.com/shorts/k-vO0dfW1ic
-  - https://www.youtube.com/shorts/rGs_UyfJ5nA
-  - https://www.youtube.com/shorts/3FEL6T9ojhc
-- id: headline_banner
-  name: Persistent headline banner
-  trend_score: 0.968
-  source: web
-  added: 2026-11-29
-  last_seen: '2026-12-18'
-  when: story or opinion clips where context helps a viewer who lands mid-clip
-  recipe: speaker_full for the whole clip with a speaker_card pinned at the top (below the top 12% safe zone) holding
-    one bold POV/headline line; captions as usual; graphic beats keep the banner visible
-  evidence:
-  - https://www.youtube.com/shorts/RV-m6Okdy8Q
-  - https://www.youtube.com/shorts/L25rG67lqDc
-  - https://www.youtube.com/shorts/oLAel4v_t1E
-  - https://www.youtube.com/shorts/oXDRgJ-Yne8
-  - https://www.youtube.com/shorts/oXDRgJ-Yne8
-  - https://www.youtube.com/shorts/OhkN-53BS_4
-  - https://www.youtube.com/shorts/pIGDRClxS_w
 - id: split_screen_reaction
   name: Split Screen Media Breakdown and Reaction
-  trend_score: 0.968
+  trend_score: 0.848
   source: trend_scout
   added: '2026-12-13'
   last_seen: '2026-12-18'
@@ -91,20 +106,18 @@ formats:
   - https://www.youtube.com/shorts/0dTrXDejJUo
   - https://www.youtube.com/shorts/KxxhFOALQ3w
   - https://www.youtube.com/shorts/M_gGDYah6QA
-- id: animated_visual_metaphors
-  name: Podcast Interview with Animated Visual Metaphors
-  trend_score: 0.696
+- id: shark_reaction_breakdown
+  name: Shark Tank Reaction Breakdown
+  trend_score: 0.65
   source: trend_scout
-  added: '2026-12-05'
-  last_seen: '2026-12-13'
-  when: Use when breaking down a list of tips, rules, or hiring criteria that benefit from visual illustrations.
-  recipe: speaker_full for intro hook, cut to graphic_full showing illustrated concepts during core explanation,
-    return to speaker_card with background props for emphasis, and speaker_full for conclusion.
+  added: '2026-12-22'
+  last_seen: '2026-12-22'
+  when: When you want to dissect a pitch or reaction by cutting between investors and founders, using fast captions
+    to highlight key points
+  recipe: speaker_full cuts between speakers -> kinetic_text captions highlighting keywords -> occasional speaker_card
+    for punchy takeaways
   evidence:
-  - https://www.youtube.com/shorts/zg-clhoO3HQ
-  - https://www.youtube.com/shorts/k-vO0dfW1ic
-  - https://www.youtube.com/shorts/KcOT-86gw-U
-  - https://www.youtube.com/shorts/zg-clhoO3HQ
+  - https://www.youtube.com/shorts/L25rG67lqDc
 - id: pip_breakdown
   name: Graphic breakdown with speaker in picture-in-picture
   trend_score: 0.6
@@ -119,9 +132,23 @@ formats:
   when: the clip contains a surprising number or money figure
   recipe: open with graphic_full of the number (odometer) for 1.5s, then speaker_full saying it; repeat the number
     as a speaker_card when it is mentioned again
+- id: animated_visual_metaphors
+  name: Podcast Interview with Animated Visual Metaphors
+  trend_score: 0.552
+  source: trend_scout
+  added: '2026-12-05'
+  last_seen: '2026-12-13'
+  when: Use when breaking down a list of tips, rules, or hiring criteria that benefit from visual illustrations.
+  recipe: speaker_full for intro hook, cut to graphic_full showing illustrated concepts during core explanation,
+    return to speaker_card with background props for emphasis, and speaker_full for conclusion.
+  evidence:
+  - https://www.youtube.com/shorts/zg-clhoO3HQ
+  - https://www.youtube.com/shorts/k-vO0dfW1ic
+  - https://www.youtube.com/shorts/KcOT-86gw-U
+  - https://www.youtube.com/shorts/zg-clhoO3HQ
 - id: split_info_panel
   name: Split screen info panel
-  trend_score: 0.571
+  trend_score: 0.453
   source: seed
   when: only if the campaign requires the face on screen at all times, or two things must be seen together
   recipe: split for the whole clip; panel beats every 2-3s
@@ -129,21 +156,9 @@ formats:
   evidence:
   - https://www.youtube.com/shorts/QU7iAcUF2Ko
   - https://www.youtube.com/shorts/QU7iAcUF2Ko
-- id: question_title_open
-  name: Big question title open
-  trend_score: 0.568
-  source: web
-  added: 2026-11-29
-  last_seen: '2026-12-19'
-  when: the clip answers a clear why/how question (searchable keyword in the question)
-  recipe: 0-2s graphic_full or kinetic_text with a huge "WHY ...?" question; cut to speaker_full answering; explainer
-    graphic_full beats on each reason; end speaker_full on the answer line
-  evidence:
-  - https://www.youtube.com/shorts/j0YJdAmCmh8
-  - https://www.youtube.com/shorts/Sl-c1KnNiM0
 - id: product_visual_breakdown
   name: Product Visual Breakdown
-  trend_score: 0.452
+  trend_score: 0.359
   source: trend_scout
   added: '2026-12-13'
   last_seen: '2026-12-13'
@@ -155,7 +170,7 @@ formats:
   - https://www.youtube.com/shorts/PHjFvM5KtQw
 - id: conspiracy_rant_broll
   name: Podcast conspiracy rant with b-roll insert
-  trend_score: 0.371
+  trend_score: 0.294
   source: trend_scout
   added: '2026-12-10'
   last_seen: '2026-12-10'
@@ -166,7 +181,7 @@ formats:
   - https://www.youtube.com/shorts/OhkN-53BS_4
 - id: hook_kinetic_then_face
   name: Kinetic hook, then face
-  trend_score: 0.181
+  trend_score: 0.144
   source: seed
   last_seen: 2026-11-29
   when: any clip with a strong one-line hook
