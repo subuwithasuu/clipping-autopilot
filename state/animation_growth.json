@@ -745,32 +745,59 @@
  },
  "https://www.youtube.com/shorts/lYAVsUt427g": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/Uo3UiPuEpWQ": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.instagram.com/reel/DdWxRSVE_GX/?utm_source=popular_topic_grid": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.instagram.com/reel/C-L1Ke_yVeI/?utm_source=popular_topic_grid": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.instagram.com/reel/DayI9uTB94a/?utm_source=popular_topic_grid": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 3
+  "status": "built",
+  "slug": "login_wall_slam_v2",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.instagram.com/reel/DUvsxZnEZLO/?utm_source=popular_topic_grid": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 1
+  "tries": 6
+ },
+ "https://www.instagram.com/reel/DF9yw4iJQez/?utm_source=popular_topic_grid": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/7yHxvLzSvNo": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/OusBsvGsXRE": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/naSuSMz__a8": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/wsHp9yMJVTo": {
+  "status": "built",
+  "slug": "door_darkness_snap",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  }
 }

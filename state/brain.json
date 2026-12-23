@@ -1418,7 +1418,8 @@
    "result": "3 new outlier recipe(s)",
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-23T12:32+00:00",
