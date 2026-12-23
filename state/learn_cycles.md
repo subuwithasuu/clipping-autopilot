@@ -15,3 +15,4 @@
 - 2026-12-20T12:43+00:00: studied 133 reels (+5), catalogue 14, beats 50 (queued 18), discoveries: +7 recipes (total 183), +0 animation ideas, 8 trend topics, campaign ranking 2026-12-20; score 7d 7.12 vs prev 7.03 -> flat
 - 2026-12-21T15:54+00:00: studied 134 reels (+1), catalogue 14, beats 52 (queued 20), discoveries: +1 recipes (total 184), +2 animation ideas, 10 trend topics, campaign ranking 2026-12-21; score 7d 6.88 vs prev 7.62 -> worse
 - 2026-12-22T14:26+00:00: studied 141 reels (+7), catalogue 14, beats 55 (queued 20), discoveries: +7 recipes (total 191), +20 animation ideas, 10 trend topics, campaign ranking 2026-12-21; score 7d 6.71 vs prev 7.64 -> worse, reverted house-flat-v-bauhau-hud
+- 2026-12-23T14:09+00:00: studied 148 reels (+7), catalogue 14, beats 56 (queued 20), discoveries: +7 recipes (total 198), +0 animation ideas, 10 trend topics, campaign ranking 2026-12-21; score 7d 6.81 vs prev 7.61 -> worse, reverted house-Df7WCL-fDetbk-DgQArX
