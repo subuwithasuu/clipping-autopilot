@@ -709,32 +709,43 @@
  },
  "https://www.youtube.com/shorts/-L-X8yP-_wk": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "why": "vision score 5.0 < 7.0: Replace the plain white container block with a styled dark navy panel matching your brand aesthetic to improve visual hierarchy and remove the jarring color contrast.",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/L25rG67lqDc": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/oLAel4v_t1E": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/pLAAi2zWjs0": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "status": "built",
+  "slug": "stickman_speed_slam",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/QEelgOL1xT4": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/tkj2S8AgjvQ": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 1
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/ilwHUbv4pcE": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/lYAVsUt427g": {
+  "status": "failed",
+  "why": "vision score 4.0 < 7.0: Replace generic placeholder shapes with polished character art and UI elements matching the viral reference style.",
+  "tries": 2
  }
 }
