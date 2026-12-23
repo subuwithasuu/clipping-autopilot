@@ -735,17 +735,42 @@
  },
  "https://www.youtube.com/shorts/tkj2S8AgjvQ": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/ilwHUbv4pcE": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 3
+  "tries": 6
  },
  "https://www.youtube.com/shorts/lYAVsUt427g": {
   "status": "failed",
-  "why": "vision score 4.0 < 7.0: Replace generic placeholder shapes with polished character art and UI elements matching the viral reference style.",
-  "tries": 2
+  "why": "no candidate produced",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/Uo3UiPuEpWQ": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.instagram.com/reel/DdWxRSVE_GX/?utm_source=popular_topic_grid": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.instagram.com/reel/C-L1Ke_yVeI/?utm_source=popular_topic_grid": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.instagram.com/reel/DayI9uTB94a/?utm_source=popular_topic_grid": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.instagram.com/reel/DUvsxZnEZLO/?utm_source=popular_topic_grid": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
  }
 }
