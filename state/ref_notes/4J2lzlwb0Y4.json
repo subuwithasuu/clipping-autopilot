@@ -1,0 +1,46 @@
+{
+ "src": "state/refs/4J2lzlwb0Y4",
+ "name": "Transformation Labor Build",
+ "notes": {
+  "hook_by_second": [
+   "Subject standing outdoors looking at camera",
+   "Whip pan transition to indoor concrete wall",
+   "Lifting heavy bucket filled with bricks",
+   "Straining muscles while holding heavy load",
+   "Quick cut to bicep pose flexing"
+  ],
+  "script_lines": [
+   "No spoken dialogue, purely rhythm-driven visual narrative"
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.4",
+   "4.1",
+   "5.8"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFFFFF",
+   "#8D6E63",
+   "#37474F",
+   "#B0BEC5"
+  ],
+  "motion_types": [
+   "whip pan",
+   "zoom punch",
+   "hard cut",
+   "slow motion ramp"
+  ],
+  "kinetic_text": "Centered pop-in words flashing on every beat",
+  "sfx_and_music": "Heavy phonk bass drops synchronized with brick impact thuds",
+  "why_viral": "Combines relatable blue-collar struggle with an impressive aesthetic physique transformation"
+ },
+ "hook": {
+  "formula": "before_after",
+  "first_3s": "Starts with casual clothed look transitioning instantly to heavy labor lifting heavy buckets",
+  "why": "Immediate contrast between normal appearance and strenuous heavy work sparks instant curiosity"
+ },
+ "script_structure": "hook > labor montage > physique reveal > flex payoff > loop",
+ "transcript": ""
+}

@@ -1,45 +1,3 @@
-- [psychology] (ref-gHcKaYu5LWM) trigger Amusement; curiosity gap Tiny vs giant conflict; open loop Will elephant react?; payoff Clip end; retention Fast cuts; shareable because Cute animal conflict
-- [script] (ref-gHcKaYu5LWM) Hook > Conflict > Reaction > Payoff
-- [animation] (ref-gHcKaYu5LWM) easing: ['easeOutBack']; speed_ramps: Quick ant movements; transitions: Hard cuts; kinetic_type: Pop in title
-- [graphics] (ref-gHcKaYu5LWM) layout: Centered subjects; type_treatment: Bold caps with emoji; palette_mood: Vibrant nature; camera Static close-up; captions Centered bold white
-- [sound] (ref-gHcKaYu5LWM) music: Upbeat quirky; sfx: Elephant trumpet, ant scuttle; voice: None
-- [craft] (ref-gHcKaYu5LWM) material Claymation; lighting Soft diffuse; stop-motion Choppy frame rate; depth Foreground blur
-- [hook] (ref-lUtEldyVt44) formula story_open_loop: Monkey holds apple, human reaches (Immediate conflict setup)
-- [psychology] (ref-lUtEldyVt44) trigger Cute conflict; curiosity gap Will monkey keep apple?; open loop Theft unresolved; payoff End of clip; retention Loopable action; shareable because Funny animal antics
-- [script] (ref-lUtEldyVt44) Hook conflict attempt payoff
-- [animation] (ref-lUtEldyVt44) easing: easeInOutBack; speed_ramps: Fast hand entry; transitions: Hard cuts; kinetic_type: None visible
-- [graphics] (ref-lUtEldyVt44) layout: Centered clay stage; type_treatment: Bold caps overlay; palette_mood: Vibrant green vs brown; camera Static wide zoom insert; captions Centered bold white
-- [sound] (ref-lUtEldyVt44) music: Upbeat whimsical; sfx: Apple crunch monkey chatter; voice: Narrator or none
-- [craft] (ref-lUtEldyVt44) material Clay stop motion; lighting Flat studio; stop-motion Choppy frame rate; depth Shallow stage
-- [hook] (ref-rCxQpgIHsPo) formula story_open_loop: figure runs with envelope toward fire (immediate danger mystery)
-- [psychology] (ref-rCxQpgIHsPo) trigger regret and loss; curiosity gap letter contents; open loop why three seconds; payoff final seconds; retention on-screen text; shareable because emotional twist
-- [script] (ref-rCxQpgIHsPo) hook > danger > twist > payoff
-- [animation] (ref-rCxQpgIHsPo) easing: power2.inOut; speed_ramps: run then stop; transitions: hard cut; kinetic_type: center bold caps
-- [graphics] (ref-rCxQpgIHsPo) layout: centered vertical character; type_treatment: white and orange caps; palette_mood: dark sunset; camera static side view; captions bold centered
-- [sound] (ref-rCxQpgIHsPo) music: sad piano; sfx: footsteps door creak; voice: none
-- [hook] (ref-2O140yvm27Q) formula curiosity_gap: Blue pump lifts water into pot (Defies gravity intuition)
-- [psychology] (ref-2O140yvm27Q) trigger Curiosity; curiosity gap Water from 15ft down; open loop How does it work?; payoff End of demo; retention Visual proof; shareable because Science trick
-- [script] (ref-2O140yvm27Q) Hook > Problem > Demo > Payoff
-- [animation] (ref-2O140yvm27Q) easing: ['ease-out', 'back']; speed_ramps: Fast cuts; transitions: Wipe, cut; kinetic_type: Bold Tamil text pops
-- [graphics] (ref-2O140yvm27Q) layout: Vertical split screen; type_treatment: Bold yellow/white; palette_mood: Earthy and bright; camera Static 3D angles; captions Centered bold Tamil
-- [sound] (ref-2O140yvm27Q) music: Upbeat instrumental; sfx: Water splash; voice: Tamil narration
-- [hook] (ref-I-klXiGOpdY) formula story_open_loop: Rabbits share carrots (Instant cuteness)
-- [psychology] (ref-I-klXiGOpdY) trigger Cute loss; curiosity gap Missing carrots; open loop Will they eat?; payoff Final frame; retention Seamless loop; shareable because Adorable animals
-- [script] (ref-I-klXiGOpdY) Hook > Problem > Reveal > Loop
-- [animation] (ref-I-klXiGOpdY) easing: easeInOutBack; speed_ramps: None; transitions: Hard cuts; kinetic_type: None
-- [graphics] (ref-I-klXiGOpdY) layout: Center vertical; type_treatment: Title card; palette_mood: Vibrant; camera Static; captions None
-- [sound] (ref-I-klXiGOpdY) music: Whimsical; sfx: Crunching; voice: None
-- [craft] (ref-I-klXiGOpdY) material Clay; lighting Flat; stop-motion Choppy; depth Shallow
-- [hook] (ref-CN3LXfp9SSo) formula story_open_loop: farmer guards carrots, rabbit appears (instant visual conflict)
-- [psychology] (ref-CN3LXfp9SSo) trigger humor and surprise; curiosity gap who took the carrot; open loop farmer vs rabbit; payoff final frame; retention quick cuts; shareable because cute clay animals
-- [script] (ref-CN3LXfp9SSo) hook > theft > reaction > payoff
-- [animation] (ref-CN3LXfp9SSo) easing: ['ease-out', 'bounce']; speed_ramps: yes; transitions: hard cut; kinetic_type: pop in
-- [graphics] (ref-CN3LXfp9SSo) layout: centered stage; type_treatment: bold caps; palette_mood: bright clay; camera static wide shot; captions bold yellow text
-- [sound] (ref-CN3LXfp9SSo) music: whimsical instrumental; sfx: crunch, squeak; voice: none visible
-- [craft] (ref-CN3LXfp9SSo) material claymation; lighting even studio; stop-motion choppy movement; depth flat stage
-- [hook] (ref-fB9VN154O5Q) formula curiosity_gap: Bed room view panning immediately to a massive cartoon bunny face (Immediate bizarre imagery forces viewers to stop scrolling to understand the premise)
-- [psychology] (ref-fB9VN154O5Q) trigger Whimsical amusement and surreal wonder; curiosity gap How does an entire town live on a bunny?; open loop What happens when the giant bunny moves?; payoff Quick visual reveals every 2 seconds; retention Fast scene changes and central animated character; shareable because Absurd and highly visual concept
-- [script] (ref-fB9VN154O5Q) hook > premise > escalation > climax > loop
 - [animation] (ref-fB9VN154O5Q) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: subtle variable playback speed for impact; transitions: hard cuts matched to audio beats; kinetic_type: word-by-word pop-in centered
 - [graphics] (ref-fB9VN154O5Q) layout: vertical 9:16 centered 3D character; type_treatment: bold outlined captions with accent highlight; palette_mood: vibrant playful saturation; camera dynamic pushes, pans, and top-down orbits; captions centered yellow/white dual-tone kinetic word highlight
 - [sound] (ref-fB9VN154O5Q) music: upbeat quirky cartoon instrumental; sfx: subtle whooshes and thumps on beats; voice: energetic fast-paced narration
@@ -238,3 +196,45 @@
 - [graphics] (ref-xfsXNIkHWUY) layout: Vertical 9:16 tabletop; type_treatment: Clean sans-serif subtitle; palette_mood: Earthy handmade; camera Fixed top-down macro shot; captions Minimal bottom-third subtitle
 - [sound] (ref-xfsXNIkHWUY) music: Suspenseful orchestral building; sfx: Slithering and clay molding sounds; voice: None, visual storytelling
 - [craft] (ref-xfsXNIkHWUY) material Grey modeling clay; lighting Bright overhead studio light; stop-motion Tactile frame-by-frame; depth Shallow depth of field
+- [hook] (ref-4J2lzlwb0Y4) formula before_after: Starts with casual clothed look transitioning instantly to heavy labor lifting heavy buckets (Immediate contrast between normal appearance and strenuous heavy work sparks instant curiosity)
+- [psychology] (ref-4J2lzlwb0Y4) trigger Awe and disbelief at physical labor intensity; curiosity gap How does lifting heavy buckets build that physique?; open loop Will he show the final shredded physique?; payoff Climax hit at 85% video duration during posing reveal; retention Fast cuts matching heavy impact sound effects; shareable because Inspiring hard work ethic combined with physique transformation
+- [script] (ref-4J2lzlwb0Y4) hook > labor montage > physique reveal > flex payoff > loop
+- [animation] (ref-4J2lzlwb0Y4) easing: ['power2.out', 'power3.inOut']; speed_ramps: ['0.5x to 2.5x during lifts']; transitions: ['Hard cuts on beat', 'Match cuts on movement']; kinetic_type: Pop-in center aligned single word captions
+- [graphics] (ref-4J2lzlwb0Y4) layout: Centered vertical framing with minimal UI obstruction; type_treatment: Bold sans-serif white text with subtle black drop shadow; palette_mood: Gritty, industrial, raw, high contrast; camera Handheld stabilization with sharp whip pans and push-ins; captions Centered single words flashing sequentially in bold white
+- [sound] (ref-4J2lzlwb0Y4) music: Phonk beat with heavy bass drops; sfx: Metallic clangs, heavy thuds, whooshes on cuts; voice: None (purely visual storytelling with music and sfx)
+- [hook] (ref-4kFNw0BlnNI) formula curiosity_gap: Comedian speaking into microphone with bold animated captions (Immediate visual text and engaging speaker setup)
+- [psychology] (ref-4kFNw0BlnNI) trigger Amusement; curiosity gap Where is this joke going?; open loop Unfinished punchline setup; payoff Rapid comedic delivery; retention Quick word-by-word kinetic captions; shareable because Relatable witty humor
+- [script] (ref-4kFNw0BlnNI) hook > setup > punchline > loop
+- [animation] (ref-4kFNw0BlnNI) easing: ['power2.out']; speed_ramps: ['standard live speed']; transitions: ['hard cuts']; kinetic_type: ['word pop highlight']
+- [graphics] (ref-4kFNw0BlnNI) layout: Centered boxed video with blurred background; type_treatment: Bold outlined sans-serif with yellow accent; palette_mood: Monochrome contrast with yellow pop; camera stationary centered medium shot; captions centered word-by-word highlight
+- [sound] (ref-4kFNw0BlnNI) music: subtle background track; sfx: none; voice: clear standup microphone recording
+- [hook] (ref-K6hbQJ_oHwY) formula number_promise: Host speaks while the first item of a numbered list pops onto screen (Numbers immediately signal a structured, bite-sized value list)
+- [psychology] (ref-K6hbQJ_oHwY) trigger Desire for simple, actionable fitness guidance; curiosity gap What are all five essential steps?; open loop Revealing items one by one on screen; payoff Delivered progressively over 10 seconds; retention Numbered list revealing sequentially to hold attention; shareable because Provides a concise blueprint others can save
+- [script] (ref-K6hbQJ_oHwY) hook > list item 1 > list item 2 > list item 3 > list item 4 > list item 5 > loop
+- [animation] (ref-K6hbQJ_oHwY) easing: ['power2.out']; speed_ramps: ['standard conversational pacing']; transitions: ['instant reveal per list item']; kinetic_type: ['pop-in and glow highlight']
+- [graphics] (ref-K6hbQJ_oHwY) layout: Centered speaker with overlayed text list on the left-center; type_treatment: Bold sans-serif with contrasting highlight colors; palette_mood: Energetic fitness coaching aesthetic; camera Static medium shot with slight punch-in framing; captions Large yellow title with sequential red list items
+- [sound] (ref-K6hbQJ_oHwY) music: Upbeat workout instrumental loop; sfx: Subtle pop sound on each list item appearance; voice: Clear, energetic male voiceover with close mic
+- [hook] (ref-lW_Y4AAh1K0) formula curiosity_gap: Bold red text 'REALITY OF LIFE' appears over a blurry background with a plate of white cubes (Establishes a philosophical and shocking premise instantly, making viewers pause to investigate)
+- [psychology] (ref-lW_Y4AAh1K0) trigger Shock and disillusionment; curiosity gap What is the hidden truth behind everyday things?; open loop Will the next comparison reveal something disturbing?; payoff Quick 2-second cuts providing immediate visual contrast; retention Fast-paced compilation of bizarre and jarring footage; shareable because Viewers want to make their friends question reality too
+- [script] (ref-lW_Y4AAh1K0) hook > comparison 1 > comparison 2 > loop
+- [animation] (ref-lW_Y4AAh1K0) easing: ['power2.out', 'none']; speed_ramps: Constant high-speed cuts with no slow motion; transitions: Hard cuts; kinetic_type: Static header text with flashing red highlights
+- [graphics] (ref-lW_Y4AAh1K0) layout: Centered boxed video within blurred vertical container with top header text; type_treatment: All-caps bold sans-serif header with red accent color; palette_mood: Dark, serious, and contrasting; camera Fixed framing with heavy crop and blurred duplicate background; captions Minimal persistent header text
+- [sound] (ref-lW_Y4AAh1K0) music: Phonk or dramatic dark bass-heavy instrumental; sfx: Whooshes and heavy bass drops on cuts; voice: None
+- [hook] (ref-ofEV0OC6kVk) formula curiosity_gap: Viewer sees a wedding photo with an unusually muscular bride and a skeleton animation at the bottom (Immediate visual absurdity stops the scroll)
+- [psychology] (ref-ofEV0OC6kVk) trigger Shock and humor; curiosity gap How is the bride so muscular?; open loop Waiting for the husband's reaction; payoff Middle of video; retention Weird/surprising visual juxtaposition; shareable because Absurd marriage comparison humor
+- [script] (ref-ofEV0OC6kVk) hook > visual reveal > reaction > loop
+- [animation] (ref-ofEV0OC6kVk) easing: ['power2.out']; speed_ramps: ['standard 1x speed']; transitions: ['hard cuts between frames']; kinetic_type: ['static header text with dynamic placement']
+- [graphics] (ref-ofEV0OC6kVk) layout: Stacked vertical with central curved frame, blurred side panels, and animated footer figure; type_treatment: Clean sans-serif boxes with bold outlines; palette_mood: High contrast meme aesthetic; camera static framing with inset photo sequence; captions minimalistic top banner text
+- [sound] (ref-ofEV0OC6kVk) music: phonk meme beat; sfx: none; voice: none
+- [hook] (ref-vM4GSJG7eVs) formula curiosity_gap: Speaker talks about automatic resistance with bold centered captions flashing word by word (Immediate visual and auditory engagement prevents early scrolling)
+- [psychology] (ref-vM4GSJG7eVs) trigger Curiosity about human psychology; curiosity gap What is the automatic resistance?; open loop Unresolved tension about natural habits; payoff Delivered at the final third; retention Rapid speaker cuts and kinetic captions; shareable because Relatable psychological concept simplified
+- [script] (ref-vM4GSJG7eVs) hook > problem > explanation > payoff > loop
+- [animation] (ref-vM4GSJG7eVs) easing: ['power2.out', 'back.out']; speed_ramps: ['1.0x', '1.2x zoom on key words']; transitions: ['hard cut', 'quick jump cut']; kinetic_type: word-by-word highlight pop
+- [graphics] (ref-vM4GSJG7eVs) layout: centered vertical crop; type_treatment: bold sans-serif uppercase tracking wide; palette_mood: dark moody professional studio; camera fixed tripod podcast angle with digital punch-ins; captions centered bold yellow and white word highlight
+- [sound] (ref-vM4GSJG7eVs) music: low subtle underscore; sfx: whoosh on cuts; voice: clear studio-quality dialogue
+- [hook] (ref-xyM6JPad6tY) formula direct_question: Host speaks over split screen with laughing emoji overlay (Immediate emotional engagement through relatable inquiry)
+- [psychology] (ref-xyM6JPad6tY) trigger Amusement; curiosity gap What is the guest about to claim?; open loop Will the audience agree?; payoff At the punchline; retention Dual visual layout; shareable because Relatable humor
+- [script] (ref-xyM6JPad6tY) hook > setup > debate > punchline > loop
+- [animation] (ref-xyM6JPad6tY) easing: ['power2.out']; speed_ramps: ['1x']; transitions: ['instant cut']; kinetic_type: ['fade in']
+- [graphics] (ref-xyM6JPad6tY) layout: split screen dual speaker; type_treatment: rounded pill background; palette_mood: vibrant talk show; camera fixed multi-angle podcast setup; captions bold center pill subtitles
+- [sound] (ref-xyM6JPad6tY) music: upbeat talk show background; sfx: laughter track; voice: conversational Hindi dialog

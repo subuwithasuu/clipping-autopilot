@@ -1,0 +1,74 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement",
+  "curiosity_gap": "Where is this joke going?",
+  "open_loop": "Unfinished punchline setup",
+  "payoff_timing": "Rapid comedic delivery",
+  "retention_mechanics": "Quick word-by-word kinetic captions",
+  "social_proof": "Live audience setting",
+  "shareable_because": "Relatable witty humor"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Comedian speaking into microphone with bold animated captions",
+  "why": "Immediate visual text and engaging speaker setup"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "standard live speed"
+  ],
+  "transitions": [
+   "hard cuts"
+  ],
+  "kinetic_type": [
+   "word pop highlight"
+  ]
+ },
+ "graphics": {
+  "layout": "Centered boxed video with blurred background",
+  "type_treatment": "Bold outlined sans-serif with yellow accent",
+  "palette_mood": "Monochrome contrast with yellow pop"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "stage lighting",
+  "stop_motion_feel": false,
+  "depth": "flat layered background"
+ },
+ "sound": {
+  "music": "subtle background track",
+  "sfx": "none",
+  "voice": "clear standup microphone recording"
+ },
+ "script_structure": "hook > setup > punchline > loop",
+ "camera": "stationary centered medium shot",
+ "caption_style": "centered word-by-word highlight",
+ "id": "ref-4kFNw0BlnNI",
+ "name": "Standup Comedy Exchange",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#888888"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "fast steady beat",
+ "signature": [
+  "centered speaker box",
+  "yellow heart border",
+  "dynamic captions"
+ ],
+ "source": "reference reel state/refs/4kFNw0BlnNI"
+}

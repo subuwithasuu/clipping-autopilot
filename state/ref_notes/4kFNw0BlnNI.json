@@ -1,0 +1,41 @@
+{
+ "src": "state/refs/4kFNw0BlnNI",
+ "name": "Standup Comedy Exchange",
+ "notes": {
+  "hook_by_second": [
+   "Speaker starts joke",
+   "Audience reacts",
+   "Punchline develops"
+  ],
+  "script_lines": [
+   "Women have two...",
+   "Yes it is",
+   "Arguing the other"
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFFFFF",
+   "#FFD700",
+   "#888888"
+  ],
+  "motion_types": [
+   "scale punch",
+   "color highlight"
+  ],
+  "kinetic_text": "words scale up individually as spoken",
+  "sfx_and_music": "clean vocal track with light room reverb",
+  "why_viral": "high retention through rapid text sync and relatable humor"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Comedian speaking into microphone with bold animated captions",
+  "why": "Immediate visual text and engaging speaker setup"
+ },
+ "script_structure": "hook > setup > punchline > loop",
+ "transcript": ""
+}

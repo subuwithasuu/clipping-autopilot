@@ -1,0 +1,49 @@
+{
+ "src": "state/refs/vM4GSJG7eVs",
+ "name": "Podcast Insight Cut",
+ "notes": {
+  "hook_by_second": [
+   "Speaker starts talking about automatic resistance",
+   "Cut to second speaker reacting",
+   "Zoom punch on key emphasized word",
+   "Wide shot showing both speakers in dark studio",
+   "Close up continuing the explanation"
+  ],
+  "script_lines": [
+   "The automatic resistance is fascinating",
+   "Why do we push back against good things?",
+   "It comes down to comfort zones",
+   "Once you recognize it you can change"
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.4s",
+   "2.8s",
+   "4.2s",
+   "5.6s"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFFFFF",
+   "#FFCC00",
+   "#1A1A1A",
+   "#888888"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "jump cut",
+   "text pop",
+   "fade"
+  ],
+  "kinetic_text": "Words appear centered, active word turns yellow and scales up slightly",
+  "sfx_and_music": "Subtle low drone music with sharp swoosh sfx on cuts",
+  "why_viral": "Fast pacing combined with high-value conversational insights maintains high audience retention."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Speaker talks about automatic resistance with bold centered captions flashing word by word",
+  "why": "Immediate visual and auditory engagement prevents early scrolling"
+ },
+ "script_structure": "hook > problem > explanation > payoff > loop",
+ "transcript": ""
+}

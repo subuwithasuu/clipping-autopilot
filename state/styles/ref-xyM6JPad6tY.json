@@ -1,0 +1,75 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement",
+  "curiosity_gap": "What is the guest about to claim?",
+  "open_loop": "Will the audience agree?",
+  "payoff_timing": "At the punchline",
+  "retention_mechanics": "Dual visual layout",
+  "social_proof": "High engagement markers",
+  "shareable_because": "Relatable humor"
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Host speaks over split screen with laughing emoji overlay",
+  "why": "Immediate emotional engagement through relatable inquiry"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "1x"
+  ],
+  "transitions": [
+   "instant cut"
+  ],
+  "kinetic_type": [
+   "fade in"
+  ]
+ },
+ "graphics": {
+  "layout": "split screen dual speaker",
+  "type_treatment": "rounded pill background",
+  "palette_mood": "vibrant talk show"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "studio softbox",
+  "stop_motion_feel": false,
+  "depth": "flat digital layer"
+ },
+ "sound": {
+  "music": "upbeat talk show background",
+  "sfx": "laughter track",
+  "voice": "conversational Hindi dialog"
+ },
+ "script_structure": "hook > setup > debate > punchline > loop",
+ "camera": "fixed multi-angle podcast setup",
+ "caption_style": "bold center pill subtitles",
+ "id": "ref-xyM6JPad6tY",
+ "name": "Split Screen Podcast",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#00FFCC",
+  "text": "#FFFFFF",
+  "extra": [
+   "#000000",
+   "#FFCC00"
+  ]
+ },
+ "fonts": {
+  "head": "Poppins",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "moderate snappy cuts",
+ "signature": [
+  "split screen",
+  "laughing emoji",
+  "podcast clip"
+ ],
+ "source": "reference reel state/refs/xyM6JPad6tY"
+}

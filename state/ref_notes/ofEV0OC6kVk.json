@@ -1,0 +1,44 @@
+{
+ "src": "state/refs/ofEV0OC6kVk",
+ "name": "Bodyguard Bride Reel",
+ "notes": {
+  "hook_by_second": [
+   "0s: Display text 'Bro Married A Whole Bodyguard'",
+   "1s: Show muscular bride in wedding dress",
+   "2s: Pan to smiling groom",
+   "3s: Show smiling guests watching",
+   "4s: Couple dancing"
+  ],
+  "script_lines": [
+   "Bro Married A Whole Bodyguard",
+   "Subscribe now or stay unsuccessful and ordinary"
+  ],
+  "cut_times": [
+   "0.0s",
+   "2.0s",
+   "4.0s"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFFFFF",
+   "#111111",
+   "#CCCCCC",
+   "#222222"
+  ],
+  "motion_types": [
+   "static crop",
+   "dissolve transition",
+   "vignette blur"
+  ],
+  "kinetic_text": "Static white background text box with dark bold font",
+  "sfx_and_music": "Heavy bass meme beat",
+  "why_viral": "Combines shock value imagery with relatable meme formatting to drive high retention and shares"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Viewer sees a wedding photo with an unusually muscular bride and a skeleton animation at the bottom",
+  "why": "Immediate visual absurdity stops the scroll"
+ },
+ "script_structure": "hook > visual reveal > reaction > loop",
+ "transcript": ""
+}

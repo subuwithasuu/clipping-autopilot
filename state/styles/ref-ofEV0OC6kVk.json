@@ -1,0 +1,75 @@
+{
+ "psychology": {
+  "emotional_trigger": "Shock and humor",
+  "curiosity_gap": "How is the bride so muscular?",
+  "open_loop": "Waiting for the husband's reaction",
+  "payoff_timing": "Middle of video",
+  "retention_mechanics": "Weird/surprising visual juxtaposition",
+  "social_proof": "High engagement meme format",
+  "shareable_because": "Absurd marriage comparison humor"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Viewer sees a wedding photo with an unusually muscular bride and a skeleton animation at the bottom",
+  "why": "Immediate visual absurdity stops the scroll"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "standard 1x speed"
+  ],
+  "transitions": [
+   "hard cuts between frames"
+  ],
+  "kinetic_type": [
+   "static header text with dynamic placement"
+  ]
+ },
+ "graphics": {
+  "layout": "Stacked vertical with central curved frame, blurred side panels, and animated footer figure",
+  "type_treatment": "Clean sans-serif boxes with bold outlines",
+  "palette_mood": "High contrast meme aesthetic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "natural wedding lighting",
+  "stop_motion_feel": "none",
+  "depth": "multi-layered frame with blurred background"
+ },
+ "sound": {
+  "music": "phonk meme beat",
+  "sfx": "none",
+  "voice": "none"
+ },
+ "script_structure": "hook > visual reveal > reaction > loop",
+ "camera": "static framing with inset photo sequence",
+ "caption_style": "minimalistic top banner text",
+ "id": "ref-ofEV0OC6kVk",
+ "name": "Bodyguard Bride Reel",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FFFFFF",
+  "text": "#FFFFFF",
+  "extra": [
+   "#111111",
+   "#CCCCCC"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "fast, cut every 2 seconds",
+ "signature": [
+  "meme framing",
+  "skeleton footer",
+  "blurred vignette"
+ ],
+ "source": "reference reel state/refs/ofEV0OC6kVk"
+}

@@ -1,0 +1,77 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and disbelief at physical labor intensity",
+  "curiosity_gap": "How does lifting heavy buckets build that physique?",
+  "open_loop": "Will he show the final shredded physique?",
+  "payoff_timing": "Climax hit at 85% video duration during posing reveal",
+  "retention_mechanics": "Fast cuts matching heavy impact sound effects",
+  "social_proof": "Relatable hardworking aesthetic driving comment engagement",
+  "shareable_because": "Inspiring hard work ethic combined with physique transformation"
+ },
+ "hook": {
+  "formula": "before_after",
+  "first_3s": "Starts with casual clothed look transitioning instantly to heavy labor lifting heavy buckets",
+  "why": "Immediate contrast between normal appearance and strenuous heavy work sparks instant curiosity"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power3.inOut"
+  ],
+  "speed_ramps": [
+   "0.5x to 2.5x during lifts"
+  ],
+  "transitions": [
+   "Hard cuts on beat",
+   "Match cuts on movement"
+  ],
+  "kinetic_type": "Pop-in center aligned single word captions"
+ },
+ "graphics": {
+  "layout": "Centered vertical framing with minimal UI obstruction",
+  "type_treatment": "Bold sans-serif white text with subtle black drop shadow",
+  "palette_mood": "Gritty, industrial, raw, high contrast"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Concrete, brick, metal bucket",
+  "lighting": "Natural harsh directional light emphasizing muscle definition",
+  "stop_motion_feel": false,
+  "depth": "Shallow depth of field separating subject from industrial wall"
+ },
+ "sound": {
+  "music": "Phonk beat with heavy bass drops",
+  "sfx": "Metallic clangs, heavy thuds, whooshes on cuts",
+  "voice": "None (purely visual storytelling with music and sfx)"
+ },
+ "script_structure": "hook > labor montage > physique reveal > flex payoff > loop",
+ "camera": "Handheld stabilization with sharp whip pans and push-ins",
+ "caption_style": "Centered single words flashing sequentially in bold white",
+ "id": "ref-4J2lzlwb0Y4",
+ "name": "Transformation Labor Build",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#E53935",
+  "text": "#FFFFFF",
+  "extra": [
+   "#B0BEC5",
+   "#37474F",
+   "#8D6E63"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power3.inOut"
+ ],
+ "pace": "Rapid rhythmic cutting synchronized to percussion hits",
+ "signature": [
+  "Hard labor montage",
+  "Dramatic physique flex",
+  "Industrial gritty aesthetic"
+ ],
+ "source": "reference reel state/refs/4J2lzlwb0Y4"
+}

@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Shock and disillusionment",
+  "curiosity_gap": "What is the hidden truth behind everyday things?",
+  "open_loop": "Will the next comparison reveal something disturbing?",
+  "payoff_timing": "Quick 2-second cuts providing immediate visual contrast",
+  "retention_mechanics": "Fast-paced compilation of bizarre and jarring footage",
+  "social_proof": "High engagement through relatable shock value",
+  "shareable_because": "Viewers want to make their friends question reality too"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Bold red text 'REALITY OF LIFE' appears over a blurry background with a plate of white cubes",
+  "why": "Establishes a philosophical and shocking premise instantly, making viewers pause to investigate"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "none"
+  ],
+  "speed_ramps": "Constant high-speed cuts with no slow motion",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Static header text with flashing red highlights"
+ },
+ "graphics": {
+  "layout": "Centered boxed video within blurred vertical container with top header text",
+  "type_treatment": "All-caps bold sans-serif header with red accent color",
+  "palette_mood": "Dark, serious, and contrasting"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video compilation",
+  "lighting": "Natural to cinematic dark grading",
+  "stop_motion_feel": false,
+  "depth": "Standard 2D framed video with blurred background parallax"
+ },
+ "sound": {
+  "music": "Phonk or dramatic dark bass-heavy instrumental",
+  "sfx": "Whooshes and heavy bass drops on cuts",
+  "voice": "None"
+ },
+ "script_structure": "hook > comparison 1 > comparison 2 > loop",
+ "camera": "Fixed framing with heavy crop and blurred duplicate background",
+ "caption_style": "Minimal persistent header text",
+ "id": "ref-lW_Y4AAh1K0",
+ "name": "Reality Comparison Compilation",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FF0000",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1A1A1A",
+   "#CCCCCC"
+  ]
+ },
+ "fonts": {
+  "head": "Impact",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out",
+  "none"
+ ],
+ "pace": "Rapid-fire cuts every 2-3 seconds",
+ "signature": [
+  "REALITY OF LIFE header",
+  "Blurred vertical framing",
+  "Fast shock compilation"
+ ],
+ "source": "reference reel state/refs/lW_Y4AAh1K0"
+}

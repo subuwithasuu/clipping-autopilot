@@ -1,0 +1,50 @@
+{
+ "src": "state/refs/K6hbQJ_oHwY",
+ "name": "Numbered List Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "Host introduces weight loss tips",
+   "First list item appears",
+   "Second item revealed",
+   "Third item revealed",
+   "Fourth and fifth items complete list"
+  ],
+  "script_lines": [
+   "Here are five essential weight loss tips.",
+   "First, aim for ten thousand daily steps.",
+   "Second, maintain your target calorie range.",
+   "Third, track your daily activity.",
+   "Fourth, stay hydrated with plenty of water.",
+   "Fifth, target safe weekly weight loss."
+  ],
+  "cut_times": [
+   "0.0s",
+   "2.1s",
+   "4.2s",
+   "6.3s",
+   "8.5s"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFE500",
+   "#FF0000",
+   "#FFFFFF",
+   "#FFFF00"
+  ],
+  "motion_types": [
+   "pop-in",
+   "static hold",
+   "sequential reveal"
+  ],
+  "kinetic_text": "Items appear one by one in red bold font",
+  "sfx_and_music": "Pop effects on text appearance over driving beat",
+  "why_viral": "Clear formatting allows viewers to easily screenshot and digest the checklist"
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "Host speaks while the first item of a numbered list pops onto screen",
+  "why": "Numbers immediately signal a structured, bite-sized value list"
+ },
+ "script_structure": "hook > list item 1 > list item 2 > list item 3 > list item 4 > list item 5 > loop",
+ "transcript": ""
+}

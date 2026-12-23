@@ -1,0 +1,43 @@
+{
+ "src": "state/refs/lW_Y4AAh1K0",
+ "name": "Reality Comparison Compilation",
+ "notes": {
+  "hook_by_second": [
+   "0s: 'REALITY OF LIFE' title appears over white food cubes",
+   "1s: Music drops, fast zoom on plate",
+   "2s: Cut to man eating giant grapes",
+   "3s: Cut to dramatic cinematic character",
+   "4s: Rapid sequence continues"
+  ],
+  "script_lines": [
+   "No spoken dialogue, purely visual storytelling with music."
+  ],
+  "cut_times": [
+   "0.0s",
+   "2.5s",
+   "5.0s"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FF0000",
+   "#FFFFFF",
+   "#1A1A1A",
+   "#CCCCCC"
+  ],
+  "motion_types": [
+   "hard cut",
+   "background blur",
+   "zoom punch"
+  ],
+  "kinetic_text": "Static header banner anchored at the top center",
+  "sfx_and_music": "Heavy bass drops paired with sharp visual transitions",
+  "why_viral": "Leverages fast visual juxtaposition and surreal imagery to hijack viewer attention spans."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Bold red text 'REALITY OF LIFE' appears over a blurry background with a plate of white cubes",
+  "why": "Establishes a philosophical and shocking premise instantly, making viewers pause to investigate"
+ },
+ "script_structure": "hook > comparison 1 > comparison 2 > loop",
+ "transcript": ""
+}

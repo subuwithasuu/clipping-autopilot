@@ -1,0 +1,75 @@
+{
+ "psychology": {
+  "emotional_trigger": "Desire for simple, actionable fitness guidance",
+  "curiosity_gap": "What are all five essential steps?",
+  "open_loop": "Revealing items one by one on screen",
+  "payoff_timing": "Delivered progressively over 10 seconds",
+  "retention_mechanics": "Numbered list revealing sequentially to hold attention",
+  "social_proof": "Authoritative fitness creator delivering direct advice",
+  "shareable_because": "Provides a concise blueprint others can save"
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "Host speaks while the first item of a numbered list pops onto screen",
+  "why": "Numbers immediately signal a structured, bite-sized value list"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "standard conversational pacing"
+  ],
+  "transitions": [
+   "instant reveal per list item"
+  ],
+  "kinetic_type": [
+   "pop-in and glow highlight"
+  ]
+ },
+ "graphics": {
+  "layout": "Centered speaker with overlayed text list on the left-center",
+  "type_treatment": "Bold sans-serif with contrasting highlight colors",
+  "palette_mood": "Energetic fitness coaching aesthetic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video",
+  "lighting": "Studio ring light and ambient background",
+  "stop_motion_feel": false,
+  "depth": "Flat graphic overlays on blurred background"
+ },
+ "sound": {
+  "music": "Upbeat workout instrumental loop",
+  "sfx": "Subtle pop sound on each list item appearance",
+  "voice": "Clear, energetic male voiceover with close mic"
+ },
+ "script_structure": "hook > list item 1 > list item 2 > list item 3 > list item 4 > list item 5 > loop",
+ "camera": "Static medium shot with slight punch-in framing",
+ "caption_style": "Large yellow title with sequential red list items",
+ "id": "ref-K6hbQJ_oHwY",
+ "name": "Numbered List Breakdown",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FFE500",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF0000",
+   "#FFFF00"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "Fast list progression, one item revealed every few seconds",
+ "signature": [
+  "Numbered checklist format",
+  "Clear fitness metrics",
+  "Progressive reveal style"
+ ],
+ "source": "reference reel state/refs/K6hbQJ_oHwY"
+}

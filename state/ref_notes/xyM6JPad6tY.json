@@ -1,0 +1,48 @@
+{
+ "src": "state/refs/xyM6JPad6tY",
+ "name": "Split Screen Podcast",
+ "notes": {
+  "hook_by_second": [
+   "Question text appears",
+   "Host gestures",
+   "Speaker changes view",
+   "Laughter plays",
+   "Reaction shown"
+  ],
+  "script_lines": [
+   "Is this true, girls?",
+   "Let me explain.",
+   "You all do this.",
+   "Everyone agrees.",
+   "Classic situation."
+  ],
+  "cut_times": [
+   "0s",
+   "1s",
+   "2s",
+   "3s",
+   "4s"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFFFFF",
+   "#000000",
+   "#FFCC00",
+   "#00FFCC"
+  ],
+  "motion_types": [
+   "static split screen",
+   "emoji pop"
+  ],
+  "kinetic_text": "static pill background with instant text reveal",
+  "sfx_and_music": "laughter sfx with subtle background music",
+  "why_viral": "Relatable gender humor combined with familiar podcast split-screen format."
+ },
+ "hook": {
+  "formula": "direct_question",
+  "first_3s": "Host speaks over split screen with laughing emoji overlay",
+  "why": "Immediate emotional engagement through relatable inquiry"
+ },
+ "script_structure": "hook > setup > debate > punchline > loop",
+ "transcript": ""
+}
