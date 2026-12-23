@@ -1384,5 +1384,77 @@
   },
   "fix": "Add subtle dynamic camera motion or parallax scrolling to the background plates to elevate the overall visual energy.",
   "ref": "ref-UjXxWtYbz3c"
+ },
+ {
+  "id": "growth_20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "at": "2026-12-23T12:41+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.0,
+  "reasons": {
+   "motion": "Good use of character animation and object drops across frames, but transitions between background video cuts can feel a bit jarring.",
+   "legibility": "Clear, bold sans-serif type with strong color contrast against backgrounds, though placement overlaps occasionally.",
+   "composition": "Centered vertical layout is followed well, but background imagery varies wildly in tone from night skies to indoor seating.",
+   "polish": "Consistent kinetic text formatting and HUD overlays give it a professional look, despite minor asset consistency issues."
+  },
+  "fix": "Standardize background aesthetics and color grading across all frames to match the cohesive blueprint style.",
+  "ref": "ref-DfXWSw-B7du"
+ },
+ {
+  "id": "growth_20261216-1429",
+  "style": "ref-fDd5k6mwToFt",
+  "at": "2026-12-23T12:41+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Good use of dynamic 3D elements, rotating spheres, floating icons, and snappy text highlights that keep the visual pace brisk.",
+   "legibility": "Clear sans-serif typography with high contrast against dark backgrounds and distinct pill highlights for active words.",
+   "composition": "Vertical 9:16 layout utilizes central focus well with balanced placement of 3D objects and bottom-anchored captions.",
+   "polish": "Sleek dark mode industrial aesthetic with professional lighting and consistent asset styling throughout the frames."
+  },
+  "fix": "Increase the scale of the secondary kinetic caption pills at the bottom to improve instant readability on smaller mobile screens.",
+  "ref": "ref-fDd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261222-1036",
+  "style": "ref-UHOZRdaz4iQ",
+  "at": "2026-12-23T12:42+00:00",
+  "motion": 8.0,
+  "legibility": 9.0,
+  "composition": 8.0,
+  "polish": 9.0,
+  "total": 8.5,
+  "reasons": {
+   "motion": "Smooth transitions with kinetic text scaling and 3D miniature asset drops maintaining visual momentum across cuts.",
+   "legibility": "Large, bold sans-serif type with high-contrast text coloring and clear hierarchy, though duplicated small subtitles at the bottom are redundant.",
+   "composition": "Centered 9:16 framing with clean vertical alignment of main text and consistent thematic background style.",
+   "polish": "Professional finish with unified color grading, clean 3D assets, and precise sync between audio pacing and visual cuts."
+  },
+  "fix": "Remove the redundant small caption tracks at the bottom to eliminate visual clutter and enhance overall layout cleanliness.",
+  "ref": ""
+ },
+ {
+  "id": "growth_20261223-1011",
+  "style": "ref-UjXxWtYbz3c",
+  "at": "2026-12-23T12:42+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 7.0,
+  "total": 7.5,
+  "reasons": {
+   "motion": "Rapid cuts and kinetic typography changes maintain good visual tempo across frames.",
+   "legibility": "Large, high-contrast white bold caps against darker backgrounds are extremely clear, though some text blocks become dense.",
+   "composition": "Centered vertical layout is well-balanced with strong focal points on typography and minimal visual clutter.",
+   "polish": "Professional finish with consistent styling, though backgrounds have slightly distracting overlaid grid/dot patterns."
+  },
+  "fix": "Remove the distracting dot-matrix grid overlay to clean up the visual background and enhance overall polish.",
+  "ref": "ref-UjXxWtYbz3c"
  }
 ]

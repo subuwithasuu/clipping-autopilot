@@ -1,21 +1,21 @@
 # Outlier playbook (auto, ranked by outlier evidence)
-191 recipes, 40 outliers. Updated 2026-12-22T12:59+00:00
+198 recipes, 40 outliers. Updated 2026-12-23T12:41+00:00
 
 ## Rules
-- Open every script with an extreme curiosity gap or story open loop that instantly presents an unresolved visual puzzle within the first two 
-- Structure the narrative rhythm strictly around a hook leading directly into escalating tension, a rapid climax, and an immediate seamless lo
-- Utilize hard, fast rhythmic cuts and dynamic pacing to maintain maximum viewer attention throughout the short.
-- Frame all visual content entirely within a centered vertical layout to optimize mobile screen real estate and viewer focus.
-- Trigger deep audience fascination by weaponizing open loops and delayed payoffs that resolve only in the absolute final seconds of the clip.
-- Deploy high-contrast miniature aesthetics—such as rapid clay-molding processes or clay and miniature props—to drive satisfying retention mec
-- Design emotional triggers around intense visual drama in miniature form and relatable miniature disasters to maximize shareability.
-- Scale viral potential by anchoring the script structure on a high-weight hook formula that leverages bizarre, high-stakes scenarios without 
+- Structure every reel with a high-weight hook utilizing a curiosity gap or story open loop followed by escalation, climax, and an immediate s
+- Execute rapid hard cuts synchronized to a fast rhythm to maintain continuous visual momentum and prevent viewer drop-off.
+- Frame all content exclusively in a centered vertical 9:16 layout to maximize mobile screen dominance and focus attention.
+- Deploy a curiosity gap or unresolved open loop in the opening seconds that is intentionally delayed until the very final frames for maximum 
+- Trigger intense psychological fascination and curiosity by introducing miniature dioramas, clay-molding processes, or extreme visual scale d
+- Format hook text with high-stakes paradoxes or unanswerable chronological questions that demand immediate cognitive closure.
+- Combine high-contrast visual transitions with tactile micro-craft elements like clay and miniature props to drive organic shareability.
+- Design the script's core payoff to land precisely within the final seconds of the reel to force automatic replays via the loop structure.
 
 ## hooks
-- (117.37) curiosity_gap
-- (111.1) story_open_loop
+- (131.11) curiosity_gap
+- (107.6) story_open_loop
 - (16.83) stakes
-- (15.51) shock_fact
+- (15.27) direct_question
 
 ## script_structures
 - (10.37) hook > escalation > climax > resolution > loop
@@ -24,16 +24,16 @@
 - (5.87) hook > problem > contrast > payoff > cta
 
 ## animation
-- (44.55) Hard cuts
-- (33.69) None
+- (41.46) Hard cuts
+- (38.57) None
 - (17.43) hard cut
-- (14.5) Fast cuts
+- (13.94) none
 
 ## format
 - (10.11) Center vertical
 - (9.89) animated_explainer_story
+- (9.77) Vertical 9:16 centered tabletop diorama
 - (9.39) Centered vertical frame
-- (6.64) Vertical split screen
 
 ## pace
 - (10.97) Fast cuts

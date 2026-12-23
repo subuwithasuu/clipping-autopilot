@@ -1427,22 +1427,55 @@
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
    "done": false
+  },
+  {
+   "at": "2026-12-23T12:41+00:00",
+   "stage": "score",
+   "result": "growth_20261214-2000 animation score 7.0/10 (weakest: motion)",
+   "next_action": "animation: fix Standardize background aesthetics and color grading across all frames to match the cohesive blueprint style.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-23T12:41+00:00",
+   "stage": "score",
+   "result": "growth_20261216-1429 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix Increase the scale of the secondary kinetic caption pills at the bottom to improve instant readability on smaller mobile",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-23T12:42+00:00",
+   "stage": "score",
+   "result": "growth_20261222-1036 animation score 8.5/10 (weakest: motion)",
+   "next_action": "animation: fix Remove the redundant small caption tracks at the bottom to eliminate visual clutter and enhance overall layout cleanline",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-23T12:42+00:00",
+   "stage": "score",
+   "result": "growth_20261223-1011 animation score 7.5/10 (weakest: motion)",
+   "next_action": "animation: fix Remove the distracting dot-matrix grid overlay to clean up the visual background and enhance overall polish.",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
   "none": 1.0,
   "hanazi": 0.87,
-  "ref-fDa0DayIpsie": 1.04,
+  "ref-fDa0DayIpsie": 1.03,
   "ref-fDedej7cjpIf": 0.98,
   "ref-6rNkFGbzBd4": 1.0,
   "ref-fDcvVpQof2x": 1.01,
   "ref-fDgINKMTxm68": 1.01,
   "ref-fDYoJ7h4RXct": 1.14,
-  "ref-fDXdtUc2D77x": 1.08,
-  "ref-Df7WCLIhioY": 1.06,
-  "ref-fDetbkyuOUL8": 1.09,
-  "ref-DfXWSw-B7du": 0.87,
-  "ref-fDd5k6mwToFt": 0.95,
-  "ref-UHOZRdaz4iQ": 1.0
+  "ref-fDXdtUc2D77x": 1.07,
+  "ref-Df7WCLIhioY": 1.05,
+  "ref-fDetbkyuOUL8": 1.08,
+  "ref-DfXWSw-B7du": 0.88,
+  "ref-fDd5k6mwToFt": 0.96,
+  "ref-UHOZRdaz4iQ": 1.04,
+  "ref-UjXxWtYbz3c": 1.05
  }
 }

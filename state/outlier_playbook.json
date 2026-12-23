@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-22T12:59+00:00",
- "n_recipes": 191,
+ "generated": "2026-12-23T12:41+00:00",
+ "n_recipes": 198,
  "outliers_ranked": 40,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 117.37,
+   "weight": 131.11,
    "example": "Airplane engine falls off, text asks who pulls the plane with timer"
   },
   {
    "item": "story_open_loop",
-   "weight": 111.1,
+   "weight": 107.6,
    "example": "two cliffs appear, text SAME DREAM pops, figures enter"
   },
   {
@@ -19,19 +19,19 @@
    "example": "red hospital voiceover danger"
   },
   {
-   "item": "shock_fact",
-   "weight": 15.51,
-   "example": "Blade in fire hotter than melting point"
-  },
-  {
    "item": "direct_question",
-   "weight": 14.27,
+   "weight": 15.27,
    "example": "Green man offers diamond to girl, she refuses"
   },
   {
    "item": "secret_reveal",
    "weight": 11.43,
    "example": "Satellite zoom into parking lot"
+  },
+  {
+   "item": "shock_fact",
+   "weight": 11.38,
+   "example": "Blade in fire hotter than melting point"
   }
  ],
  "script_structures": [
@@ -63,19 +63,15 @@
  "animation": [
   {
    "item": "Hard cuts",
-   "weight": 44.55
+   "weight": 41.46
   },
   {
    "item": "None",
-   "weight": 33.69
+   "weight": 38.57
   },
   {
    "item": "hard cut",
    "weight": 17.43
-  },
-  {
-   "item": "Fast cuts",
-   "weight": 14.5
   },
   {
    "item": "none",
@@ -84,6 +80,10 @@
   {
    "item": "None visible",
    "weight": 11.0
+  },
+  {
+   "item": "Fast cuts",
+   "weight": 10.4
   }
  ],
  "format": [
@@ -96,6 +96,10 @@
    "weight": 9.89
   },
   {
+   "item": "Vertical 9:16 centered tabletop diorama",
+   "weight": 9.77
+  },
+  {
    "item": "Centered vertical frame",
    "weight": 9.39
   },
@@ -105,10 +109,6 @@
   },
   {
    "item": "centered vertical miniature diorama",
-   "weight": 6.13
-  },
-  {
-   "item": "[\"minimalist title overlay\"]",
    "weight": 6.13
   }
  ],
@@ -151,12 +151,12 @@
     "weight": 11.4
    },
    {
-    "item": "fascination",
-    "weight": 8.0
+    "item": "Amusement",
+    "weight": 9.38
    },
    {
-    "item": "Amusement",
-    "weight": 7.38
+    "item": "fascination",
+    "weight": 8.0
    }
   ],
   "curiosity_gap": [
@@ -197,8 +197,8 @@
     "weight": 10.81
    },
    {
-    "item": "final panel reveal",
-    "weight": 9.13
+    "item": "End of reel",
+    "weight": 7.51
    }
   ],
   "retention_mechanics": [
@@ -245,13 +245,13 @@
   ]
  },
  "rules": [
-  "Open every script with an extreme curiosity gap or story open loop that instantly presents an unresolved visual puzzle within the first two ",
-  "Structure the narrative rhythm strictly around a hook leading directly into escalating tension, a rapid climax, and an immediate seamless lo",
-  "Utilize hard, fast rhythmic cuts and dynamic pacing to maintain maximum viewer attention throughout the short.",
-  "Frame all visual content entirely within a centered vertical layout to optimize mobile screen real estate and viewer focus.",
-  "Trigger deep audience fascination by weaponizing open loops and delayed payoffs that resolve only in the absolute final seconds of the clip.",
-  "Deploy high-contrast miniature aesthetics\u2014such as rapid clay-molding processes or clay and miniature props\u2014to drive satisfying retention mec",
-  "Design emotional triggers around intense visual drama in miniature form and relatable miniature disasters to maximize shareability.",
-  "Scale viral potential by anchoring the script structure on a high-weight hook formula that leverages bizarre, high-stakes scenarios without "
+  "Structure every reel with a high-weight hook utilizing a curiosity gap or story open loop followed by escalation, climax, and an immediate s",
+  "Execute rapid hard cuts synchronized to a fast rhythm to maintain continuous visual momentum and prevent viewer drop-off.",
+  "Frame all content exclusively in a centered vertical 9:16 layout to maximize mobile screen dominance and focus attention.",
+  "Deploy a curiosity gap or unresolved open loop in the opening seconds that is intentionally delayed until the very final frames for maximum ",
+  "Trigger intense psychological fascination and curiosity by introducing miniature dioramas, clay-molding processes, or extreme visual scale d",
+  "Format hook text with high-stakes paradoxes or unanswerable chronological questions that demand immediate cognitive closure.",
+  "Combine high-contrast visual transitions with tactile micro-craft elements like clay and miniature props to drive organic shareability.",
+  "Design the script's core payoff to land precisely within the final seconds of the reel to force automatic replays via the loop structure."
  ]
 }
