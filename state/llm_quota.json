@@ -55,5 +55,10 @@
   "openrouter:ok": 8,
   "groq:fail": 2,
   "openrouter:429": 2
+ },
+ "2026-12-23": {
+  "gemini:ok": 4,
+  "groq:ok": 12,
+  "groq:429": 6
  }
 }

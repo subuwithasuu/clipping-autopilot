@@ -1294,5 +1294,36 @@
    "instagram": "https://www.instagram.com/reel/DhQDuhuq9lG/",
    "facebook": "https://www.facebook.com/reel/1017712750961768"
   }
+ },
+ {
+  "id": "growth_20261223-1011",
+  "topic": "Minecraft",
+  "hook": "Notch built Minecraft in six days.",
+  "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261223-1011/reel.mp4",
+  "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261223-1011/caption.txt",
+  "status": "ready",
+  "created": "20261223-1011",
+  "style": "ref-UjXxWtYbz3c",
+  "segments": [
+   {
+    "t": 0.0,
+    "end": 2.66,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 2.66,
+    "end": 4.88,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 4.88,
+    "end": 18.04,
+    "layout": "kinetic_text"
+   }
+  ],
+  "face_share": 0.0,
+  "look": "clean_blue",
+  "caption": "The fastest prototype in gaming history taught us that giving up control is the ultimate growth strategy. Follow @scalemindsetdaily for one business idea a day.\n\nscalemindset businessstrategy minecraft startupmindset entrepreneurship\n\nMusic: Hip-Hop 2 by Deff Syndicate (Jamendo), CC BY",
+  "uploaded": true
  }
 ]

@@ -1366,7 +1366,8 @@
    "result": "growth_20261214-2000 animation score 4.5/10 (weakest: motion)",
    "next_action": "animation: fix Replace the random stock backgrounds with a consistent, themed visual metaphor (e.g., a clean financial dashboard or a s",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51306167250"
   },
   {
    "at": "2026-12-22T13:00+00:00",
@@ -1374,7 +1375,8 @@
    "result": "growth_20261216-1429 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Increase text size slightly on smaller subtitle lines to maximize readability on mobile screens.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51306167250"
   },
   {
    "at": "2026-12-22T13:00+00:00",
@@ -1382,7 +1384,8 @@
    "result": "growth_20261222-1036 animation score 7.0/10 (weakest: motion)",
    "next_action": "animation: fix Add smooth easing or scale animations to the 3D graphic elements and text overlays to make transitions between frames fe",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51306167250"
   },
   {
    "at": "2026-12-23T08:55+00:00",
@@ -1390,6 +1393,22 @@
    "result": "6 clips, median watch 16%; looks nudged {}",
    "next_action": "diagnose weak clips (review3) and tell the picker",
    "to": "diagnose",
+   "done": false
+  },
+  {
+   "at": "2026-12-23T10:20+00:00",
+   "stage": "score",
+   "result": "growth_20261223-1011 animation score 8.5/10 (weakest: motion)",
+   "next_action": "animation: fix Add subtle dynamic camera motion or parallax scrolling to the background plates to elevate the overall visual energy.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-23T10:20+00:00",
+   "stage": "produce",
+   "result": "growth reel growth_20261223-1011",
+   "next_action": "publish: post in a US window",
+   "to": "publish",
    "done": false
   }
  ],
