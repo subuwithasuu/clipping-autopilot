@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Relief from a common holiday stressor",
+  "curiosity_gap": "How to cover a box when paper is too small",
+  "open_loop": "Can this diagonal trick actually work?",
+  "payoff_timing": "Delivered at the final 2 seconds",
+  "retention_mechanics": "Step-by-step visual puzzle progression",
+  "social_proof": "Over 10 million viewers found it useful",
+  "shareable_because": "Solves a universally relatable seasonal annoyance"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Stressed character staring at short wrapping paper with bold yellow text saying Not Enough Paper?",
+  "why": "Instantly targets anyone who has ever faced an undersized sheet of gift wrap"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Constant snappy cadence",
+  "transitions": "Hard cuts matched to action",
+  "kinetic_type": "Pop-in white and yellow bold subtitles"
+ },
+ "graphics": {
+  "layout": "Vertical top-down gift wrapping guide with character inset",
+  "type_treatment": "Thick black outline bold sans-serif",
+  "palette_mood": "Cozy festive workshop"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Digital 2D paper cutout vector style",
+  "lighting": "Flat ambient holiday room lighting",
+  "stop_motion_feel": "Simulated frame-by-frame paper manipulation",
+  "depth": "Layered 2.5D drop shadow elements"
+ },
+ "sound": {
+  "music": "Upbeat cheerful holiday acoustic guitar",
+  "sfx": "Paper rustling and tape ripping pops",
+  "voice": "Clear concise instructional voiceover"
+ },
+ "script_structure": "hook > problem > level 1 > level 2 > payoff > loop",
+ "camera": "Fixed top-down table view with character reaction inserts",
+ "caption_style": "Centered bottom yellow and white bold text",
+ "id": "ref-OjqoKirL49k",
+ "name": "Short Paper Wrap Hack",
+ "colors": {
+  "bg": "#3D2314",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#C41E3A",
+   "#2E5B88",
+   "#228B22"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Rapid-fire instructive cuts every two seconds",
+ "signature": [
+  "Level-based progression",
+  "Top-down tutorial view",
+  "Character anxiety intro"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/OjqoKirL49k"
+}

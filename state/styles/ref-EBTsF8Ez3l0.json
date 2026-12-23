@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "profound empathy and heartwarming tug at heartstrings",
+  "curiosity_gap": "how will folded paper simulate an emotional embrace?",
+  "open_loop": "will the paper mechanism successfully complete the hug?",
+  "payoff_timing": "at final 1.5 seconds when arms wrap fully",
+  "retention_mechanics": "satisfying tactile folding motion keeping eyes glued",
+  "social_proof": "over 6 million views in just seven days",
+  "shareable_because": "evokes strong emotional response prompting shares to loved ones"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "hands folding illustrated paper revealing emotional context",
+  "why": "establishes high stakes and emotional narrative immediately"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "sine.inOut"
+  ],
+  "speed_ramps": "constant tactile speed with final snap",
+  "transitions": "none, continuous single paper manipulation take",
+  "kinetic_type": "static top-aligned title text with no motion"
+ },
+ "graphics": {
+  "layout": "centered vertical paper strip over wooden table",
+  "type_treatment": "simple top banner with black stroke outline",
+  "palette_mood": "warm nostalgic emotional vintage craft aesthetic"
+ },
+ "craft": {
+  "applies": true,
+  "material": "matte printed paper and cardstock",
+  "lighting": "soft overhead warm diffused studio lighting",
+  "stop_motion_feel": "tactile ASMR real-world hands manipulating paper",
+  "depth": "multi-layer physical paper folding planes"
+ },
+ "sound": {
+  "music": "soft sentimental piano melody",
+  "sfx": "subtle paper creasing and sliding sounds",
+  "voice": "none, text-driven emotional narrative"
+ },
+ "script_structure": "hook > process > transformation > emotional payoff > loop",
+ "camera": "static top-down overhead macro shot",
+ "caption_style": "bold yellow font with dark drop shadow",
+ "id": "ref-EBTsF8Ez3l0",
+ "name": "Paper Hug Mechanism",
+ "colors": {
+  "bg": "#3B2613",
+  "accent": "#E63946",
+  "text": "#FFFDF9",
+  "extra": [
+   "#FFFFFF",
+   "#DDA15E",
+   "#283618"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "sine.inOut"
+ ],
+ "pace": "steady rhythmic folding actions matching music beat",
+ "signature": [
+  "tactile paper mechanism",
+  "emotional transformation arc",
+  "satisfying manual reveal"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/EBTsF8Ez3l0"
+}

@@ -1,24 +1,3 @@
-- [animation] (ref-fB9VN154O5Q) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: subtle variable playback speed for impact; transitions: hard cuts matched to audio beats; kinetic_type: word-by-word pop-in centered
-- [graphics] (ref-fB9VN154O5Q) layout: vertical 9:16 centered 3D character; type_treatment: bold outlined captions with accent highlight; palette_mood: vibrant playful saturation; camera dynamic pushes, pans, and top-down orbits; captions centered yellow/white dual-tone kinetic word highlight
-- [sound] (ref-fB9VN154O5Q) music: upbeat quirky cartoon instrumental; sfx: subtle whooshes and thumps on beats; voice: energetic fast-paced narration
-- [craft] (ref-fB9VN154O5Q) material digital 3D low-poly models; lighting bright directional daylight; stop-motion semi-puppeted bouncy keyframes; depth multi-plane parallax background
-- [hook] (ref-QEelgOL1xT4) formula story_open_loop: Angry stick figure glares at bird on branch (sets up conflict expectation)
-- [psychology] (ref-QEelgOL1xT4) trigger humor; curiosity gap what did the bird do; open loop none; payoff end of clip; retention visual punchline; shareable because relatable irony
-- [script] (ref-QEelgOL1xT4) hook > setup > punchline
-- [animation] (ref-QEelgOL1xT4) easing: ['easeOutBack']; speed_ramps: none; transitions: hard cut; kinetic_type: pop in
-- [graphics] (ref-QEelgOL1xT4) layout: centered vertical; type_treatment: bold white outline; palette_mood: cartoon bright; camera static; captions centered bold white
-- [sound] (ref-QEelgOL1xT4) music: upbeat quirky; sfx: splat sound; voice: none
-- [hook] (ref-Uo3UiPuEpWQ) formula story_open_loop: Two cyclists ride in rain under umbrellas. (Immediate visual conflict and humor.)
-- [psychology] (ref-Uo3UiPuEpWQ) trigger Relatable irony; curiosity gap Will situation reverse?; open loop Unfair life contrast; payoff Scene change punchline; retention Visual punchline wait; shareable because Dark humor relatability
-- [script] (ref-Uo3UiPuEpWQ) Hook > Contrast > Punchline > Loop
-- [animation] (ref-Uo3UiPuEpWQ) easing: ease-out; speed_ramps: none; transitions: Hard cut; kinetic_type: Static centered caption
-- [graphics] (ref-Uo3UiPuEpWQ) layout: Vertical center with blurred side panels; type_treatment: Bold green text with white stroke; palette_mood: Saturated high contrast; camera Static digital zoom; captions Centered bold green outline
-- [sound] (ref-Uo3UiPuEpWQ) music: Trending ironic audio track; sfx: Rain and wind effects; voice: None
-- [hook] (ref-Xdq0VD5Ow2A) formula story_open_loop: Camel ride, snowy car, character group (Visual absurdity creates questions)
-- [psychology] (ref-Xdq0VD5Ow2A) trigger Curiosity; curiosity gap Missing context; open loop Unanswered question; payoff End of clip; retention Fast cuts; shareable because Absurd humor
-- [script] (ref-Xdq0VD5Ow2A) Hook > Visual gag > Question
-- [animation] (ref-Xdq0VD5Ow2A) easing: ['ease-out', 'back']; speed_ramps: Instant cuts; transitions: Hard cuts; kinetic_type: Caption fade in
-- [graphics] (ref-Xdq0VD5Ow2A) layout: Centered vertical; type_treatment: White text black outline; palette_mood: Bright cartoon; camera Static with slight zoom; captions Centered bottom white text
 - [sound] (ref-Xdq0VD5Ow2A) music: Whimsical upbeat; sfx: Camel, car, ambient; voice: Narrator
 - [hook] (ref-ilwHUbv4pcE) formula you_address: Text overlay addresses girls directly, reactor points finger. (direct callout creates immediate relevance.)
 - [psychology] (ref-ilwHUbv4pcE) trigger aspiration; curiosity gap who is Nita Ambani; open loop what advice follows; payoff end of clip; retention fast cuts between reactors; shareable because inspirational advice
@@ -238,3 +217,24 @@
 - [animation] (ref-xyM6JPad6tY) easing: ['power2.out']; speed_ramps: ['1x']; transitions: ['instant cut']; kinetic_type: ['fade in']
 - [graphics] (ref-xyM6JPad6tY) layout: split screen dual speaker; type_treatment: rounded pill background; palette_mood: vibrant talk show; camera fixed multi-angle podcast setup; captions bold center pill subtitles
 - [sound] (ref-xyM6JPad6tY) music: upbeat talk show background; sfx: laughter track; voice: conversational Hindi dialog
+- [hook] (ref-I_PkxZlXeoc) formula curiosity_gap: Human hand places a clay tree and snake figures on a rustic table setup (Physical hands entering frame create immediate tactile engagement and mystery)
+- [psychology] (ref-I_PkxZlXeoc) trigger Amusement and mild shock; curiosity gap Will the baby snake survive eating spicy chili?; open loop Snake eats pepper and reacts dramatically; payoff Midway through video at second four; retention Hand interaction breaking the fourth wall; shareable because Relatable funny pet mishap translated to clay
+- [script] (ref-I_PkxZlXeoc) hook > action > reaction > resolution > loop
+- [animation] (ref-I_PkxZlXeoc) easing: ['power1.inOut', 'bounce.out']; speed_ramps: Constant stop-motion frame rate with static holds; transitions: Jump cuts between clay placement stages; kinetic_type: None
+- [graphics] (ref-I_PkxZlXeoc) layout: Vertical 9:16 centered tabletop diorama; type_treatment: No overlay text except platform title; palette_mood: Earth tones with vibrant accent green and red; camera Fixed overhead tabletop macro shot; captions Platform default title and hashtags
+- [sound] (ref-I_PkxZlXeoc) music: Upbeat comedic quirky marimba track; sfx: Muffled crunch and cartoon pop sounds; voice: None
+- [craft] (ref-I_PkxZlXeoc) material Modeling clay and miniature props; lighting Bright natural overhead daylight; stop-motion Handmade clay animation texture with visible fingerprints; depth Shallow depth of field with blurred artificial greenery background
+- [hook] (ref-OjqoKirL49k) formula curiosity_gap: Stressed character staring at short wrapping paper with bold yellow text saying Not Enough Paper? (Instantly targets anyone who has ever faced an undersized sheet of gift wrap)
+- [psychology] (ref-OjqoKirL49k) trigger Relief from a common holiday stressor; curiosity gap How to cover a box when paper is too small; open loop Can this diagonal trick actually work?; payoff Delivered at the final 2 seconds; retention Step-by-step visual puzzle progression; shareable because Solves a universally relatable seasonal annoyance
+- [script] (ref-OjqoKirL49k) hook > problem > level 1 > level 2 > payoff > loop
+- [animation] (ref-OjqoKirL49k) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Constant snappy cadence; transitions: Hard cuts matched to action; kinetic_type: Pop-in white and yellow bold subtitles
+- [graphics] (ref-OjqoKirL49k) layout: Vertical top-down gift wrapping guide with character inset; type_treatment: Thick black outline bold sans-serif; palette_mood: Cozy festive workshop; camera Fixed top-down table view with character reaction inserts; captions Centered bottom yellow and white bold text
+- [sound] (ref-OjqoKirL49k) music: Upbeat cheerful holiday acoustic guitar; sfx: Paper rustling and tape ripping pops; voice: Clear concise instructional voiceover
+- [craft] (ref-OjqoKirL49k) material Digital 2D paper cutout vector style; lighting Flat ambient holiday room lighting; stop-motion Simulated frame-by-frame paper manipulation; depth Layered 2.5D drop shadow elements
+- [hook] (ref-EBTsF8Ez3l0) formula story_open_loop: hands folding illustrated paper revealing emotional context (establishes high stakes and emotional narrative immediately)
+- [psychology] (ref-EBTsF8Ez3l0) trigger profound empathy and heartwarming tug at heartstrings; curiosity gap how will folded paper simulate an emotional embrace?; open loop will the paper mechanism successfully complete the hug?; payoff at final 1.5 seconds when arms wrap fully; retention satisfying tactile folding motion keeping eyes glued; shareable because evokes strong emotional response prompting shares to loved ones
+- [script] (ref-EBTsF8Ez3l0) hook > process > transformation > emotional payoff > loop
+- [animation] (ref-EBTsF8Ez3l0) easing: ['power2.out', 'sine.inOut']; speed_ramps: constant tactile speed with final snap; transitions: none, continuous single paper manipulation take; kinetic_type: static top-aligned title text with no motion
+- [graphics] (ref-EBTsF8Ez3l0) layout: centered vertical paper strip over wooden table; type_treatment: simple top banner with black stroke outline; palette_mood: warm nostalgic emotional vintage craft aesthetic; camera static top-down overhead macro shot; captions bold yellow font with dark drop shadow
+- [sound] (ref-EBTsF8Ez3l0) music: soft sentimental piano melody; sfx: subtle paper creasing and sliding sounds; voice: none, text-driven emotional narrative
+- [craft] (ref-EBTsF8Ez3l0) material matte printed paper and cardstock; lighting soft overhead warm diffused studio lighting; stop-motion tactile ASMR real-world hands manipulating paper; depth multi-layer physical paper folding planes

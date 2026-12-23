@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement and mild shock",
+  "curiosity_gap": "Will the baby snake survive eating spicy chili?",
+  "open_loop": "Snake eats pepper and reacts dramatically",
+  "payoff_timing": "Midway through video at second four",
+  "retention_mechanics": "Hand interaction breaking the fourth wall",
+  "social_proof": "High view-to-sub ratio indicating viral appeal",
+  "shareable_because": "Relatable funny pet mishap translated to clay"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Human hand places a clay tree and snake figures on a rustic table setup",
+  "why": "Physical hands entering frame create immediate tactile engagement and mystery"
+ },
+ "animation": {
+  "easing": [
+   "power1.inOut",
+   "bounce.out"
+  ],
+  "speed_ramps": "Constant stop-motion frame rate with static holds",
+  "transitions": "Jump cuts between clay placement stages",
+  "kinetic_type": "None"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 centered tabletop diorama",
+  "type_treatment": "No overlay text except platform title",
+  "palette_mood": "Earth tones with vibrant accent green and red"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Modeling clay and miniature props",
+  "lighting": "Bright natural overhead daylight",
+  "stop_motion_feel": "Handmade clay animation texture with visible fingerprints",
+  "depth": "Shallow depth of field with blurred artificial greenery background"
+ },
+ "sound": {
+  "music": "Upbeat comedic quirky marimba track",
+  "sfx": "Muffled crunch and cartoon pop sounds",
+  "voice": "None"
+ },
+ "script_structure": "hook > action > reaction > resolution > loop",
+ "camera": "Fixed overhead tabletop macro shot",
+ "caption_style": "Platform default title and hashtags",
+ "id": "ref-I_PkxZlXeoc",
+ "name": "Clay Chili Snake",
+ "colors": {
+  "bg": "#C2B280",
+  "accent": "#00CC44",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF3333",
+   "#2C3539",
+   "#4A6B82"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power1.inOut",
+  "bounce.out"
+ ],
+ "pace": "Fast rhythmic cuts every two seconds",
+ "signature": [
+  "Hand-crafted clay setups",
+  "Miniature dramatic storytelling",
+  "Cute animal mishaps"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/I_PkxZlXeoc"
+}

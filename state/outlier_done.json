@@ -61,14 +61,16 @@
   "views": 1709706,
   "title": "How Early Humans Gave Birth | Life in the Stone Age",
   "niche": "stick figure animation story",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "w4QnQFO9hzY": {
   "outlier": 1238.0,
   "views": 1855873,
   "title": "Our Town Has One Undo Left. My Wife Is Gone.",
   "niche": "animated story time shorts",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "UHOZRdaz4iQ": {
   "outlier": 1221.7,
@@ -161,7 +163,8 @@
   "views": 5698024,
   "title": "\u2764\ufe0f\u200d\ud83e\ude79\u2764\ufe0f#diy #puzzle #papercraft #story #fyp #shorts #art",
   "niche": "paper craft animation",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "VCrW5NSqGu4": {
   "outlier": 7614.4,
@@ -324,6 +327,27 @@
   "views": 8037165,
   "title": "Snake Attack in School! \ud83d\ude31\ud83d\udc0d #Shorts #ClayArt #ViralShorts #EmotionalStory #3DAnimation",
   "niche": "claymation stop motion short",
+  "ok": true
+ },
+ "I_PkxZlXeoc": {
+  "outlier": 7440.1,
+  "views": 28690347,
+  "title": "Baby Snake Ate Spicy Chili! \ud83c\udf36\ufe0f\ud83d\udc0d #Shorts #Viral #ClayAnimation #AIShorts #EmotionalStory",
+  "niche": "claymation stop motion short",
+  "ok": true
+ },
+ "OjqoKirL49k": {
+  "outlier": 7320.8,
+  "views": 10903563,
+  "title": "How to Wrap a Gift When You Don't Have Enough Paper",
+  "niche": "paper craft animation",
+  "ok": true
+ },
+ "EBTsF8Ez3l0": {
+  "outlier": 5949.1,
+  "views": 6672867,
+  "title": "She Saved Every Dollar to Buy Her Armless Mom a Hug. \u2764\ufe0f\ud83e\udd7a",
+  "niche": "paper craft animation",
   "ok": true
  }
 }
