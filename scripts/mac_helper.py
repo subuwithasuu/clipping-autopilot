@@ -321,7 +321,11 @@ def main() -> int:
     if sh(["git", "diff", "--cached", "--quiet"]).returncode:
         sh(["git", "-c", "user.name=subuwithasuu", "-c", "user.email=subuwithasuu@users.noreply.github.com",
             "commit", "-q", "-m", "mac helper: state"])
-        sh(["git", "pull", "-q", "--rebase", "--autostash"])
+        # a rebase cut off mid-way blocked every push from 2026-12-21: drop a stale one (only when still on a branch), undo a failed one
+        if (ROOT / ".git" / "rebase-merge").exists() and not sh(["git", "symbolic-ref", "-q", "HEAD"]).returncode:
+            sh(["git", "rebase", "--quit"])
+        if sh(["git", "pull", "-q", "--rebase", "--autostash"]).returncode:
+            sh(["git", "rebase", "--abort"])
         sh(["git", "push", "-q"])
     if window.inside("mac_on_ist", datetime.now(timezone.utc) + timedelta(minutes=40)):
         log(f"bridge: {power.bridge_to_next_run()}")
