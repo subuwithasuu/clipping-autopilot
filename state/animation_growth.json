@@ -777,27 +777,49 @@
  "https://www.instagram.com/reel/DF9yw4iJQez/?utm_source=popular_topic_grid": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 3
+  "tries": 6
  },
  "https://www.youtube.com/shorts/7yHxvLzSvNo": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "status": "built",
+  "slug": "pickaxe_escalator_race",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/OusBsvGsXRE": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/naSuSMz__a8": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "status": "built",
+  "slug": "podcast_wave_pop",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/wsHp9yMJVTo": {
   "status": "built",
   "slug": "door_darkness_snap",
   "score": 7.7,
   "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/wA4JrkoIstw": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/til6eyL4F4c": {
+  "status": "failed",
+  "why": "nothing moves",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/5dgyp92Hknc": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/j0YJdAmCmh8": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
  }
 }
