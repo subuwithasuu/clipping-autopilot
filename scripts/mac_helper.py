@@ -232,6 +232,14 @@ def mac_done(res: dict, dry: bool = False, test: bool = False) -> str:
     return "told owner (workflow)" if not r.returncode else f"error: dispatch {r.stderr.strip()[:80]}"
 
 
+def git_pull():
+    """Pull without ever leaving a half-done rebase. Mac and ARM both write state/: on a clash keep this Mac's line (-X theirs = the commit being replayed)."""
+    r = sh(["git", "pull", "-q", "--rebase", "-X", "theirs", "--autostash"])
+    if r.returncode:
+        sh(["git", "rebase", "--abort"])
+    return r
+
+
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--no-produce", action="store_true")
@@ -263,7 +271,7 @@ def main() -> int:
     beat({}, "start")
     sw = yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text())
     res: dict = {}
-    step("pull", lambda: sh(["git", "pull", "-q", "--rebase", "--autostash"]).stderr.strip()[:120] or "ok", res)
+    step("pull", lambda: git_pull().stderr.strip()[:120] or "ok", res)
     step("kick", kick, res)
     step("blockers", lambda: (sh([PY, "scripts/blockers.py"]).stdout.strip() or "none")[:200], res)   # re-dispatch stuck cloud jobs (no Claude)
     on_ac, res["power"] = power.ok()        # heavy work only on charger or battery > 60%
@@ -324,8 +332,7 @@ def main() -> int:
         # a rebase cut off mid-way blocked every push from 2026-12-21: drop a stale one (only when still on a branch), undo a failed one
         if (ROOT / ".git" / "rebase-merge").exists() and not sh(["git", "symbolic-ref", "-q", "HEAD"]).returncode:
             sh(["git", "rebase", "--quit"])
-        if sh(["git", "pull", "-q", "--rebase", "--autostash"]).returncode:
-            sh(["git", "rebase", "--abort"])
+        git_pull()
         sh(["git", "push", "-q"])
     if window.inside("mac_on_ist", datetime.now(timezone.utc) + timedelta(minutes=40)):
         log(f"bridge: {power.bridge_to_next_run()}")

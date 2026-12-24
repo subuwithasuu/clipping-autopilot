@@ -67,7 +67,7 @@ def main() -> int:
     subprocess.run(["git", "add", "state/production.json"], cwd=ROOT)
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode:
         subprocess.run(["git", "commit", "-qm", "Mac: production state"], cwd=ROOT)
-        subprocess.run(["git", "pull", "-q", "--rebase", "--autostash"], cwd=ROOT)
+        subprocess.run(["git", "pull", "-q", "--rebase", "-X", "theirs", "--autostash"], cwd=ROOT)
         subprocess.run(["git", "push", "-q"], cwd=ROOT)
     print(f"fetch_sources: {done} new source(s)")
     return 0
