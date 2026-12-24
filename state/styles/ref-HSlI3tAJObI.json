@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Suspense",
+  "curiosity_gap": "Will he successfully cut his strings?",
+  "open_loop": "Escaping the giant puppeteer control",
+  "payoff_timing": "Near the final second of the loop",
+  "retention_mechanics": "Fast puppet action and scale shifts",
+  "social_proof": "High view velocity on small channel",
+  "shareable_because": "Relatable metaphor for breaking free"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Puppet stickman dances under hanging red strings while holding tiny scissors",
+  "why": "Visual metaphor immediately creates suspense and high visual stakes"
+ },
+ "animation": {
+  "easing": "power2.inOut",
+  "speed_ramps": "subtle slow-mo on crucial string snips",
+  "transitions": "match cut whip pan",
+  "kinetic_type": "none"
+ },
+ "graphics": {
+  "layout": "vertical centered subject with depth layers",
+  "type_treatment": "minimal minimalist typography",
+  "palette_mood": "dark thriller animation"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital 3d render",
+  "lighting": "dark dramatic spotlight",
+  "stop_motion_feel": false,
+  "depth": "multiplane parallax"
+ },
+ "sound": {
+  "music": "dark cinematic tension beat",
+  "sfx": "scissor snip and wooden creaks",
+  "voice": "none"
+ },
+ "script_structure": "hook > escalation > twist > loop",
+ "camera": "smooth orbit and zoom push-in",
+ "caption_style": "none",
+ "id": "ref-HSlI3tAJObI",
+ "name": "Puppet Escape Loop",
+ "colors": {
+  "bg": "#121216",
+  "accent": "#E53935",
+  "text": "#FFFFFF",
+  "extra": [
+   "#333340",
+   "#888899",
+   "#CCCCCC"
+  ]
+ },
+ "fonts": {
+  "head": "Bangers",
+  "body": "Roboto"
+ },
+ "easing": "power2.inOut",
+ "pace": "fast aggressive cuts",
+ "signature": [
+  "dark minimalist stickmen",
+  "dynamic scale shifts",
+  "seamless looping narrative"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/HSlI3tAJObI"
+}

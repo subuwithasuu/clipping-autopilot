@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Hope and faith",
+  "curiosity_gap": "Will the desired plan actually fail?",
+  "open_loop": "Comparing human desire vs divine outcome",
+  "payoff_timing": "Final frame victory reveal",
+  "retention_mechanics": "Pacing visual contrast between thought bubbles",
+  "social_proof": "High view count on small subscriber base",
+  "shareable_because": "Relatable spiritual message with dynamic visuals"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Stick figure kneeling in despair with thought bubble showing equestrian race",
+  "why": "Immediate visual storytelling captures emotional stakes without delay"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": "Constant energetic playback",
+  "transitions": "Hard cuts between scene states",
+  "kinetic_type": "Pop-up bold lettering"
+ },
+ "graphics": {
+  "layout": "Vertical centered character framed by stadium background",
+  "type_treatment": "Thick outlined bold uppercase headers",
+  "palette_mood": "Inspiring and dramatic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector illustration",
+  "lighting": "Cinematic stadium spotlight effect",
+  "stop_motion_feel": "Smooth digital frame interpolation",
+  "depth": "Multi-layer parallax background stadium"
+ },
+ "sound": {
+  "music": "Triumphant orchestral build",
+  "sfx": "Whoosh and crowd cheer",
+  "voice": "Inspiring instrumental background"
+ },
+ "script_structure": "hook > comparison > revelation > payoff > loop",
+ "camera": "Static center shot with dynamic character actions",
+ "caption_style": "Bold centered outlined header text",
+ "id": "ref-qc8M_Ul8zyU",
+ "name": "Divine Plan Animation",
+ "colors": {
+  "bg": "#1c2b36",
+  "accent": "#f5c542",
+  "text": "#ffffff",
+  "extra": [
+   "#c44d34",
+   "#8e44ad",
+   "#2ecc71"
+  ]
+ },
+ "fonts": {
+  "head": "Bangers",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "Rapid cuts matching musical beat",
+ "signature": [
+  "Stick figure animation",
+  "Comparative storytelling",
+  "Triumphant payoff"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/qc8M_Ul8zyU"
+}

@@ -33,7 +33,8 @@
   "views": 2138476,
   "title": "\u2764\ufe0f\u200d\ud83e\ude79\ud83d\udc94\ud83d\udda4##shorts #art #puzzle #family #papercraft #handmade #story #love",
   "niche": "paper craft animation",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "wbp2XtRSSZk": {
   "outlier": 3526.6,
@@ -135,14 +136,16 @@
   "views": 8390069,
   "title": "Hello Kitty and Shark\ud83e\udd88 #art #papercraft #diy #story # #paperpuzzlegame",
   "niche": "paper craft animation",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "rqmC6uUqTC8": {
   "outlier": 1520.6,
   "views": 11400179,
   "title": "#diy #fyp #papercraft #shorts #art #handmade #love #family #viral",
   "niche": "paper craft animation",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "ZIcRoIX7a2g": {
   "outlier": 4446.6,
@@ -348,6 +351,27 @@
   "views": 6672867,
   "title": "She Saved Every Dollar to Buy Her Armless Mom a Hug. \u2764\ufe0f\ud83e\udd7a",
   "niche": "paper craft animation",
+  "ok": true
+ },
+ "HSlI3tAJObI": {
+  "outlier": 42128.3,
+  "views": 2876960,
+  "title": "He thought he was free #animation #stickman #puppet",
+  "niche": "stick figure animation story",
+  "ok": true
+ },
+ "qc8M_Ul8zyU": {
+  "outlier": 18829.6,
+  "views": 3238073,
+  "title": "When God's Plan Is Better Than Yours \ud83e\udd76\u2764\ufe0f\u200d\ud83d\udd25 #shorts",
+  "niche": "stick figure animation story",
+  "ok": true
+ },
+ "Op2HxwxmfvA": {
+  "outlier": 8968.1,
+  "views": 3316192,
+  "title": "Can You Stop a River with 3 Rocks? #animation",
+  "niche": "3D animated explainer",
   "ok": true
  }
 }

@@ -1,21 +1,3 @@
-- [sound] (ref-ilwHUbv4pcE) music: trending audio; sfx: none; voice: speaker + reactor
-- [hook] (ref-lYAVsUt427g) formula curiosity_gap: Two figures doorway text asks crazy (Immediate question creates intrigue)
-- [psychology] (ref-lYAVsUt427g) trigger Humorous confusion; curiosity gap What happens next; open loop Symptom sequence; payoff Final scene; retention Repetitive framing; shareable because Relatable sickness humor
-- [script] (ref-lYAVsUt427g) hook > symptom > payoff
-- [animation] (ref-lYAVsUt427g) easing: ['ease-out', 'bounce']; speed_ramps: None; transitions: Hard cuts; kinetic_type: Pop-in text
-- [graphics] (ref-lYAVsUt427g) layout: Centered subjects flanking frames; type_treatment: Bold uppercase centered; palette_mood: Warm earth tones cool night; camera Static shot; captions Centered bold caps
-- [sound] (ref-lYAVsUt427g) music: Quirky instrumental; sfx: Sneeze wind whoosh; voice: Narrator reading text
-- [hook] (ref-pLAAi2zWjs0) formula story_open_loop: Morris introduced with guards (names hook viewers instantly)
-- [psychology] (ref-pLAAi2zWjs0) trigger curiosity; curiosity gap who is Morris; open loop what did they do; payoff final scene; retention word by word reveal; shareable because intrigue
-- [script] (ref-pLAAi2zWjs0) intro > setting shift > office reveal
-- [animation] (ref-pLAAi2zWjs0) easing: ease-out; speed_ramps: none; transitions: hard cut; kinetic_type: pop in center
-- [graphics] (ref-pLAAi2zWjs0) layout: centered vertical; type_treatment: white bold outline; palette_mood: muted cinematic; camera static medium shot; captions center bottom white outline
-- [sound] (ref-pLAAi2zWjs0) music: ambient drone; sfx: subtle foley; voice: calm narration
-- [hook] (ref-tkj2S8AgjvQ) formula story_open_loop: Boy stands before brick wall with target graphic, shocked expression (Visual mystery of target and text creates immediate questions)
-- [psychology] (ref-tkj2S8AgjvQ) trigger Concern for character; curiosity gap What is the loss?; open loop Unresolved situation; payoff End of clip; retention Sequential storytelling; shareable because Relatable lesson
-- [script] (ref-tkj2S8AgjvQ) hook > problem > setup > payoff
-- [animation] (ref-tkj2S8AgjvQ) easing: ['ease-out', 'bounce']; speed_ramps: none; transitions: hard cut; kinetic_type: Subtitles pop in center bottom
-- [graphics] (ref-tkj2S8AgjvQ) layout: Centered character, vertical 9:16; type_treatment: Bold white Hindi text with black outline; palette_mood: Warm earth tones shifting to cool blue; camera Static medium shot; captions Centered bold subtitles
 - [sound] (ref-tkj2S8AgjvQ) music: Background instrumental; sfx: Ambient street/court sounds; voice: Narrator voiceover
 - [hook] (ref-SyAeLp_QqFc) formula story_open_loop: character rides bike rival appears (immediate conflict setup)
 - [psychology] (ref-SyAeLp_QqFc) trigger nostalgia and betrayal; curiosity gap why partners split; open loop friendship turned rivalry; payoff end of reel; retention fast cuts split screen; shareable because business drama story
@@ -238,3 +220,21 @@
 - [animation] (ref-YTMM_t6nic0) easing: ['power2.out']; speed_ramps: ['1x to 1.2x']; transitions: ['hard cuts']; kinetic_type: ['word by word highlight']
 - [graphics] (ref-YTMM_t6nic0) layout: centered vertical frame with blurred background sides; type_treatment: bold sans-serif with yellow active word; palette_mood: serious educational; camera locked tripod shot with blurred duplicate side panels; captions centered highlighted word-by-word yellow text
 - [sound] (ref-YTMM_t6nic0) music: subtle ambient background track; sfx: pop sounds on text appearance; voice: clear speaking voice with close mic
+- [hook] (ref-HSlI3tAJObI) formula curiosity_gap: Puppet stickman dances under hanging red strings while holding tiny scissors (Visual metaphor immediately creates suspense and high visual stakes)
+- [psychology] (ref-HSlI3tAJObI) trigger Suspense; curiosity gap Will he successfully cut his strings?; open loop Escaping the giant puppeteer control; payoff Near the final second of the loop; retention Fast puppet action and scale shifts; shareable because Relatable metaphor for breaking free
+- [script] (ref-HSlI3tAJObI) hook > escalation > twist > loop
+- [animation] (ref-HSlI3tAJObI) easing: power2.inOut; speed_ramps: subtle slow-mo on crucial string snips; transitions: match cut whip pan; kinetic_type: none
+- [graphics] (ref-HSlI3tAJObI) layout: vertical centered subject with depth layers; type_treatment: minimal minimalist typography; palette_mood: dark thriller animation; camera smooth orbit and zoom push-in; captions none
+- [sound] (ref-HSlI3tAJObI) music: dark cinematic tension beat; sfx: scissor snip and wooden creaks; voice: none
+- [hook] (ref-qc8M_Ul8zyU) formula curiosity_gap: Stick figure kneeling in despair with thought bubble showing equestrian race (Immediate visual storytelling captures emotional stakes without delay)
+- [psychology] (ref-qc8M_Ul8zyU) trigger Hope and faith; curiosity gap Will the desired plan actually fail?; open loop Comparing human desire vs divine outcome; payoff Final frame victory reveal; retention Pacing visual contrast between thought bubbles; shareable because Relatable spiritual message with dynamic visuals
+- [script] (ref-qc8M_Ul8zyU) hook > comparison > revelation > payoff > loop
+- [animation] (ref-qc8M_Ul8zyU) easing: ['power2.out', 'back.out']; speed_ramps: Constant energetic playback; transitions: Hard cuts between scene states; kinetic_type: Pop-up bold lettering
+- [graphics] (ref-qc8M_Ul8zyU) layout: Vertical centered character framed by stadium background; type_treatment: Thick outlined bold uppercase headers; palette_mood: Inspiring and dramatic; camera Static center shot with dynamic character actions; captions Bold centered outlined header text
+- [sound] (ref-qc8M_Ul8zyU) music: Triumphant orchestral build; sfx: Whoosh and crowd cheer; voice: Inspiring instrumental background
+- [hook] (ref-Op2HxwxmfvA) formula direct_question: aerial shot of roaring river with title question popping in white kinetic text (challenges common sense instantly with a high-stakes visual)
+- [psychology] (ref-Op2HxwxmfvA) trigger curiosity about impossible physics problems; curiosity gap can three tiny rocks actually stop rushing water?; open loop will the simulated dam hold the pressure?; payoff at the final stabilization reveal; retention rapid 3D visual transformations every second; shareable because satisfying simulation makes viewers tag friends
+- [script] (ref-Op2HxwxmfvA) hook > problem setup > mechanism breakdown > final test > loop
+- [animation] (ref-Op2HxwxmfvA) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: subtle slow-motion on impact frames; transitions: fast cuts matching audio beats; kinetic_type: word-by-word fade up with highlight color pop
+- [graphics] (ref-Op2HxwxmfvA) layout: centered 9:16 3D isometric view; type_treatment: bold clean sans-serif with subtle drop shadow; palette_mood: realistic nature tones contrasted with bright blue water; camera smooth orbital push-in tracking the water flow; captions centered bottom two-line minimal kinetic text
+- [sound] (ref-Op2HxwxmfvA) music: upbeat rhythmic electronic build; sfx: heavy water rushing and stone sliding crunches; voice: crisp professional AI narration
