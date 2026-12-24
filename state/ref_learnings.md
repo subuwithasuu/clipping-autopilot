@@ -1,9 +1,3 @@
-- [sound] (ref-Xdq0VD5Ow2A) music: Whimsical upbeat; sfx: Camel, car, ambient; voice: Narrator
-- [hook] (ref-ilwHUbv4pcE) formula you_address: Text overlay addresses girls directly, reactor points finger. (direct callout creates immediate relevance.)
-- [psychology] (ref-ilwHUbv4pcE) trigger aspiration; curiosity gap who is Nita Ambani; open loop what advice follows; payoff end of clip; retention fast cuts between reactors; shareable because inspirational advice
-- [script] (ref-ilwHUbv4pcE) hook > celebrity clip > reaction
-- [animation] (ref-ilwHUbv4pcE) easing: power2.out; speed_ramps: none; transitions: hard cut; kinetic_type: static overlay
-- [graphics] (ref-ilwHUbv4pcE) layout: center crop with blurred side panels; type_treatment: bold sans-serif yellow/white; palette_mood: high contrast dark; camera static selfie style; captions centered bold text
 - [sound] (ref-ilwHUbv4pcE) music: trending audio; sfx: none; voice: speaker + reactor
 - [hook] (ref-lYAVsUt427g) formula curiosity_gap: Two figures doorway text asks crazy (Immediate question creates intrigue)
 - [psychology] (ref-lYAVsUt427g) trigger Humorous confusion; curiosity gap What happens next; open loop Symptom sequence; payoff Final scene; retention Repetitive framing; shareable because Relatable sickness humor
@@ -238,3 +232,9 @@
 - [graphics] (ref-EBTsF8Ez3l0) layout: centered vertical paper strip over wooden table; type_treatment: simple top banner with black stroke outline; palette_mood: warm nostalgic emotional vintage craft aesthetic; camera static top-down overhead macro shot; captions bold yellow font with dark drop shadow
 - [sound] (ref-EBTsF8Ez3l0) music: soft sentimental piano melody; sfx: subtle paper creasing and sliding sounds; voice: none, text-driven emotional narrative
 - [craft] (ref-EBTsF8Ez3l0) material matte printed paper and cardstock; lighting soft overhead warm diffused studio lighting; stop-motion tactile ASMR real-world hands manipulating paper; depth multi-layer physical paper folding planes
+- [hook] (ref-YTMM_t6nic0) formula curiosity_gap: Speaker talking with large yellow word subtitles popping up (Immediate visual engagement with dynamic typography)
+- [psychology] (ref-YTMM_t6nic0) trigger Financial anxiety; curiosity gap What is the secret breakdown?; open loop How to handle massive debt?; payoff Middle of the video; retention Fast paced word-by-word captions; shareable because Relatable financial struggles
+- [script] (ref-YTMM_t6nic0) hook > problem > explanation > solution > loop
+- [animation] (ref-YTMM_t6nic0) easing: ['power2.out']; speed_ramps: ['1x to 1.2x']; transitions: ['hard cuts']; kinetic_type: ['word by word highlight']
+- [graphics] (ref-YTMM_t6nic0) layout: centered vertical frame with blurred background sides; type_treatment: bold sans-serif with yellow active word; palette_mood: serious educational; camera locked tripod shot with blurred duplicate side panels; captions centered highlighted word-by-word yellow text
+- [sound] (ref-YTMM_t6nic0) music: subtle ambient background track; sfx: pop sounds on text appearance; voice: clear speaking voice with close mic

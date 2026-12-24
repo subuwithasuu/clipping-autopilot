@@ -1,0 +1,48 @@
+{
+ "src": "state/refs/YTMM_t6nic0",
+ "name": "Financial Advice Breakdown",
+ "notes": {
+  "hook_by_second": [
+   "0s: Speaker starts talking",
+   "1s: Yellow caption pops up",
+   "2s: Hand gesture emphasizes point",
+   "3s: Cut to next sentence",
+   "4s: Continued explanation"
+  ],
+  "script_lines": [
+   "Let us look at this financial situation",
+   "There is a massive bank loan",
+   "Here is how much money is left over",
+   "This is how you calculate the risk",
+   "Always plan your finances carefully"
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.5s",
+   "3.0s",
+   "4.5s"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFE500",
+   "#FFFFFF",
+   "#3B82F6",
+   "#1A1A1A"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "hard cut",
+   "text pop"
+  ],
+  "kinetic_text": "words appear centrally with active word highlighted in bright yellow",
+  "sfx_and_music": "subtle pop sfx on each word change",
+  "why_viral": "high information density and easy to read dynamic captions"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Speaker talking with large yellow word subtitles popping up",
+  "why": "Immediate visual engagement with dynamic typography"
+ },
+ "script_structure": "hook > problem > explanation > solution > loop",
+ "transcript": ""
+}
