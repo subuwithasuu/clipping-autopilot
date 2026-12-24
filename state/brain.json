@@ -1401,7 +1401,8 @@
    "result": "growth_20261223-1011 animation score 8.5/10 (weakest: motion)",
    "next_action": "animation: fix Add subtle dynamic camera motion or parallax scrolling to the background plates to elevate the overall visual energy.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51565621603"
   },
   {
    "at": "2026-12-23T10:20+00:00",
@@ -1436,7 +1437,8 @@
    "result": "growth_20261214-2000 animation score 7.0/10 (weakest: motion)",
    "next_action": "animation: fix Standardize background aesthetics and color grading across all frames to match the cohesive blueprint style.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51565621603"
   },
   {
    "at": "2026-12-23T12:41+00:00",
@@ -1444,7 +1446,8 @@
    "result": "growth_20261216-1429 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Increase the scale of the secondary kinetic caption pills at the bottom to improve instant readability on smaller mobile",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51565621603"
   },
   {
    "at": "2026-12-23T12:42+00:00",
@@ -1452,7 +1455,8 @@
    "result": "growth_20261222-1036 animation score 8.5/10 (weakest: motion)",
    "next_action": "animation: fix Remove the redundant small caption tracks at the bottom to eliminate visual clutter and enhance overall layout cleanline",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51565621603"
   },
   {
    "at": "2026-12-23T12:42+00:00",
@@ -1460,7 +1464,8 @@
    "result": "growth_20261223-1011 animation score 7.5/10 (weakest: motion)",
    "next_action": "animation: fix Remove the distracting dot-matrix grid overlay to clean up the visual background and enhance overall polish.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51565621603"
   },
   {
    "at": "2026-12-24T08:02+00:00",

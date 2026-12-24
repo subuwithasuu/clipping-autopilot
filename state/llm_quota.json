@@ -60,5 +60,14 @@
   "gemini:ok": 4,
   "groq:ok": 12,
   "groq:429": 6
+ },
+ "2026-12-24": {
+  "gemini:ok": 18,
+  "groq:ok": 28,
+  "groq:429": 13,
+  "openrouter:fail": 1,
+  "nvidia:fail": 2,
+  "mistral:fail": 2,
+  "github:fail": 2
  }
 }
