@@ -1427,7 +1427,8 @@
    "result": "posted growth_20261223-1011 (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-23T12:41+00:00",
@@ -1459,6 +1460,14 @@
    "result": "growth_20261223-1011 animation score 7.5/10 (weakest: motion)",
    "next_action": "animation: fix Remove the distracting dot-matrix grid overlay to clean up the visual background and enhance overall polish.",
    "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-24T08:02+00:00",
+   "stage": "early_signals",
+   "result": "6 clips, median watch 16%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
    "done": false
   }
  ],
