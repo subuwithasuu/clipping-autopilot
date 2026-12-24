@@ -803,21 +803,44 @@
   "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/wA4JrkoIstw": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 4
+  "status": "built",
+  "slug": "valve_leak_drain",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/til6eyL4F4c": {
   "status": "failed",
-  "why": "nothing moves",
-  "tries": 4
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/5dgyp92Hknc": {
+  "status": "built",
+  "slug": "badge_shield_slam",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/j0YJdAmCmh8": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 3
  },
- "https://www.youtube.com/shorts/j0YJdAmCmh8": {
+ "https://www.youtube.com/shorts/Sl-c1KnNiM0": {
+  "status": "built",
+  "slug": "trivia_bar_surge",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/KFL-uLt9cqg": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/Abjkj5c9VKo": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 1
+ },
+ "https://www.youtube.com/shorts/Uhei8-f2IW8": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 1
