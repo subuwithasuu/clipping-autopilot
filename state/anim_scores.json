@@ -1456,5 +1456,77 @@
   },
   "fix": "Remove the distracting dot-matrix grid overlay to clean up the visual background and enhance overall polish.",
   "ref": "ref-UjXxWtYbz3c"
+ },
+ {
+  "id": "growth_20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "at": "2026-12-24T12:47+00:00",
+  "motion": 6.0,
+  "legibility": 7.0,
+  "composition": 6.0,
+  "polish": 6.0,
+  "total": 6.25,
+  "reasons": {
+   "motion": "The reel uses standard transitions and basic character/object movement between frames, but lacks advanced physics, speed ramps, or fluid easing found in viral benchmarks.",
+   "legibility": "Main captions are bold and readable with strong contrast against backgrounds, though smaller bottom captions and numbers can feel slightly cramped.",
+   "composition": "The 9:16 layout features centered text and 3D character/object inserts, but the varying video backgrounds lack consistent art direction or a cohesive theme.",
+   "polish": "The visual style has some consistency with bold font treatments and overlays, but uneven asset quality and abrupt background changes lower the overall finish."
+  },
+  "fix": "Implement smooth easing on all motion graphics and stick to a unified color palette and background style throughout the entire reel.",
+  "ref": "ref-DfXWSw-B7du"
+ },
+ {
+  "id": "growth_20261216-1429",
+  "style": "ref-fDd5k6mwToFt",
+  "at": "2026-12-24T12:47+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.25,
+  "reasons": {
+   "motion": "Good use of 3D asset rotations and animated kinetic text, though frame-to-frame continuity is slightly disjointed.",
+   "legibility": "Clear sans-serif typography with high contrast, though the large top title crowds the screen slightly.",
+   "composition": "Centralized 3D elements create a clear focal point against background plates, but backgrounds feel disconnected from the subjects.",
+   "polish": "Consistent purple-tinted color palette and clean caption styling, though transitions between scenes are abrupt."
+  },
+  "fix": "Add smooth motion-blur camera pans or cross-dissolves between scenes to unify the 3D assets and background plates.",
+  "ref": "ref-fDd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261222-1036",
+  "style": "ref-UHOZRdaz4iQ",
+  "at": "2026-12-24T12:47+00:00",
+  "motion": 6.0,
+  "legibility": 7.0,
+  "composition": 6.0,
+  "polish": 6.0,
+  "total": 6.25,
+  "reasons": {
+   "motion": "Basic slide and fade transitions between background clips with minimal asset movement.",
+   "legibility": "Clear sans-serif typography with high contrast against blurred backgrounds, though dual captioning is redundant.",
+   "composition": "Centered 9:16 framing with 3D icons, but background lighting and color tones vary abruptly between cuts.",
+   "polish": "Clean layout with consistent font choice, but the grid overlay pattern and duplicate subtitle lines look unpolished."
+  },
+  "fix": "Remove the redundant bottom caption line and add smooth easing to the 3D graphic entrances.",
+  "ref": ""
+ },
+ {
+  "id": "growth_20261223-1011",
+  "style": "ref-UjXxWtYbz3c",
+  "at": "2026-12-24T12:48+00:00",
+  "motion": 3.0,
+  "legibility": 7.0,
+  "composition": 5.0,
+  "polish": 4.0,
+  "total": 4.75,
+  "reasons": {
+   "motion": "Extremely limited movement; primarily static text overlays on stock-style backgrounds with no dynamic easing or speed ramps.",
+   "legibility": "Text is bold and high-contrast, though some lines are slightly cut off at the edges of the frame.",
+   "composition": "Lacks depth and focal point; uses generic backgrounds that don't relate to the Minecraft subject matter.",
+   "polish": "Inconsistent background choices and basic text animations feel like a template rather than a professional edit; lacks the 'viral' high-energy finish."
+  },
+  "fix": "Replace generic stock backgrounds with fast-paced Minecraft gameplay footage and implement 'pop-in' kinetic typography aligned with the audio rhythm.",
+  "ref": "ref-UjXxWtYbz3c"
  }
 ]

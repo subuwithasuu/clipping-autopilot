@@ -1490,6 +1490,38 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": false
+  },
+  {
+   "at": "2026-12-24T12:47+00:00",
+   "stage": "score",
+   "result": "growth_20261214-2000 animation score 6.25/10 (weakest: motion)",
+   "next_action": "animation: fix Implement smooth easing on all motion graphics and stick to a unified color palette and background style throughout the ",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-24T12:47+00:00",
+   "stage": "score",
+   "result": "growth_20261216-1429 animation score 7.25/10 (weakest: motion)",
+   "next_action": "animation: fix Add smooth motion-blur camera pans or cross-dissolves between scenes to unify the 3D assets and background plates.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-24T12:47+00:00",
+   "stage": "score",
+   "result": "growth_20261222-1036 animation score 6.25/10 (weakest: motion)",
+   "next_action": "animation: fix Remove the redundant bottom caption line and add smooth easing to the 3D graphic entrances.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-24T12:48+00:00",
+   "stage": "score",
+   "result": "growth_20261223-1011 animation score 4.75/10 (weakest: motion)",
+   "next_action": "animation: fix Replace generic stock backgrounds with fast-paced Minecraft gameplay footage and implement 'pop-in' kinetic typography a",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
@@ -1501,12 +1533,12 @@
   "ref-fDcvVpQof2x": 1.01,
   "ref-fDgINKMTxm68": 1.01,
   "ref-fDYoJ7h4RXct": 1.14,
-  "ref-fDXdtUc2D77x": 1.07,
-  "ref-Df7WCLIhioY": 1.05,
-  "ref-fDetbkyuOUL8": 1.08,
+  "ref-fDXdtUc2D77x": 1.08,
+  "ref-Df7WCLIhioY": 1.06,
+  "ref-fDetbkyuOUL8": 1.09,
   "ref-DfXWSw-B7du": 0.88,
-  "ref-fDd5k6mwToFt": 0.96,
-  "ref-UHOZRdaz4iQ": 1.04,
-  "ref-UjXxWtYbz3c": 1.05
+  "ref-fDd5k6mwToFt": 0.97,
+  "ref-UHOZRdaz4iQ": 1.02,
+  "ref-UjXxWtYbz3c": 0.99
  }
 }

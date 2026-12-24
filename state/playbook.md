@@ -1,33 +1,33 @@
 # Outlier playbook (auto, ranked by outlier evidence)
-198 recipes, 40 outliers. Updated 2026-12-23T12:41+00:00
+199 recipes, 40 outliers. Updated 2026-12-24T12:47+00:00
 
 ## Rules
-- Structure every reel with a high-weight hook utilizing a curiosity gap or story open loop followed by escalation, climax, and an immediate s
-- Execute rapid hard cuts synchronized to a fast rhythm to maintain continuous visual momentum and prevent viewer drop-off.
-- Frame all content exclusively in a centered vertical 9:16 layout to maximize mobile screen dominance and focus attention.
-- Deploy a curiosity gap or unresolved open loop in the opening seconds that is intentionally delayed until the very final frames for maximum 
-- Trigger intense psychological fascination and curiosity by introducing miniature dioramas, clay-molding processes, or extreme visual scale d
-- Format hook text with high-stakes paradoxes or unanswerable chronological questions that demand immediate cognitive closure.
-- Combine high-contrast visual transitions with tactile micro-craft elements like clay and miniature props to drive organic shareability.
-- Design the script's core payoff to land precisely within the final seconds of the reel to force automatic replays via the loop structure.
+- Deploy a curiosity-gap hook within the first two seconds by presenting an impossible scenario or visual anomaly paired with a text question 
+- Structure the script using a seamless looping arc of hook, action, escalation, and climax that immediately restarts without a perceptible re
+- Format the visual composition exclusively as a vertical 9:16 centered frame featuring miniature dioramas or clay-molding processes.
+- Maintain high audience retention through rapid, rhythmic hard cuts aligned with a fast-paced assembly rhythm.
+- Trigger intense viewer fascination and engagement by introducing open loops involving high-stakes tension that remain completely unresolved 
+- Harness the psychological driver of extreme visual drama in miniature form to maximize shareability and leverage high viral view counts.
+- Apply loss aversion and relatable pain mechanics through micro-disasters or high-stakes narrative voiceovers to force viewers to watch until
+- Incorporate tactile craft elements like brown clay or plasticine molding to create satisfying visual contrasts that hold attention through t
 
 ## hooks
-- (131.11) curiosity_gap
-- (107.6) story_open_loop
+- (143.01) curiosity_gap
+- (94.86) story_open_loop
+- (20.23) direct_question
 - (16.83) stakes
-- (15.27) direct_question
 
 ## script_structures
-- (10.37) hook > escalation > climax > resolution > loop
 - (9.84) hook > action > escalation > climax > loop
 - (6.13) hook > action > escalation > resolution > loop
+- (6.07) hook > escalation > climax > resolution > loop
 - (5.87) hook > problem > contrast > payoff > cta
 
 ## animation
 - (41.46) Hard cuts
 - (38.57) None
+- (19.57) none
 - (17.43) hard cut
-- (13.94) none
 
 ## format
 - (10.11) Center vertical

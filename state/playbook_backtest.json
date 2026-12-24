@@ -812,5 +812,41 @@
   ],
   "mean_before": null,
   "mean_after": 7.75
+ },
+ {
+  "at": "2026-12-24T12:48+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261214-2000.mp4",
+    "phase": "after",
+    "total": 6.25,
+    "weakest": "motion",
+    "fix": "Implement smooth easing on all motion graphics and stick to a unified color palette and background style throughout the entire reel."
+   },
+   {
+    "reel": "growth_20261216-1429.mp4",
+    "phase": "after",
+    "total": 7.25,
+    "weakest": "motion",
+    "fix": "Add smooth motion-blur camera pans or cross-dissolves between scenes to unify the 3D assets and background plates."
+   },
+   {
+    "reel": "growth_20261222-1036.mp4",
+    "phase": "after",
+    "total": 6.25,
+    "weakest": "motion",
+    "fix": "Remove the redundant bottom caption line and add smooth easing to the 3D graphic entrances."
+   },
+   {
+    "reel": "growth_20261223-1011.mp4",
+    "phase": "after",
+    "total": 4.75,
+    "weakest": "motion",
+    "fix": "Replace generic stock backgrounds with fast-paced Minecraft gameplay footage and implement 'pop-in' kinetic typography aligned with the audio rhythm."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 6.12
  }
 ]

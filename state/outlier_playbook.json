@@ -1,27 +1,27 @@
 {
- "generated": "2026-12-23T12:41+00:00",
- "n_recipes": 198,
+ "generated": "2026-12-24T12:47+00:00",
+ "n_recipes": 199,
  "outliers_ranked": 40,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 131.11,
+   "weight": 143.01,
    "example": "Airplane engine falls off, text asks who pulls the plane with timer"
   },
   {
    "item": "story_open_loop",
-   "weight": 107.6,
+   "weight": 94.86,
    "example": "two cliffs appear, text SAME DREAM pops, figures enter"
+  },
+  {
+   "item": "direct_question",
+   "weight": 20.23,
+   "example": "Green man offers diamond to girl, she refuses"
   },
   {
    "item": "stakes",
    "weight": 16.83,
    "example": "red hospital voiceover danger"
-  },
-  {
-   "item": "direct_question",
-   "weight": 15.27,
-   "example": "Green man offers diamond to girl, she refuses"
   },
   {
    "item": "secret_reveal",
@@ -36,16 +36,16 @@
  ],
  "script_structures": [
   {
-   "item": "hook > escalation > climax > resolution > loop",
-   "weight": 10.37
-  },
-  {
    "item": "hook > action > escalation > climax > loop",
    "weight": 9.84
   },
   {
    "item": "hook > action > escalation > resolution > loop",
    "weight": 6.13
+  },
+  {
+   "item": "hook > escalation > climax > resolution > loop",
+   "weight": 6.07
   },
   {
    "item": "hook > problem > contrast > payoff > cta",
@@ -56,7 +56,7 @@
    "weight": 5.75
   },
   {
-   "item": "Hook > Problem > Reveal > Loop",
+   "item": "hook > escalation > twist > loop",
    "weight": 5.62
   }
  ],
@@ -70,12 +70,12 @@
    "weight": 38.57
   },
   {
-   "item": "hard cut",
-   "weight": 17.43
+   "item": "none",
+   "weight": 19.57
   },
   {
-   "item": "none",
-   "weight": 13.94
+   "item": "hard cut",
+   "weight": 17.43
   },
   {
    "item": "None visible",
@@ -225,8 +225,8 @@
     "weight": 15.07
    },
    {
-    "item": "High view count relative to subscriber base",
-    "weight": 9.2
+    "item": "None visible",
+    "weight": 7.0
    }
   ],
   "shareable_because": [
@@ -245,13 +245,13 @@
   ]
  },
  "rules": [
-  "Structure every reel with a high-weight hook utilizing a curiosity gap or story open loop followed by escalation, climax, and an immediate s",
-  "Execute rapid hard cuts synchronized to a fast rhythm to maintain continuous visual momentum and prevent viewer drop-off.",
-  "Frame all content exclusively in a centered vertical 9:16 layout to maximize mobile screen dominance and focus attention.",
-  "Deploy a curiosity gap or unresolved open loop in the opening seconds that is intentionally delayed until the very final frames for maximum ",
-  "Trigger intense psychological fascination and curiosity by introducing miniature dioramas, clay-molding processes, or extreme visual scale d",
-  "Format hook text with high-stakes paradoxes or unanswerable chronological questions that demand immediate cognitive closure.",
-  "Combine high-contrast visual transitions with tactile micro-craft elements like clay and miniature props to drive organic shareability.",
-  "Design the script's core payoff to land precisely within the final seconds of the reel to force automatic replays via the loop structure."
+  "Deploy a curiosity-gap hook within the first two seconds by presenting an impossible scenario or visual anomaly paired with a text question ",
+  "Structure the script using a seamless looping arc of hook, action, escalation, and climax that immediately restarts without a perceptible re",
+  "Format the visual composition exclusively as a vertical 9:16 centered frame featuring miniature dioramas or clay-molding processes.",
+  "Maintain high audience retention through rapid, rhythmic hard cuts aligned with a fast-paced assembly rhythm.",
+  "Trigger intense viewer fascination and engagement by introducing open loops involving high-stakes tension that remain completely unresolved ",
+  "Harness the psychological driver of extreme visual drama in miniature form to maximize shareability and leverage high viral view counts.",
+  "Apply loss aversion and relatable pain mechanics through micro-disasters or high-stakes narrative voiceovers to force viewers to watch until",
+  "Incorporate tactile craft elements like brown clay or plasticine molding to create satisfying visual contrasts that hold attention through t"
  ]
 }
