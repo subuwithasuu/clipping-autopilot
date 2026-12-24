@@ -822,7 +822,7 @@
  "https://www.youtube.com/shorts/j0YJdAmCmh8": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 3
+  "tries": 6
  },
  "https://www.youtube.com/shorts/Sl-c1KnNiM0": {
   "status": "built",
@@ -833,16 +833,26 @@
  "https://www.youtube.com/shorts/KFL-uLt9cqg": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/Abjkj5c9VKo": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 1
+  "why": "nothing moves",
+  "tries": 5
  },
  "https://www.youtube.com/shorts/Uhei8-f2IW8": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 1
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/WyFxSq21vrE": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/nXNL83Y7ZWU": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
  }
 }
