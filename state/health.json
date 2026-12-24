@@ -1,15 +1,8 @@
 {
- "checked": "2026-12-24T13:44+00:00",
+ "checked": "2026-12-24T20:01+00:00",
  "where": "github",
  "ok": false,
  "issues": [
-  {
-   "id": "llm-exhausted",
-   "who": "you",
-   "title": "Every free AI provider is out of quota",
-   "detail": "None; groq failed: HTTP 429: b'{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `; openrouter failed: HTTP 404: b'{\"error\":{\"message\":\"Provider returned error\",\"c",
-   "fix": "Wait for the daily quota reset, or add another free key (scripts/owner_setup.zsh)"
-  },
   {
    "id": "youtube-upload",
    "who": "auto",
