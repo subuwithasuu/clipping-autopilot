@@ -290,16 +290,28 @@ def cmd_drafts(headless: bool) -> int:
                 open_draft_form(page, x["campaign"])
                 human_pause()
                 page.set_input_files("input[type=file]", x["file"])
-                human_pause(3, 6)
                 dlg = page.locator("[role=dialog]").last
-                dlg.get_by_text("scalemindsetdaily", exact=True).first.click(timeout=8000)      # Instagram row (YouTube row is the 2nd match; stays off until the API audit)
-                human_pause(0.8, 1.5)
-                dlg.get_by_text("scale-mindset-daily", exact=True).first.click(timeout=8000)    # Facebook row
-                human_pause(0.8, 1.5)
-                cap = page.get_by_role("textbox").last
+                dlg.get_by_text(re.compile(r"Ready to submit", re.I)).wait_for(timeout=60000)
+                human_pause(1.0, 2.0)
+                rf = yaml.safe_load((ROOT / "campaigns" / x["campaign"] / "rules.yaml").read_text()) or {}
+                # account rows to tick, per campaign (rules.yaml workflow.draft_accounts); default = Scale Mindset Instagram + Facebook (YouTube row is the 2nd match; stays off until the API audit)
+                for acct in (rf.get("workflow") or {}).get("draft_accounts") or ["scalemindsetdaily", "scale-mindset-daily"]:
+                    dlg.get_by_text(acct, exact=True).first.click(timeout=8000)
+                    human_pause(0.8, 1.5)
+                cap = dlg.get_by_placeholder(re.compile(r"caption", re.I)).first
+                if not cap.count():
+                    cap = dlg.locator("textarea, [role=textbox], [contenteditable=true]").last
+                cap.scroll_into_view_if_needed(timeout=8000)
+                cap.click(timeout=8000)
                 cap.fill(x["caption"])
-                page.get_by_role("button", name=re.compile(r"^(submit|upload|save|send)", re.I)).last.click()
-                page.wait_for_timeout(8000)
+                human_pause(0.5, 1.0)
+                btn = dlg.get_by_role("button", name=re.compile(r"submit draft|^(submit|upload|save|send)", re.I)).last
+                btn.scroll_into_view_if_needed(timeout=8000)
+                if btn.is_disabled():
+                    raise RuntimeError("submit button is still disabled after filling caption")
+                btn.click()
+                btn.wait_for(state="hidden", timeout=20000)
+                human_pause(2.0, 3.0)
                 x["status"], x["draft_submitted_at"] = "draft_pending", datetime.now(timezone.utc).isoformat(timespec="minutes")
             except Exception as e:  # noqa: BLE001
                 x["status"], x["error"] = "needs_fix", f"{str(e)[:120]} {debug(page, 'draft_upload')}"

@@ -8,7 +8,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SCENES = {"city": "market business company city sales startup customer money revenue growth brand", "circuit": "chip tech technology ai silicon processor intel apple nvidia computer",
           "server": "data network internet software online app cloud code", "stage": "win success best you tip lesson secret champion goal", "space": "space rocket global world future starlink orbit satellite",
-          "office": "work focus time habit productivity minutes day mind attention", "skyline": "night risk fail loss crash bankrupt warning trap mistake danger", "factory": "build production supply manufacturing industry factory machine cost margin"}
+          "office": "work focus time habit productivity minutes day mind attention", "vault": "bank safe savings vault wealth gold cash invest reinvest interest", "skyline": "night risk fail loss crash bankrupt warning trap mistake danger", "factory": "build production supply manufacturing industry factory machine cost margin"}
 FALLBACK = ["bulb", "gear", "globe", "brain", "rocket", "trophy", "chart", "shield"]
 
 
@@ -45,8 +45,8 @@ def bind(segments: list[dict]) -> tuple[int, int]:
         if b.get("type") == "stat" and b.get("value") is not None:
             from hf_panel import fmt_value
             label = f"{fmt_value(b.get('value'), b.get('prefix'), b.get('suffix'))} {b.get('text') or ''}".strip()
-        sec = {"coin": "arrow", "tower": "arrow", "chip": "chart", "rocket": "tower", "bulb": "question", "brain": "bulb"}.get(pick) or next((c for c in ("arrow", "gear", "chart", "shield") if c in have and c != pick), None)
-        scn = next((sn for w in words for sn, tg in SCENES.items() if w in tg.split() and sn in hs and sn not in sused[-1:]), None) or next((sn for sn in ["city", "skyline", "space", "stage", "office", "factory", "server", "circuit"] if sn in hs and sn not in sused[-2:]), None)   # richest scenes first, neon-grid ones last
+        sec = {"coin": "chart", "tower": "coin", "chip": "gear", "rocket": "globe", "bulb": "question", "brain": "bulb"}.get(pick) or next((c for c in ("gear", "chart", "shield", "trophy", "lock", "globe") if c in have and c != pick and c not in used[-2:]), None)   # no repeating mint arrow
+        scn = next((sn for w in words for sn, tg in SCENES.items() if w in tg.split() and sn in hs and sn not in sused[-1:]), None) or next((sn for sn in ["city", "vault", "skyline", "space", "stage", "office", "factory", "server", "circuit"] if sn in hs and sn not in sused[-2:]), None)   # richest scenes first, neon-grid ones last
         sused.append(scn)
         mascot = None
         if "m_wave" in have and (tot % 5) in (2, 4):          # mascot in ~40% of beats, pose by emotion

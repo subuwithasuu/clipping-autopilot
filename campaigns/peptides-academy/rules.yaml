@@ -1,0 +1,73 @@
+campaign:
+  name: Peptides Academy
+  url: https://contentrewards.com/c/campaigns/9c29c69c-e20d-4eb2-bb00-691b825df7eb
+  joined_on: '2026-12-23'
+  approved_by_owner: true
+  created_by: cr_helper rules (Gemini) - check once
+creator:
+  name: Peptides Academy
+  about: Mobile Edtech App focused on education about peptide science, GLP-1s, and self-improvement without health
+    claims or dosing information.
+  names:
+  - Peptides Academy
+format:
+  allowed_layouts:
+  - speaker_full
+  - speaker_card
+  - graphic_full
+  - kinetic_text
+  - pip
+  face_min_share: 0.55
+  notes: Education only. Must show the Peptides Academy app or website on screen for at least 3 seconds, ideally
+    in the first 5 seconds. Hook within the first 2 seconds. Use a different real app screen in each post. Target
+    audience is 40 and over.
+payout:
+  rate_per_1k_views_usd: 2.5
+  budget_total_usd: 1000
+  budget_left_usd: 748
+  min_payout_usd: 2.5
+  max_payout_per_clip_usd: 100
+  pays_countries: []
+sources:
+  video_list: []
+  provided_files:
+  - app-real.mp4
+  authorising_text: Clip, re-edit or voice over the app screen recordings in resources with your own hook, or post
+    a face video or app slideshow.
+platforms_allowed:
+- Instagram
+- YouTube
+- TikTok
+- Facebook
+workflow:
+  drafts_need_preapproval: false
+  submit_link_after_posting: true
+audience:
+  target: US / tier-1 viewers
+clip:
+  min_seconds: 15
+  max_seconds: 60
+  required_mentions:
+  - Peptides Academy
+  required_hashtags:
+  - '#ad'
+  caption_style: 'Say or show the name Peptides Academy in the video or caption. Use the paid partnership label
+    or #ad. Link in bio is not required despite showing under requirements.'
+  banned_styles:
+  - Dosing or how much to take
+  - Where to buy information
+  - Health claims or medical advice
+  - Claims that anything treats, cures or prevents a disease
+  - Before and after bodies
+  - Injecting on camera
+  - AI voice spam
+  - Bought views
+  hook_styles_allowed:
+  - cold_open
+  - bold_line
+  - open_loop
+questions_for_owner:
+- No long-form YouTube source links are provided on the page, only app-real.mp4. Are there specific YouTube videos
+  to clip?
+- The campaign relies heavily on UGC face videos or slideshow formats rather than traditional long-form clipping;
+  how would you like to handle format creation?

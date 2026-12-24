@@ -1,21 +1,22 @@
 {
- "at": "2026-12-21T15:03+00:00",
+ "at": "2026-12-24T12:50+00:00",
  "results": {
-  "pull": "Applied autostash.",
-  "kick": "tick fresh (0.0 h)",
+  "pull": "fatal: It seems that there is already a rebase-merge directory, and\nI wonder if you are in the middle of another rebase.",
+  "kick": "tick fresh (0.8 h)",
   "blockers": "no blockers",
-  "power": "battery 71% (> 60%)",
+  "power": "charging (72%)",
+  "export_cr_session": "no contentrewards cookies: log in on the Mac first (cr_helper.py --login)",
   "ref_fetch": "ref_intake fetch: 0 file(s) into state/ref_inbox",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
-  "discover": "read today already",
-  "new_campaign_rules": "20:33:18 0 new campaign(s) set up",
-  "ig_trends": "done this week",
+  "discover": "FAILED rc=2: (no stderr) | stdout: 18:18:41 LOGIN needed",
+  "new_campaign_rules": "18:18:52 LOGIN needed",
+  "ig_trends": "429: stopping, backing off 24 h",
   "yt_audience": "done today",
   "keepalive": "done this week",
   "mac_done": "already told",
   "youtube_login": "profile_present",
-  "health": "3 issue(s):",
+  "health": "4 issue(s):",
   "daily_report": "not yet",
-  "alerts": "3 owner alert(s) active"
+  "alerts": "4 owner alert(s) active"
  }
 }

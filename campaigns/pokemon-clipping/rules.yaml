@@ -1,0 +1,81 @@
+campaign:
+  name: Pokemon Clipping !
+  url: https://contentrewards.com/c/campaigns/079cf4a5-9629-4a7a-b4e8-ca33d5b40258
+  joined_on: '2026-12-23'
+  approved_by_owner: true
+  created_by: cr_helper rules (Gemini) - check once
+creator:
+  name: Clipperazzi
+  about: A campaign to clip content for an app that estimates Value of Pokemon Cards.
+  names:
+  - Pokemon Clipping !
+  - Pokemon Clipping
+  - WhatPrice
+format:
+  allowed_layouts:
+  - pip
+  - speaker_full
+  - speaker_card
+  face_min_share: 0.55
+  notes: Use black text on a white rectangular background, font size 14-18, TikTok Sans font. Keep text clear and
+    do not cover Pokemon cards or app windows. Keep green PIP (Picture-in-Picture) visible.
+payout:
+  rate_per_1k_views_usd: 1.5
+  budget_total_usd: 4600
+  budget_left_usd: 2516
+  min_payout_usd: 0.8
+  max_payout_per_clip_usd: 250
+  pays_countries:
+  - US
+  - UK
+  - CA
+  - AU
+  - EU
+sources:
+  video_list: []
+  provided_files:
+  - https://docs.google.com/document/d/1xzcr-87IJc-oEg3v-3H5VtnTZa0uZzQ-Kn7Av13Zy2I/edit?usp=sharing
+  authorising_text: Log into live streams - find any raw cards being sold Use the app as it shows the real value
+    of the card Clip.Post. Earn.
+platforms_allowed:
+- TikTok
+- Instagram
+- YouTube
+workflow:
+  drafts_need_preapproval: true
+  submit_link_after_posting: true
+audience:
+  target: US / tier-1 viewers
+clip:
+  min_seconds: 10
+  max_seconds: 60
+  required_mentions:
+  - '@whatprice_app'
+  required_hashtags:
+  - '#pokemon'
+  - '#pokemoncards'
+  - '#pokemontcg'
+  - '#tcg'
+  - '#cardcollector'
+  - '#pokemoncommunity'
+  - '#whatprice'
+  - '#tcgstreamer'
+  - '#pokemonlive'
+  caption_style: 'Pin comment under every post: ''Check the bio for more 👀''. Add link in bio after 1 week: https://dub.sh/whatprice.
+    Use dedicated Pokemon/TCG account with age restriction set to 25+ and minimum 30% Tier-1 audience. Use prescribed
+    POV titles.'
+  banned_styles:
+  - Graded cards (e.g. CGC seal or label)
+  - Sealed packs
+  - Text over cards
+  - Text over app windows
+  - Filters or unusual effects to the floating price box
+  - Mixed-content pages
+  - Botted views or engagement
+  hook_styles_allowed:
+  - cold_open
+  - bold_line
+  - open_loop
+questions_for_owner:
+- Where are the actual URLs for the source livestream clips Google Drive folder and YouTube warm-up videos referenced
+  in the brief?

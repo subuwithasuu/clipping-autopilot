@@ -1,0 +1,79 @@
+campaign:
+  name: Inkitt CandyJar - Get A Room Microdrama Clipping
+  url: https://contentrewards.com/c/campaigns/6e73e99d-fa63-41b1-814c-b0f7c64fd0f8
+  joined_on: '2026-12-23'
+  approved_by_owner: true
+  created_by: cr_helper rules (Gemini) - check once
+creator:
+  name: Clipping Culture
+  about: Clip scenes from Get A Room, a microdrama on the CandyJar app. Use clips and episodes from the official
+    content folder.
+  names:
+  - Inkitt CandyJar - Get A Room Microdrama Clipping
+  - Get A Room
+format:
+  allowed_layouts:
+  - speaker_full
+  - speaker_card
+  - graphic_full
+  - kinetic_text
+  - pip
+  face_min_share: 0.55
+  notes: High-quality posts in English only. Keep original audio clearly audible if adding background music. Optional
+    on-screen text must match clip events and be clear and easy to read. Must stay live for 30 days minimum with
+    visible likes and standard engagement.
+payout:
+  rate_per_1k_views_usd: 1.5
+  budget_total_usd: 7000
+  budget_left_usd: 7000
+  min_payout_usd: 1.5
+  max_payout_per_clip_usd: 500
+  pays_countries:
+  - Other countries (Non-Tier 3)
+sources:
+  video_list: []
+  provided_files:
+  - https://docs.google.com/document/d/1ywi3uvtU7PfjbBAmuzaer7YNpQUkIy8LNFFvP-4WW08/edit?usp=sharing
+  - https://f.io/ziW8b2Fx
+  authorising_text: Clip scenes from Get A Room, a microdrama on the CandyJar app. Use clips and episodes from the
+    official content folder.
+platforms_allowed:
+- instagram
+workflow:
+  drafts_need_preapproval: false
+  submit_link_after_posting: true
+audience:
+  target: US / tier-1 viewers
+clip:
+  min_seconds: 10
+  max_seconds: 60
+  required_mentions:
+  - '@inkittcandyjar'
+  required_hashtags: []
+  caption_style: Must tag @inkittcandyjar on Instagram. Make the caption match what happens in the clip. Keep it
+    genuine and true, with no made-up facts, stats, or dates. Do not copy other clippers' captions.
+  banned_styles:
+  - AI voiceovers
+  - AI narration
+  - AI-cloned voices
+  - NSFW content
+  - violent content
+  - controversial content
+  - racist content
+  - homophobic content
+  - sexual content
+  - reposting another creator's video
+  - exaggerated hooks
+  - rage bait
+  - hate bait
+  - false or made-up claims
+  - presenting scenes as real events
+  - music drowning out original audio
+  - low-quality uploads
+  hook_styles_allowed:
+  - cold_open
+  - bold_line
+  - open_loop
+questions_for_owner:
+- 'Are any of the example hashtags required (#GetARoom, #shortdrama, #mustwatch, #candyjar, #Aparments.com), or
+  is only @inkittcandyjar required?'
