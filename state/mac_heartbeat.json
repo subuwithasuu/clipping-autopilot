@@ -1,14 +1,14 @@
 {
- "at": "2026-12-24T13:22+00:00",
+ "at": "2026-12-24T13:53+00:00",
  "results": {
-  "pull": "ok",
-  "kick": "tick fresh (0.3 h)",
+  "pull": "Applied autostash.",
+  "kick": "tick fresh (0.9 h)",
   "blockers": "no blockers",
   "power": "charging (80%)",
   "ref_fetch": "ref_intake fetch: 0 file(s) into state/ref_inbox",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
-  "discover": "Total budget left in these: $4,500",
-  "new_campaign_rules": "18:51:24 LOGIN needed",
+  "discover": "read today already",
+  "new_campaign_rules": "19:22:43 LOGIN needed",
   "ig_trends": "backing off after a 429",
   "yt_audience": "done today",
   "keepalive": "done this week",
@@ -16,6 +16,6 @@
   "youtube_login": "profile_present",
   "health": "4 issue(s):",
   "daily_report": "not yet",
-  "alerts": "4 owner alert(s) active"
+  "alerts": "3 owner alert(s) active"
  }
 }
