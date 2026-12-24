@@ -1,14 +1,14 @@
 {
- "at": "2026-12-24T19:44+00:00",
+ "at": "2026-12-24T20:15+00:00",
  "results": {
   "pull": "Applied autostash.",
-  "kick": "tick fresh (0.7 h)",
+  "kick": "tick fresh (0.2 h)",
   "blockers": "no blockers",
-  "power": "battery 80% (> 60%)",
+  "power": "charging (70%)",
   "ref_fetch": "ref_intake fetch: 0 file(s) into state/ref_inbox",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
   "discover": "read today already",
-  "new_campaign_rules": "01:14:44 LOGIN needed",
+  "new_campaign_rules": "01:45:19 LOGIN needed",
   "ig_trends": "backing off after a 429",
   "yt_audience": "done today",
   "keepalive": "done this week",
@@ -16,6 +16,6 @@
   "youtube_login": "profile_present",
   "health": "3 issue(s):",
   "daily_report": "not yet",
-  "alerts": "3 owner alert(s) active"
+  "alerts": "2 owner alert(s) active"
  }
 }
