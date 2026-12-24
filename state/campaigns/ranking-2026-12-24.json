@@ -1,0 +1,319 @@
+[
+ {
+  "owner": "Clipping Hall of Fame",
+  "age": "1d",
+  "age_days": 1,
+  "title": "GTA 6 x Foltyn",
+  "raw": [
+   "$0",
+   "/$4.5K",
+   "0",
+   "$1.50/1K"
+  ],
+  "used": 0.0,
+  "total": 4500.0,
+  "clippers": 0,
+  "rate_text": "$1.50/1K",
+  "rate": 1.5,
+  "rate_varies": false,
+  "kind": "cpm",
+  "slug": "gta-6-x-foltyn",
+  "joined": false,
+  "left": 4500.0,
+  "left_frac": 1.0,
+  "opportunity_only": true,
+  "score": 72.45,
+  "parts": {
+   "value": 100.6,
+   "comp": 1.0,
+   "life": 1,
+   "days_left": 60,
+   "fit": 0.8,
+   "fit_word": "gta",
+   "platform": 1.0,
+   "ours": 1.0
+  },
+  "why": [
+   "needs gaming_page",
+   "rising topic: grand theft auto vi"
+  ]
+ },
+ {
+  "owner": "ClipHaus",
+  "age": "2d",
+  "age_days": 2,
+  "title": "TUCKER CARLSON CLIPPING",
+  "raw": [
+   "$0",
+   "/$5K",
+   "19",
+   "$1/1K"
+  ],
+  "used": 0.0,
+  "total": 5000.0,
+  "clippers": 19,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm",
+  "slug": "tucker-carlson-clipping",
+  "joined": false,
+  "left": 5000.0,
+  "left_frac": 1.0,
+  "score": 8.2,
+  "parts": {
+   "value": 70.7,
+   "comp": 0.72,
+   "life": 1,
+   "days_left": 60,
+   "fit": 0.4,
+   "fit_word": "unknown",
+   "platform": 1.0,
+   "ours": 1.0
+  },
+  "why": []
+ },
+ {
+  "owner": "ClipHaus",
+  "age": "2d",
+  "age_days": 2,
+  "title": "TUCKER CARLSON CLIPPING",
+  "raw": [
+   "$0",
+   "/$5K",
+   "19",
+   "$1/1K"
+  ],
+  "used": 0.0,
+  "total": 5000.0,
+  "clippers": 19,
+  "rate_text": "$1/1K",
+  "rate": 1.0,
+  "rate_varies": false,
+  "kind": "cpm",
+  "slug": "tucker-carlson-clipping",
+  "joined": false,
+  "left": 5000.0,
+  "left_frac": 1.0,
+  "score": 8.2,
+  "parts": {
+   "value": 70.7,
+   "comp": 0.72,
+   "life": 1,
+   "days_left": 60,
+   "fit": 0.4,
+   "fit_word": "unknown",
+   "platform": 1.0,
+   "ours": 1.0
+  },
+  "why": []
+ },
+ {
+  "owner": "The Clip Ship",
+  "age": "6d",
+  "age_days": 6,
+  "title": "Beast Games World Champions | Canada View Majority",
+  "raw": [
+   "$6",
+   "/$6.1K",
+   "3",
+   "Up to $0.75 per 1K views, by viewer country",
+   "Up to $0.75/1K"
+  ],
+  "used": 6.0,
+  "total": 6100.0,
+  "clippers": 3,
+  "rate_text": "Up to $0.75/1K",
+  "rate": 0.75,
+  "rate_varies": true,
+  "kind": "cpm",
+  "slug": "beast-games-world-champions-canada-view-majority",
+  "joined": false,
+  "left": 6094.0,
+  "left_frac": 0.9990163934426229,
+  "score": 6.25,
+  "parts": {
+   "value": 41.0,
+   "comp": 0.95,
+   "life": 1,
+   "days_left": 6094,
+   "fit": 0.4,
+   "fit_word": "unknown",
+   "platform": 1.0,
+   "ours": 1.0
+  },
+  "why": []
+ },
+ {
+  "owner": "The Clip Ship",
+  "age": "6d",
+  "age_days": 6,
+  "title": "Beast Games World Champions | UK View Majority",
+  "raw": [
+   "$535",
+   "/$6.1K",
+   "5",
+   "Up to $0.75 per 1K views, by viewer country",
+   "Up to $0.75/1K"
+  ],
+  "used": 535.0,
+  "total": 6100.0,
+  "clippers": 5,
+  "rate_text": "Up to $0.75/1K",
+  "rate": 0.75,
+  "rate_varies": true,
+  "kind": "cpm",
+  "slug": "beast-games-world-champions-uk-view-majority",
+  "joined": false,
+  "left": 5565.0,
+  "left_frac": 0.9122950819672131,
+  "score": 5.75,
+  "parts": {
+   "value": 39.2,
+   "comp": 0.92,
+   "life": 1,
+   "days_left": 62,
+   "fit": 0.4,
+   "fit_word": "unknown",
+   "platform": 1.0,
+   "ours": 1.0
+  },
+  "why": []
+ },
+ {
+  "owner": "ClipMatrix",
+  "age": "2w",
+  "age_days": 14,
+  "title": "CrownCards (Easy clipping!)",
+  "raw": [
+   "$220",
+   "/$1K",
+   "31",
+   "$1\u2013$3/1K"
+  ],
+  "used": 220.0,
+  "total": 1000.0,
+  "clippers": 31,
+  "rate_text": "$1\u2013$3/1K",
+  "rate": 3.0,
+  "rate_varies": true,
+  "kind": "cpm",
+  "slug": "crowncards-easy-clipping",
+  "joined": false,
+  "left": 780.0,
+  "left_frac": 0.78,
+  "score": 1.89,
+  "parts": {
+   "value": 58.6,
+   "comp": 0.2,
+   "life": 1,
+   "days_left": 50,
+   "fit": 0.4,
+   "fit_word": "unknown",
+   "platform": 1.0,
+   "ours": 1.0
+  },
+  "why": []
+ },
+ {
+  "owner": "Clip Mansion",
+  "age": "1w",
+  "age_days": 7,
+  "title": "Groups Watcher",
+  "raw": [
+   "$356",
+   "/$1K",
+   "69",
+   "$4/1K"
+  ],
+  "used": 356.0,
+  "total": 1000.0,
+  "clippers": 69,
+  "rate_text": "$4/1K",
+  "rate": 4.0,
+  "rate_varies": false,
+  "kind": "cpm",
+  "slug": "groups-watcher",
+  "joined": false,
+  "left": 644.0,
+  "left_frac": 0.644,
+  "score": 0.84,
+  "parts": {
+   "value": 101.5,
+   "comp": 0.09,
+   "life": 0.6,
+   "days_left": 13,
+   "fit": 0.4,
+   "fit_word": "unknown",
+   "platform": 1.0,
+   "ours": 1.0
+  },
+  "why": []
+ },
+ {
+  "owner": "ClipUp Official",
+  "age": "5d",
+  "age_days": 5,
+  "title": "News & Politics",
+  "raw": [
+   "\u00b7"
+  ],
+  "kind": "pool",
+  "slug": "news-politics",
+  "joined": false,
+  "score": 0,
+  "skip": "pool/contest or unreadable"
+ },
+ {
+  "owner": "Acrune",
+  "age": "1mo",
+  "age_days": 30,
+  "title": "Trading",
+  "raw": [
+   "\u00b7"
+  ],
+  "kind": "pool",
+  "slug": "trading",
+  "joined": false,
+  "score": 0,
+  "skip": "pool/contest or unreadable"
+ },
+ {
+  "owner": "Irubyanaclips",
+  "age": "3mo",
+  "age_days": 90,
+  "title": "Entertainment",
+  "raw": [
+   "\u00b7"
+  ],
+  "kind": "pool",
+  "slug": "entertainment",
+  "joined": false,
+  "score": 0,
+  "skip": "pool/contest or unreadable"
+ },
+ {
+  "owner": "Reach",
+  "age": "2d",
+  "age_days": 2,
+  "title": "Sydeon, QuarterJade & Masayoshi Gaming Campaign",
+  "raw": [
+   "$0",
+   "/$4K",
+   "1",
+   "$1/1K",
+   "All campaigns"
+  ],
+  "used": 0.0,
+  "total": 4000.0,
+  "clippers": 1,
+  "rate_text": "All campaigns",
+  "rate": null,
+  "rate_varies": false,
+  "kind": "cpm",
+  "slug": "sydeon-quarterjade-masayoshi-gaming-campaign",
+  "joined": false,
+  "score": 0,
+  "skip": "pool/contest or unreadable"
+ }
+]
