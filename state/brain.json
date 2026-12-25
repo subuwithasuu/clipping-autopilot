@@ -1498,7 +1498,8 @@
    "result": "growth_20261214-2000 animation score 6.25/10 (weakest: motion)",
    "next_action": "animation: fix Implement smooth easing on all motion graphics and stick to a unified color palette and background style throughout the ",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51771955781"
   },
   {
    "at": "2026-12-24T12:47+00:00",
@@ -1506,7 +1507,8 @@
    "result": "growth_20261216-1429 animation score 7.25/10 (weakest: motion)",
    "next_action": "animation: fix Add smooth motion-blur camera pans or cross-dissolves between scenes to unify the 3D assets and background plates.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51771955781"
   },
   {
    "at": "2026-12-24T12:47+00:00",
@@ -1514,7 +1516,8 @@
    "result": "growth_20261222-1036 animation score 6.25/10 (weakest: motion)",
    "next_action": "animation: fix Remove the redundant bottom caption line and add smooth easing to the 3D graphic entrances.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51771955781"
   },
   {
    "at": "2026-12-24T12:48+00:00",
@@ -1522,7 +1525,8 @@
    "result": "growth_20261223-1011 animation score 4.75/10 (weakest: motion)",
    "next_action": "animation: fix Replace generic stock backgrounds with fast-paced Minecraft gameplay footage and implement 'pop-in' kinetic typography a",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51771955781"
   },
   {
    "at": "2026-12-25T08:02+00:00",
