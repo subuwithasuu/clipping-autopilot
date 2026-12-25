@@ -1,4 +1,15 @@
 {
- "checked": "2026-12-25T08:01+00:00",
- "problems": []
+ "checked": "2026-12-25T09:11+00:00",
+ "problems": [
+  {
+   "platform": "facebook",
+   "clip_id": "boxabl_0Cdqs2Q1Vis_545",
+   "error": "429: {\"error\":{\"message\":\"Page Insights is temporarily rate limited. Please try again later.\",\"type\":\"GraphServiceThrottlingHttp429Exception\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"AOOReDn3pQ0tbazEfsZ3HHF\"}}"
+  },
+  {
+   "platform": "facebook",
+   "clip_id": "boxabl_8JMrfSFQdpo_443",
+   "error": "429: {\"error\":{\"message\":\"Page Insights is temporarily rate limited. Please try again later.\",\"type\":\"GraphServiceThrottlingHttp429Exception\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"A8Ocf7sUN5n2X2Mf8fUUFKZ\"}}"
+  }
+ ]
 }
