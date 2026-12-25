@@ -889,22 +889,49 @@
  },
  "https://www.youtube.com/shorts/G-Dz-JuUs6Y": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "why": "no eased entrance found: use expo.out or back.out | nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/y-gWqIAd34o": {
   "status": "failed",
-  "why": "vision score 6.0 < 7.0: Refine the transition graphics (the white triangles/teeth elements) so they cleanly mask or enter without looking disjointed or placeholder-like.",
-  "tries": 2
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/kyjYyb-oEfc": {
   "status": "failed",
-  "why": "vision score 6.7 < 7.0: Replace the solid color transition block (images 2-4) with a proper video clip placeholder to match the viral reference layout.",
-  "tries": 1
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/7wNRNU4v340": {
   "status": "failed",
-  "why": "nothing moves",
+  "why": "no candidate produced",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/gpJ2A_dumuQ": {
+  "status": "built",
+  "slug": "podcast_zoom_pulse",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/y1YqwdJCyUg": {
+  "status": "built",
+  "slug": "caption_word_surge",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/8l48304ojqw": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/vM4GSJG7eVs": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/thn7K7ipA0M": {
+  "status": "failed",
+  "why": "no candidate produced",
   "tries": 1
  }
 }

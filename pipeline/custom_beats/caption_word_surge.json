@@ -1,0 +1,10 @@
+{
+ "slug": "caption_word_surge",
+ "when_to_use": "Use this beat when the spoken audio has distinct, punchy word peaks that need to be highlighted in real-time to maintain high reading velocity and visual impact.",
+ "html": "<div class=\"cb-caption_word_surge\"><div class=\"cws-headline\">{{text}}</div><div class=\"cws-stage\"><div class=\"cws-bar b0\">{{label0}}</div><div class=\"cws-bar b1\">{{label1}}</div><div class=\"cws-bar b2\">{{label2}}</div><div class=\"cws-bar b3\">{{label3}}</div></div></div>",
+ "css": ".cb-caption_word_surge{width:940px;font-family:Lato,sans-serif;color:#fff}\n.cws-headline{font-family:Anton,sans-serif;font-size:64px;text-transform:uppercase;text-align:center;margin-bottom:24px;letter-spacing:2px}\n.cws-stage{position:relative;height:520px;overflow:hidden;display:flex;justify-content:space-around;align-items:center;border-radius:22px;background:rgba(15,27,61,.85);border:2px solid rgba(96,165,250,.45);padding:0 40px;box-sizing:border-box}\n.cws-bar{width:180px;height:320px;background:#60a5fa;border-radius:16px;display:flex;align-items:center;justify-content:center;font-family:Anton,sans-serif;font-size:48px;text-transform:uppercase;color:#fff;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.5)}",
+ "js": "const bars=s.querySelectorAll(\".cws-bar\");\nconst times=[0.2,0.5,0.8,1.1];\nbars.forEach((bar,i)=>{\n  tl.fromTo(bar,{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.2,ease:\"back.out(2)\"},t0+times[i]);\n  tl.to(bar,{background:\"#fbbf24\",scale:1.15,duration:0.2,ease:\"power1.inOut\"},t0+times[i]);\n  if(i<3){\n    tl.to(bar,{background:\"#60a5fa\",scale:1,duration:0.2,ease:\"power1.inOut\"},t0+times[i+1]);\n  }\n});\ntl.to(bars[3],{scale:1.25,duration:0.3,ease:\"back.out(3)\",yoyo:true,repeat:1},t0+1.6);\ntl.to(bars,{opacity:0.8,duration:0.2,ease:\"power3.in\"},t0+2.0);",
+ "source": "https://www.youtube.com/shorts/y1YqwdJCyUg",
+ "model": "groq/qwen/qwen3.8-27b",
+ "score": 7.7
+}
