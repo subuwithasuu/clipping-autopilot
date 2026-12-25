@@ -14,11 +14,12 @@ formats:
   name: Talking head with full-screen explainer cutaways
   trend_score: 1.0
   source: seed
-  last_seen: '2026-12-22'
+  last_seen: '2026-12-25'
   when: the speaker explains a mechanism, process, or numbers
   recipe: speaker_full most of the time; each concept gets a 1.5-3s graphic_full (flow, compare, stat) while the
     voice continues; never more than 8s without a visual change
   evidence:
+  - https://www.youtube.com/shorts/2EYto4FTWZ8
   - https://www.youtube.com/shorts/2EYto4FTWZ8
   - https://www.youtube.com/shorts/2EYto4FTWZ8
   - https://www.youtube.com/shorts/Gyo9v-AcYLk
@@ -26,17 +27,17 @@ formats:
   - https://www.youtube.com/shorts/oXDRgJ-Yne8
   - https://www.youtube.com/shorts/zg-clhoO3HQ
   - https://www.youtube.com/shorts/k-vO0dfW1ic
-  - https://www.youtube.com/shorts/rGs_UyfJ5nA
 - id: headline_banner
   name: Persistent headline banner
   trend_score: 1.0
   source: web
   added: 2026-11-29
-  last_seen: '2026-12-22'
+  last_seen: '2026-12-25'
   when: story or opinion clips where context helps a viewer who lands mid-clip
   recipe: speaker_full for the whole clip with a speaker_card pinned at the top (below the top 12% safe zone) holding
     one bold POV/headline line; captions as usual; graphic beats keep the banner visible
   evidence:
+  - https://www.youtube.com/shorts/XUnWNYWtO8M
   - https://www.youtube.com/shorts/gpJ2A_dumuQ
   - https://www.youtube.com/shorts/RV-m6Okdy8Q
   - https://www.youtube.com/shorts/RV-m6Okdy8Q
@@ -44,26 +45,61 @@ formats:
   - https://www.youtube.com/shorts/oLAel4v_t1E
   - https://www.youtube.com/shorts/oXDRgJ-Yne8
   - https://www.youtube.com/shorts/oXDRgJ-Yne8
-  - https://www.youtube.com/shorts/OhkN-53BS_4
 - id: question_title_open
   name: Big question title open
   trend_score: 1.0
   source: web
   added: 2026-11-29
-  last_seen: '2026-12-22'
+  last_seen: '2026-12-25'
   when: the clip answers a clear why/how question (searchable keyword in the question)
   recipe: 0-2s graphic_full or kinetic_text with a huge "WHY ...?" question; cut to speaker_full answering; explainer
     graphic_full beats on each reason; end speaker_full on the answer line
   evidence:
+  - https://www.youtube.com/shorts/j0YJdAmCmh8
+  - https://www.youtube.com/shorts/Sl-c1KnNiM0
+  - https://www.youtube.com/shorts/EhM3RpKAP9g
   - https://www.youtube.com/shorts/Sl-c1KnNiM0
   - https://www.youtube.com/shorts/EhM3RpKAP9g
   - https://www.youtube.com/shorts/j0YJdAmCmh8
   - https://www.youtube.com/shorts/Sl-c1KnNiM0
   - https://www.youtube.com/shorts/j0YJdAmCmh8
-  - https://www.youtube.com/shorts/Sl-c1KnNiM0
+- id: emotional_podcast_montage
+  name: Podcast B-Roll Intercut
+  trend_score: 1.0
+  source: trend_scout
+  added: '2026-12-10'
+  last_seen: '2026-12-25'
+  when: When sharing vulnerable personal stories, emotional revelations, or motivational podcast moments.
+  recipe: speaker_full for 2 seconds followed by alternating graphic_full cinematic clips and speaker_full studio
+    shots every 2-3 seconds.
+  evidence:
+  - https://www.youtube.com/shorts/zwpxvHJZ0_4
+  - https://www.youtube.com/shorts/Ox7Saq6KMlU
+  - https://www.youtube.com/shorts/qbfoXu4wK70
+  - https://www.youtube.com/shorts/Ox7Saq6KMlU
+  - https://www.youtube.com/shorts/KFL-uLt9cqg
+  - https://www.youtube.com/shorts/qbfoXu4wK70
+  - https://www.youtube.com/shorts/Ox7Saq6KMlU
+  - https://www.youtube.com/shorts/k-vO0dfW1ic
+- id: split_screen_reaction
+  name: Split Screen Media Breakdown and Reaction
+  trend_score: 0.94
+  source: trend_scout
+  added: '2026-12-13'
+  last_seen: '2026-12-25'
+  when: Use when reacting to, analyzing, or commenting on external media clips, AI demonstrations, or viral video
+    clips in real time.
+  recipe: split for the whole clip with the top screen showing reference footage and bottom screen showing speaker_full
+    commentary.
+  evidence:
+  - https://www.youtube.com/shorts/XwbbjwbLGks
+  - https://www.youtube.com/shorts/u6nDxtxO5kg
+  - https://www.youtube.com/shorts/0dTrXDejJUo
+  - https://www.youtube.com/shorts/KxxhFOALQ3w
+  - https://www.youtube.com/shorts/M_gGDYah6QA
 - id: shark_reaction_breakdown
   name: Shark Tank Reaction Breakdown
-  trend_score: 1.0
+  trend_score: 0.906
   source: trend_scout
   added: '2026-12-22'
   last_seen: '2026-12-22'
@@ -74,27 +110,9 @@ formats:
   evidence:
   - https://www.youtube.com/shorts/RV-m6Okdy8Q
   - https://www.youtube.com/shorts/L25rG67lqDc
-- id: emotional_podcast_montage
-  name: Podcast B-Roll Intercut
-  trend_score: 0.821
-  source: trend_scout
-  added: '2026-12-10'
-  last_seen: '2026-12-19'
-  when: When sharing vulnerable personal stories, emotional revelations, or motivational podcast moments.
-  recipe: speaker_full for 2 seconds followed by alternating graphic_full cinematic clips and speaker_full studio
-    shots every 2-3 seconds.
-  evidence:
-  - https://www.youtube.com/shorts/qbfoXu4wK70
-  - https://www.youtube.com/shorts/Ox7Saq6KMlU
-  - https://www.youtube.com/shorts/KFL-uLt9cqg
-  - https://www.youtube.com/shorts/qbfoXu4wK70
-  - https://www.youtube.com/shorts/Ox7Saq6KMlU
-  - https://www.youtube.com/shorts/k-vO0dfW1ic
-  - https://www.youtube.com/shorts/NsDJCBVY-9E
-  - https://www.youtube.com/shorts/3MriUymKN2A
 - id: rapid_punchline_chain
   name: Rapid-Fire Multi-Speaker Punchline Chain
-  trend_score: 0.821
+  trend_score: 0.673
   source: trend_scout
   added: '2026-12-05'
   last_seen: '2026-12-19'
@@ -106,21 +124,17 @@ formats:
   - https://www.youtube.com/shorts/AIrRuwFM0vw
   - https://www.youtube.com/shorts/RV-m6Okdy8Q
   - https://www.youtube.com/shorts/8FXK3Rm_V1Y
-- id: split_screen_reaction
-  name: Split Screen Media Breakdown and Reaction
-  trend_score: 0.743
+- id: high_energy_reaction_reveal
+  name: High-Energy Reaction and Reveal
+  trend_score: 0.65
   source: trend_scout
-  added: '2026-12-13'
-  last_seen: '2026-12-18'
-  when: Use when reacting to, analyzing, or commenting on external media clips, AI demonstrations, or viral video
-    clips in real time.
-  recipe: split for the whole clip with the top screen showing reference footage and bottom screen showing speaker_full
-    commentary.
+  added: '2026-12-25'
+  last_seen: '2026-12-25'
+  when: Use for high-stakes unboxings, live valuations, investment wins, or emotional milestone reveals.
+  recipe: open speaker_full with high-energy emotional hook; cut to graphic_full screen recording of the item or
+    valuation reveal; end speaker_full celebration
   evidence:
-  - https://www.youtube.com/shorts/u6nDxtxO5kg
-  - https://www.youtube.com/shorts/0dTrXDejJUo
-  - https://www.youtube.com/shorts/KxxhFOALQ3w
-  - https://www.youtube.com/shorts/M_gGDYah6QA
+  - https://www.youtube.com/shorts/NsOwAZnpGIw
 - id: pip_breakdown
   name: Graphic breakdown with speaker in picture-in-picture
   trend_score: 0.6
@@ -137,7 +151,7 @@ formats:
     as a speaker_card when it is mentioned again
 - id: animated_visual_metaphors
   name: Podcast Interview with Animated Visual Metaphors
-  trend_score: 0.438
+  trend_score: 0.348
   source: trend_scout
   added: '2026-12-05'
   last_seen: '2026-12-13'
@@ -151,7 +165,7 @@ formats:
   - https://www.youtube.com/shorts/zg-clhoO3HQ
 - id: split_info_panel
   name: Split screen info panel
-  trend_score: 0.36
+  trend_score: 0.286
   source: seed
   when: only if the campaign requires the face on screen at all times, or two things must be seen together
   recipe: split for the whole clip; panel beats every 2-3s
@@ -161,7 +175,7 @@ formats:
   - https://www.youtube.com/shorts/QU7iAcUF2Ko
 - id: product_visual_breakdown
   name: Product Visual Breakdown
-  trend_score: 0.285
+  trend_score: 0.226
   source: trend_scout
   added: '2026-12-13'
   last_seen: '2026-12-13'
@@ -173,7 +187,7 @@ formats:
   - https://www.youtube.com/shorts/PHjFvM5KtQw
 - id: conspiracy_rant_broll
   name: Podcast conspiracy rant with b-roll insert
-  trend_score: 0.233
+  trend_score: 0.185
   source: trend_scout
   added: '2026-12-10'
   last_seen: '2026-12-10'
@@ -184,7 +198,7 @@ formats:
   - https://www.youtube.com/shorts/OhkN-53BS_4
 - id: hook_kinetic_then_face
   name: Kinetic hook, then face
-  trend_score: 0.114
+  trend_score: 0.09
   source: seed
   last_seen: 2026-11-29
   when: any clip with a strong one-line hook
