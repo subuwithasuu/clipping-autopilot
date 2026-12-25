@@ -13,7 +13,7 @@
  "ref-fDa0DayIpsie": {
   "n": 1,
   "mean_score": 8.0,
-  "lift": 1.03,
+  "lift": 1.04,
   "source": "anim_proxy",
   "promoted": false
  },
@@ -28,8 +28,7 @@
   "n": 1,
   "mean_score": 7.0,
   "lift": 1.0,
-  "source": "anim_proxy",
-  "promoted": false
+  "source": "anim_proxy"
  },
  "ref-fDcvVpQof2x": {
   "n": 1,
@@ -74,29 +73,29 @@
   "promoted": false
  },
  "ref-DfXWSw-B7du": {
-  "n": 11,
-  "mean_score": 5.955,
-  "lift": 0.88,
+  "n": 12,
+  "mean_score": 6.0,
+  "lift": 0.89,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-fDd5k6mwToFt": {
-  "n": 9,
-  "mean_score": 6.778,
+  "n": 10,
+  "mean_score": 6.75,
   "lift": 0.97,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-UHOZRdaz4iQ": {
-  "n": 3,
-  "mean_score": 7.25,
-  "lift": 1.02,
+  "n": 4,
+  "mean_score": 6.812,
+  "lift": 0.98,
   "source": "anim_proxy"
  },
  "ref-UjXxWtYbz3c": {
-  "n": 3,
-  "mean_score": 6.917,
-  "lift": 0.99,
+  "n": 4,
+  "mean_score": 7.188,
+  "lift": 1.02,
   "source": "anim_proxy",
   "promoted": false
  }

@@ -1551,12 +1551,44 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": false
+  },
+  {
+   "at": "2026-12-25T12:36+00:00",
+   "stage": "score",
+   "result": "growth_20261214-2000 animation score 6.5/10 (weakest: legibility)",
+   "next_action": "animation: fix ",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-25T12:37+00:00",
+   "stage": "score",
+   "result": "growth_20261216-1429 animation score 6.5/10 (weakest: legibility)",
+   "next_action": "animation: fix Increase contrast behind top-level text and unify caption styling into a single clean line to improve legibility.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-25T12:37+00:00",
+   "stage": "score",
+   "result": "growth_20261222-1036 animation score 5.5/10 (weakest: legibility)",
+   "next_action": "animation: fix Remove the redundant secondary caption track at the bottom to clean up the layout and improve overall legibility.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-25T12:37+00:00",
+   "stage": "score",
+   "result": "growth_20261223-1011 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix Incorporate more dynamic 3D camera zoom or parallax depth to match top outlier motion standards.",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
   "none": 1.0,
   "hanazi": 0.87,
-  "ref-fDa0DayIpsie": 1.03,
+  "ref-fDa0DayIpsie": 1.04,
   "ref-fDedej7cjpIf": 0.98,
   "ref-6rNkFGbzBd4": 1.0,
   "ref-fDcvVpQof2x": 1.01,
@@ -1565,9 +1597,9 @@
   "ref-fDXdtUc2D77x": 1.08,
   "ref-Df7WCLIhioY": 1.06,
   "ref-fDetbkyuOUL8": 1.09,
-  "ref-DfXWSw-B7du": 0.88,
+  "ref-DfXWSw-B7du": 0.89,
   "ref-fDd5k6mwToFt": 0.97,
-  "ref-UHOZRdaz4iQ": 1.02,
-  "ref-UjXxWtYbz3c": 0.99
+  "ref-UHOZRdaz4iQ": 0.98,
+  "ref-UjXxWtYbz3c": 1.02
  }
 }

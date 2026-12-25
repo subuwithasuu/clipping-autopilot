@@ -848,5 +848,41 @@
   ],
   "mean_before": null,
   "mean_after": 6.12
+ },
+ {
+  "at": "2026-12-25T12:37+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261214-2000.mp4",
+    "phase": "after",
+    "total": 6.5,
+    "weakest": "legibility",
+    "fix": ""
+   },
+   {
+    "reel": "growth_20261216-1429.mp4",
+    "phase": "after",
+    "total": 6.5,
+    "weakest": "legibility",
+    "fix": "Increase contrast behind top-level text and unify caption styling into a single clean line to improve legibility."
+   },
+   {
+    "reel": "growth_20261222-1036.mp4",
+    "phase": "after",
+    "total": 5.5,
+    "weakest": "legibility",
+    "fix": "Remove the redundant secondary caption track at the bottom to clean up the layout and improve overall legibility."
+   },
+   {
+    "reel": "growth_20261223-1011.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "Incorporate more dynamic 3D camera zoom or parallax depth to match top outlier motion standards."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 6.62
  }
 ]

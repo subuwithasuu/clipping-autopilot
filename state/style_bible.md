@@ -2,16 +2,16 @@
 149 reels with per-reel notes, 199 recipes, 1327 script lines read.
 
 ## Rules
-- Use high-contrast multicolour palettes with at least 4 distinct hue families, such as: Neo-Neon (`#121216`, `#00E5FF`, `#FFFFFF`, `#FF1744`, `#FFEA00`, `#9C27B0`), Retro Pop (`#2D1B4E`, `#FFD700`, `#FFFFFF`, `#FF0000`, `
-- Apply high-impact motion vocabulary emphasizing rapid spatial shifts: use 'zoom punch' (95 occurrences) for primary beat hits, 'whip pan' (25) for horizontal transitions, and 'parallax' (22) for depth separation with sna
-- Animate kinetic text with centered pop-in words flashing on every beat, word-by-word highlight pops, or individual scaling as spoken, synchronized precisely to primary audio transients.
-- Structure every script using the loop-retention arc: hook in the first 2 seconds with a high-stakes question or absurd premise, followed by problem, proof, payoff, and an invisible loop.
-- Keep script lines between 3 to 9 words per line to ensure high readability and rapid reading speeds on vertical screens.
-- Maintain a relentless cut rhythm with a new visual asset, camera move, or motion-graphics transition every 0.8 to 1.5 seconds.
-- Layer sound design with heavy bass drops synchronized directly to visual impacts, paired with crisp vocal tracks featuring subtle room reverb.
-- Deliver voiceovers with high-energy urgency, authoritative pacing, and direct second-person address ('you') to immediately capture attention in the hook.
-- Integrate mixed-media textures—such as 3D warehouse maps, tactile paper flips, and 1950s archival stamps—to break visual monotony and boost retention.
-- Ensure every reel ends with an open loop or seamless narrative bridge that flows back into the first script line without a hard stop.
+- Use 4-6 hue multi-colour palettes: #2c3e50/#e74c3c/#ffffff/#3498db, #1A162B/#F39C12/#FFFFFF/#E74C3C, or #111111/#4285F4/#FFFFFF/#EA4335.
+- Apply zoom punch, whip pan, and parallax as primary motion vocabulary.
+- Keep motion transitions snappy with fast easing under 0.5 seconds.
+- Animate kinetic text with centered pop-in words flashing on beats.
+- Deliver high-retention hooks within the first 2 seconds of playback.
+- Structure scripts around hook, problem, proof, payoff, and loop.
+- Limit script lines to 3-8 words for optimal readability.
+- Maintain a rapid cut rhythm averaging one transition per 1.5 seconds.
+- Layer heavy bass drops or comedic pop SFX with light background audio.
+- Use punchy, high-energy voice delivery or clean vocal tracks with reverb.
 
 ## Multi-colour palettes (most hue families first)
 - ref-WyFxSq21vrE: #2c3e50 #e74c3c #ffffff #3498db #f1c40f #27ae60
@@ -38,17 +38,17 @@
 - (6) scale pop
 
 ## Technique catalogue
-- **Zoom Punch**: Animate scale from 1.2 to 1 using GSAP with a transformOrigin centered on the element. | timing: duration 0.3s, easing power2.out, delay 0.0s | use: Emphasizing a key point, transition, or focal shift to grab viewer attention instantly.
-- **Whip Pan**: Translate the container horizontally using GSAP x percent from 100 to 0 combined with a slight motion blur filter. | timing: duration 0.4s, easing power2.inOut, delay 0.0s | use: Transitioning quickly between distinct scenes or subjects horizontally.
-- **Hard Cut**: Instantly toggle CSS display or opacity properties without transition interpolation using GSAP set(). | timing: duration 0.0s, easing linear, delay 0.0s | use: Creating rapid, high-energy pacing aligned with fast beats or sudden reveals.
-- **Parallax Scroll**: Translate background and foreground elements at differential speeds relative to scroll or container movement via GSAP scrub. | timing: duration 1.0s, easing power1.inOut, delay 0.0s | use: Adding depth and dimensional immersion to flat 2D motion graphics.
-- **Bounce**: Animate scale or vertical translation using GSAP with an overshoot easing function. | timing: duration 0.6s, easing back.out(1.7), delay 0.1s | use: Introducing playful, dynamic UI elements, icons, or badges.
-- **Morph**: Interpolate SVG path data smoothly between two shapes using the GSAP MorphSVG plugin. | timing: duration 0.8s, easing power3.inOut, delay 0.0s | use: Transforming logos, icons, or graphic shapes seamlessly into new forms.
-- **Text Pop**: Animate text span scale from 0 to 1 with an elastic or back easing curve. | timing: duration 0.4s, easing easeOutBack, delay 0.05s | use: Highlighting key keywords or kinetic typography bursts on beats.
-- **Wipe**: Animate a CSS clip-path inset or width property from 0% to 100% to reveal underlying content. | timing: duration 0.5s, easing power2.inOut, delay 0.0s | use: Revealing text lines, image cards, or UI panels cleanly from left to right.
-- **Slide Up**: Translate elements vertically from a positive pixel offset to 0 while fading opacity from 0 to 1. | timing: duration 0.5s, easing power2.out, delay 0.2s | use: Bringing in secondary titles, subtitles, or list items from the bottom.
-- **Slow-Mo Ramp**: Gradually decelerate the timeScale or animation progress of a continuous GSAP timeline. | timing: duration 1.5s, easing easeInOutQuad, delay 0.0s | use: Dramatic emphasis on a specific action, product reveal, or climax.
-- **Scale Pop**: Quickly scale an element from 0.8 to 1.1 then settle back to 1 using keyframe-like GSAP tweens. | timing: duration 0.35s, easing elastic.out, delay 0.0s | use: Making buttons, notification badges, or stats pop with tactile energy.
-- **Paper Slide**: Translate layered DOM elements sequentially from off-screen with slight overlapping delays. | timing: duration 0.6s, easing power2.out, delay 0.1s | use: Simulating physical card decks, magazine spreads, or ui mockups sliding in.
-- **Fade**: Animate CSS opacity property from 0 to 1 using standard GSAP opacity tween. | timing: duration 0.4s, easing linear, delay 0.0s | use: Subtle background transitions, ambient text entries, or soft scene changes.
-- **Glow Pulse**: Loop animation of CSS filter drop-shadow or box-shadow blur radius and opacity using GSAP repeat. | timing: duration 1.2s, easing power2.inOut, delay 0.0s | use: Drawing user focus to call-to-action elements or glowing neon graphical accents.
+- **Zoom Punch**: Animate scale from 1.3 to 1 using GSAP with a container div. | timing: 0.3s, power2.out, delay 0s | use: Emphasizing sudden shifts
+- **Whip Pan**: Animate x position rapidly across screen using GSAP. | timing: 0.4s, power2.inOut, delay 0s | use: Transitioning between scenes
+- **Hard Cut**: Toggle CSS display property instantly without transition. | timing: 0.0s, linear, delay 0s | use: Fast rhythmic cuts
+- **Parallax Slide**: Translate background and foreground at different speeds via GSAP. | timing: 0.8s, power2.out, delay 0.1s | use: Adding spatial depth
+- **Bounce Pop**: Animate scale from 0 to 1 using GSAP back easing. | timing: 0.5s, back.out(1.7), delay 0.2s | use: Highlighting key elements
+- **Text Pop**: Scale text element from zero with elastic GSAP easing. | timing: 0.4s, elastic.out, delay 0s | use: Catching reader attention
+- **Wipe Transition**: Animate CSS clip-path polygon property across the element. | timing: 0.5s, power3.inOut, delay 0s | use: Revealing new content
+- **Slow-mo Ramp**: Tween playback rate or animation duration smoothly with GSAP. | timing: 1.5s, power1.inOut, delay 0s | use: Dramatic moments
+- **Glow Pulse**: Animate CSS box-shadow blur radius up and down. | timing: 0.6s, ease-out, delay 0s | use: Drawing focus to buttons
+- **Slide Up**: Animate translateY from 50px to 0px using GSAP. | timing: 0.4s, power2.out, delay 0.1s | use: Bringing in subtitles
+- **Speed Ramp**: Sequence multiple quick timeline steps shortening in duration. | timing: 1.0s, linear, delay 0s | use: Accelerating action sequences
+- **Morph Shape**: Animate SVG path data attributes smoothly using GSAP. | timing: 0.7s, power2.inOut, delay 0s | use: Abstract visual transitions
+- **Isometric Pan**: Rotate and translate isometric container divs using GSAP. | timing: 1.2s, power4.inOut, delay 0s | use: Showcasing 3D product layouts
+- **Particle Flow**: Animate multiple small HTML dots along staggered GSAP paths. | timing: 2.0s, linear, delay 0.5s | use: Ambient background motion

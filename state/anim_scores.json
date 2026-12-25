@@ -1528,5 +1528,77 @@
   },
   "fix": "Replace generic stock backgrounds with fast-paced Minecraft gameplay footage and implement 'pop-in' kinetic typography aligned with the audio rhythm.",
   "ref": "ref-UjXxWtYbz3c"
+ },
+ {
+  "id": "growth_20261214-2000",
+  "style": "ref-DfXWSw-B7du",
+  "at": "2026-12-25T12:36+00:00",
+  "motion": 7.0,
+  "legibility": 6.0,
+  "composition": 7.0,
+  "polish": 6.0,
+  "total": 6.5,
+  "reasons": {
+   "motion": "Good use of animated 3D character assets and icon cards interspersed with kinetic typography, though some cuts feel static between motion beats.",
+   "legibility": "Text contrast is inconsistent against shifting photographic backgrounds; certain font sizes and weights drop readability on mobile.",
+   "composition": "Centered vertical layout is generally well-maintained, but background elements occasionally compete with primary text overlays.",
+   "polish": "Overall aesthetic has a clean tech-explainer feel, but minor jitter and inconsistent padding around caption boxes detract from studio finish."
+  },
+  "fix": "",
+  "ref": "ref-DfXWSw-B7du"
+ },
+ {
+  "id": "growth_20261216-1429",
+  "style": "ref-fDd5k6mwToFt",
+  "at": "2026-12-25T12:37+00:00",
+  "motion": 7.0,
+  "legibility": 6.0,
+  "composition": 6.0,
+  "polish": 7.0,
+  "total": 6.5,
+  "reasons": {
+   "motion": "Good use of 3D asset rotations and scene transitions matching the benchmark, though some cuts feel slightly abrupt without proper easing.",
+   "legibility": "The main hook text overlaps with the top of the frame and some backgrounds lack sufficient contrast with the white typography.",
+   "composition": "Elements are centered vertically but the background video contrast and dual caption lines create visual clutter.",
+   "polish": "Clean 3D renders and consistent dark-mode color palette, but text alignment and sizing could be refined for professional finish."
+  },
+  "fix": "Increase contrast behind top-level text and unify caption styling into a single clean line to improve legibility.",
+  "ref": "ref-fDd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261222-1036",
+  "style": "ref-UHOZRdaz4iQ",
+  "at": "2026-12-25T12:37+00:00",
+  "motion": 6.0,
+  "legibility": 5.0,
+  "composition": 5.0,
+  "polish": 6.0,
+  "total": 5.5,
+  "reasons": {
+   "motion": "3D icons and text pop in well across frames, but movement is mostly simple static cuts and standard scaling rather than fluid, dynamic transitions.",
+   "legibility": "The main text blocks have good size and contrast, but duplicate caption lines appear near the bottom overlapping awkwardly with background elements.",
+   "composition": "Layout is centered in 9:16, but backgrounds feel a bit generic and the dual caption tracks clutter the vertical space unnecessarily.",
+   "polish": "Clean typography and consistent color grading, though the duplicate subtitle layer at the bottom looks amateurish and unpolished."
+  },
+  "fix": "Remove the redundant secondary caption track at the bottom to clean up the layout and improve overall legibility.",
+  "ref": ""
+ },
+ {
+  "id": "growth_20261223-1011",
+  "style": "ref-UjXxWtYbz3c",
+  "at": "2026-12-25T12:37+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 8.0,
+  "total": 8.0,
+  "reasons": {
+   "motion": "Rapid text reveals and hard cuts keep pace high and engaging across frames.",
+   "legibility": "Bold white caps and contrasting highlights make text easy to read on mobile.",
+   "composition": "Centered vertical layout is well-balanced with clear focal points and supporting graphics.",
+   "polish": "Clean finish with consistent style and no noticeable glitches throughout."
+  },
+  "fix": "Incorporate more dynamic 3D camera zoom or parallax depth to match top outlier motion standards.",
+  "ref": "ref-UjXxWtYbz3c"
  }
 ]
