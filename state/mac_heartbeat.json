@@ -1,15 +1,15 @@
 {
- "at": "2026-12-25T11:00+00:00",
+ "at": "2026-12-25T11:15+00:00",
  "results": {
   "pull": "Applied autostash.",
-  "kick": "tick fresh (0.7 h)",
+  "kick": "tick fresh (0.2 h)",
   "blockers": "no blockers",
-  "power": "battery 79% (> 60%)",
+  "power": "battery 78% (> 60%)",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
   "ig_trends": "backing off after a 429",
   "youtube_login": "profile_present",
-  "health": "7 issue(s):",
+  "health": "4 issue(s):",
   "daily_report": "not yet",
-  "alerts": "3 owner alert(s) active"
+  "alerts": "2 owner alert(s) active"
  }
 }
