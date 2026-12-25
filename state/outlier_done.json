@@ -26,7 +26,8 @@
   "views": 411402,
   "title": "Nvidia ceo real story \ud83d\udc40",
   "niche": "stick figure animation story",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "bOpk471sfbk": {
   "outlier": 1852.6,
@@ -251,14 +252,16 @@
   "views": 604427,
   "title": "In This Town, We Live On a Giant Dancing Bunny\u2026 \ud83d\udc30\ud83d\udc83",
   "niche": "animated story time shorts",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "SyAeLp_QqFc": {
   "outlier": 2188.4,
   "views": 320056,
   "title": "From Friends to Rivals - The Hero Honda Story! #explainer #animation #shorts #herohonda #viralshorts",
   "niche": "animated explainer shorts",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "PvH9v5vo26A": {
   "outlier": 1127.0,
@@ -372,6 +375,27 @@
   "views": 3316192,
   "title": "Can You Stop a River with 3 Rocks? #animation",
   "niche": "3D animated explainer",
+  "ok": true
+ },
+ "LZtXQOU2-9s": {
+  "outlier": 9829.5,
+  "views": 5623321,
+  "title": "How Could You Build a Shark Aquarium Around Your House? \ud83e\udd88",
+  "niche": "3D animated explainer",
+  "ok": true
+ },
+ "NASLQiCebz4": {
+  "outlier": 3994.2,
+  "views": 663211,
+  "title": "How Car Steering Works: From Bullock Cart to Rack & Pinion",
+  "niche": "3D animated explainer",
+  "ok": true
+ },
+ "boia8EwHP-U": {
+  "outlier": 3456.1,
+  "views": 2002642,
+  "title": "He Laughed at the Firefighter. Then His Building Caught Fire.",
+  "niche": "stick figure animation story",
   "ok": true
  }
 }

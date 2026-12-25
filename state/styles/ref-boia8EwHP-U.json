@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Schadenfreude and instant karma",
+  "curiosity_gap": "When will the arrogant neighbor face consequences?",
+  "open_loop": "Will the arrogant man learn his lesson before it's too late?",
+  "payoff_timing": "At the final second when karma strikes",
+  "retention_mechanics": "Fast visual escalation of the fire crisis",
+  "social_proof": "High view velocity on small channel",
+  "shareable_because": "Satisfying instant karma narrative"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "A man mocks a firefighter in front of a station while flames glow nearby.",
+  "why": "Instantly establishes conflict and unlikeable protagonist."
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "bounce.out"
+  ],
+  "speed_ramps": "Constant medium pace with fast impact punches",
+  "transitions": "Hard cuts and vertical pans",
+  "kinetic_type": "Comic speech bubbles popping in"
+ },
+ "graphics": {
+  "layout": "Vertical stacked apartment cutaway view",
+  "type_treatment": "Bold white sans-serif in black speech bubbles",
+  "palette_mood": "Dark moody blue contrasted with intense fiery orange"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector animation",
+  "lighting": "Dynamic flickering fire glow over dark backdrop",
+  "stop_motion_feel": "Smooth digital keyframe animation",
+  "depth": "Multi-layer parallax background and foreground fire"
+ },
+ "sound": {
+  "music": "Suspenseful building tension drone",
+  "sfx": "Crackle of fire, comedic laugh, heavy footsteps",
+  "voice": "Narrator voiceover with dramatic storytelling cadence"
+ },
+ "script_structure": "hook > mockery > escalation > crisis > karma payoff",
+ "camera": "Vertical tracking shots and quick vertical pans",
+ "caption_style": "Comic-style speech bubbles with high contrast text",
+ "id": "ref-boia8EwHP-U",
+ "name": "Arrogance Meets Fire",
+ "colors": {
+  "bg": "#12151C",
+  "accent": "#E65C00",
+  "text": "#FFFFFF",
+  "extra": [
+   "#FF8C00",
+   "#2C323F",
+   "#8B0000"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "bounce.out"
+ ],
+ "pace": "Fast-paced rhythmic cuts matching narrative beats",
+ "signature": [
+  "Stick figure morality tales",
+  "Instant karma endings",
+  "Visual vertical cutaway stories"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/boia8EwHP-U"
+}

@@ -1,0 +1,80 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and wonder",
+  "curiosity_gap": "How is a shark habitat built around a house?",
+  "open_loop": "Will the excavation succeed?",
+  "payoff_timing": "Near the end",
+  "retention_mechanics": "Fast 3D build steps",
+  "social_proof": "High view count",
+  "shareable_because": "Extreme luxury concept"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Excavator digging trench near tropical house with bold title overlay",
+  "why": "Visual impossibility sparks instant curiosity"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power1.inOut"
+  ],
+  "speed_ramps": [
+   "1x to 2x fast forward during digging"
+  ],
+  "transitions": [
+   "Direct cuts"
+  ],
+  "kinetic_type": [
+   "Pop-in text with stroke"
+  ]
+ },
+ "graphics": {
+  "layout": "9:16 vertical 3D animation",
+  "type_treatment": "Centered bold caption with outline",
+  "palette_mood": "Vibrant, tropical, cinematic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "3D render",
+  "lighting": "Bright daylight tropical",
+  "stop_motion_feel": false,
+  "depth": "High depth of field 3D"
+ },
+ "sound": {
+  "music": "Upbeat adventurous track",
+  "sfx": [
+   "Digging sounds",
+   "Water splashes"
+  ],
+  "voice": "Engaging AI narrator"
+ },
+ "script_structure": "hook > process > reveal > payoff > loop",
+ "camera": "Dynamic drone orbit and tracking shots",
+ "caption_style": "Centered white text with black outline",
+ "id": "ref-LZtXQOU2-9s",
+ "name": "Animated Shark Aquarium",
+ "colors": {
+  "bg": "#123456",
+  "accent": "#00FFFF",
+  "text": "#FFFFFF",
+  "extra": [
+   "#228B22",
+   "#FFD700"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power1.inOut"
+ ],
+ "pace": "Fast cuts, constant motion",
+ "signature": [
+  "3D explainer style",
+  "Extreme architecture",
+  "Fast build montage"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/LZtXQOU2-9s"
+}

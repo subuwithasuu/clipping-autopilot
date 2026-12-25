@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Fascinated nostalgia",
+  "curiosity_gap": "How did primitive carts evolve into modern steering?",
+  "open_loop": "Showing the bullock cart before explaining mechanics",
+  "payoff_timing": "At 8 seconds when steering mechanism is revealed",
+  "retention_mechanics": "Fast 3D animation cuts and dynamic camera angles",
+  "social_proof": "High view count relative to subscriber base",
+  "shareable_because": "Visually satisfying mechanical engineering evolution"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Wooden puppet pulling a primitive cart through dusty environment with upbeat sound",
+  "why": "Immediate visual storytelling hooks viewer into mechanical history"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Fast zoom on wheel impact",
+  "transitions": "Whip pan and match cuts",
+  "kinetic_type": "Pop-in subtitles with bounce"
+ },
+ "graphics": {
+  "layout": "Centered 3D model framing with bottom captions",
+  "type_treatment": "Bold yellow sans-serif with subtle drop shadow",
+  "palette_mood": "Warm earthy vintage technical aesthetic"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Wooden toy and claymation aesthetic",
+  "lighting": "Warm directional studio lighting with soft shadows",
+  "stop_motion_feel": "Slight jitter on puppet movements",
+  "depth": "Shallow depth of field focusing on mechanism"
+ },
+ "sound": {
+  "music": "Upbeat quirky instrumental background track",
+  "sfx": "Wooden creaks and mechanical clanks",
+  "voice": "Clear energetic Hindi voiceover narration"
+ },
+ "script_structure": "hook > problem > evolution > mechanism > payoff > loop",
+ "camera": "Dynamic orbits, macro wheel zooms, and smooth tracking shots",
+ "caption_style": "Word-by-word highlight in bright yellow on lower third",
+ "id": "ref-NASLQiCebz4",
+ "name": "Mechanical Evolution Breakdown",
+ "colors": {
+  "bg": "#3A2618",
+  "accent": "#D4A373",
+  "text": "#FFFFFF",
+  "extra": [
+   "#8B5A2B",
+   "#F4F1DE"
+  ]
+ },
+ "fonts": {
+  "head": "Poppins",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast-paced with cuts every 1.5 to 2 seconds",
+ "signature": [
+  "Mechanical evolution",
+  "Toy-like 3D style",
+  "Satisfying engineering loops"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/NASLQiCebz4"
+}

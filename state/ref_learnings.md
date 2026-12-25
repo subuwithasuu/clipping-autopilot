@@ -1,22 +1,3 @@
-- [sound] (ref-tkj2S8AgjvQ) music: Background instrumental; sfx: Ambient street/court sounds; voice: Narrator voiceover
-- [hook] (ref-SyAeLp_QqFc) formula story_open_loop: character rides bike rival appears (immediate conflict setup)
-- [psychology] (ref-SyAeLp_QqFc) trigger nostalgia and betrayal; curiosity gap why partners split; open loop friendship turned rivalry; payoff end of reel; retention fast cuts split screen; shareable because business drama story
-- [script] (ref-SyAeLp_QqFc) hook conflict split question
-- [animation] (ref-SyAeLp_QqFc) easing: ['back.out', 'power2.inOut']; speed_ramps: fast to slow; transitions: whip pan wipe; kinetic_type: bold pop-in words
-- [graphics] (ref-SyAeLp_QqFc) layout: vertical split screen; type_treatment: bold caps outline; palette_mood: warm retro red accents; camera static digital zoom; captions centered bold colored text
-- [sound] (ref-SyAeLp_QqFc) music: upbeat dramatic instrumental; sfx: engine rev whoosh; voice: energetic Hindi-English narration
-- [hook] (ref-PvH9v5vo26A) formula shock_fact: Clay mom holds baby, T-Rex looms, fish on plate (Immediate danger visual plus clickbait title)
-- [psychology] (ref-PvH9v5vo26A) trigger Parental fear and shock; curiosity gap Title implies baby eaten; open loop Will the baby survive?; payoff Final seconds of clip; retention Split screen focus blur; shareable because Outrageous premise
-- [script] (ref-PvH9v5vo26A) Hook > Threat > Reaction > Payoff > Loop
-- [animation] (ref-PvH9v5vo26A) easing: ['power2.inOut', 'bounce.out']; speed_ramps: Fast cuts on reaction; transitions: Hard cuts, split screen wipe; kinetic_type: Pop in, shake on impact
-- [graphics] (ref-PvH9v5vo26A) layout: Vertical 9:16, center frame focus, blurred sides; type_treatment: Bold caps, emoji heavy; palette_mood: High contrast, neon green vs earth tones; camera Static center, zoom on reaction faces; captions Large white text with black outline, centered bottom
-- [sound] (ref-PvH9v5vo26A) music: Tense orchestral sting; sfx: Roar, crunch, crying; voice: Narrator or text-to-speech
-- [craft] (ref-PvH9v5vo26A) material Clay / plasticine; lighting Bright, even studio; stop-motion Slightly choppy frame rate; depth Foreground figures, green background
-- [hook] (ref-e41cM-RboPw) formula story_open_loop: Scared stick figure in spotlight, then mysterious keys appear. (Immediate visual conflict and unexplained objects.)
-- [psychology] (ref-e41cM-RboPw) trigger Fear and confusion; curiosity gap What happened on Jupiter?; open loop Incident details withheld until end; payoff Late in the video; retention Visual mystery and character reactions; shareable because Weird story worth discussing
-- [script] (ref-e41cM-RboPw) hook > mystery > reaction > reveal > loop
-- [animation] (ref-e41cM-RboPw) easing: ['Power2.easeInOut', 'Back.easeOut']; speed_ramps: Fast cuts between reactions; transitions: Hard cuts, quick zooms; kinetic_type: Words pop in sync with voice
-- [graphics] (ref-e41cM-RboPw) layout: Centered vertical composition, spotlight vignette; type_treatment: Hand-drawn, irregular baselines; palette_mood: Dark, high contrast, yellow accent; camera Static center, digital zoom punches; captions White bold with black outline, center aligned
 - [sound] (ref-e41cM-RboPw) music: Tense ambient drone; sfx: Key jingles, gasps; voice: Narrator storytelling
 - [hook] (ref-hoEMiLdrZeA) formula stakes: clay dog lunges toward infant figurine amid colorful floral background (threat to a vulnerable baby instantly triggers high anxiety and attention)
 - [psychology] (ref-hoEMiLdrZeA) trigger shock and protective instinct; curiosity gap will the dog actually harm the baby?; open loop unresolved tension between animal and infant; payoff late climax in final seconds; retention rapid clay-molding process reveals; shareable because extreme visual drama in miniature form
@@ -238,3 +219,22 @@
 - [animation] (ref-Op2HxwxmfvA) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: subtle slow-motion on impact frames; transitions: fast cuts matching audio beats; kinetic_type: word-by-word fade up with highlight color pop
 - [graphics] (ref-Op2HxwxmfvA) layout: centered 9:16 3D isometric view; type_treatment: bold clean sans-serif with subtle drop shadow; palette_mood: realistic nature tones contrasted with bright blue water; camera smooth orbital push-in tracking the water flow; captions centered bottom two-line minimal kinetic text
 - [sound] (ref-Op2HxwxmfvA) music: upbeat rhythmic electronic build; sfx: heavy water rushing and stone sliding crunches; voice: crisp professional AI narration
+- [hook] (ref-LZtXQOU2-9s) formula curiosity_gap: Excavator digging trench near tropical house with bold title overlay (Visual impossibility sparks instant curiosity)
+- [psychology] (ref-LZtXQOU2-9s) trigger Awe and wonder; curiosity gap How is a shark habitat built around a house?; open loop Will the excavation succeed?; payoff Near the end; retention Fast 3D build steps; shareable because Extreme luxury concept
+- [script] (ref-LZtXQOU2-9s) hook > process > reveal > payoff > loop
+- [animation] (ref-LZtXQOU2-9s) easing: ['power2.out', 'power1.inOut']; speed_ramps: ['1x to 2x fast forward during digging']; transitions: ['Direct cuts']; kinetic_type: ['Pop-in text with stroke']
+- [graphics] (ref-LZtXQOU2-9s) layout: 9:16 vertical 3D animation; type_treatment: Centered bold caption with outline; palette_mood: Vibrant, tropical, cinematic; camera Dynamic drone orbit and tracking shots; captions Centered white text with black outline
+- [sound] (ref-LZtXQOU2-9s) music: Upbeat adventurous track; sfx: ['Digging sounds', 'Water splashes']; voice: Engaging AI narrator
+- [hook] (ref-NASLQiCebz4) formula curiosity_gap: Wooden puppet pulling a primitive cart through dusty environment with upbeat sound (Immediate visual storytelling hooks viewer into mechanical history)
+- [psychology] (ref-NASLQiCebz4) trigger Fascinated nostalgia; curiosity gap How did primitive carts evolve into modern steering?; open loop Showing the bullock cart before explaining mechanics; payoff At 8 seconds when steering mechanism is revealed; retention Fast 3D animation cuts and dynamic camera angles; shareable because Visually satisfying mechanical engineering evolution
+- [script] (ref-NASLQiCebz4) hook > problem > evolution > mechanism > payoff > loop
+- [animation] (ref-NASLQiCebz4) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Fast zoom on wheel impact; transitions: Whip pan and match cuts; kinetic_type: Pop-in subtitles with bounce
+- [graphics] (ref-NASLQiCebz4) layout: Centered 3D model framing with bottom captions; type_treatment: Bold yellow sans-serif with subtle drop shadow; palette_mood: Warm earthy vintage technical aesthetic; camera Dynamic orbits, macro wheel zooms, and smooth tracking shots; captions Word-by-word highlight in bright yellow on lower third
+- [sound] (ref-NASLQiCebz4) music: Upbeat quirky instrumental background track; sfx: Wooden creaks and mechanical clanks; voice: Clear energetic Hindi voiceover narration
+- [craft] (ref-NASLQiCebz4) material Wooden toy and claymation aesthetic; lighting Warm directional studio lighting with soft shadows; stop-motion Slight jitter on puppet movements; depth Shallow depth of field focusing on mechanism
+- [hook] (ref-boia8EwHP-U) formula curiosity_gap: A man mocks a firefighter in front of a station while flames glow nearby. (Instantly establishes conflict and unlikeable protagonist.)
+- [psychology] (ref-boia8EwHP-U) trigger Schadenfreude and instant karma; curiosity gap When will the arrogant neighbor face consequences?; open loop Will the arrogant man learn his lesson before it's too late?; payoff At the final second when karma strikes; retention Fast visual escalation of the fire crisis; shareable because Satisfying instant karma narrative
+- [script] (ref-boia8EwHP-U) hook > mockery > escalation > crisis > karma payoff
+- [animation] (ref-boia8EwHP-U) easing: ['power2.inOut', 'bounce.out']; speed_ramps: Constant medium pace with fast impact punches; transitions: Hard cuts and vertical pans; kinetic_type: Comic speech bubbles popping in
+- [graphics] (ref-boia8EwHP-U) layout: Vertical stacked apartment cutaway view; type_treatment: Bold white sans-serif in black speech bubbles; palette_mood: Dark moody blue contrasted with intense fiery orange; camera Vertical tracking shots and quick vertical pans; captions Comic-style speech bubbles with high contrast text
+- [sound] (ref-boia8EwHP-U) music: Suspenseful building tension drone; sfx: Crackle of fire, comedic laugh, heavy footsteps; voice: Narrator voiceover with dramatic storytelling cadence
