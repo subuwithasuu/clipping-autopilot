@@ -1523,6 +1523,14 @@
    "next_action": "animation: fix Replace generic stock backgrounds with fast-paced Minecraft gameplay footage and implement 'pop-in' kinetic typography a",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-25T08:02+00:00",
+   "stage": "early_signals",
+   "result": "6 clips, median watch 16%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
   }
  ],
  "weights": {
