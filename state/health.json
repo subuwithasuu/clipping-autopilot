@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-25T12:01+00:00",
+ "checked": "2026-12-25T13:37+00:00",
  "where": "github",
  "ok": false,
  "issues": [
@@ -35,15 +35,8 @@
    "id": "scout-stale",
    "who": "you",
    "title": "Campaign scout has not produced a ranking for over 36 hours",
-   "detail": "newest ranking is 36 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
+   "detail": "newest ranking is 38 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
    "fix": "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked"
-  },
-  {
-   "id": "ig-trends-stale",
-   "who": "auto",
-   "title": "Instagram trend pass has not run for 9856 days",
-   "detail": "state/ig_status.json is old: scripts/ig_trends.py is not running on the Mac (mac_helper step ig_trends)",
-   "fix": "Mac helper must be open in the window; check ~/Library/Logs/clipping-helper.log for ig_trends lines"
   }
  ]
 }
