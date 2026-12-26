@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-25T12:36+00:00",
- "n_recipes": 199,
+ "generated": "2026-12-26T11:56+00:00",
+ "n_recipes": 205,
  "outliers_ranked": 40,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 148.46,
+   "weight": 151.1,
    "example": "Airplane engine falls off, text asks who pulls the plane with timer"
   },
   {
    "item": "story_open_loop",
-   "weight": 90.52,
-   "example": "two cliffs appear, text SAME DREAM pops, figures enter"
+   "weight": 104.76,
+   "example": "Crowd of identical stick figures marching in dark uniform rhythm."
   },
   {
    "item": "direct_question",
@@ -24,20 +24,20 @@
    "example": "red hospital voiceover danger"
   },
   {
-   "item": "secret_reveal",
-   "weight": 11.43,
-   "example": "Satellite zoom into parking lot"
+   "item": "contrarian",
+   "weight": 9.0,
+   "example": "Finger touches screen lightly while pen presses hard with text overlay"
   },
   {
-   "item": "shock_fact",
-   "weight": 11.38,
-   "example": "Blade in fire hotter than melting point"
+   "item": "bold_claim",
+   "weight": 8.0,
+   "example": "speaker talking over playing ad footage"
   }
  ],
  "script_structures": [
   {
    "item": "hook > action > escalation > climax > loop",
-   "weight": 9.84
+   "weight": 11.84
   },
   {
    "item": "hook > action > escalation > resolution > loop",
@@ -63,11 +63,11 @@
  "animation": [
   {
    "item": "Hard cuts",
-   "weight": 41.46
+   "weight": 37.07
   },
   {
    "item": "None",
-   "weight": 38.57
+   "weight": 34.08
   },
   {
    "item": "none",
@@ -88,14 +88,6 @@
  ],
  "format": [
   {
-   "item": "Center vertical",
-   "weight": 10.11
-  },
-  {
-   "item": "animated_explainer_story",
-   "weight": 9.89
-  },
-  {
    "item": "Vertical 9:16 centered tabletop diorama",
    "weight": 9.77
   },
@@ -110,6 +102,14 @@
   {
    "item": "centered vertical miniature diorama",
    "weight": 6.13
+  },
+  {
+   "item": "[\"minimalist title overlay\"]",
+   "weight": 6.13
+  },
+  {
+   "item": "centered",
+   "weight": 5.87
   }
  ],
  "pace": [
@@ -122,12 +122,12 @@
    "weight": 10.53
   },
   {
-   "item": "Fast cut rhythm",
-   "weight": 10.02
+   "item": "fast cut rhythm",
+   "weight": 8.55
   },
   {
-   "item": "fast cut rhythm",
-   "weight": 7.55
+   "item": "rapid cuts",
+   "weight": 6.27
   }
  ],
  "craft": [
@@ -152,7 +152,7 @@
    },
    {
     "item": "Amusement",
-    "weight": 9.38
+    "weight": 9.94
    },
    {
     "item": "fascination",
@@ -218,7 +218,7 @@
   "social_proof": [
    {
     "item": "High view count",
-    "weight": 28.37
+    "weight": 24.43
    },
    {
     "item": "viral view count",
@@ -245,13 +245,13 @@
   ]
  },
  "rules": [
-  "Structure every reel with a hook, action, escalation, climax, and loop to maximize seamless retention and replay value.",
-  "Execute rapid hard cuts synchronized to a fast rhythm to maintain high visual engagement throughout the clip.",
-  "Frame all content within a centered vertical 9:16 layout using miniature diorama aesthetics to optimize mobile viewing.",
-  "Open every script with an extreme curiosity gap or story open loop, such as an impossible scenario with a timer, to immediately halt scrolli",
-  "Trigger compulsive viewer retention by deliberately establishing an open loop or unresolved tension that resolves only in the final seconds ",
-  "Leverage high-contrast visual drama or satisfying rapid-assembly craft processes like clay-molding to spike involuntary fascination.",
-  "Target core psychological triggers like curiosity and relatable pain points to drive high view velocity and shareability on small channels.",
-  "Maximize cognitive investment by pairing high-stakes narrative questions with rapid pacing, ensuring zero dead air between visual beats."
+  "Open with a curiosity-gap question or bold claim.",
+  "Use hard cuts every 0.5\u20131.5 seconds to reset attention.",
+  "Keep vertical 9:16 centered frame with subject in middle third.",
+  "Structure hook > tension > payoff > loop, payoff at end.",
+  "Withhold the outcome until the final frame to force rewatch.",
+  "State one exact number in the hook, then delay its meaning.",
+  "Frame loss as your identity loses X if skipped.",
+  "End with unresolved tension so viewers loop to find closure."
  ]
 }
