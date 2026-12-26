@@ -1,14 +1,14 @@
 {
- "at": "2026-12-26T17:28+00:00",
+ "at": "2026-12-26T17:59+00:00",
  "results": {
   "pull": "ok",
-  "kick": "tick fresh (0.4 h)",
+  "kick": "tick fresh (0.3 h)",
   "blockers": "no blockers",
   "power": "charging (80%)",
   "ref_fetch": "ref_intake fetch: 0 file(s) into state/ref_inbox",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
   "discover": "read today already",
-  "new_campaign_rules": "22:57:50 0 new campaign(s) set up",
+  "new_campaign_rules": "23:28:44 0 new campaign(s) set up",
   "ig_trends": "done this week",
   "yt_audience": "done today",
   "keepalive": "done this week",

@@ -1,157 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-06T13:55+00:00",
-   "stage": "score",
-   "result": "growth_20261206-1349 animation score 5.75/10 (weakest: composition)",
-   "next_action": "animation: fix Incorporate persistent animated data visualizations and smooth 3D spatial camera movement to replace the static center f",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48465473577"
-  },
-  {
-   "at": "2026-12-06T14:01+00:00",
-   "stage": "score",
-   "result": "ab_off animation score 5.5/10 (weakest: motion)",
-   "next_action": "animation: fix Remove the redundant subtitle line at the bottom to clean up composition and add smooth text entrance/exit keyframe anim",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48465473577"
-  },
-  {
-   "at": "2026-12-06T14:11+00:00",
-   "stage": "score",
-   "result": "ab_on animation score 5.25/10 (weakest: motion)",
-   "next_action": "animation: fix Remove the redundant bottom caption box and animate the central text with dynamic scaling or vector paths.",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48465473577"
-  },
-  {
-   "at": "2026-12-06T17:01+00:00",
-   "stage": "publish",
-   "result": "posted growth_20261203-1632 (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-06T17:33+00:00",
-   "stage": "score",
-   "result": "ab_off animation score 5.25/10 (weakest: motion)",
-   "next_action": "animation: fix Incorporate animated vector path lines or progressive 3D depth elements in the background to break up the static text-ca",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48465473577"
-  },
-  {
-   "at": "2026-12-06T17:45+00:00",
-   "stage": "score",
-   "result": "ab_on animation score 6.0/10 (weakest: motion)",
-   "next_action": "animation: fix Replace static text cards with dynamic, expanding 3D layouts or a neon count-up counter when mentioning the 'limit of th",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48465473577"
-  },
-  {
-   "at": "2026-12-06T18:33+00:00",
-   "stage": "publish",
-   "result": "posted growth_20261205-1459 (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-10T03:28+00:00",
-   "stage": "outlier",
-   "result": "3 new outlier recipe(s)",
-   "next_action": "style: favour the fresh ref recipes",
-   "to": "style",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-10T03:53+00:00",
-   "stage": "score",
-   "result": "ab_off animation score 7.0/10 (weakest: legibility)",
-   "next_action": "animation: fix Remove the redundant scrolling subtitle track at the bottom of the screen to eliminate overlapping text and clean up leg",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48468835530"
-  },
-  {
-   "at": "2026-12-10T04:02+00:00",
-   "stage": "score",
-   "result": "ab_on animation score 5.0/10 (weakest: motion)",
-   "next_action": "animation: fix Incorporate fast-paced zoom transitions and dynamic 3D depth scaling to break up the static card-like feel.",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48468835530"
-  },
-  {
-   "at": "2026-12-10T04:10+00:00",
-   "stage": "skip",
-   "result": "growth reel built nothing (run 48468835530)",
-   "next_action": "diagnose read the job summary",
-   "to": "diagnose",
-   "done": false
-  },
-  {
-   "at": "2026-12-10T04:20+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0412 animation score 4.5/10 (weakest: motion)",
-   "next_action": "animation: fix Consolidate text layers into a single centered kinetic typography track using bold white caps with power2.out easing.",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48471236499"
-  },
-  {
-   "at": "2026-12-10T04:20+00:00",
-   "stage": "produce",
-   "result": "growth reel growth_20261210-0412",
-   "next_action": "publish: post in a US window",
-   "to": "publish",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-10T04:28+00:00",
-   "stage": "skip",
-   "result": "growth reel built nothing (run 48471236499)",
-   "next_action": "diagnose read the job summary",
-   "to": "diagnose",
-   "done": false
-  },
-  {
-   "at": "2026-12-10T04:48+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0442 animation score 8.0/10 (weakest: motion)",
-   "next_action": "animation: fix Incorporate more dynamic 3D scaling or animated vector elements to increase visual variety and prevent the layout from f",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48476486479"
-  },
-  {
-   "at": "2026-12-10T04:48+00:00",
-   "stage": "produce",
-   "result": "growth reel growth_20261210-0442",
-   "next_action": "publish: post in a US window",
-   "to": "publish",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-10T05:03+00:00",
-   "stage": "score",
-   "result": "ab_off animation score 7.0/10 (weakest: motion)",
-   "next_action": "animation: fix Add dynamic scaling or subtle particle effects to the background and introduce smooth easing transitions between text li",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48478421928"
-  },
-  {
    "at": "2026-12-10T05:11+00:00",
    "stage": "score",
    "result": "ab_on animation score 7.0/10 (weakest: motion)",
@@ -1728,6 +1577,142 @@
   },
   {
    "at": "2026-12-26T17:22+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:43+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:47+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:48+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:48+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:49+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:49+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:49+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:49+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:49+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:49+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:49+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:50+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:54+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:54+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:54+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:54+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T17:54+00:00",
    "stage": "publish",
    "result": "posted one (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
