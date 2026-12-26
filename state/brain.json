@@ -1584,6 +1584,14 @@
    "next_action": "animation: fix Incorporate more dynamic 3D camera zoom or parallax depth to match top outlier motion standards.",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-26T08:47+00:00",
+   "stage": "early_signals",
+   "result": "6 clips, median watch 16%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
   }
  ],
  "weights": {
