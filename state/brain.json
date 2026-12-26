@@ -1653,6 +1653,14 @@
    "next_action": "animation: fix Increase contrast and size consistency of the bottom captions relative to the main headline text to unify hierarchy.",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-26T12:00+00:00",
+   "stage": "early_signals",
+   "result": "6 clips, median watch 16%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
   }
  ],
  "weights": {
