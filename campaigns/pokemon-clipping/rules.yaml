@@ -42,7 +42,7 @@ platforms_allowed:
 - Instagram
 - YouTube
 workflow:
-  drafts_need_preapproval: true
+  drafts_need_preapproval: false
   submit_link_after_posting: true
 audience:
   target: US / tier-1 viewers
