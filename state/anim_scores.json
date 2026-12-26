@@ -1600,5 +1600,23 @@
   },
   "fix": "Incorporate more dynamic 3D camera zoom or parallax depth to match top outlier motion standards.",
   "ref": "ref-UjXxWtYbz3c"
+ },
+ {
+  "id": "growth_20261226-1008",
+  "style": "ref-Dd5k6mwToFt",
+  "at": "2026-12-26T10:28+00:00",
+  "motion": 7.0,
+  "legibility": 6.0,
+  "composition": 5.0,
+  "polish": 6.0,
+  "total": 6.0,
+  "reasons": {
+   "motion": "Rapid hard cuts between background plates and 3D graphic elements create good pacing, but motion within individual frames is relatively static.",
+   "legibility": "Main titles are readable, but bottom captions feature overlapping or poorly aligned highlight boxes (e.g. purple pill on tiny text) against busy video backgrounds.",
+   "composition": "Inconsistent framing; background plates vary wildly in tone and color grading, and text placement competes with background details.",
+   "polish": "The color grading across background clips is disjointed (magenta, green, night sky), and caption rendering looks like an automated template rather than bespoke design."
+  },
+  "fix": "Unify the background color palette and standardize caption placement with solid contrast containers to eliminate visual clutter.",
+  "ref": "ref-Dd5k6mwToFt"
  }
 ]

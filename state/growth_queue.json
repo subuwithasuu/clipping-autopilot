@@ -1330,5 +1330,66 @@
    "instagram": "https://www.instagram.com/reel/DhSogWAgZve/",
    "facebook": "https://www.facebook.com/reel/1701138141647093"
   }
+ },
+ {
+  "id": "growth_20261226-1008",
+  "topic": "Chipotle Burrito Bowl Margin Math",
+  "hook": "Chipotle made seventy percent margins in 2023",
+  "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261226-1008/reel.mp4",
+  "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261226-1008/caption.txt",
+  "status": "ready",
+  "created": "20261226-1008",
+  "style": "ref-Dd5k6mwToFt",
+  "segments": [
+   {
+    "t": 0.0,
+    "end": 1.7,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 1.7,
+    "end": 4.0,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 4.0,
+    "end": 6.98,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 6.98,
+    "end": 10.24,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 10.24,
+    "end": 12.86,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 12.86,
+    "end": 15.94,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 15.94,
+    "end": 18.54,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 18.54,
+    "end": 21.44,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 21.44,
+    "end": 24.66,
+    "layout": "kinetic_text"
+   }
+  ],
+  "face_share": 0.0,
+  "look": "clean_blue",
+  "caption": "Small add-ons create massive gross margin leaps when priced for high perceived value.\n\nFollow @scalemindsetdaily for one business idea a day.\n\n#businessmath #pricingstrategy #chipotle #profitmargins #mindset\n\nMusic: Hip-Hop 2 by Deff Syndicate (Jamendo), CC BY",
+  "uploaded": true
  }
 ]

@@ -1559,7 +1559,8 @@
    "result": "growth_20261214-2000 animation score 6.5/10 (weakest: legibility)",
    "next_action": "animation: fix ",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51932367165"
   },
   {
    "at": "2026-12-25T12:37+00:00",
@@ -1567,7 +1568,8 @@
    "result": "growth_20261216-1429 animation score 6.5/10 (weakest: legibility)",
    "next_action": "animation: fix Increase contrast behind top-level text and unify caption styling into a single clean line to improve legibility.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51932367165"
   },
   {
    "at": "2026-12-25T12:37+00:00",
@@ -1575,7 +1577,8 @@
    "result": "growth_20261222-1036 animation score 5.5/10 (weakest: legibility)",
    "next_action": "animation: fix Remove the redundant secondary caption track at the bottom to clean up the layout and improve overall legibility.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51932367165"
   },
   {
    "at": "2026-12-25T12:37+00:00",
@@ -1583,7 +1586,8 @@
    "result": "growth_20261223-1011 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Incorporate more dynamic 3D camera zoom or parallax depth to match top outlier motion standards.",
    "to": "produce",
-   "done": false
+   "done": true,
+   "closed_by": "growth run 51932367165"
   },
   {
    "at": "2026-12-26T08:47+00:00",
@@ -1591,6 +1595,22 @@
    "result": "6 clips, median watch 16%; looks nudged {}",
    "next_action": "diagnose weak clips (review3) and tell the picker",
    "to": "diagnose",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T10:28+00:00",
+   "stage": "score",
+   "result": "growth_20261226-1008 animation score 6.0/10 (weakest: composition)",
+   "next_action": "animation: fix Unify the background color palette and standardize caption placement with solid contrast containers to eliminate visual ",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T10:28+00:00",
+   "stage": "produce",
+   "result": "growth reel growth_20261226-1008",
+   "next_action": "publish: post in a US window",
+   "to": "publish",
    "done": false
   }
  ],
