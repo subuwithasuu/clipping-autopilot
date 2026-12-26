@@ -1,22 +1,3 @@
-- [animation] (ref-oGPWhj7I2Kg) easing: ['power2.out']; speed_ramps: None; transitions: Hard cuts; kinetic_type: Word-by-word highlight pop
-- [graphics] (ref-oGPWhj7I2Kg) layout: Vertical 9:16 split video with blurred background fill and top branding; type_treatment: Bold sans-serif with yellow active word highlight; palette_mood: High contrast serious debate; camera Static locked-off two-shot split; captions Centered bottom-third, capitalized yellow highlights
-- [sound] (ref-oGPWhj7I2Kg) music: Subtle tension underscore; sfx: Minimalist pop on word highlights; voice: Clear dialogue audio from live mic
-- [hook] (ref-xmIFF9ah5hY) formula bold_claim: Creator speaks while classic ad plays above in split screen (combines authoritative commentary with recognizable nostalgic visual)
-- [psychology] (ref-xmIFF9ah5hY) trigger nostalgia and awe; curiosity gap why this ad is legendary; open loop discovering the ad's hidden meaning; payoff at final clip reveal; retention split-screen talking head and classic footage; shareable because celebrates iconic advertising history
-- [script] (ref-xmIFF9ah5hY) hook > context > breakdown > payoff > CTA
-- [animation] (ref-xmIFF9ah5hY) easing: ['power2.out']; speed_ramps: ['1x to 1.5x cuts']; transitions: ['hard cuts', 'smooth push in']; kinetic_type: ['fade in', 'slide up']
-- [graphics] (ref-xmIFF9ah5hY) layout: vertical split screen top and bottom; type_treatment: bold centered headline with emoji; palette_mood: warm nostalgic archival; camera static tripod medium shot bottom, archival footage top; captions minimal white text with yellow accent
-- [sound] (ref-xmIFF9ah5hY) music: upbeat lo-fi instrumental beat; sfx: whoosh on cuts; voice: energetic conversational male narrator
-- [hook] (ref-W_jwWUnCaA0) formula story_open_loop: Hands sculpting a menacing clay snake confronting a mother dinosaur and baby (Visual stakes are instantly established with tactile sculpting action)
-- [psychology] (ref-W_jwWUnCaA0) trigger Protective rage; curiosity gap How will the dinosaur fight back?; open loop Snake attacks the baby; payoff Climactic fiery revenge at the end; retention Fast transformation loops and visual threats; shareable because Satisfying stop-motion craft appeal
-- [script] (ref-W_jwWUnCaA0) setup > threat > conflict > climax > resolution
-- [animation] (ref-W_jwWUnCaA0) easing: ['power2.out']; speed_ramps: Time-lapse sculpting mixed with real-time stop motion; transitions: Hard jump cuts between sculpting stages; kinetic_type: None
-- [graphics] (ref-W_jwWUnCaA0) layout: Vertical 9:16 overhead craft table view; type_treatment: None; palette_mood: Playful and earthy craft workshop; camera Static overhead tripod shot; captions None
-- [sound] (ref-W_jwWUnCaA0) music: Upbeat quirky comedic percussion; sfx: Squelching clay sounds and cartoon roars; voice: None
-- [craft] (ref-W_jwWUnCaA0) material Modeling clay and plasticine; lighting Bright diffused tabletop studio lighting; stop-motion Handmade frame-by-frame animation; depth Shallow depth of field with blurred floral background
-- [hook] (ref-dFfirYSzgKo) formula story_open_loop: Monkey grabs lychee fruit from clay tree while boy aims bow (establishes immediate conflict and narrative tension)
-- [psychology] (ref-dFfirYSzgKo) trigger nostalgic amusement; curiosity gap what happens when the monkey steals?; open loop will the arrow hit the target?; payoff at 4.5 seconds; retention fast character animation changes; shareable because relatable playful storytelling
-- [script] (ref-dFfirYSzgKo) hook > action > escalation > climax > loop
 - [animation] (ref-dFfirYSzgKo) easing: ['power1.inOut', 'bounce.out']; speed_ramps: constant stop-motion frame rate; transitions: jump cuts between sculpted states; kinetic_type: none
 - [graphics] (ref-dFfirYSzgKo) layout: centered diorama view; type_treatment: minimalist title card; palette_mood: vibrant craft workshop; camera static tripod macro shot; captions bold outlined title overlay
 - [sound] (ref-dFfirYSzgKo) music: upbeat whimsical instrumental; sfx: clay squishes and arrow twangs; voice: none
@@ -238,3 +219,22 @@
 - [animation] (ref-p6TSdiLTxJw) easing: ['power2.out']; speed_ramps: ['1x to 1.5x transitions']; transitions: ['hard cuts']; kinetic_type: ['fade up']
 - [graphics] (ref-p6TSdiLTxJw) layout: vertical split screen; type_treatment: minimal centered serif subtitles; palette_mood: professional documentary style; camera static lower framing with moving b-roll upper frame; captions centered white serif box subtitles
 - [sound] (ref-p6TSdiLTxJw) music: subtle ambient background track; sfx: wooshes on cuts; voice: clear spoken dialogue
+- [hook] (ref-zU-Hk0__Bno) formula curiosity_gap: Hand setting up miniature clay scene with mother figure (Establishes physical craft curiosity immediately)
+- [psychology] (ref-zU-Hk0__Bno) trigger Shock and suspense; curiosity gap What will the giant ant do?; open loop Will the mother escape?; payoff Second 3 giant reveal; retention Fast hand interaction cuts; shareable because Absurd clay monster premise
+- [script] (ref-zU-Hk0__Bno) hook > setup > threat > climax > loop
+- [animation] (ref-zU-Hk0__Bno) easing: ['power2.inOut']; speed_ramps: ['1.2x to 0.8x drop on reveal']; transitions: ['Hard cuts']; kinetic_type: ['Pop-in text']
+- [graphics] (ref-zU-Hk0__Bno) layout: Centered vertical diorama; type_treatment: Bold outline captions; palette_mood: Playful yet tense; camera Fixed macro tripod; captions Yellow highlighted keywords
+- [sound] (ref-zU-Hk0__Bno) music: Tense cinematic strings; sfx: Monster growl and pop; voice: None
+- [craft] (ref-zU-Hk0__Bno) material Modeling clay; lighting Bright tabletop studio; stop-motion Handmade articulated puppets; depth Shallow depth of field
+- [hook] (ref--r5-_OpyzLE) formula story_open_loop: Crowd of identical stick figures marching in dark uniform rhythm. (Immediate visual contrast breaks pattern recognition and sparks instant curiosity.)
+- [psychology] (ref--r5-_OpyzLE) trigger Defiance and individuality; curiosity gap Why is this one figure removing their helmet?; open loop Will the lone dissenter face punishment or freedom?; payoff Climax at second four with the helmet removal; retention Fast motion tracking and rising tension music; shareable because Represents anti-conformity and personal empowerment
+- [script] (ref--r5-_OpyzLE) hook > escalation > climax > loop
+- [animation] (ref--r5-_OpyzLE) easing: ['power2.inOut', 'expo.out']; speed_ramps: Constant forward march with sudden focal zoom; transitions: Hard cuts matched to marching steps; kinetic_type: Static centered bold header text
+- [graphics] (ref--r5-_OpyzLE) layout: Centered character with marching crowd framing; type_treatment: Clean sans-serif upper case with dark drop shadow; palette_mood: Dystopian, cold, and tense; camera Locked-off wide shot tracking center white figure; captions Minimal top-aligned bold title card
+- [sound] (ref--r5-_OpyzLE) music: Low bass synth drone building into cinematic drums; sfx: Heavy metallic footsteps and helmet latch click; voice: None
+- [hook] (ref-e3gk-DU3ToE) formula story_open_loop: Animated farmer character holding a torch in a field with bold Hindi captions (Visual tension with fire and intense character expression)
+- [psychology] (ref-e3gk-DU3ToE) trigger Amusement; curiosity gap What is the smart farmer's trick?; open loop Will the plan succeed?; payoff At final beat; retention Fast character expression shifts; shareable because Clever story arc
+- [script] (ref-e3gk-DU3ToE) hook > problem > strategy > payoff > loop
+- [animation] (ref-e3gk-DU3ToE) easing: ['power2.out']; speed_ramps: ['standard']; transitions: ['hard cuts']; kinetic_type: pop-in words with stroke
+- [graphics] (ref-e3gk-DU3ToE) layout: centered animated character on 3D farm environment; type_treatment: bold outlined captions bottom center; palette_mood: vibrant storybook; camera static wide with occasional punch-ins; captions animated multi-word highlight in white with black stroke
+- [sound] (ref-e3gk-DU3ToE) music: upbeat quirky folk; sfx: whooshes and pops; voice: expressive male narration

@@ -19,7 +19,8 @@
   "views": 1030736,
   "title": "Secret 10 Story Building under my House #engineering #3danimation",
   "niche": "3D animated explainer",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "6rNkFGbzBd4": {
   "outlier": 2344.8,
@@ -123,7 +124,8 @@
   "views": 4338455,
   "title": "Toy Story 5 Woody and Jessie Cardboard Flip Puzzle Game",
   "niche": "paper craft animation",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "wrmoB0CdqKg": {
   "outlier": 4487.7,
@@ -210,7 +212,8 @@
   "views": 4958058,
   "title": "Tiny Ant Drives Giant Elephant Crazy! \ud83d\ude31\ud83d\udc1c | Clay Animation\u201d#shorts",
   "niche": "claymation stop motion short",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "lUtEldyVt44": {
   "outlier": 22386.9,
@@ -396,6 +399,27 @@
   "views": 2002642,
   "title": "He Laughed at the Firefighter. Then His Building Caught Fire.",
   "niche": "stick figure animation story",
+  "ok": true
+ },
+ "zU-Hk0__Bno": {
+  "outlier": 13451.2,
+  "views": 3666887,
+  "title": "Giant Ant Attacks Mother! \ud83d\ude31\ud83d\udc1c\ud83d\udc94 #Shorts #Viral #AIAnimation",
+  "niche": "claymation stop motion short",
+  "ok": true
+ },
+ "-r5-_OpyzLE": {
+  "outlier": 9359.1,
+  "views": 3948877,
+  "title": "Everyone marched to the edge. One took off the helmet. \u2694\ufe0f #Mindset #Discipline #shorts",
+  "niche": "stick figure animation story",
+  "ok": true
+ },
+ "e3gk-DU3ToE": {
+  "outlier": 8625.3,
+  "views": 2488220,
+  "title": "Smart Farmer Wins",
+  "niche": "animated story time shorts",
   "ok": true
  }
 }

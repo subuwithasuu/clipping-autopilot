@@ -1,0 +1,74 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement",
+  "curiosity_gap": "What is the smart farmer's trick?",
+  "open_loop": "Will the plan succeed?",
+  "payoff_timing": "At final beat",
+  "retention_mechanics": "Fast character expression shifts",
+  "social_proof": "High view count",
+  "shareable_because": "Clever story arc"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Animated farmer character holding a torch in a field with bold Hindi captions",
+  "why": "Visual tension with fire and intense character expression"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "standard"
+  ],
+  "transitions": [
+   "hard cuts"
+  ],
+  "kinetic_type": "pop-in words with stroke"
+ },
+ "graphics": {
+  "layout": "centered animated character on 3D farm environment",
+  "type_treatment": "bold outlined captions bottom center",
+  "palette_mood": "vibrant storybook"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital 2D on 3D",
+  "lighting": "daylight",
+  "stop_motion_feel": false,
+  "depth": "parallax"
+ },
+ "sound": {
+  "music": "upbeat quirky folk",
+  "sfx": "whooshes and pops",
+  "voice": "expressive male narration"
+ },
+ "script_structure": "hook > problem > strategy > payoff > loop",
+ "camera": "static wide with occasional punch-ins",
+ "caption_style": "animated multi-word highlight in white with black stroke",
+ "id": "ref-e3gk-DU3ToE",
+ "name": "Smart Farmer Wins",
+ "colors": {
+  "bg": "#87CEEB",
+  "accent": "#FF4500",
+  "text": "#FFFFFF",
+  "extra": [
+   "#228B22",
+   "#8B4513",
+   "#FFD700"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "fast cuts every 1.5 seconds",
+ "signature": [
+  "expressive cartoon",
+  "folk music",
+  "moral story"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/e3gk-DU3ToE"
+}

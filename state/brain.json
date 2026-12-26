@@ -1613,6 +1613,14 @@
    "to": "publish",
    "done": true,
    "closed_by": "unknown"
+  },
+  {
+   "at": "2026-12-26T11:37+00:00",
+   "stage": "outlier",
+   "result": "3 new outlier recipe(s)",
+   "next_action": "style: favour the fresh ref recipes",
+   "to": "style",
+   "done": false
   }
  ],
  "weights": {

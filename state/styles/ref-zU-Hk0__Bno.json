@@ -1,0 +1,76 @@
+{
+ "psychology": {
+  "emotional_trigger": "Shock and suspense",
+  "curiosity_gap": "What will the giant ant do?",
+  "open_loop": "Will the mother escape?",
+  "payoff_timing": "Second 3 giant reveal",
+  "retention_mechanics": "Fast hand interaction cuts",
+  "social_proof": "Viral view velocity",
+  "shareable_because": "Absurd clay monster premise"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Hand setting up miniature clay scene with mother figure",
+  "why": "Establishes physical craft curiosity immediately"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut"
+  ],
+  "speed_ramps": [
+   "1.2x to 0.8x drop on reveal"
+  ],
+  "transitions": [
+   "Hard cuts"
+  ],
+  "kinetic_type": [
+   "Pop-in text"
+  ]
+ },
+ "graphics": {
+  "layout": "Centered vertical diorama",
+  "type_treatment": "Bold outline captions",
+  "palette_mood": "Playful yet tense"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Modeling clay",
+  "lighting": "Bright tabletop studio",
+  "stop_motion_feel": "Handmade articulated puppets",
+  "depth": "Shallow depth of field"
+ },
+ "sound": {
+  "music": "Tense cinematic strings",
+  "sfx": "Monster growl and pop",
+  "voice": "None"
+ },
+ "script_structure": "hook > setup > threat > climax > loop",
+ "camera": "Fixed macro tripod",
+ "caption_style": "Yellow highlighted keywords",
+ "id": "ref-zU-Hk0__Bno",
+ "name": "Claymation Monster Attack",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#00C853",
+  "text": "#212121",
+  "extra": [
+   "#8D6E63",
+   "#FF9800",
+   "#795548"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut"
+ ],
+ "pace": "Fast cuts every 1.5 seconds",
+ "signature": [
+  "Claymation short",
+  "Miniature world",
+  "Monster attack"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/zU-Hk0__Bno"
+}

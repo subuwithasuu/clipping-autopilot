@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Defiance and individuality",
+  "curiosity_gap": "Why is this one figure removing their helmet?",
+  "open_loop": "Will the lone dissenter face punishment or freedom?",
+  "payoff_timing": "Climax at second four with the helmet removal",
+  "retention_mechanics": "Fast motion tracking and rising tension music",
+  "social_proof": "High view count signaling high emotional resonance",
+  "shareable_because": "Represents anti-conformity and personal empowerment"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Crowd of identical stick figures marching in dark uniform rhythm.",
+  "why": "Immediate visual contrast breaks pattern recognition and sparks instant curiosity."
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "expo.out"
+  ],
+  "speed_ramps": "Constant forward march with sudden focal zoom",
+  "transitions": "Hard cuts matched to marching steps",
+  "kinetic_type": "Static centered bold header text"
+ },
+ "graphics": {
+  "layout": "Centered character with marching crowd framing",
+  "type_treatment": "Clean sans-serif upper case with dark drop shadow",
+  "palette_mood": "Dystopian, cold, and tense"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D vector stick figures",
+  "lighting": "Cinematic rim lighting with glowing red visors",
+  "stop_motion_feel": false,
+  "depth": "Multi-plane parallax background with blurred foreground crowd"
+ },
+ "sound": {
+  "music": "Low bass synth drone building into cinematic drums",
+  "sfx": "Heavy metallic footsteps and helmet latch click",
+  "voice": "None"
+ },
+ "script_structure": "hook > escalation > climax > loop",
+ "camera": "Locked-off wide shot tracking center white figure",
+ "caption_style": "Minimal top-aligned bold title card",
+ "id": "ref--r5-_OpyzLE",
+ "name": "Rebel Stickman Army",
+ "colors": {
+  "bg": "#0B0E14",
+  "accent": "#E63946",
+  "text": "#FFFFFF",
+  "extra": [
+   "#457B9D",
+   "#1D3557"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "expo.out"
+ ],
+ "pace": "Rhythmic matching beat cuts",
+ "signature": [
+  "Centered lone hero",
+  "Red glowing visors",
+  "Dystopian marching crowd"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/-r5-_OpyzLE"
+}
