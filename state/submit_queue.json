@@ -9,10 +9,10 @@
    "facebook": "https://www.facebook.com/reel/1435931448730329"
   },
   "posted_at": "2026-12-03T14:20:00Z",
-  "status": "done",
+  "status": "expired",
   "submitted": {
-   "instagram": "exists",
-   "facebook": "exists"
+   "instagram": "error: refused by the site, booked as done by mistake (found 2026-12-26)",
+   "facebook": "error: refused by the site, booked as done by mistake (found 2026-12-26)"
   }
  },
  {
@@ -25,10 +25,10 @@
    "facebook": "https://www.facebook.com/reel/1513963444254571"
   },
   "posted_at": "2026-12-04T17:24:57Z",
-  "status": "done",
+  "status": "expired",
   "submitted": {
-   "instagram": "exists",
-   "facebook": "exists"
+   "instagram": "error: refused by the site, booked as done by mistake (found 2026-12-26)",
+   "facebook": "error: refused by the site, booked as done by mistake (found 2026-12-26)"
   }
  },
  {
@@ -41,10 +41,10 @@
    "facebook": "https://www.facebook.com/reel/1628932955099449"
   },
   "posted_at": "2026-12-04T22:50:31Z",
-  "status": "done",
+  "status": "expired",
   "submitted": {
-   "instagram": "exists",
-   "facebook": "exists"
+   "instagram": "error: refused by the site, booked as done by mistake (found 2026-12-26)",
+   "facebook": "error: refused by the site, booked as done by mistake (found 2026-12-26)"
   }
  },
  {
@@ -56,9 +56,9 @@
    "facebook": "https://www.facebook.com/reel/2271682560356755"
   },
   "posted_at": "2026-12-05T12:48:59Z",
-  "status": "done",
+  "status": "expired",
   "submitted": {
-   "facebook": "exists"
+   "facebook": "error: refused by the site, booked as done by mistake (found 2026-12-26)"
   }
  },
  {
@@ -70,9 +70,9 @@
    "facebook": "https://www.facebook.com/reel/1417091887162993"
   },
   "posted_at": "2026-12-05T13:21:40Z",
-  "status": "done",
+  "status": "expired",
   "submitted": {
-   "facebook": "exists"
+   "facebook": "error: refused by the site, booked as done by mistake (found 2026-12-26)"
   }
  },
  {
@@ -84,9 +84,9 @@
    "instagram": "https://www.instagram.com/reel/DgkgHZ_AdSJ/"
   },
   "posted_at": "2026-12-05T14:30:15Z",
-  "status": "done",
+  "status": "expired",
   "submitted": {
-   "instagram": "exists"
+   "instagram": "error: refused by the site, booked as done by mistake (found 2026-12-26)"
   }
  },
  {
@@ -98,9 +98,9 @@
    "instagram": "https://www.instagram.com/reel/Dgk0jRkROku/"
   },
   "posted_at": "2026-12-05T17:30:15Z",
-  "status": "done",
+  "status": "expired",
   "submitted": {
-   "instagram": "exists"
+   "instagram": "error: refused by the site, booked as done by mistake (found 2026-12-26)"
   }
  },
  {
@@ -144,9 +144,23 @@
   "posted_at": "2026-11-29T00:00:00Z",
   "status": "done",
   "submitted": {
-   "instagram": "exists",
-   "facebook": "exists",
-   "youtube": "exists"
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
   }
+ },
+ {
+  "id": "wojo_approved_1",
+  "campaign": "jason-wojo",
+  "hook": "",
+  "caption": "",
+  "links": {
+   "youtube": "https://youtube.com/shorts/ZvxRpwEkwt0",
+   "instagram": "https://www.instagram.com/scalemindsetdaily/reel/DhSogWAgZve/"
+  },
+  "posted_at": "2026-12-23T19:44:00Z",
+  "status": "expired",
+  "note": "approved draft, posted by hand, the link never arrived on the site (checked 2026-12-26)",
+  "submitted": {}
  }
 ]

@@ -1,16 +1,16 @@
 {
- "read": "2026-12-26T12:09+00:00",
+ "read": "2026-12-26T12:50+00:00",
  "campaigns": {
   "9c29c69c-e20d-4eb2-bb00-691b825df7eb": {
    "name": "Mobile Edtech App | $2.50 CPM Slideshows & Clips",
    "brand": "Peptides Academy",
    "budget": 1000.0,
-   "spent": 339.11,
+   "spent": 343.5,
    "open": true,
    "almost_full": false,
    "people": 9,
    "approved_clips": 31,
-   "views": 126060,
+   "views": 127650,
    "pay": {
     "instagram": [
      2.5,
@@ -36,18 +36,21 @@
    "draft_first": false,
    "show_audience": false,
    "bio_link": "https://peptidesacademy.co/?utm_source=contentrewards&utm_medium=ugc&utm_campaign=cr-test-1",
+   "topics": [
+    "online-course"
+   ],
    "rules": "Make one of these two formats. They are what gets views\nFormat 1, story to app. Open on a surprising peptide fact (for example the first drug in the Ozempic class came from Gila monster spit), tell the story in 30-60 s, show the Peptides Academy app near the start and end on that lesson\nFormat 2, Duolingo for peptides slideshow. 4-6 slides, slide 1 is your hook, the middle slides teach one thing with app screenshots, the last slide shows the app and your streak\nA dedicated account just for Peptides Academy posts is welcome, and no followers are needed to start\nFace videos are 15-45 s, vertical, in English, Spanish or Portuguese, with your face and voice\nHook in the first 2 seconds, for example I tried learning peptide science in 5 minutes a day\nEasy hook that works, Peptides Academy is like Duolingo for peptides\nBest topic right now is GLP-1s (semaglutide, tirzepatide, retatrutide). Most of our audience is 40 and over, so talk to them\nGLP-1 hooks that work, for example What nobody explains about how Ozempic actually works, or I finally understood the difference between semaglutide and tirzepatide\nFace videos and slideshows show the Peptides Academy app or website on screen for at least 3 seconds (a lesson, a quiz or your streak)\nShow the app near the beginning of the post, not only in the middle or at the end. The first 5 seconds of a video or slide 2 of a slideshow is best (new from Dec 22)\nEvery post needs a new story with a different angle. The same story reworded or with new photos gets rejected, but posting the same video on your other platforms is fine (new from Dec 22)\nUse a different real app screen in each post (new from Dec 22)\nPosts with under 0.5% likes per view get rejected, for example fewer than 5 likes on 1,000 views (new from Dec 22)\nKeep your post up. Deleted posts do not get paid (new from Dec 22)\nSay or show the name Peptides Academy in the video or caption\nUse the paid partnership label or #ad\nEducation only. No dosing, no how much to take, no where to buy\nNo claims that anything treats, cures or prevents a disease, and no medical advice\nYou can name the peptides the app has courses on (for example BPC-157, GHK-Cu, semaglutide), as things you are learning about\nNo before and after bodies, no injecting on camera\nNo AI voice spam, no bought views\nLink in bio is NOT required, even though it shows under requirements. You can skip it\nSlideshows go up as a Reel, Short or TikTok photo carousel, with your own text or voice. Ready-made slides and hooks are in the brand assets zip\nJoin the creator Discord for hooks, help and updates discord.gg/btx3uHRwEn\nThe app works in English, Spanish and Portuguese and we welcome Spanish and Portuguese speaking creators. Switch the app language to match your audience before you record (Profile, then Settings, then Language)"
   },
   "401f9458-d426-47fb-9f8f-83002a162cb5": {
    "name": "Jason Wojo Clipping | Coach & Mentor | Viral Clips",
    "brand": "Jason Wojo",
    "budget": 18400.0,
-   "spent": 17423.0,
+   "spent": 17441.31,
    "open": true,
    "almost_full": true,
    "people": 450,
    "approved_clips": 5419,
-   "views": 14988706,
+   "views": 15012102,
    "pay": {
     "tiktok": [
      1.0,
@@ -73,18 +76,21 @@
    "draft_first": true,
    "show_audience": false,
    "bio_link": "",
+   "topics": [
+    "coach-mentor"
+   ],
    "rules": "- Must tag @thejasonwojo in all posts and tag me too so I see it in my tags\n- must use the right branding and congruent fonts to what content you currently see on my instagram\n- editing must be very professional and stand out as we are B2B and need to make sure brand is congruent\n- do not post any clips that can hurt brand reputation ( I like cursing but don't have a clip with 10 curse words in it)\n- must target United States people with content - not international bot views ( if bots are found, refund will be required)\n- Videos must get at least 1000 views to be approved\n"
   },
   "079cf4a5-9629-4a7a-b4e8-ca33d5b40258": {
    "name": "Pokemon Clipping !",
    "brand": "Clipperazzi",
    "budget": 4600.0,
-   "spent": 2336.18,
+   "spent": 2337.0,
    "open": true,
    "almost_full": false,
    "people": 92,
    "approved_clips": 1003,
-   "views": 1649214,
+   "views": 1649706,
    "pay": {
     "tiktok": [
      1.5,
@@ -105,6 +111,9 @@
    "draft_first": false,
    "show_audience": false,
    "bio_link": "https://dub.sh/whatprice",
+   "topics": [
+    "mobile-app"
+   ],
    "rules": "Super easy campaign\nLog into live streams - find any raw cards being sold\nUse the app as it shows the real value of the card\nClip.Post. Earn."
   },
   "44d6e9e6-42b6-4ff3-b646-4e5a1395b601": {
@@ -137,6 +146,9 @@
    "draft_first": true,
    "show_audience": false,
    "bio_link": "",
+   "topics": [
+    "finance"
+   ],
    "rules": "Use a strong hook within the first 2 seconds of the video\nInclude on-screen text overlay: \"Download Parrot on iOS & Android\"\nHighlight key Shark Tank pitch moments\nMust tag @ParrotFinance in the caption\nMust include #ParrotPartner in the caption\nInclude clear, high-contrast burned-in subtitles on every video\nFormat videos in 9:16 vertical aspect ratio (1080x1920)\nNo raw unedited rips or low-resolution clips allowed\nCTA required in caption: \"Link in bio to download Parrot\"\nNo financial advice, stock recommendations, or earnings guarantees\nDo not name or tag Shark Tank or ABC in captions or on-screen text\nInclude direct app store link in bio: https://apps.apple.com/us/app/parrot-finance-easy-investing/id6448766645"
   },
   "27373fdf-e0f4-436e-a420-1102914639f4": {
@@ -169,6 +181,9 @@
    "draft_first": false,
    "show_audience": false,
    "bio_link": "",
+   "topics": [
+    "fashion"
+   ],
    "rules": "Hook in the first 2 seconds. Proven formats: iMessage prank to a parent. Dream Closet IRL (the Clueless computer), Nothing to Wear rescue\n\nSay or show \"Stylit\" in the video and write \"Stylit\" in the caption.\n\nIf any part is AI-generated, turn on the platform's AI label to avoid getting restricted.\n\nOriginal content only: no reposts, no fake reviews or testimonials, no competitor apps on screen.\n\nJoin our creator Discord for scripts, examples and coaching: https://discord.gg/eEgW54zdKD"
   },
   "72dee9ef-6d23-46b4-b3d7-f5ff07e0a741": {
@@ -201,18 +216,21 @@
    "draft_first": false,
    "show_audience": false,
    "bio_link": "",
+   "topics": [
+    "technology"
+   ],
    "rules": "Create a talking-head video showing how WayinVideo and Content Rewards work together: discover campaigns, create clips, publish, and submit for rewards. Clearly demonstrate both platforms’ value. Ask viewers to comment a keyword, then send a DM containing your own referral links for both platforms. 40% T1 Audience is required."
   },
   "188c3e39-7850-4896-94df-e7a5be0cfec3": {
    "name": "Boxabl Official Clipping",
    "brand": "Clip Farm",
    "budget": 120065.95,
-   "spent": 32068.33,
+   "spent": 32070.5,
    "open": true,
    "almost_full": false,
    "people": 1059,
    "approved_clips": 5027,
-   "views": 49314051,
+   "views": 49317343,
    "pay": {
     "youtube": [
      1.0,
@@ -238,6 +256,9 @@
    "draft_first": false,
    "show_audience": true,
    "bio_link": "",
+   "topics": [
+    "business"
+   ],
    "rules": "Caption must mention @BOXABL\nREAD BRIEF\n40%+ T1 AUDIENCE (US,UK,CA,AUS)\nMust use approved footage only\nNO KANYE WEST FOOTAGE"
   }
  }
