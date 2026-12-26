@@ -1,14 +1,20 @@
 {
- "at": "2026-12-26T11:27+00:00",
+ "at": "2026-12-26T11:58+00:00",
  "results": {
   "pull": "Applied autostash.",
-  "kick": "tick fresh (0.4 h)",
+  "kick": "tick fresh (0.9 h)",
   "blockers": "no blockers",
-  "power": "battery 84% (> 60%)",
+  "power": "charging (79%)",
+  "ref_fetch": "ref_intake fetch: 0 file(s) into state/ref_inbox",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
+  "discover": "FAILED rc=1:   - [pid=7543] <gracefully close end> | stdout: -",
+  "new_campaign_rules": "-",
   "ig_trends": "done this week",
+  "yt_audience": "-",
+  "keepalive": "done this week",
+  "mac_done": "told owner (workflow)",
   "youtube_login": "profile_present",
-  "health": "1 issue(s):",
+  "health": "OK",
   "daily_report": "not yet",
   "alerts": "1 owner alert(s) active"
  }
