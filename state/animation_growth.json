@@ -931,22 +931,40 @@
  },
  "https://www.youtube.com/shorts/thn7K7ipA0M": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "why": "vision score 5.3 < 7.0: Remove the overlapping circular mask/spotlight wipe and instead use a clean slide transition to reveal the new content. | vision score 5.3 < 7.0: Replace generic placeholder white/grey blocks with styled typography and a rich textured background matching the reference video's aesthetic.",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/EhM3RpKAP9g": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/ofEV0OC6kVk": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/dPU2So05s2Y": {
+  "status": "built",
+  "slug": "property_card_slide",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/4J2lzlwb0Y4": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 3
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/xyM6JPad6tY": {
+  "status": "built",
+  "slug": "split_screen_interview",
+  "score": 7.7,
+  "model": "groq/None"
+ },
+ "https://www.youtube.com/shorts/K6hbQJ_oHwY": {
+  "status": "built",
+  "slug": "stacked_point_slam",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  }
 }
