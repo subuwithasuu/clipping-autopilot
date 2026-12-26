@@ -1,0 +1,41 @@
+{
+ "src": "state/refs/gOFdeyq2BTM",
+ "name": "Comparative Archetype Split",
+ "notes": {
+  "hook_by_second": "1s: Labels appear. 2s: Perfectionist hesitates. 3s: Action taker hits. 4s: Debris flies. 5s: Result shown.",
+  "script_lines": [
+   "The perfectionist plans forever.",
+   "The action taker starts now.",
+   "One dreams of the masterpiece.",
+   "The other builds it through mistakes."
+  ],
+  "cut_times": [
+   0,
+   2.5,
+   5.0,
+   7.5
+  ],
+  "palette_hexes": [
+   "#1A2533",
+   "#FFFFFF",
+   "#C0C0C0",
+   "#8B8B8B",
+   "#E5E4E2"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "impact shake",
+   "parallax"
+  ],
+  "kinetic_text": "static labels appearing on beat",
+  "sfx_and_music": "heavy metallic clinks on action beats",
+  "why_viral": "Visualizes a common psychological struggle in a high-contrast, satisfying way."
+ },
+ "hook": {
+  "formula": "us_vs_them",
+  "first_3s": "0s: Split screen labels. 1s: Perfectionist staring. 2s: Action taker striking stone.",
+  "why": "Immediate visual dichotomy creates instant cognitive tension."
+ },
+ "script_structure": "hook > contrast A > contrast B > moral payoff > loop",
+ "transcript": ""
+}

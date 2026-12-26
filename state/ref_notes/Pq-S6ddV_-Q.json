@@ -1,0 +1,42 @@
+{
+ "src": "state/refs/Pq-S6ddV_-Q",
+ "name": "Speech Reaction Short",
+ "notes": {
+  "hook_by_second": [
+   "0-1s: Text appears 'YOU'RE A CA'",
+   "1-2s: Text adds '& YOU HEAR THIS'",
+   "2-3s: Speaker begins audio quote",
+   "3-4s: Reaction footage continues",
+   "4-5s: Punchline audio plays"
+  ],
+  "script_lines": [
+   "You are a chartered accountant and you hear this."
+  ],
+  "cut_times": [
+   "0.0s",
+   "3.0s",
+   "6.0s"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFFFFF",
+   "#FFD700",
+   "#1A1A1A",
+   "#FF4500"
+  ],
+  "motion_types": [
+   "static text pop",
+   "split screen layout"
+  ],
+  "kinetic_text": "words appear line by line with yellow highlight on CA",
+  "sfx_and_music": "subtle rising beat into speech audio",
+  "why_viral": "niches down to specific profession while using recognizable public figure"
+ },
+ "hook": {
+  "formula": "you_address",
+  "first_3s": "Split-screen with graduation photo top and speaker bottom, bold text overlay",
+  "why": "Directly calls out professional identity to instantly target audience"
+ },
+ "script_structure": "hook > quote > reaction > loop",
+ "transcript": ""
+}

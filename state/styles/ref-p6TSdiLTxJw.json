@@ -1,0 +1,74 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity about top performers",
+  "curiosity_gap": "How greatness connects across fields",
+  "open_loop": "What do these stars actually have in common?",
+  "payoff_timing": "At final comparison reveal",
+  "retention_mechanics": "Fast cutting and split-screen contrast",
+  "social_proof": "Featuring world-famous athletes",
+  "shareable_because": "Relatable observation about elite mindset"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Split screen shows dynamic action clip on top and speaker on bottom with text overlay",
+  "why": "Combines high-energy visual with direct personal commentary to immediately capture attention"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "1x to 1.5x transitions"
+  ],
+  "transitions": [
+   "hard cuts"
+  ],
+  "kinetic_type": [
+   "fade up"
+  ]
+ },
+ "graphics": {
+  "layout": "vertical split screen",
+  "type_treatment": "minimal centered serif subtitles",
+  "palette_mood": "professional documentary style"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "natural studio lighting",
+  "stop_motion_feel": false,
+  "depth": "flat digital planes"
+ },
+ "sound": {
+  "music": "subtle ambient background track",
+  "sfx": "wooshes on cuts",
+  "voice": "clear spoken dialogue"
+ },
+ "script_structure": "hook > comparison > insight > payoff",
+ "camera": "static lower framing with moving b-roll upper frame",
+ "caption_style": "centered white serif box subtitles",
+ "id": "ref-p6TSdiLTxJw",
+ "name": "Split Screen Commentary",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#ffffff",
+  "text": "#ffffff",
+  "extra": [
+   "#000000"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "fast cuts every 1-2 seconds",
+ "signature": [
+  "split screen format",
+  "expert commentary",
+  "rapid pacing"
+ ],
+ "source": "reference reel state/refs/p6TSdiLTxJw"
+}

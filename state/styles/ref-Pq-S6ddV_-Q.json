@@ -1,0 +1,75 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement at professional roast",
+  "curiosity_gap": "What did she say about CAs?",
+  "open_loop": "Will the speaker praise or mock?",
+  "payoff_timing": "Middle of video clip",
+  "retention_mechanics": "Fast visual contrast split-screen",
+  "social_proof": "High-profile political figure speaking",
+  "shareable_because": "Relatable professional humor"
+ },
+ "hook": {
+  "formula": "you_address",
+  "first_3s": "Split-screen with graduation photo top and speaker bottom, bold text overlay",
+  "why": "Directly calls out professional identity to instantly target audience"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "1x normal speed"
+  ],
+  "transitions": [
+   "hard cut"
+  ],
+  "kinetic_type": [
+   "static highlight pop"
+  ]
+ },
+ "graphics": {
+  "layout": "vertical split screen top video bottom video with central text box",
+  "type_treatment": "bold sans-serif with yellow accent word",
+  "palette_mood": "informative professional contrast"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "broadcast studio lighting",
+  "stop_motion_feel": false,
+  "depth": "flat digital composite"
+ },
+ "sound": {
+  "music": "trending TikTok audio beat",
+  "sfx": "whoosh on text entry",
+  "voice": "original speech audio"
+ },
+ "script_structure": "hook > quote > reaction > loop",
+ "camera": "fixed tripod broadcast archive footage",
+ "caption_style": "centered stacked uppercase with highlighted keyword",
+ "id": "ref-Pq-S6ddV_-Q",
+ "name": "Speech Reaction Short",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1A1A1A",
+   "#FF4500"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "moderate 2-second beat cuts",
+ "signature": [
+  "split screen format",
+  "yellow keyword pop",
+  "archival speech hook"
+ ],
+ "source": "reference reel state/refs/Pq-S6ddV_-Q"
+}

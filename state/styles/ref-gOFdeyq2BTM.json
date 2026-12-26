@@ -1,0 +1,61 @@
+{
+ "psychology": {
+  "emotional_trigger": "frustration with stagnation",
+  "curiosity_gap": "contrast between two mindsets",
+  "open_loop": "will the action taker succeed?",
+  "payoff_timing": "immediate visual contrast",
+  "retention_mechanics": "split-screen comparison",
+  "social_proof": "relatable personality types",
+  "shareable_because": "validates 'imperfect action' philosophy"
+ },
+ "hook": {
+  "formula": "us_vs_them",
+  "first_3s": "0s: Split screen labels. 1s: Perfectionist staring. 2s: Action taker striking stone.",
+  "why": "Immediate visual dichotomy creates instant cognitive tension."
+ },
+ "animation": {
+  "easing": "power2.inOut",
+  "speed_ramps": "slow observation to fast impact",
+  "transitions": "hard cuts",
+  "kinetic_type": "static labels with pop-in"
+ },
+ "graphics": {
+  "layout": "vertical split screen",
+  "type_treatment": "bold uppercase sans-serif",
+  "palette_mood": "muted, cinematic, moody"
+ },
+ "craft": {
+  "applies": false,
+  "material": "2D digital vector",
+  "lighting": "dramatic spotlighting",
+  "stop_motion_feel": "low frame rate character movement",
+  "depth": "layered parallax backgrounds"
+ },
+ "sound": {
+  "music": "atmospheric tension shifting to rhythmic",
+  "sfx": "stone chipping, chisel strikes, ambient wind",
+  "voice": "minimal or narrated contrast"
+ },
+ "script_structure": "hook > contrast A > contrast B > moral payoff > loop",
+ "camera": "static wide shots with subtle zooms",
+ "caption_style": "top-aligned labels",
+ "id": "ref-gOFdeyq2BTM",
+ "name": "Comparative Archetype Split",
+ "colors": {
+  "bg": "#2C3E50",
+  "accent": "#FFFFFF",
+  "text": "#FFFFFF",
+  "extra": [
+   "#BDB76B",
+   "#708090"
+  ]
+ },
+ "fonts": {
+  "head": "Oswald",
+  "body": "Roboto"
+ },
+ "easing": "power2.inOut",
+ "pace": "slow-fast-slow",
+ "signature": "stick-figure protagonists, cinematic lighting, mindset dichotomy",
+ "source": "reference reel state/refs/gOFdeyq2BTM"
+}

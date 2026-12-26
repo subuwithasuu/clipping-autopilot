@@ -1,39 +1,3 @@
-- [sound] (ref-e41cM-RboPw) music: Tense ambient drone; sfx: Key jingles, gasps; voice: Narrator storytelling
-- [hook] (ref-hoEMiLdrZeA) formula stakes: clay dog lunges toward infant figurine amid colorful floral background (threat to a vulnerable baby instantly triggers high anxiety and attention)
-- [psychology] (ref-hoEMiLdrZeA) trigger shock and protective instinct; curiosity gap will the dog actually harm the baby?; open loop unresolved tension between animal and infant; payoff late climax in final seconds; retention rapid clay-molding process reveals; shareable because extreme visual drama in miniature form
-- [script] (ref-hoEMiLdrZeA) hook > action > escalation > resolution > loop
-- [animation] (ref-hoEMiLdrZeA) easing: ['power2.out']; speed_ramps: ['variable stop-motion frame rate']; transitions: ['jump cuts between clay sculpting stages']; kinetic_type: ['none']
-- [graphics] (ref-hoEMiLdrZeA) layout: centered vertical miniature diorama; type_treatment: ['minimalist title overlay']; palette_mood: vibrant natural green contrasting earthy clay; camera fixed macro tripod shot with occasional hand manipulation; captions minimalist bold sans-serif
-- [sound] (ref-hoEMiLdrZeA) music: suspenseful cinematic percussion; sfx: ['clay squishing', 'dog growl sound effects']; voice: ['none']
-- [craft] (ref-hoEMiLdrZeA) material brown clay / plasticine; lighting direct overhead studio lighting; stop-motion hand-sculpted tactile frame-by-frame animation; depth shallow depth of field with blurred foreground/background
-- [hook] (ref-ZPpoVSvx89s) formula curiosity_gap: Hand holding a cardboard circle, flipping it to reveal different character art instantly with satisfying ASMR sound. (Visual transformation immediately engages the brain with a puzzle-solving urge.)
-- [psychology] (ref-ZPpoVSvx89s) trigger nostalgia and playful wonder; curiosity gap will the next card flip match correctly?; open loop anticipating the full puzzle transformation; payoff every 2.5 seconds; retention fast physical reveals and satisfying mechanical flips; shareable because satisfying handmade DIY challenge looks easy to try
-- [script] (ref-ZPpoVSvx89s) hook > challenge > reveal > twist > loop
-- [animation] (ref-ZPpoVSvx89s) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: constant real-time hand speed with snappy cuts; transitions: match cut on flip action; kinetic_type: bouncing scale-up pop-in
-- [graphics] (ref-ZPpoVSvx89s) layout: top-down flat lay crafting desk; type_treatment: bold outlined cutout letters; palette_mood: warm earthy creative craft studio; camera static top-down macro shot; captions centered bold yellow popup text
-- [sound] (ref-ZPpoVSvx89s) music: upbeat acoustic ukulele craft beat; sfx: crisp paper rustle and card snap; voice: none, pure visual ASMR
-- [craft] (ref-ZPpoVSvx89s) material kraft cardboard and colored paper; lighting bright even overhead daylight; stop-motion tactile handmade stop motion precision; depth layered cardboard cutouts with drop shadows
-- [hook] (ref-Abjkj5c9VKo) formula curiosity_gap: Animated character sitting on a cross-section toilet model underground (Immediately establishes a bizarre, highly visual cross-section scenario that breaks pattern)
-- [psychology] (ref-Abjkj5c9VKo) trigger Curiosity about hidden mechanics; curiosity gap How does this everyday system actually work inside?; open loop Will the plumbing mechanism fail or succeed?; payoff Delivered at the final third of the video; retention Fast cutting and continuous cross-section reveal; shareable because Satisfying visual explanation of common household items
-- [script] (ref-Abjkj5c9VKo) hook > problem > cross-section breakdown > mechanism explanation > payoff
-- [animation] (ref-Abjkj5c9VKo) easing: ['power2.out', 'power1.inOut']; speed_ramps: Constant medium speed with slight slow-downs on key reveals; transitions: Direct cuts and smooth vertical pans; kinetic_type: Pop-in words highlighted one by one in sync with voiceover
-- [graphics] (ref-Abjkj5c9VKo) layout: Vertical split showing above ground and subsurface cutaway simultaneously; type_treatment: Centered bold outline captions with accent color highlights; palette_mood: Clean educational 3D illustration style with friendly tones; camera Locked off orthographic view with vertical panning; captions Auto-captions, centered, bold white with yellow/blue keyword highlights
-- [sound] (ref-Abjkj5c9VKo) music: Light upbeat quirky background beat; sfx: Subtle swooshes and water gurgles on action; voice: Clear energetic male narrator voiceover
-- [hook] (ref-Uhei8-f2IW8) formula curiosity_gap: AI character asks a question, phone UI instantly interrupts (Combines cute character with abrupt technical interruption)
-- [psychology] (ref-Uhei8-f2IW8) trigger Amusement at instant karma; curiosity gap What happens when it talks back?; open loop Will the AI actually answer?; payoff Under 3 seconds; retention Fast dialogue cuts; shareable because Relatable phone UI fail
-- [script] (ref-Uhei8-f2IW8) hook > action > interruption > payoff > loop
-- [animation] (ref-Uhei8-f2IW8) easing: ['power2.out']; speed_ramps: ['1x to 2x UI slide']; transitions: ['hard cut']; kinetic_type: ['static subtitles']
-- [graphics] (ref-Uhei8-f2IW8) layout: Vertical 9:16 split with top text header and bottom UI; type_treatment: Clean sans-serif with emojis; palette_mood: Playful and clean; camera Fixed static center framing; captions Top header bar with bold title and emojis
-- [sound] (ref-Uhei8-f2IW8) music: Upbeat meme instrumental; sfx: ['keyboard tap', 'phone close sound']; voice: Synthesized character voice
-- [hook] (ref-WyFxSq21vrE) formula curiosity_gap: Map view showing year 1793 with countryball characters armed and ready to attack (Instantly establishes the historical stakes and characters visually)
-- [psychology] (ref-WyFxSq21vrE) trigger National pride and historical curiosity; curiosity gap Will the underdog survive the surrounding empires?; open loop How did this territory regain its freedom?; payoff Delivered at the final clash resolution; retention Fast character interactions and shifting map boundaries; shareable because Combines meme culture with educational storytelling
-- [script] (ref-WyFxSq21vrE) hook > conflict > escalation > resolution > loop
-- [animation] (ref-WyFxSq21vrE) easing: ['power2.out', 'back.out']; speed_ramps: Subtle slow-downs on impactful combat moments; transitions: Hard cuts matched with historical year progression; kinetic_type: Pop-in scaling text with high contrast stroke
-- [graphics] (ref-WyFxSq21vrE) layout: Centered square video window with blurred ambient background fill; type_treatment: Bold white sans-serif with black outline and drop shadow; palette_mood: Vintage map tactical simulation aesthetic; camera Static wide map view with occasional character tracking pans; captions Minimal top and bottom center-aligned bold headers
-- [sound] (ref-WyFxSq21vrE) music: Epic orchestral tension building track; sfx: Swords clashing, gunshots, and transition swooshes; voice: None, purely visual storytelling with captions
-- [hook] (ref-oGPWhj7I2Kg) formula curiosity_gap: Blurred background with centered split video showing a debate, text overlay 'She Says RACE Isn't Real... Then THIS Happens' (Sets up a controversial premise and promises an immediate escalation or twist)
-- [psychology] (ref-oGPWhj7I2Kg) trigger Outrage and disbelief; curiosity gap What happens after her claim?; open loop How will the interviewer respond?; payoff Middle to end of clip; retention Rapid-fire captions and split-screen debate format; shareable because Provocative debate moment invites strong opinions
-- [script] (ref-oGPWhj7I2Kg) hook > conflict > escalation > loop
 - [animation] (ref-oGPWhj7I2Kg) easing: ['power2.out']; speed_ramps: None; transitions: Hard cuts; kinetic_type: Word-by-word highlight pop
 - [graphics] (ref-oGPWhj7I2Kg) layout: Vertical 9:16 split video with blurred background fill and top branding; type_treatment: Bold sans-serif with yellow active word highlight; palette_mood: High contrast serious debate; camera Static locked-off two-shot split; captions Centered bottom-third, capitalized yellow highlights
 - [sound] (ref-oGPWhj7I2Kg) music: Subtle tension underscore; sfx: Minimalist pop on word highlights; voice: Clear dialogue audio from live mic
@@ -238,3 +202,39 @@
 - [animation] (ref-boia8EwHP-U) easing: ['power2.inOut', 'bounce.out']; speed_ramps: Constant medium pace with fast impact punches; transitions: Hard cuts and vertical pans; kinetic_type: Comic speech bubbles popping in
 - [graphics] (ref-boia8EwHP-U) layout: Vertical stacked apartment cutaway view; type_treatment: Bold white sans-serif in black speech bubbles; palette_mood: Dark moody blue contrasted with intense fiery orange; camera Vertical tracking shots and quick vertical pans; captions Comic-style speech bubbles with high contrast text
 - [sound] (ref-boia8EwHP-U) music: Suspenseful building tension drone; sfx: Crackle of fire, comedic laugh, heavy footsteps; voice: Narrator voiceover with dramatic storytelling cadence
+- [hook] (ref-63gtrsGQRzU) formula curiosity_gap: animated countryballs clashing with swords and dramatic sound effects (instant action grabs attention)
+- [psychology] (ref-63gtrsGQRzU) trigger nostalgia; curiosity gap who will win; open loop battle outcome; payoff rapid cuts; retention constant motion; shareable because relatable history humor
+- [script] (ref-63gtrsGQRzU) hook > action > escalation > climax > loop
+- [animation] (ref-63gtrsGQRzU) easing: power2.out; speed_ramps: subtle slow motion on impact; transitions: whip pan; kinetic_type: pop up words
+- [graphics] (ref-63gtrsGQRzU) layout: centered character action; type_treatment: bold stroke uppercase; palette_mood: vibrant energetic; camera dynamic tracking zoom; captions centered bottom subtitle
+- [sound] (ref-63gtrsGQRzU) music: epic orchestral beat; sfx: sword clangs and impacts; voice: none
+- [hook] (ref-70xjxRKQQAI) formula bold_claim: Map view zooms into Countryballs fighting with swords while dramatic text appears (Combines familiar characters with high-stakes conflict instantly)
+- [psychology] (ref-70xjxRKQQAI) trigger Excitement and competitive tension; curiosity gap How will this historical conflict resolve?; open loop Who wins the ongoing battle sequences?; payoff Rapid micro-payoffs every two seconds; retention Fast visual changes and sword clashes; shareable because Combines history with popular internet meme culture
+- [script] (ref-70xjxRKQQAI) hook > action > escalation > climax > loop
+- [animation] (ref-70xjxRKQQAI) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Fast cuts on every beat; transitions: Whip pans and quick zooms; kinetic_type: Pop-in scaling with drop shadow
+- [graphics] (ref-70xjxRKQQAI) layout: Centered map with dynamic character overlays; type_treatment: Bold white sans-serif with thick black stroke; palette_mood: High contrast vibrant historical warfare; camera Dynamic panning across map coordinates with sudden zoom punches; captions Centered bold kinetic typography highlighting key words
+- [sound] (ref-70xjxRKQQAI) music: Epic cinematic phonk remix; sfx: Sword clangs and battle impacts; voice: None, purely music and SFX driven
+- [hook] (ref-Pq-S6ddV_-Q) formula you_address: Split-screen with graduation photo top and speaker bottom, bold text overlay (Directly calls out professional identity to instantly target audience)
+- [psychology] (ref-Pq-S6ddV_-Q) trigger Amusement at professional roast; curiosity gap What did she say about CAs?; open loop Will the speaker praise or mock?; payoff Middle of video clip; retention Fast visual contrast split-screen; shareable because Relatable professional humor
+- [script] (ref-Pq-S6ddV_-Q) hook > quote > reaction > loop
+- [animation] (ref-Pq-S6ddV_-Q) easing: ['power2.out']; speed_ramps: ['1x normal speed']; transitions: ['hard cut']; kinetic_type: ['static highlight pop']
+- [graphics] (ref-Pq-S6ddV_-Q) layout: vertical split screen top video bottom video with central text box; type_treatment: bold sans-serif with yellow accent word; palette_mood: informative professional contrast; camera fixed tripod broadcast archive footage; captions centered stacked uppercase with highlighted keyword
+- [sound] (ref-Pq-S6ddV_-Q) music: trending TikTok audio beat; sfx: whoosh on text entry; voice: original speech audio
+- [hook] (ref-SyAeLp_QqFc) formula story_open_loop: Character riding a motorcycle past a building (Immediate visual action and unique art style)
+- [psychology] (ref-SyAeLp_QqFc) trigger Amusement and curiosity; curiosity gap What happens next in the race?; open loop Will the main character win?; payoff Middle of the video; retention Fast visual gags; shareable because Funny cartoon narrative
+- [script] (ref-SyAeLp_QqFc) hook > setup > conflict > escalation > resolution
+- [animation] (ref-SyAeLp_QqFc) easing: ['power2.out', 'elastic.out']; speed_ramps: standard dialogue pacing; transitions: hard cuts; kinetic_type: pop-in captions
+- [graphics] (ref-SyAeLp_QqFc) layout: centered 3d character animation; type_treatment: bold white subtitle cards; palette_mood: playful indie animation; camera dynamic tracking shots; captions minimalist bold center-screen words
+- [sound] (ref-SyAeLp_QqFc) music: upbeat quirky comedy track; sfx: cartoon engine revs and pops; voice: expressive male narration
+- [hook] (ref-gOFdeyq2BTM) formula us_vs_them: 0s: Split screen labels. 1s: Perfectionist staring. 2s: Action taker striking stone. (Immediate visual dichotomy creates instant cognitive tension.)
+- [psychology] (ref-gOFdeyq2BTM) trigger frustration with stagnation; curiosity gap contrast between two mindsets; open loop will the action taker succeed?; payoff immediate visual contrast; retention split-screen comparison; shareable because validates 'imperfect action' philosophy
+- [script] (ref-gOFdeyq2BTM) hook > contrast A > contrast B > moral payoff > loop
+- [animation] (ref-gOFdeyq2BTM) easing: power2.inOut; speed_ramps: slow observation to fast impact; transitions: hard cuts; kinetic_type: static labels with pop-in
+- [graphics] (ref-gOFdeyq2BTM) layout: vertical split screen; type_treatment: bold uppercase sans-serif; palette_mood: muted, cinematic, moody; camera static wide shots with subtle zooms; captions top-aligned labels
+- [sound] (ref-gOFdeyq2BTM) music: atmospheric tension shifting to rhythmic; sfx: stone chipping, chisel strikes, ambient wind; voice: minimal or narrated contrast
+- [hook] (ref-p6TSdiLTxJw) formula curiosity_gap: Split screen shows dynamic action clip on top and speaker on bottom with text overlay (Combines high-energy visual with direct personal commentary to immediately capture attention)
+- [psychology] (ref-p6TSdiLTxJw) trigger Curiosity about top performers; curiosity gap How greatness connects across fields; open loop What do these stars actually have in common?; payoff At final comparison reveal; retention Fast cutting and split-screen contrast; shareable because Relatable observation about elite mindset
+- [script] (ref-p6TSdiLTxJw) hook > comparison > insight > payoff
+- [animation] (ref-p6TSdiLTxJw) easing: ['power2.out']; speed_ramps: ['1x to 1.5x transitions']; transitions: ['hard cuts']; kinetic_type: ['fade up']
+- [graphics] (ref-p6TSdiLTxJw) layout: vertical split screen; type_treatment: minimal centered serif subtitles; palette_mood: professional documentary style; camera static lower framing with moving b-roll upper frame; captions centered white serif box subtitles
+- [sound] (ref-p6TSdiLTxJw) music: subtle ambient background track; sfx: wooshes on cuts; voice: clear spoken dialogue

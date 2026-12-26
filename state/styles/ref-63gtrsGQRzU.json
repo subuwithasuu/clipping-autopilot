@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "nostalgia",
+  "curiosity_gap": "who will win",
+  "open_loop": "battle outcome",
+  "payoff_timing": "rapid cuts",
+  "retention_mechanics": "constant motion",
+  "social_proof": "niche fandom",
+  "shareable_because": "relatable history humor"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "animated countryballs clashing with swords and dramatic sound effects",
+  "why": "instant action grabs attention"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "subtle slow motion on impact",
+  "transitions": "whip pan",
+  "kinetic_type": "pop up words"
+ },
+ "graphics": {
+  "layout": "centered character action",
+  "type_treatment": "bold stroke uppercase",
+  "palette_mood": "vibrant energetic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital vector",
+  "lighting": "flat vector shading",
+  "stop_motion_feel": false,
+  "depth": "layered 2d parallax"
+ },
+ "sound": {
+  "music": "epic orchestral beat",
+  "sfx": "sword clangs and impacts",
+  "voice": "none"
+ },
+ "script_structure": "hook > action > escalation > climax > loop",
+ "camera": "dynamic tracking zoom",
+ "caption_style": "centered bottom subtitle",
+ "id": "ref-63gtrsGQRzU",
+ "name": "Countryball Battle Animation",
+ "colors": {
+  "bg": "#1a1a1a",
+  "accent": "#ffcc00",
+  "text": "#ffffff",
+  "extra": [
+   "#d92b2b",
+   "#2b5cd9",
+   "#2bd965"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "fast cut rhythm",
+ "signature": [
+  "countryball animation",
+  "epic battles",
+  "history meme"
+ ],
+ "source": "reference reel state/refs/63gtrsGQRzU"
+}

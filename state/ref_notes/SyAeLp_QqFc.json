@@ -1,0 +1,48 @@
+{
+ "src": "state/refs/SyAeLp_QqFc",
+ "name": "Animated Storytelling Reel",
+ "notes": {
+  "hook_by_second": [
+   "Character on bike",
+   "Passing storefront",
+   "Cut to character looking annoyed",
+   "Racing another rider",
+   "Exchanging glances"
+  ],
+  "script_lines": [
+   "Look at this guy riding past.",
+   "He thinks he is so fast.",
+   "Time to show him how it is done."
+  ],
+  "cut_times": [
+   0,
+   1.2,
+   2.5,
+   4.0,
+   5.5
+  ],
+  "palette_hexes": [
+   "#2A1D28",
+   "#FF334B",
+   "#FFFFFF",
+   "#E8D4C0",
+   "#523644",
+   "#111111"
+  ],
+  "motion_types": [
+   "whip pan",
+   "zoom punch",
+   "parallax background"
+  ],
+  "kinetic_text": "words pop in one by one",
+  "sfx_and_music": "syncs hits with visual gags",
+  "why_viral": "relatable storyline paired with polished 3D cartoon style"
+ },
+ "hook": {
+  "formula": "story_open_loop",
+  "first_3s": "Character riding a motorcycle past a building",
+  "why": "Immediate visual action and unique art style"
+ },
+ "script_structure": "hook > setup > conflict > escalation > resolution",
+ "transcript": ""
+}

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Excitement and competitive tension",
+  "curiosity_gap": "How will this historical conflict resolve?",
+  "open_loop": "Who wins the ongoing battle sequences?",
+  "payoff_timing": "Rapid micro-payoffs every two seconds",
+  "retention_mechanics": "Fast visual changes and sword clashes",
+  "social_proof": "High engagement meme format appeal",
+  "shareable_because": "Combines history with popular internet meme culture"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Map view zooms into Countryballs fighting with swords while dramatic text appears",
+  "why": "Combines familiar characters with high-stakes conflict instantly"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Fast cuts on every beat",
+  "transitions": "Whip pans and quick zooms",
+  "kinetic_type": "Pop-in scaling with drop shadow"
+ },
+ "graphics": {
+  "layout": "Centered map with dynamic character overlays",
+  "type_treatment": "Bold white sans-serif with thick black stroke",
+  "palette_mood": "High contrast vibrant historical warfare"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector illustration",
+  "lighting": "Flat vector with subtle drop shadows",
+  "stop_motion_feel": "Smooth digital puppet animation",
+  "depth": "Layered 2.5D map and character parallax"
+ },
+ "sound": {
+  "music": "Epic cinematic phonk remix",
+  "sfx": "Sword clangs and battle impacts",
+  "voice": "None, purely music and SFX driven"
+ },
+ "script_structure": "hook > action > escalation > climax > loop",
+ "camera": "Dynamic panning across map coordinates with sudden zoom punches",
+ "caption_style": "Centered bold kinetic typography highlighting key words",
+ "id": "ref-70xjxRKQQAI",
+ "name": "Countryball History Clash",
+ "colors": {
+  "bg": "#1A1A2E",
+  "accent": "#E94560",
+  "text": "#FFFFFF",
+  "extra": [
+   "#0F3460",
+   "#16213E",
+   "#533483"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Hyper-fast cutting rhythm matching music drops",
+ "signature": [
+  "Countryball lore",
+  "Epic history edit",
+  "Fast pacing"
+ ],
+ "source": "reference reel state/refs/70xjxRKQQAI"
+}

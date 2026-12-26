@@ -1,0 +1,50 @@
+{
+ "src": "state/refs/70xjxRKQQAI",
+ "name": "Countryball History Clash",
+ "notes": {
+  "hook_by_second": [
+   "Map overview with attacking balls",
+   "Sword clash impact frame",
+   "Zoom into new region",
+   "Character reaction face",
+   "Title card drop"
+  ],
+  "script_lines": [
+   "Three against one.",
+   "The ultimate historical showdown.",
+   "Alliance formed against the giant.",
+   "Who will survive the clash?"
+  ],
+  "cut_times": [
+   0,
+   1.2,
+   2.5,
+   3.8,
+   5.0
+  ],
+  "palette_hexes": [
+   "#1A1A2E",
+   "#E94560",
+   "#FFFFFF",
+   "#0F3460",
+   "#FFC107",
+   "#4CAF50"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "bounce",
+   "scale pop"
+  ],
+  "kinetic_text": "Words scale up quickly from center with heavy black outlines",
+  "sfx_and_music": "Heavy bass phonk music synchronized with sharp metal sword clanging SFX",
+  "why_viral": "Leverages recognizable Countryball meme format with high-energy editing and constant visual stimulation"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "Map view zooms into Countryballs fighting with swords while dramatic text appears",
+  "why": "Combines familiar characters with high-stakes conflict instantly"
+ },
+ "script_structure": "hook > action > escalation > climax > loop",
+ "transcript": ""
+}

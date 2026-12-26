@@ -1,0 +1,46 @@
+{
+ "src": "state/refs/63gtrsGQRzU",
+ "name": "Countryball Battle Animation",
+ "notes": {
+  "hook_by_second": [
+   "countryball appears",
+   "sword clash",
+   "text popup",
+   "explosion sfx",
+   "scene shift"
+  ],
+  "script_lines": [
+   "Wait...",
+   "You've got it!"
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.5",
+   "3.8"
+  ],
+  "palette_hexes": [
+   "#1a1a1a",
+   "#ffcc00",
+   "#ffffff",
+   "#d92b2b",
+   "#2b5cd9"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "bounce",
+   "shake"
+  ],
+  "kinetic_text": "scale up on appearance with drop shadow",
+  "sfx_and_music": "heavy percussion with sharp sword sound effects",
+  "why_viral": "high visual stimulus and recognizable meme format"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "animated countryballs clashing with swords and dramatic sound effects",
+  "why": "instant action grabs attention"
+ },
+ "script_structure": "hook > action > escalation > climax > loop",
+ "transcript": ""
+}

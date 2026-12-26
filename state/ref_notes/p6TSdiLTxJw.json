@@ -1,0 +1,47 @@
+{
+ "src": "state/refs/p6TSdiLTxJw",
+ "name": "Split Screen Commentary",
+ "notes": {
+  "hook_by_second": [
+   "speaker introduces topic",
+   "b-roll footage cuts in",
+   "subtitles animate on screen",
+   "split screen stabilizes",
+   "speaker gestures to footage"
+  ],
+  "script_lines": [
+   "Look at how these champions operate.",
+   "They all share one hidden trait.",
+   "It is not just about raw talent.",
+   "It comes down to daily obsession.",
+   "This is what separates winners from losers."
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.5",
+   "3.8",
+   "5.0"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#ffffff",
+   "#000000"
+  ],
+  "motion_types": [
+   "hard cut",
+   "fade",
+   "zoom punch"
+  ],
+  "kinetic_text": "centered words appearing instantly with subtitles",
+  "sfx_and_music": "low drone music with subtle transition swooshes",
+  "why_viral": "Leverages recognizable icons combined with insightful psychological commentary in a dynamic split-screen layout"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Split screen shows dynamic action clip on top and speaker on bottom with text overlay",
+  "why": "Combines high-energy visual with direct personal commentary to immediately capture attention"
+ },
+ "script_structure": "hook > comparison > insight > payoff",
+ "transcript": ""
+}
