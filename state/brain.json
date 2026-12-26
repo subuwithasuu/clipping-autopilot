@@ -1,47 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-05T13:43+00:00",
-   "stage": "early_signals",
-   "result": "4 clips, median watch 19%; looks nudged {}",
-   "next_action": "diagnose weak clips (review3) and tell the picker",
-   "to": "diagnose",
-   "done": false
-  },
-  {
-   "at": "2026-12-05T14:27+00:00",
-   "stage": "early_signals",
-   "result": "4 clips, median watch 19%; looks nudged {}",
-   "next_action": "diagnose weak clips (review3) and tell the picker",
-   "to": "diagnose",
-   "done": false
-  },
-  {
-   "at": "2026-12-06T10:01+00:00",
-   "stage": "early_signals",
-   "result": "6 clips, median watch 16%; looks nudged {}",
-   "next_action": "diagnose weak clips (review3) and tell the picker",
-   "to": "diagnose",
-   "done": false
-  },
-  {
-   "at": "2026-12-06T10:33+00:00",
-   "stage": "early_signals",
-   "result": "6 clips, median watch 16%; looks nudged {}",
-   "next_action": "diagnose weak clips (review3) and tell the picker",
-   "to": "diagnose",
-   "done": false
-  },
-  {
-   "at": "2026-12-06T12:32+00:00",
-   "stage": "publish",
-   "result": "posted growth_20261129-1341 (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
    "at": "2026-12-06T13:15+00:00",
    "stage": "outlier",
    "result": "TEST proof: 1 new recipe",
@@ -1666,6 +1625,118 @@
    "at": "2026-12-26T12:32+00:00",
    "stage": "publish",
    "result": "posted growth_20261226-1008 (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:32+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:32+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:33+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:34+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:34+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:44+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:45+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:46+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:47+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:47+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:47+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:49+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:49+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-26T16:49+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
    "done": false
