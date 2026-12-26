@@ -951,9 +951,10 @@
   "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/4J2lzlwb0Y4": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "status": "built",
+  "slug": "kinetic_word_surge",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/xyM6JPad6tY": {
   "status": "built",
@@ -966,5 +967,41 @@
   "slug": "stacked_point_slam",
   "score": 7.7,
   "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/YTMM_t6nic0": {
+  "status": "built",
+  "slug": "speech_bubble_burst",
+  "score": 8.0,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/4kFNw0BlnNI": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/lW_Y4AAh1K0": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/KDYFkHzld50": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/kom1FN6v_sQ": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/hqqx8feUyqQ": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/zwpxvHJZ0_4": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
  }
 }
