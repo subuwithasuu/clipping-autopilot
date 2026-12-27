@@ -1207,5 +1207,65 @@
   ],
   "momentum": 2.0,
   "weeks_seen": 1
+ },
+ "gaming": {
+  "weeks": {
+   "2026-12-27": 25
+  },
+  "kind": "game",
+  "keywords": [
+   "caseoh",
+   "gaming",
+   "jynxzi",
+   "minecraft",
+   "roblox"
+  ],
+  "momentum": 26.0,
+  "weeks_seen": 1
+ },
+ "people and personal vlogs": {
+  "weeks": {
+   "2026-12-27": 20
+  },
+  "kind": "person",
+  "keywords": [
+   "day in my life",
+   "haul",
+   "shopping",
+   "vlog",
+   "vlogmas"
+  ],
+  "momentum": 21.0,
+  "weeks_seen": 1
+ },
+ "technology and gadgets": {
+  "weeks": {
+   "2026-12-27": 20
+  },
+  "kind": "product",
+  "keywords": [
+   "apple",
+   "iphone duo",
+   "ps5 pro",
+   "rtx 5090",
+   "tech"
+  ],
+  "momentum": 21.0,
+  "weeks_seen": 1
+ },
+ "memes and comedy shorts": {
+  "weeks": {
+   "2026-12-27": 15
+  },
+  "kind": "meme",
+  "keywords": [
+   "christmas",
+   "funny",
+   "mom",
+   "pov",
+   "relatable"
+  ],
+  "momentum": 16.0,
+  "weeks_seen": 1
  }
 }

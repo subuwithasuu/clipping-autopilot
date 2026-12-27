@@ -1,5 +1,61 @@
 [
  {
+  "name": "gaming",
+  "kind": "game",
+  "keywords": [
+   "caseoh",
+   "gaming",
+   "jynxzi",
+   "minecraft",
+   "roblox"
+  ],
+  "momentum": 26.0,
+  "weeks_seen": 1,
+  "this_week": 25
+ },
+ {
+  "name": "people and personal vlogs",
+  "kind": "person",
+  "keywords": [
+   "day in my life",
+   "haul",
+   "shopping",
+   "vlog",
+   "vlogmas"
+  ],
+  "momentum": 21.0,
+  "weeks_seen": 1,
+  "this_week": 20
+ },
+ {
+  "name": "technology and gadgets",
+  "kind": "product",
+  "keywords": [
+   "apple",
+   "iphone duo",
+   "ps5 pro",
+   "rtx 5090",
+   "tech"
+  ],
+  "momentum": 21.0,
+  "weeks_seen": 1,
+  "this_week": 20
+ },
+ {
+  "name": "memes and comedy shorts",
+  "kind": "meme",
+  "keywords": [
+   "christmas",
+   "funny",
+   "mom",
+   "pov",
+   "relatable"
+  ],
+  "momentum": 16.0,
+  "weeks_seen": 1,
+  "this_week": 15
+ },
+ {
   "name": "elf on the shelf",
   "kind": "subject",
   "keywords": [
