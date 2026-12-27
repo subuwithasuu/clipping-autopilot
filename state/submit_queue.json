@@ -176,5 +176,19 @@
   "submitted": {
    "instagram": "ok"
   }
+ },
+ {
+  "id": "boxabl-0cdqs2q1vis-0_yt",
+  "campaign": "boxabl",
+  "hook": "Elon Musk purchased this foldable home for $50,000",
+  "caption": "Elon Musk purchased this foldable home for $50,000.\n\n@boxabl\n\nMusic: Autumn Chillout by Steven Booth (Jamendo), CC BY",
+  "links": {
+   "youtube": "https://youtube.com/shorts/8EHW8tWj8WA"
+  },
+  "posted_at": "2026-12-27T13:31:11Z",
+  "status": "urgent",
+  "submitted": {
+   "youtube": "error: dialog stayed open: can't be submitted youtube clips don't show here yet. paste the link below. posts have to be submitted within 30 minutes of going live, and this one is past that window. post again and submit it right away. posted from one of your linked accounts not already submitted to a campaign posted within the last 30 minutes i've read the requirements and accept that non-compliant clips may be auto-rejected. submit clip"
+  }
  }
 ]
