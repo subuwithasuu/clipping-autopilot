@@ -1,16 +1,16 @@
 {
- "read": "2026-12-26T12:50+00:00",
+ "read": "2026-12-27T11:52+00:00",
  "campaigns": {
   "9c29c69c-e20d-4eb2-bb00-691b825df7eb": {
    "name": "Mobile Edtech App | $2.50 CPM Slideshows & Clips",
    "brand": "Peptides Academy",
    "budget": 1000.0,
-   "spent": 343.5,
+   "spent": 539.31,
    "open": true,
    "almost_full": false,
    "people": 9,
-   "approved_clips": 31,
-   "views": 127650,
+   "approved_clips": 34,
+   "views": 216700,
    "pay": {
     "instagram": [
      2.5,
@@ -45,32 +45,32 @@
    "name": "Jason Wojo Clipping | Coach & Mentor | Viral Clips",
    "brand": "Jason Wojo",
    "budget": 18400.0,
-   "spent": 17441.31,
+   "spent": 17523.28,
    "open": true,
    "almost_full": true,
-   "people": 450,
-   "approved_clips": 5419,
-   "views": 15012102,
+   "people": 449,
+   "approved_clips": 5416,
+   "views": 14981063,
    "pay": {
     "tiktok": [
      1.0,
      1.0,
-     500.0
+     250.0
     ],
     "instagram": [
      1.0,
      1.0,
-     500.0
+     250.0
     ],
     "youtube": [
      1.0,
      1.0,
-     500.0
+     250.0
     ],
     "facebook": [
      1.0,
      1.0,
-     500.0
+     250.0
     ]
    },
    "draft_first": true,
@@ -85,12 +85,12 @@
    "name": "Pokemon Clipping !",
    "brand": "Clipperazzi",
    "budget": 4600.0,
-   "spent": 2337.0,
+   "spent": 2495.01,
    "open": true,
    "almost_full": false,
-   "people": 92,
-   "approved_clips": 1003,
-   "views": 1649706,
+   "people": 101,
+   "approved_clips": 1078,
+   "views": 1744709,
    "pay": {
     "tiktok": [
      1.5,
@@ -110,7 +110,7 @@
    },
    "draft_first": false,
    "show_audience": false,
-   "bio_link": "https://dub.sh/whatprice",
+   "bio_link": "https://apps.apple.com/in/app/whatprice/id6808504126",
    "topics": [
     "mobile-app"
    ],
@@ -155,12 +155,12 @@
    "name": "Stylit AI Outfit App | Up to $1,000 per Video",
    "brand": "Gorka Studio",
    "budget": 4949.89,
-   "spent": 2946.21,
+   "spent": 2949.13,
    "open": false,
    "almost_full": false,
    "people": 38,
    "approved_clips": 60,
-   "views": 909506,
+   "views": 910371,
    "pay": {
     "tiktok": [
      3.0,
@@ -190,12 +190,12 @@
    "name": "Content Rewards x WayinVideo UGC",
    "brand": "Content Rewards x WayinVideo",
    "budget": 10000.0,
-   "spent": 3233.4,
+   "spent": 3007.42,
    "open": true,
    "almost_full": false,
-   "people": 12,
+   "people": 11,
    "approved_clips": 77,
-   "views": 621873,
+   "views": 565410,
    "pay": {
     "tiktok": [
      4.0,
@@ -224,13 +224,13 @@
   "188c3e39-7850-4896-94df-e7a5be0cfec3": {
    "name": "Boxabl Official Clipping",
    "brand": "Clip Farm",
-   "budget": 120065.95,
-   "spent": 32070.5,
+   "budget": 110065.95,
+   "spent": 32504.97,
    "open": true,
    "almost_full": false,
-   "people": 1059,
-   "approved_clips": 5027,
-   "views": 49317343,
+   "people": 1071,
+   "approved_clips": 5071,
+   "views": 49725946,
    "pay": {
     "youtube": [
      1.0,
