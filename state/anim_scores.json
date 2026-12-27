@@ -1690,5 +1690,24 @@
   },
   "fix": "Increase contrast and size consistency of the bottom captions relative to the main headline text to unify hierarchy.",
   "ref": "ref-Dd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261227-1048",
+  "style": "ref-fDfXaWfLBk1b",
+  "at": "2026-12-27T10:56+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 5.0,
+  "polish": 6.0,
+  "total": 6.25,
+  "reasons": {
+   "motion": "Decent snappy scene changes between 3D icons, but motion within the individual scenes is quite static.",
+   "legibility": "High contrast text with clean white lettering and yellow highlighted keywords against dark backdrops.",
+   "composition": "Cluttered framing with random 3D objects floating over mismatched architectural video backgrounds and distracting grid overlays.",
+   "polish": "The 3D assets and background footage clash in style and color grading, looking somewhat thrown together.",
+   "presa": "Standardize the background elements and integrate the 3D assets into a cohesive visual style with consistent color grading."
+  },
+  "fix": "Replace the distracting background video loops and grid overlays with a unified, stylized color-graded background that matches the 3D asset palette.",
+  "ref": "ref-fDfXaWfLBk1b"
  }
 ]

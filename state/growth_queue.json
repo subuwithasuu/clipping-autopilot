@@ -1396,5 +1396,61 @@
    "instagram": "https://www.instagram.com/reel/DhaW7C_h6cV/",
    "facebook": "https://www.facebook.com/reel/1860875271816730"
   }
+ },
+ {
+  "id": "growth_20261227-1048",
+  "topic": "Stephen King deliberate practice and daily word count discipline",
+  "hook": "Stephen King writes two thousand words every day.",
+  "file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261227-1048/reel.mp4",
+  "caption_file": "/home/runner/work/clipping-autopilot/clipping-autopilot/work/growth/20261227-1048/caption.txt",
+  "status": "ready",
+  "created": "20261227-1048",
+  "style": "ref-fDfXaWfLBk1b",
+  "segments": [
+   {
+    "t": 0.0,
+    "end": 3.6,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 3.6,
+    "end": 5.9,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 5.9,
+    "end": 8.8,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 8.8,
+    "end": 12.3,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 12.3,
+    "end": 13.86,
+    "layout": "kinetic_text"
+   },
+   {
+    "t": 13.86,
+    "end": 17.56,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 17.56,
+    "end": 21.16,
+    "layout": "graphic_full"
+   },
+   {
+    "t": 21.16,
+    "end": 22.48,
+    "layout": "kinetic_text"
+   }
+  ],
+  "face_share": 0.0,
+  "look": "clean_blue",
+  "caption": "Consistency beats raw talent every single time. Follow @scalemindsetdaily for one business idea a day.\n\nmindset productivity businessstrategy highperformance entrepreneurship\n\nMusic: Status Quo by recyclesound (Jamendo), CC BY",
+  "uploaded": true
  }
 ]
