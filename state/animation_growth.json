@@ -981,26 +981,32 @@
  },
  "https://www.youtube.com/shorts/lW_Y4AAh1K0": {
   "status": "failed",
-  "why": "no candidate produced",
+  "why": "vision score 5.0 < 7.0: Replace the green color scheme and random target icon with a clean red header title matching the reference style, and remove the distracting yellow box/glow background.",
   "tries": 6
  },
  "https://www.youtube.com/shorts/KDYFkHzld50": {
   "status": "failed",
-  "why": "nothing moves",
+  "why": "no candidate produced",
   "tries": 6
  },
  "https://www.youtube.com/shorts/kom1FN6v_sQ": {
+  "status": "built",
+  "slug": "molten_drop_morph",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/hqqx8feUyqQ": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 6
  },
- "https://www.youtube.com/shorts/hqqx8feUyqQ": {
+ "https://www.youtube.com/shorts/zwpxvHJZ0_4": {
   "status": "built",
-  "slug": "crate_milk_burst",
+  "slug": "qr_cash_stack",
   "score": 7.7,
   "model": "groq/qwen/qwen3.8-27b"
  },
- "https://www.youtube.com/shorts/zwpxvHJZ0_4": {
+ "https://www.youtube.com/shorts/XwbbjwbLGks": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 6
@@ -1022,12 +1028,17 @@
  },
  "https://www.youtube.com/shorts/XUnWNYWtO8M": {
   "status": "failed",
-  "why": "nothing moves",
+  "why": "no candidate produced",
   "tries": 2
  },
  "https://www.youtube.com/shorts/yenlIlOpWQs": {
   "status": "failed",
-  "why": "vision score 6.3 < 7.0: Add a distinct visual transition or highlight effect when the star appears in the center oval to clarify the selection or outcome.",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/Rn3plAuq1vI": {
+  "status": "failed",
+  "why": "no candidate produced",
   "tries": 1
  }
 }
