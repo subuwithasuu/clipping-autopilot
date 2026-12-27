@@ -977,31 +977,57 @@
  "https://www.youtube.com/shorts/4kFNw0BlnNI": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/lW_Y4AAh1K0": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/KDYFkHzld50": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 4
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/kom1FN6v_sQ": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 4
+  "tries": 6
  },
  "https://www.youtube.com/shorts/hqqx8feUyqQ": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 3
+  "status": "built",
+  "slug": "crate_milk_burst",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/zwpxvHJZ0_4": {
   "status": "failed",
   "why": "no candidate produced",
+  "tries": 6
+ },
+ "https://www.youtube.com/shorts/XwbbjwbLGks": {
+  "status": "failed",
+  "why": "no candidate produced",
   "tries": 3
+ },
+ "https://www.youtube.com/shorts/wvJOVpuoYBI": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/X6IsQDLKvb8": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/XUnWNYWtO8M": {
+  "status": "failed",
+  "why": "nothing moves",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/yenlIlOpWQs": {
+  "status": "failed",
+  "why": "vision score 6.3 < 7.0: Add a distinct visual transition or highlight effect when the star appears in the center oval to clarify the selection or outcome.",
+  "tries": 1
  }
 }

@@ -7,3 +7,4 @@
 - rejected before: draws almost nothing beyond text (coverage N, need >= N)
 - rejected before: linear/none easing looks cheap
 - rejected before: render failed
+- rejected before: blank render
