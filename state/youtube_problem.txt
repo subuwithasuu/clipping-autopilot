@@ -1,5 +1,4 @@
-2026-12-06T12:26:43.761294+00:00 boxabl_JbS_VhA0rRo_23: le, title, description)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/shubhamkandpal/pro edit/clipping-autopilot/scripts/youtube_upload.py", line 196, in _upload
-    raise RuntimeError(f"published but no link found ({link!r})")
-RuntimeError: published but no link found ('')
+2026-12-27T12:58:33.776747+00:00 boxabl-0cdqs2q1vis-0:  - waiting for locator("#done-button").first
+    - waiting for "https://www.youtube.com/signin?action_handle_signin=true&authuser=2&next=https%3A%2F%2Fstudio.youtube.com%2F&feature=masthead_switcher&skip_identity_prompt=true" navigation to finish...
+    - navigated to "https://studio.youtube.com/"
+

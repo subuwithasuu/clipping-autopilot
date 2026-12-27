@@ -162,5 +162,19 @@
   "status": "expired",
   "note": "approved draft, posted by hand, the link never arrived on the site (checked 2026-12-26)",
   "submitted": {}
+ },
+ {
+  "id": "boxabl-0cdqs2q1vis-0",
+  "campaign": "boxabl",
+  "hook": "Elon Musk purchased this foldable home for $50,000",
+  "caption": "Elon Musk purchased this foldable home for $50,000.\n\n@boxabl\n\nMusic: Autumn Chillout by Steven Booth (Jamendo), CC BY",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/Dhc9F2aPlBf/"
+  },
+  "posted_at": "2026-12-27T12:41:37Z",
+  "status": "done",
+  "submitted": {
+   "instagram": "ok"
+  }
  }
 ]
