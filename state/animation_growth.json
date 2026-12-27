@@ -1039,10 +1039,41 @@
  },
  "https://www.youtube.com/shorts/jw9vX4xEgsE": {
   "status": "failed",
-  "why": "vision score 5.3 < 7.0: fix the overlapping countdown timer text glitching in the top right corner during the animation | vision score 5.7 < 7.0: reposition the countdown circle and underlying text 'R....er' so they do not overlap awkwardly",
-  "tries": 3
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/1O7P1JdYfI8": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/NsOwAZnpGIw": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/zuNhxnkyHew": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/Op2HxwxmfvA": {
+  "status": "failed",
+  "why": "vision score 5.0 < 7.0: Replace placeholder text like TEST HEADLINE and KICKER with final content and use a bolder, more dynamic font style matching the reference.",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/gUn_DMLdou0": {
+  "status": "built",
+  "slug": "estate_zoom_gate",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/Pq-S6ddV_-Q": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/p6TSdiLTxJw": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 1
