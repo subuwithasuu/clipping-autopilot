@@ -23,7 +23,7 @@
   "id": "wojo_clip_3",
   "campaign": "jason-wojo",
   "file": "/Users/shubhamkandpal/pro edit/clipping-autopilot/campaigns/jason-wojo/clips/draft_upload/wojo_clip_3.mp4",
-  "caption": "Making $3M\u2013$7M? This is when the ego kicks in. @thejasonwojo\n\n#Mindset #Entrepreneur #Business #Success #JasonWojo",
+  "caption": "Making $3M–$7M? This is when the ego kicks in. @thejasonwojo\n\n#Mindset #Entrepreneur #Business #Success #JasonWojo",
   "hook": "Why mid sized business owners resist taking growth advice",
   "hook_style": "bold_line",
   "source": "qTlipFxrPPs",
@@ -114,5 +114,43 @@
   },
   "ig_tries": 1,
   "yt_tries": 2
+ },
+ {
+  "id": "boxabl-0cdqs2q1vis-0",
+  "campaign": "boxabl",
+  "file": "../../Documents/Default Project/workspace/projects/boxabl-0cdqs2q1vis-0/out/boxabl-0cdqs2q1vis-0.mp4",
+  "caption": "Elon Musk purchased this foldable home for $50,000.\n\n@boxabl\n\nMusic: Autumn Chillout by Steven Booth (Jamendo), CC BY",
+  "hook": "Elon Musk purchased this foldable home for $50,000",
+  "hook_style": "hidden_leverage",
+  "source": "0Cdqs2Q1Vis",
+  "start": 0.3,
+  "end": 23.72,
+  "created": "2026-12-27T11:56:03+00:00",
+  "note": "approved by the owner",
+  "status": "mac_approved",
+  "mac": true,
+  "pages": [
+   "scalemindsetdaily",
+   "scale-mindset-daily"
+  ]
+ },
+ {
+  "id": "boxabl-es-fnedn2yi-690",
+  "campaign": "boxabl",
+  "file": "../../Documents/Default Project/workspace/projects/boxabl-es-fnedn2yi-690/out/boxabl-es-fnedn2yi-690.mp4",
+  "caption": "BOXABL: He built a massive factory to test a specific speed. Can you picture a house appearing in less than two hours?\n\n@boxabl\n\nMusic: Autumn Chillout by Steven Booth (Jamendo), CC BY",
+  "hook": "The goal: One house every 90 minutes",
+  "hook_style": "contrarian_truth",
+  "source": "eS-fnedN2yI",
+  "start": 690.12,
+  "end": 719.24,
+  "created": "2026-12-27T11:56:09+00:00",
+  "note": "approved by the owner",
+  "status": "mac_approved",
+  "mac": true,
+  "pages": [
+   "scalemindsetdaily",
+   "scale-mindset-daily"
+  ]
  }
 ]
