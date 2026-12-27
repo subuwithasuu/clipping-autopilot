@@ -105,5 +105,12 @@
   "lift": 1.0,
   "source": "anim_proxy",
   "promoted": false
+ },
+ "ref-fDfXaWfLBk1b": {
+  "n": 1,
+  "mean_score": 6.25,
+  "lift": 0.97,
+  "source": "anim_proxy",
+  "promoted": false
  }
 }

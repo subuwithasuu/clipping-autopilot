@@ -1608,6 +1608,15 @@
    "result": "posted one (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
+   "done": true,
+   "closed_by": "unknown"
+  },
+  {
+   "at": "2026-12-27T11:41+00:00",
+   "stage": "early_signals",
+   "result": "6 clips, median watch 16%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
    "done": false
   }
  ],
@@ -1627,6 +1636,7 @@
   "ref-fDd5k6mwToFt": 0.98,
   "ref-UHOZRdaz4iQ": 0.98,
   "ref-UjXxWtYbz3c": 1.02,
-  "ref-Dd5k6mwToFt": 1.0
+  "ref-Dd5k6mwToFt": 1.0,
+  "ref-fDfXaWfLBk1b": 0.97
  }
 }
