@@ -1,22 +1,3 @@
-- [script] (ref-nWhKL-pwwQs) hook > action > escalation > climax > loop
-- [animation] (ref-nWhKL-pwwQs) easing: ['power2.inOut', 'bounce.out']; speed_ramps: ['Standard stop-motion frame rate']; transitions: ['Hard cuts between puppet poses']; kinetic_type: ['Pop-in text overlays']
-- [graphics] (ref-nWhKL-pwwQs) layout: Vertical 9:16 centered tabletop diorama; type_treatment: Bold white sans-serif with stroke; palette_mood: Playful earthy handmade aesthetic; camera Fixed tripod tabletop shot with slight reframing; captions Minimal centered lowercase title text
-- [sound] (ref-nWhKL-pwwQs) music: Bouncy whimsical cartoon instrumental; sfx: Squeaks and comedic pop sounds; voice: None, pure visual storytelling
-- [craft] (ref-nWhKL-pwwQs) material Brown modeling clay; lighting Soft overhead natural studio light; stop-motion Authentic lower frame rate jitter; depth Shallow depth of field with blurred background
-- [hook] (ref-zYBuSyT79q8) formula curiosity_gap: Panelists sitting on stage, central blonde guest starts singing unexpectedly with deep soulful voice (Creates an immediate cognitive dissonance between visual appearance and audio output)
-- [psychology] (ref-zYBuSyT79q8) trigger Amusement and curiosity; curiosity gap What happens when she sings?; open loop Will her voice match expectations?; payoff Mid-video vocal drop; retention Fast captions and dynamic framing; shareable because Relatable shock humor
-- [script] (ref-zYBuSyT79q8) hook > tension > reveal > reaction > loop
-- [animation] (ref-zYBuSyT79q8) easing: ['power2.out', 'back.out']; speed_ramps: Subtle slow-motion on reaction beats; transitions: Hard cuts matched to audio beats; kinetic_type: Word-by-word pop-in with accent color highlight
-- [graphics] (ref-zYBuSyT79q8) layout: Centered boxed video with blurred mirrored background fill; type_treatment: Bold sans-serif with stroke and drop shadow; palette_mood: Monochrome archive with gold accent highlights; camera Static wide shot with blurred vertical pillarbox framing; captions Centered dynamic kinetic subtitles, 1-3 words visible at once, highlighted yellow active words
-- [sound] (ref-zYBuSyT79q8) music: Acapella vocal performance; sfx: Subtle bass drops on key words; voice: Live microphone dialogue and singing
-- [hook] (ref-7wNRNU4v340) formula story_open_loop: Characters talking in a military setting with bold subtitles appearing. (Immediate narrative dialogue engages the viewer instantly.)
-- [psychology] (ref-7wNRNU4v340) trigger Amusement; curiosity gap What happens next in the conversation?; open loop Will the character escape trouble?; payoff End of sketch punchline; retention Fast character expressions and dialogue rhythm; shareable because Humorous unexpected dialogue
-- [script] (ref-7wNRNU4v340) hook > setup > escalation > punchline > loop
-- [animation] (ref-7wNRNU4v340) easing: ['power2.out', 'elastic.out']; speed_ramps: Constant with dialogue sync; transitions: Hard cuts; kinetic_type: Pop-in word by word
-- [graphics] (ref-7wNRNU4v340) layout: Centered 9:16 cartoon animation with blurred sides; type_treatment: Bold white outline captions at bottom center; palette_mood: Playful and comical; camera Static medium shot with occasional zoom; captions Animated white text with black outline highlighting active words
-- [sound] (ref-7wNRNU4v340) music: Light comedic background track; sfx: Cartoon sound effects and Foley; voice: Exaggerated voice acting
-- [hook] (ref-8l48304ojqw) formula story_open_loop: Crying woman speaking mid-sentence with bold animated captions appearing instantly (Immediate emotional intensity and high-contrast text capture attention instantly)
-- [psychology] (ref-8l48304ojqw) trigger Empathy and heartbreak; curiosity gap What caused the breakup?; open loop Will they reconcile?; payoff Middle of the clip; retention Rapid split-screen cuts; shareable because Relatable relationship trauma
 - [script] (ref-8l48304ojqw) hook > conflict > revelation > emotion > loop
 - [animation] (ref-8l48304ojqw) easing: power2.out; speed_ramps: None; transitions: Hard cuts; kinetic_type: Pop-in word-by-word highlight
 - [graphics] (ref-8l48304ojqw) layout: Vertical split screen; type_treatment: Thick outlined bold sans-serif; palette_mood: Vibrant and emotional; camera Static multi-cam setup; captions Centered bottom aligned highlighted words
@@ -238,3 +219,22 @@
 - [animation] (ref-gUn_DMLdou0) easing: ['power2.out']; speed_ramps: ['standard slow-mo luxury pan']; transitions: ['Whip pan']; kinetic_type: ['fade up']
 - [graphics] (ref-gUn_DMLdou0) layout: Minimal lower thirds; type_treatment: Clean serif overlay; palette_mood: Opulent and warm; camera Handheld Gimbal; captions Minimal centered white text
 - [sound] (ref-gUn_DMLdou0) music: Lo-fi luxury beat; sfx: ['Whoosh transitions']; voice: Confident host narration
+- [hook] (ref-yCf1g4SsB3c) formula curiosity_gap: Soldiers happily painting a wooden door onto a stone castle wall at night. (Instantly creates a puzzling scenario that forces viewers to stay and figure out the plan.)
+- [psychology] (ref-yCf1g4SsB3c) trigger Amusement at clever trickery; curiosity gap Why are soldiers painting a door on a wall?; open loop Will the attackers fall for the fake door?; payoff Twist revealed at the final second; retention Fast narrative pacing and visual gags; shareable because Absurd and clever humor appeals to everyone
+- [script] (ref-yCf1g4SsB3c) hook > escalation > twist > payoff > loop
+- [animation] (ref-yCf1g4SsB3c) easing: ['power2.out', 'back.out']; speed_ramps: Constant brisk narrative speed; transitions: Hard cuts matched to audio beats; kinetic_type: Pop-in word-by-word with dark outline
+- [graphics] (ref-yCf1g4SsB3c) layout: Centered character action with vertical framing; type_treatment: Thick black stroked yellow captions; palette_mood: Whimsical medieval adventure tone; camera Subtle push-ins and pans following action; captions Lower third centered bold pop-up words
+- [sound] (ref-yCf1g4SsB3c) music: Playful whimsical orchestral medieval track; sfx: Brush strokes, laughs, door creak; voice: Expressive comedic narrator voiceover
+- [craft] (ref-yCf1g4SsB3c) material Digital 2D paper cutout style over 3D render; lighting Cinematic night and daylight shifts; stop-motion Slight jitter on character sprites; depth Multi-plane parallax background layers
+- [hook] (ref-Sh-m5_ZnZS4) formula contrarian: Stickman walking on conveyor belt while others wear VR headsets with red icons (instantly sets up a dark visual metaphor for digital addiction)
+- [psychology] (ref-Sh-m5_ZnZS4) trigger guilt over screen time; curiosity gap will the main character escape?; open loop trapped on a scrolling conveyor belt; payoff climax at 85% mark; retention visual progression along assembly line; shareable because deeply indicts modern habits
+- [script] (ref-Sh-m5_ZnZS4) hook > problem > escalation > climax > resolution
+- [animation] (ref-Sh-m5_ZnZS4) easing: ['power2.inOut', 'linear']; speed_ramps: subtle pulse on beat drops; transitions: match cuts on character movement; kinetic_type: fade in with slight upward drift
+- [graphics] (ref-Sh-m5_ZnZS4) layout: centered vertical conveyor belt with parallax side framing; type_treatment: clean minimal sans-serif subtitles; palette_mood: dystopian cold industrial; camera locked-off medium shot with subtle zoom ins; captions minimal white centered text with red highlights
+- [sound] (ref-Sh-m5_ZnZS4) music: ambient dark synth drone; sfx: mechanical conveyor hum and robotic clicks; voice: deep solemn narrator
+- [hook] (ref-PE-nOhc2rb4) formula stop_doing: Stick figure watering a tiny sprout with dry earth and multiple abandoned holes around. (Visually dramatizes the pain point of wasted effort instantly.)
+- [psychology] (ref-PE-nOhc2rb4) trigger Inspiration; curiosity gap Will he ever find water?; open loop Quitting too early vs going deep; payoff Near the end; retention Visual progression of digging; shareable because Relatable metaphor for perseverance
+- [script] (ref-PE-nOhc2rb4) hook > problem > perseverance > payoff > loop
+- [animation] (ref-PE-nOhc2rb4) easing: power2.out; speed_ramps: Constant moderate pan; transitions: Vertical scroll; kinetic_type: Pop-in word reveal
+- [graphics] (ref-PE-nOhc2rb4) layout: Split vertical cross-section; type_treatment: Bold centered sans-serif; palette_mood: Earthy warm inspirational; camera Vertical tracking pan down; captions Minimal top-aligned highlighted words
+- [sound] (ref-PE-nOhc2rb4) music: Inspiring ambient piano; sfx: Digging and water gush; voice: Warm narrative voiceover

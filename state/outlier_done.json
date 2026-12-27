@@ -57,7 +57,8 @@
   "views": 37910659,
   "title": "43 - money or love? \ud83d\udc8e\u2764\ufe0f | #doodlecrush #animation #anime",
   "niche": "stick figure animation story",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "FpVpuDi3__U": {
   "outlier": 1348.7,
@@ -162,7 +163,8 @@
   "views": 715323,
   "title": "Three Mindsets, one rope, one safe zone. #stickman #motivation #motivational #animation #shorts",
   "niche": "stick figure animation story",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "p-9dT_-y-Pc": {
   "outlier": 1502.8,
@@ -191,7 +193,8 @@
   "views": 40831899,
   "title": "Best friends\u2764\ufe0f #bestfriend #shorts #puzzle #papercraft #handmade #diy #drawing",
   "niche": "paper craft animation",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "l2C2VQF8uKo": {
   "outlier": 5166.1,
@@ -420,6 +423,27 @@
   "views": 2488220,
   "title": "Smart Farmer Wins",
   "niche": "animated story time shorts",
+  "ok": true
+ },
+ "yCf1g4SsB3c": {
+  "outlier": 19246.9,
+  "views": 2276981,
+  "title": "The Painted Door",
+  "niche": "animated story time shorts",
+  "ok": true
+ },
+ "Sh-m5_ZnZS4": {
+  "outlier": 16994.8,
+  "views": 4262515,
+  "title": "The more we scroll, the less we grow. #motivation #obsession #humanity #stickman #discipline",
+  "niche": "stick figure animation story",
+  "ok": true
+ },
+ "PE-nOhc2rb4": {
+  "outlier": 4515.8,
+  "views": 2177925,
+  "title": "Don't Dig More Holes. Dig Deeper \ud83d\udca7 | Motivational Story #shorts",
+  "niche": "stick figure animation story",
   "ok": true
  }
 }

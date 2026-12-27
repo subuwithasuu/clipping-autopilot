@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "guilt over screen time",
+  "curiosity_gap": "will the main character escape?",
+  "open_loop": "trapped on a scrolling conveyor belt",
+  "payoff_timing": "climax at 85% mark",
+  "retention_mechanics": "visual progression along assembly line",
+  "social_proof": "millions relate to doomscrolling",
+  "shareable_because": "deeply indicts modern habits"
+ },
+ "hook": {
+  "formula": "contrarian",
+  "first_3s": "Stickman walking on conveyor belt while others wear VR headsets with red icons",
+  "why": "instantly sets up a dark visual metaphor for digital addiction"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "linear"
+  ],
+  "speed_ramps": "subtle pulse on beat drops",
+  "transitions": "match cuts on character movement",
+  "kinetic_type": "fade in with slight upward drift"
+ },
+ "graphics": {
+  "layout": "centered vertical conveyor belt with parallax side framing",
+  "type_treatment": "clean minimal sans-serif subtitles",
+  "palette_mood": "dystopian cold industrial"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital vector",
+  "lighting": "overhead spotlight rim light",
+  "stop_motion_feel": false,
+  "depth": "multi-layer parallax depth"
+ },
+ "sound": {
+  "music": "ambient dark synth drone",
+  "sfx": "mechanical conveyor hum and robotic clicks",
+  "voice": "deep solemn narrator"
+ },
+ "script_structure": "hook > problem > escalation > climax > resolution",
+ "camera": "locked-off medium shot with subtle zoom ins",
+ "caption_style": "minimal white centered text with red highlights",
+ "id": "ref-Sh-m5_ZnZS4",
+ "name": "Scroll Addiction Stickman",
+ "colors": {
+  "bg": "#12141C",
+  "accent": "#FF0000",
+  "text": "#FFFFFF",
+  "extra": [
+   "#3A3E4C",
+   "#8C92A4"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "linear"
+ ],
+ "pace": "steady medium rhythmic cut cadence",
+ "signature": [
+  "dark minimalist vector style",
+  "societal metaphor narrative",
+  "smooth loop ending"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/Sh-m5_ZnZS4"
+}

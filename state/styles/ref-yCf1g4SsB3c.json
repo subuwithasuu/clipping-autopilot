@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement at clever trickery",
+  "curiosity_gap": "Why are soldiers painting a door on a wall?",
+  "open_loop": "Will the attackers fall for the fake door?",
+  "payoff_timing": "Twist revealed at the final second",
+  "retention_mechanics": "Fast narrative pacing and visual gags",
+  "social_proof": "Over 2 million views in 3 days",
+  "shareable_because": "Absurd and clever humor appeals to everyone"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Soldiers happily painting a wooden door onto a stone castle wall at night.",
+  "why": "Instantly creates a puzzling scenario that forces viewers to stay and figure out the plan."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": "Constant brisk narrative speed",
+  "transitions": "Hard cuts matched to audio beats",
+  "kinetic_type": "Pop-in word-by-word with dark outline"
+ },
+ "graphics": {
+  "layout": "Centered character action with vertical framing",
+  "type_treatment": "Thick black stroked yellow captions",
+  "palette_mood": "Whimsical medieval adventure tone"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Digital 2D paper cutout style over 3D render",
+  "lighting": "Cinematic night and daylight shifts",
+  "stop_motion_feel": "Slight jitter on character sprites",
+  "depth": "Multi-plane parallax background layers"
+ },
+ "sound": {
+  "music": "Playful whimsical orchestral medieval track",
+  "sfx": "Brush strokes, laughs, door creak",
+  "voice": "Expressive comedic narrator voiceover"
+ },
+ "script_structure": "hook > escalation > twist > payoff > loop",
+ "camera": "Subtle push-ins and pans following action",
+ "caption_style": "Lower third centered bold pop-up words",
+ "id": "ref-yCf1g4SsB3c",
+ "name": "Painted Castle Door",
+ "colors": {
+  "bg": "#1A2536",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#8B5A2B",
+   "#4682B4",
+   "#708090"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "Fast cuts every 1.5 to 2 seconds",
+ "signature": [
+  "Animated story shorts",
+  "Clever medieval twists",
+  "Surprise endings"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/yCf1g4SsB3c"
+}
