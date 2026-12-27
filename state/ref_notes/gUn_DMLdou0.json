@@ -1,0 +1,45 @@
+{
+ "src": "state/refs/gUn_DMLdou0",
+ "name": "Luxury Home Tour",
+ "notes": {
+  "hook_by_second": [
+   "Host stands in corridor welcoming viewer",
+   "Camera pans toward bedroom entrance",
+   "Pan reveals luxury interior design",
+   "Camera pushes into master suite",
+   "Final shot of premium bed setup"
+  ],
+  "script_lines": [
+   "Welcome to this ultra-luxury home tour.",
+   "Check out this incredible hallway.",
+   "Wait until you see the bedroom."
+  ],
+  "cut_times": [
+   "0:00",
+   "0:02",
+   "0:04"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#C5A059",
+   "#FFFFFF",
+   "#E5E5E5",
+   "#2C2C2C"
+  ],
+  "motion_types": [
+   "whip pan",
+   "push in",
+   "stabilized pan"
+  ],
+  "kinetic_text": "Subtle fade in with slight upward drift",
+  "sfx_and_music": "Ambient luxury beat with transition whooshes",
+  "why_viral": "High-end production value and aspirational lifestyle appeal"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Host stands in grand hallway introducing luxury space",
+  "why": "Establishes high-value setting immediately"
+ },
+ "script_structure": "hook > tour > reveal > CTA",
+ "transcript": ""
+}

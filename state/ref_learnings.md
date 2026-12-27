@@ -1,9 +1,3 @@
-- [animation] (ref-dFfirYSzgKo) easing: ['power1.inOut', 'bounce.out']; speed_ramps: constant stop-motion frame rate; transitions: jump cuts between sculpted states; kinetic_type: none
-- [graphics] (ref-dFfirYSzgKo) layout: centered diorama view; type_treatment: minimalist title card; palette_mood: vibrant craft workshop; camera static tripod macro shot; captions bold outlined title overlay
-- [sound] (ref-dFfirYSzgKo) music: upbeat whimsical instrumental; sfx: clay squishes and arrow twangs; voice: none
-- [craft] (ref-dFfirYSzgKo) material modeling clay; lighting bright tabletop studio light; stop-motion hand-crafted frame jitter; depth shallow depth of field
-- [hook] (ref-nWhKL-pwwQs) formula story_open_loop: Clay rabbit sneaks up to characters and grabs a carrot (Immediate visual action triggers instant curiosity)
-- [psychology] (ref-nWhKL-pwwQs) trigger Amusement and suspense; curiosity gap Will the rabbit escape with the stolen food?; open loop Rabbit grabs carrot and flees instantly; payoff Sudden comedic resolution at the end; retention Fast puppet movement and surprise actions; shareable because Relatable slapstick comedy and charming stop motion
 - [script] (ref-nWhKL-pwwQs) hook > action > escalation > climax > loop
 - [animation] (ref-nWhKL-pwwQs) easing: ['power2.inOut', 'bounce.out']; speed_ramps: ['Standard stop-motion frame rate']; transitions: ['Hard cuts between puppet poses']; kinetic_type: ['Pop-in text overlays']
 - [graphics] (ref-nWhKL-pwwQs) layout: Vertical 9:16 centered tabletop diorama; type_treatment: Bold white sans-serif with stroke; palette_mood: Playful earthy handmade aesthetic; camera Fixed tripod tabletop shot with slight reframing; captions Minimal centered lowercase title text
@@ -238,3 +232,9 @@
 - [animation] (ref-e3gk-DU3ToE) easing: ['power2.out']; speed_ramps: ['standard']; transitions: ['hard cuts']; kinetic_type: pop-in words with stroke
 - [graphics] (ref-e3gk-DU3ToE) layout: centered animated character on 3D farm environment; type_treatment: bold outlined captions bottom center; palette_mood: vibrant storybook; camera static wide with occasional punch-ins; captions animated multi-word highlight in white with black stroke
 - [sound] (ref-e3gk-DU3ToE) music: upbeat quirky folk; sfx: whooshes and pops; voice: expressive male narration
+- [hook] (ref-gUn_DMLdou0) formula curiosity_gap: Host stands in grand hallway introducing luxury space (Establishes high-value setting immediately)
+- [psychology] (ref-gUn_DMLdou0) trigger Aspiration; curiosity gap What does the full tour reveal?; open loop Waiting to see the main master bedroom; payoff Mid-video at 4 seconds; retention Fast room transitions; shareable because Shows extreme wealth and design inspiration
+- [script] (ref-gUn_DMLdou0) hook > tour > reveal > CTA
+- [animation] (ref-gUn_DMLdou0) easing: ['power2.out']; speed_ramps: ['standard slow-mo luxury pan']; transitions: ['Whip pan']; kinetic_type: ['fade up']
+- [graphics] (ref-gUn_DMLdou0) layout: Minimal lower thirds; type_treatment: Clean serif overlay; palette_mood: Opulent and warm; camera Handheld Gimbal; captions Minimal centered white text
+- [sound] (ref-gUn_DMLdou0) music: Lo-fi luxury beat; sfx: ['Whoosh transitions']; voice: Confident host narration

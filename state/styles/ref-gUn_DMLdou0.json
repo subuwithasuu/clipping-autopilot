@@ -1,0 +1,78 @@
+{
+ "psychology": {
+  "emotional_trigger": "Aspiration",
+  "curiosity_gap": "What does the full tour reveal?",
+  "open_loop": "Waiting to see the main master bedroom",
+  "payoff_timing": "Mid-video at 4 seconds",
+  "retention_mechanics": "Fast room transitions",
+  "social_proof": "High-end luxury setting",
+  "shareable_because": "Shows extreme wealth and design inspiration"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Host stands in grand hallway introducing luxury space",
+  "why": "Establishes high-value setting immediately"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "standard slow-mo luxury pan"
+  ],
+  "transitions": [
+   "Whip pan"
+  ],
+  "kinetic_type": [
+   "fade up"
+  ]
+ },
+ "graphics": {
+  "layout": "Minimal lower thirds",
+  "type_treatment": "Clean serif overlay",
+  "palette_mood": "Opulent and warm"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video",
+  "lighting": "Natural warm interior lighting",
+  "stop_motion_feel": false,
+  "depth": "Shallow depth of field"
+ },
+ "sound": {
+  "music": "Lo-fi luxury beat",
+  "sfx": [
+   "Whoosh transitions"
+  ],
+  "voice": "Confident host narration"
+ },
+ "script_structure": "hook > tour > reveal > CTA",
+ "camera": "Handheld Gimbal",
+ "caption_style": "Minimal centered white text",
+ "id": "ref-gUn_DMLdou0",
+ "name": "Luxury Home Tour",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#C5A059",
+  "text": "#FFFFFF",
+  "extra": [
+   "#E5E5E5",
+   "#2C2C2C",
+   "#8C7853"
+  ]
+ },
+ "fonts": {
+  "head": "Cinzel",
+  "body": "Montserrat"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "Fast cut rhythm",
+ "signature": [
+  "Luxury aesthetics",
+  "Smooth pans",
+  "Grand reveals"
+ ],
+ "source": "reference reel state/refs/gUn_DMLdou0"
+}
