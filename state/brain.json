@@ -1494,6 +1494,14 @@
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
    "done": false
+  },
+  {
+   "at": "2026-12-27T14:14+00:00",
+   "stage": "publish",
+   "result": "posted boxabl-es-fnedn2yi-690 (instagram)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {

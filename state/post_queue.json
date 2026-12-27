@@ -152,11 +152,17 @@
   "end": 719.24,
   "created": "2026-12-27T11:56:09+00:00",
   "note": "approved by the owner",
-  "status": "mac_approved",
+  "status": "posted",
   "mac": true,
   "pages": [
    "scalemindsetdaily",
    "scale-mindset-daily"
-  ]
+  ],
+  "posted_at": "2026-12-27T14:12:34Z",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DhdHgSus53u/",
+   "youtube": "https://youtube.com/shorts/c4EEnkpweoQ"
+  },
+  "yt_tries": 1
  }
 ]

@@ -186,9 +186,37 @@
    "youtube": "https://youtube.com/shorts/8EHW8tWj8WA"
   },
   "posted_at": "2026-12-27T13:31:11Z",
-  "status": "urgent",
+  "status": "expired",
   "submitted": {
    "youtube": "error: dialog stayed open: can't be submitted youtube clips don't show here yet. paste the link below. posts have to be submitted within 30 minutes of going live, and this one is past that window. post again and submit it right away. posted from one of your linked accounts not already submitted to a campaign posted within the last 30 minutes i've read the requirements and accept that non-compliant clips may be auto-rejected. submit clip"
+  }
+ },
+ {
+  "id": "boxabl-es-fnedn2yi-690",
+  "campaign": "boxabl",
+  "hook": "The goal: One house every 90 minutes",
+  "caption": "BOXABL: He built a massive factory to test a specific speed. Can you picture a house appearing in less than two hours?\n\n@boxabl\n\nMusic: Autumn Chillout by Steven Booth (Jamendo), CC BY",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DhdHgSus53u/"
+  },
+  "posted_at": "2026-12-27T14:12:34Z",
+  "status": "done",
+  "submitted": {
+   "instagram": "ok"
+  }
+ },
+ {
+  "id": "boxabl-es-fnedn2yi-690_yt",
+  "campaign": "boxabl",
+  "hook": "The goal: One house every 90 minutes",
+  "caption": "BOXABL: He built a massive factory to test a specific speed. Can you picture a house appearing in less than two hours?\n\n@boxabl\n\nMusic: Autumn Chillout by Steven Booth (Jamendo), CC BY",
+  "links": {
+   "youtube": "https://youtube.com/shorts/c4EEnkpweoQ"
+  },
+  "posted_at": "2026-12-27T14:38:39Z",
+  "status": "done",
+  "submitted": {
+   "youtube": "ok"
   }
  }
 ]

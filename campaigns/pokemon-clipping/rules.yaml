@@ -47,6 +47,7 @@ workflow:
 audience:
   target: US / tier-1 viewers
 clip:
+  on_topic: [card, cards, price, priced, sold, sell, bid, bids, worth, value, grade, graded, psa, dollars, bucks, pack, pull, pulled, holo, market]
   min_seconds: 10
   max_seconds: 60
   required_mentions:
