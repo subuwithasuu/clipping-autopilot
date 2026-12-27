@@ -1,22 +1,17 @@
 {
- "generated": "2026-12-26T11:56+00:00",
- "n_recipes": 205,
+ "generated": "2026-12-27T12:03+00:00",
+ "n_recipes": 206,
  "outliers_ranked": 40,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 151.1,
-   "example": "Airplane engine falls off, text asks who pulls the plane with timer"
+   "weight": 152.88,
+   "example": "Blue pump lifts water into pot"
   },
   {
    "item": "story_open_loop",
-   "weight": 104.76,
+   "weight": 100.27,
    "example": "Crowd of identical stick figures marching in dark uniform rhythm."
-  },
-  {
-   "item": "direct_question",
-   "weight": 20.23,
-   "example": "Green man offers diamond to girl, she refuses"
   },
   {
    "item": "stakes",
@@ -24,8 +19,13 @@
    "example": "red hospital voiceover danger"
   },
   {
+   "item": "direct_question",
+   "weight": 15.72,
+   "example": "Black void, curved dark surface, caption 'so perfectly'"
+  },
+  {
    "item": "contrarian",
-   "weight": 9.0,
+   "weight": 14.23,
    "example": "Finger touches screen lightly while pen presses hard with text overlay"
   },
   {
@@ -62,12 +62,12 @@
  ],
  "animation": [
   {
-   "item": "Hard cuts",
-   "weight": 37.07
-  },
-  {
    "item": "None",
    "weight": 34.08
+  },
+  {
+   "item": "Hard cuts",
+   "weight": 32.57
   },
   {
    "item": "none",
@@ -92,10 +92,6 @@
    "weight": 9.77
   },
   {
-   "item": "Centered vertical frame",
-   "weight": 9.39
-  },
-  {
    "item": "Vertical split screen",
    "weight": 6.64
   },
@@ -109,6 +105,10 @@
   },
   {
    "item": "centered",
+   "weight": 5.87
+  },
+  {
+   "item": "all caps tracked",
    "weight": 5.87
   }
  ],
@@ -126,8 +126,8 @@
    "weight": 8.55
   },
   {
-   "item": "rapid cuts",
-   "weight": 6.27
+   "item": "Fast cuts every 1.5 to 2 seconds",
+   "weight": 7.28
   }
  ],
  "craft": [
@@ -197,8 +197,8 @@
     "weight": 10.81
    },
    {
-    "item": "End of reel",
-    "weight": 7.51
+    "item": "Near the end",
+    "weight": 10.65
    }
   ],
   "retention_mechanics": [
@@ -245,13 +245,13 @@
   ]
  },
  "rules": [
-  "Open with a curiosity-gap question or bold claim.",
-  "Use hard cuts every 0.5\u20131.5 seconds to reset attention.",
-  "Keep vertical 9:16 centered frame with subject in middle third.",
-  "Structure hook > tension > payoff > loop, payoff at end.",
-  "Withhold the outcome until the final frame to force rewatch.",
-  "State one exact number in the hook, then delay its meaning.",
-  "Frame loss as your identity loses X if skipped.",
-  "End with unresolved tension so viewers loop to find closure."
+  "Hook with a curiosity gap in first 1.5 seconds.",
+  "Use hard cuts every 1.5 to 2 seconds.",
+  "Structure script as hook, tension, payoff, loop.",
+  "Open an unresolved loop and close it at the end.",
+  "Add specific numbers to raise stakes and loss aversion.",
+  "Frame vertical 9:16 centered tabletop diorama with minimal text.",
+  "Use fast rhythmic cuts and clay-molding reveals for retention.",
+  "Trigger identity by showing relatable miniature disaster viewers share."
  ]
 }

@@ -1709,5 +1709,77 @@
   },
   "fix": "Replace the distracting background video loops and grid overlays with a unified, stylized color-graded background that matches the 3D asset palette.",
   "ref": "ref-fDfXaWfLBk1b"
+ },
+ {
+  "id": "growth_20261222-1036",
+  "style": "ref-UHOZRdaz4iQ",
+  "at": "2026-12-27T12:03+00:00",
+  "motion": 5.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 6.0,
+  "total": 6.5,
+  "reasons": {
+   "motion": "Simple static background footage paired with basic 3D icon popping in; lacks dynamic camera or particle movement.",
+   "legibility": "Large bold fonts with high-contrast white and red coloring make text extremely readable instantly.",
+   "composition": "Centered text and floating 3D graphics align well within vertical 9:16 safe zones, though backgrounds feel repetitive.",
+   "polish": "Clean layout and proper margins, but duotone pink color grading on background clips looks slightly muddy."
+  },
+  "fix": "Add smooth parallax camera movement and dynamic particle effects to the background plates to elevate motion and polish.",
+  "ref": ""
+ },
+ {
+  "id": "growth_20261223-1011",
+  "style": "ref-UjXxWtYbz3c",
+  "at": "2026-12-27T12:04+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 8.0,
+  "total": 7.5,
+  "reasons": {
+   "motion": "good kinetic typography transitions and pacing aligned with narrative beats",
+   "legibility": "high contrast bold white text with clear hierarchy against dark video background",
+   "composition": "centered vertical layout with consistent framing and minimal visual clutter",
+   "polish": "clean production finish with professional font choice and color coding"
+  },
+  "fix": "add more dynamic scaling or graphic elements during text builds to increase visual engagement",
+  "ref": "ref-UjXxWtYbz3c"
+ },
+ {
+  "id": "growth_20261226-1008",
+  "style": "ref-Dd5k6mwToFt",
+  "at": "2026-12-27T12:04+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 8.0,
+  "polish": 7.0,
+  "total": 7.5,
+  "reasons": {
+   "motion": "Good pace with frequent cuts matching speech and subtle background motion, though 3D elements lack dynamic animation.",
+   "legibility": "Clear bold white text with strong contrast against dark backgrounds and pill highlights, though caption placement is slightly low.",
+   "composition": "Clean 9:16 vertical centering with balanced 3D graphic elements and readable typography hierarchy.",
+   "polish": "Consistent styling and color grading, but minor visual clutter from repeating dot-grid overlays detracts from a clean finish."
+  },
+  "fix": "Remove the distracting dot-grid overlay across frames to elevate the visual polish and cleanliness of the composition.",
+  "ref": "ref-Dd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261227-1048",
+  "style": "ref-fDfXaWfLBk1b",
+  "at": "2026-12-27T12:04+00:00",
+  "motion": 6.0,
+  "legibility": 5.0,
+  "composition": 5.0,
+  "polish": 6.0,
+  "total": 5.5,
+  "reasons": {
+   "motion": "3D icons and characters change between frames, but the motion feels disconnected from any smooth narrative flow.",
+   "legibility": "Main title text covers a large area with low contrast against shifting background colors, and the lower captions are quite small.",
+   "composition": "Cluttered layout with floating 3D graphic elements dropped over varying photographic backgrounds without strong visual hierarchy.",
+   "polish": "The aesthetic mixes retro scanlines, photographic video loops, and cartoon 3D assets inconsistently, giving a template-driven feel."
+  },
+  "fix": "Standardize the background and maintain a consistent visual theme to improve composition and legibility.",
+  "ref": "ref-fDfXaWfLBk1b"
  }
 ]

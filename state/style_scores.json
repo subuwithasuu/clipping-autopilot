@@ -87,29 +87,29 @@
   "promoted": false
  },
  "ref-UHOZRdaz4iQ": {
-  "n": 5,
-  "mean_score": 6.8,
+  "n": 6,
+  "mean_score": 6.75,
   "lift": 0.98,
   "source": "anim_proxy"
  },
  "ref-UjXxWtYbz3c": {
-  "n": 5,
-  "mean_score": 7.2,
-  "lift": 1.02,
+  "n": 6,
+  "mean_score": 7.25,
+  "lift": 1.03,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-Dd5k6mwToFt": {
-  "n": 2,
-  "mean_score": 7.0,
-  "lift": 1.0,
+  "n": 3,
+  "mean_score": 7.167,
+  "lift": 1.01,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-fDfXaWfLBk1b": {
-  "n": 1,
-  "mean_score": 6.25,
-  "lift": 0.97,
+  "n": 2,
+  "mean_score": 5.875,
+  "lift": 0.94,
   "source": "anim_proxy",
   "promoted": false
  }

@@ -1446,6 +1446,38 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": false
+  },
+  {
+   "at": "2026-12-27T12:03+00:00",
+   "stage": "score",
+   "result": "growth_20261222-1036 animation score 6.5/10 (weakest: motion)",
+   "next_action": "animation: fix Add smooth parallax camera movement and dynamic particle effects to the background plates to elevate motion and polish.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-27T12:04+00:00",
+   "stage": "score",
+   "result": "growth_20261223-1011 animation score 7.5/10 (weakest: motion)",
+   "next_action": "animation: fix add more dynamic scaling or graphic elements during text builds to increase visual engagement",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-27T12:04+00:00",
+   "stage": "score",
+   "result": "growth_20261226-1008 animation score 7.5/10 (weakest: motion)",
+   "next_action": "animation: fix Remove the distracting dot-grid overlay across frames to elevate the visual polish and cleanliness of the composition.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-27T12:04+00:00",
+   "stage": "score",
+   "result": "growth_20261227-1048 animation score 5.5/10 (weakest: legibility)",
+   "next_action": "animation: fix Standardize the background and maintain a consistent visual theme to improve composition and legibility.",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
@@ -1463,8 +1495,8 @@
   "ref-DfXWSw-B7du": 0.89,
   "ref-fDd5k6mwToFt": 0.98,
   "ref-UHOZRdaz4iQ": 0.98,
-  "ref-UjXxWtYbz3c": 1.02,
-  "ref-Dd5k6mwToFt": 1.0,
-  "ref-fDfXaWfLBk1b": 0.97
+  "ref-UjXxWtYbz3c": 1.03,
+  "ref-Dd5k6mwToFt": 1.01,
+  "ref-fDfXaWfLBk1b": 0.94
  }
 }

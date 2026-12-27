@@ -1,21 +1,21 @@
 # Outlier playbook (auto, ranked by outlier evidence)
-205 recipes, 40 outliers. Updated 2026-12-26T11:56+00:00
+206 recipes, 40 outliers. Updated 2026-12-27T12:03+00:00
 
 ## Rules
-- Open with a curiosity-gap question or bold claim.
-- Use hard cuts every 0.5–1.5 seconds to reset attention.
-- Keep vertical 9:16 centered frame with subject in middle third.
-- Structure hook > tension > payoff > loop, payoff at end.
-- Withhold the outcome until the final frame to force rewatch.
-- State one exact number in the hook, then delay its meaning.
-- Frame loss as your identity loses X if skipped.
-- End with unresolved tension so viewers loop to find closure.
+- Hook with a curiosity gap in first 1.5 seconds.
+- Use hard cuts every 1.5 to 2 seconds.
+- Structure script as hook, tension, payoff, loop.
+- Open an unresolved loop and close it at the end.
+- Add specific numbers to raise stakes and loss aversion.
+- Frame vertical 9:16 centered tabletop diorama with minimal text.
+- Use fast rhythmic cuts and clay-molding reveals for retention.
+- Trigger identity by showing relatable miniature disaster viewers share.
 
 ## hooks
-- (151.1) curiosity_gap
-- (104.76) story_open_loop
-- (20.23) direct_question
+- (152.88) curiosity_gap
+- (100.27) story_open_loop
 - (16.83) stakes
+- (15.72) direct_question
 
 ## script_structures
 - (11.84) hook > action > escalation > climax > loop
@@ -24,22 +24,22 @@
 - (5.87) hook > problem > contrast > payoff > cta
 
 ## animation
-- (37.07) Hard cuts
 - (34.08) None
+- (32.57) Hard cuts
 - (19.57) none
 - (17.43) hard cut
 
 ## format
 - (9.77) Vertical 9:16 centered tabletop diorama
-- (9.39) Centered vertical frame
 - (6.64) Vertical split screen
 - (6.13) centered vertical miniature diorama
+- (6.13) ["minimalist title overlay"]
 
 ## pace
 - (10.97) Fast cuts
 - (10.53) Fast rhythmic cuts
 - (8.55) fast cut rhythm
-- (6.27) rapid cuts
+- (7.28) Fast cuts every 1.5 to 2 seconds
 
 ## craft
 - (6.13) brown clay / plasticine
