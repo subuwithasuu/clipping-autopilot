@@ -1,140 +1,29 @@
 [
  {
-  "name": "marvel avengers doomsday",
-  "kind": "event",
-  "keywords": [
-   "avengers doomsday",
-   "lewis pullman",
-   "marvel",
-   "robert downey jr",
-   "sentry"
-  ],
-  "momentum": 7.0,
-  "weeks_seen": 1,
-  "this_week": 6
- },
- {
-  "name": "chipotle hack",
-  "kind": "format",
-  "keywords": [
-   "chipotle bowl",
-   "chipotle hack",
-   "chipotle ordering hack",
-   "ordering hack",
-   "zackdfilms"
-  ],
-  "momentum": 5.0,
-  "weeks_seen": 1,
-  "this_week": 4
- },
- {
-  "name": "chatgpt and ai tools",
-  "kind": "product",
-  "keywords": [
-   "ai technology",
-   "anthropic",
-   "chatgpt",
-   "claude"
-  ],
-  "momentum": 5.0,
-  "weeks_seen": 1,
-  "this_week": 4
- },
- {
-  "name": "iphone duo",
-  "kind": "product",
-  "keywords": [
-   "apple",
-   "foldable",
-   "foldable iphone",
-   "iphone duo",
-   "iphone duo durability",
-   "iphone fold"
-  ],
-  "momentum": 4.0,
-  "weeks_seen": 1,
-  "this_week": 3
- },
- {
-  "name": "jamal china dance",
-  "kind": "meme",
-  "keywords": [
-   "china",
-   "china dance",
-   "ishowspeed",
-   "ishowspeed china",
-   "jamal",
-   "jamal china dance"
-  ],
-  "momentum": 4.0,
-  "weeks_seen": 1,
-  "this_week": 3
- },
- {
-  "name": "avengers doomsday",
+  "name": "elf on the shelf",
   "kind": "subject",
   "keywords": [
-   "avengers doomsday",
-   "lewis pullman",
-   "mjolnir",
-   "robert downey jr"
+   "christmas elf",
+   "elf ideas",
+   "elf on the shelf",
+   "elf on the shelf ideas"
   ],
   "momentum": 4.0,
   "weeks_seen": 1,
   "this_week": 3
  },
  {
-  "name": "samsung galaxy s27 ultra",
-  "kind": "product",
+  "name": "caseoh",
+  "kind": "person",
   "keywords": [
-   "cobalt violet",
-   "galaxy s27",
-   "galaxy s27 ultra",
-   "s27 ultra",
-   "samsung",
-   "samsung galaxy",
-   "smartphone"
+   "caseoh",
+   "caseoh funny",
+   "caseoh horror",
+   "caseohgames"
   ],
   "momentum": 3.0,
   "weeks_seen": 1,
   "this_week": 2
- },
- {
-  "name": "minecraft",
-  "kind": "game",
-  "keywords": [
-   "aphmau",
-   "block",
-   "block game",
-   "eystreem",
-   "grian minecraft",
-   "minecraft",
-   "minecraft aphmau",
-   "minecraft hardcore",
-   "minecraft mod",
-   "minecraft nether",
-   "minecraft roleplay",
-   "minecraft smp"
-  ],
-  "momentum": 1.47,
-  "weeks_seen": 5,
-  "this_week": 6
- },
- {
-  "name": "grand theft auto vi",
-  "kind": "game",
-  "keywords": [
-   "grand theft auto 6",
-   "grand theft auto vi",
-   "gta 6",
-   "gta 6 meme",
-   "gta vi",
-   "gta6",
-   "rockstar"
-  ],
-  "momentum": 1.25,
-  "weeks_seen": 2,
-  "this_week": 4
  },
  {
   "name": "roblox",
@@ -153,8 +42,294 @@
    "roblox funny moments",
    "roblox gameplay"
   ],
+  "momentum": 2.15,
+  "weeks_seen": 6,
+  "this_week": 6
+ },
+ {
+  "name": "kanye west",
+  "kind": "person",
+  "keywords": [
+   "kanye",
+   "kanye news",
+   "kanye west",
+   "ye"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "khloe kardashian",
+  "kind": "person",
+  "keywords": [
+   "kardashians",
+   "khloe",
+   "khloe kardashian"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "zac efron",
+  "kind": "person",
+  "keywords": [
+   "efron",
+   "zac efron",
+   "zac efron movies"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "kirsten dunst",
+  "kind": "person",
+  "keywords": [
+   "dunst",
+   "kirsten dunst",
+   "kirsten dunst movies"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "noah jupe",
+  "kind": "person",
+  "keywords": [
+   "jupe",
+   "noah jupe",
+   "noah jupe actor"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "jynxzi",
+  "kind": "person",
+  "keywords": [
+   "jynxzi",
+   "jynxzi clips",
+   "jynxzi reacts",
+   "rainbow six siege"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "brad pitt",
+  "kind": "person",
+  "keywords": [
+   "brad pitt",
+   "brad pitt scene",
+   "cliff booth",
+   "cliff booth movie"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "the rookie",
+  "kind": "subject",
+  "keywords": [
+   "the rookie",
+   "the rookie clips",
+   "the rookie show"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "criminal minds",
+  "kind": "subject",
+  "keywords": [
+   "bau",
+   "criminal minds",
+   "criminal minds clips"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "world chess championship",
+  "kind": "event",
+  "keywords": [
+   "chess championship",
+   "chess drama",
+   "gothamchess",
+   "world chess championship"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "pluto tv",
+  "kind": "product",
+  "keywords": [
+   "pluto streaming",
+   "pluto tv",
+   "pluto tv free"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "ai mathematics",
+  "kind": "subject",
+  "keywords": [
+   "ai math",
+   "ai mathematics",
+   "artificial intelligence math",
+   "math ai"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "pokemon vgc",
+  "kind": "game",
+  "keywords": [
+   "competitive pokemon",
+   "pokemon",
+   "pokemon vgc",
+   "wolfe glick"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "clash royale",
+  "kind": "game",
+  "keywords": [
+   "clash royale",
+   "clash royale update",
+   "supercell",
+   "tv royale"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "brawl stars",
+  "kind": "game",
+  "keywords": [
+   "brawl pass",
+   "brawl stars",
+   "brawl stars update",
+   "supercell"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1,
+  "this_week": 1
+ },
+ {
+  "name": "iphone duo",
+  "kind": "product",
+  "keywords": [
+   "apple",
+   "apple iphone duo",
+   "foldable",
+   "foldable iphone",
+   "iphone duo",
+   "iphone duo durability",
+   "iphone fold"
+  ],
+  "momentum": 1.25,
+  "weeks_seen": 2,
+  "this_week": 4
+ },
+ {
+  "name": "ishowspeed",
+  "kind": "person",
+  "keywords": [
+   "ishowspeed",
+   "ishowspeed basketball",
+   "ishowspeed china",
+   "speed",
+   "speed clips",
+   "speed stream"
+  ],
+  "momentum": 1.0,
+  "weeks_seen": 2,
+  "this_week": 1
+ },
+ {
+  "name": "kai cenat",
+  "kind": "person",
+  "keywords": [
+   "amp",
+   "amp kai",
+   "kai cenat",
+   "kai cenat clips",
+   "kai cenat funny",
+   "kai cenat live"
+  ],
+  "momentum": 1.0,
+  "weeks_seen": 2,
+  "this_week": 1
+ },
+ {
+  "name": "grand theft auto",
+  "kind": "game",
+  "keywords": [
+   "grand theft auto",
+   "gta",
+   "gta 5",
+   "gta 6",
+   "gta v",
+   "gta vi",
+   "rockstar games"
+  ],
   "momentum": 0.75,
-  "weeks_seen": 5,
+  "weeks_seen": 2,
   "this_week": 2
+ },
+ {
+  "name": "minecraft",
+  "kind": "game",
+  "keywords": [
+   "aphmau",
+   "block",
+   "block game",
+   "cash and nico",
+   "eystreem",
+   "grian minecraft",
+   "karl jacobs",
+   "minecraft",
+   "minecraft aphmau",
+   "minecraft hardcore",
+   "minecraft mod",
+   "minecraft nether"
+  ],
+  "momentum": 0.57,
+  "weeks_seen": 6,
+  "this_week": 2
+ },
+ {
+  "name": "nvidia rtx 5090",
+  "kind": "product",
+  "keywords": [
+   "jensen huang",
+   "nvidia",
+   "nvidia 5090",
+   "nvidia rtx 5090",
+   "rtx 5090",
+   "rtx 5090 melt"
+  ],
+  "momentum": 0.5,
+  "weeks_seen": 2,
+  "this_week": 1
  }
 ]

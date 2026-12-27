@@ -117,7 +117,8 @@
    "2026-12-06": 2,
    "2026-12-10": 2,
    "2026-12-13": 3,
-   "2026-12-20": 2
+   "2026-12-20": 2,
+   "2026-12-27": 6
   },
   "kind": "game",
   "keywords": [
@@ -134,8 +135,8 @@
    "roblox funny moments",
    "roblox gameplay"
   ],
-  "momentum": 0.75,
-  "weeks_seen": 5
+  "momentum": 2.15,
+  "weeks_seen": 6
  },
  "minecraft": {
   "weeks": {
@@ -143,25 +144,26 @@
    "2026-12-06": 5,
    "2026-12-10": 3,
    "2026-12-13": 3,
-   "2026-12-20": 6
+   "2026-12-20": 6,
+   "2026-12-27": 2
   },
   "kind": "game",
   "keywords": [
    "aphmau",
    "block",
    "block game",
+   "cash and nico",
    "eystreem",
    "grian minecraft",
+   "karl jacobs",
    "minecraft",
    "minecraft aphmau",
    "minecraft hardcore",
    "minecraft mod",
-   "minecraft nether",
-   "minecraft roleplay",
-   "minecraft smp"
+   "minecraft nether"
   ],
-  "momentum": 1.47,
-  "weeks_seen": 5
+  "momentum": 0.57,
+  "weeks_seen": 6
  },
  "thanksgiving & holiday season": {
   "weeks": {
@@ -479,7 +481,7 @@
    "gta6",
    "rockstar"
   ],
-  "momentum": 1.25,
+  "momentum": 0.22,
   "weeks_seen": 2
  },
  "playstation 5": {
@@ -729,18 +731,21 @@
  },
  "grand theft auto": {
   "weeks": {
-   "2026-12-13": 3
+   "2026-12-13": 3,
+   "2026-12-27": 2
   },
   "kind": "game",
   "keywords": [
    "grand theft auto",
+   "gta",
    "gta 5",
    "gta 6",
+   "gta v",
    "gta vi",
    "rockstar games"
   ],
-  "momentum": 0.25,
-  "weeks_seen": 1
+  "momentum": 0.75,
+  "weeks_seen": 2
  },
  "iphone duo & foldable apple devices": {
   "weeks": {
@@ -758,17 +763,20 @@
  },
  "nvidia rtx 5090": {
   "weeks": {
-   "2026-12-13": 3
+   "2026-12-13": 3,
+   "2026-12-27": 1
   },
   "kind": "product",
   "keywords": [
    "jensen huang",
    "nvidia",
    "nvidia 5090",
-   "rtx 5090"
+   "nvidia rtx 5090",
+   "rtx 5090",
+   "rtx 5090 melt"
   ],
-  "momentum": 0.25,
-  "weeks_seen": 1
+  "momentum": 0.5,
+  "weeks_seen": 2
  },
  "vlogmas content format": {
   "weeks": {
@@ -814,31 +822,37 @@
  },
  "ishowspeed": {
   "weeks": {
-   "2026-12-13": 1
+   "2026-12-13": 1,
+   "2026-12-27": 1
   },
   "kind": "person",
   "keywords": [
    "ishowspeed",
+   "ishowspeed basketball",
    "ishowspeed china",
    "speed",
+   "speed clips",
    "speed stream"
   ],
-  "momentum": 0.5,
-  "weeks_seen": 1
+  "momentum": 1.0,
+  "weeks_seen": 2
  },
  "kai cenat": {
   "weeks": {
-   "2026-12-13": 1
+   "2026-12-13": 1,
+   "2026-12-27": 1
   },
   "kind": "person",
   "keywords": [
+   "amp",
    "amp kai",
    "kai cenat",
+   "kai cenat clips",
    "kai cenat funny",
    "kai cenat live"
   ],
-  "momentum": 0.5,
-  "weeks_seen": 1
+  "momentum": 1.0,
+  "weeks_seen": 2
  },
  "pgl major esports": {
   "weeks": {
@@ -866,24 +880,26 @@
    "robert downey jr",
    "sentry"
   ],
-  "momentum": 7.0,
+  "momentum": 0.14,
   "weeks_seen": 1
  },
  "iphone duo": {
   "weeks": {
-   "2026-12-20": 3
+   "2026-12-20": 3,
+   "2026-12-27": 4
   },
   "kind": "product",
   "keywords": [
    "apple",
+   "apple iphone duo",
    "foldable",
    "foldable iphone",
    "iphone duo",
    "iphone duo durability",
    "iphone fold"
   ],
-  "momentum": 4.0,
-  "weeks_seen": 1
+  "momentum": 1.25,
+  "weeks_seen": 2
  },
  "samsung galaxy s27 ultra": {
   "weeks": {
@@ -899,7 +915,7 @@
    "samsung galaxy",
    "smartphone"
   ],
-  "momentum": 3.0,
+  "momentum": 0.33,
   "weeks_seen": 1
  },
  "chipotle hack": {
@@ -914,7 +930,7 @@
    "ordering hack",
    "zackdfilms"
   ],
-  "momentum": 5.0,
+  "momentum": 0.2,
   "weeks_seen": 1
  },
  "jamal china dance": {
@@ -930,7 +946,7 @@
    "jamal",
    "jamal china dance"
   ],
-  "momentum": 4.0,
+  "momentum": 0.25,
   "weeks_seen": 1
  },
  "chatgpt and ai tools": {
@@ -944,7 +960,7 @@
    "chatgpt",
    "claude"
   ],
-  "momentum": 5.0,
+  "momentum": 0.2,
   "weeks_seen": 1
  },
  "avengers doomsday": {
@@ -958,7 +974,238 @@
    "mjolnir",
    "robert downey jr"
   ],
+  "momentum": 0.25,
+  "weeks_seen": 1
+ },
+ "elf on the shelf": {
+  "weeks": {
+   "2026-12-27": 3
+  },
+  "kind": "subject",
+  "keywords": [
+   "christmas elf",
+   "elf ideas",
+   "elf on the shelf",
+   "elf on the shelf ideas"
+  ],
   "momentum": 4.0,
+  "weeks_seen": 1
+ },
+ "caseoh": {
+  "weeks": {
+   "2026-12-27": 2
+  },
+  "kind": "person",
+  "keywords": [
+   "caseoh",
+   "caseoh funny",
+   "caseoh horror",
+   "caseohgames"
+  ],
+  "momentum": 3.0,
+  "weeks_seen": 1
+ },
+ "kanye west": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "person",
+  "keywords": [
+   "kanye",
+   "kanye news",
+   "kanye west",
+   "ye"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "khloe kardashian": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "person",
+  "keywords": [
+   "kardashians",
+   "khloe",
+   "khloe kardashian"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "zac efron": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "person",
+  "keywords": [
+   "efron",
+   "zac efron",
+   "zac efron movies"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "kirsten dunst": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "person",
+  "keywords": [
+   "dunst",
+   "kirsten dunst",
+   "kirsten dunst movies"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "noah jupe": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "person",
+  "keywords": [
+   "jupe",
+   "noah jupe",
+   "noah jupe actor"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "jynxzi": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "person",
+  "keywords": [
+   "jynxzi",
+   "jynxzi clips",
+   "jynxzi reacts",
+   "rainbow six siege"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "brad pitt": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "person",
+  "keywords": [
+   "brad pitt",
+   "brad pitt scene",
+   "cliff booth",
+   "cliff booth movie"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "the rookie": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "subject",
+  "keywords": [
+   "the rookie",
+   "the rookie clips",
+   "the rookie show"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "criminal minds": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "subject",
+  "keywords": [
+   "bau",
+   "criminal minds",
+   "criminal minds clips"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "world chess championship": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "event",
+  "keywords": [
+   "chess championship",
+   "chess drama",
+   "gothamchess",
+   "world chess championship"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "pluto tv": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "product",
+  "keywords": [
+   "pluto streaming",
+   "pluto tv",
+   "pluto tv free"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "ai mathematics": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "subject",
+  "keywords": [
+   "ai math",
+   "ai mathematics",
+   "artificial intelligence math",
+   "math ai"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "pokemon vgc": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "game",
+  "keywords": [
+   "competitive pokemon",
+   "pokemon",
+   "pokemon vgc",
+   "wolfe glick"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "clash royale": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "game",
+  "keywords": [
+   "clash royale",
+   "clash royale update",
+   "supercell",
+   "tv royale"
+  ],
+  "momentum": 2.0,
+  "weeks_seen": 1
+ },
+ "brawl stars": {
+  "weeks": {
+   "2026-12-27": 1
+  },
+  "kind": "game",
+  "keywords": [
+   "brawl pass",
+   "brawl stars",
+   "brawl stars update",
+   "supercell"
+  ],
+  "momentum": 2.0,
   "weeks_seen": 1
  }
 }
