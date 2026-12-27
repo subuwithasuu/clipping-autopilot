@@ -499,5 +499,32 @@
   "new_ideas": 0,
   "topics": 10,
   "campaign_ranking": "2026-12-26"
+ },
+ {
+  "at": "2026-12-27T13:45+00:00",
+  "reels_studied": 156,
+  "new_reels": 1,
+  "catalogue": 14,
+  "rules": 10,
+  "beats_built": 76,
+  "techniques_queued": [
+   "paper_craft_layer_unfold",
+   "vertical_climbing_race_track",
+   "underground_cross_section_reveal",
+   "layered_paper_craft_unfold",
+   "vertical_climbing_lanes_race",
+   "cross_section_floor_reveal"
+  ],
+  "score_mean_7d": 6.8,
+  "score_mean_prev_7d": 7.12,
+  "scored_reels_7d": 30,
+  "trend": "worse",
+  "reverted": "house-3d-ren-collag-synthw",
+  "recipes": 206,
+  "new_recipes": 1,
+  "ideas": 224,
+  "new_ideas": 0,
+  "topics": 24,
+  "campaign_ranking": "2026-12-27"
  }
 ]
