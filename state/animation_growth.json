@@ -1011,32 +1011,38 @@
   "why": "no candidate produced",
   "tries": 6
  },
- "https://www.youtube.com/shorts/XwbbjwbLGks": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 3
- },
  "https://www.youtube.com/shorts/wvJOVpuoYBI": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/X6IsQDLKvb8": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/XUnWNYWtO8M": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/yenlIlOpWQs": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/Rn3plAuq1vI": {
+  "status": "built",
+  "slug": "syringe_vial_fill",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/jw9vX4xEgsE": {
+  "status": "failed",
+  "why": "vision score 5.3 < 7.0: fix the overlapping countdown timer text glitching in the top right corner during the animation | vision score 5.7 < 7.0: reposition the countdown circle and underlying text 'R....er' so they do not overlap awkwardly",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/1O7P1JdYfI8": {
   "status": "failed",
   "why": "no candidate produced",
   "tries": 1
