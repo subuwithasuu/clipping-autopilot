@@ -1,6 +1,14 @@
 {
  "log": [
   {
+   "at": "2026-12-10T05:22+00:00",
+   "stage": "skip",
+   "result": "growth reel built nothing (run 48478421928)",
+   "next_action": "diagnose read the job summary",
+   "to": "diagnose",
+   "done": false
+  },
+  {
    "at": "2026-12-10T05:27+00:00",
    "stage": "score",
    "result": "growth_20261210-0524 animation score 6.5/10 (weakest: motion)",
@@ -1399,25 +1407,7 @@
    "closed_by": "unknown"
   },
   {
-   "at": "2026-12-26T16:32+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
    "at": "2026-12-26T16:33+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T16:34+00:00",
    "stage": "publish",
    "result": "posted one (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
@@ -1471,52 +1461,7 @@
    "closed_by": "unknown"
   },
   {
-   "at": "2026-12-26T16:47+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T16:47+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
    "at": "2026-12-26T16:49+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T16:49+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T16:49+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T16:58+00:00",
    "stage": "publish",
    "result": "posted one (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
@@ -1535,15 +1480,6 @@
   },
   {
    "at": "2026-12-26T17:05+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T17:06+00:00",
    "stage": "publish",
    "result": "posted one (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
@@ -1615,69 +1551,6 @@
    "closed_by": "unknown"
   },
   {
-   "at": "2026-12-26T17:48+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T17:49+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T17:49+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T17:49+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T17:49+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T17:49+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T17:49+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
    "at": "2026-12-26T17:49+00:00",
    "stage": "publish",
    "result": "posted one (instagram,facebook)",
@@ -1688,42 +1561,6 @@
   },
   {
    "at": "2026-12-26T17:50+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T17:54+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T17:54+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T17:54+00:00",
-   "stage": "publish",
-   "result": "posted one (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-26T17:54+00:00",
    "stage": "publish",
    "result": "posted one (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
@@ -1764,6 +1601,14 @@
    "to": "publish",
    "done": true,
    "closed_by": "unknown"
+  },
+  {
+   "at": "2026-12-27T11:12+00:00",
+   "stage": "publish",
+   "result": "posted one (instagram,facebook)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {
