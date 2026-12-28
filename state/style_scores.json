@@ -1,7 +1,7 @@
 {
  "none": {
-  "n": 5,
-  "mean_score": 0.838,
+  "n": 7,
+  "mean_score": 0.86,
   "lift": 1.0
  },
  "hanazi": {
