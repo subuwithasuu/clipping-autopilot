@@ -1,0 +1,36 @@
+{
+ "id": "house-fDa0Da-UjXxWt-fDflKY",
+ "name": "House: Minimalist Attention Reel + Shocking Santa Guardrail Test + Technical Breakdown Reel",
+ "colors": {
+  "bg": "#FFFFFF",
+  "accent": "#ff0000",
+  "text": "#FFFFFF",
+  "extra": [
+   "#E5FEE5",
+   "#F5F5F5",
+   "#222222"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)",
+  "ease-out",
+  "power4.inOut"
+ ],
+ "pace": "moderate snappy pacing matching voice tempo",
+ "caption_style": "white bold centered",
+ "signature": [
+  "clean minimalist layout",
+  "pill badge highlights",
+  "icon-driven bullet points",
+  "guardrail test",
+  "toy gone wrong"
+ ],
+ "source": "mix of ref-fDa0DayIpsie, ref-UjXxWtYbz3c, ref-fDflKYeSNsID",
+ "variant_week": "2026-W53",
+ "created": "2026-12-28T13:42:15+00:00"
+}
