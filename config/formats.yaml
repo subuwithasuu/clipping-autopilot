@@ -14,7 +14,7 @@ formats:
   name: Talking head with full-screen explainer cutaways
   trend_score: 1.0
   source: seed
-  last_seen: '2026-12-25'
+  last_seen: '2026-12-28'
   when: the speaker explains a mechanism, process, or numbers
   recipe: speaker_full most of the time; each concept gets a 1.5-3s graphic_full (flow, compare, stat) while the
     voice continues; never more than 8s without a visual change
@@ -22,21 +22,22 @@ formats:
   - https://www.youtube.com/shorts/2EYto4FTWZ8
   - https://www.youtube.com/shorts/2EYto4FTWZ8
   - https://www.youtube.com/shorts/2EYto4FTWZ8
+  - https://www.youtube.com/shorts/2EYto4FTWZ8
   - https://www.youtube.com/shorts/Gyo9v-AcYLk
   - https://www.youtube.com/shorts/zg-clhoO3HQ
   - https://www.youtube.com/shorts/oXDRgJ-Yne8
   - https://www.youtube.com/shorts/zg-clhoO3HQ
-  - https://www.youtube.com/shorts/k-vO0dfW1ic
 - id: headline_banner
   name: Persistent headline banner
   trend_score: 1.0
   source: web
   added: 2026-11-29
-  last_seen: '2026-12-25'
+  last_seen: '2026-12-28'
   when: story or opinion clips where context helps a viewer who lands mid-clip
   recipe: speaker_full for the whole clip with a speaker_card pinned at the top (below the top 12% safe zone) holding
     one bold POV/headline line; captions as usual; graphic beats keep the banner visible
   evidence:
+  - https://www.youtube.com/shorts/XUnWNYWtO8M
   - https://www.youtube.com/shorts/XUnWNYWtO8M
   - https://www.youtube.com/shorts/gpJ2A_dumuQ
   - https://www.youtube.com/shorts/RV-m6Okdy8Q
@@ -44,10 +45,9 @@ formats:
   - https://www.youtube.com/shorts/L25rG67lqDc
   - https://www.youtube.com/shorts/oLAel4v_t1E
   - https://www.youtube.com/shorts/oXDRgJ-Yne8
-  - https://www.youtube.com/shorts/oXDRgJ-Yne8
 - id: question_title_open
   name: Big question title open
-  trend_score: 1.0
+  trend_score: 0.906
   source: web
   added: 2026-11-29
   last_seen: '2026-12-25'
@@ -65,7 +65,7 @@ formats:
   - https://www.youtube.com/shorts/j0YJdAmCmh8
 - id: emotional_podcast_montage
   name: Podcast B-Roll Intercut
-  trend_score: 1.0
+  trend_score: 0.906
   source: trend_scout
   added: '2026-12-10'
   last_seen: '2026-12-25'
@@ -83,7 +83,7 @@ formats:
   - https://www.youtube.com/shorts/k-vO0dfW1ic
 - id: split_screen_reaction
   name: Split Screen Media Breakdown and Reaction
-  trend_score: 0.94
+  trend_score: 0.851
   source: trend_scout
   added: '2026-12-13'
   last_seen: '2026-12-25'
@@ -97,9 +97,22 @@ formats:
   - https://www.youtube.com/shorts/0dTrXDejJUo
   - https://www.youtube.com/shorts/KxxhFOALQ3w
   - https://www.youtube.com/shorts/M_gGDYah6QA
+- id: podcast_data_pop
+  name: Podcast Data Table Pop
+  trend_score: 0.8
+  source: trend_scout
+  added: '2026-12-28'
+  last_seen: '2026-12-28'
+  when: Use when a podcast clip discusses trivia, stats, or country rankings and requires immediate numerical proof
+    onscreen via a data table card.
+  recipe: speaker_full under a header question banner -> speaker_card data table overlay to reveal live evidence
+    -> speaker_full for guest reaction
+  evidence:
+  - https://www.youtube.com/shorts/j0YJdAmCmh8
+  - https://www.youtube.com/shorts/EhM3RpKAP9g
 - id: shark_reaction_breakdown
   name: Shark Tank Reaction Breakdown
-  trend_score: 0.906
+  trend_score: 0.743
   source: trend_scout
   added: '2026-12-22'
   last_seen: '2026-12-22'
@@ -110,31 +123,6 @@ formats:
   evidence:
   - https://www.youtube.com/shorts/RV-m6Okdy8Q
   - https://www.youtube.com/shorts/L25rG67lqDc
-- id: rapid_punchline_chain
-  name: Rapid-Fire Multi-Speaker Punchline Chain
-  trend_score: 0.673
-  source: trend_scout
-  added: '2026-12-05'
-  last_seen: '2026-12-19'
-  when: Use when cutting comedy or banter podcast clips that rely on fast comedic timing and multiple speakers.
-  recipe: speaker_full cuts every second matching punchlines with audio stings and centered kinetic captions.
-  evidence:
-  - https://www.youtube.com/shorts/RV-m6Okdy8Q
-  - https://www.youtube.com/shorts/L25rG67lqDc
-  - https://www.youtube.com/shorts/AIrRuwFM0vw
-  - https://www.youtube.com/shorts/RV-m6Okdy8Q
-  - https://www.youtube.com/shorts/8FXK3Rm_V1Y
-- id: high_energy_reaction_reveal
-  name: High-Energy Reaction and Reveal
-  trend_score: 0.65
-  source: trend_scout
-  added: '2026-12-25'
-  last_seen: '2026-12-25'
-  when: Use for high-stakes unboxings, live valuations, investment wins, or emotional milestone reveals.
-  recipe: open speaker_full with high-energy emotional hook; cut to graphic_full screen recording of the item or
-    valuation reveal; end speaker_full celebration
-  evidence:
-  - https://www.youtube.com/shorts/NsOwAZnpGIw
 - id: pip_breakdown
   name: Graphic breakdown with speaker in picture-in-picture
   trend_score: 0.6
@@ -149,9 +137,34 @@ formats:
   when: the clip contains a surprising number or money figure
   recipe: open with graphic_full of the number (odometer) for 1.5s, then speaker_full saying it; repeat the number
     as a speaker_card when it is mentioned again
+- id: high_energy_reaction_reveal
+  name: High-Energy Reaction and Reveal
+  trend_score: 0.589
+  source: trend_scout
+  added: '2026-12-25'
+  last_seen: '2026-12-25'
+  when: Use for high-stakes unboxings, live valuations, investment wins, or emotional milestone reveals.
+  recipe: open speaker_full with high-energy emotional hook; cut to graphic_full screen recording of the item or
+    valuation reveal; end speaker_full celebration
+  evidence:
+  - https://www.youtube.com/shorts/NsOwAZnpGIw
+- id: rapid_punchline_chain
+  name: Rapid-Fire Multi-Speaker Punchline Chain
+  trend_score: 0.534
+  source: trend_scout
+  added: '2026-12-05'
+  last_seen: '2026-12-19'
+  when: Use when cutting comedy or banter podcast clips that rely on fast comedic timing and multiple speakers.
+  recipe: speaker_full cuts every second matching punchlines with audio stings and centered kinetic captions.
+  evidence:
+  - https://www.youtube.com/shorts/RV-m6Okdy8Q
+  - https://www.youtube.com/shorts/L25rG67lqDc
+  - https://www.youtube.com/shorts/AIrRuwFM0vw
+  - https://www.youtube.com/shorts/RV-m6Okdy8Q
+  - https://www.youtube.com/shorts/8FXK3Rm_V1Y
 - id: animated_visual_metaphors
   name: Podcast Interview with Animated Visual Metaphors
-  trend_score: 0.348
+  trend_score: 0.276
   source: trend_scout
   added: '2026-12-05'
   last_seen: '2026-12-13'
@@ -165,7 +178,7 @@ formats:
   - https://www.youtube.com/shorts/zg-clhoO3HQ
 - id: split_info_panel
   name: Split screen info panel
-  trend_score: 0.286
+  trend_score: 0.227
   source: seed
   when: only if the campaign requires the face on screen at all times, or two things must be seen together
   recipe: split for the whole clip; panel beats every 2-3s
@@ -175,7 +188,7 @@ formats:
   - https://www.youtube.com/shorts/QU7iAcUF2Ko
 - id: product_visual_breakdown
   name: Product Visual Breakdown
-  trend_score: 0.226
+  trend_score: 0.179
   source: trend_scout
   added: '2026-12-13'
   last_seen: '2026-12-13'
@@ -187,7 +200,7 @@ formats:
   - https://www.youtube.com/shorts/PHjFvM5KtQw
 - id: conspiracy_rant_broll
   name: Podcast conspiracy rant with b-roll insert
-  trend_score: 0.185
+  trend_score: 0.147
   source: trend_scout
   added: '2026-12-10'
   last_seen: '2026-12-10'
@@ -198,7 +211,7 @@ formats:
   - https://www.youtube.com/shorts/OhkN-53BS_4
 - id: hook_kinetic_then_face
   name: Kinetic hook, then face
-  trend_score: 0.09
+  trend_score: 0.071
   source: seed
   last_seen: 2026-11-29
   when: any clip with a strong one-line hook

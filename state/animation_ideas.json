@@ -3082,5 +3082,168 @@
   "first_2s": "",
   "headline_pattern": "",
   "refs": "Copies Ego vs Discipline Counter vertical split and Ad Masterpiece Analysis split screen setup"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://www.youtube.com/shorts/vwNZPPng43s",
+  "views": 29407836,
+  "outlier": 68346.5,
+  "animation_idea": "A bridge transforming into a rigid plank that collapses or tilts away when ungrateful walkers step on it, triggered by a boundary-setting narrative cue.",
+  "headline_pattern": "Short situational phrases appearing mid-screen (e.g. I'LL HELP, MY TURN, NOT MY PROBLEM) lasting 1-2 seconds.",
+  "look": "Font: Montserrat (Bold); Colours: #FFFFFF (text), #8B5A2B (ground), #333333 (stick figures); subtle drop shadow on text, no emoji stickers.",
+  "first_2s": "A white stick figure bent into a bridge shape over a dark canyon as brown stick figures cross.",
+  "format_name": "animated moral fable short"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://www.youtube.com/shorts/uD0bG8UbuWk",
+  "views": 2057284,
+  "outlier": 11463.9,
+  "animation_idea": "Typing text into an overlay search bar triggers instant visual shader and environmental updates on a central 3D object.",
+  "headline_pattern": "7 SHABD / SHABD [X]/7",
+  "look": "Font: Inter/Roboto; Colors: Orange (#E05328), Yellow (#FFD700), White (#FFFFFF). Clean UI look.",
+  "first_2s": "Split-screen visual showing a dramatic before-and-after contrast of a car render in rain.",
+  "format_name": "3D Progressive Prompt Build"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://www.youtube.com/shorts/i_dhT_TWPMg",
+  "views": 6998876,
+  "outlier": 11266.3,
+  "animation_idea": "A 3D character climbing a ladder against a wall that extends upward infinitely, with rungs labeled with good deeds appearing sequentially as the character moves up.",
+  "headline_pattern": "No headline text used; narrative starts immediately with spoken story and kinetic captioning.",
+  "look": "Font: Montserrat (Bold Sans-Serif), Colours: #FFFFFF (White text), #E5D5C0 (Sandstone), #4A90E2 (Sky Blue), #D4AF37 (Gold), Outline: subtle dark drop shadow, Stickers: none.",
+  "first_2s": "A 3D animated character climbing a wooden ladder into the clouds while words like 'HELPED A NEIGHBOR' appear on rungs.",
+  "format_name": "Animated Parable Narrative"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://www.youtube.com/shorts/cXRjMNLIjOI",
+  "views": 34898,
+  "outlier": null,
+  "animation_idea": "A vertical digital card slot machine UI where rare cards slide down and flash gold with monetary value popups triggered whenever a high-stakes moment is mentioned.",
+  "headline_pattern": "Insane Modo Rip in the cinema \ud83d\ude2d at the top center with black text on a white background box.",
+  "look": "Font is Montserrat (Google Fonts), colors are white (#FFFFFF), black (#000000), cyan (#00FFFF), and green (#00FF00). Uses laughing crying emoji \ud83d\ude2d in the headline.",
+  "first_2s": "A crowd in a dark cinema chanting 'spin' with kinetic text captions on screen.",
+  "format_name": "Cinema React & Pull"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://www.youtube.com/shorts/n_KmIZ5KhKI",
+  "views": 2207,
+  "outlier": null,
+  "animation_idea": "Highlight box framing individual card hits as streamer lists them during camera zoom.",
+  "headline_pattern": "[Name] sieht die [Value]-Box \ud83d\ude31",
+  "look": "Font: Montserrat/Inter, White text (#FFFFFF) on dark border, shock emoji top right.",
+  "first_2s": "Streamer points at background while text displays high price tag of item.",
+  "format_name": "Streamer Show-and-Tell Flex"
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://www.youtube.com/shorts/Kg5ne4r6VbE",
+  "views": 433261,
+  "outlier": 12061.1,
+  "source": "youtube",
+  "format_name": "Multi-layer video background collage",
+  "animation_idea": "The background loops through layered archival footage fading in and out with soft opacity transitions, triggered by spoken narrative shifts. Easing is smooth cubic-bezier with 0.8s cross-fade timing between each archival frame swap.",
+  "look": "Subtitles feature clean bold sans-serif font with blue background pill container and white text (#FFFFFF text, #3B82F6 pill), muted overall color palette blending archival warm tones with foreground cool tones.",
+  "first_2s": "A split-screen view showing a podcast guest in the foreground with a stacked semi-transparent background video layer displaying a smiling celebrity.",
+  "headline_pattern": "Contextual narration subtitle popping word-by-word at the lower-middle section",
+  "refs": [
+   "state/refs/Kg5ne4r6VbE/hq1.jpg",
+   "state/refs/Kg5ne4r6VbE/hq2.jpg",
+   "state/refs/Kg5ne4r6VbE/hq3.jpg",
+   "state/refs/Kg5ne4r6VbE/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://www.youtube.com/shorts/jbc4s2arkxQ",
+  "views": 14728196,
+  "outlier": 9193.4,
+  "source": "youtube",
+  "format_name": "Multi-pane Reaction Video Layout",
+  "animation_idea": "The central video loops continuously while side and bottom reaction layers subtly pulse and fade in sync with audio beat drops. Triggered by the main character's transformation reveal, utilizing snappy cubic-bezier easing over a 0.3s transition window.",
+  "look": "Text style is clean bold sans-serif with heavy drop shadows, font feel is modern digital-native (Inter/Roboto), colours are #000000 black background, #FFFFFF pure white text boxes, and #1C1C1C dark gray container frames.",
+  "first_2s": "Viewer sees a black screen with a central rounded video frame showing cartoon characters, topped by a bold white headline pill reading 'Bro Has A Secret Superpower', flanked by vertical side panels and a skeleton graphic at the bottom.",
+  "headline_pattern": "Bro Has A Secret [Noun/Superpower] \ud83d\udc80",
+  "refs": [
+   "state/refs/jbc4s2arkxQ/hq1.jpg",
+   "state/refs/jbc4s2arkxQ/hq2.jpg",
+   "state/refs/jbc4s2arkxQ/hq3.jpg",
+   "state/refs/jbc4s2arkxQ/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://www.youtube.com/shorts/C1KbBLx6u-4",
+  "views": 1376497,
+  "outlier": 8245.0,
+  "source": "youtube",
+  "format_name": "Anthropomorphic Body Organ Animation",
+  "animation_idea": "An animated organ character reacts to external body movements with elastic squash-and-stretch physics triggered by dialogue cues. The motion uses snappy spring easing with a 0.3s transition timing for sudden comedic expressions.",
+  "look": "Thick black outlines, flat vector art style with bold sans-serif typography. Colors include #E75A7C for pink, #594157 for purple background, #FFD166 for yellow, and #FFFFFF for text with black stroke.",
+  "first_2s": "A close-up of an angry mother holding a slipper over a stressed organ worker character while bold yellow kinetic text reads 'STOP SHAKING YOUR LEG!'.",
+  "headline_pattern": "STOP [ACTION] YOUR [BODY PART]!",
+  "refs": [
+   "state/refs/C1KbBLx6u-4/hq1.jpg",
+   "state/refs/C1KbBLx6u-4/hq2.jpg",
+   "state/refs/C1KbBLx6u-4/hq3.jpg",
+   "state/refs/C1KbBLx6u-4/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://www.youtube.com/shorts/uNwnwBrpwSA",
+  "views": 3169437,
+  "outlier": 7457.9,
+  "source": "youtube",
+  "format_name": "Podcast Animated Kinetic Captions",
+  "animation_idea": "Words pop up one-by-one synchronized with the speaker's audio beats using CSS scale and opacity transitions. Easing feels snappy and energetic with a bounce effect on each newly spoken word.",
+  "look": "Bold sans-serif font with a thick black outline, primary text color is bright yellow with white highlights, set against a blurred vertical interview background.",
+  "first_2s": "A bold white and orange headline appears at the top while dynamic yellow captions pop up at the bottom over an interview clip.",
+  "headline_pattern": "Subject on his topic ! [Emoji]",
+  "refs": [
+   "state/refs/uNwnwBrpwSA/hq1.jpg",
+   "state/refs/uNwnwBrpwSA/hq2.jpg",
+   "state/refs/uNwnwBrpwSA/hq3.jpg",
+   "state/refs/uNwnwBrpwSA/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://www.youtube.com/shorts/LZtXQOU2-9s",
+  "views": 6680989,
+  "outlier": 6289.6,
+  "source": "youtube",
+  "format_name": "Satisfying Build Process Reveal",
+  "animation_idea": "Dynamic kinetic typography scales up word-by-word with a spring bounce, synced precisely to the voiceover narration. Triggers instantly on every spoken clause with a snappy ease-out feel lasting 0.3s per transition.",
+  "look": "Bold sans-serif font with heavy black stroke and bright white fill, featuring high-contrast hex colors like #FFFFFF, #000000, and accent #FFD700.",
+  "first_2s": "A heavy excavator digging up sand on a tropical beach next to crystal clear blue water, accompanied by popping animated subtitles.",
+  "headline_pattern": "If you [action], then [unexpected unbelievable result]",
+  "refs": [
+   "state/refs/LZtXQOU2-9s/hq1.jpg",
+   "state/refs/LZtXQOU2-9s/hq2.jpg",
+   "state/refs/LZtXQOU2-9s/hq3.jpg",
+   "state/refs/LZtXQOU2-9s/hqdefault.jpg"
+  ]
+ },
+ {
+  "date": "2026-12-28",
+  "url": "https://www.youtube.com/shorts/JQuHuzyq6yU",
+  "views": 10651054,
+  "outlier": 5692.1,
+  "source": "youtube",
+  "format_name": "Vertical Skeleton Body Horror Short",
+  "animation_idea": "A central rounded video container displaying physical deformity triggers upon viewing, accompanied by a static footer skeleton graphic and aggressive provocative caption headers. Easing is snappy and abrupt with linear 0.3s transitions to emphasize eerie body horror shocks.",
+  "look": "Monochrome and dark aesthetics with sans-serif bold headings, featuring colors #000000, #FFFFFF, and #FF0000 accents.",
+  "first_2s": "A blurred widescreen video framing bizarre foot-hand deformities inside a rounded container, topped with a provocative white banner caption and a menacing footer skeleton.",
+  "headline_pattern": "When Your Body Betrays You \ud83d\udc80",
+  "refs": [
+   "state/refs/JQuHuzyq6yU/hq1.jpg",
+   "state/refs/JQuHuzyq6yU/hq2.jpg",
+   "state/refs/JQuHuzyq6yU/hq3.jpg",
+   "state/refs/JQuHuzyq6yU/hqdefault.jpg"
+  ]
  }
 ]
