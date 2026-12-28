@@ -1781,5 +1781,77 @@
   },
   "fix": "Standardize the background and maintain a consistent visual theme to improve composition and legibility.",
   "ref": "ref-fDfXaWfLBk1b"
+ },
+ {
+  "id": "growth_20261222-1036",
+  "style": "ref-UHOZRdaz4iQ",
+  "at": "2026-12-28T14:49+00:00",
+  "motion": 4.0,
+  "legibility": 5.0,
+  "composition": 4.0,
+  "polish": 5.0,
+  "total": 4.5,
+  "reasons": {
+   "motion": "minimal movement of simple 3d icons and background loops without dynamic camera or particle transitions",
+   "legibility": "large bold captions have decent contrast but crowd the center vertically and clash with underlying busy footage",
+   "composition": "standard vertical split between floating 3d objects and stock background footage lacking a unified miniature diorama feel",
+   "polish": "clean font rendering and crisp vectors, but the template structure feels generic with repetitive grid overlays"
+  },
+  "fix": "integrate 3d miniature dioramas with physical craft elements and camera moves that match the audio beats",
+  "ref": ""
+ },
+ {
+  "id": "growth_20261223-1011",
+  "style": "ref-UjXxWtYbz3c",
+  "at": "2026-12-28T14:49+00:00",
+  "motion": 3.0,
+  "legibility": 7.0,
+  "composition": 5.0,
+  "polish": 4.0,
+  "total": 4.75,
+  "reasons": {
+   "motion": "Extremely static; relies on simple text accumulation and basic background swaps rather than kinetic animation or speed ramps.",
+   "legibility": "Text is bold and high-contrast, though some lines are slightly cut off at the edges of the frame.",
+   "composition": "Lacks depth and focal point; uses generic stock-style backgrounds that don't relate to the Minecraft subject matter.",
+   "polish": "Inconsistent background quality and a lack of cohesive visual identity; feels like a basic template."
+  },
+  "fix": "Replace generic backgrounds with Minecraft-themed gameplay or 3D assets and implement 'pop-in' kinetic typography to match the benchmark pace.",
+  "ref": "ref-UjXxWtYbz3c"
+ },
+ {
+  "id": "growth_20261226-1008",
+  "style": "ref-Dd5k6mwToFt",
+  "at": "2026-12-28T14:49+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 5.0,
+  "polish": 5.0,
+  "total": 6.0,
+  "reasons": {
+   "motion": "Cuts are frequent and timed to audio, but the 3D assets and text have limited intrinsic animation beyond hard switches.",
+   "legibility": "Bold white text with dark outlines/pills is high contrast and easy to read, though placement varies between center and bottom.",
+   "composition": "Cluttered layout with floating random 3D objects (charts, coins, globe) poorly integrated over shifting low-res video backgrounds.",
+   "polish": "Inconsistent color filters (purple, green, dark night), distracting grid overlay dots, and arbitrary graphic placements give a cheap template look."
+  },
+  "fix": "Remove the distracting grid overlay dots and standardize 3D explainer graphics into a consistent brand color palette and anchored position.",
+  "ref": "ref-Dd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261227-1048",
+  "style": "ref-fDfXaWfLBk1b",
+  "at": "2026-12-28T14:49+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.0,
+  "reasons": {
+   "motion": "Fast rhythmic cuts between 3D icons and backgrounds, but individual elements lack rich secondary motion or dynamic easing.",
+   "legibility": "Clear, high-contrast white captions with yellow highlight boxes positioned well within safe zones.",
+   "composition": "Decent vertical framing with stacked 3D graphics above architectural backgrounds, though some visual clutter exists.",
+   "polish": "Clean masking and consistent typography, but background video loops feel generic and slightly unpolished."
+  },
+  "fix": "Add smooth entrance/exit easing (like elastic or power2 out) and micro-animations to the 3D graphics on each cut to increase visual dynamism.",
+  "ref": "ref-fDfXaWfLBk1b"
  }
 ]

@@ -1,19 +1,19 @@
 # Outlier playbook (auto, ranked by outlier evidence)
-206 recipes, 40 outliers. Updated 2026-12-27T12:03+00:00
+206 recipes, 40 outliers. Updated 2026-12-28T14:48+00:00
 
 ## Rules
-- Hook with a curiosity gap in first 1.5 seconds.
-- Use hard cuts every 1.5 to 2 seconds.
-- Structure script as hook, tension, payoff, loop.
-- Open an unresolved loop and close it at the end.
-- Add specific numbers to raise stakes and loss aversion.
-- Frame vertical 9:16 centered tabletop diorama with minimal text.
-- Use fast rhythmic cuts and clay-molding reveals for retention.
-- Trigger identity by showing relatable miniature disaster viewers share.
+- Open your animated short with a curiosity gap hook like an unconventional mechanical process or strange visual to instantly capture attentio
+- Structure your script narrative strictly as hook, action, escalation, climax, and loop to maximize seamless replay rates.
+- Maintain a fast rhythmic cut pace every 1.5 to 2 seconds utilizing hard cuts to keep audience retention elevated throughout the short.
+- Format your video as a vertical 9:16 centered miniature diorama or tabletop scene with minimalist text overlays to match top-performing visu
+- Trigger deep viewer fascination by building physical or psychological tension early that relies on a delayed payoff delivered only in the fi
+- Deploy an open loop mechanism with unresolved narrative tension between characters or objects so viewers stay hooked until the video restart
+- Leverage tactile physical craft elements like brown clay or miniature plasticine props to create satisfying visual contrast and rapid assemb
+- Design your short to be shareable by distilling extreme visual drama or relatable disasters into miniature, high-velocity narrative forms.
 
 ## hooks
 - (152.88) curiosity_gap
-- (100.27) story_open_loop
+- (100.46) story_open_loop
 - (16.83) stakes
 - (15.72) direct_question
 

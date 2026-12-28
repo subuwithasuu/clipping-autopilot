@@ -47,28 +47,28 @@
  "ref-fDYoJ7h4RXct": {
   "n": 5,
   "mean_score": 8.6,
-  "lift": 1.14,
+  "lift": 1.15,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-fDXdtUc2D77x": {
   "n": 7,
   "mean_score": 7.821,
-  "lift": 1.08,
+  "lift": 1.09,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-Df7WCLIhioY": {
   "n": 13,
   "mean_score": 7.538,
-  "lift": 1.06,
+  "lift": 1.07,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-fDetbkyuOUL8": {
   "n": 13,
   "mean_score": 7.788,
-  "lift": 1.09,
+  "lift": 1.1,
   "source": "anim_proxy",
   "promoted": false
  },
@@ -87,29 +87,29 @@
   "promoted": false
  },
  "ref-UHOZRdaz4iQ": {
-  "n": 6,
-  "mean_score": 6.75,
-  "lift": 0.98,
+  "n": 7,
+  "mean_score": 6.429,
+  "lift": 0.95,
   "source": "anim_proxy"
  },
  "ref-UjXxWtYbz3c": {
-  "n": 6,
-  "mean_score": 7.25,
-  "lift": 1.03,
+  "n": 7,
+  "mean_score": 6.893,
+  "lift": 1.0,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-Dd5k6mwToFt": {
-  "n": 3,
-  "mean_score": 7.167,
-  "lift": 1.01,
+  "n": 4,
+  "mean_score": 6.875,
+  "lift": 1.0,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-fDfXaWfLBk1b": {
-  "n": 2,
-  "mean_score": 5.875,
-  "lift": 0.94,
+  "n": 3,
+  "mean_score": 6.25,
+  "lift": 0.95,
   "source": "anim_proxy",
   "promoted": false
  }
