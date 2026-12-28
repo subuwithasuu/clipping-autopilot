@@ -1530,6 +1530,14 @@
    "next_action": "diagnose weak clips (review3) and tell the picker",
    "to": "diagnose",
    "done": false
+  },
+  {
+   "at": "2026-12-28T09:57+00:00",
+   "stage": "early_signals",
+   "result": "8 clips, median watch 18%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
   }
  ],
  "weights": {
