@@ -1,4 +1,4 @@
-# Why not more views? (auto, 2026-12-28 04:03Z)
+# Why not more views? (auto, 2026-12-28 12:15Z)
 
 Clips measured: 10. Evidence is thin (few clips): treat as hypotheses.
 
@@ -10,46 +10,46 @@ Clips measured: 10. Evidence is thin (few clips): treat as hypotheses.
 - [youtube] engagement: 0 likes/comments/shares: nothing makes people react. Add a question or a clear opinion on screen; end on a punchline.
 
 ## boxabl_0Cdqs2Q1Vis_545
-- [facebook] distribution: 232 views after 557 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [facebook] distribution: 232 views after 565 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 - [facebook] engagement: 0 likes/comments/shares: nothing makes people react. Add a question or a clear opinion on screen; end on a punchline.
-- [instagram] distribution: 100 views after 557 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [instagram] distribution: 100 views after 565 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 - [instagram] engagement: 0 likes/comments/shares: nothing makes people react. Add a question or a clear opinion on screen; end on a punchline.
-- [youtube] distribution: 100 views after 520 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [youtube] distribution: 100 views after 528 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 - [youtube] engagement: 0 likes/comments/shares: nothing makes people react. Add a question or a clear opinion on screen; end on a punchline.
 
 ## boxabl_8JMrfSFQdpo_443
-- [facebook] distribution: 196 views after 543 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [facebook] distribution: 196 views after 551 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 - [facebook] engagement: 0 likes/comments/shares: nothing makes people react. Add a question or a clear opinion on screen; end on a punchline.
-- [instagram] distribution: 19 views after 542 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [instagram] distribution: 19 views after 550 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 
 ## boxabl_JbS_VhA0rRo_23
-- [facebook] distribution: 194 views after 543 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
-- [instagram] distribution: 99 views after 538 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [facebook] distribution: 194 views after 551 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [instagram] distribution: 99 views after 547 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 - [instagram] engagement: 0 likes/comments/shares: nothing makes people react. Add a question or a clear opinion on screen; end on a punchline.
-- [youtube] distribution: 5 views after 520 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [youtube] distribution: 5 views after 528 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 
 ## wojo_approved_1
-- [instagram] distribution: 16 views after 104 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [instagram] distribution: 16 views after 112 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 
 ## wojo_clip_1
-- [facebook] distribution: 1 views after 713 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [facebook] distribution: 1 views after 719 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 - [facebook] retention: avg watch 1.6s of 38s = 4%. Viewers leave early: hook or pacing. Try 15-22 s clips with a stake in the first 2 s.
 - [facebook] facebook: Reel got ~0 distribution: new Page, no followers; Reels need a few days of consistent posting.
-- [instagram] distribution: 153 views after 713 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [instagram] distribution: 153 views after 719 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 - [instagram] retention: avg watch 8.0s of 38s = 21%. Viewers leave early: hook or pacing. Try 15-22 s clips with a stake in the first 2 s.
 - [instagram] engagement: 0 likes/comments/shares: nothing makes people react. Add a question or a clear opinion on screen; end on a punchline.
-- [youtube] distribution: 89 views after 713 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [youtube] distribution: 89 views after 719 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 - [youtube] engagement: 0 likes/comments/shares: nothing makes people react. Add a question or a clear opinion on screen; end on a punchline.
 
 ## wojo_clip_2
-- [facebook] distribution: 215 views after 590 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [facebook] distribution: 215 views after 598 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 - [facebook] engagement: 0 likes/comments/shares: nothing makes people react. Add a question or a clear opinion on screen; end on a punchline.
-- [instagram] distribution: 179 views after 590 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [instagram] distribution: 179 views after 598 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 
 ## wojo_clip_3
-- [facebook] distribution: 1 views after 563 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [facebook] distribution: 1 views after 571 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 - [facebook] facebook: Reel got ~0 distribution: new Page, no followers; Reels need a few days of consistent posting.
-- [instagram] distribution: 128 views after 563 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
+- [instagram] distribution: 128 views after 571 h (rivals in the same campaigns: 3,700-32,000). The platform barely tested it on strangers.
 
 ## Posting time
 - boxabl5_02 posted 18:00 UTC (US prime time is 23:30-03:30 UTC)

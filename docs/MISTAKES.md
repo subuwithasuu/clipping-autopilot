@@ -31,3 +31,4 @@ Newest last. Dedupe. One line each: what went wrong -> rule.
 - 2026-12-14: clip boxabl_JbS_VhA0rRo_23 stalled at 298 views (score 0.641) due to >4 s visual static and opening with a talking head -> first 2 s must present an immediate visual comparison of space difference rather than a talking head.
 - 2026-12-14: growth-reel workflow stalled for 3 days due to growth-reel.yml repeatedly skipping on LLM quota, fact check, or QC -> ensure LLM quota fallback or single ask mode engages automatically to prevent multi-day generation stalls.
 - 2026-12-27: youtube_upload.py timed out waiting for #done-button because session expired and redirected to youtube.com/signin -> check for signin URL redirect early in youtube_upload.py to alert for re-authentication immediately.
+- 2026-12-28: boxabl/boxabl5_02 YouTube clip posted but never queued for Content Rewards submission -> ensure post workflows automatically enqueue successfully uploaded clips to the CR submit queue.
