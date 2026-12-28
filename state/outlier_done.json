@@ -50,7 +50,8 @@
   "views": 6423017,
   "title": "Goodbye, my best friend \ud83d\ude2d\ud83d\udc94\ud83c\udf0a #sanrio #paperpuzzlegame #diy #puzzle #papercraft #art",
   "niche": "paper craft animation",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "6X6J898X3GU": {
   "outlier": 3211.0,
@@ -443,6 +444,25 @@
   "outlier": 4515.8,
   "views": 2177925,
   "title": "Don't Dig More Holes. Dig Deeper \ud83d\udca7 | Motivational Story #shorts",
+  "niche": "stick figure animation story",
+  "ok": true
+ },
+ "ZeL_cAC9HDs": {
+  "outlier": 0,
+  "ok": false,
+  "tries": 1,
+  "err": "no vision model: nvidia: HTTP Error 503: Service Unavailable; nvidia: HTTP Error 404: Not Found; ope"
+ },
+ "k7F-0Hw4dlA": {
+  "outlier": 0,
+  "ok": false,
+  "tries": 1,
+  "err": "no vision model: nvidia: HTTP Error 503: Service Unavailable; nvidia: HTTP Error 404: Not Found; ope"
+ },
+ "Rs8K53itrvk": {
+  "outlier": 5181.1,
+  "views": 4070697,
+  "title": "I Thought You Were Pulling Against Me \ud83e\udea2",
   "niche": "stick figure animation story",
   "ok": true
  }

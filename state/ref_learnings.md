@@ -1,9 +1,3 @@
-- [script] (ref-8l48304ojqw) hook > conflict > revelation > emotion > loop
-- [animation] (ref-8l48304ojqw) easing: power2.out; speed_ramps: None; transitions: Hard cuts; kinetic_type: Pop-in word-by-word highlight
-- [graphics] (ref-8l48304ojqw) layout: Vertical split screen; type_treatment: Thick outlined bold sans-serif; palette_mood: Vibrant and emotional; camera Static multi-cam setup; captions Centered bottom aligned highlighted words
-- [sound] (ref-8l48304ojqw) music: Soft ambient background pad; sfx: Subtle pop on words; voice: Clear podcast microphone audio
-- [hook] (ref-dPU2So05s2Y) formula curiosity_gap: Celebrity speaking on couch with bold text overlay at top (Establishes authority instantly with a philosophical quote about buying land)
-- [psychology] (ref-dPU2So05s2Y) trigger Aspiration and financial wisdom; curiosity gap What advice does this celebrity have about real estate?; open loop Will land investment truly transform future wealth?; payoff At the middle of the clip when b-roll of land appears; retention Dynamic framing with blurred background and changing visual elements; shareable because Offers insightful advice applicable to aspiring investors
 - [script] (ref-dPU2So05s2Y) hook > context > elaboration > payoff > loop
 - [animation] (ref-dPU2So05s2Y) easing: power2.out; speed_ramps: subtle; transitions: hard cuts; kinetic_type: word by word highlight
 - [graphics] (ref-dPU2So05s2Y) layout: centered vertical framed video with blurred background; type_treatment: rounded background highlight box for titles; palette_mood: professional, serious, upscale; camera static medium shot with split visual inserts; captions minimalist English subtitles at bottom
@@ -238,3 +232,9 @@
 - [animation] (ref-PE-nOhc2rb4) easing: power2.out; speed_ramps: Constant moderate pan; transitions: Vertical scroll; kinetic_type: Pop-in word reveal
 - [graphics] (ref-PE-nOhc2rb4) layout: Split vertical cross-section; type_treatment: Bold centered sans-serif; palette_mood: Earthy warm inspirational; camera Vertical tracking pan down; captions Minimal top-aligned highlighted words
 - [sound] (ref-PE-nOhc2rb4) music: Inspiring ambient piano; sfx: Digging and water gush; voice: Warm narrative voiceover
+- [hook] (ref-Rs8K53itrvk) formula story_open_loop: 0s: Character straining against rope; 1s: Text 'I thought you were pulling against me'; 2s: Close up of struggle (Immediate physical tension paired with a confusing emotional statement)
+- [psychology] (ref-Rs8K53itrvk) trigger misunderstood intentions; curiosity gap why is he pulling the rope; open loop conflict between two characters; payoff final scene reveal; retention visual storytelling progression; shareable because relatable emotional lesson
+- [script] (ref-Rs8K53itrvk) hook > struggle > misunderstanding > reveal > emotional payoff
+- [animation] (ref-Rs8K53itrvk) easing: power2.inOut; speed_ramps: slow struggle to fast snap; transitions: hard cuts; kinetic_type: fade-in centered
+- [graphics] (ref-Rs8K53itrvk) layout: centered character, atmospheric backgrounds; type_treatment: minimalist white sans-serif; palette_mood: somber, moody, cinematic; camera dynamic zooms and tight close-ups; captions top-center static
+- [sound] (ref-Rs8K53itrvk) music: melancholic piano/ambient; sfx: rope tension, wind, rain; voice: soft, reflective narration
