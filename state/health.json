@@ -1,14 +1,28 @@
 {
- "checked": "2026-12-28T06:11+00:00",
+ "checked": "2026-12-28T13:02+00:00",
  "where": "github",
  "ok": false,
  "issues": [
+  {
+   "id": "llm-exhausted",
+   "who": "you",
+   "title": "Every free AI provider is out of quota",
+   "detail": "None; groq failed: HTTP 429: b'{\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `; openrouter failed: HTTP 404: b'{\"error\":{\"message\":\"Provider returned error\",\"c",
+   "fix": "Wait for the daily quota reset, or add another free key (scripts/owner_setup.zsh)"
+  },
   {
    "id": "youtube-upload",
    "who": "auto",
    "title": "YouTube helper upload failed",
    "detail": "2026-12-27T12:58:33.776747+00:00 boxabl-0cdqs2q1vis-0:  - waiting for locator(\"#done-button\").first\n    - waiting for \"https://www.youtube.com/signin?action_handle_signin=true&authuser=2&next=https%3A",
    "fix": "If it says LOGIN: run .venv/bin/python scripts/youtube_upload.py --login once. Otherwise fix the selectors in scripts/youtube_upload.py (the posting task uploaded that clip by hand)"
+  },
+  {
+   "id": "scout-stale",
+   "who": "you",
+   "title": "Campaign scout has not produced a ranking for over 36 hours",
+   "detail": "newest ranking is 37 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
+   "fix": "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked"
   },
   {
    "id": "unsubmitted-links",
