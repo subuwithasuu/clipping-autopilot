@@ -1075,27 +1075,27 @@
  },
  "https://www.youtube.com/shorts/p6TSdiLTxJw": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/70xjxRKQQAI": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 3
+  "tries": 6
  },
  "https://www.youtube.com/shorts/MxODqse-t0w": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "why": "nothing moves | vision score 5.0 < 7.0: Replace the placeholder asset test with actual 3D character art and dynamic lighting matching the viral reference style.",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/gOFdeyq2BTM": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 2
+  "tries": 6
  },
  "https://www.youtube.com/shorts/63gtrsGQRzU": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 2
+  "why": "nothing moves",
+  "tries": 6
  }
 }
