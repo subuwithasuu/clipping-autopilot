@@ -1,21 +1,21 @@
 {
  "quote": {
-  "w": 0.77,
+  "w": 0.5,
   "uses": 1,
   "retired": false
  },
  "stat": {
-  "w": 0.77,
+  "w": 0.5,
   "uses": 1,
   "retired": false
  },
  "compare": {
-  "w": 0.77,
+  "w": 0.5,
   "uses": 1,
   "retired": false
  },
  "keyword": {
-  "w": 0.77,
+  "w": 0.5,
   "uses": 1,
   "retired": false
  }

@@ -90,5 +90,8 @@
   "openrouter:fail": 1,
   "nvidia:fail": 3,
   "mistral:fail": 2
+ },
+ "2026-12-28": {
+  "gemini:ok": 2
  }
 }

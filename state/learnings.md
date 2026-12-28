@@ -1,10 +1,10 @@
-# What our results say (updated 2026-12-21, 6 mature clips)
+# What our results say (updated 2026-12-28, 8 mature clips)
 
 Read before picking moments and writing hooks. Data beats taste; low-confidence rules are hints only.
 
-- Use cold_open hook style for better relative performance, as it achieved the highest score among tested styles. (evidence: Clip wojo_clip_2 achieved a score of 1.336 with a cold_open hook.; confidence low)
-- Avoid open_loop hook style as it resulted in below-average view scores. (evidence: Clips wojo_clip_1 and boxabl_JbS_VhA0rRo_23 scored 0.782 and 0.64 respectively using open_loop.; confidence low)
-- Avoid bold_line hooks about business resistance, as they yielded low view scores. (evidence: Clip wojo_clip_3 scored 0.564 using a bold_line hook.; confidence low)
-- Recognize that data volume is extremely small, meaning these insights should be tested further before major strategy shifts. (evidence: Only 6 total clips are present in the dataset across various campaigns.; confidence high)
+- Prioritize content distribution on YouTube Shorts over Instagram and Facebook Reels. (evidence: The top two performing clips, boxabl5_02 (score 7.449, 663 YT views) and wojo_approved_1 (score 6.774, 1192 YT views), drove almost all their view volume from YouTube, whereas Facebook/Instagram-heavy clips like boxabl_8JMrfSFQdpo_443 (score 0.594) performed below average.; confidence medium)
+- Stop using the 'open_loop' hook style. (evidence: Both clips with hook_style 'open_loop' scored below the baseline score of 1.0: wojo_clip_1 (score 0.825) and boxabl_JbS_VhA0rRo_23 (score 0.668).; confidence medium)
+- Use high-impact physical action text hooks rather than informational process hooks. (evidence: boxabl5_02 ('they dropped a CAR on it') scored 7.449, while informational process hooks like boxabl_8JMrfSFQdpo_443 ('How this factory plans to build a house every 90 minutes') scored 0.594 and boxabl-es-fnedn2yi-690 scored 0.933.; confidence low)
+- Avoid niche B2B management and agency growth topics. (evidence: wojo_clip_3 ('Why mid sized business owners resist taking growth advice', score 0.618) and wojo_clip_2 ('Why most agencies prefer selling air over done for you', score 1.412) scored far below top-performing product demonstration clips like boxabl5_02 (score 7.449).; confidence low)
 
-Hook style weights now: {'cold_open': 1.08, 'bold_line': 0.99, 'open_loop': 0.93, 'reaction_first': 1.0}
+Hook style weights now: {'cold_open': 0.88, 'bold_line': 0.8, 'open_loop': 0.74, 'reaction_first': 1.0}
