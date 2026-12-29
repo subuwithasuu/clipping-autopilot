@@ -239,7 +239,7 @@
   "source": "0Cdqs2Q1Vis",
   "start": 86.76,
   "created": "2026-12-29T18:00+00:00",
-  "status": "ready",
+  "status": "posted",
   "accounts": [
    "instagram",
    "facebook",
@@ -248,7 +248,11 @@
   "pages": [
    "scalemindsetdaily",
    "scale-mindset-daily"
-  ]
+  ],
+  "posted_at": "2026-12-29T23:06:31Z",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DhjOGUnzWjS/"
+  }
  },
  {
   "id": "boxabl-studio-02",

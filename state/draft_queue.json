@@ -154,8 +154,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-02",
@@ -166,8 +171,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-03",
@@ -178,8 +188,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-04",
@@ -190,8 +205,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-05",
@@ -202,8 +222,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-06",
@@ -214,8 +239,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-07",
@@ -226,8 +256,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-08",
@@ -238,8 +273,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-09",
@@ -250,8 +290,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-10",
@@ -262,8 +307,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-11",
@@ -274,8 +324,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-12",
@@ -286,8 +341,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-13",
@@ -298,8 +358,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-14",
@@ -310,8 +375,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-15",
@@ -322,8 +392,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-16",
@@ -334,8 +409,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-17",
@@ -346,8 +426,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-18",
@@ -358,8 +443,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-19",
@@ -370,8 +460,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-20",
@@ -382,8 +477,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-21",
@@ -394,8 +494,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-22",
@@ -406,8 +511,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-23",
@@ -418,8 +528,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-24",
@@ -430,8 +545,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-25",
@@ -442,8 +562,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-26",
@@ -454,8 +579,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-27",
@@ -466,8 +596,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-28",
@@ -478,8 +613,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-29",
@@ -490,8 +630,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-30",
@@ -502,8 +647,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-31",
@@ -514,8 +664,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-32",
@@ -526,8 +681,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-33",
@@ -538,8 +698,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-34",
@@ -550,8 +715,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-35",
@@ -562,8 +732,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-36",
@@ -574,8 +749,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-37",
@@ -586,8 +766,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-38",
@@ -598,8 +783,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-39",
@@ -610,8 +800,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-40",
@@ -622,8 +817,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-41",
@@ -634,8 +834,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-42",
@@ -646,8 +851,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-43",
@@ -658,8 +868,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-44",
@@ -670,8 +885,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-45",
@@ -682,8 +902,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-46",
@@ -694,8 +919,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-47",
@@ -706,8 +936,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-48",
@@ -718,8 +953,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-49",
@@ -730,8 +970,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-50",
@@ -742,8 +987,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-51",
@@ -754,8 +1004,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-52",
@@ -766,8 +1021,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-53",
@@ -778,8 +1038,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-54",
@@ -790,8 +1055,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-55",
@@ -802,8 +1072,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-56",
@@ -814,8 +1089,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-57",
@@ -826,8 +1106,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-58",
@@ -838,8 +1123,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-59",
@@ -850,8 +1140,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-60",
@@ -862,8 +1157,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-61",
@@ -874,8 +1174,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-62",
@@ -886,8 +1191,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-63",
@@ -898,8 +1208,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-64",
@@ -910,8 +1225,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-65",
@@ -922,8 +1242,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-66",
@@ -934,8 +1259,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-67",
@@ -946,8 +1276,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-68",
@@ -958,8 +1293,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-69",
@@ -970,8 +1310,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-70",
@@ -982,8 +1327,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-71",
@@ -994,8 +1344,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-72",
@@ -1006,8 +1361,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-73",
@@ -1018,8 +1378,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-74",
@@ -1030,8 +1395,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-75",
@@ -1042,8 +1412,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-76",
@@ -1054,8 +1429,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-77",
@@ -1066,8 +1446,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-78",
@@ -1078,8 +1463,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-79",
@@ -1090,8 +1480,13 @@
   "pages": [
    "90sovaarchive"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "psyop-studio-80",
@@ -1102,8 +1497,13 @@
   "pages": [
    "retroanimedispatchhq"
   ],
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-01",
@@ -1115,8 +1515,12 @@
    "pitchroomdaily-d7h"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-02",
@@ -1128,8 +1532,12 @@
    "dealdeskdaily-w9c"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-03",
@@ -1141,8 +1549,13 @@
    "founderpitchdaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-04",
@@ -1154,8 +1567,13 @@
    "startupstagedaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-05",
@@ -1167,8 +1585,13 @@
    "boardroomdailyhq"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-06",
@@ -1180,8 +1603,12 @@
    "ventureclipdaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-07",
@@ -1193,8 +1620,12 @@
    "capitalbriefdailyhq"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-08",
@@ -1206,8 +1637,12 @@
    "pitchroomdaily-d7h"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-09",
@@ -1219,8 +1654,12 @@
    "dealdeskdaily-w9c"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-10",
@@ -1232,8 +1671,13 @@
    "founderpitchdaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-11",
@@ -1245,8 +1689,13 @@
    "startupstagedaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-12",
@@ -1258,8 +1707,13 @@
    "boardroomdailyhq"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-13",
@@ -1271,8 +1725,13 @@
    "ventureclipdaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-14",
@@ -1284,8 +1743,13 @@
    "capitalbriefdailyhq"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-15",
@@ -1297,8 +1761,13 @@
    "pitchroomdaily-d7h"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-16",
@@ -1310,8 +1779,13 @@
    "dealdeskdaily-w9c"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-17",
@@ -1323,8 +1797,13 @@
    "founderpitchdaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-18",
@@ -1336,8 +1815,13 @@
    "startupstagedaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-19",
@@ -1349,8 +1833,13 @@
    "boardroomdailyhq"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-20",
@@ -1362,8 +1851,13 @@
    "ventureclipdaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-21",
@@ -1375,8 +1869,12 @@
    "capitalbriefdailyhq"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-22",
@@ -1388,8 +1886,12 @@
    "pitchroomdaily-d7h"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-23",
@@ -1401,8 +1903,13 @@
    "dealdeskdaily-w9c"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-24",
@@ -1414,8 +1921,13 @@
    "founderpitchdaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-25",
@@ -1427,8 +1939,13 @@
    "startupstagedaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-26",
@@ -1440,8 +1957,13 @@
    "boardroomdailyhq"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-27",
@@ -1453,8 +1975,13 @@
    "ventureclipdaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-28",
@@ -1466,8 +1993,13 @@
    "capitalbriefdailyhq"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:01+00:00"
  },
  {
   "id": "parrot-studio-29",
@@ -1479,8 +2011,13 @@
    "pitchroomdaily-d7h"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:06+00:00"
  },
  {
   "id": "parrot-studio-30",
@@ -1492,8 +2029,13 @@
    "dealdeskdaily-w9c"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:02+00:00"
  },
  {
   "id": "parrot-studio-31",
@@ -1505,8 +2047,13 @@
    "founderpitchdaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:02+00:00"
  },
  {
   "id": "parrot-studio-32",
@@ -1518,8 +2065,13 @@
    "startupstagedaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:02+00:00"
  },
  {
   "id": "parrot-studio-33",
@@ -1531,8 +2083,13 @@
    "boardroomdailyhq"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:02+00:00"
  },
  {
   "id": "parrot-studio-34",
@@ -1544,8 +2101,13 @@
    "ventureclipdaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:06+00:00"
  },
  {
   "id": "parrot-studio-35",
@@ -1557,8 +2119,13 @@
    "capitalbriefdailyhq"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:06+00:00"
  },
  {
   "id": "parrot-studio-36",
@@ -1570,8 +2137,13 @@
    "pitchroomdaily-d7h"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:03+00:00"
  },
  {
   "id": "parrot-studio-37",
@@ -1583,8 +2155,13 @@
    "dealdeskdaily-w9c"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:03+00:00"
  },
  {
   "id": "parrot-studio-38",
@@ -1596,8 +2173,13 @@
    "founderpitchdaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:06+00:00"
  },
  {
   "id": "parrot-studio-39",
@@ -1609,8 +2191,13 @@
    "startupstagedaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:04+00:00"
  },
  {
   "id": "parrot-studio-40",
@@ -1622,8 +2209,13 @@
    "boardroomdailyhq"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:06+00:00"
  },
  {
   "id": "parrot-studio-41",
@@ -1635,8 +2227,13 @@
    "ventureclipdaily"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "youtube",
+   "instagram"
+  ],
+  "draft_submitted_at": "2026-12-29T23:06+00:00"
  },
  {
   "id": "parrot-studio-42",
@@ -1648,8 +2245,13 @@
    "capitalbriefdailyhq"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:06+00:00"
  },
  {
   "id": "parrot-studio-43",
@@ -1661,7 +2263,12 @@
    "pitchroomdaily-d7h"
   ],
   "priority_platform": "youtube",
-  "status": "ready",
-  "created": "2026-12-29T18:00+00:00"
+  "status": "draft_pending",
+  "created": "2026-12-29T18:00+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft_submitted_at": "2026-12-29T23:06+00:00"
  }
 ]
