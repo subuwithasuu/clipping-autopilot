@@ -1,0 +1,69 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement",
+  "curiosity_gap": "What happens next?",
+  "open_loop": "Unfinished anecdote",
+  "payoff_timing": "At the final beat",
+  "retention_mechanics": "Paced dialogue cuts",
+  "social_proof": "Celebrity guest presence",
+  "shareable_because": "Relatable comedic storytelling"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Guest speaking mid-story with overlaid reaction footage in background",
+  "why": "Immediate visual context shift and engaging voice delivery capture attention instantly"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": "Standard real-time speed with subtle micro-zooms",
+  "transitions": "Hard cuts matched to speech rhythm",
+  "kinetic_type": "Pop-in word highlighting"
+ },
+ "graphics": {
+  "layout": "Vertical split with foreground speaker and blurred background interview context",
+  "type_treatment": "Centered subtitle box with highlighted active words",
+  "palette_mood": "Warm cinematic podcast aesthetic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video",
+  "lighting": "Studio three-point lighting",
+  "stop_motion_feel": false,
+  "depth": "Shallow depth of field"
+ },
+ "sound": {
+  "music": "Low subtle background underscore",
+  "sfx": "Minimalistic text pop sounds",
+  "voice": "Clear crisp podcast microphone recording"
+ },
+ "script_structure": "hook > story_buildup > punchline > loop",
+ "camera": "Locked off medium shot with layered archival backdrop",
+ "caption_style": "Animated captions with blue active word highlight",
+ "id": "ref-Kg5ne4r6VbE",
+ "name": "Podcast Interview Highlight",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#3B82F6",
+  "text": "#FFFFFF",
+  "extra": [
+   "#6B7280",
+   "#1E293B"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "Fast rhythmic cutting",
+ "signature": [
+  "Layered visual storytelling",
+  "Dynamic subtitle emphasis",
+  "Clean interview cropping"
+ ],
+ "source": "reference reel state/refs/Kg5ne4r6VbE"
+}

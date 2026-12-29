@@ -1,0 +1,61 @@
+{
+ "psychology": {
+  "emotional_trigger": "fear of mediocrity",
+  "curiosity_gap": "contrast between labor and mastermind",
+  "open_loop": "what is the secret to success?",
+  "payoff_timing": "delayed",
+  "retention_mechanics": "rapid visual shifts and high contrast",
+  "social_proof": "authoritative tone",
+  "shareable_because": "aspirational dark-aesthetic"
+ },
+ "hook": {
+  "formula": "bold_claim",
+  "first_3s": "0s: Black screen with white text; 1s: B&W street scene; 2s: Skeleton graphic appears",
+  "why": "Combines aggressive text with jarring visual contrast"
+ },
+ "animation": {
+  "easing": "power2.inOut",
+  "speed_ramps": "fast-slow-fast",
+  "transitions": "hard cuts, slide-ins",
+  "kinetic_type": "pop-in with slight scale"
+ },
+ "graphics": {
+  "layout": "central focal point with side-panel bleed",
+  "type_treatment": "bold sans-serif in white boxes",
+  "palette_mood": "gritty, noir, oppressive"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital collage",
+  "lighting": "high contrast B&W",
+  "stop_motion_feel": "low frame rate jitter",
+  "depth": "layered planes"
+ },
+ "sound": {
+  "music": "dark cinematic ambient",
+  "sfx": "whooshes, deep thuds",
+  "voice": "deep monotone AI or gravelly male"
+ },
+ "script_structure": "hook > contrast > warning > call to action > loop",
+ "camera": "static frames with digital zooms",
+ "caption_style": "centered, high-contrast blocks",
+ "id": "ref-4sivzMhchRY",
+ "name": "Dark Stoic Montage",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FF0000",
+  "text": "#FFFFFF",
+  "extra": [
+   "#CCCCCC",
+   "#888888"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.inOut",
+ "pace": "aggressive, 0.5-1.5s cuts",
+ "signature": "B&W imagery, red accents, skeleton motifs",
+ "source": "reference reel state/refs/4sivzMhchRY"
+}

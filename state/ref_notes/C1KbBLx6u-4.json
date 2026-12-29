@@ -1,0 +1,52 @@
+{
+ "src": "state/refs/C1KbBLx6u-4",
+ "name": "Animated Organ Battles",
+ "notes": {
+  "hook_by_second": [
+   "Angry character appears with slipper",
+   "Tiny organ panics with sweat drops",
+   "Text pops up with sudden sound effect",
+   "Action cuts to new challenge arena",
+   "Characters react with funny faces"
+  ],
+  "script_lines": [
+   "Watch out for the slipper!",
+   "Time to shake things up!",
+   "Push it higher!",
+   "Almost there!",
+   "Keep moving!"
+  ],
+  "cut_times": [
+   "0.0",
+   "1.2",
+   "2.5",
+   "3.8",
+   "5.0"
+  ],
+  "palette_hexes": [
+   "#E8F0F2",
+   "#FF4B6C",
+   "#6C5CE7",
+   "#FDCB6E",
+   "#00CEC9",
+   "#2D3436"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "bounce",
+   "slide in",
+   "shake",
+   "scale pop"
+  ],
+  "kinetic_text": "Words scale up with heavy drop shadow and center alignment",
+  "sfx_and_music": "Bouncy cartoon theme with exaggerated impact sfx",
+  "why_viral": "Fast-paced visual storytelling combined with universally funny anthropomorphic character antics"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Angry character holding slipper confronting tiny cartoon organ with text popups",
+  "why": "Immediate high-stakes visual conflict triggers instant attention"
+ },
+ "script_structure": "hook > action > escalation > punchline > loop",
+ "transcript": ""
+}

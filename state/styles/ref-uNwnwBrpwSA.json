@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement at sibling dynamic",
+  "curiosity_gap": "What embarrassing story about his brother will he reveal?",
+  "open_loop": "Waiting for the full anecdote to unfold",
+  "payoff_timing": "Delivered at the final comedic punchline",
+  "retention_mechanics": "Pillared blurred background with centered sharp interview crop",
+  "social_proof": "Recognizable interview setting with award trophy",
+  "shareable_because": "Relatable sibling teasing humor"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Guest talks about his brother while yellow kinetic captions pop in center",
+  "why": "Sets up an intriguing character dynamic immediately with bold text anchors"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Standard interview speed with sudden zoom punches",
+  "transitions": "Hard cuts matched to conversational beats",
+  "kinetic_type": "Word-by-word highlight pop in yellow"
+ },
+ "graphics": {
+  "layout": "Centered 9:16 video frame inside blurred vertical pillarbox background",
+  "type_treatment": "Bold sans-serif with yellow active-word highlight and black outline",
+  "palette_mood": "High contrast entertainment broadcast feel"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video footage",
+  "lighting": "Studio interview three-point lighting",
+  "stop_motion_feel": false,
+  "depth": "Layered with blurred background fill and foreground video window"
+ },
+ "sound": {
+  "music": "Low subtle underlying talk-show beat",
+  "sfx": "Pop on text appearance",
+  "voice": "Clear conversational podcast dialogue"
+ },
+ "script_structure": "hook > setup > teaser > punchline > loop",
+ "camera": "Locked off wide interview shot with digital zoom punch-ins",
+ "caption_style": "Centered dual-line kinetic captions with yellow accent color on active words",
+ "id": "ref-uNwnwBrpwSA",
+ "name": "Interview Blur Pop",
+ "colors": {
+  "bg": "#0a0a0a",
+  "accent": "#ffcc00",
+  "text": "#ffffff",
+  "extra": [
+   "#1a1a1a",
+   "#e50914",
+   "#333333"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Snappy conversational rhythm with micro-cuts",
+ "signature": [
+  "Blurred pillarbox layout",
+  "Yellow highlight captions",
+  "Zoom punch emphasis"
+ ],
+ "source": "reference reel state/refs/uNwnwBrpwSA"
+}

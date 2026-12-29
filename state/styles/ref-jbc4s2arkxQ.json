@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity and amusement",
+  "curiosity_gap": "What is the secret superpower?",
+  "open_loop": "Waiting to see what the big character does next",
+  "payoff_timing": "Middle to end of short",
+  "retention_mechanics": "Weird AI visual framing and moving skeleton",
+  "social_proof": "High engagement comments asking for more",
+  "shareable_because": "Absurd AI humor and relatable trope subversion"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Centered text box reading 'Bro Has A Secret Superpower \ud83d\udc80' above an AI generated animated scene with a dancing skeleton below.",
+  "why": "Combines intriguing text with bizarre AI visuals and a dynamic bottom element to instantly capture attention."
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Constant slow zoom with fast beat cuts",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Static text overlays with high contrast backgrounds"
+ },
+ "graphics": {
+  "layout": "Vertical stacked compartments with rounded central window",
+  "type_treatment": "Clean sans-serif inside solid white and dark boxes",
+  "palette_mood": "Monochrome, moody, meme-style"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital AI render",
+  "lighting": "High contrast dramatic studio lighting",
+  "stop_motion_feel": false,
+  "depth": "Layered blurred background panels with sharp central viewport"
+ },
+ "sound": {
+  "music": "Phonk bass-boosted trending audio",
+  "sfx": "Deep bass drops and risers",
+  "voice": "None, purely visual storytelling with captions"
+ },
+ "script_structure": "hook > visual escalation > twist reveal > loop",
+ "camera": "Subtle push-in zoom with blurred side pillarboxes",
+ "caption_style": "Boxed headline style with bold typography",
+ "id": "ref-jbc4s2arkxQ",
+ "name": "AI Character Story Short",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#ffffff",
+  "text": "#ffffff",
+  "extra": [
+   "#121212",
+   "#333333",
+   "#e0e0e0"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": "power2.out",
+ "pace": "Fast rhythm matching heavy beat drops",
+ "signature": [
+  "AI character meme",
+  "Phonk background track",
+  "Dancing skeleton footer"
+ ],
+ "source": "reference reel state/refs/jbc4s2arkxQ"
+}

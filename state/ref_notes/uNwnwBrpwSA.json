@@ -1,0 +1,48 @@
+{
+ "src": "state/refs/uNwnwBrpwSA",
+ "name": "Interview Blur Pop",
+ "notes": {
+  "hook_by_second": [
+   "Guest speaks about brother, title overlay appears",
+   "Camera punches in slightly, yellow text highlights",
+   "Guest continues story with hand gestures",
+   "Cut to reaction or wider angle",
+   "Punchline delivery starts"
+  ],
+  "script_lines": [
+   "Talking about my brother and how he grew up.",
+   "Everyone knows what he was like back then.",
+   "Mom sees everything going on.",
+   "Let us know in the comments section."
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.8s",
+   "3.5s",
+   "5.1s",
+   "7.0s"
+  ],
+  "palette_hexes": [
+   "#0a0a0a",
+   "#ffcc00",
+   "#ffffff",
+   "#1a1a1a",
+   "#e50914"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "kinetic text pop",
+   "blurred background parallax"
+  ],
+  "kinetic_text": "Centered words pop up one by one, active word turns bright yellow",
+  "sfx_and_music": "Subtle pop sfx per word, light talk show background track",
+  "why_viral": "Leverages celebrity/influencer interview gossip with highly readable stylized captions and engaging framing"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Guest talks about his brother while yellow kinetic captions pop in center",
+  "why": "Sets up an intriguing character dynamic immediately with bold text anchors"
+ },
+ "script_structure": "hook > setup > teaser > punchline > loop",
+ "transcript": ""
+}

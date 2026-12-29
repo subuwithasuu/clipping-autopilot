@@ -1,0 +1,45 @@
+{
+ "src": "state/refs/jbc4s2arkxQ",
+ "name": "AI Character Story Short",
+ "notes": {
+  "hook_by_second": [
+   "Text box appears with skull emoji over AI characters walking",
+   "Camera slowly zooms into the central rounded video frame",
+   "Skeleton graphic bobs up and down at the bottom",
+   "Side panels show blurred monochrome mirror footage",
+   "Beat drops, shifting focus to the main muscular character"
+  ],
+  "script_lines": [
+   "Bro Has A Secret Superpower",
+   "Subscribe now or stay unsuccessful and ordinary"
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0",
+   "5.0"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#ffffff",
+   "#1a1a1a",
+   "#888888",
+   "#333333"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax",
+   "bounce"
+  ],
+  "kinetic_text": "Instant appearance with solid backing boxes",
+  "sfx_and_music": "Aggressive phonk beat with heavy bass thuds",
+  "why_viral": "Leverages absurd AI character trends, high-contrast monochrome aesthetic, and addictive background music loops."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Centered text box reading 'Bro Has A Secret Superpower \ud83d\udc80' above an AI generated animated scene with a dancing skeleton below.",
+  "why": "Combines intriguing text with bizarre AI visuals and a dynamic bottom element to instantly capture attention."
+ },
+ "script_structure": "hook > visual escalation > twist reveal > loop",
+ "transcript": ""
+}

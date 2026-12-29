@@ -1,33 +1,3 @@
-- [script] (ref-dPU2So05s2Y) hook > context > elaboration > payoff > loop
-- [animation] (ref-dPU2So05s2Y) easing: power2.out; speed_ramps: subtle; transitions: hard cuts; kinetic_type: word by word highlight
-- [graphics] (ref-dPU2So05s2Y) layout: centered vertical framed video with blurred background; type_treatment: rounded background highlight box for titles; palette_mood: professional, serious, upscale; camera static medium shot with split visual inserts; captions minimalist English subtitles at bottom
-- [sound] (ref-dPU2So05s2Y) music: low ambient underscore; sfx: whoosh on cuts; voice: confident male interview speech
-- [hook] (ref-gpJ2A_dumuQ) formula bold_claim: Speaker on stage holding mic with title banner visible (Immediate bold statement sets high stakes)
-- [psychology] (ref-gpJ2A_dumuQ) trigger Ambition and drive; curiosity gap What level of obsession is required?; open loop Will the speaker reveal the secret?; payoff End of video climax; retention Fast speaker pace with framing box; shareable because Inspiring message about success
-- [script] (ref-gpJ2A_dumuQ) hook > elaboration > climax > loop
-- [animation] (ref-gpJ2A_dumuQ) easing: ['power2.out']; speed_ramps: ['1x standard']; transitions: ['Hard cuts']; kinetic_type: ['Static burned-in header']
-- [graphics] (ref-gpJ2A_dumuQ) layout: Framed horizontal video inside vertical container; type_treatment: Bold yellow drop-shadow header; palette_mood: Energetic and professional; camera Static wide shot with blurred background duplicate; captions Minimalistic bottom branding
-- [sound] (ref-gpJ2A_dumuQ) music: Cinematic motivational background track; sfx: None; voice: Clear energetic male voice
-- [hook] (ref-kyjYyb-oEfc) formula bold_claim: Player slamming pieces rapidly with bold caption on screen (Immediate visual stimulation and controversial text grip attention)
-- [psychology] (ref-kyjYyb-oEfc) trigger Amusement; curiosity gap How is he moving so fast?; open loop Will he win the match?; payoff Final checkmate move; retention Fast hand movements; shareable because Relatable viral humor
-- [script] (ref-kyjYyb-oEfc) hook > action > escalation > climax
-- [animation] (ref-kyjYyb-oEfc) easing: ['power2.out']; speed_ramps: Fast cuts on every move; transitions: Hard cuts; kinetic_type: Static text banner with dynamic framing
-- [graphics] (ref-kyjYyb-oEfc) layout: Centered framed video with top text banner; type_treatment: Bold sans-serif header; palette_mood: High contrast meme aesthetic; camera Static overhead tripod shot; captions Black bar with white/yellow retro text
-- [sound] (ref-kyjYyb-oEfc) music: Meme phonk bassline; sfx: Chess clock slapping sound; voice: None
-- [hook] (ref-thn7K7ipA0M) formula curiosity_gap: Bold red text banner pops on screen with philosophical premise (Creates an instant gap by starting mid-thought about relationships)
-- [psychology] (ref-thn7K7ipA0M) trigger Intrigue about relationship dynamics; curiosity gap What makes a woman not fall for a man?; open loop Unfinished statement regarding women's attraction; payoff At the end of the sentence; retention Bold scrolling text overlay; shareable because Relatable relationship psychology quote
-- [script] (ref-thn7K7ipA0M) hook > quote > reflection
-- [animation] (ref-thn7K7ipA0M) easing: ['power2.out']; speed_ramps: ['none']; transitions: ['straight cuts']; kinetic_type: static highlighted quote box
-- [graphics] (ref-thn7K7ipA0M) layout: centered photo with large red text block overlay; type_treatment: bold sans-serif white text on crimson badge; palette_mood: serious and thoughtful; camera static photo with zoom effect; captions embedded text boxes
-- [sound] (ref-thn7K7ipA0M) music: ambient background tone; sfx: none; voice: calm male philosophical narration
-- [hook] (ref-y1YqwdJCyUg) formula curiosity_gap: Guest speaking passionately with dynamic yellow captions popping up instantly (Immediately raises a question about professional standards)
-- [psychology] (ref-y1YqwdJCyUg) trigger Curiosity about insider secrets; curiosity gap Why professionals use specific equipment; open loop Revealing the exact quality difference; payoff Middle of the video; retention Quick cuts between speaker and B-roll; shareable because Provides insider knowledge for fans
-- [script] (ref-y1YqwdJCyUg) hook > explanation > b-roll proof > conclusion
-- [animation] (ref-y1YqwdJCyUg) easing: power2.out; speed_ramps: Standard talk-speed with punch-in highlights; transitions: Hard cuts matched to audio beats; kinetic_type: Word-by-word highlight pop
-- [graphics] (ref-y1YqwdJCyUg) layout: Centered subject with lower-third captions and logo top right; type_treatment: Bold sans-serif with yellow highlight boxes; palette_mood: Professional studio dark mode; camera Static tripod shot with digital punch-ins; captions Centered boxed highlight kinetic captions
-- [sound] (ref-y1YqwdJCyUg) music: Low subtle background beat; sfx: Whooshes on text and cuts; voice: Clear podcast microphone audio
-- [hook] (ref-ZyjUWYRwIEI) formula curiosity_gap: Hands assembling miniature clay stove and pots rapidly (Tactile ASMR clay building triggers instant visual fixation)
-- [psychology] (ref-ZyjUWYRwIEI) trigger Amusement at miniature disaster; curiosity gap How did the cow ruin it?; open loop Will she fix the spilled food?; payoff Mid-video destruction climax; retention Fast clay assembly satisfying pace; shareable because Relatable kitchen disaster in adorable miniature
 - [script] (ref-ZyjUWYRwIEI) hook > build > climax > chaos > loop
 - [animation] (ref-ZyjUWYRwIEI) easing: power2.out; speed_ramps: Constant stop-motion frame rate; transitions: Hard jump cuts between stop-motion frames; kinetic_type: None
 - [graphics] (ref-ZyjUWYRwIEI) layout: Vertical 9:16 centered tabletop view; type_treatment: Minimal title overlay; palette_mood: Playful and vibrant craft; camera Fixed macro tripod angle; captions Simple bold TikTok caption font
@@ -238,3 +208,33 @@
 - [animation] (ref-Rs8K53itrvk) easing: power2.inOut; speed_ramps: slow struggle to fast snap; transitions: hard cuts; kinetic_type: fade-in centered
 - [graphics] (ref-Rs8K53itrvk) layout: centered character, atmospheric backgrounds; type_treatment: minimalist white sans-serif; palette_mood: somber, moody, cinematic; camera dynamic zooms and tight close-ups; captions top-center static
 - [sound] (ref-Rs8K53itrvk) music: melancholic piano/ambient; sfx: rope tension, wind, rain; voice: soft, reflective narration
+- [hook] (ref-4sivzMhchRY) formula bold_claim: 0s: Black screen with white text; 1s: B&W street scene; 2s: Skeleton graphic appears (Combines aggressive text with jarring visual contrast)
+- [psychology] (ref-4sivzMhchRY) trigger fear of mediocrity; curiosity gap contrast between labor and mastermind; open loop what is the secret to success?; payoff delayed; retention rapid visual shifts and high contrast; shareable because aspirational dark-aesthetic
+- [script] (ref-4sivzMhchRY) hook > contrast > warning > call to action > loop
+- [animation] (ref-4sivzMhchRY) easing: power2.inOut; speed_ramps: fast-slow-fast; transitions: hard cuts, slide-ins; kinetic_type: pop-in with slight scale
+- [graphics] (ref-4sivzMhchRY) layout: central focal point with side-panel bleed; type_treatment: bold sans-serif in white boxes; palette_mood: gritty, noir, oppressive; camera static frames with digital zooms; captions centered, high-contrast blocks
+- [sound] (ref-4sivzMhchRY) music: dark cinematic ambient; sfx: whooshes, deep thuds; voice: deep monotone AI or gravelly male
+- [hook] (ref-C1KbBLx6u-4) formula curiosity_gap: Angry character holding slipper confronting tiny cartoon organ with text popups (Immediate high-stakes visual conflict triggers instant attention)
+- [psychology] (ref-C1KbBLx6u-4) trigger Amusement through anthropomorphic organ struggles; curiosity gap Will the organ characters overcome the obstacles?; open loop Ongoing chaotic challenges faced by body parts; payoff Quick comedic resolution every few seconds; retention Fast visual gags and dynamic character expressions; shareable because Relatable quirky humor about bodily functions
+- [script] (ref-C1KbBLx6u-4) hook > action > escalation > punchline > loop
+- [animation] (ref-C1KbBLx6u-4) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Variable dynamic timing for comedic punch; transitions: Quick cuts and snappy zoom punches; kinetic_type: Pop-in scaling text with bold outlines
+- [graphics] (ref-C1KbBLx6u-4) layout: Centered vertical 9:16 character-driven action frame; type_treatment: Thick stroked bold sans-serif with drop shadows; palette_mood: Vibrant playful cartoon aesthetic; camera Fixed framing with dynamic zoom punches on beats; captions Centered bold kinetic punch words with color highlights
+- [sound] (ref-C1KbBLx6u-4) music: Upbeat comedic cartoon rhythm track; sfx: Pops, whooshes, slaps, and comedic thuds; voice: Exaggerated cartoon voice acting and grunts
+- [hook] (ref-Kg5ne4r6VbE) formula curiosity_gap: Guest speaking mid-story with overlaid reaction footage in background (Immediate visual context shift and engaging voice delivery capture attention instantly)
+- [psychology] (ref-Kg5ne4r6VbE) trigger Amusement; curiosity gap What happens next?; open loop Unfinished anecdote; payoff At the final beat; retention Paced dialogue cuts; shareable because Relatable comedic storytelling
+- [script] (ref-Kg5ne4r6VbE) hook > story_buildup > punchline > loop
+- [animation] (ref-Kg5ne4r6VbE) easing: ['power2.out']; speed_ramps: Standard real-time speed with subtle micro-zooms; transitions: Hard cuts matched to speech rhythm; kinetic_type: Pop-in word highlighting
+- [graphics] (ref-Kg5ne4r6VbE) layout: Vertical split with foreground speaker and blurred background interview context; type_treatment: Centered subtitle box with highlighted active words; palette_mood: Warm cinematic podcast aesthetic; camera Locked off medium shot with layered archival backdrop; captions Animated captions with blue active word highlight
+- [sound] (ref-Kg5ne4r6VbE) music: Low subtle background underscore; sfx: Minimalistic text pop sounds; voice: Clear crisp podcast microphone recording
+- [hook] (ref-jbc4s2arkxQ) formula curiosity_gap: Centered text box reading 'Bro Has A Secret Superpower 💀' above an AI generated animated scene with a dancing skeleton below. (Combines intriguing text with bizarre AI visuals and a dynamic bottom element to instantly capture attention.)
+- [psychology] (ref-jbc4s2arkxQ) trigger Curiosity and amusement; curiosity gap What is the secret superpower?; open loop Waiting to see what the big character does next; payoff Middle to end of short; retention Weird AI visual framing and moving skeleton; shareable because Absurd AI humor and relatable trope subversion
+- [script] (ref-jbc4s2arkxQ) hook > visual escalation > twist reveal > loop
+- [animation] (ref-jbc4s2arkxQ) easing: power2.out; speed_ramps: Constant slow zoom with fast beat cuts; transitions: Hard cuts; kinetic_type: Static text overlays with high contrast backgrounds
+- [graphics] (ref-jbc4s2arkxQ) layout: Vertical stacked compartments with rounded central window; type_treatment: Clean sans-serif inside solid white and dark boxes; palette_mood: Monochrome, moody, meme-style; camera Subtle push-in zoom with blurred side pillarboxes; captions Boxed headline style with bold typography
+- [sound] (ref-jbc4s2arkxQ) music: Phonk bass-boosted trending audio; sfx: Deep bass drops and risers; voice: None, purely visual storytelling with captions
+- [hook] (ref-uNwnwBrpwSA) formula curiosity_gap: Guest talks about his brother while yellow kinetic captions pop in center (Sets up an intriguing character dynamic immediately with bold text anchors)
+- [psychology] (ref-uNwnwBrpwSA) trigger Amusement at sibling dynamic; curiosity gap What embarrassing story about his brother will he reveal?; open loop Waiting for the full anecdote to unfold; payoff Delivered at the final comedic punchline; retention Pillared blurred background with centered sharp interview crop; shareable because Relatable sibling teasing humor
+- [script] (ref-uNwnwBrpwSA) hook > setup > teaser > punchline > loop
+- [animation] (ref-uNwnwBrpwSA) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Standard interview speed with sudden zoom punches; transitions: Hard cuts matched to conversational beats; kinetic_type: Word-by-word highlight pop in yellow
+- [graphics] (ref-uNwnwBrpwSA) layout: Centered 9:16 video frame inside blurred vertical pillarbox background; type_treatment: Bold sans-serif with yellow active-word highlight and black outline; palette_mood: High contrast entertainment broadcast feel; camera Locked off wide interview shot with digital zoom punch-ins; captions Centered dual-line kinetic captions with yellow accent color on active words
+- [sound] (ref-uNwnwBrpwSA) music: Low subtle underlying talk-show beat; sfx: Pop on text appearance; voice: Clear conversational podcast dialogue

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement through anthropomorphic organ struggles",
+  "curiosity_gap": "Will the organ characters overcome the obstacles?",
+  "open_loop": "Ongoing chaotic challenges faced by body parts",
+  "payoff_timing": "Quick comedic resolution every few seconds",
+  "retention_mechanics": "Fast visual gags and dynamic character expressions",
+  "social_proof": "High engagement gamified concept style",
+  "shareable_because": "Relatable quirky humor about bodily functions"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Angry character holding slipper confronting tiny cartoon organ with text popups",
+  "why": "Immediate high-stakes visual conflict triggers instant attention"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Variable dynamic timing for comedic punch",
+  "transitions": "Quick cuts and snappy zoom punches",
+  "kinetic_type": "Pop-in scaling text with bold outlines"
+ },
+ "graphics": {
+  "layout": "Centered vertical 9:16 character-driven action frame",
+  "type_treatment": "Thick stroked bold sans-serif with drop shadows",
+  "palette_mood": "Vibrant playful cartoon aesthetic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector illustration",
+  "lighting": "Flat vector shading with simple highlights",
+  "stop_motion_feel": "Smooth digital frame-by-frame character animation",
+  "depth": "Layered 2.5D parallax background elements"
+ },
+ "sound": {
+  "music": "Upbeat comedic cartoon rhythm track",
+  "sfx": "Pops, whooshes, slaps, and comedic thuds",
+  "voice": "Exaggerated cartoon voice acting and grunts"
+ },
+ "script_structure": "hook > action > escalation > punchline > loop",
+ "camera": "Fixed framing with dynamic zoom punches on beats",
+ "caption_style": "Centered bold kinetic punch words with color highlights",
+ "id": "ref-C1KbBLx6u-4",
+ "name": "Animated Organ Battles",
+ "colors": {
+  "bg": "#E8F0F2",
+  "accent": "#FF4B6C",
+  "text": "#FFFFFF",
+  "extra": [
+   "#6C5CE7",
+   "#FDCB6E",
+   "#00CEC9"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Rapid-fire cuts every 1-2 seconds",
+ "signature": [
+  "Vibrant vector animation",
+  "Exaggerated facial expressions",
+  "Snappy comedic timing"
+ ],
+ "source": "reference reel state/refs/C1KbBLx6u-4"
+}

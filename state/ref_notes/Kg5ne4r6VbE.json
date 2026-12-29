@@ -1,0 +1,47 @@
+{
+ "src": "state/refs/Kg5ne4r6VbE",
+ "name": "Podcast Interview Highlight",
+ "notes": {
+  "hook_by_second": [
+   "Speaker starts engaging anecdote",
+   "Background footage transitions to show context",
+   "Captions pop onto screen dynamically",
+   "Speaker gestures for emphasis",
+   "Expression shifts to humorous punchline setup"
+  ],
+  "script_lines": [
+   "When I was there, this happened.",
+   "They looked right at me.",
+   "I didn't know what to do next.",
+   "Everyone started laughing immediately."
+  ],
+  "cut_times": [
+   0.0,
+   1.5,
+   3.2,
+   4.8
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#3B82F6",
+   "#FFFFFF",
+   "#6B7280",
+   "#1E293B"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "hard cut",
+   "subtitle pop"
+  ],
+  "kinetic_text": "Center-aligned words highlighting in blue sequentially as spoken",
+  "sfx_and_music": "Subtle low frequency background bed with clean vocal track",
+  "why_viral": "Combines high-profile guest appeal with tightly edited comedic timing and clear kinetic captions."
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Guest speaking mid-story with overlaid reaction footage in background",
+  "why": "Immediate visual context shift and engaging voice delivery capture attention instantly"
+ },
+ "script_structure": "hook > story_buildup > punchline > loop",
+ "transcript": ""
+}
