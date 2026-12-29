@@ -218,5 +218,33 @@
   "submitted": {
    "youtube": "ok"
   }
+ },
+ {
+  "id": "boxabl-uu5aorbyttg-13",
+  "campaign": "boxabl",
+  "hook": "You could live in that's this affordable",
+  "caption": "BOXABL: You could live in that's this affordable.\n\n@boxabl\n\nMusic: Mera (Downtempo version) by zero-project (Jamendo), CC BY",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/Dhfn9Gip1Ln/"
+  },
+  "posted_at": "2026-12-28T13:34:33Z",
+  "status": "done",
+  "submitted": {
+   "instagram": "ok"
+  }
+ },
+ {
+  "id": "boxabl-uu5aorbyttg-13_yt",
+  "campaign": "boxabl",
+  "hook": "You could live in that's this affordable",
+  "caption": "BOXABL: You could live in that's this affordable.\n\n@boxabl\n\nMusic: Mera (Downtempo version) by zero-project (Jamendo), CC BY",
+  "links": {
+   "youtube": "https://youtube.com/shorts/yTHDW2bOKHE"
+  },
+  "posted_at": "2026-12-28T14:02:58Z",
+  "status": "done",
+  "submitted": {
+   "youtube": "ok"
+  }
  }
 ]

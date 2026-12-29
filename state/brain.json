@@ -1645,6 +1645,14 @@
    "next_action": "animation: fix Integrate custom easing curves and dynamic scaling on the 3D graphic elements to make transitions feel punchy and tied t",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-28T13:37+00:00",
+   "stage": "publish",
+   "result": "posted boxabl-uu5aorbyttg-13 (instagram)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {

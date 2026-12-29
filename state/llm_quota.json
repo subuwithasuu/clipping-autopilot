@@ -81,7 +81,7 @@
   "mistral:fail": 2
  },
  "2026-12-28": {
-  "gemini:ok": 16,
+  "gemini:ok": 17,
   "groq:ok": 4,
   "groq:429": 4,
   "groq:fail": 1,

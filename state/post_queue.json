@@ -23,7 +23,7 @@
   "id": "wojo_clip_3",
   "campaign": "jason-wojo",
   "file": "/Users/shubhamkandpal/pro edit/clipping-autopilot/campaigns/jason-wojo/clips/draft_upload/wojo_clip_3.mp4",
-  "caption": "Making $3M\u2013$7M? This is when the ego kicks in. @thejasonwojo\n\n#Mindset #Entrepreneur #Business #Success #JasonWojo",
+  "caption": "Making $3M–$7M? This is when the ego kicks in. @thejasonwojo\n\n#Mindset #Entrepreneur #Business #Success #JasonWojo",
   "hook": "Why mid sized business owners resist taking growth advice",
   "hook_style": "bold_line",
   "source": "qTlipFxrPPs",
@@ -164,5 +164,69 @@
    "youtube": "https://youtube.com/shorts/c4EEnkpweoQ"
   },
   "yt_tries": 1
+ },
+ {
+  "id": "boxabl-uu5aorbyttg-13",
+  "campaign": "boxabl",
+  "file": "../../Documents/Default Project/workspace/projects/boxabl-uu5aorbyttg-13/out/boxabl-uu5aorbyttg-13.mp4",
+  "caption": "BOXABL: You could live in that's this affordable.\n\n@boxabl\n\nMusic: Mera (Downtempo version) by zero-project (Jamendo), CC BY",
+  "hook": "You could live in that's this affordable",
+  "hook_style": "hidden_leverage",
+  "source": "uu5aORByttg",
+  "start": 13.52,
+  "end": 54.44,
+  "created": "2026-12-28T13:11:09+00:00",
+  "note": "approved by the owner",
+  "status": "posted",
+  "mac": true,
+  "pages": [
+   "scalemindsetdaily",
+   "scale-mindset-daily"
+  ],
+  "post_fails": 1,
+  "posted_at": "2026-12-28T13:34:33Z",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/Dhfn9Gip1Ln/",
+   "youtube": "https://youtube.com/shorts/yTHDW2bOKHE"
+  },
+  "yt_tries": 1
+ },
+ {
+  "id": "boxabl-8jmrfsfqdpo-519",
+  "campaign": "boxabl",
+  "file": "../../Documents/Default Project/workspace/projects/boxabl-8jmrfsfqdpo-519/out/boxabl-8jmrfsfqdpo-519.mp4",
+  "caption": "Boxabl makes affordable homes possible with one simple press. What small change could change your life?\n\n@boxabl\n\nMusic: Mera (Downtempo version) by zero-project (Jamendo), CC BY",
+  "hook": "You can just press order",
+  "hook_style": "hidden_leverage",
+  "source": "8JMrfSFQdpo",
+  "start": 519.42,
+  "end": 549.86,
+  "created": "2026-12-28T16:41:45+00:00",
+  "note": "approved by the owner",
+  "status": "mac_approved",
+  "mac": true,
+  "pages": [
+   "scalemindsetdaily",
+   "scale-mindset-daily"
+  ]
+ },
+ {
+  "id": "boxabl-8jmrfsfqdpo-2",
+  "campaign": "boxabl",
+  "file": "../../Documents/Default Project/workspace/projects/boxabl-8jmrfsfqdpo-2/out/boxabl-8jmrfsfqdpo-2.mp4",
+  "caption": "BOXABL: You'll see how it works in the next few minutes. How long does it take to build your dream home?\n\n@boxabl\n\nMusic: Mera (Downtempo version) by zero-project (Jamendo), CC BY",
+  "hook": "One hour to build your entire home",
+  "hook_style": "hidden_leverage",
+  "source": "8JMrfSFQdpo",
+  "start": 2.4,
+  "end": 47.75,
+  "created": "2026-12-28T16:41:45+00:00",
+  "note": "approved by the owner",
+  "status": "mac_approved",
+  "mac": true,
+  "pages": [
+   "scalemindsetdaily",
+   "scale-mindset-daily"
+  ]
  }
 ]
