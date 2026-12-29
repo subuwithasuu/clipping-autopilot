@@ -1,0 +1,37 @@
+{
+  "boxabl": {
+    "youtube": [
+      {"name": "Scale Mindset Daily", "port": 9226, "profile": "~/.cliphelper-chrome"},
+      {"name": "Foldable Home Clips", "handle": "@foldablehomeclipshq", "port": 9223, "profile": "~/.cliphelper-chrome"}
+    ]
+  },
+  "psyopanime": {
+    "youtube": [
+      {"name": "90s OVA Archive", "handle": "@90sovaarchive", "port": 9331, "profile": "boardroom"},
+      {"name": "Retro Anime Dispatch", "handle": "@retroanimedispatchhq", "port": 9337, "profile": "dealdesk"}
+    ]
+  },
+  "harley": {
+    "youtube": [
+      {"name": "Wrath Stage Clips", "handle": "@wrathstageclipshq", "port": 9332, "profile": "startupstage"},
+      {"name": "Ringside Rock Edits", "handle": "@ringsiderockeditshq", "port": 9336, "profile": "pitchroom"}
+    ]
+  },
+  "pokemon": {
+    "youtube": [
+      {"name": "TCG Price Detective", "handle": "@tcgpricedetective.hq", "port": 9341, "profile": "pokemon"},
+      {"name": "Poke Price Daily", "handle": "@pokepricedaily.hq", "port": 9342, "profile": "pokemon-2"}
+    ]
+  },
+  "parrot": {
+    "youtube": [
+      {"name": "Pitch Room Daily", "handle": "@PitchRoomDaily-d7h", "port": 9331, "profile": "boardroom"},
+      {"name": "Deal Desk Daily", "handle": "@DealDeskDaily-w9c", "port": 9332, "profile": "startupstage"},
+      {"name": "Founder Pitch Daily", "handle": "@FounderPitchDaily", "port": 9333, "profile": "capitalbrief"},
+      {"name": "Startup Stage Daily", "handle": "@StartupStageDaily", "port": 9334, "profile": "founderpitch"},
+      {"name": "Boardroom Daily", "handle": "@BoardroomDailyHQ", "port": 9335, "profile": "ventureclip"},
+      {"name": "Venture Clip Daily", "handle": "@VentureClipDaily", "port": 9336, "profile": "pitchroom"},
+      {"name": "Capital Brief Daily", "handle": "@CapitalBriefDailyHQ", "port": 9337, "profile": "dealdesk"}
+    ]
+  }
+}

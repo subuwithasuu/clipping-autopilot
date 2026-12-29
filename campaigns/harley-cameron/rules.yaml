@@ -1,0 +1,64 @@
+campaign:
+  name: Harley Cameron | Viral Clipping Campaign
+  url: https://contentrewards.com/c/campaigns/060635de-eda4-4ed0-a019-b6ab1f5e2c46
+  joined_on: '2026-12-29'
+  approved_by_owner: true
+  topics:
+  - entertainment
+  created_by: cr_helper rules (Gemini) - check once
+creator:
+  name: Harley Cameron
+  about: Looking for clippers, video editors and influencers who can help Harley Cameron content reach a wider audience.
+    Wrestling fan pages, entertainment accounts and short-form content creators are welcome.
+  names:
+  - Harley Cameron
+format:
+  allowed_layouts:
+  - speaker_full
+  - speaker_card
+  - pip
+  face_min_share: 0.7
+  notes: Keep Harley Cameron as the main focus of the video. Use an attention-grabbing hook within the first 2 seconds.
+payout:
+  rate_per_1k_views_usd: 1.0
+  budget_total_usd: 1000.0
+  budget_left_usd: 1000
+  min_payout_usd: 1.0
+  max_payout_per_clip_usd: 50.0
+  pays_countries: []
+sources:
+  video_list: []
+  provided_files:
+  - 52a5c25c40334c01b1de73c8fd92f3f2.mov
+  - ScreenRecording_12-27-2026 22-33-33_1.mov
+  authorising_text: Create engaging clips of Harley Cameron showcasing her performing in her band “Harley Cameron
+    and the wrath”. Post on TikTok, Instagram Reels or YouTube Shorts and earn money based on qualifying views.
+    Use authorized footage and creative edits .
+platforms_allowed:
+- tiktok
+- instagram
+- youtube
+- x
+- facebook
+workflow:
+  drafts_need_preapproval: false
+  submit_link_after_posting: true
+audience:
+  target: US / tier-1 viewers
+clip:
+  min_seconds: 15
+  max_seconds: 90
+  required_mentions: []
+  required_hashtags:
+  - HarleyCameron
+  caption_style: 'Do not add misleading captions or imply an official affiliation. Include #HarleyCameron in the
+    caption.'
+  banned_styles:
+  - fake views
+  - bots
+  - paid engagement
+  hook_styles_allowed:
+  - cold_open
+  - bold_line
+  - open_loop
+questions_for_owner: []

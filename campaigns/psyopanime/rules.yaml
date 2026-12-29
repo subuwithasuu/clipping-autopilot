@@ -1,0 +1,80 @@
+campaign:
+  name: Psyopanime Clippers — $3 per 1,000 views
+  url: https://contentrewards.com/c/campaigns/99dea944-a29a-4169-8aaf-d6bd6b9ab5bc
+  joined_on: '2026-12-29'
+  approved_by_owner: true
+  topics:
+  - entertainment
+  - anime
+creator:
+  name: PsyopAnime
+  about: Satirical 90s OVA-style anime & news episodes (PSYOPANIME NEWS NETWORK, WORLD WAR 3, PSYOPQUEEN, ENEMIES OF DISCLOSURE, NEWS UPDATES).
+  names:
+  - PsyopAnime
+  - '@psyopanime'
+format:
+  allowed_layouts:
+  - speaker_full
+  - speaker_card
+  face_min_share: 0.7
+  notes: 'Reframe to 9:16. Keep subject face out of top and bottom 15%. Include official brand logo/watermark from brand-assets.zip. Do NOT alter the color grade. Keep original audio (no trending music replacement). State the series name in caption or on-screen title.'
+payout:
+  rate_per_1k_views_usd: 3.0
+  budget_total_usd: 1000.0
+  budget_left_usd: 1000.0
+  min_payout_usd: 6.0
+  max_payout_per_clip_usd: 210.0
+  pays_countries:
+  - US
+  - UK
+  - CA
+  - AU
+  - NZ
+  - IE
+  - DE
+  - FR
+  - NL
+  - SE
+  - NO
+  - DK
+  - CH
+  - AT
+  - BE
+sources:
+  provided_files:
+  - https://crusercontent.com/organizations/e0acf6bb-3c24-4d42-b85d-9f41a74f0b96/campaigns/references/assets/d4e25693-d479-4185-9eec-00a1a74154a0.zip
+  - https://www.dropbox.com/scl/fo/xsqocp03tp7y9xjd01gq6/ANe9dQ_1X-XwjUGTFR13OIA?rlkey=92rfi2yubu4njqrw0rkvyj7r9&st=a2e867jv&dl=0
+  - https://whop.com/psyopanime/exp_qCNwDIBgaISUQa/app/
+  - https://psyopanime.ai/app.html
+  authorising_text: Cut Psyopanime's long-form anime and news episodes into 9:16 verticals for TikTok, Reels, Shorts, and X. Masters are in Source Footage after you join.
+platforms_allowed:
+- tiktok
+- instagram
+- youtube
+- x
+workflow:
+  drafts_need_preapproval: true
+  submit_link_after_posting: true
+  share_audience_demographics: true
+audience:
+  target: At least 50% Tier 1 (submit country analytics with the clip)
+clip:
+  min_seconds: 15
+  max_seconds: 90
+  required_mentions:
+  - '@psyopanime'
+  required_hashtags: []
+  caption_style: 'State the series name (PSYOPANIME NEWS NETWORK, WORLD WAR 3, PSYOPQUEEN, ENEMIES OF DISCLOSURE, or NEWS UPDATES) in the caption or on-screen title. Credit @psyopanime in the caption.'
+  banned_styles:
+  - altered color grade
+  - replaced audio / trending sounds
+  - added non-brand watermarks or logos
+  - reposted or recycled content
+  hook_styles_allowed:
+  - cold_open
+  - bold_line
+  - open_loop
+music:
+  mode: original_only
+effects:
+  grade: off
