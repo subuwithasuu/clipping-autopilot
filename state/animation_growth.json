@@ -1134,12 +1134,12 @@
  "https://www.youtube.com/shorts/jbc4s2arkxQ": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 5
+  "tries": 6
  },
  "https://www.youtube.com/shorts/C1KbBLx6u-4": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "why": "nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/uNwnwBrpwSA": {
   "status": "built",
@@ -1150,7 +1150,7 @@
  "https://www.youtube.com/shorts/LZtXQOU2-9s": {
   "status": "failed",
   "why": "no candidate produced",
-  "tries": 5
+  "tries": 6
  },
  "https://www.youtube.com/shorts/JQuHuzyq6yU": {
   "status": "built",
