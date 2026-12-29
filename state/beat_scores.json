@@ -71,5 +71,8 @@
  "syringe_vial_fill": 7.7,
  "estate_zoom_gate": 7.7,
  "bridge_plank_tilt": 7.7,
- "card_hit_flex": 7.7
+ "card_hit_flex": 7.7,
+ "prompt_shader_build": 7.7,
+ "spotlight_card_flex": 7.7,
+ "archive_layer_crossfade": 7.7
 }
