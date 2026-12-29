@@ -1142,9 +1142,10 @@
   "tries": 5
  },
  "https://www.youtube.com/shorts/uNwnwBrpwSA": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "status": "built",
+  "slug": "podcast_beat_flash",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/LZtXQOU2-9s": {
   "status": "failed",
@@ -1153,8 +1154,8 @@
  },
  "https://www.youtube.com/shorts/JQuHuzyq6yU": {
   "status": "built",
-  "slug": "spine_fracture_snap",
+  "slug": "skeleton_shock",
   "score": 7.7,
-  "model": "groq/qwen/qwen3.8-27b"
+  "model": "groq/None"
  }
 }
