@@ -1,8 +1,15 @@
 {
- "checked": "2026-12-29T06:58+00:00",
+ "checked": "2026-12-29T13:01+00:00",
  "where": "github",
  "ok": false,
  "issues": [
+  {
+   "id": "llm-exhausted",
+   "who": "you",
+   "title": "Every free AI provider is out of quota",
+   "detail": "None; groq failed: HTTP 400: b'{\"error\":{\"message\":\"Failed to validate JSON. Please adjust your prompt. See \\'failed_ge; groq failed: HTTP 413: b'{\"error\":{\"message\":\"Request too large for model `open",
+   "fix": "Wait for the daily quota reset, or add another free key (scripts/owner_setup.zsh)"
+  },
   {
    "id": "youtube-upload",
    "who": "auto",
@@ -14,7 +21,7 @@
    "id": "scout-stale",
    "who": "you",
    "title": "Campaign scout has not produced a ranking for over 36 hours",
-   "detail": "newest ranking is 55 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
+   "detail": "newest ranking is 61 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
    "fix": "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked"
   },
   {
