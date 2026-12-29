@@ -1130,5 +1130,31 @@
   "slug": "archive_layer_crossfade",
   "score": 7.7,
   "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/jbc4s2arkxQ": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/C1KbBLx6u-4": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/uNwnwBrpwSA": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/LZtXQOU2-9s": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/JQuHuzyq6yU": {
+  "status": "built",
+  "slug": "spine_fracture_snap",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  }
 }
