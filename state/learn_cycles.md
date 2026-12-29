@@ -21,3 +21,4 @@
 - 2026-12-26T13:32+00:00: studied 155 reels (+6), catalogue 14, beats 70 (queued 20), discoveries: +6 recipes (total 205), +0 animation ideas, 10 trend topics, campaign ranking 2026-12-26; score 7d 6.72 vs prev 7.36 -> worse, reverted house-bauhau-3d-ren-6rNkFG
 - 2026-12-27T13:45+00:00: studied 156 reels (+1), catalogue 14, beats 76 (queued 20), discoveries: +1 recipes (total 206), +0 animation ideas, 24 trend topics, campaign ranking 2026-12-27; score 7d 6.8 vs prev 7.12 -> worse, reverted house-3d-ren-collag-synthw
 - 2026-12-28T17:03+00:00: studied 156 reels (+0), catalogue 14, beats 77 (queued 23), discoveries: +0 recipes (total 206), +14 animation ideas, 28 trend topics, campaign ranking 2026-12-27; score 7d 6.69 vs prev 6.88 -> flat
+- 2026-12-29T15:17+00:00: studied 161 reels (+5), catalogue 14, beats 83 (queued 23), discoveries: +5 recipes (total 211), +0 animation ideas, 28 trend topics, campaign ranking 2026-12-27; score 7d 6.73 vs prev 6.71 -> flat
