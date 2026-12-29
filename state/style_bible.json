@@ -1,7 +1,7 @@
 {
- "reels_studied": 156,
- "recipes": 206,
- "script_lines_read": 1349,
+ "reels_studied": 161,
+ "recipes": 211,
+ "script_lines_read": 1369,
  "palettes_multicolour": [
   {
    "id": "ref-WyFxSq21vrE",
@@ -36,6 +36,18 @@
     "#d92b2b",
     "#2b5cd9",
     "#2bd965"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-C1KbBLx6u-4",
+   "colors": [
+    "#E8F0F2",
+    "#FF4B6C",
+    "#FFFFFF",
+    "#6C5CE7",
+    "#FDCB6E",
+    "#00CEC9"
    ],
    "hue_families": 4
   },
@@ -133,23 +145,12 @@
     "#4A6B82"
    ],
    "hue_families": 4
-  },
-  {
-   "id": "ref-LZtXQOU2-9s",
-   "colors": [
-    "#123456",
-    "#00FFFF",
-    "#FFFFFF",
-    "#228B22",
-    "#FFD700"
-   ],
-   "hue_families": 4
   }
  ],
  "motion_vocabulary": [
   [
    "zoom punch",
-   100
+   105
   ],
   [
    "whip pan",
@@ -157,15 +158,15 @@
   ],
   [
    "hard cut",
-   25
+   26
   ],
   [
    "parallax",
-   23
+   24
   ],
   [
    "bounce",
-   17
+   19
   ],
   [
    "morph",
@@ -181,7 +182,7 @@
   ],
   [
    "scale pop",
-   7
+   8
   ],
   [
    "parallax scroll",
@@ -266,11 +267,11 @@
    1
   ],
   [
-   "scale up on appearance with drop shadow",
+   "Words appear in white rectangular banners",
    1
   ],
   [
-   "Words scale up quickly from center with heavy black outlines",
+   "scale up on appearance with drop shadow",
    1
   ]
  ],
@@ -288,11 +289,11 @@
    1
   ],
   [
-   "heavy percussion with sharp sword sound effects",
+   "Low frequency drone with sharp metallic hits",
    1
   ],
   [
-   "Heavy bass phonk music synchronized with sharp metal sword clanging SFX",
+   "heavy percussion with sharp sword sound effects",
    1
   ]
  ],
@@ -322,92 +323,102 @@
    1
   ]
  ],
- "rules": [],
- "rules_error": "no vision model: nvidia: 'NoneType' object has no attribute 'strip'; nvidia: HTTP Error 404: Not Found; openrouter: HTTP",
+ "rules": [
+  "Apply vibrant multi-colour palettes featuring high-contrast dark backgrounds and neon accents (e.g., #2C3E50/#E74C3C/#FFFFFF, #111111/#F5A623/#FFFFFF/#E74C3C, or #1A1A1A/#FFCC00/#FFFFFF/#D92B2B).",
+  "Animate using rapid motion-graphics verbs like zoom punches (105 uses), whip pans, hard cuts, and parallax scrolls with snappy exponential easing under 0.4s per transition.",
+  "Render kinetic text as centered pop-in words flashing on every beat, scaling up individually as spoken, or contained within high-contrast rectangular banners.",
+  "Structure every script for viral retention using a strict formula: hook in the first 2 seconds, open a psychological loop, keep line lengths under 7 words, and deliver an instant payoff or loop.",
+  "Cut and transition on every primary beat or 1-second interval to maintain maximum visual velocity and prevent drop-off.",
+  "Sync heavy audio elements\u2014such as phonk bass drops, low-frequency drones, or sharp metallic hits\u2014directly with visual impacts and text pops.",
+  "Incorporate dual-layer dynamic soundscapes combining light background audio or clean vocal tracks with synchronized physical impact sound effects.",
+  "Deliver voiceovers with high-energy, clean, direct address and crisp room reverb to command immediate attention.",
+  "Layer background context using split-screen elements, blurred monochrome side panels, or framing graphics to enhance visual density.",
+  "Design hooks around curiosity gaps, relatable psychological trivia, comparative archetypes, or dramatic visual juxtapositions."
+ ],
  "technique_catalogue": [
   {
-   "technique": "Zoom Punch",
-   "how_built": "Animate scale from 1.2 to 1 on an image or container using GSAP with a transform origin at center.",
-   "timing": "duration 0.3s, power2.out, delay 0s",
-   "use_when": "To immediately capture attention at the start of a reel or emphasize a key moment."
+   "technique": "zoom punch",
+   "how_built": "Scale SVG element from 0.8 to 1.2 with GSAP to() quickly.",
+   "timing": "0.3s power2.out delay 0",
+   "use_when": "Emphasize a beat or punchline moment."
   },
   {
-   "technique": "Whip Pan",
-   "how_built": "Translate container x-axis rapidly from offscreen left to 0 using GSAP with motion blur overlay.",
-   "timing": "duration 0.4s, power2.inOut, delay 0s",
-   "use_when": "When transitioning quickly between two distinct scenes or subjects."
+   "technique": "whip pan",
+   "how_built": "Translate X container rapidly with GSAP and motion blur CSS.",
+   "timing": "0.4s power2.inOut delay 0",
+   "use_when": "Transition between scenes with high energy."
   },
   {
-   "technique": "Hard Cut",
-   "how_built": "Instantly toggle CSS display or opacity between elements without transitional interpolation.",
-   "timing": "duration 0s, linear, delay 0s",
-   "use_when": "For rapid-fire pacing aligned strictly to fast beat drops."
+   "technique": "hard cut",
+   "how_built": "Swap visibility of HTML divs instantly using GSAP set().",
+   "timing": "0s linear delay 0",
+   "use_when": "Change topic abruptly without transition."
   },
   {
-   "technique": "Parallax Scroll",
-   "how_built": "Move background and foreground layers at differential vertical speeds using scroll or timed GSAP y-translations.",
-   "timing": "duration 1.5s, power1.inOut, delay 0s",
-   "use_when": "To add depth and immersive dimension to flat graphic compositions."
+   "technique": "parallax",
+   "how_built": "Move background layers at different speeds via GSAP scrollTrigger.",
+   "timing": "1s power2.out delay 0",
+   "use_when": "Add depth to scrolling sections."
   },
   {
-   "technique": "Bounce",
-   "how_built": "Animate element translateY using GSAP with overshoot easing for a springy physical reaction.",
-   "timing": "duration 0.5s, back.out(1.7), delay 0s",
-   "use_when": "To inject playful energy when an icon or badge lands on screen."
+   "technique": "bounce",
+   "how_built": "Animate scale with back.out easing using GSAP to().",
+   "timing": "0.6s back.out(1.7) delay 0",
+   "use_when": "Reveal icons or buttons playfully."
   },
   {
-   "technique": "Morph",
-   "how_built": "Interpolate SVG path data between two distinct shapes smoothly using GSAP MorphSVG plugin.",
-   "timing": "duration 0.8s, power3.inOut, delay 0s",
-   "use_when": "To seamlessly transform an abstract logo or icon into a new UI element."
+   "technique": "morph",
+   "how_built": "Morph SVG paths with GSAP MorphSVGPlugin over duration.",
+   "timing": "0.8s power2.inOut delay 0",
+   "use_when": "Transform one shape into another smoothly."
   },
   {
-   "technique": "Text Pop",
-   "how_built": "Scale text elements from 0 to 1 with an elastic overshoot curve using GSAP.",
-   "timing": "duration 0.4s, elastic.out, delay 0.1s",
-   "use_when": "To make key hook words jump out aggressively to the viewer."
+   "technique": "text pop",
+   "how_built": "Scale text from 0 to 1 with GSAP stagger.",
+   "timing": "0.4s power2.out delay 0.1",
+   "use_when": "Highlight keywords on beat."
   },
   {
-   "technique": "Wipe",
-   "how_built": "Animate a CSS clip-path inset or width from 0% to 100% across the target element.",
-   "timing": "duration 0.6s, power2.out, delay 0s",
-   "use_when": "To reveal text blocks or UI cards cleanly from left to right."
+   "technique": "wipe",
+   "how_built": "Animate clip-path width with GSAP from left to right.",
+   "timing": "0.5s power2.out delay 0",
+   "use_when": "Transition between full-screen panels."
   },
   {
-   "technique": "Scale Pop",
-   "how_built": "Quickly expand element scale from 0.8 to 1.1 then settle back to 1 using GSAP keyframes.",
-   "timing": "duration 0.3s, easeOutBack, delay 0s",
-   "use_when": "To accent periodic beat drops in fast-paced kinetic typography."
+   "technique": "scale pop",
+   "how_built": "Scale element up then down with GSAP repeat yoyo.",
+   "timing": "0.3s back.out delay 0",
+   "use_when": "Emphasize incoming notifications or badges."
   },
   {
-   "technique": "Slide Up",
-   "how_built": "Translate element y-axis from 50px below with simultaneous fade-in of opacity using GSAP.",
-   "timing": "duration 0.5s, power2.out, delay 0.2s",
-   "use_when": "To introduce secondary subtitle lines cleanly from the lower third."
+   "technique": "parallax scroll",
+   "how_built": "Bind layer translateY to scroll progress using GSAP scrollTrigger.",
+   "timing": "1.5s power2.out delay 0",
+   "use_when": "Create depth in long scrolling reels."
   },
   {
-   "technique": "Slow-Mo Ramp",
-   "how_built": "Gradually decelerate timeline timeScale from high speed to a crawling cinematic pace.",
-   "timing": "duration 2.0s, power4.inOut, delay 0s",
-   "use_when": "To dramatize a key visual revelation or punchline in the video."
+   "technique": "slide up",
+   "how_built": "Translate Y from 100% to 0 with GSAP from().",
+   "timing": "0.5s power2.out delay 0.1",
+   "use_when": "Bring cards or modals into view."
   },
   {
-   "technique": "Glow Pulse",
-   "how_built": "Cycle CSS filter drop-shadow blur and intensity up and down infinitely via GSAP repeat yoyo.",
-   "timing": "duration 1.0s, power2.inOut, delay 0s",
-   "use_when": "To make CTA buttons or highlight badges pulsate with energetic light."
+   "technique": "slow-mo ramp",
+   "how_built": "Time-scale GSAP timeline from 1 to 0.25 mid-animation.",
+   "timing": "1s easeInOutQuad delay 0",
+   "use_when": "Highlight dramatic action moments."
   },
   {
-   "technique": "Isometric Pan",
-   "how_built": "Rotate and translate an isometric SVG scene along X and Y axes simultaneously using GSAP.",
-   "timing": "duration 1.2s, power2.inOut, delay 0s",
-   "use_when": "To showcase 3D product mockups or data architecture dynamically."
+   "technique": "fade",
+   "how_built": "Animate opacity from 0 to 1 with GSAP autoAlpha.",
+   "timing": "0.6s power2.out delay 0",
+   "use_when": "Softly introduce or remove elements."
   },
   {
-   "technique": "Typewriter Text",
-   "how_built": "Animate the character width or sliced text span steps using GSAP steps() easing function.",
-   "timing": "duration 1.0s, linear, delay 0s",
-   "use_when": "To simulate live code generation or conversational dialogue subtitles."
+   "technique": "particle flow",
+   "how_built": "Animate SVG circles along path with GSAP MotionPathPlugin.",
+   "timing": "2s linear delay 0",
+   "use_when": "Decorate backgrounds with ambient motion."
   }
  ]
 }

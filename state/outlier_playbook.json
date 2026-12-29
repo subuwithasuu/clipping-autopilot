@@ -1,16 +1,16 @@
 {
- "generated": "2026-12-28T14:48+00:00",
- "n_recipes": 206,
+ "generated": "2026-12-29T13:59+00:00",
+ "n_recipes": 211,
  "outliers_ranked": 40,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 152.88,
+   "weight": 159.1,
    "example": "Blue pump lifts water into pot"
   },
   {
    "item": "story_open_loop",
-   "weight": 100.46,
+   "weight": 95.92,
    "example": "Crowd of identical stick figures marching in dark uniform rhythm."
   },
   {
@@ -29,9 +29,9 @@
    "example": "Finger touches screen lightly while pen presses hard with text overlay"
   },
   {
-   "item": "bold_claim",
-   "weight": 8.0,
-   "example": "speaker talking over playing ad footage"
+   "item": "mistake_warning",
+   "weight": 13.51,
+   "example": "Stick figure on wavy line, text appears"
   }
  ],
  "script_structures": [
@@ -48,16 +48,16 @@
    "weight": 6.07
   },
   {
+   "item": "hook > problem > escalation > turning point > payoff",
+   "weight": 5.95
+  },
+  {
    "item": "hook > problem > contrast > payoff > cta",
    "weight": 5.87
   },
   {
    "item": "hook > build > climax > chaos > loop",
    "weight": 5.75
-  },
-  {
-   "item": "hook > escalation > twist > loop",
-   "weight": 5.62
   }
  ],
  "animation": [
@@ -67,7 +67,7 @@
   },
   {
    "item": "Hard cuts",
-   "weight": 32.57
+   "weight": 33.57
   },
   {
    "item": "none",
@@ -104,12 +104,12 @@
    "weight": 6.13
   },
   {
-   "item": "centered",
-   "weight": 5.87
+   "item": "vertical centered story frame",
+   "weight": 5.95
   },
   {
-   "item": "all caps tracked",
-   "weight": 5.87
+   "item": "bold sans-serif with yellow highlight",
+   "weight": 5.95
   }
  ],
  "pace": [
@@ -122,12 +122,12 @@
    "weight": 10.53
   },
   {
-   "item": "fast cut rhythm",
-   "weight": 8.55
-  },
-  {
    "item": "Fast cuts every 1.5 to 2 seconds",
    "weight": 7.28
+  },
+  {
+   "item": "fast snappy cuts",
+   "weight": 6.95
   }
  ],
  "craft": [
@@ -152,7 +152,7 @@
    },
    {
     "item": "Amusement",
-    "weight": 9.94
+    "weight": 10.94
    },
    {
     "item": "fascination",
@@ -161,16 +161,16 @@
   ],
   "curiosity_gap": [
    {
+    "item": "What happens next?",
+    "weight": 6.65
+   },
+   {
     "item": "will the dog actually harm the baby?",
     "weight": 6.13
    },
    {
-    "item": "late lessons",
-    "weight": 5.87
-   },
-   {
-    "item": "How did the cow ruin it?",
-    "weight": 5.75
+    "item": "why build a wall to destroy it",
+    "weight": 5.95
    }
   ],
   "open_loop": [
@@ -179,12 +179,12 @@
     "weight": 6.13
    },
    {
-    "item": "multitasking trap",
-    "weight": 5.87
+    "item": "will the character survive or fail",
+    "weight": 5.95
    },
    {
-    "item": "Will she fix the spilled food?",
-    "weight": 5.75
+    "item": "multitasking trap",
+    "weight": 5.87
    }
   ],
   "payoff_timing": [
@@ -211,8 +211,8 @@
     "weight": 6.13
    },
    {
-    "item": "Fast clay assembly satisfying pace",
-    "weight": 5.75
+    "item": "rapid visual transformation and mystery",
+    "weight": 5.95
    }
   ],
   "social_proof": [
@@ -225,8 +225,8 @@
     "weight": 15.07
    },
    {
-    "item": "High view velocity on small channel",
-    "weight": 10.16
+    "item": "High view count relative to subscriber base",
+    "weight": 9.5
    }
   ],
   "shareable_because": [
@@ -235,23 +235,15 @@
     "weight": 6.13
    },
    {
-    "item": "relatable pain",
-    "weight": 5.87
+    "item": "relatable parable about self-reliance",
+    "weight": 5.95
    },
    {
-    "item": "Relatable kitchen disaster in adorable miniature",
-    "weight": 5.75
+    "item": "relatable pain",
+    "weight": 5.87
    }
   ]
  },
- "rules": [
-  "Open your animated short with a curiosity gap hook like an unconventional mechanical process or strange visual to instantly capture attentio",
-  "Structure your script narrative strictly as hook, action, escalation, climax, and loop to maximize seamless replay rates.",
-  "Maintain a fast rhythmic cut pace every 1.5 to 2 seconds utilizing hard cuts to keep audience retention elevated throughout the short.",
-  "Format your video as a vertical 9:16 centered miniature diorama or tabletop scene with minimalist text overlays to match top-performing visu",
-  "Trigger deep viewer fascination by building physical or psychological tension early that relies on a delayed payoff delivered only in the fi",
-  "Deploy an open loop mechanism with unresolved narrative tension between characters or objects so viewers stay hooked until the video restart",
-  "Leverage tactile physical craft elements like brown clay or miniature plasticine props to create satisfying visual contrast and rapid assemb",
-  "Design your short to be shareable by distilling extreme visual drama or relatable disasters into miniature, high-velocity narrative forms."
- ]
+ "rules": [],
+ "rules_error": "no vision model: nvidia: 'NoneType' object has no attribute 'strip'; nvidia: HTTP Error 404: Not Found; openrouter: HTTP"
 }

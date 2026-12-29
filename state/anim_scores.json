@@ -1853,5 +1853,59 @@
   },
   "fix": "Add smooth entrance/exit easing (like elastic or power2 out) and micro-animations to the 3D graphics on each cut to increase visual dynamism.",
   "ref": "ref-fDfXaWfLBk1b"
+ },
+ {
+  "id": "growth_20261222-1036",
+  "style": "ref-UHOZRdaz4iQ",
+  "at": "2026-12-29T13:59+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.0,
+  "reasons": {
+   "motion": "Good use of 3D floating icons and kinetic typography, though transitions between frames could be smoother and more dynamic.",
+   "legibility": "Clear sans-serif fonts with good contrast against backgrounds, though text size varies and some lines are quite long.",
+   "composition": "Decent centering of text and focal objects, but background visuals sometimes compete with the foreground text.",
+   "polish": "Clean overall look with consistent styling and branding elements, though minor alignment shifts occur between cuts."
+  },
+  "fix": "Add smooth motion blur transitions between text cards and 3D icons to increase visual engagement.",
+  "ref": ""
+ },
+ {
+  "id": "growth_20261226-1008",
+  "style": "ref-Dd5k6mwToFt",
+  "at": "2026-12-29T14:02+00:00",
+  "motion": 8.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.5,
+  "reasons": {
+   "motion": "Rapid 1-2 second cuts with animated 3D elements and kinetic captions create dynamic visual flow.",
+   "legibility": "Large bold header text stands out well, though secondary bottom captions are a bit small and low.",
+   "composition": "Vertical 9:16 layout is centered, but background videos vary wildly in color and texture quality.",
+   "polish": "Inconsistent background grading and slightly misaligned caption tiers detract from a fully polished finish."
+  },
+  "fix": "Standardize background visual treatment and ensure consistent typography scale and vertical positioning across all cuts.",
+  "ref": "ref-Dd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261227-1048",
+  "style": "ref-fDfXaWfLBk1b",
+  "at": "2026-12-29T14:02+00:00",
+  "motion": 5.0,
+  "legibility": 8.0,
+  "composition": 6.0,
+  "polish": 6.0,
+  "total": 6.25,
+  "reasons": {
+   "motion": "Basic slide and pop-in animations for 3D assets and standard subtitle word-highlighting, lacking advanced easing or physics-based motion variety.",
+   "legibility": "Subtitles are clear with high-contrast white text and yellow background highlights on boxed outlines, well positioned above the bottom boundary.",
+   "composition": "The floating 3D icons are somewhat arbitrarily placed over standard blurred video backgrounds without strong depth or grid integration.",
+   "polish": "Standard template aesthetic with generic 3D illustrations and simple glitch line overlays that feel slightly disconnected from the overall theme."
+  },
+  "fix": "Integrate custom easing curves and dynamic scaling on the 3D graphic elements to make transitions feel punchy and tied to the beats.",
+  "ref": "ref-fDfXaWfLBk1b"
  }
 ]

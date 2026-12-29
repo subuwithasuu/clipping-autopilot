@@ -87,8 +87,8 @@
   "promoted": false
  },
  "ref-UHOZRdaz4iQ": {
-  "n": 7,
-  "mean_score": 6.429,
+  "n": 8,
+  "mean_score": 6.5,
   "lift": 0.95,
   "source": "anim_proxy"
  },
@@ -100,16 +100,16 @@
   "promoted": false
  },
  "ref-Dd5k6mwToFt": {
-  "n": 4,
-  "mean_score": 6.875,
-  "lift": 1.0,
+  "n": 5,
+  "mean_score": 7.0,
+  "lift": 1.01,
   "source": "anim_proxy",
   "promoted": false
  },
  "ref-fDfXaWfLBk1b": {
-  "n": 3,
+  "n": 4,
   "mean_score": 6.25,
-  "lift": 0.95,
+  "lift": 0.94,
   "source": "anim_proxy",
   "promoted": false
  }

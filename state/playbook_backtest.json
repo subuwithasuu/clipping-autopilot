@@ -992,5 +992,34 @@
   ],
   "mean_before": null,
   "mean_after": 5.56
+ },
+ {
+  "at": "2026-12-29T14:02+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261222-1036.mp4",
+    "phase": "after",
+    "total": 7.0,
+    "weakest": "motion",
+    "fix": "Add smooth motion blur transitions between text cards and 3D icons to increase visual engagement."
+   },
+   {
+    "reel": "growth_20261226-1008.mp4",
+    "phase": "after",
+    "total": 7.5,
+    "weakest": "composition",
+    "fix": "Standardize background visual treatment and ensure consistent typography scale and vertical positioning across all cuts."
+   },
+   {
+    "reel": "growth_20261227-1048.mp4",
+    "phase": "after",
+    "total": 6.25,
+    "weakest": "motion",
+    "fix": "Integrate custom easing curves and dynamic scaling on the 3D graphic elements to make transitions feel punchy and tied to the beats."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 6.92
  }
 ]
