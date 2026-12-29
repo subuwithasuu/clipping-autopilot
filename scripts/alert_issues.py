@@ -35,7 +35,8 @@ def problems() -> list[dict]:
     for f in ("health.json", "health.local.json"):
         p = ROOT / "state" / f
         if p.exists():
-            out += [i for i in json.loads(p.read_text()).get("issues", []) if i.get("who") == "you"]
+            known = {i["id"] for i in out}
+            out += [{**i, "mac": f == "health.local.json" and i["id"] not in known} for i in json.loads(p.read_text()).get("issues", []) if i.get("who") == "you"]
     sq = ROOT / "state" / "submit_queue.json"
     for x in (json.loads(sq.read_text()) if sq.exists() else []):
         if x.get("status") == "urgent":
@@ -145,7 +146,7 @@ def main() -> int:
     for p in current:
         body = (f"**What's wrong:** {p['detail']}\n\n**What to do:** {p['fix']}\n\n"
                 f"_Opened by the clipping autopilot (no Claude needed). Close it when done, or it closes itself once "
-                f"the problem is gone._\n\nalert-id: {p['id']}")
+                f"the problem is gone._\n\nalert-id: {p['id']}" + ("\nseen-by: mac" if p.get("mac") else ""))
         if p["id"] in by_id:
             upd = datetime.fromisoformat(by_id[p["id"]]["updatedAt"].replace("Z", "+00:00"))
             if (now - upd).total_seconds() > 24 * 3600:
@@ -177,6 +178,8 @@ def main() -> int:
         ym.write_text(json.dumps(yq, indent=1))
     ids = {p["id"] for p in current}
     for tag, i in by_id.items():
+        if os.environ.get("GITHUB_ACTIONS") and "seen-by: mac" in i["body"]:
+            continue                                                         # GitHub cannot see this Mac: only the Mac's own run may close it
         if tag not in ids and not tag.startswith(("watcher-", "ask-")):      # watcher issues are closed by scripts/watcher.py; ask-* are owner questions
             gh("issue", "close", str(i["number"]), "--comment", "Fixed: the autopilot no longer sees this problem.")
             print(f"closed: {i['title']}")

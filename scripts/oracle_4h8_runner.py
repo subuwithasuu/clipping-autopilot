@@ -1,0 +1,88 @@
+"""Oracle ARM 24/7 runner for the 10-day 4.8h-cadence schedule.
+
+1. Pre-approval campaigns (parrot, psyopanime): runs `cr_helper.py drafts --headless` first to upload pending drafts
+   and promote brand-approved drafts into `state/post_queue.json`.
+2. Posting & <30-min CR link submission: posts due items (YouTube prioritized for Parrot), immediately runs
+   `cr_helper.py submit --headless`, and calls `alert_issues.py` (GitHub `needs-you` email) on any failure.
+"""
+from __future__ import annotations
+
+import json
+import subprocess
+import sys
+from datetime import datetime, timezone
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE = ROOT / "state"
+PY = sys.executable
+
+
+def run(cmd: list[str], timeout: int = 900) -> subprocess.CompletedProcess:
+    return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, timeout=timeout)
+
+
+def alert_owner(issue_id: str, title: str, detail: str, fix: str) -> None:
+    """Record a health issue and trigger alert_issues.py (GitHub issue -> email notification)."""
+    hp = STATE / "health.json"
+    data = json.loads(hp.read_text()) if hp.exists() else {"issues": []}
+    issues = [i for i in data.get("issues", []) if i.get("id") != issue_id]
+    issues.append({
+        "id": issue_id,
+        "who": "you",
+        "title": title,
+        "detail": detail,
+        "fix": fix,
+        "ts": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+    })
+    data["issues"] = issues
+    hp.write_text(json.dumps(data, indent=2))
+    run([PY, "scripts/alert_issues.py"], timeout=120)
+
+
+def main() -> int:
+    acfg = yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text()) or {}
+    if not acfg.get("posting"):
+        print("oracle_4h8_runner: posting is off in config/autopilot.yaml")
+        return 0
+
+    # 1. Pre-approval drafts: upload ready drafts & check for brand approvals
+    dr = run([PY, "scripts/cr_helper.py", "drafts", "--headless"], timeout=900)
+    if dr.returncode == 2:
+        alert_owner(
+            "cr-session-expired",
+            "Content Rewards session expired on Oracle ARM",
+            dr.stdout[-400:] + "\n" + dr.stderr[-400:],
+            "Run scripts/export_cr_session.py from the Mac after logging in on Chrome 9223.",
+        )
+        return 2
+
+    # 2. Dispatch due posts (IG+FB via Graph API + YouTube API when youtube_api_upload is enabled)
+    pr = run([PY, "scripts/post_next.py"], timeout=900)
+    if pr.stdout.strip():
+        print(pr.stdout.strip().splitlines()[-1], flush=True)
+
+    # 3. YouTube backfill (API backfill when youtube_api_backfill is enabled, else no-op)
+    yb = run([PY, "scripts/youtube_backfill.py"], timeout=900)
+    if yb.stdout.strip():
+        print(yb.stdout.strip().splitlines()[-1], flush=True)
+
+    # 4. Submit any pending links immediately (30-min rule)
+    sr = run([PY, "scripts/cr_helper.py", "submit", "--headless"], timeout=900)
+    if sr.returncode != 0:
+        alert_owner(
+            "cr-submit-error",
+            "Content Rewards link submission failed on Oracle ARM",
+            sr.stdout[-400:] + "\n" + sr.stderr[-400:],
+            "Check state/submit_queue.json and submit any pending links on contentrewards.com/c/drafts.",
+        )
+
+    # 5. Run alert_issues.py so any urgent/stuck item emails the owner
+    run([PY, "scripts/alert_issues.py"], timeout=120)
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

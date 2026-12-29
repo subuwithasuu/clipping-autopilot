@@ -116,6 +116,10 @@ def instagram(url: str) -> dict:
                     "saves": num(ins.get("saved")),
                     "extra": {"reach": num(ins.get("reach")),
                               "avg_watch_ms": num(ins.get("ig_reels_avg_watch_time"))}})
+        try:                                       # share of viewers gone within 3 s: the hook number. Asked for alone, Meta still marks it as in development
+            row["extra"]["skip_rate"] = insights_to_dict(get(f"{G}/{media['id']}/insights", {"metric": "reels_skip_rate", "access_token": TOKEN}).get("data")).get("reels_skip_rate")
+        except ApiError:
+            pass
     except ApiError as e:
         row["extra"] = {"insights_error": str(e)[:200]}
         raise ApiError(f"Instagram insights blocked ({e}); token may lack instagram_manage_insights") from None

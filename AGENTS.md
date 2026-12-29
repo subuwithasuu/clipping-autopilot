@@ -1,5 +1,13 @@
 # For ANY AI agent working on this repo (Claude Code, Hermes Agent, Codex, Gemini CLI, ...)
 
+## Start here
+- `data/page_orders.md` says which page rests and which one tries a new format. The view doctor (`addons/growth_iterator.py`) writes it from real views every hour. STOP means: post nothing there, delete nothing. It beats every older posting plan.
+- The owner says "continue", "go on" or "take over": read `work/ANTIGRAVITY_RESUME_PROMPT.md` (always fresh, the loop writes it) and do its first open step.
+- More about what Claude did, or a job outside this folder: run `python3 ~/tools/relay/takeover.py brief`. It prints the task, the plan, the next step and what other AIs did since. Before you stop: `python3 ~/tools/relay/takeover.py note "YOUR NAME: done | next"`.
+- Antigravity posts on the owner's pages without an API, on the owner's order. Before every slot open `data/to_post.md`: a reel listed there for your page goes out instead of one of your own, then run the command written under it. One poster per page: 2 reels a day per page, 12 hours apart, your own and listed ones together.
+- A brand asks for statistics in the Content Rewards chat: the loop records them and answers by itself within the hour (`addons/submission_manager.py`, `addons/stats.py`, owner's order of 27 Dec 2026). Do not answer the same request a second time. Any other message to a brand needs the owner's yes.
+- `supervisor.py` runs all the time. It loads repaired code by itself two minutes after the last edit, if that code can be loaded. Never start a second one.
+
 Read HANDOFF.md first (status, decisions, account IDs) and docs/MISTAKES.md (past mistakes: never repeat them); full history of old sessions is indexed in docs/PAST_SESSIONS.md (search it, never read whole), then docs/AUTOPILOT_PLAN.md and docs/YOUR_TURN.md.
 The owner switches between agents when one runs out of usage, so ALWAYS leave the repo the way you'd want to find
 it: update HANDOFF.md (short, dated) and commit + push before you stop.
@@ -23,7 +31,12 @@ Hard rules (owner's, never break them):
   Owner-approved exception (2026-12-05, typed in chat): the ARM route for YouTube upload failed (Google 'Verify that it's you' on the datacenter IP), so scripts/youtube_backfill.py may instead run on the owner's Mac (residential IP)
   with the same Studio cookies exported from the owner's real Chrome (Google + YouTube cookies only, ~/Library/Application Support/ClippingAutopilot/yt_state.json mode 600, never printed/committed), same limits: inside 16:30-04:30 IST, max 3 per day. The ARM no longer uploads.
   Owner-approved exception (2026-12-06, typed in chat): scripts/youtube_backfill.py may upload the owner's posted clips to YouTube Studio on the owner's Mac through a dedicated profile of the owner's real Google Chrome
-  (~/.cliphelper-chrome, logged in by the owner himself once), driven locally over a debugging port (127.0.0.1:9223), inside 16:30-04:30 IST, max 3 per day. No cookies copied anywhere; Google's 'Verify it's you' is never automated.
+  (~/.cliphelper-chrome, logged in by the owner himself once), driven locally over a debugging port (127.0.0.1:9226), inside 16:30-04:30 IST, max 3 per day. No cookies copied anywhere; Google's 'Verify it's you' is never automated.
+- Chrome profiles of the helpers (`chrome-cr`, `chrome-ig`, `chrome-youtube`): never start them with Playwright's default `--use-mock-keychain`, it wipes the logins a normal Chrome saved there, and the other way round. Copy the launch line of scripts/cr_helper.py `_browser`. Close the profile when you are done: only one program can have it open. For `chrome-cr` take the lock first (`my_turn` in cr_helper.py).
+- Who owns a queue entry: `"mac": true` with a status `mac_...` belongs to the loop on this Mac, everything else to the server (`scripts/arm_cr.sh`). Neither touches the other's.
+- State files are written by the Mac, the server and GitHub: pull only with `bash scripts/pull.sh`.
+- A health problem that only one machine can see needs `seen-by` in its alert (see `loop_issues` in scripts/health.py), or the other machine closes it again.
+- Content Rewards pages: keep the data a page loads for itself (`site_read`, `joined_now`, `drafts_on` in cr_helper.py), never call its API directly and do not click through cards. A link counts as submitted only when the site's own list has it (`arrived`), never because of words in a window. The owner's posts, drafts and debug pictures stay in `data/`; `state/` is public.
 - Audit any GitHub tool (README, licence, scripts) before installing: scripts/tool_scout.py.
 - Talk to the owner in short, plain English; batch their steps; don't drop the plan when they ask a question.
 
@@ -34,7 +47,7 @@ hourly tick via cron-job.org) + Mac helper (scripts/mac_helper.py: produce, post
 state/health.json, docs/engine-wishlist.md and the "Open follow-ups" in HANDOFF.md.
 
 Test before you push: `.venv/bin/python scripts/health.py --local`, `scripts/post_next.py --dry-run`,
-`scripts/produce.py --dry-run`. Python: .venv/bin/python. gh CLI is logged in.
+`scripts/produce.py --dry-run`, and every file in `tests/` (`test_way_out.py` with the Python named in config/pipeline.yaml). Python: .venv/bin/python. gh CLI is logged in.
 
 ## Self-heal rule (owner, 2026-12-10)
 Any failure class must be fixed at the root AND guarded in the same pass (independent watchdog outside GitHub Actions, one deduped mail per 12 h). On a failed run with no logs, read the check-run annotations first (billing/limits). The repo is public so Actions minutes are free; never make it private again without a replacement.

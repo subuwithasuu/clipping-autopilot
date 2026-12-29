@@ -14,7 +14,12 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import campaign_scout as cs  # noqa: E402
 
 ROOT = cs.ROOT
-GROWTH = {"growth-business-mindset": ["business story shorts", "money mindset shorts", "startup lesson shorts", "founder story pricing"]}
+GROWTH = {"growth-business-mindset": ["business story shorts", "money mindset shorts", "startup lesson shorts", "founder story pricing"],
+          # one entry per joined campaign, named like its folder: core/research.py reads them for moment length and headline patterns
+          "boxabl": ["tiny house tour shorts", "prefab house factory shorts", "foldable house shorts"],
+          "inkitt-candyjar": ["microdrama romance shorts", "vertical drama scene shorts"],
+          "gorka-studio-stylit-ai": ["mom text prank shorts", "nothing to wear outfit shorts", "closet makeover shorts"],
+          "studio-organic": ["how everyday things work shorts", "animated science explained shorts"]}
 
 
 def secs(iso: str) -> int:

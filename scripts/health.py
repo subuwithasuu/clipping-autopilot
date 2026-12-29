@@ -15,12 +15,15 @@ who = "you":  needs the owner (a login, a key, a permission, a decision). Only t
 from __future__ import annotations
 
 import argparse
+import contextlib
 import csv
+import fcntl
 import glob
 import json
 import re
 import os
 import shutil
+import sqlite3
 import subprocess
 import sys
 import time
@@ -64,6 +67,33 @@ def gh_runs(workflow: str, n: int = 3) -> list[dict]:
     if r.returncode:
         raise RuntimeError(r.stderr.strip()[:200])
     return json.loads(r.stdout or "[]")
+
+
+def loop_issues() -> list[dict]:
+    """The loop (supervisor.py, this Mac only) mails the owner by itself. Here is what it cannot tell: that it has no mail login, or does not run."""
+    out, data, home = [], ROOT / "data", Path.home()
+    if (data / "clipping.db").exists():
+        with contextlib.closing(sqlite3.connect(data / "clipping.db")) as c:
+            unread = [i for (i,) in c.execute("SELECT id FROM reels WHERE status='waiting'") if (data / "outbox" / f"ask_{i}.eml").exists()]
+            refused = c.execute("SELECT 1 FROM runs WHERE fails >= 3 AND (error LIKE 'SMTPAuthenticationError%' OR error LIKE '%[AUTHENTICATIONFAILED]%')").fetchone()
+        if refused:
+            out.append({"id": "loop-no-mail", "who": "you", "title": "Google refused the mail password of the clipping loop", "detail": "It cannot send you reels or read your answers.",
+                        "fix": "Terminal: cd ~/\"pro edit/clipping-autopilot\" && ./start_autopilot.sh --setup. It asks for a new app password."})
+        elif unread:
+            out.append({"id": "loop-no-mail", "who": "you", "title": "Finished reels wait for your yes, but the loop has no mail login",
+                        "detail": "Until it has one, every mail of the loop is only a file on your Mac.",
+                        "fix": 'See the reels: Terminal, cd ~/"pro edit/clipping-autopilot" && ./start_autopilot.sh --status. To get them by mail run the same with --setup, it asks for everything once.'})
+    if (home / "Library" / "LaunchAgents" / "com.scalemindsetdaily.autopilot.plist").exists():
+        with open(data / "supervisor.lock", "a") as f:
+            try:
+                fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                log = ROOT / "logs" / "launchd.log"
+                said = (log.read_text().strip().splitlines() if log.exists() else [])[-1:] or ["it left no message"]
+                out.append({"id": "loop-off", "who": "you", "title": "The clipping loop does not stay on", "detail": f"Its last message: {said[0][:200].replace(str(home), '~')}",
+                            "fix": 'Terminal: cd ~/"pro edit/clipping-autopilot" && ./start_autopilot.sh. If the Mac asks whether Python may read your Documents folder, allow it.'})
+            except BlockingIOError:
+                pass                                # it runs
+    return out
 
 
 def run_checks(local: bool) -> list[dict]:
@@ -249,7 +279,7 @@ def run_checks(local: bool) -> list[dict]:
                 add("qc-rejects-all", "you", "Quality check rejects every clip", f"last run: {x['qc_failed']} rejected, 0 passed ({x['at']})",
                     "Read the 'QC failed' lines in the Cloud produce log; the render or captions probably regressed")
         yp = st / "youtube_problem.txt"
-        if yp.exists() and (now - datetime.fromtimestamp(yp.stat().st_mtime, timezone.utc)).days < 2:
+        if yp.exists() and (now - datetime.fromisoformat(yp.read_text().split()[0])).days < 2:      # the date inside: on GitHub every file looks new
             txt = yp.read_text()
             add("youtube-upload", "you" if "LOGIN" in txt else "auto", "YouTube helper upload failed", txt[:200],
                 "If it says LOGIN: run .venv/bin/python scripts/youtube_upload.py --login once. Otherwise fix the "
@@ -268,12 +298,16 @@ def run_checks(local: bool) -> list[dict]:
             if bad:
                 add("post-failed", "you", "A clip could not be posted (2 tries)", ", ".join(bad[:4]),
                     "Open Actions > 'Post clip now' and read the failed run (Instagram/Facebook error). The clip stays queued as post_failed.")
+        bad = [x for x in (json.loads((st / "draft_queue.json").read_text()) if (st / "draft_queue.json").exists() else []) if x.get("status") == "needs_fix"]
+        if bad:
+            add("draft-failed", "you", f"{len(bad)} draft(s) could not be sent to the brand", "; ".join(f"{x['id']}: {x.get('error', '')[:120]}" for x in bad[:4]),
+                "Upload them by hand on the campaign's page (Submit clip > A new draft), or set the status back to ready in state/draft_queue.json for another try.")
         for qn in ("post_queue.json", "draft_queue.json"):
             q = json.loads((st / qn).read_text()) if (st / qn).exists() else []
             def created(x):
                 t = datetime.fromisoformat(str(x.get("created") or "2026-01-01").replace("Z", "+00:00"))
                 return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
-            stuck = [x["id"] for x in q if x.get("status") in ("ready", "approved", "draft_pending")
+            stuck = [x["id"] for x in q if x.get("status", "").removeprefix("mac_") in ("ready", "approved", "pending", "draft_pending")
                      and (now - created(x)).days >= 4]
             if stuck:
                 add(f"stuck-{qn}", "auto", f"{len(stuck)} item(s) waiting 4+ days in {qn}", ", ".join(stuck[:5]),
@@ -320,6 +354,7 @@ def run_checks(local: bool) -> list[dict]:
     if local:
         guard("mac", mac)
         guard("micro", micro)
+        guard("loop", lambda: issues.extend(loop_issues()))
     return issues
 
 

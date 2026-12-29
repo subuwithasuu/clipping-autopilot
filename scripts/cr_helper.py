@@ -4,20 +4,22 @@ Runs in its OWN Chrome profile (~/Library/Application Support/ClippingAutopilot/
 once with --login; no password is stored here. Owner allowed Content Rewards browser automation on 2026-11-28:
 act slowly like a person (one page at a time, pauses), never click Join, never change settings.
 
-  python scripts/cr_helper.py --login                 one-time login window (waits up to 30 min)
+  python scripts/cr_helper.py --login                 login window (about 28 min). Opens your Gmail when the site asks for the code; you type the 6 digits
   python scripts/cr_helper.py submit                  submit every pending link in state/submit_queue.json
   python scripts/cr_helper.py drafts                  upload "ready" drafts + read statuses of pending ones
-  python scripts/cr_helper.py discover                save the Discover "All campaigns" text -> campaign_scout
+  python scripts/cr_helper.py discover                "look", then save the Discover "All campaigns" text -> campaign_scout
+  python scripts/cr_helper.py look                    your joined campaigns -> state/campaigns/joined.json, your posts with views and verdicts -> data/cr_posts.json
   python scripts/cr_helper.py inspect URL             save page text + screenshot (for fixing selectors)
 
 Every step finds things by visible text/role (like a person reading the page). When something isn't found, it
-saves state/cr_debug/<time>_<step>.png + .txt, marks the item "needs_fix", and health.py raises an issue, so the
+saves data/cr_debug/<time>_<step>.png + .txt, marks the item "needs_fix", and health.py raises an issue, so the
 weekly caretaker (or the owner) can fix the selector. Submissions older than 25 min that still fail are flagged
 "urgent" so the owner gets the links by GitHub issue/email in time.
 """
 from __future__ import annotations
 
 import argparse
+import fcntl
 import json
 import os
 import random
@@ -33,9 +35,11 @@ ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
 # CR_PROFILE_DIR / CR_CHANNEL let the same helper run on a Linux server (Oracle) with its own logged-in profile; CR_CHANNEL="" = bundled Chromium
 PROFILE = Path(os.environ.get("CR_PROFILE_DIR") or Path.home() / "Library" / "Application Support" / "ClippingAutopilot" / "chrome-cr")
-DEBUG = STATE / "cr_debug"
+DEBUG = ROOT / "data" / "cr_debug"            # pictures of the owner's pages: private, state/ is pushed to a public repo
 SUBMIT_Q = STATE / "submit_queue.json"
+POSTS = ROOT / "data" / "cr_posts.json"           # the owner's posts with views and verdicts: private
 BASE = "https://contentrewards.com"
+CHROME = "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
 
 def log(m: str) -> None:
@@ -60,6 +64,21 @@ def newpage(ctx):
     return pg
 
 
+def my_turn():
+    """The helper and the loop share this profile, Chrome opens a profile only once, and two runs would overwrite each other's queue: wait up to 5 minutes for the other one.
+    -> the lock, free again when it is closed or the process ends."""
+    PROFILE.parent.mkdir(parents=True, exist_ok=True)
+    lock = open(PROFILE.parent / "chrome-cr.lock", "w")
+    for n in range(60):
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB); break
+        except BlockingIOError:
+            if not n:
+                log("another run is using the browser, waiting for it")
+            time.sleep(5)
+    return lock
+
+
 def browser(p, headless=False):
     ctx = _browser(p, headless)
     _CTXS.append(ctx)
@@ -71,7 +90,8 @@ def _browser(p, headless=False):
         return p.chromium.launch(headless=True).new_context(storage_state=os.environ["CR_STATE"], viewport={"width": 1400, "height": 950})
     PROFILE.mkdir(parents=True, exist_ok=True)
     ch = os.environ.get("CR_CHANNEL", "chrome")
-    return p.chromium.launch_persistent_context(str(PROFILE), **({"channel": ch} if ch else {}), headless=headless or os.environ.get("CR_HEADLESS") == "1",
+    # The same cookie key as a normal Chrome. With Playwright's own key, a normal Chrome on this profile (you, or another AI tool) wiped the login (3 times, 2026-12-23 to 25).
+    return p.chromium.launch_persistent_context(str(PROFILE), **({"channel": ch, "chromium_sandbox": True, "ignore_default_args": ["--use-mock-keychain", "--password-store=basic"]} if ch else {}), headless=headless or os.environ.get("CR_HEADLESS") == "1",
                                                 viewport={"width": 1400, "height": 950})
 
 
@@ -86,35 +106,231 @@ def debug(page, step: str) -> str:
     return str(stem)
 
 
-def logged_in(page) -> bool:
-    page.goto(f"{BASE}/c/campaigns", wait_until="domcontentloaded")    # needs login (Discover is public)
-    page.wait_for_timeout(5000)
-    ok = "/login" not in page.url and "sign" not in page.url.lower()
+def signed_in(page) -> bool | None:
+    """True: the joined campaigns are on the page. False: the login page. None: still loading."""
+    if "/login" in page.url or "sign" in page.url.lower():
+        return False
+    return True if page.get_by_text("Joined").count() else None
+
+
+def note_login(ok: bool) -> None:
     (STATE / "cr_status.json").write_text(json.dumps({"logged_in": ok, "checked": datetime.now(timezone.utc)
                                                       .isoformat(timespec="minutes")}))
-    return ok
+
+
+def logged_in(page) -> bool | None:
+    page.goto(f"{BASE}/c/campaigns", wait_until="domcontentloaded")    # needs login (Discover is public)
+    page.wait_for_timeout(5000)
+    for _ in range(40):                            # a slow page used to count as logged in, so wait for proof either way
+        if (ok := signed_in(page)) is not None:
+            note_login(ok)
+            return ok
+        page.wait_for_timeout(1000)
+    log("the campaigns page did not load: login state left as it was")
+    return None
+
+
+def show_code_mail() -> None:
+    """The owner's own Chrome, at Gmail. The owner reads and types the code; no program may do that."""
+    print("The code is in your Gmail, which opens in your normal Chrome now. Type the 6 digits into the login window.")
+    if Path(CHROME).exists():                      # started this way it lands in the normal Chrome; `open -a` could pick the login window
+        subprocess.Popen([CHROME, "https://mail.google.com/mail/u/0/#inbox"], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, start_new_session=True)
 
 
 def login() -> int:
-    from playwright.sync_api import sync_playwright
+    from playwright.sync_api import Error, sync_playwright
     with sync_playwright() as p:
         ctx = browser(p)
         page = newpage(ctx)
         page.goto(f"{BASE}/c/campaigns")
-        print("Log in to Content Rewards in this window (same account as always). Waiting up to 30 min.")
-        for _ in range(180):
-            if "/c/campaigns" in page.url and "login" not in page.url and page.get_by_text("Joined").count():
-                time.sleep(3)
-                ctx.close()
-                print("logged in")
-                return 0
-            time.sleep(10)
-        ctx.close()
-    return 1
+        print("Log in to Content Rewards in this window (same account as always). It closes by itself when you are in.")
+        mail = False
+        try:
+            for _ in range(850):                   # about 28 min, less than the limit in main()
+                if signed_in(page):
+                    break
+                if not mail and page.get_by_text("Verify your email").count():
+                    mail = True
+                    show_code_mail()
+                page.wait_for_timeout(2000)        # not time.sleep: Playwright sees page changes only while it waits itself, so this window never noticed a login
+            else:
+                raise Error("nobody logged in within 28 minutes")
+            page.wait_for_timeout(3000)            # Chrome saves the session
+            ctx.close()
+        except Error as e:
+            print(f"Not logged in: {str(e).splitlines()[0][:90]}. Run the same command again.")
+            return 1
+    note_login(True)
+    print("logged in")
+    return 0
+
+
+def flat(s: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", (s or "").lower()).strip()
+
+
+def site_id(url: str) -> str:
+    return (url or "").split("?")[0].rstrip("/").split("/")[-1]
+
+
+def rows_of(text: str) -> dict:
+    """The page's data is a list of rows: id:value up to the line's end, or id:T<length in bytes, hex>,<text> without a line end. A "$fb" elsewhere means the text of row fb."""
+    raw, i, out = text.encode(), 0, {}
+    while m := re.compile(rb"([0-9a-f]*):(?:T([0-9a-f]+),)?").match(raw, i):
+        i = m.end() + int(m[2], 16) if m[2] else raw.find(b"\n", m.end()) + 1 or len(raw)
+        out[m[1].decode()] = raw[m.end():i].decode(errors="replace")
+    return out
+
+
+def drafts_on(page) -> list[dict]:
+    """The draft records inside the Drafts page: caption, status, the brand's comments. The cards themselves show neither hook nor caption."""
+    raw = re.findall(r'self\.__next_f\.push\(\[1,"((?:[^"\\]|\\.)*)"\]\)', page.content(), re.S)
+    text, out = "".join(json.loads(f'"{x}"') for x in raw), {}
+    rows = rows_of(text)
+    full = lambda x: rows.get(x[1:], x) if isinstance(x, str) and x[:1] == "$" else [full(y) for y in x] if isinstance(x, list) else {k: full(v) for k, v in x.items()} if isinstance(x, dict) else x
+    for m in re.finditer(r'\{"accounts":\[', text):
+        try:
+            d = json.JSONDecoder().raw_decode(text, m.start())[0]
+        except ValueError:
+            continue
+        if "versions" in d:
+            out[d["id"]] = full(d)
+    return list(out.values())
+
+
+def draft_of(page, item: dict) -> dict | None:
+    """The site's record of one of our drafts: same campaign, same caption. When it was sent twice, the approved one counts, else the newest."""
+    camp = site_id(yaml.safe_load((ROOT / "campaigns" / item["campaign"] / "rules.yaml").read_text())["campaign"]["url"])
+    return max((d for d in drafts_on(page) if d["campaignId"] == camp and flat(d["caption"]) == flat(item["caption"])), key=lambda d: (d["status"] == "approved", d.get("updatedAt", "")), default=None)
+
+
+def fact(c: dict, q: dict | None = None) -> dict:
+    """The facts we keep of one campaign record of the site. q = its "accepting clips?" record."""
+    k, m, q = c["configuration"], c.get("metrics") or {}, q or {}
+    need = k.get("requirement") or {}
+    return {"name": c["name"].strip(), "brand": (c.get("organization") or {}).get("name", ""), "budget": (k.get("budget") or 0) / 100, "spent": m.get("budgetSpentCents", 0) / 100,
+            "open": q["intake"] == "open" if q.get("intake") else None, "almost_full": bool(q.get("almostFull")), "people": m.get("creatorCount", 0),
+            "approved_clips": m.get("approvedSubmissionCount", 0), "views": m.get("totalViews", 0),
+            "pay": {p["platform"]: [p["rate"] / 100, p["minPayout"] / 100, p["maxPayout"] / 100] for p in k.get("payoutModel") or []},      # per 1K views, least, most
+            "draft_first": bool(need.get("preApproval")), "show_audience": bool(need.get("demographics")), "bio_link": need.get("linkInBioUrl") or "",
+            "topics": [t["id"] for t in (k.get("content") or {}).get("contentCategories") or [] if isinstance(t, dict) and t.get("id")], "rules": (k.get("content") or {}).get("guidelines") or ""}
+
+
+def open_fact(x: dict) -> dict:
+    """The same facts from the shorter record of the Discover list."""
+    m = x.get("metrics") or {}
+    return {"name": x["name"].strip(), "brand": x.get("organizationName") or "", "budget": (x.get("budgetCents") or 0) / 100, "spent": (m.get("budgetSpentCents") or 0) / 100, "people": m.get("creatorCount") or 0,
+            "approved_clips": m.get("approvedSubmissionCount") or 0, "views": m.get("totalViews") or 0,
+            "pay": {p["platform"]: [p["rateCents"] / 100, (p.get("minPayoutCents") or 0) / 100, (p.get("maxPayoutCents") or 0) / 100] for p in x.get("payouts") or [] if p.get("payoutType") == "cpm" and p.get("rateCents")},
+            "topics": [c["id"] for c in x.get("categories") or []], "apply": bool(x.get("requiresApplication")), "rules": re.sub(r"<[^>]+>|\s+", " ", x.get("description") or "").strip()[:500]}      # only what the site shows everybody. The full rules come when you have joined
+
+
+def joined_now(page) -> list[dict]:
+    """The owner's joined campaigns, exactly as the Drafts page loads them for itself. One page instead of a click on every card."""
+    with page.expect_response(lambda r: "/campaign/campaigns?" in r.url and "joined=true" in r.url, timeout=45000) as got:
+        page.goto(f"{BASE}/c/drafts", wait_until="domcontentloaded")
+    return [c for c in got.value.json()["data"] if c.get("joined")]
+
+
+def site_read(page) -> bool:
+    """Once a day: what the site shows the owner about every joined campaign (budget, pay, open or not, rules) and every post (views, verdict).
+    Opens three pages like a person and keeps the data these pages load for themselves. Campaign facts go to state/, the owner's posts to data/, which is never pushed."""
+    got: dict = {"intake": {}, "campaigns": {}, "posts": {}, "accounts": {}}
+    parts = {"/submission/submissions/intake": "intake", "/submission/submissions?": "posts", "/campaign/campaigns?": "campaigns", "/user/social-media-accounts": "accounts"}
+
+    def keep(r):
+        name = next((v for k, v in parts.items() if k in r.url), "")
+        if not name or not r.ok:
+            return
+        try:
+            data = r.json()["data"]
+        except Exception:  # noqa: BLE001 - the page went on before the answer was complete
+            return
+        for x in data["socialMediaAccounts"] if name == "accounts" else data:
+            got[name][x["accountId"] if name == "accounts" else x["campaignId"] if name == "intake" else x["id"]] = x
+
+    page.on("response", keep)
+    try:
+        for part in ("campaigns", "drafts", "submissions"):
+            page.goto(f"{BASE}/c/{part}", wait_until="domcontentloaded")
+            page.wait_for_timeout(6000)              # not time.sleep: answers are only noticed while Playwright waits
+        for tab in ("Pending", "Approved", "Rejected"):
+            page.locator("[role=tab]:visible").filter(has_text=tab).first.click()
+            page.wait_for_timeout(2500)
+            page.mouse.move(700, 600)
+            still = 0
+            while still < 3:                         # the list grows while you scroll
+                n = len(got["posts"])
+                page.mouse.wheel(0, 2500)
+                page.wait_for_timeout(1200)
+                still = 0 if len(got["posts"]) > n else still + 1
+    finally:
+        page.remove_listener("response", keep)
+    joined = {i: c for i, c in got["campaigns"].items() if c.get("joined")}
+    if not joined:
+        log("site: no campaign data came, nothing changed"); return False
+    now = datetime.now(timezone.utc).isoformat(timespec="minutes")
+    facts = {i: fact(c, got["intake"].get(i)) for i, c in joined.items()}
+    (STATE / "campaigns" / "joined.json").write_text(json.dumps({"read": now, "campaigns": facts}, indent=1, ensure_ascii=False))
+    for f in (ROOT / "campaigns").glob("*/rules.yaml"):                         # whether a brand wants to see drafts first changes over time: the site is right
+        t = f.read_text()
+        live = facts.get(site_id(((yaml.safe_load(t) or {}).get("campaign") or {}).get("url", "")))
+        new = re.sub(r"(?m)^(\s*drafts_need_preapproval:\s*)(true|false)", lambda x: x[1] + str(live["draft_first"]).lower(), t) if live else t
+        if new != t:
+            f.write_text(new); log(f"{f.parent.name}: drafts first is now {live['draft_first']}")
+    who = {i: a.get("username") or a.get("displayName") or "" for i, a in got["accounts"].items()}
+    posts = []
+    for r in got["posts"].values():
+        s = r.get("socialMediaPost") or {}
+        posts.append({"id": r.get("id") or "", "url": s.get("postUrl", ""), "page": who.get(s.get("authorId"), ""), "platform": s.get("platform", ""), "campaign_id": r["campaignId"], "campaign": r.get("campaignName", "").strip(),
+                      "title": (s.get("title") or "")[:120], "posted_at": s.get("postedAt") or r["createdAt"], "seconds": s.get("durationSeconds") or 0, "views": int(s.get("views") or 0), "likes": int(s.get("likes") or 0),
+                      "views_to_pay": int((r.get("cpmTerms") or {}).get("viewsToMinimum") or 0), "status": r["status"], "reason": r.get("rejectionNote") or r.get("rejectionReason") or "", "ref": r.get("referenceId") or ""})
+    if not posts and load(POSTS, {}).get("posts"):
+        log("site: your posts did not load, the last list stays"); return False
+    POSTS.parent.mkdir(exist_ok=True)
+    POSTS.write_text(json.dumps({"read": now, "posts": posts}, indent=1, ensure_ascii=False))
+    ours = " ".join(f.read_text() for f in (ROOT / "campaigns").glob("*/posted.csv"))
+    (STATE / "submitted.json").write_text(json.dumps({"read": now, "links": sorted({tail(x["url"]) for x in posts if x["url"] and tail(x["url"]) in ours})}, indent=1))      # only links that are public here anyway: audit_submissions.py knows by them what really arrived
+    log(f"site: {len(facts)} joined campaigns, {sum(f['open'] is not False for f in facts.values())} open; {len(posts)} posts")
+    return True
+
+
+def tail(url: str) -> str:
+    """The post's own id: the same clip has the address shorts/ID here and watch?v=ID on the site."""
+    return re.split(r"[/=]", url.rstrip("/"))[-1]
+
+
+def arrived(page) -> set[str]:
+    """The newest links the site really has."""
+    with page.expect_response(lambda r: "/submission/submissions?" in r.url and "status=pending" in r.url and r.ok, timeout=45000) as got:
+        page.goto(f"{BASE}/c/submissions", wait_until="domcontentloaded")
+    return {tail((x.get("socialMediaPost") or {}).get("postUrl") or "") for x in got.value.json()["data"]}
+
+
+def card_of(page, draft: dict | None):
+    """The "Submit link" button of this draft. The cards of approved drafts look alike; only the address of the video tells them apart,
+    and a card further down gets it when it comes into view. Never guess: a link on the wrong draft is a refusal."""
+    video = re.sub(r"^https?://[^/]+|\?.*$", "", (draft or {}).get("videoUrl") or "") or "no such draft"
+    hit = page.locator(f"xpath=//video[contains(@src,'{video}')]/ancestor::*[.//button[normalize-space()='Submit link']][1]//button[normalize-space()='Submit link']")
+    for v in page.locator("video").all():
+        if hit.count():
+            break
+        v.scroll_into_view_if_needed(timeout=5000)
+        page.wait_for_timeout(800)
+    return hit
+
+
+def tick(dlg) -> None:
+    """Without this tick the site ignores the button. The real box lies hidden under a drawn one, so .check() never reaches it: click its label."""
+    box = dlg.get_by_role("checkbox").first
+    if not box.is_checked():
+        box.locator("xpath=ancestor::label[1]").click(timeout=8000)
+    if not box.is_checked():
+        raise RuntimeError("the requirements box could not be ticked")
 
 
 def submit_one(page, item: dict) -> dict:
-    """Submit each live URL of one posted clip. Returns {url: "ok"|"exists"|"error: ..."}."""
+    """Submit each live URL of one posted clip. Returns {platform: "ok"|"error: ..."}. "ok" only says that the window closed: cmd_submit looks whether the link arrived."""
     results = {}
     direct = None                       # campaigns without draft pre-approval: "Submit clip" on the campaign page opens the same link dialog
     try:
@@ -126,31 +342,35 @@ def submit_one(page, item: dict) -> dict:
         pass
     page.goto(direct or f"{BASE}/c/drafts", wait_until="domcontentloaded")
     human_pause(6, 9) if direct else human_pause(3, 5)
+    draft = None if direct else draft_of(page, item)
+    if draft:
+        page.locator("[role=tab]:visible").filter(has_text="Approved").first.click()
+        human_pause()
     for plat, url in item["links"].items():
-        if item.get("submitted", {}).get(plat) in ("ok", "exists"):
-            results[plat] = item["submitted"][plat]
+        if item.get("submitted", {}).get(plat) == "ok":
+            results[plat] = "ok"
             continue
         try:
-            # Approved-draft cards each have a "Submit link" button; the hook text is burned into the video, so
-            # pick the card by item["draft_index"] (0 = first card) when set, else the first one.
-            cards = page.get_by_role("button", name=re.compile(r"^submit clip$" if direct else r"^submit link$", re.I))
+            cards = page.get_by_role("button", name=re.compile(r"^submit clip$", re.I)) if direct else card_of(page, draft)
             if not cards.count():
-                results[plat] = "error: no submit button on " + (direct or "/c/drafts") + " " + debug(page, f"submit_{plat}")
+                results[plat] = "error: no submit button on " + (direct or "/c/drafts for this draft") + " " + debug(page, f"submit_{plat}")
                 continue
-            cards.nth(0 if direct else min(int(item.get("draft_index", 0)), cards.count() - 1)).click()
+            cards.first.click()
             human_pause(2, 3)
             dlg = page.get_by_role("dialog").last
             dlg.get_by_placeholder(re.compile(r"paste a link", re.I)).fill(url)
             human_pause(1, 2)
-            dlg.get_by_role("checkbox").first.check()      # per-clip requirements box, part of the normal flow
+            tick(dlg)                                      # per-clip requirements box, part of the normal flow
             final = dlg.get_by_role("button", name=re.compile(r"^submit clip$", re.I))
-            final.click()
-            page.wait_for_timeout(5000)
+            for _ in range(8):                             # grey until the site has checked the link, and for good when it refuses it
+                if final.is_enabled():
+                    final.click()
+                    page.wait_for_timeout(5000)
+                    break
+                page.wait_for_timeout(1000)
             txt = dlg.inner_text().lower() if dlg.count() else ""
-            if "already" in txt and "submitted" in txt:
-                results[plat] = "exists"
-            elif dlg.count() and final.count() and final.is_visible():     # dialog still open = not accepted
-                results[plat] = "error: dialog stayed open: " + txt[-200:].replace("\n", " ")
+            if dlg.count() and final.count() and final.is_visible():       # dialog still open = refused. Its rules ("Not already submitted to a campaign") are always there: no sign of anything
+                results[plat] = "error: dialog stayed open: " + " ".join(txt[-420:].split())
             else:
                 results[plat] = "ok"                        # dialog closed = accepted
             page.keyboard.press("Escape")
@@ -161,33 +381,43 @@ def submit_one(page, item: dict) -> dict:
 
 
 def cmd_submit(headless: bool) -> int:
+    """pending -> done (the site has every link), urgent (mail to the owner while there is still time) or expired (the site takes a link for 30 minutes only)."""
     q = load(SUBMIT_Q, [])
-    todo = [x for x in q if x.get("status") in ("pending", "retry")]
+    todo = [x for x in q if x.get("status") in ("pending", "retry", "urgent")]
     if not todo:
         log("nothing to submit"); return 0
     from playwright.sync_api import sync_playwright
-    now = datetime.now(timezone.utc)
+    age = lambda x: (datetime.now(timezone.utc) - datetime.fromisoformat(x["posted_at"].replace("Z", "+00:00"))).total_seconds() / 60
     with sync_playwright() as p:
         ctx = browser(p, headless)
         page = newpage(ctx)
         if not logged_in(page):
             ctx.close()
             for x in todo:
-                x["status"], x["error"] = "retry", "LOGIN"
+                x["status"], x["error"] = "urgent" if age(x) <= 28 else "retry", "LOGIN"
             SUBMIT_Q.write_text(json.dumps(q, indent=1))
             log("LOGIN needed (run --login)"); return 2
-        for x in todo:
-            if (now - datetime.fromisoformat(x["posted_at"].replace("Z", "+00:00"))).total_seconds() > 28 * 60 \
-                    and not x.get("submitted"):
-                x["status"] = "expired"      # Content Rewards only takes a link within 30 min of posting; retrying is pointless
-                log(f"{x['id']}: expired (>28 min since posting), not submitted")
-                continue
-            res = submit_one(page, x)
-            x.setdefault("submitted", {}).update(res)
-            bad = {k: v for k, v in x["submitted"].items() if not str(v).startswith(("ok", "exists"))}
-            age_min = (now - datetime.fromisoformat(x["posted_at"].replace("Z", "+00:00"))).total_seconds() / 60
-            x["status"] = "done" if not bad else ("urgent" if age_min > 25 else "retry")
-            log(f"{x['id']}: {x['status']} {res}")
+        for _ in range(2):                                # twice at once: the next run comes too late
+            for x in todo:
+                x.setdefault("submitted", {})
+                if age(x) <= 28:
+                    x["submitted"].update(submit_one(page, x))
+            try:
+                there = arrived(page)
+            except Exception as e:  # noqa: BLE001 - nothing is proven then, the next run looks again
+                there = None
+                log(f"could not read which links arrived: {type(e).__name__}")
+            for x in todo:
+                for plat, url in x["links"].items() if there is not None else ():
+                    if tail(url) in there:
+                        x["submitted"][plat] = "ok"
+                    elif x["submitted"].get(plat) == "ok":
+                        x["submitted"][plat] = "error: the window closed, but the site does not have the link"
+                x["status"] = "retry" if there is None else "done" if all(x["submitted"].get(k) == "ok" for k in x["links"]) else "urgent" if age(x) <= 28 else "expired"
+                log(f"{x['id']}: {x['status']} {x['submitted']}")
+            todo = [x for x in todo if x["status"] == "urgent"]
+            if not todo:
+                break
         ctx.close()
     SUBMIT_Q.write_text(json.dumps(q, indent=1))
     return 0
@@ -200,9 +430,24 @@ def cmd_discover(headless: bool) -> int:
         page = newpage(ctx)
         if not logged_in(page):
             ctx.close(); log("LOGIN needed"); return 2
+        try:
+            if not POSTS.exists() or time.time() - POSTS.stat().st_mtime > 12 * 3600:
+                site_read(page)
+        except Exception as e:  # noqa: BLE001 - the list below is worth having without it
+            log(f"site: {type(e).__name__}: {str(e)[:200]}")
+        seen: dict = {}
+
+        def keep(r):
+            if "/campaigns/discover?" in r.url and r.ok:
+                try:
+                    seen.update({x["id"]: open_fact(x) for x in r.json()["data"]})
+                except Exception:  # noqa: BLE001 - one part of the list less
+                    pass
+
+        page.on("response", keep)
         page.goto(f"{BASE}/c/discover?section=all", wait_until="domcontentloaded")
-        try:        # cards load slowly (skeletons first); wait for real content, not a fixed pause
-            page.wait_for_function("[...document.querySelectorAll('main')].some(m => m.innerText.length > 1500)", timeout=45000)
+        try:        # cards load slowly (skeletons first); wait for real cards, not a fixed pause or a length: headings alone passed that test
+            page.wait_for_function("[...document.querySelectorAll('main')].some(m => m.innerText.split('/1K').length > 20)", timeout=45000)
         except Exception:  # noqa: BLE001
             pass
         for _ in range(2):
@@ -211,13 +456,16 @@ def cmd_discover(headless: bool) -> int:
                 break
             more.first.click()
             human_pause(4, 7)
+        page.wait_for_timeout(1500)      # the last answers are only taken in while Playwright waits
         text = page.locator("main", has_text="All campaigns").last.inner_text()   # the page now has 2 <main>
         ctx.close()
-    if len(text) < 1500:             # skeleton only: never overwrite a good snapshot, fail loudly (was silent for 9 days)
-        log(f"discover: page text only {len(text)} chars, campaigns did not load"); return 3
+    if text.count("/1K") < 20:       # skeleton, or the short page for visitors: never overwrite a good list, fail loudly (it was silent for a week, twice)
+        log(f"discover: only {text.count('/1K')} campaigns on the page, the list did not load"); return 3
     f = ROOT / "work" / "discover.txt"
     f.parent.mkdir(exist_ok=True)
     f.write_text(text)
+    if len(seen) >= 20:
+        (STATE / "campaigns" / "open.json").write_text(json.dumps({"read": datetime.now(timezone.utc).isoformat(timespec="minutes"), "campaigns": seen}, indent=1, ensure_ascii=False))
     py = str(ROOT / ".venv" / "bin" / "python")
     subprocess.run([py, "scripts/campaign_rank.py", "parse", str(f)], cwd=ROOT)
     subprocess.run([py, "scripts/campaign_rank.py", "score"], cwd=ROOT)
@@ -255,10 +503,12 @@ def open_draft_form(page, campaign: str) -> None:
 
 
 def cmd_drafts(headless: bool) -> int:
-    """Read draft statuses on the Drafts page; approved drafts move to the post queue. Uploading new drafts
-    (file upload form) is attempted; on any mismatch the item is flagged needs_fix with a debug snapshot."""
+    """Read draft statuses on the Drafts page; approved drafts move to the post queue. New drafts are uploaded, and count as sent only when the site has them.
+    "mac_..." = made by the loop on the Mac, where the video is: only the Mac handles those, and a failed upload is tried again (core/publisher.py reports it).
+    On the server a failed upload is flagged needs_fix with a debug snapshot, and health.py reports it."""
     dq = load(STATE / "draft_queue.json", [])
-    pending = [x for x in dq if x["status"] in ("ready", "draft_pending")]
+    server = bool(os.environ.get("CR_STATE"))
+    pending = [x for x in dq if x["status"] in ("ready", "draft_pending") or x["status"] in ("mac_ready", "mac_pending") and not server]
     if not pending:
         log("no drafts to handle"); return 0
     from playwright.sync_api import sync_playwright
@@ -269,18 +519,24 @@ def cmd_drafts(headless: bool) -> int:
             ctx.close(); log("LOGIN needed"); return 2
         page.goto(f"{BASE}/c/drafts", wait_until="domcontentloaded")
         human_pause(3, 5)
-        body = page.locator("main").last.inner_text()
+        said, sent = {x["id"]: draft_of(page, x) or {} for x in pending}, []      # read first: uploading leaves this page
         pq = load(STATE / "post_queue.json", [])
+        state = lambda x, word: ("mac_" if x["status"].startswith("mac_") else {"pending": "draft_"}.get(word, "")) + word
+
+        def there(x, d):                       # the site has this draft, for these pages
+            x["status"], x["accounts"] = state(x, "pending"), [str(a.get("platform", "")).lower() for a in d["accounts"]]
+            x.setdefault("draft_submitted_at", datetime.now(timezone.utc).isoformat(timespec="minutes")); x.pop("error", None)
         for x in pending:
-            if x["status"] == "draft_pending":
-                seg = body[max(0, body.find(x["hook"][:30]) - 50): body.find(x["hook"][:30]) + 400] \
-                    if x["hook"][:30] in body else ""
-                low = seg.lower()
-                if "approved" in low:
+            d = said[x["id"]]
+            if x["status"].endswith("ready") and d and not re.search("reject|change", d.get("status", "")):
+                there(x, d)                    # it did arrive the last time: never send it twice
+            if x["status"].endswith("pending"):
+                notes = [r["comment"] for v in d.get("versions", []) for r in v.get("reviews", []) if r.get("comment")]
+                if d.get("status") == "approved":
+                    pq.append({**x, "status": state(x, "approved")})
                     x["status"] = "moved"
-                    pq.append({**x, "status": "approved"})
-                elif "rejected" in low or "changes" in low:
-                    x["status"], x["feedback"] = ("rejected" if "rejected" in low else "changes_requested"), seg[:300]
+                elif "reject" in d.get("status", "") or "change" in d.get("status", ""):
+                    x["status"], x["feedback"] = ("rejected" if "reject" in d["status"] else "changes_requested"), (notes or [""])[-1][:300]
                 continue
             try:                                     # status "ready": upload as a new draft
                 if not (ROOT / x["file"]).exists() and x.get("uploaded"):    # cloud-made clip lives in release `clips`
@@ -289,14 +545,19 @@ def cmd_drafts(headless: bool) -> int:
                     x["file"] = str(wd / f"{x['id']}.mp4")
                 open_draft_form(page, x["campaign"])
                 human_pause()
-                page.set_input_files("input[type=file]", x["file"])
+                page.set_input_files("input[type=file]", str(ROOT / x["file"]))
                 dlg = page.locator("[role=dialog]").last
                 dlg.get_by_text(re.compile(r"Ready to submit", re.I)).wait_for(timeout=60000)
                 human_pause(1.0, 2.0)
                 rf = yaml.safe_load((ROOT / "campaigns" / x["campaign"] / "rules.yaml").read_text()) or {}
-                # account rows to tick, per campaign (rules.yaml workflow.draft_accounts); default = Scale Mindset Instagram + Facebook (YouTube row is the 2nd match; stays off until the API audit)
-                for acct in (rf.get("workflow") or {}).get("draft_accounts") or ["scalemindsetdaily", "scale-mindset-daily"]:
-                    dlg.get_by_text(acct, exact=True).first.click(timeout=8000)
+                # The form lists every account of yours. Tick each row that has one of this campaign's names (from the loop, else rules.yaml workflow.draft_accounts); a YouTube
+                # channel often has the name of the Instagram page. A page that is not ticked is not covered by the brand's yes, and the site refuses its links
+                names = x.get("pages") or (rf.get("workflow") or {}).get("draft_accounts") or ["scalemindsetdaily", "scale-mindset-daily"]
+                rows = [r for n in names for r in dlg.get_by_text(n, exact=True).all()]
+                if not rows:
+                    raise RuntimeError(f"none of {names} is on the form")
+                for r in rows:
+                    r.click(timeout=8000)
                     human_pause(0.8, 1.5)
                 cap = dlg.get_by_placeholder(re.compile(r"caption", re.I)).first
                 if not cap.count():
@@ -312,9 +573,20 @@ def cmd_drafts(headless: bool) -> int:
                 btn.click()
                 btn.wait_for(state="hidden", timeout=20000)
                 human_pause(2.0, 3.0)
-                x["status"], x["draft_submitted_at"] = "draft_pending", datetime.now(timezone.utc).isoformat(timespec="minutes")
+                sent.append(x)
             except Exception as e:  # noqa: BLE001
-                x["status"], x["error"] = "needs_fix", f"{str(e)[:120]} {debug(page, 'draft_upload')}"
+                x["error"] = f"{str(e)[:120]} {Path(debug(page, 'draft_upload')).name}"
+                x["status"] = x["status"] if x["status"].startswith("mac_") else "needs_fix"
+        if sent:
+            page.goto(f"{BASE}/c/drafts", wait_until="domcontentloaded")
+            human_pause(3, 5)
+        for x in sent:
+            d = draft_of(page, x)
+            if d and not re.search("reject|change", d.get("status", "")):
+                there(x, d); log(f"{x['id']}: draft sent for {', '.join(x['accounts'])}")
+            else:
+                x["error"] = "the form closed, but the site does not have it"
+                x["status"] = x["status"] if x["status"].startswith("mac_") else "draft_pending"
         ctx.close()
     (STATE / "draft_queue.json").write_text(json.dumps(dq, indent=1))
     (STATE / "post_queue.json").write_text(json.dumps(pq, indent=1))
@@ -365,35 +637,25 @@ def cmd_rules(headless: bool) -> int:
         page = newpage(ctx)
         if not logged_in(page):
             ctx.close(); log("LOGIN needed"); return 2
-        page.goto(f"{BASE}/c/campaigns", wait_until="domcontentloaded")
-        human_pause(4, 6)
-        hrefs = {h.split("?")[0].rstrip("/") for h in page.eval_on_selector_all(
-            "a[href*='/c/campaigns/']", "els => els.map(e => e.href)")}
-        n_cards = page.get_by_text(re.compile(r"^view campaign$", re.I)).count()
-        for i in range(min(n_cards, 12)):            # cards are buttons: open each one like a person would
-            page.goto(f"{BASE}/c/campaigns", wait_until="domcontentloaded")
-            human_pause(3, 5)
-            btns = page.get_by_text(re.compile(r"^view campaign$", re.I))
-            if btns.count() <= i:
-                break
-            btns.nth(i).click()
-            page.wait_for_timeout(4000)
-            hrefs.add(page.url.split("?")[0].rstrip("/"))
-        new = [h for h in hrefs if re.search(r"/c/campaigns/[0-9a-f-]{20,}$", h) and h.split("/")[-1] not in known]
+        new = [c for c in joined_now(page) if c["id"] not in known]
+        if not new:
+            ctx.close(); log("0 new campaign(s) set up"); return 0
         client = genai.Client(api_key=__import__("os").environ["GEMINI_API_KEY"])
-        for url in new[:3]:
+        for c in new[:3]:
+            url, real = f"{BASE}/c/campaigns/{c['id']}", fact(c)
             page.goto(url, wait_until="domcontentloaded")
             human_pause(4, 6)
-            if "Joined" not in page.locator("main").last.inner_text():
-                continue
             for b in page.get_by_text(re.compile(r"^show more$", re.I)).all()[:3]:
                 try:
                     b.click(); human_pause(1, 2)
                 except Exception:  # noqa: BLE001
                     pass
-            text = page.locator("main", has_text="All campaigns").last.inner_text()   # the page now has 2 <main>[:15000]
-            links = [h for h in page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)")
+            text = real["rules"] + "\n\n" + page.locator("main").last.inner_text()[:15000]
+            links = [h for h in dict.fromkeys([m.get("url") or "" for m in c["configuration"].get("referenceMaterial") or []] + page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)"))
                      if re.search(r"youtu|twitch\.tv|rumble\.com|archive\.org|drive\.google|dropbox|docs\.google", h)]
+            import sources
+            footage = [h for h in links if "drive.google.com/file/d/" in h or "/folders/" in h and sources.folder(h)]
+            links += [d for h in links if "/folders/" in h for d in sources.folder(h, "doc")][:5]                    # the brief often lies in that folder
             docs_text = ""                       # briefs in public Google Docs often hold the rules + source videos
             for h in links:
                 m = re.search(r"docs\.google\.com/document/d/([\w-]+)", h)
@@ -417,6 +679,10 @@ frame.io/drive folders; list those in provided_files instead).
 PAGE TEXT: {text}
 LINKS ON PAGE: {links[:60]}
 {docs_text}""", RULES_SCHEMA)
+            r["provided_files"] = list(dict.fromkeys([*r["provided_files"], *footage]))              # the brand's own footage never depends on what the model noticed
+            if real["pay"]:                      # money and conditions come from the site, never from the model
+                r |= {"name": real["name"], "platforms_allowed": list(real["pay"]), "rate_per_1k_usd": max(p[0] for p in real["pay"].values()), "min_payout_usd": min(p[1] for p in real["pay"].values()),
+                      "max_payout_per_clip_usd": max(p[2] for p in real["pay"].values()), "budget_total_usd": real["budget"], "budget_left_usd": round(real["budget"] - real["spent"]), "drafts_need_preapproval": real["draft_first"]}
             folder = re.sub(r"[^a-z0-9-]+", "-", r["folder"].lower()).strip("-")[:40] or "campaign"
             d = ROOT / "campaigns" / folder
             if (d / "rules.yaml").exists():
@@ -424,7 +690,7 @@ LINKS ON PAGE: {links[:60]}
             d.mkdir(parents=True, exist_ok=True)
             rules = {
                 "campaign": {"name": r["name"], "url": url, "joined_on": datetime.now().strftime("%Y-%m-%d"),
-                             "approved_by_owner": True, "created_by": "cr_helper rules (Gemini) - check once"},
+                             "approved_by_owner": True, "topics": real["topics"], "created_by": "cr_helper rules (Gemini) - check once"},
                 "creator": {"name": r["creator_name"], "about": r["creator_about"], "names": r["names"]},
                 "format": {"allowed_layouts": r["allowed_layouts"], "face_min_share": r["face_min_share"],
                            "notes": r["style_notes"]},
@@ -458,6 +724,7 @@ def main() -> int:
     import signal
     signal.signal(signal.SIGALRM, lambda *_: (_ for _ in ()).throw(TimeoutError("cr_helper hard time limit (30 min)")))
     signal.alarm(1800)                            # whatever hangs, this process ends in 30 min and the finally below closes the browser
+    lock = my_turn()
     try:
         return _main()
     finally:
@@ -466,6 +733,7 @@ def main() -> int:
                 c.close()
             except Exception:  # noqa: BLE001
                 pass
+        lock.close()
 
 
 def cmd_formats(headless: bool) -> int:
@@ -506,7 +774,7 @@ def cmd_formats(headless: bool) -> int:
 
 def _main() -> int:
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", nargs="?", choices=["submit", "drafts", "discover", "inspect", "rules", "formats"])
+    ap.add_argument("cmd", nargs="?", choices=["submit", "drafts", "discover", "look", "inspect", "rules", "formats"])
     ap.add_argument("url", nargs="?")
     ap.add_argument("--login", action="store_true")
     ap.add_argument("--headless", action="store_true")
@@ -519,6 +787,13 @@ def _main() -> int:
         return cmd_drafts(a.headless)
     if a.cmd == "discover":
         return cmd_discover(a.headless)
+    if a.cmd == "look":
+        from playwright.sync_api import sync_playwright
+        with sync_playwright() as p:
+            page = newpage(browser(p, a.headless))
+            if not logged_in(page):
+                log("LOGIN needed (run --login)"); return 2
+            return 0 if site_read(page) else 3
     if a.cmd == "formats":
         return cmd_formats(a.headless)
     if a.cmd == "rules":

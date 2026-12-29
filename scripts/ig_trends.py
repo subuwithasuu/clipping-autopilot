@@ -41,7 +41,8 @@ def main() -> int:
             return print("done this week") or 0
     PROFILE.mkdir(parents=True, exist_ok=True)
     with sync_playwright() as p:
-        ctx = p.chromium.launch_persistent_context(str(PROFILE), channel="chrome", headless=not login, viewport={"width": 430, "height": 900})
+        ctx = p.chromium.launch_persistent_context(str(PROFILE), channel="chrome", ignore_default_args=["--use-mock-keychain", "--password-store=basic"],     # same cookie key as a normal Chrome: see cr_helper._browser
+                                                    headless=not login, viewport={"width": 430, "height": 900})
         pg = ctx.pages[0] if ctx.pages else ctx.new_page()
         hit429 = []
         pg.on("response", lambda r: hit429.append(1) if r.status == 429 and "instagram.com" in r.url else None)

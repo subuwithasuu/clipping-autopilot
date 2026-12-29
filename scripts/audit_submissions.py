@@ -1,7 +1,9 @@
 """Posted links vs Content Rewards submissions (local data only, no browser): list every posted link never submitted or whose submit failed.
-Sources: state/metrics.csv (posted links), state/submit_queue.json (submit status per platform). Writes state/submission_audit.json + .md; prints count."""
+Sources: state/metrics.csv (posted links), state/submitted.json (what the site really has, read once a day), state/submit_queue.json (submit status per platform). Writes state/submission_audit.json + .md; prints count."""
 import csv
 import json
+import re
+from datetime import datetime, timedelta
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -16,15 +18,20 @@ def audit() -> list[dict]:
                 sub[u] = "expired"; continue
             st = str((x.get("submitted") or {}).get(p, ""))
             (err if st.startswith("error") or not st else sub)[u] = st[:60]
+    f = ROOT / "state" / "submitted.json"
+    site = json.loads(f.read_text()) if f.exists() else {"read": "", "links": []}
     seen, out = set(), []
     for r in csv.DictReader(open(ROOT / "state" / "metrics.csv")):
         u = r["url"]
         if r["campaign"].startswith("_") or u in seen:
             continue
         seen.add(u)
-        if u in sub:
+        if re.split(r"[/=]", u.rstrip("/"))[-1] in site["links"] or sub.get(u) == "expired":
             continue
-        out.append({"campaign": r["campaign"], "clip": r["clip_id"], "platform": r["platform"], "url": u, "why": (err.get(u) or "never queued for submit").replace("\n", " ")[:50]})
+        posted = datetime.fromisoformat(r["checked_at"].replace("Z", "+00:00")) - timedelta(hours=float(r["hours_since_post"] or 0))
+        if u in sub and not (site["read"] and posted < datetime.fromisoformat(site["read"]) - timedelta(hours=1)):
+            continue                                      # submitted after the last look at the site: the next look tells
+        out.append({"campaign": r["campaign"], "clip": r["clip_id"], "platform": r["platform"], "url": u, "why": ("the site does not have it" if u in sub else err.get(u) or "never queued for submit").replace("\n", " ")[:50]})
     return out
 
 

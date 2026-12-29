@@ -20,10 +20,12 @@ def main() -> int:
     with tempfile.TemporaryDirectory() as d:
         f = Path(d) / "cr_state.json"
         os.umask(0o077)
+        lock = cr_helper.my_turn()
         with sync_playwright() as p:
             ctx = cr_helper.browser(p, headless=True)
             ctx.storage_state(path=str(f))
             ctx.close()
+        lock.close()
         st = json.loads(f.read_text())
         st["cookies"] = [c for c in st["cookies"] if "contentrewards" in c["domain"]]
         st["origins"] = [o for o in st["origins"] if "contentrewards" in o["origin"]]

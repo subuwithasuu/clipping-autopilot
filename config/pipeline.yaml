@@ -1,0 +1,61 @@
+# The closed loop: campaign -> moment -> story -> reel -> your approval by mail -> post -> views -> fix.
+# Run it with ./start_autopilot.sh (stays on) or `python supervisor.py --once`.
+reelkit: "~/Documents/Default Project/workspace"     # the reel engine (engine/, tools/, campaigns/profiles.json). Not copied, so there is one engine.
+python: "~/lemo-opuscar/.venv/bin/python"            # has numpy, scipy, soundfile, Pillow, yaml, faster-whisper
+campaigns: []                   # always on, by folder name. Empty = only what you pick (mail or --pick); until you pick, the first ready one on the list.
+paused: [peptides-academy]      # never made by the loop, and every page of it gets a STOP order in data/page_orders.md. Peptides: stopped by the owner on 2026-12-27, reels and pages stay
+sources:                        # only where the videos are not in campaigns/<name>/source/
+  parrot-finance: ["work/parrot/source_syBO69j5SjI.mp4"]
+  inkitt-candyjar: ["campaigns/candyjar-get-a-room/source/Episode_*.mp4"]
+hand_pages: antigravity         # who posts on the pages with api: false. antigravity = it takes your approved reels from data/to_post.md, before its own. "" = you get them by mail
+pages:                          # which page a campaign posts to. api: true = its token is on GitHub, so the loop posts there by itself. false = you get the file and caption by mail
+                                # youtube / facebook: the names of its other accounts, as Content Rewards lists them. The brand is asked for all of them
+  scalemindsetdaily: {api: true, youtube: scalemindsetdaily, facebook: scale-mindset-daily, for: [boxabl, jason-wojo, dr-guillaume-dulude, perplexity-rogan]}
+  pitchroomdaily: {api: false, youtube: pitchroomdaily-d7h, for: [parrot-finance]}
+  getaroomedits.hq: {api: false, youtube: getaroomeditshq, for: [inkitt-candyjar, candyjar-get-a-room]}       # second page: getaroomclips.hq
+  stylitfitcheck.hq: {api: false, youtube: stylitfitcheck, for: [gorka-studio-stylit-ai]}                    # second page: stylitdaily.hq
+  pokepricedaily.hq: {api: false, youtube: pokepricedailyhq, for: [pokemon-clipping]}                    # best of the two on YouTube (657 and 330 views). Second page: tcgpricedetective.hq
+  peptideslabdaily.hq: {api: false, youtube: profitablein2025enn, for: [peptides-academy]}                        # second page: peptidescience.hq
+  "a new cartoon page": {api: false, made: false, for: [studio-organic]}            # Gran explains tech: no page of yours fits her yet
+windows:                        # page: [its own Chrome profile, port]. Where its statistics are recorded when a brand asks for them. A page that is not here: you get a mail instead
+  youtube scalemindsetdaily: [chrome-youtube, 9226]
+  tcgpricedetective.hq: [chrome-brands/pokemon, 9341]
+  lastry-q9u: [chrome-brands/pokemon, 9341]
+  pokepricedaily.hq: [chrome-brands/pokemon-2, 9342]
+  pokepricedailyhq: [chrome-brands/pokemon-2, 9342]
+  stylitfitcheck.hq: [chrome-brands/stylit-1, 9343]
+  stylitfitcheck: [chrome-brands/stylit-1, 9343]
+  stylitdaily.hq: [chrome-brands/stylit-2, 9344]
+  stylitdailyhq: [chrome-brands/stylit-2, 9344]
+  getaroomedits.hq: [chrome-brands/candyjar-1, 9347]
+  getaroomclips.hq: [chrome-brands/candyjar-2, 9348]
+  ventureclipdaily: [chrome-brands/boardroom, 9331]
+  pitchroomdaily: [chrome-brands/startupstage, 9332]
+  pitchroomdaily-d7h: [chrome-brands/startupstage, 9332]
+  startupstagedaily: [chrome-brands/capitalbrief, 9333]
+  founderpitchdaily: [chrome-brands/founderpitch, 9334]
+  dealdeskdailyhq: [chrome-brands/ventureclip, 9335]
+  capitalbriefdailyhq: [chrome-brands/pitchroom, 9336]
+  boardroomdailyhq: [chrome-brands/dealdesk, 9337]
+ready_buffer: 2                 # finished reels waiting for your OK, per picked campaign. More would go stale before you see them.
+max_builds_per_day: 6
+story:
+  headline_max_words: 9
+  teaser_min_gain: 1.0          # a cold open must beat the natural first sentence by this much, else the clip starts where the speaker starts
+  no_teaser: [dr-guillaume-dulude, jason-wojo]       # briefs that forbid cuts which could change the meaning
+mail:
+  preview_height: 960           # approval mails carry a small copy of the reel
+  remind_after_hours: 20        # one reminder per waiting reel
+alerts:
+  viral_views: 25000
+diagnosis:
+  low_views_24h: 400            # on an account that is healthy
+  skip_max: 0.60                # more than this share gone within 3 s = the hook failed. Average brand reel: 0.60 to 0.66
+  hook_watch_s: 5.0             # without a skip number: an average watch below this on a 30 s reel (less on shorter ones) means about 3 of 4 people left at the hook
+  hold_share: 0.35              # people who stay past the hook should see at least this share of the reel, else the middle drags
+  topic_drop: 0.40              # views down this much over the last 5 posts of a campaign
+  dead_views: 50                # this many or fewer, three times in a row, pauses posting to the account for quiet_hours
+  quiet_hours: 72
+  max_recuts: 1                 # second versions per reel. A third try is a new moment, not the same one again
+one_use_per_moment: [boxabl]    # the brief forbids using one moment twice: the loop takes a new moment instead of a second version
+every_minutes: {mail: 5, make: 30, post: 15, drafts: 45, views: 180, learn: 360, health: 240, digest: 1440, shortlist: 60}

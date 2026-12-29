@@ -14,6 +14,9 @@ If YouTube upload fails, the JSON says so and the Claude task uploads that one i
   python scripts/post_next.py            # post one due item (or print {"nothing_due": true})
   python scripts/post_next.py --dry-run  # say what would be posted
   python scripts/post_next.py --force    # ignore the time window (manual run)
+  python scripts/post_next.py --mac      # the loop on the Mac (core/publisher.py): only its own reels, status "mac_approved". Everybody else leaves those alone,
+                                         # so the server, which runs this every 30 minutes, can never post the same reel a second time
+Campaign clips go out only while `posting` is true in config/autopilot.yaml, wherever this runs. Growth Reels have their own switch.
 """
 from __future__ import annotations
 
@@ -58,9 +61,18 @@ def in_window(cfg: dict, now: datetime) -> bool:
     return any(a <= t <= b for a, b in (w.split("-") for w in cfg["schedule"]["windows"]))
 
 
-def posts_today(now: datetime) -> tuple[int, datetime | None]:
-    n, last = 0, None
-    for f in (ROOT / "campaigns").glob("*/posted.csv"):
+def by_hand() -> set[str]:
+    """Campaigns whose page this script does not reach (pages in config/pipeline.yaml, and those you named by mail): you post them on other accounts, they take no room on this one."""
+    pages = (yaml.safe_load((ROOT / "config" / "pipeline.yaml").read_text()) or {}).get("pages") or {}
+    return {c for p in pages.values() if not p.get("api") for c in p.get("for") or []} | set(load(ROOT / "data" / "pages.json", {}))
+
+
+def posts_today(now: datetime, campaign: str | None = None) -> tuple[int, datetime | None]:
+    n, last, hand = 0, None, by_hand()
+    files = [ROOT / "campaigns" / campaign / "posted.csv"] if campaign else list((ROOT / "campaigns").glob("*/posted.csv"))
+    for f in files:
+        if not f.exists() or (not campaign and f.parent.name in hand):
+            continue
         for r in csv.DictReader(open(f, encoding="utf-8")):
             if r["platform"] != "instagram" or not r.get("posted_at"):
                 continue
@@ -79,14 +91,14 @@ class SkipYT(Exception):
     pass
 
 
-def fb_allowed(campaign: str) -> bool:
-    """Campaign rules list the allowed platforms; Facebook is skipped when the list exists and does not name it (Perplexity: IG/YT/TikTok only)."""
+def allowed(campaign: str, platform: str) -> bool:
+    """Campaign rules list the allowed platforms; one is skipped when the list exists and does not name it (Perplexity: no Facebook. CandyJar: no YouTube)."""
     f = ROOT / "campaigns" / campaign / "rules.yaml"
     try:
         pl = (yaml.safe_load(f.read_text()).get("platforms_allowed") or []) if f.exists() else []
     except Exception:  # noqa: BLE001
         pl = []
-    return not pl or any("facebook" in str(x).lower() for x in pl)
+    return not pl or any(platform in str(x).lower() for x in pl)
 
 
 def post_meta(item: dict) -> dict:
@@ -136,20 +148,31 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--force", action="store_true")
     ap.add_argument("--growth-only", action="store_true", help="Mac when Content Rewards runs on the ARM: only our own growth Reels (their files live on the Mac)")
+    ap.add_argument("--mac", action="store_true", help="only the reels of the loop on this Mac")
     a = ap.parse_args()
+    on = bool((yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text()) or {}).get("posting"))
     cfg = yaml.safe_load((ROOT / "config" / "posting.yaml").read_text())
     growth = yaml.safe_load((ROOT / "config" / "growth.yaml").read_text())
     now = datetime.now(timezone.utc)
-    n, last = posts_today(now)
-    if not a.force:
-        if not in_window(cfg, now):
-            print(json.dumps({"nothing_due": True, "why": "outside posting window"})); return 0
-        if n >= cfg["schedule"]["max_posts_per_day_per_account"]:
-            print(json.dumps({"nothing_due": True, "why": f"{n} posts in 24 h"})); return 0
-        if last and now - last < timedelta(minutes=cfg["schedule"]["min_gap_minutes"]):
-            print(json.dumps({"nothing_due": True, "why": "min gap"})); return 0
+    def campaign_due(camp: str) -> bool:
+        if a.force:
+            return True
+        pf = ROOT / "campaigns" / camp / "posted.csv"
+        active_days = len({r["posted_at"][:10] for r in csv.DictReader(open(pf, encoding="utf-8")) if r.get("posted_at")}) if pf.exists() else 0
+        is_new = camp in ("harley-cameron", "harley", "psyopanime") and active_days < 3
+        cap = 2 if is_new else cfg["schedule"]["max_posts_per_day_per_account"]
+        gap = 720 if is_new else cfg["schedule"]["min_gap_minutes"]
+        cn, clast = posts_today(now, camp)
+        if cn >= cap:
+            return False
+        if clast and now - clast < timedelta(minutes=gap):
+            return False
+        return True
+
+    if not a.force and not in_window(cfg, now):
+        print(json.dumps({"nothing_due": True, "why": "outside posting window"})); return 0
     raw = load(STATE / "post_queue.json", [])      # a clip posted with Facebook only (Instagram failed): retry Instagram alone, max 2 times
-    fix = next((x for x in raw if x.get("status") == "posted" and ("instagram" not in x.get("links", {}) or ("facebook" not in x.get("links", {}) and fb_allowed(x.get("campaign", "")))) and x.get("ig_tries", 0) < 3), None)
+    fix = next((x for x in raw if on and bool(x.get("mac")) == a.mac and x.get("status") == "posted" and ("instagram" not in x.get("links", {}) or ("facebook" not in x.get("links", {}) and allowed(x.get("campaign", ""), "facebook"))) and x.get("ig_tries", 0) < 3), None)
     if fix and not a.dry_run:
         fix["ig_tries"] = fix.get("ig_tries", 0) + 1
         miss = "instagram" if "instagram" not in fix.get("links", {}) else "facebook"     # retry the missing platform alone
@@ -172,17 +195,17 @@ def main() -> int:
         posted_ids |= {r["clip_id"] for r in csv.DictReader(open(f, encoding="utf-8"))}
     pq = [x for x in load(STATE / "post_queue.json", []) if x["id"] not in posted_ids]
     gq = [x for x in load(STATE / "growth_queue.json", []) if x["id"] not in posted_ids]
-    item = None if a.growth_only else next(({**x, "kind": "campaign"} for x in pq if x["status"] in ("ready", "approved")), None)
-    if not item and growth.get("enabled"):
+    item = None if a.growth_only or not on else next(({**x, "kind": "campaign"} for x in pq if x["status"] in (("mac_approved",) if a.mac else ("ready", "approved")) and campaign_due(x["campaign"])), None)
+    if not item and growth.get("enabled") and not a.mac and campaign_due("_growth"):
         g = next((x for x in gq if x["status"] == "ready" and ((ROOT / x["file"]).exists() or Path(x["file"]).exists() or x.get("uploaded"))), None)   # growth files live on the Mac: skip them elsewhere
         if g:
             item = {**g, "kind": "growth", "campaign": "_growth",
                     "caption": g.get("caption") or (Path(g["caption_file"]).read_text() if Path(g["caption_file"]).exists() else g["hook"])}
     if not item:
-        print(json.dumps({"nothing_due": True, "why": "queues empty"})); return 0
+        print(json.dumps({"nothing_due": True, "why": "queues empty" if on else "posting is switched off in config/autopilot.yaml"})); return 0
     if a.dry_run:
         print(json.dumps({"would_post": item["id"], "campaign": item["campaign"]})); return 0
-    if item["kind"] == "campaign" and not fb_allowed(item["campaign"]):
+    if item["kind"] == "campaign" and not allowed(item["campaign"], "facebook"):
         item["only"] = "ig"                 # this campaign does not allow Facebook
     links = post_meta(item)
     if not links:                           # the post workflow failed (e.g. Instagram rejected the file): NOT posted. Retry next tick, give up after 2.
@@ -197,16 +220,24 @@ def main() -> int:
         return 1
     yt_failed = False
     acfg = yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text())
-    api = (ROOT / "secrets" / "youtube_token.json").exists() and acfg.get("youtube_api_upload")   # only after Google's audit
+    yt_tokens_dir = ROOT / "secrets" / "yt_tokens"
+    api = ((ROOT / "secrets" / "youtube_token.json").exists() or yt_tokens_dir.exists()) and acfg.get("youtube_api_upload")   # only after Google's audit
     manual = bool(acfg.get("youtube_manual_fallback"))      # owner uploads from the phone; OFF by default (owner wants zero manual work)
     try:
         if not api and not manual:
             raise SkipYT()
         ytc = yt_caption(item)
         title = re.split(r"(?<=[.!?])\s", ytc.strip())[0][:95]
-        r = subprocess.run([str(ROOT / ".venv" / "bin" / "python"),
-                            "scripts/youtube_api_upload.py" if api else "scripts/youtube_upload.py", item["file"], title,
-                            ytc], capture_output=True, text=True, timeout=1200, cwd=ROOT)
+        py_bin = str(ROOT / ".venv" / "bin" / "python") if (ROOT / ".venv" / "bin" / "python").exists() else sys.executable
+        cmd = [py_bin,
+               "scripts/youtube_api_upload.py" if api else "scripts/youtube_upload.py"]
+        if api and yt_tokens_dir.exists():
+            hints = [str(p).lower() for p in (item.get("pages") or [])] + [str(item.get("account") or "").lower()]
+            tok = next((f for f in sorted(yt_tokens_dir.glob("*.json")) if any(h and h.split("-")[0] in f.stem.lower() for h in hints)), None)
+            if tok:
+                cmd += ["--token", str(tok)]
+        cmd += [item["file"], title, ytc]
+        r = subprocess.run(cmd, capture_output=True, text=True, timeout=1200, cwd=ROOT)
         if r.returncode or "youtube.com/shorts/" not in r.stdout:
             raise RuntimeError((r.stderr or r.stdout)[-300:])
         links["youtube"] = r.stdout.strip().splitlines()[-1]

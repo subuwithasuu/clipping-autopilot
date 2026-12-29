@@ -28,6 +28,24 @@ def video_id(u: str) -> str:
     return re.sub(r"\W+", "_", u)[-40:]
 
 
+def folder(url: str, kind: str = "video", pages: int = 40) -> list[str]:
+    """Links of the files in a public Google Drive folder and its subfolders: "video" (by file name) or "doc". [] when it is not public."""
+    import requests
+    out, todo, seen = [], [url], set()
+    while todo and len(seen) < pages:
+        k = re.search(r"/folders/([\w-]+)", todo.pop(0))
+        if not k or k[1] in seen:
+            continue
+        seen.add(k[1])
+        page = requests.get(f"https://drive.google.com/embeddedfolderview?id={k[1]}", timeout=30).text
+        for link, name in re.findall(r'<a href="([^"]+)"[^>]*>.*?flip-entry-title">([^<]*)<', page, re.S):
+            if "/folders/" in link:
+                todo.append(link)
+            elif "/document/d/" in link if kind == "doc" else "/file/d/" in link and re.search(r"\.(mp4|mov|m4v|mkv|webm)$", name.strip(), re.I):
+                out.append(link.split("?")[0])
+    return list(dict.fromkeys(out))
+
+
 PROXY_CAP_BYTES = int(2.3e9 * 0.9)      # IPRoyal plan: ~2.3 GB left, stop at 90% and open a needs-you issue (health.py reads state/proxy_budget.json)
 
 
@@ -73,6 +91,8 @@ def download(url: str, out: Path, seconds: int = 1800, height: int = 720, sectio
             with requests.get(f"https://drive.usercontent.google.com/download?id={fid}&export=download&confirm=t", stream=True, timeout=60) as r:
                 if r.status_code != 200 or "text/html" in r.headers.get("content-type", ""):
                     return f"drive: HTTP {r.status_code} or not public"
+                if int(r.headers.get("content-length") or 0) > 6e9:
+                    return "drive: the file is larger than 6 GB"
                 with open(out, "wb") as f:
                     for ch in r.iter_content(1 << 20):
                         f.write(ch)
@@ -118,3 +138,10 @@ if __name__ == "__main__":
     for u in ("https://www.twitch.tv/videos/123456", "https://rumble.com/v5abc12-title.html", "https://archive.org/details/foo_bar",
               "https://drive.google.com/file/d/1AbC-dEf/view", "https://youtu.be/dQw4w9WgXcQ", "https://x.com/a"):
         print(fetchable(u), video_id(u), u)
+    import requests
+    row = '<div><a href="https://drive.google.com/%s?usp=x" target="_blank"><div><div class="flip-entry-title">%s</div></div></a></div>'
+    web = {"TOP": row % ("drive/folders/SUB", "Raw") + row % ("file/d/PIC/view", "logo.png") + row % ("file/d/ONE/view", "One.MP4"), "SUB": row % ("file/d/TWO/view", "two.mov") + row % ("drive/folders/TOP", "back")}
+    real, requests.get = requests.get, lambda u, timeout: type("R", (), {"text": web[u.split("id=")[1]] + row.replace("%s?usp=x", "document/d/BRIEF/edit").replace("%s", "Brief")})
+    assert folder("https://drive.google.com/drive/folders/TOP?usp=drive_link") == ["https://drive.google.com/file/d/ONE/view", "https://drive.google.com/file/d/TWO/view"]
+    assert folder("https://drive.google.com/drive/folders/TOP", "doc") == ["https://drive.google.com/document/d/BRIEF/edit"]
+    requests.get = real; print("folders ok")

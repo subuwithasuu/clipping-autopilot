@@ -10,8 +10,8 @@ accounts:
 schedule:
   timezone: America/New_York
   windows: ["07:30-09:30", "12:00-14:00", "17:00-19:00"]   # US morning, lunch, after work = 18:00-20:00, 22:30-00:30, 03:30-05:30 IST (18:00-20:00 = owner surely at the Mac)
-  max_posts_per_day_per_account: 3
-  min_gap_minutes: 90
+  max_posts_per_day_per_account: 5   # 1 clip every 4.8 hours per account (parallel across accounts)
+  min_gap_minutes: 288               # 4.8 hours per account
 after_posting:
   - submit each live link in Content Rewards (Submissions)
   - append platform, URL, time, hook style to campaigns/<name>/posted.csv

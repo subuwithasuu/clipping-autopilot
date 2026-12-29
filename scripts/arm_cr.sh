@@ -6,12 +6,10 @@ set -u
 export PATH=/usr/bin:/usr/local/bin:$PATH
 cd ~/clipping-autopilot || exit 1
 exec 9>/tmp/arm_cr.lock; flock -n 9 || exit 0
-H=$(TZ=Asia/Kolkata date +%H%M); { [ "$H" -ge 1630 ] || [ "$H" -lt 430 ]; } || exit 0     # window gate
-git rebase --abort 2>/dev/null; git checkout -q main 2>/dev/null; git checkout -q -- state/ campaigns/ 2>/dev/null; git pull -q --rebase || exit 1   # clean tree: ARM only commits its own results at the end of each run
+# Runs 24/7 for 4.8h posting cadence & <30 min Content Rewards link submission
+git rebase --abort 2>/dev/null; git checkout -q main 2>/dev/null; git checkout -q -- state/ campaigns/ 2>/dev/null; bash scripts/pull.sh || exit 1   # clean tree: ARM only commits its own results at the end of each run
 export CR_STATE=$HOME/cr_state.json
 PY=$HOME/pw/bin/python
-$PY scripts/cr_helper.py drafts --headless
-$PY scripts/post_next.py            # dispatches the cloud post workflow (IG+FB) when a clip is due and inside the US posting window
-[ -f ~/yt_api.env ] && ( set -a; . ~/yt_api.env; set +a; $PY scripts/youtube_backfill.py )   # YouTube Data API upload (owner-pasted OAuth refresh token); no-op unless config youtube_api_backfill: true
-$PY scripts/cr_helper.py submit --headless
-git add state/ campaigns/ && { git diff --cached --quiet || { git -c user.name=arm-cr -c user.email=arm-cr@users.noreply.github.com commit -qm "ARM: Content Rewards state" && git pull -q --rebase --autostash && git push -q; }; }
+[ -f ~/yt_api.env ] && { set -a; . ~/yt_api.env; set +a; }
+$PY scripts/oracle_4h8_runner.py || true
+git add state/ campaigns/ && { git diff --cached --quiet || { git -c user.name=arm-cr -c user.email=arm-cr@users.noreply.github.com commit -qm "ARM: Content Rewards state" && bash scripts/pull.sh && git push -q; }; }

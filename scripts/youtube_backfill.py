@@ -19,9 +19,12 @@ from pathlib import Path
 
 import yaml
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from post_next import allowed, by_hand, yt_caption  # noqa: E402
+from youtube_upload import on_channel  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
-sys.path.insert(0, str(ROOT / "scripts"))
 FIELDS = ["platform", "url", "posted_at", "clip_id", "source_video", "start_s", "end_s", "length_s", "hook_style", "hook_text", "ab_group",
           "music_track", "music_licence", "quality_gate"]
 PY = sys.executable
@@ -34,8 +37,10 @@ def load(p: Path, d):
 
 def uploaded_today() -> int:
     ist = timezone(timedelta(hours=5, minutes=30))
-    day, n = datetime.now(ist).date(), 0
+    day, n, other = datetime.now(ist).date(), 0, by_hand()               # those go to other channels
     for f in (ROOT / "campaigns").glob("*/posted.csv"):
+        if f.parent.name in other:
+            continue
         for r in csv.DictReader(open(f, encoding="utf-8")):
             if r["platform"] == "youtube" and r.get("posted_at") and datetime.fromisoformat(r["posted_at"].replace("Z", "+00:00")).astimezone(ist).date() == day:
                 n += 1
@@ -69,7 +74,8 @@ def main() -> int:
         print("youtube_backfill: no ~/yt_state.json yet"); return 0
     pq = load(STATE / "post_queue.json", [])
     cutoff = datetime.now(timezone.utc) - timedelta(days=14)
-    todo = [x for x in pq if x.get("status") == "posted" and "youtube" not in x.get("links", {}) and x.get("yt_tries", 0) < 2 and x.get("campaign")
+    todo = [x for x in pq if x.get("status") == "posted" and "youtube" not in x.get("links", {}) and x.get("yt_tries", 0) < 2 and x.get("campaign") and x["campaign"] not in by_hand() and allowed(x["campaign"], "youtube")
+            and "youtube" in (x.get("accounts") or ["youtube"])                       # a draft the brand approved for Instagram only: its YouTube link would be refused
             and datetime.fromisoformat(x.get("posted_at", "2000-01-01T00:00:00Z").replace("Z", "+00:00")) > cutoff]
     room = MAX_PER_DAY - uploaded_today()
     if a.record:                       # recover a clip that was published but whose link was missed
@@ -86,12 +92,19 @@ def main() -> int:
             subprocess.run(["gh", "release", "download", "clips", "--pattern", f"{x['id']}.mp4", "--dir", str(wd), "--clobber"], cwd=ROOT, capture_output=True)
         link = ""
         if mp4.exists():
-            title = (x["caption"].strip().split("\n")[0])[:95]
-            r = subprocess.run([PY, "scripts/youtube_api_upload.py" if api else "scripts/youtube_upload.py", str(mp4), title, x["caption"]], capture_output=True, text=True, timeout=1600, cwd=ROOT)
-            out = r.stdout.strip().splitlines()
-            link = out[-1] if r.returncode == 0 and out and "youtube.com/shorts/" in out[-1] else ""
-            if not link and "LOGIN" in (r.stderr + r.stdout):
-                print("youtube_backfill: logged out, stopping (yt-login issue opens)"); break
+            text = yt_caption(x)
+            title = (text.strip().split("\n")[0])[:95]
+            link = on_channel(title) if x.get("yt_tries") else ""        # the last try may have published it and only missed the link (2026-12-06): never upload it twice
+            if not link:
+                r = subprocess.run([PY, "scripts/youtube_api_upload.py" if api else "scripts/youtube_upload.py", str(mp4), title, text], capture_output=True, text=True, timeout=1600, cwd=ROOT)
+                out = r.stdout.strip().splitlines()
+                link = out[-1] if r.returncode == 0 and out and "youtube.com/shorts/" in out[-1] else ""
+                if not link and "LOGIN" in (r.stderr + r.stdout):
+                    print("youtube_backfill: logged out, stopping (yt-login issue opens)"); break
+            for _ in range(0 if link else 9):                     # the step may break off after publishing, and Content Rewards takes the link for 30 minutes only: watch the channel for 3 minutes
+                time.sleep(20)
+                if link := on_channel(title):
+                    break
             x["yt_tries"] = x.get("yt_tries", 0) + 1
             if not link:
                 (STATE / "youtube_problem.txt").write_text(f"{datetime.now(timezone.utc).isoformat()} {x['id']}: {(r.stderr or r.stdout)[-300:]}")

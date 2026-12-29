@@ -74,7 +74,10 @@ def log_gap() -> str:
         return "no previous heartbeat"
     if mins < 45:
         return f"gap {mins:.0f} min (normal)"
-    out = sh(["pmset", "-g", "log"], timeout=60).stdout
+    try:
+        out = sh(["pmset", "-g", "log"], timeout=60).stdout
+    except subprocess.TimeoutExpired:               # slow just after a start: this is only a line for the log, the run goes on
+        return f"gap {mins / 60:.1f} h since last heartbeat"
     since = last.astimezone().strftime("%Y-%m-%d %H:%M")
     slept = [ln for ln in out.splitlines() if re.match(r"\d{4}-\d\d-\d\d \d\d:\d\d", ln) and ln[:16] >= since
              and re.search(r"\bSleep\b|Clamshell Sleep", ln)]
@@ -233,8 +236,8 @@ def mac_done(res: dict, dry: bool = False, test: bool = False) -> str:
 
 
 def git_pull():
-    """Pull without ever leaving a half-done rebase. Mac and ARM both write state/: on a clash keep this Mac's line (-X theirs = the commit being replayed)."""
-    r = sh(["git", "pull", "-q", "--rebase", "-X", "theirs", "--autostash"])
+    """Pull without ever leaving a half-done rebase. Mac and ARM both write state/: pull.sh keeps what each side added."""
+    r = sh(["bash", "scripts/pull.sh"])
     if r.returncode:
         sh(["git", "rebase", "--abort"])
     return r
