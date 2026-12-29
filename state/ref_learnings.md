@@ -1,21 +1,3 @@
-- [script] (ref-ZyjUWYRwIEI) hook > build > climax > chaos > loop
-- [animation] (ref-ZyjUWYRwIEI) easing: power2.out; speed_ramps: Constant stop-motion frame rate; transitions: Hard jump cuts between stop-motion frames; kinetic_type: None
-- [graphics] (ref-ZyjUWYRwIEI) layout: Vertical 9:16 centered tabletop view; type_treatment: Minimal title overlay; palette_mood: Playful and vibrant craft; camera Fixed macro tripod angle; captions Simple bold TikTok caption font
-- [sound] (ref-ZyjUWYRwIEI) music: Upbeat cheerful instrumental background track; sfx: Clay squishing and tiny clinking sounds; voice: None
-- [craft] (ref-ZyjUWYRwIEI) material Clay and miniature props; lighting Bright studio tabletop lighting; stop-motion Authentic handmade claymation frames; depth Shallow depth of field with blurred floral background
-- [hook] (ref-MxODqse-t0w) formula curiosity_gap: Animated face close up with text revealing a lost boy (Instantly establishes high stakes and mystery)
-- [psychology] (ref-MxODqse-t0w) trigger Fear of being lost; curiosity gap How did Google find him?; open loop Will he reunite with family?; payoff At the 45-second mark; retention Fast paced zooming animations; shareable because Incredible true survival story
-- [script] (ref-MxODqse-t0w) hook > problem > journey > climax > resolution > loop
-- [animation] (ref-MxODqse-t0w) easing: ['power2.out', 'back.out']; speed_ramps: Variable 0.5x to 2x cuts; transitions: Whip pans and quick zooms; kinetic_type: Pop-in word-by-word subtitles
-- [graphics] (ref-MxODqse-t0w) layout: Centered vertical 9:16 framing; type_treatment: Bold outlined sans-serif text; palette_mood: Dark mysterious animation style; camera Dynamic virtual camera tracking characters; captions Centered bold white words with yellow highlights
-- [sound] (ref-MxODqse-t0w) music: Suspenseful ambient background track; sfx: Whooshes, pops, and footstep thuds; voice: Deep narrative voiceover delivery
-- [hook] (ref-xfsXNIkHWUY) formula stakes: Clay figures set up in a school scene with a lurking snake. (Immediate visual threat creates high tension.)
-- [psychology] (ref-xfsXNIkHWUY) trigger Fear for children; curiosity gap Will the kids escape?; open loop Snake attacks classroom; payoff Climax at 85%; retention Hand manipulation curiosity; shareable because Nostalgic clay art
-- [script] (ref-xfsXNIkHWUY) hook > escalation > climax > resolution > loop
-- [animation] (ref-xfsXNIkHWUY) easing: ['power2.out']; speed_ramps: ['1x to 2x fast cuts']; transitions: ['Jump cut stop-motion']; kinetic_type: ['Pop-in text']
-- [graphics] (ref-xfsXNIkHWUY) layout: Vertical 9:16 tabletop; type_treatment: Clean sans-serif subtitle; palette_mood: Earthy handmade; camera Fixed top-down macro shot; captions Minimal bottom-third subtitle
-- [sound] (ref-xfsXNIkHWUY) music: Suspenseful orchestral building; sfx: Slithering and clay molding sounds; voice: None, visual storytelling
-- [craft] (ref-xfsXNIkHWUY) material Grey modeling clay; lighting Bright overhead studio light; stop-motion Tactile frame-by-frame; depth Shallow depth of field
 - [hook] (ref-4J2lzlwb0Y4) formula before_after: Starts with casual clothed look transitioning instantly to heavy labor lifting heavy buckets (Immediate contrast between normal appearance and strenuous heavy work sparks instant curiosity)
 - [psychology] (ref-4J2lzlwb0Y4) trigger Awe and disbelief at physical labor intensity; curiosity gap How does lifting heavy buckets build that physique?; open loop Will he show the final shredded physique?; payoff Climax hit at 85% video duration during posing reveal; retention Fast cuts matching heavy impact sound effects; shareable because Inspiring hard work ethic combined with physique transformation
 - [script] (ref-4J2lzlwb0Y4) hook > labor montage > physique reveal > flex payoff > loop
@@ -238,3 +220,21 @@
 - [animation] (ref-uNwnwBrpwSA) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Standard interview speed with sudden zoom punches; transitions: Hard cuts matched to conversational beats; kinetic_type: Word-by-word highlight pop in yellow
 - [graphics] (ref-uNwnwBrpwSA) layout: Centered 9:16 video frame inside blurred vertical pillarbox background; type_treatment: Bold sans-serif with yellow active-word highlight and black outline; palette_mood: High contrast entertainment broadcast feel; camera Locked off wide interview shot with digital zoom punch-ins; captions Centered dual-line kinetic captions with yellow accent color on active words
 - [sound] (ref-uNwnwBrpwSA) music: Low subtle underlying talk-show beat; sfx: Pop on text appearance; voice: Clear conversational podcast dialogue
+- [hook] (ref-Ak7q4oNF28Y) formula curiosity_gap: stick figure on tall brick tower laughing while another struggles (creates immediate contrast and questions motives)
+- [psychology] (ref-Ak7q4oNF28Y) trigger frustration with inaction; curiosity gap why build a wall to destroy it; open loop will the character survive or fail; payoff at final second revelation; retention rapid visual transformation and mystery; shareable because relatable parable about self-reliance
+- [script] (ref-Ak7q4oNF28Y) hook > problem > escalation > turning point > payoff
+- [animation] (ref-Ak7q4oNF28Y) easing: ['power2.inOut', 'back.out']; speed_ramps: subtle slow-mo on impacts; transitions: cut and pan; kinetic_type: word by word pop
+- [graphics] (ref-Ak7q4oNF28Y) layout: vertical centered story frame; type_treatment: bold sans-serif with yellow highlight; palette_mood: warm motivational dusk; camera slow zoom out and vertical pan; captions centered bold pop-up
+- [sound] (ref-Ak7q4oNF28Y) music: ambient cinematic build; sfx: brick breaking pops and whooshes; voice: deep narrative voiceover
+- [hook] (ref-nBNJBK6jr8w) formula mistake_warning: Cutaway of clogged cooker valve with loud hiss (Triggers immediate anxiety over household safety)
+- [psychology] (ref-nBNJBK6jr8w) trigger Fear of sudden danger; curiosity gap Why does pressure build up?; open loop Will it explode right now?; payoff Middle climax at 5 seconds; retention Fast 3D macro zoom cuts; shareable because Relatable everyday kitchen warning
+- [script] (ref-nBNJBK6jr8w) hook > problem > mechanism > climax > warning
+- [animation] (ref-nBNJBK6jr8w) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Fast zoom in on impact; transitions: Hard cuts matched to audio sfx; kinetic_type: Bouncing pop-in text with outline
+- [graphics] (ref-nBNJBK6jr8w) layout: Centered 3D vertical cross-section; type_treatment: Bold sans-serif with red drop shadow; palette_mood: High contrast urgent warning; camera Macro dolly zoom into cooker nozzle; captions Centered highlighted active keywords
+- [sound] (ref-nBNJBK6jr8w) music: Tense low drone riser; sfx: Explosive whistle and steam hiss; voice: Fast-paced Hindi voiceover with urgency
+- [hook] (ref-ZeL_cAC9HDs) formula curiosity_gap: Character walking with an umbrella under heavy rain surrounded by others (Immediate visual contradiction creates instant intrigue)
+- [psychology] (ref-ZeL_cAC9HDs) trigger Empathy and astonishment; curiosity gap Why is it only raining on him?; open loop The umbrella reveal twist; payoff Final frame punchline; retention Visual puzzle tracking; shareable because Clever psychological metaphor
+- [script] (ref-ZeL_cAC9HDs) hook > setup > escalation > twist > payoff > loop
+- [animation] (ref-ZeL_cAC9HDs) easing: ['power2.inOut']; speed_ramps: ['subtle slow motion on reveal']; transitions: ['hard cuts', 'smooth pans']; kinetic_type: ['pop-in captions']
+- [graphics] (ref-ZeL_cAC9HDs) layout: vertical 9:16 centered stick figure; type_treatment: minimal clean sans-serif; palette_mood: melancholic transitioning to bright; camera medium shot with slight zoom pushes; captions minimal bottom-third white text with red highlights
+- [sound] (ref-ZeL_cAC9HDs) music: ambient melancholic piano loop; sfx: rain patter, footsteps; voice: expressive storytelling voiceover

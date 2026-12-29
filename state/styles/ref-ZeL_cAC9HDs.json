@@ -1,0 +1,77 @@
+{
+ "psychology": {
+  "emotional_trigger": "Empathy and astonishment",
+  "curiosity_gap": "Why is it only raining on him?",
+  "open_loop": "The umbrella reveal twist",
+  "payoff_timing": "Final frame punchline",
+  "retention_mechanics": "Visual puzzle tracking",
+  "social_proof": "50M views validation",
+  "shareable_because": "Clever psychological metaphor"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Character walking with an umbrella under heavy rain surrounded by others",
+  "why": "Immediate visual contradiction creates instant intrigue"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut"
+  ],
+  "speed_ramps": [
+   "subtle slow motion on reveal"
+  ],
+  "transitions": [
+   "hard cuts",
+   "smooth pans"
+  ],
+  "kinetic_type": [
+   "pop-in captions"
+  ]
+ },
+ "graphics": {
+  "layout": "vertical 9:16 centered stick figure",
+  "type_treatment": "minimal clean sans-serif",
+  "palette_mood": "melancholic transitioning to bright"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital vector art",
+  "lighting": "flat ambient with spotlighting",
+  "stop_motion_feel": false,
+  "depth": "2.5D parallax layers"
+ },
+ "sound": {
+  "music": "ambient melancholic piano loop",
+  "sfx": "rain patter, footsteps",
+  "voice": "expressive storytelling voiceover"
+ },
+ "script_structure": "hook > setup > escalation > twist > payoff > loop",
+ "camera": "medium shot with slight zoom pushes",
+ "caption_style": "minimal bottom-third white text with red highlights",
+ "id": "ref-ZeL_cAC9HDs",
+ "name": "Stick Figure Plot Twist",
+ "colors": {
+  "bg": "#121824",
+  "accent": "#E53935",
+  "text": "#FFFFFF",
+  "extra": [
+   "#42A5F5",
+   "#9E9E9E",
+   "#FFEB3B"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut"
+ ],
+ "pace": "steady narrative build with sharp punchline cut",
+ "signature": [
+  "minimalist stick figures",
+  "emotional twists",
+  "ambient soundscapes"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/ZeL_cAC9HDs"
+}

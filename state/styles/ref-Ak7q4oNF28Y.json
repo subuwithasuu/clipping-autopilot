@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "frustration with inaction",
+  "curiosity_gap": "why build a wall to destroy it",
+  "open_loop": "will the character survive or fail",
+  "payoff_timing": "at final second revelation",
+  "retention_mechanics": "rapid visual transformation and mystery",
+  "social_proof": "massive views in under two days",
+  "shareable_because": "relatable parable about self-reliance"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "stick figure on tall brick tower laughing while another struggles",
+  "why": "creates immediate contrast and questions motives"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut",
+   "back.out"
+  ],
+  "speed_ramps": "subtle slow-mo on impacts",
+  "transitions": "cut and pan",
+  "kinetic_type": "word by word pop"
+ },
+ "graphics": {
+  "layout": "vertical centered story frame",
+  "type_treatment": "bold sans-serif with yellow highlight",
+  "palette_mood": "warm motivational dusk"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital 3d vector",
+  "lighting": "soft sunset directional",
+  "stop_motion_feel": "smooth vector keyframes",
+  "depth": "multi-plane parallax"
+ },
+ "sound": {
+  "music": "ambient cinematic build",
+  "sfx": "brick breaking pops and whooshes",
+  "voice": "deep narrative voiceover"
+ },
+ "script_structure": "hook > problem > escalation > turning point > payoff",
+ "camera": "slow zoom out and vertical pan",
+ "caption_style": "centered bold pop-up",
+ "id": "ref-Ak7q4oNF28Y",
+ "name": "Waiting For Rain",
+ "colors": {
+  "bg": "#1e293b",
+  "accent": "#f59e0b",
+  "text": "#ffffff",
+  "extra": [
+   "#b45309",
+   "#0ea5e9",
+   "#f8fafc"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.inOut",
+  "back.out"
+ ],
+ "pace": "fast snappy cuts",
+ "signature": [
+  "visual storytelling",
+  "fast pacing",
+  "strong parable"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/Ak7q4oNF28Y"
+}
