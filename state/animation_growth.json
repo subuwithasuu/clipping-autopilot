@@ -1099,15 +1099,14 @@
   "tries": 6
  },
  "https://www.youtube.com/shorts/vwNZPPng43s": {
-  "status": "built",
-  "slug": "bridge_plank_tilt",
-  "score": 7.7,
-  "model": "groq/qwen/qwen3.8-27b"
+  "status": "failed",
+  "why": "nothing moves",
+  "tries": 4
  },
  "https://www.youtube.com/shorts/uD0bG8UbuWk": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 5
+  "why": "nothing moves",
+  "tries": 4
  },
  "https://www.youtube.com/shorts/i_dhT_TWPMg": {
   "status": "failed",
@@ -1116,28 +1115,17 @@
  },
  "https://www.youtube.com/shorts/cXRjMNLIjOI": {
   "status": "failed",
-  "why": "no candidate produced",
+  "why": "no eased entrance found: use expo.out or back.out",
   "tries": 4
  },
  "https://www.youtube.com/shorts/n_KmIZ5KhKI": {
-  "status": "built",
-  "slug": "card_hit_flex",
-  "score": 7.7,
-  "model": "groq/qwen/qwen3.8-27b"
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 4
  },
  "https://www.youtube.com/shorts/Kg5ne4r6VbE": {
   "status": "failed",
-  "why": "no candidate produced",
+  "why": "vision score 6.3 < 7.0: Replace the abstract colored squares and placeholder text in your frames with actual video footage and the transcribed text overlay matching the layout and dual-layer composition seen in the reference",
   "tries": 3
- },
- "https://www.youtube.com/shorts/jbc4s2arkxQ": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 3
- },
- "https://www.youtube.com/shorts/C1KbBLx6u-4": {
-  "status": "failed",
-  "why": "no candidate produced",
-  "tries": 1
  }
 }
