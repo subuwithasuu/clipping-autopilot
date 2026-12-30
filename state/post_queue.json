@@ -289,7 +289,7 @@
   "source": "uu5aORByttg",
   "start": 206.64,
   "created": "2026-12-29T18:00+00:00",
-  "status": "ready",
+  "status": "posted",
   "accounts": [
    "instagram",
    "facebook",
@@ -298,7 +298,11 @@
   "pages": [
    "scalemindsetdaily",
    "scale-mindset-daily"
-  ]
+  ],
+  "posted_at": "2026-12-30T17:31:28Z",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DhlMjihiYbu/"
+  }
  },
  {
   "id": "boxabl-studio-04",

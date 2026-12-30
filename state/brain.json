@@ -1738,6 +1738,14 @@
    "next_action": "animation: fix Incorporate consistent ambient motion in the background plates to unify the 3D foreground elements and live-action envir",
    "to": "produce",
    "done": false
+  },
+  {
+   "at": "2026-12-30T17:33+00:00",
+   "stage": "publish",
+   "result": "posted boxabl-studio-03 (instagram)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
   }
  ],
  "weights": {
