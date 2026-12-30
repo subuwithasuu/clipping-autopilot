@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-29T13:59+00:00",
- "n_recipes": 211,
+ "generated": "2026-12-30T13:07+00:00",
+ "n_recipes": 213,
  "outliers_ranked": 40,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 159.1,
+   "weight": 160.79,
    "example": "Blue pump lifts water into pot"
   },
   {
@@ -75,7 +75,7 @@
   },
   {
    "item": "hard cut",
-   "weight": 17.43
+   "weight": 18.43
   },
   {
    "item": "hard cuts",
@@ -225,8 +225,8 @@
     "weight": 15.07
    },
    {
-    "item": "High view count relative to subscriber base",
-    "weight": 9.5
+    "item": "None visible",
+    "weight": 7.0
    }
   ],
   "shareable_because": [
@@ -244,6 +244,14 @@
    }
   ]
  },
- "rules": [],
- "rules_error": "no vision model: nvidia: 'NoneType' object has no attribute 'strip'; nvidia: HTTP Error 404: Not Found; openrouter: HTTP"
+ "rules": [
+  "Open your animated short with a high-weight curiosity gap hook using an unexplained physical action or transformation within the first secon",
+  "Structure your script using the high-performing narrative arc of hook, action, escalation, climax, and loop to ensure seamless re-watching.",
+  "Employ fast rhythmic hard cuts every 1.5 to 2 seconds to maintain high visual pacing and prevent mid-video drop-off.",
+  "Build your visual format using a vertical 9:16 centered minimalist diorama or split-screen frame to optimize mobile viewing engagement.",
+  "Incorporate open loops and unresolved narrative tension\u2014such as impending structural failure or character survival\u2014that forces viewers to wa",
+  "Trigger emotional fascination and amusement by leveraging rapid physical transformations like clay molding or miniature dioramas.",
+  "Design your retention mechanics around extreme visual contrast and unexpected action sequences that immediately subvert viewer expectations ",
+  "Time your ultimate payoff and loop transition precisely at the end of the clip to artificially inflate your view-duration metrics."
+ ]
 }

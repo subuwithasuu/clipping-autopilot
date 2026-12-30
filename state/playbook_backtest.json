@@ -1021,5 +1021,41 @@
   ],
   "mean_before": null,
   "mean_after": 6.92
+ },
+ {
+  "at": "2026-12-30T13:09+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261222-1036.mp4",
+    "phase": "after",
+    "total": 7.0,
+    "weakest": "motion",
+    "fix": "Integrate consistent background animation or dynamic camera movements across cuts to elevate overall motion and visual engagement."
+   },
+   {
+    "reel": "growth_20261223-1011.mp4",
+    "phase": "after",
+    "total": 7.0,
+    "weakest": "motion",
+    "fix": "Add subtle parallax motion or animated character elements in the background to increase visual engagement and match top-tier viral pacing."
+   },
+   {
+    "reel": "growth_20261226-1008.mp4",
+    "phase": "after",
+    "total": 7.0,
+    "weakest": "composition",
+    "fix": "Remove the distracting dotted grid overlay and better integrate the 3D graphics with the background lighting for a more cohesive look."
+   },
+   {
+    "reel": "growth_20261227-1048.mp4",
+    "phase": "after",
+    "total": 7.25,
+    "weakest": "motion",
+    "fix": "Incorporate consistent ambient motion in the background plates to unify the 3D foreground elements and live-action environments."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 7.06
  }
 ]

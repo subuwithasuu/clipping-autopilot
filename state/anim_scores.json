@@ -1907,5 +1907,77 @@
   },
   "fix": "Integrate custom easing curves and dynamic scaling on the 3D graphic elements to make transitions feel punchy and tied to the beats.",
   "ref": "ref-fDfXaWfLBk1b"
+ },
+ {
+  "id": "growth_20261222-1036",
+  "style": "ref-UHOZRdaz4iQ",
+  "at": "2026-12-30T13:08+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.0,
+  "reasons": {
+   "motion": "Good rhythm with text pop-ins and occasional floating 3D graphic elements, but background video remains mostly static b-roll rather than dynamic kinetic transitions.",
+   "legibility": "Clear sans-serif font with high contrast against dimmed backgrounds, though some bottom caption lines get close to safe zone limits.",
+   "composition": "Decent vertical 9:16 framing with centered text, though occasional overlapping elements and dual captioning lines create visual clutter.",
+   "polish": "Clean typography and consistent color grading, but minor layout jitter between cuts holds back professional finish."
+  },
+  "fix": "Integrate consistent background animation or dynamic camera movements across cuts to elevate overall motion and visual engagement.",
+  "ref": ""
+ },
+ {
+  "id": "growth_20261223-1011",
+  "style": "ref-UjXxWtYbz3c",
+  "at": "2026-12-30T13:08+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.0,
+  "reasons": {
+   "motion": "Text accumulates and fades efficiently, but background visuals and character illustrations lack dynamic movement or transformation.",
+   "legibility": "Large, bold sans-serif text centered on screen with high contrast makes captions extremely easy to read on mobile.",
+   "composition": "Clean vertical 9:16 layout with well-balanced text block, though background video feels somewhat disconnected and generic.",
+   "polish": "Professional finish with consistent typography and clean red accent highlights, though simple in execution."
+  },
+  "fix": "Add subtle parallax motion or animated character elements in the background to increase visual engagement and match top-tier viral pacing.",
+  "ref": "ref-UjXxWtYbz3c"
+ },
+ {
+  "id": "growth_20261226-1008",
+  "style": "ref-Dd5k6mwToFt",
+  "at": "2026-12-30T13:08+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 6.0,
+  "polish": 7.0,
+  "total": 7.0,
+  "reasons": {
+   "motion": "Good pace with frequent cuts matching the voiceover and dynamic 3D graphic elements appearing across frames.",
+   "legibility": "Main headline text is large, bold, and high-contrast, though bottom captions are a bit small and low in safe areas.",
+   "composition": "Backgrounds feel a bit disconnected from the 3D overlay assets, resulting in a slightly floating or random collage look.",
+   "polish": "Consistent font choices and color grading, but minor visual clutter from the dotted grid overlays across the video."
+  },
+  "fix": "Remove the distracting dotted grid overlay and better integrate the 3D graphics with the background lighting for a more cohesive look.",
+  "ref": "ref-Dd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261227-1048",
+  "style": "ref-fDfXaWfLBk1b",
+  "at": "2026-12-30T13:09+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.25,
+  "reasons": {
+   "motion": "Good use of 3D floating icons and character elements that shift between frames, keeping visual momentum high.",
+   "legibility": "Clear sans-serif captions with yellow keyword highlights against dark background boxes, easily readable on mobile.",
+   "composition": "Balanced vertical layout with central graphic elements and lower-third captions, though backgrounds feel a bit stock-heavy.",
+   "polish": "Clean masking and consistent typography throughout, but some cuts between background scenes feel slightly disconnected."
+  },
+  "fix": "Incorporate consistent ambient motion in the background plates to unify the 3D foreground elements and live-action environments.",
+  "ref": "ref-fDfXaWfLBk1b"
  }
 ]

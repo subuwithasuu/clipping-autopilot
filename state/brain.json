@@ -1706,6 +1706,38 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": false
+  },
+  {
+   "at": "2026-12-30T13:08+00:00",
+   "stage": "score",
+   "result": "growth_20261222-1036 animation score 7.0/10 (weakest: motion)",
+   "next_action": "animation: fix Integrate consistent background animation or dynamic camera movements across cuts to elevate overall motion and visual e",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-30T13:08+00:00",
+   "stage": "score",
+   "result": "growth_20261223-1011 animation score 7.0/10 (weakest: motion)",
+   "next_action": "animation: fix Add subtle parallax motion or animated character elements in the background to increase visual engagement and match top-",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-30T13:08+00:00",
+   "stage": "score",
+   "result": "growth_20261226-1008 animation score 7.0/10 (weakest: composition)",
+   "next_action": "animation: fix Remove the distracting dotted grid overlay and better integrate the 3D graphics with the background lighting for a more ",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-30T13:09+00:00",
+   "stage": "score",
+   "result": "growth_20261227-1048 animation score 7.25/10 (weakest: motion)",
+   "next_action": "animation: fix Incorporate consistent ambient motion in the background plates to unify the 3D foreground elements and live-action envir",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
@@ -1722,9 +1754,9 @@
   "ref-fDetbkyuOUL8": 1.1,
   "ref-DfXWSw-B7du": 0.89,
   "ref-fDd5k6mwToFt": 0.98,
-  "ref-UHOZRdaz4iQ": 0.95,
+  "ref-UHOZRdaz4iQ": 0.96,
   "ref-UjXxWtYbz3c": 1.0,
   "ref-Dd5k6mwToFt": 1.01,
-  "ref-fDfXaWfLBk1b": 0.94
+  "ref-fDfXaWfLBk1b": 0.96
  }
 }
