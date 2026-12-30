@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "melancholic curiosity",
+  "curiosity_gap": "how can someone fall for 11 years",
+  "open_loop": "will he ever hit the ground",
+  "payoff_timing": "late climax resolution",
+  "retention_mechanics": "visual progression of time",
+  "social_proof": "high view velocity",
+  "shareable_because": "unique surreal metaphor"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "character falling through sky with bold text overlay",
+  "why": "defies physics and logic immediately"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power1.inOut"
+  ],
+  "speed_ramps": "subtle slow-mo on impact frames",
+  "transitions": "smooth crossfades and pans",
+  "kinetic_type": "fade up with slight scale"
+ },
+ "graphics": {
+  "layout": "vertical 9:16 centered character focus",
+  "type_treatment": "clean sans serif with drop shadow",
+  "palette_mood": "muted nostalgic drama"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital illustration",
+  "lighting": "soft directional daylight",
+  "stop_motion_feel": "none",
+  "depth": "multi-plane parallax layers"
+ },
+ "sound": {
+  "music": "ambient melancholic piano",
+  "sfx": "whooshes and soft impacts",
+  "voice": "warm emotive narration"
+ },
+ "script_structure": "hook > backstory > escalation > climax > loop",
+ "camera": "slow vertical tracking shot",
+ "caption_style": "centered bottom two-line subtitle",
+ "id": "ref-hP25MbmuBAQ",
+ "name": "Endless Fall Story",
+ "colors": {
+  "bg": "#3c3b2c",
+  "accent": "#dfdbae",
+  "text": "#ffffff",
+  "extra": [
+   "#51624c",
+   "#1d2218",
+   "#c8c39d"
+  ]
+ },
+ "fonts": {
+  "head": "Cinzel",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power1.inOut"
+ ],
+ "pace": "moderate deliberate cuts",
+ "signature": [
+  "surreal premise",
+  "emotional depth",
+  "looping narrative"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/hP25MbmuBAQ"
+}

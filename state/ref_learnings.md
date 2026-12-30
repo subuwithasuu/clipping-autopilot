@@ -1,9 +1,3 @@
-- [hook] (ref-K6hbQJ_oHwY) formula number_promise: Host speaks while the first item of a numbered list pops onto screen (Numbers immediately signal a structured, bite-sized value list)
-- [psychology] (ref-K6hbQJ_oHwY) trigger Desire for simple, actionable fitness guidance; curiosity gap What are all five essential steps?; open loop Revealing items one by one on screen; payoff Delivered progressively over 10 seconds; retention Numbered list revealing sequentially to hold attention; shareable because Provides a concise blueprint others can save
-- [script] (ref-K6hbQJ_oHwY) hook > list item 1 > list item 2 > list item 3 > list item 4 > list item 5 > loop
-- [animation] (ref-K6hbQJ_oHwY) easing: ['power2.out']; speed_ramps: ['standard conversational pacing']; transitions: ['instant reveal per list item']; kinetic_type: ['pop-in and glow highlight']
-- [graphics] (ref-K6hbQJ_oHwY) layout: Centered speaker with overlayed text list on the left-center; type_treatment: Bold sans-serif with contrasting highlight colors; palette_mood: Energetic fitness coaching aesthetic; camera Static medium shot with slight punch-in framing; captions Large yellow title with sequential red list items
-- [sound] (ref-K6hbQJ_oHwY) music: Upbeat workout instrumental loop; sfx: Subtle pop sound on each list item appearance; voice: Clear, energetic male voiceover with close mic
 - [hook] (ref-lW_Y4AAh1K0) formula curiosity_gap: Bold red text 'REALITY OF LIFE' appears over a blurry background with a plate of white cubes (Establishes a philosophical and shocking premise instantly, making viewers pause to investigate)
 - [psychology] (ref-lW_Y4AAh1K0) trigger Shock and disillusionment; curiosity gap What is the hidden truth behind everyday things?; open loop Will the next comparison reveal something disturbing?; payoff Quick 2-second cuts providing immediate visual contrast; retention Fast-paced compilation of bizarre and jarring footage; shareable because Viewers want to make their friends question reality too
 - [script] (ref-lW_Y4AAh1K0) hook > comparison 1 > comparison 2 > loop
@@ -238,3 +232,9 @@
 - [animation] (ref-TELhzJRzqRc) easing: ['power2.inOut']; speed_ramps: ['1x to 2x quick cuts']; transitions: ['instant hard cuts', 'parallax pan']; kinetic_type: ['static banner text', 'fade in headers']
 - [graphics] (ref-TELhzJRzqRc) layout: stacked vertical triple-box with central focus; type_treatment: bold sans-serif title with emoji accent; palette_mood: grayscale noir with high contrast; camera static center frame with animated side panels; captions minimalist white text inside rounded pill container
 - [sound] (ref-TELhzJRzqRc) music: phonk bass boost loop; sfx: cash register ding; voice: none
+- [hook] (ref-hP25MbmuBAQ) formula curiosity_gap: character falling through sky with bold text overlay (defies physics and logic immediately)
+- [psychology] (ref-hP25MbmuBAQ) trigger melancholic curiosity; curiosity gap how can someone fall for 11 years; open loop will he ever hit the ground; payoff late climax resolution; retention visual progression of time; shareable because unique surreal metaphor
+- [script] (ref-hP25MbmuBAQ) hook > backstory > escalation > climax > loop
+- [animation] (ref-hP25MbmuBAQ) easing: ['power2.out', 'power1.inOut']; speed_ramps: subtle slow-mo on impact frames; transitions: smooth crossfades and pans; kinetic_type: fade up with slight scale
+- [graphics] (ref-hP25MbmuBAQ) layout: vertical 9:16 centered character focus; type_treatment: clean sans serif with drop shadow; palette_mood: muted nostalgic drama; camera slow vertical tracking shot; captions centered bottom two-line subtitle
+- [sound] (ref-hP25MbmuBAQ) music: ambient melancholic piano; sfx: whooshes and soft impacts; voice: warm emotive narration
