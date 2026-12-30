@@ -70,5 +70,23 @@
   "hook_style": "contrarian_truth",
   "formula": "",
   "length": 29
+ },
+ "boxabl-uu5aorbyttg-13": {
+  "hours": 43.5,
+  "watch_ratio": 0.2,
+  "views_per_h": 3.03,
+  "look": "",
+  "hook_style": "hidden_leverage",
+  "formula": "",
+  "length": 41
+ },
+ "boxabl-studio-01": {
+  "hours": 9.9,
+  "watch_ratio": -0.042,
+  "views_per_h": 0.2,
+  "look": "",
+  "hook_style": "studio_batch",
+  "formula": "",
+  "length": -87
  }
 }

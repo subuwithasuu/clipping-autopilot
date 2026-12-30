@@ -1652,7 +1652,8 @@
    "result": "posted boxabl-uu5aorbyttg-13 (instagram)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-29T23:07+00:00",
@@ -1660,6 +1661,15 @@
    "result": "posted boxabl-studio-01 (instagram)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
+   "done": true,
+   "closed_by": "unknown"
+  },
+  {
+   "at": "2026-12-30T09:02+00:00",
+   "stage": "early_signals",
+   "result": "10 clips, median watch 18%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
    "done": false
   }
  ],
