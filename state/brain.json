@@ -1,14 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-10T05:22+00:00",
-   "stage": "skip",
-   "result": "growth reel built nothing (run 48478421928)",
-   "next_action": "diagnose read the job summary",
-   "to": "diagnose",
-   "done": false
-  },
-  {
    "at": "2026-12-10T05:27+00:00",
    "stage": "score",
    "result": "growth_20261210-0524 animation score 6.5/10 (weakest: motion)",
@@ -1743,6 +1735,14 @@
    "at": "2026-12-30T17:33+00:00",
    "stage": "publish",
    "result": "posted boxabl-studio-03 (instagram)",
+   "next_action": "early_signals: measure retention at 6-48 h",
+   "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2026-12-30T22:33+00:00",
+   "stage": "publish",
+   "result": "posted boxabl-studio-04 (instagram)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
    "done": false
