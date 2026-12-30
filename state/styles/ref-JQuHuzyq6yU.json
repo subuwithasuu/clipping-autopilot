@@ -1,0 +1,65 @@
+{
+ "psychology": {
+  "emotional_trigger": "disorientation",
+  "curiosity_gap": "how is that body part possible",
+  "open_loop": "matching limbs correctly",
+  "payoff_timing": "5 seconds",
+  "retention_mechanics": "fast visual confusion",
+  "social_proof": "high replay value",
+  "shareable_because": "mind-bending visual trick"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "skeleton graphic at bottom, eerie text overlay, strange foot and hand alignment in center frame",
+  "why": "creates instant visual paradox that forces the viewer to pause and figure out what is wrong"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "constant",
+  "transitions": "hard cut",
+  "kinetic_type": "static header with subtle pulse"
+ },
+ "graphics": {
+  "layout": "vertical tripartite container with rounded central frame and bottom skeleton element",
+  "type_treatment": "clean sans-serif in high contrast boxes",
+  "palette_mood": "dark eerie cinematic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "natural room lighting with desaturated grade",
+  "stop_motion_feel": "none",
+  "depth": "multi-layer stacked frame elements"
+ },
+ "sound": {
+  "music": "phonk bass remix",
+  "sfx": "subtle whoosh",
+  "voice": "none"
+ },
+ "script_structure": "hook > visual puzzle > loop",
+ "camera": "static tripod shot with staged foreground framing",
+ "caption_style": "minimal boxed subtitle",
+ "id": "ref-JQuHuzyq6yU",
+ "name": "Body Betrayal Illusion",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FF0000",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1A1A1A",
+   "#888888"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": "power2.out",
+ "pace": "rapid snappy loop",
+ "signature": [
+  "dark aesthetic",
+  "visual illusion",
+  "looping rhythm"
+ ],
+ "source": "reference reel state/refs/JQuHuzyq6yU"
+}

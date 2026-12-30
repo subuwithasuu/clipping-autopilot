@@ -1,15 +1,3 @@
-- [hook] (ref-4J2lzlwb0Y4) formula before_after: Starts with casual clothed look transitioning instantly to heavy labor lifting heavy buckets (Immediate contrast between normal appearance and strenuous heavy work sparks instant curiosity)
-- [psychology] (ref-4J2lzlwb0Y4) trigger Awe and disbelief at physical labor intensity; curiosity gap How does lifting heavy buckets build that physique?; open loop Will he show the final shredded physique?; payoff Climax hit at 85% video duration during posing reveal; retention Fast cuts matching heavy impact sound effects; shareable because Inspiring hard work ethic combined with physique transformation
-- [script] (ref-4J2lzlwb0Y4) hook > labor montage > physique reveal > flex payoff > loop
-- [animation] (ref-4J2lzlwb0Y4) easing: ['power2.out', 'power3.inOut']; speed_ramps: ['0.5x to 2.5x during lifts']; transitions: ['Hard cuts on beat', 'Match cuts on movement']; kinetic_type: Pop-in center aligned single word captions
-- [graphics] (ref-4J2lzlwb0Y4) layout: Centered vertical framing with minimal UI obstruction; type_treatment: Bold sans-serif white text with subtle black drop shadow; palette_mood: Gritty, industrial, raw, high contrast; camera Handheld stabilization with sharp whip pans and push-ins; captions Centered single words flashing sequentially in bold white
-- [sound] (ref-4J2lzlwb0Y4) music: Phonk beat with heavy bass drops; sfx: Metallic clangs, heavy thuds, whooshes on cuts; voice: None (purely visual storytelling with music and sfx)
-- [hook] (ref-4kFNw0BlnNI) formula curiosity_gap: Comedian speaking into microphone with bold animated captions (Immediate visual text and engaging speaker setup)
-- [psychology] (ref-4kFNw0BlnNI) trigger Amusement; curiosity gap Where is this joke going?; open loop Unfinished punchline setup; payoff Rapid comedic delivery; retention Quick word-by-word kinetic captions; shareable because Relatable witty humor
-- [script] (ref-4kFNw0BlnNI) hook > setup > punchline > loop
-- [animation] (ref-4kFNw0BlnNI) easing: ['power2.out']; speed_ramps: ['standard live speed']; transitions: ['hard cuts']; kinetic_type: ['word pop highlight']
-- [graphics] (ref-4kFNw0BlnNI) layout: Centered boxed video with blurred background; type_treatment: Bold outlined sans-serif with yellow accent; palette_mood: Monochrome contrast with yellow pop; camera stationary centered medium shot; captions centered word-by-word highlight
-- [sound] (ref-4kFNw0BlnNI) music: subtle background track; sfx: none; voice: clear standup microphone recording
 - [hook] (ref-K6hbQJ_oHwY) formula number_promise: Host speaks while the first item of a numbered list pops onto screen (Numbers immediately signal a structured, bite-sized value list)
 - [psychology] (ref-K6hbQJ_oHwY) trigger Desire for simple, actionable fitness guidance; curiosity gap What are all five essential steps?; open loop Revealing items one by one on screen; payoff Delivered progressively over 10 seconds; retention Numbered list revealing sequentially to hold attention; shareable because Provides a concise blueprint others can save
 - [script] (ref-K6hbQJ_oHwY) hook > list item 1 > list item 2 > list item 3 > list item 4 > list item 5 > loop
@@ -238,3 +226,15 @@
 - [animation] (ref-ZeL_cAC9HDs) easing: ['power2.inOut']; speed_ramps: ['subtle slow motion on reveal']; transitions: ['hard cuts', 'smooth pans']; kinetic_type: ['pop-in captions']
 - [graphics] (ref-ZeL_cAC9HDs) layout: vertical 9:16 centered stick figure; type_treatment: minimal clean sans-serif; palette_mood: melancholic transitioning to bright; camera medium shot with slight zoom pushes; captions minimal bottom-third white text with red highlights
 - [sound] (ref-ZeL_cAC9HDs) music: ambient melancholic piano loop; sfx: rain patter, footsteps; voice: expressive storytelling voiceover
+- [hook] (ref-JQuHuzyq6yU) formula curiosity_gap: skeleton graphic at bottom, eerie text overlay, strange foot and hand alignment in center frame (creates instant visual paradox that forces the viewer to pause and figure out what is wrong)
+- [psychology] (ref-JQuHuzyq6yU) trigger disorientation; curiosity gap how is that body part possible; open loop matching limbs correctly; payoff 5 seconds; retention fast visual confusion; shareable because mind-bending visual trick
+- [script] (ref-JQuHuzyq6yU) hook > visual puzzle > loop
+- [animation] (ref-JQuHuzyq6yU) easing: power2.out; speed_ramps: constant; transitions: hard cut; kinetic_type: static header with subtle pulse
+- [graphics] (ref-JQuHuzyq6yU) layout: vertical tripartite container with rounded central frame and bottom skeleton element; type_treatment: clean sans-serif in high contrast boxes; palette_mood: dark eerie cinematic; camera static tripod shot with staged foreground framing; captions minimal boxed subtitle
+- [sound] (ref-JQuHuzyq6yU) music: phonk bass remix; sfx: subtle whoosh; voice: none
+- [hook] (ref-TELhzJRzqRc) formula number_promise: Title banner appears stating Rich In Just One Minute with black and white imagery (promises an impossible shortcut to wealth that instantly grabs attention)
+- [psychology] (ref-TELhzJRzqRc) trigger greed and aspiration; curiosity gap how does one get rich instantly; open loop will the character actually keep the money; payoff at the 5 second mark; retention rapid visual transformation of the environment; shareable because relatable daydream about sudden financial freedom
+- [script] (ref-TELhzJRzqRc) hook > transformation > reveal > loop
+- [animation] (ref-TELhzJRzqRc) easing: ['power2.inOut']; speed_ramps: ['1x to 2x quick cuts']; transitions: ['instant hard cuts', 'parallax pan']; kinetic_type: ['static banner text', 'fade in headers']
+- [graphics] (ref-TELhzJRzqRc) layout: stacked vertical triple-box with central focus; type_treatment: bold sans-serif title with emoji accent; palette_mood: grayscale noir with high contrast; camera static center frame with animated side panels; captions minimalist white text inside rounded pill container
+- [sound] (ref-TELhzJRzqRc) music: phonk bass boost loop; sfx: cash register ding; voice: none

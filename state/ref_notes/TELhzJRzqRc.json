@@ -1,0 +1,45 @@
+{
+ "src": "state/refs/TELhzJRzqRc",
+ "name": "Wealth Transformation Metaphor",
+ "notes": {
+  "hook_by_second": [
+   "0s: title card drops",
+   "1s: monochrome person at ATM",
+   "2s: doorway fills with cash",
+   "3s: room overflows with money",
+   "4s: workers gathering bills"
+  ],
+  "script_lines": [
+   "Rich in just one minute",
+   "Subscribe now or stay unsuccessful"
+  ],
+  "cut_times": [
+   "0.0s",
+   "1.5s",
+   "3.0s",
+   "4.5s"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFFFFF",
+   "#222222",
+   "#666666",
+   "#CCCCCC"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax slide",
+   "hard cut"
+  ],
+  "kinetic_text": "static container with sharp appearance",
+  "sfx_and_music": "heavy bass beat with subtle chime",
+  "why_viral": "taps into universal fantasy of instant wealth using striking monochrome visuals"
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "Title banner appears stating Rich In Just One Minute with black and white imagery",
+  "why": "promises an impossible shortcut to wealth that instantly grabs attention"
+ },
+ "script_structure": "hook > transformation > reveal > loop",
+ "transcript": ""
+}

@@ -1,0 +1,41 @@
+{
+ "src": "state/refs/JQuHuzyq6yU",
+ "name": "Body Betrayal Illusion",
+ "notes": {
+  "hook_by_second": [
+   "0s: text banner appears",
+   "1s: skeleton graphic pulses",
+   "2s: central video plays",
+   "3s: viewer notices hand-foot mismatch",
+   "4s: beat drops"
+  ],
+  "script_lines": [
+   "When Your Body Betrays You",
+   "Subscribe now or stay unsuccessful and ordinary"
+  ],
+  "cut_times": [
+   "0.0s",
+   "5.0s"
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFFFFF",
+   "#1A1A1A",
+   "#FF0000"
+  ],
+  "motion_types": [
+   "static overlay",
+   "video playback"
+  ],
+  "kinetic_text": "fade in with solid box background",
+  "sfx_and_music": "heavy bass phonk beat drop",
+  "why_viral": "exploits human brain's facial and body recognition glitch for instant confusion and high watch time"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "skeleton graphic at bottom, eerie text overlay, strange foot and hand alignment in center frame",
+  "why": "creates instant visual paradox that forces the viewer to pause and figure out what is wrong"
+ },
+ "script_structure": "hook > visual puzzle > loop",
+ "transcript": ""
+}

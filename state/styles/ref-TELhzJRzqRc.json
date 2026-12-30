@@ -1,0 +1,78 @@
+{
+ "psychology": {
+  "emotional_trigger": "greed and aspiration",
+  "curiosity_gap": "how does one get rich instantly",
+  "open_loop": "will the character actually keep the money",
+  "payoff_timing": "at the 5 second mark",
+  "retention_mechanics": "rapid visual transformation of the environment",
+  "social_proof": "implied universal desire for wealth",
+  "shareable_because": "relatable daydream about sudden financial freedom"
+ },
+ "hook": {
+  "formula": "number_promise",
+  "first_3s": "Title banner appears stating Rich In Just One Minute with black and white imagery",
+  "why": "promises an impossible shortcut to wealth that instantly grabs attention"
+ },
+ "animation": {
+  "easing": [
+   "power2.inOut"
+  ],
+  "speed_ramps": [
+   "1x to 2x quick cuts"
+  ],
+  "transitions": [
+   "instant hard cuts",
+   "parallax pan"
+  ],
+  "kinetic_type": [
+   "static banner text",
+   "fade in headers"
+  ]
+ },
+ "graphics": {
+  "layout": "stacked vertical triple-box with central focus",
+  "type_treatment": "bold sans-serif title with emoji accent",
+  "palette_mood": "grayscale noir with high contrast"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video collage",
+  "lighting": "high contrast monochrome",
+  "stop_motion_feel": "false",
+  "depth": "multi-layer parallax depth"
+ },
+ "sound": {
+  "music": "phonk bass boost loop",
+  "sfx": "cash register ding",
+  "voice": "none"
+ },
+ "script_structure": "hook > transformation > reveal > loop",
+ "camera": "static center frame with animated side panels",
+ "caption_style": "minimalist white text inside rounded pill container",
+ "id": "ref-TELhzJRzqRc",
+ "name": "Wealth Transformation Metaphor",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FFFFFF",
+  "text": "#FFFFFF",
+  "extra": [
+   "#111111",
+   "#CCCCCC",
+   "#888888"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.inOut"
+ ],
+ "pace": "fast, aggressive beat matching",
+ "signature": [
+  "Subscribe now or stay unsuccessful",
+  "Rich in just one minute",
+  "Visual wealth metaphor"
+ ],
+ "source": "reference reel state/refs/TELhzJRzqRc"
+}
