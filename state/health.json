@@ -1,6 +1,28 @@
 {
- "checked": "2026-12-30T06:09+00:00",
+ "checked": "2026-12-30T13:01+00:00",
  "where": "github",
- "ok": true,
- "issues": []
+ "ok": false,
+ "issues": [
+  {
+   "id": "growth-stalled",
+   "who": "you",
+   "title": "No new growth Reel for 3 days",
+   "detail": "the cloud workflow growth-reel.yml keeps skipping (LLM quota, fact check or QC)",
+   "fix": "Open Actions > Growth reel and read the last run's warning; usually free LLM quota, it recovers by itself."
+  },
+  {
+   "id": "metrics-errors",
+   "who": "auto",
+   "title": "9 views lookups failed",
+   "detail": "[{\"platform\": \"instagram\", \"clip_id\": \"parrot_draft_1a6f499c\", \"error\": \"post not found on our Instagram account\"}, {\"platform\": \"instagram\", \"clip_id\": \"parrot_draft_aea78059\", \"error\": \"post not found on our Instagram account\"}, {\"platform\": \"instagram\", \"clip_id\": \"parrot_draft_3a81a975\", \"error\"",
+   "fix": "Check scripts/metrics.py against the API error"
+  },
+  {
+   "id": "scout-stale",
+   "who": "you",
+   "title": "Campaign scout has not produced a ranking for over 36 hours",
+   "detail": "newest ranking is 37 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
+   "fix": "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked"
+  }
+ ]
 }
