@@ -82,6 +82,10 @@ with tempfile.TemporaryDirectory() as t:
     q = [{"id": i, "campaign": c, "status": "asked"} for i, c in (("x", "boxabl"), ("y", "pokemon"), ("z", "parrot"))]; said = Y.apply(q, ["x", "y", "z"], {1: (True, ""), 2: (True, ""), 3: (True, "")}); Y.ROOT = keep
     assert [x.get("channels") for x in q] == [["a"], ["c"], None] and q[1]["youtube"] == "ready" and "sign in" in said[1] and "sign in" not in said[0] and "no YouTube channel" in said[2], (q, said)
 
+# the question itself says when a channel still needs the owner's sign-in
+Y.youtube = lambda: {"a": {"campaigns": ["boxabl"]}, "c": {"campaigns": ["pokemon"], "new": True}}
+assert "sign in" in " ".join(Y.key_note([{"id": "y", "campaign": "pokemon"}], [])) and Y.key_note([{"id": "x", "campaign": "boxabl"}], []) == []
+
 # the writer: the two good Gemini models, then the big free ones, the small one only at the very end
 used = []
 def one(client, parts, schema, models, heat): used.append(models[0]); return [{"n": 1}] if models[0].endswith("lite") else None

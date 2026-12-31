@@ -77,13 +77,19 @@ def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]]) 
     return lines
 
 
+def key_note(reels: list[dict], queue: list[dict]) -> list[str]:
+    """A yes alone does not post on a channel without a key: say it in the question."""
+    shut = sorted({c for x in reels if (c := (x.get("channels") or [channel_for(x["campaign"], queue)])[0]) and youtube().get(c, {}).get("new")})
+    return [f"**{c}** has no key yet: they go out by themselves as soon as you sign in to that channel once. Your yes is kept until then." for c in shut] + [""] * bool(shut)
+
+
 def ask(ids: list[str]) -> None:
     queue = {x["id"]: x for x in json.loads(QUEUE.read_text())}; asks = json.loads(ASKED.read_text()) if ASKED.exists() else {}
     files = [str(ROOT / "work" / "recipes" / f"{i}.mp4") for i in ids]
     if files := [f for f in files if Path(f).exists()]:                 # made elsewhere = already there
         gh("release", "upload", "clips", *files, "--clobber")
     url, pics, name = f"https://github.com/{REPO}/releases/download/clips", f"https://raw.githubusercontent.com/{REPO}/main/state/previews", ", ".join(sorted({queue[i]["campaign"] for i in ids}))
-    body = [f"@{OWNER} {len(ids)} new reel{'s' * (len(ids) > 1)} for {name}. Answer this mail:", "", "- `yes` = post all", "- `yes 1` = only number 1", "- `no 2 the text is too small` = not this one, and why", ""]
+    body = [f"@{OWNER} {len(ids)} new reel{'s' * (len(ids) > 1)} for {name}. Answer this mail:", "", "- `yes` = post all", "- `yes 1` = only number 1", "- `no 2 the text is too small` = not this one, and why", "", *key_note([queue[i] for i in ids], list(queue.values()))]
     for k, i in enumerate(ids, 1):
         body += [f"### {k}. {queue[i]['title']}", f"[Watch the reel]({url}/{i}.mp4)", "", f"![pictures from the reel]({pics}/{i}.jpg)", ""]
     subprocess.run(["gh", "label", "create", LABEL, "-R", REPO, "--color", "FBCA04", "--description", "the owner says yes or no", "--force"], capture_output=True)

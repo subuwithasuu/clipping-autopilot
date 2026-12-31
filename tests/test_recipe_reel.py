@@ -32,6 +32,11 @@ early, late = w.page(0), w.page(9); assert early.getpixel((60, 250))[3] < 200 an
 assert B.font(50).getname()[0] == "TikTok Sans" and B.Words({"headline": ["a"]}, []) and B.font(50).getname()[0] == "Montserrat"
 assert "eq=" in B.look({}) and "unsharp" in B.look({}) and B.look({"plain": True}) == ""
 
+# the number of a place never covers a letter of the card's name ("yranitar", 31 Dec)
+ink = lambda im: sum(p[3] > 200 and max(p[:3]) < 60 for p in im.getdata())  # noqa: E731
+box = lambda name: B.Words({"headline": ["a"], "box": True, "board": {"boxes": [{"n": 1, "name": name, "steps": [[0, "$870"]]}]}}, []).price(0, 0, 194, True)  # noqa: E731
+assert abs(ink(box("Tyranitar")) - ink(box("")) - ink(B.fit("Tyranitar", 38, 170, fill=B.BLACK, key=B.BLACK))) < 25, (ink(box("Tyranitar")), ink(box("")))
+
 for f in sorted((R / "campaigns").glob("*/reels/*.yaml")):
     o, rule = yaml.safe_load(f.read_text()), yaml.safe_load((f.parent.parent / "rules.yaml").read_text())
     text, sec, clip = f"{o['title']} {o['caption']}", B.lengths(o["shots"])[-1][1], rule.get("clip", {})

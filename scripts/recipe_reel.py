@@ -229,12 +229,13 @@ class Words:
         b = self.o["board"]["boxes"][i]; return b["name"] if k >= 0 or "n" not in b else ""
 
     def price(self, i: int, k: int, wide: int, live: bool) -> Image.Image:
-        b = self.o["board"]["boxes"][i]; im = Image.new("RGBA", (wide, 150)); d = ImageDraw.Draw(im)
-        d.rounded_rectangle((0, 10, wide - 1, 149), 14, fill=(*WHITE, 255 if k >= 0 else 150), outline=(46, 224, 60, 255) if live else None, width=7 if live else 0)
-        for text, size, y in ((self.label(i, k), 38, 22), (b["steps"][k][1] if k >= 0 else "?", 70, 56 if k >= 0 else 36)):
+        b = self.o["board"]["boxes"][i]; up = 26 if "n" in b else 0          # the place number sits on the upper edge, never on a letter
+        im = Image.new("RGBA", (wide, 150 + up)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((0, 10 + up // 2, wide - 1, 149 + up), 14, fill=(*WHITE, 255 if k >= 0 else 150), outline=(46, 224, 60, 255) if live else None, width=7 if live else 0)
+        for text, size, y in ((self.label(i, k), 38, 22 + up), (b["steps"][k][1] if k >= 0 else "?", 70, 56 + up if k >= 0 else 36 + up // 2)):
             p = fit(text, size, wide - 24, fill=BLACK, key=BLACK); im.alpha_composite(p, (max(0, (wide - p.width) // 2), y + (round(size * 1.34) - p.height) // 2))
         if "n" in b:
-            d.ellipse((0, 0, 47, 47), fill=(*BLACK, 255), outline=(*WHITE, 255), width=3); d.text((24, 24), str(b["n"]), font=font(30), fill=(*WHITE, 255), anchor="mm")
+            x = wide // 2 - 24; d.ellipse((x, 0, x + 47, 47), fill=(*BLACK, 255), outline=(*WHITE, 255), width=3); d.text((x + 24, 24), str(b["n"]), font=font(30), fill=(*WHITE, 255), anchor="mm")
         return im
 
     def clock(self, t: float) -> str:
