@@ -55,7 +55,8 @@ def verdicts(text: str, n: int) -> dict[int, tuple[bool, str]]:
 
 def channel_for(campaign: str, queue: list[dict]) -> str | None:
     """The channel of this campaign with the fewest reels waiting."""
-    chans = [k for k, v in yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"].items() if campaign in v.get("campaigns", [])]
+    # shortcut: channels whose key is not there yet are named here by hand, remove a name after its first sign-in
+    chans = [k for k, v in yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"].items() if campaign in v.get("campaigns", []) and k not in ("foldablehomeclipshq", "scalemindsetdaily", "pokepricedailyhq")]
     waiting = Counter(c for x in queue if x.get("youtube") == "ready" for c in x.get("channels", []))
     return min(chans, key=lambda c: waiting[c], default=None)
 

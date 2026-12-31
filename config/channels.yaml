@@ -3,6 +3,9 @@ per_day: 3            # the owner, 31 Dec 2026: "from 2 posts we can do 3"
 youtube:
   founderpitchdaily: {key: yt_tokens/9333_capitalbrief.json, campaigns: [boxabl]}
   startupstagedaily: {key: yt_tokens/9334_founderpitch.json, campaigns: [boxabl]}
+  foldablehomeclipshq: {key: yt_tokens/foldablehome.json, campaigns: [boxabl]}        # waits for its first sign-in: scripts/youtube_api_upload.py --login --token secrets/yt_tokens/foldablehome.json
+  scalemindsetdaily: {key: yt_tokens/scalemindset.json, campaigns: [boxabl]}          # the same with scalemindset.json
+  pokepricedailyhq: {key: yt_tokens/pokeprice.json, campaigns: [pokemon-clipping]}    # the same with pokeprice.json
   boardroomdailyhq: {key: youtube_token.json, campaigns: [parrot-finance]}
   pitchroomdaily: {key: yt_tokens/9331_boardroom.json, campaigns: [parrot-finance]}
   dealdeskdaily: {key: yt_tokens/9332_startupstage.json, campaigns: [parrot-finance]}

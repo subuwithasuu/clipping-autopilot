@@ -120,6 +120,8 @@ def main() -> int:
         if not (a.now == name or not a.now and due(name, sched, cfg["per_day"], done, now)):
             continue
         x = pick(name, ch, q, done)
+        if x and not (ROOT / "secrets" / ch["key"]).exists():
+            print("channels: no key yet for", name); continue
         if not x:
             continue
         if a.dry_run:
