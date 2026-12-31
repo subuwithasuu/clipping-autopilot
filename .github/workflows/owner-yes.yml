@@ -15,4 +15,4 @@ jobs:
         env: {GH_TOKEN: "${{ github.token }}"}
       - run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/post_queue.json; git diff --cached --quiet || { git commit -qm "Owner's answer about new reels"; bash scripts/push.sh; }
+          git add state/post_queue.json state/draft_queue.json; git diff --cached --quiet || { git commit -qm "Owner's answer about new reels"; bash scripts/push.sh; }

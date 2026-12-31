@@ -75,6 +75,11 @@ with tempfile.TemporaryDirectory() as t:
     assert (T / "campaigns/boxabl/posted.csv").read_text().count("youtube,") == 2 and len(json.loads((T / "state/channel_posts.json").read_text())) == 2
 cfg = yaml.safe_load((R / "config/channels.yaml").read_text())
 assert len({c["key"] for c in cfg["youtube"].values()}) == len(cfg["youtube"]), "every channel has its own key"
+with tempfile.TemporaryDirectory() as t:                                # a brand that wants drafts first: only where its yes covers the channel, every other link is refused and earns nothing
+    C.ROOT = Path(t); (C.ROOT / "campaigns/shark").mkdir(parents=True); (C.ROOT / "campaigns/shark/rules.yaml").write_text("workflow: {drafts_need_preapproval: true}")
+    d, ch = {"id": "d", "campaign": "shark", "hook": "h", "youtube": "ready"}, {"campaigns": ["shark"]}; ok = d | {"cleared": {"youtube": ["four"], "instagram": []}}
+    assert C.pick("four", ch, [d], []) is None and C.pick("four", ch, [ok], []) and C.pick("five", ch, [ok], []) is None and C.pick("four", ch, [ok | {"instagram": "ready"}], [], "instagram", "ig_pages") is None
+    C.ROOT = R
 late = [(p.parent.name, r["clip_id"]) for p in (R / "campaigns").glob("*/posted.csv") for r in csv.DictReader(p.open()) if r.get("posted_at") and not datetime.fromisoformat(r["posted_at"].replace("Z", "+00:00")).tzinfo]
 assert not late, f"a post without a time zone stops the daily count of views and the daily mail: {late[:3]}"
 import urllib.error  # noqa: E402

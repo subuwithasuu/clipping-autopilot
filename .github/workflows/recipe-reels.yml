@@ -51,7 +51,8 @@ jobs:
         with: {name: films, path: "work/recipes/*.mp4", retention-days: 2, if-no-files-found: ignore}
       - name: Pictures first, a mail can only show what is already in the repository
         run: |
-          mkdir -p state/previews; for i in $(cat work/new_reels.txt); do cp "work/recipes/$i.jpg" state/previews/ 2>/dev/null || true; done
+          mkdir -p state/previews work/ask; for i in $(cat work/new_reels.txt); do cp "work/recipes/$i.jpg" state/previews/ 2>/dev/null || [ -f "state/previews/$i.jpg" ] || {      # a film made elsewhere: its pictures from the release
+            gh release download clips --pattern "$i.mp4" --dir work/ask --clobber && ffmpeg -nostdin -y -v error -i "work/ask/$i.mp4" -vf "fps=16/$(ffprobe -v error -show_entries format=duration -of csv=p=0 "work/ask/$i.mp4"),scale=135:240,tile=8x2" -frames:v 1 -q:v 6 "state/previews/$i.jpg"; } || true; done
           bash save.sh
       - name: Ask the owner
         if: inputs.ask != 'no'

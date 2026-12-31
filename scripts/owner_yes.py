@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """The owner says yes or no from the phone: GitHub mails an issue with the new reels, the answer to that mail decides. No Mac, no mail password.
   python scripts/owner_yes.py ask ID [ID ...]     one issue for these reels (on GitHub: it sends no mail about issues that you open yourself)
+  python scripts/owner_yes.py unasked             reels a brand has approved and nobody has asked the owner about: one line per campaign, "campaign ID ID ..."
   python scripts/owner_yes.py answer              reads the comment that started the workflow (GITHUB_EVENT_PATH); only the owner's own words count
 Answers: "yes" = all, "yes 1 3" = only these, "no 2 text too small" = the reason goes to the next orders."""
 from __future__ import annotations
@@ -11,6 +12,7 @@ import re
 import subprocess
 import sys
 from collections import Counter
+from datetime import datetime, timezone
 from pathlib import Path
 
 import yaml
@@ -57,6 +59,12 @@ def youtube() -> dict:
     return yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"]
 
 
+def draft_first(root: Path, campaign: str) -> bool:
+    """Whether this brand wants to see every reel before it is posted."""
+    f = root / "campaigns" / campaign / "rules.yaml"
+    return bool(f.exists() and ((yaml.safe_load(f.read_text()) or {}).get("workflow") or {}).get("drafts_need_preapproval"))
+
+
 def channel_for(campaign: str, queue: list[dict]) -> str | None:
     """The channel of this campaign with the fewest reels waiting. One without a key yet only when there is no other: the reel goes out as soon as the owner signed in."""
     chans = {k: v for k, v in youtube().items() if campaign in v.get("campaigns", []) and not v.get("weak")}
@@ -64,7 +72,8 @@ def channel_for(campaign: str, queue: list[dict]) -> str | None:
     return min(chans, key=lambda c: (bool(chans[c].get("new")), waiting[c]), default=None)
 
 
-def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]]) -> list[str]:
+def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]], drafts: list[dict] | None = None) -> list[str]:
+    """What the owner decided goes into the post queue. A reel whose brand wants drafts first and has not seen it for this channel goes to drafts instead (state/draft_queue.json): posted without that it earns nothing."""
     lines, at = [], {x["id"]: x for x in queue}
     for i, (yes, why) in sorted(said.items()):
         x = at.get(ids[i - 1])
@@ -72,26 +81,45 @@ def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]]) 
             lines.append(f"{i}: already decided"); continue
         if not yes:
             x |= {"status": "rejected", "why_not": why or "no reason given", "note": "the owner said no"}; lines.append(f"{i}: not posted" + (f" ({why}), the next reels will respect that" if why else "")); continue
-        ch = (x.get("channels") or [channel_for(x["campaign"], queue)])[0]; x |= {"status": "approved", "note": "approved by the owner"} | ({"youtube": "ready", "channels": [ch]} if ch else {}) | {"instagram": x.get("instagram") or "ready"}      # goes out as soon as a page of the campaign has a key
+        seen = any((x.get("cleared") or {}).values()); ch = (x.get("channels") or [None if seen else channel_for(x["campaign"], queue)])[0]
+        if drafts is not None and ch and not seen and draft_first(ROOT, x["campaign"]):
+            queue.remove(x); names = [youtube().get(ch, {}).get("handle", ch), *([ch] if x.get("instagram") in (None, "ready") else [])]      # the names on the brand's form: the channel, and the Instagram page of the same name unless the reel is there already
+            drafts.append({**x, "status": "ready", "pages": list(dict.fromkeys(names)), "channels": [ch], "owner_yes": True, "uploaded": True, "created": datetime.now(timezone.utc).isoformat(timespec="minutes"), "note": "approved by the owner, waits for the brand"})
+            lines.append(f"{i}: goes to the brand first, for {ch}. It is posted by itself as soon as the brand says yes"); continue
+        x |= {"status": "approved", "note": "approved by the owner"} | ({"youtube": "ready", "channels": [ch]} if ch else {}) | {"instagram": x.get("instagram") or "ready"}      # goes out as soon as a page of the campaign has a key
         lines.append(f"{i}: approved, but {ch} has no key yet. It goes out as soon as you sign in to that channel once" if ch and youtube().get(ch, {}).get("new") else f"{i}: goes out on YouTube, {ch}, in the next free posting window" if ch else f"{i}: approved, but no YouTube channel with a key belongs to {x['campaign']}")
     return lines
 
 
 def key_note(reels: list[dict], queue: list[dict]) -> list[str]:
-    """A yes alone does not post on a channel without a key: say it in the question."""
+    """What a yes does not do by itself: say it in the question."""
+    brand = {c for x in reels if draft_first(ROOT, c := x["campaign"])}; seen = all(any((x.get("cleared") or {}).values()) for x in reels)
+    first = ["The brand has already said yes to these.", ""] if brand and seen else ["This brand wants to see every reel first: your yes sends them there, and they are posted by themselves as soon as the brand says yes.", ""] if brand else []
     shut = sorted({c for x in reels if (c := (x.get("channels") or [channel_for(x["campaign"], queue)])[0]) and youtube().get(c, {}).get("new")})
-    return [f"**{c}** has no key yet: they go out by themselves as soon as you sign in to that channel once. Your yes is kept until then." for c in shut] + [""] * bool(shut)
+    return first + [f"**{c}** has no key yet: they go out by themselves as soon as you sign in to that channel once. Your yes is kept until then." for c in shut] + [""] * bool(shut)
+
+
+def unasked(queue: list[dict], asks: dict) -> dict[str, list[str]]:
+    """Reels that wait for the owner and are in no question yet, per campaign. One for each headline: no headline runs twice."""
+    known, head, out = {i for ids in asks.values() for i in ids}, lambda x: re.sub(r"\W+", " ", x.get("hook") or x["id"]).strip().lower(), {}
+    used = {head(x) for x in queue if x["status"] != "asked" or x["id"] in known}
+    for x in queue:
+        if x["status"] == "asked" and x["id"] not in known and head(x) not in used:
+            used.add(head(x)); out.setdefault(x["campaign"], []).append(x["id"])
+    return out
 
 
 def ask(ids: list[str]) -> None:
     queue = {x["id"]: x for x in json.loads(QUEUE.read_text())}; asks = json.loads(ASKED.read_text()) if ASKED.exists() else {}
+    if not (ids := [i for i in ids if not any(i in v for v in asks.values())]):
+        print("all of them are in a question already"); return
     files = [str(ROOT / "work" / "recipes" / f"{i}.mp4") for i in ids]
     if files := [f for f in files if Path(f).exists()]:                 # made elsewhere = already there
         gh("release", "upload", "clips", *files, "--clobber")
     url, pics, name = f"https://github.com/{REPO}/releases/download/clips", f"https://raw.githubusercontent.com/{REPO}/main/state/previews", ", ".join(sorted({queue[i]["campaign"] for i in ids}))
     body = [f"@{OWNER} {len(ids)} new reel{'s' * (len(ids) > 1)} for {name}. Answer this mail:", "", "- `yes` = post all", "- `yes 1` = only number 1", "- `no 2 the text is too small` = not this one, and why", "", *key_note([queue[i] for i in ids], list(queue.values()))]
     for k, i in enumerate(ids, 1):
-        body += [f"### {k}. {queue[i]['title']}", f"[Watch the reel]({url}/{i}.mp4)", "", f"![pictures from the reel]({pics}/{i}.jpg)", ""]
+        body += [f"### {k}. {queue[i].get('title') or queue[i].get('hook') or i}", f"[Watch the reel]({url}/{i}.mp4)", "", *([f"![pictures from the reel]({pics}/{i}.jpg)", ""] if (ROOT / "state" / "previews" / f"{i}.jpg").exists() else [])]
     subprocess.run(["gh", "label", "create", LABEL, "-R", REPO, "--color", "FBCA04", "--description", "the owner says yes or no", "--force"], capture_output=True)
     n = gh("issue", "create", "--title", f"Yes or no? {len(ids)} new reel{'s' * (len(ids) > 1)} for {name}", "--body", "\n".join(body), "--label", LABEL, "--assignee", OWNER).rsplit("/", 1)[-1]
     asks[n] = ids; ASKED.write_text(json.dumps(asks, indent=1)); print(f"issue {n}: {len(ids)} reels")
@@ -104,7 +132,8 @@ def answer() -> None:
     said = verdicts(own_words(e["comment"]["body"]), len(asks[n]))
     if not said:
         gh("issue", "comment", n, "--body", "I did not understand that. Please answer `yes`, `yes 1` or `no 2 because ...`"); return
-    queue = json.loads(QUEUE.read_text()); lines = apply(queue, asks[n], said); QUEUE.write_text(json.dumps(queue, indent=1, ensure_ascii=False))
+    f = QUEUE.with_name("draft_queue.json"); queue, drafts = json.loads(QUEUE.read_text()), json.loads(f.read_text()) if f.exists() else []
+    lines = apply(queue, asks[n], said, drafts); QUEUE.write_text(json.dumps(queue, indent=1, ensure_ascii=False)); f.write_text(json.dumps(drafts, indent=1, ensure_ascii=False))
     left = [x["id"] for x in queue if x["id"] in asks[n] and x["status"] == "asked"]
     gh("issue", "comment", n, "--body", "\n".join(f"- {x}" for x in lines))
     if not left:
@@ -113,4 +142,7 @@ def answer() -> None:
 
 
 if __name__ == "__main__":
-    ask(sys.argv[2:]) if sys.argv[1:2] == ["ask"] else answer()
+    if sys.argv[1:2] == ["unasked"]:
+        print("\n".join(" ".join([c, *ids]) for c, ids in unasked(json.loads(QUEUE.read_text()), json.loads(ASKED.read_text()) if ASKED.exists() else {}).items()))
+    else:
+        ask(sys.argv[2:]) if sys.argv[1:2] == ["ask"] else answer()

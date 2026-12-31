@@ -25,6 +25,7 @@ import json
 import os
 import random
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -201,10 +202,33 @@ def drafts_on(page) -> list[dict]:
     return list(out.values())
 
 
-def draft_of(page, item: dict) -> dict | None:
-    """The site's record of one of our drafts: same campaign, same caption. When it was sent twice, the approved one counts, else the newest."""
+def draft_of(seen: list[dict], item: dict, plat: str = "", taken=()) -> dict | None:
+    """The site's record of one of our drafts: the one noted when it was sent (item["draft"]), else same campaign, same caption, for a page of item["pages"], not older than the item and not the record of another film (taken).
+    When it was sent twice, the approved one counts, else the newest. plat: only a record that covers this platform, because a brand's yes counts for the ticked accounts only."""
     camp = site_id(yaml.safe_load((ROOT / "campaigns" / item["campaign"] / "rules.yaml").read_text())["campaign"]["url"])
-    return max((d for d in drafts_on(page) if d["campaignId"] == camp and flat(d["caption"]) == flat(item["caption"])), key=lambda d: (d["status"] == "approved", d.get("updatedAt", "")), default=None)
+    who = lambda d: {a.get("username") for a in d["accounts"] if not plat or a.get("platform", plat).lower() == plat}
+    fits = lambda d: d["id"][:8] == item["draft"] if item.get("draft") else (d["campaignId"] == camp and flat(d["caption"]) == flat(item["caption"]) and d["id"][:8] not in taken
+                                                                         and (not item.get("pages") or who(d) & set(item["pages"])) and d.get("createdAt", "9")[:16] >= (item.get("created") or "")[:16])
+    return max((d for d in seen if who(d) and fits(d)), key=lambda d: (d["status"] == "approved", d.get("updatedAt", "")), default=None)
+
+
+def cleared(d: dict, campaign: str) -> dict:
+    """Our channels and pages that this draft covers and that post for the campaign (config/channels.yaml). No other may post the reel: the site refuses its link, and 23 Parrot Shorts earned nothing that way (December 2026)."""
+    f = ROOT / "config" / "channels.yaml"
+    book = yaml.safe_load(f.read_text()) if f.exists() else {}
+    yes = {(a.get("platform", "").lower(), a.get("username")) for a in d["accounts"] if a.get("status", "approved") == "approved"}
+    return {p: [n for n, c in (book.get(p) or {}).items() if (p, c.get("handle", n)) in yes and campaign in c["campaigns"] and not c.get("weak")] for p in ("youtube", "instagram")}
+
+
+def film_up(x: dict) -> bool:
+    """The film is in the release `clips`, where the owner watches it and the server fetches it. False = it lies on the Mac, and the Mac's next run does this."""
+    f, up = ROOT / x["file"], ROOT / "work" / "release" / f"{x['id']}.mp4"
+    if x.get("uploaded") or not f.exists():
+        return bool(x.get("uploaded"))
+    if f.name != up.name:
+        up.parent.mkdir(parents=True, exist_ok=True); f = shutil.copy(f, up)
+    x["uploaded"] = not subprocess.run(["gh", "release", "upload", "clips", str(f), "--clobber"], cwd=ROOT, capture_output=True).returncode
+    return x["uploaded"]
 
 
 def fact(c: dict, q: dict | None = None) -> dict:
@@ -346,8 +370,8 @@ def submit_one(page, item: dict) -> dict:
         pass
     page.goto(direct or f"{BASE}/c/drafts", wait_until="domcontentloaded")
     human_pause(6, 9) if direct else human_pause(3, 5)
-    draft = None if direct else draft_of(page, item)
-    if draft:
+    seen = [] if direct else drafts_on(page)
+    if seen:
         page.locator("[role=tab]:visible").filter(has_text="Approved").first.click()
         human_pause()
     for plat, url in item["links"].items():
@@ -355,7 +379,7 @@ def submit_one(page, item: dict) -> dict:
             results[plat] = "ok"
             continue
         try:
-            cards = page.get_by_role("button", name=re.compile(r"^submit clip$", re.I)) if direct else card_of(page, draft)
+            cards = page.get_by_role("button", name=re.compile(r"^submit clip$", re.I)) if direct else card_of(page, draft_of(seen, item, plat))
             if not cards.count():
                 results[plat] = "error: no submit button on " + (direct or "/c/drafts for this draft") + " " + debug(page, f"submit_{plat}")
                 continue
@@ -386,7 +410,7 @@ def submit_one(page, item: dict) -> dict:
 
 def cmd_submit(headless: bool) -> int:
     """pending -> done (the site has every link), urgent (mail to the owner while there is still time) or expired (the site takes a link for 30 minutes only)."""
-    q = load(SUBMIT_Q, [])
+    q = load(SUBMIT_Q, []); was = copy.deepcopy(q)
     todo = [x for x in q if x.get("status") in ("pending", "retry", "urgent")]
     if not todo:
         log("nothing to submit"); return 0
@@ -399,7 +423,7 @@ def cmd_submit(headless: bool) -> int:
             ctx.close()
             for x in todo:
                 x["status"], x["error"] = "urgent" if age(x) <= 28 else "retry", "LOGIN"
-            SUBMIT_Q.write_text(json.dumps(q, indent=1))
+            merge_state.keep(SUBMIT_Q, was, q)
             log("LOGIN needed (run --login)"); return 2
         for _ in range(2):                                # twice at once: the next run comes too late
             for x in todo:
@@ -425,7 +449,7 @@ def cmd_submit(headless: bool) -> int:
             if not todo:
                 break
         ctx.close()
-    SUBMIT_Q.write_text(json.dumps(q, indent=1))
+    merge_state.keep(SUBMIT_Q, was, q)
     return 0
 
 
@@ -510,6 +534,7 @@ def open_draft_form(page, campaign: str) -> None:
 
 def cmd_drafts(headless: bool) -> int:
     """Read draft statuses on the Drafts page; approved drafts move to the post queue. New drafts are uploaded, and count as sent only when the site has them.
+    An approved reel for our own channels waits there for the owner's yes ("asked", scripts/owner_yes.py asks by mail), unless the owner said yes before it was sent ("owner_yes").
     "mac_..." = made by the loop on the Mac, where the video is: only the Mac handles those, and a failed upload is tried again (core/publisher.py reports it).
     On the server a failed upload is flagged needs_fix with a debug snapshot, and health.py reports it."""
     dq = load(STATE / "draft_queue.json", []); was_dq = copy.deepcopy(dq)
@@ -525,21 +550,33 @@ def cmd_drafts(headless: bool) -> int:
             ctx.close(); log("LOGIN needed"); return 2
         page.goto(f"{BASE}/c/drafts", wait_until="domcontentloaded")
         human_pause(3, 5)
-        said, sent = {x["id"]: draft_of(page, x) or {} for x in pending}, []      # read first: uploading leaves this page
+        seen, sent = drafts_on(page), []                                        # read first: uploading leaves this page
+        taken = lambda x: {y["draft"] for y in dq if y is not x and y.get("draft")}
         pq = load(STATE / "post_queue.json", []); was_pq = copy.deepcopy(pq)
         state = lambda x, word: ("mac_" if x["status"].startswith("mac_") else {"pending": "draft_"}.get(word, "")) + word
 
         def there(x, d):                       # the site has this draft, for these pages
-            x["status"], x["accounts"] = state(x, "pending"), [str(a.get("platform", "")).lower() for a in d["accounts"]]
+            x["status"], x["accounts"], x["draft"] = state(x, "pending"), [str(a.get("platform", "")).lower() for a in d["accounts"]], d["id"][:8]      # state/ is public: never the whole number
             x.setdefault("draft_submitted_at", datetime.now(timezone.utc).isoformat(timespec="minutes")); x.pop("error", None)
         for x in pending:
-            d = said[x["id"]]
+            if x["status"].endswith("ready"):
+                x.pop("draft", None)           # a new version gets a record of its own
+            d = draft_of(seen, x, taken=taken(x)) or {}
             if x["status"].endswith("ready") and d and not re.search("reject|change", d.get("status", "")):
                 there(x, d)                    # it did arrive the last time: never send it twice
             if x["status"].endswith("pending"):
                 notes = [r["comment"] for v in d.get("versions", []) for r in v.get("reviews", []) if r.get("comment")]
+                if d:
+                    x["draft"] = d["id"][:8]
                 if d.get("status") == "approved":
-                    pq.append({**x, "status": state(x, "approved")})
+                    ok = cleared(d, x["campaign"])
+                    if x["status"].startswith("mac_") or not any(ok.values()):
+                        pq.append({**x, "status": state(x, "approved")})
+                    elif not film_up(x):
+                        log(f"{x['id']}: approved, its film is still on the Mac"); continue
+                    else:
+                        pq.append({**x, "cleared": ok, "note": "approved by the brand", "status": "approved" if x.get("owner_yes") else "asked", **({"channels": ok["youtube"]} if ok["youtube"] else {}),
+                                   **({p: x.get(p) or "ready" for p in ok if ok[p]} if x.get("owner_yes") else {})})
                     x["status"] = "moved"
                 elif "reject" in d.get("status", "") or "change" in d.get("status", ""):
                     x["status"], x["feedback"] = ("rejected" if "reject" in d["status"] else "changes_requested"), (notes or [""])[-1][:300]
@@ -586,8 +623,9 @@ def cmd_drafts(headless: bool) -> int:
         if sent:
             page.goto(f"{BASE}/c/drafts", wait_until="domcontentloaded")
             human_pause(3, 5)
-        for x in sent:
-            d = draft_of(page, x)
+            seen = drafts_on(page)
+        for x in reversed(sent):               # the last one sent is the newest there
+            d = draft_of(seen, x, taken=taken(x))
             if d and not re.search("reject|change", d.get("status", "")):
                 there(x, d); log(f"{x['id']}: draft sent for {', '.join(x['accounts'])}")
             else:

@@ -61,7 +61,7 @@ PAGES = {"/c/campaigns": "<main>Joined</main>" + get("/api/submission/submission
                            + "addEventListener('wheel', () => { if (n < 3) fetch('/api/submission/submissions?page=' + n++) })</script>" + get(FIRST, "/api/user/social-media-accounts"),
          f"/c/campaigns/{OLD}": "<main>All campaigns Old one <button onclick='menu.hidden = false'>Submit clip</button><p id=menu hidden onclick='document.body.append(tpl.content.cloneNode(true))'>A new draft</p></main><template id=tpl><div role=dialog id=form><p>Which accounts will you post on?</p>"
                                 + "".join(f"<div class=row data-p={p.lower()} onclick='this.classList.toggle(\"on\")'><b>{n}</b><small>{p}</small></div>" for n, p in (("scalemindsetdaily", "Instagram"), ("scalemindsetdaily", "Youtube"), ("scale-mindset-daily", "Facebook"), ("otherpage", "Instagram")))
-                                + "<input type=file onchange='ready.hidden = false'><p id=ready hidden>Ready to submit</p><textarea oninput='send.disabled = !document.querySelector(\".on\")'></textarea><button id=send disabled onclick=\"fetch('/api/draft', {method: 'POST', body: JSON.stringify([[...document.querySelectorAll('.on')].map(x => x.dataset.p), document.querySelector('textarea').value])}).then(() => this.closest('[role=dialog]').remove())\">Submit draft for review</button></div></template>",
+                                + "<input type=file onchange='ready.hidden = false'><p id=ready hidden>Ready to submit</p><textarea oninput='send.disabled = !document.querySelector(\".on\")'></textarea><button id=send disabled onclick=\"fetch('/api/draft', {method: 'POST', body: JSON.stringify([[...document.querySelectorAll('.on')].map(x => x.dataset.p + ':' + x.querySelector('b').textContent), document.querySelector('textarea').value])}).then(() => this.closest('[role=dialog]').remove())\">Submit draft for review</button></div></template>",
          f"/c/campaigns/{NEW}": "<main>All campaigns New one Joined</main>",
          "/c/discover?section=all": "<main>All campaigns " + "Open $2.00/1K " * 30 + "</main>" + get("/api/campaign/campaigns/discover?limit=50")}
 
@@ -73,9 +73,9 @@ def serve(route):
     elif path.startswith("/api/arrive?u="):
         API[FIRST].insert(0, post(path.rstrip("/").split("/")[-1])); route.fulfill(body="{}")
     elif path == "/api/draft":
-        on, text = json.loads(route.request.post_data); FORMS.append(on)
+        on, text = json.loads(route.request.post_data); FORMS.append([x.split(':')[0] for x in on])
         if "lost" not in text:
-            DRAFTS.append({**draft(f"n{len(DRAFTS)}", OLD, text, "pending"), "accounts": [{"username": "x", "platform": p} for p in on]})
+            DRAFTS.append({**draft(f"n{len(DRAFTS)}", OLD, text, "pending"), "accounts": [{"username": x.split(":")[1], "platform": x.split(":")[0], "status": "pending"} for x in on]})
         route.fulfill(body="{}")
     elif path in PAGES:
         route.fulfill(content_type="text/html", body="<!doctype html><meta charset=utf-8>" + PAGES[path].replace("@@", tight([1, ROWS + 'a:{"drafts":' + tight(DRAFTS) + "}\n"])))
@@ -102,7 +102,7 @@ def main():
         pg.wait_for_timeout = lambda ms: wait(min(ms, 300)); pages.append(pg); return ctx           # the made-up site answers at once
     cr.ROOT, cr.STATE, cr.POSTS, cr.SUBMIT_Q, cr.DEBUG = T, T / "state", T / "data" / "cr_posts.json", T / "state/submit_queue.json", T / "debug"
     cr.browser, cr.newpage, cr.logged_in, cr.human_pause = browser, lambda ctx: pages[-1], lambda page: True, lambda *_: None
-    ran = []; cr.subprocess = types.SimpleNamespace(run=lambda a, **k: ran.append(a[2]))
+    ran = []; cr.subprocess = types.SimpleNamespace(run=lambda a, **k: ran.append(a[2]) or types.SimpleNamespace(returncode=0))
     read = lambda f: json.loads((T / f).read_text())
 
     # 1. the daily look, then the open list
@@ -127,8 +127,19 @@ def main():
     assert s == {"one": ("moved", None), "three": ("changes_requested", "Add the app name"), "other": ("draft_pending", None)} and [x["id"] for x in read("state/post_queue.json")] == ["one"], s
     print("ok  approved, sent back and still waiting are told apart by caption")
 
+    # the same words were sent for two pages: each draft belongs to its page, and the brand's yes covers that page only. Then the owner is asked, unless they said yes before the draft was sent
+    (T / "config").mkdir(); (T / "config/channels.yaml").write_text(yaml.safe_dump({"youtube": {"tube": {"handle": "tube-x1", "campaigns": ["old"]}, "same-page": {"handle": "tube-x1", "campaigns": ["another brand"]}, "other": {"campaigns": ["old"]}}, "instagram": {"other": {"campaigns": ["old"]}}})); (T / "clip.mp4").write_bytes(b"video"); (T / "state/post_queue.json").write_text("[]")
+    DRAFTS.extend({**draft(i, OLD, "Twin caption", yes), "accounts": [{"username": who, "platform": "youtube", "status": yes}]} for i, who, yes in (("t1", "tube-x1", "approved"), ("t2", "other", "pending"), ("t3", "tube-x1", "approved")))
+    q = [{"id": n, "campaign": "old", "caption": "Twin caption", "hook": "", "file": "clip.mp4", "status": "draft_pending", "pages": [p], **more} for n, p, more in (("first", "tube-x1", {}), ("second", "other", {}), ("never", "nobody", {}), ("mine", "tube-x1", {"owner_yes": True, "draft": "t3"}), ("no record left", "tube-x1", {}), ("newer", "tube-x1", {"created": "2099-01-01T00:00+00:00"}))]
+    DRAFTS[-3]["createdAt"] = "2026-12-29T10:00:00.000Z"
+    (T / "state/draft_queue.json").write_text(json.dumps(q)); ran.clear(); cr.cmd_drafts(True)
+    assert {x["id"]: x["status"] for x in read("state/draft_queue.json")} == {"first": "moved", "second": "draft_pending", "never": "draft_pending", "mine": "moved", "no record left": "draft_pending", "newer": "draft_pending"}, read("state/draft_queue.json")
+    a, b = read("state/post_queue.json"); assert ran == ["upload"] * 2, ran                 # the film goes where the owner can watch it
+    assert (a["id"], a["status"], a["channels"], a.get("youtube")) == ("first", "asked", ["tube"], None) and a["draft"] == "t1" and a["cleared"] == {"youtube": ["tube"], "instagram": []} and (b["status"], b["youtube"], b.get("instagram")) == ("approved", "ready", None), (a, b)
+    print("ok  twins are told apart by their page, and a brand's yes counts for that page only")
+
     # drafts of the loop: the server leaves them alone; each goes out once, for all pages of ours on the form; one the site does not have is tried again
-    (T / "clip.mp4").write_bytes(b"video"); (T / "state/post_queue.json").write_text("[]")
+    (T / "state/post_queue.json").write_text("[]")
     q = [{"id": n, "campaign": "old", "caption": c, "hook": "", "file": "clip.mp4", "status": s} for n, c, s in (("new", "Fourth caption @brand", "mac_ready"), ("lost", "This one gets lost", "mac_ready"), ("yes", "Second caption, quoted @brand", "mac_pending"), ("again", "Third caption", "mac_ready"))]
     (T / "state/draft_queue.json").write_text(json.dumps(q)); cr.os.environ["CR_STATE"] = "the server"
     assert cr.cmd_drafts(True) == 0 and read("state/draft_queue.json") == q and not FORMS
@@ -151,6 +162,9 @@ def main():
         assert r == {"instagram": "ok"} and page.evaluate("sent") == [[D2, "https://www.instagram.com/reel/two/"]], (r, page.evaluate("sent"))
         r = cr.submit_one(page, {"id": "zero", "campaign": "old", "caption": "never sent", "links": {"instagram": "https://www.instagram.com/reel/zero/"}})
         assert r["instagram"].startswith("error: no submit button") and page.evaluate("sent") == [], r
+        DRAFTS[2]["accounts"] = [{"username": "mypage", "platform": "instagram", "status": "approved"}]                      # approved for Instagram only: the site refuses a YouTube link there (23 Parrot Shorts, December)
+        r = cr.submit_one(page, {"id": "two", "campaign": "old", "caption": "Second caption \u201cquoted\u201d @brand", "links": {"youtube": "https://www.youtube.com/shorts/two"}})
+        assert r["youtube"].startswith("error: no submit button") and page.evaluate("sent") == [], r
     print("ok  the link lands on its own draft and on no other")
 
     # the window names its rules on every visit ("Not already submitted to a campaign"), so its words prove nothing. Only the site's own list does

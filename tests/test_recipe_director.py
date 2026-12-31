@@ -70,8 +70,13 @@ with tempfile.TemporaryDirectory() as t:
     def comment(who, text):
         Y.QUEUE.write_text(json.dumps([{"id": i, "campaign": "boxabl", "status": "asked"} for i in ("boxabl-a", "boxabl-b")])); f = Path(t) / "e.json"; f.write_text(json.dumps({"issue": {"number": 7}, "comment": {"user": {"login": who}, "body": text}})); os.environ["GITHUB_EVENT_PATH"] = str(f); Y.answer(); return json.loads(Y.QUEUE.read_text())
     assert all(x["status"] == "asked" for x in comment("stranger", "yes")) and not said
-    one = [{"id": "p", "campaign": "parrot-finance", "status": "asked", "channels": ["dealdeskdaily"], "instagram": "posted"}]; Y.apply(one, ["p"], {1: (True, "")})
+    one = [{"id": "p", "campaign": "parrot-finance", "status": "asked", "channels": ["dealdeskdaily"], "instagram": "posted", "cleared": {"youtube": ["dealdeskdaily"]}}]; Y.apply(one, ["p"], {1: (True, "")})
     assert one[0]["channels"] == ["dealdeskdaily"] and one[0]["instagram"] == "posted" and one[0]["youtube"] == "ready", one      # already on Instagram: never there again; the chosen channel stays
+    two, sent = [{"id": "p", "campaign": "parrot-finance", "status": "asked", "channels": ["pitchroomdaily"], "caption": "c"}], []; lines = Y.apply(two, ["p"], {1: (True, "")}, sent)
+    assert not two and "brand" in lines[0] and (sent[0]["status"], sent[0]["pages"], sent[0]["channels"], sent[0]["owner_yes"], sent[0]["uploaded"]) == ("ready", ["pitchroomdaily-d7h", "pitchroomdaily"], ["pitchroomdaily"], True, True), (two, sent, lines)      # Parrot wants drafts first: the owner's yes sends it to the brand, for this channel
+    two = [{"id": "p", "campaign": "parrot-finance", "status": "asked", "channels": ["pitchroomdaily"], "caption": "c", "instagram": "posted"}]; Y.apply(two, ["p"], {1: (True, "")}, sent); assert sent[1]["pages"] == ["pitchroomdaily-d7h"], sent      # on Instagram already: only the YouTube channel is new for the brand
+    assert "sends them there" in " ".join(Y.key_note([sent[0]], [])) and "already said yes" in " ".join(Y.key_note([sent[0] | {"cleared": {"youtube": ["pitchroomdaily"]}}], []))
+    assert Y.unasked([{"id": i, "campaign": c, "status": s} for i, c, s in (("a", "x", "asked"), ("b", "y", "asked"), ("c", "x", "asked"), ("d", "x", "ready"))], {"7": ["a"]}) == {"y": ["b"], "x": ["c"]}
     q = comment(Y.OWNER, "yes 1\nno 2 boring")
     assert q[0]["youtube"] == "ready" and len(q[0]["channels"]) == 1 and q[1]["why_not"] == "boring" and "youtube" not in q[1] and said[-1][:2] == ("issue", "close")
 

@@ -27,6 +27,7 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import youtube_api_upload as yt  # noqa: E402
 import merge_state  # noqa: E402
+from owner_yes import draft_first  # noqa: E402
 from post_next import FIELDS, REPO, gh, load, yt_caption  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -65,9 +66,11 @@ def posted(platform: str) -> set[str]:
 
 
 def pick(name: str, ch: dict, queue: list[dict], done: list[dict], field: str = "youtube", only: str = "channels") -> dict | None:
-    """The next reel of this channel. A headline that already ran on any of our channels is not used again: viewers and YouTube both take twins for spam."""
+    """The next reel of this channel. A headline that already ran on any of our channels is not used again: viewers and YouTube both take twins for spam.
+    Where the brand wants drafts first, only a channel its yes covers ("cleared", scripts/cr_helper.py): the site refuses every other link, and the views earn nothing."""
     used, ran = {same(p["hook"]) for p in done}, {p.get("clip") for p in done} | posted(field)
-    return next((x for x in queue if x.get(field) == "ready" and x["id"] not in ran and x["campaign"] in ch["campaigns"] and name in (x.get(only) or [name]) and same(x.get("hook")) not in used), None)
+    may = lambda x: not draft_first(ROOT, x["campaign"]) or name in (x.get("cleared") or {}).get(field, [])
+    return next((x for x in queue if x.get(field) == "ready" and may(x) and x["id"] not in ran and x["campaign"] in ch["campaigns"] and name in (x.get(only) or [name]) and same(x.get("hook")) not in used), None)
 
 
 def video(x: dict) -> str:
@@ -103,7 +106,8 @@ def note(platform: str, url: str, x: dict, now: datetime) -> None:
 def hand_in(x: dict, short: str, platform: str, url: str, now: datetime) -> None:
     """The link goes to Content Rewards in the same run: it takes a link only within 30 minutes."""
     sq = load(STATE / "submit_queue.json", [])
-    sq.append({"id": f"{x['id']}_{short}", "campaign": x["campaign"], "hook": x.get("hook", ""), "caption": x["caption"], "links": {platform: url}, "posted_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "status": "pending"})
+    sq.append({"id": f"{x['id']}_{short}", "campaign": x["campaign"], "hook": x.get("hook", ""), "caption": x["caption"], "links": {platform: url}, "posted_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "status": "pending",
+               **{k: x[k] for k in ("pages", "draft") if x.get(k)}})
     (STATE / "submit_queue.json").write_text(json.dumps(sq, indent=1))
 
 

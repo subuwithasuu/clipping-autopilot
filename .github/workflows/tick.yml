@@ -17,6 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - uses: actions/checkout@v4
       - name: Start due jobs
         env:
           GH_TOKEN: ${{ github.token }}
@@ -35,4 +36,6 @@ jobs:
           a=$(age trends.yml);  [ "$a" -ge 4320 ] && start trends.yml "$a"   # every 3 days
           a=$(age engage.yml);   [ "$a" -ge 170 ] && start engage.yml "$a"
           a=$(age research.yml); [ "$dow" = 7 ] && [ "$(date -u +%H)" -ge 9 ] && [ "$a" -ge 8640 ] && start research.yml "$a"
+          # reels a brand has approved: one mail to the owner per campaign, yes or no
+          pip install -q PyYAML && python scripts/owner_yes.py unasked | while read -r c ids; do [ -z "$c" ] || gh workflow run recipe-reels.yml -R "$REPO" -f campaign="$c" -f ids="$ids"; done
           echo done
