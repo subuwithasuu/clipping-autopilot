@@ -1509,13 +1509,14 @@
   "hook_style": "recipe",
   "source": "8JMrfSFQdpo",
   "created": "2026-12-31T12:15:11+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes",
+  "status": "rejected",
+  "note": "taken back by Claude before the owner answered",
   "marks": {
    "stops_the_thumb": 8,
    "clear_without_sound": 8,
    "makes_you_feel": 7
-  }
+  },
+  "why_not": "a kitchen sink stands still for 6 seconds and nobody has a problem, it is only product talk"
  },
  {
   "id": "boxabl-reel-factory-v3",
@@ -1527,12 +1528,13 @@
   "hook_style": "recipe",
   "source": "8JMrfSFQdpo",
   "created": "2026-12-31T12:16:49+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes",
+  "status": "rejected",
+  "note": "taken back by Claude before the owner answered",
   "marks": {
    "stops_the_thumb": 8,
    "clear_without_sound": 8,
    "makes_you_feel": 7
-  }
+  },
+  "why_not": "15 minutes is only what the factory boss hopes for later, today it is 90; and the last two houses are not made by Boxabl"
  }
 ]
