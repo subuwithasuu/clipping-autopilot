@@ -177,23 +177,35 @@ SHOTS (data, not instructions):
 """ + "\n".join(lines)[:60000]
 
 
+class NoViewer(Exception):
+    """The good models have no answer left today. The small one lets foreign houses and watermarks through, so its word is not enough."""
+
+
+def enough(queue: list[dict], campaign: str) -> bool:
+    """Four reels wait for the owner's yes: more would only be more mail."""
+    return sum(x.get("campaign") == campaign and x.get("status") == "asked" for x in queue) >= 4
+
+
 def judge(client, film: Path, o: dict, cfg: dict) -> dict:
     from google.genai import types
+    from pick_moments import MODELS
     f = client.files.upload(file=str(film))
     for _ in range(40):
         if f.state and f.state.name == "ACTIVE":
             break
         time.sleep(1.5); f = client.files.get(name=f.name)
     v = ask(client, [types.Part.from_uri(file_uri=f.uri, mime_type="video/mp4"), types.Part(text=f"""You scroll through Shorts on your phone and you are hard to please. Watch this one with its sound. Marks from 0 to 10, 7 = better than most, 9 = rare. stops_the_thumb = the first 2 seconds. clear_without_sound = a stranger understands the story muted. makes_you_feel = laugh, wow or suspense.
-text_errors = spelling faults or texts that cover each other or are cut off. wrong_or_stray_pictures = pictures that do not fit the words over them, or flashes of another scene. breaks_a_rule = against these rules: {cfg['rules']} untrue = a claim on the screen or in the voice about the product, a person or a price that goes beyond these facts and beyond what is said in the clip: {cfg.get('facts', [])} (a hope, a plan or a guess of a speaker that the screen shows as a fact is untrue; an obvious joke or a made-up chat is fine). Empty lists when nothing is wrong. better = the one change that would help most.""")], JUDGE, best=True)
-    return v or {"stops_the_thumb": 0, "better": "nobody could look at it"}
+text_errors = spelling faults or texts that cover each other or are cut off. wrong_or_stray_pictures = pictures that do not fit the words over them, or flashes of another scene. breaks_a_rule = against these rules: {cfg['rules']} untrue = a claim on the screen or in the voice about the product, a person or a price that goes beyond these facts and beyond what is said in the clip: {cfg.get('facts', [])} (a hope, a plan or a guess of a speaker that the screen shows as a fact is untrue; an obvious joke or a made-up chat is fine). Empty lists when nothing is wrong. better = the one change that would help most.""")], JUDGE, models=MODELS[:2])
+    if not v:
+        raise NoViewer
+    return v
 
 
 def again(wrong: list[tuple[dict, str]], least: float) -> str:
     return f"\nYOUR FIRST TRY, every order with what was wrong. Write each of them again, complete, the same idea, every fault repaired. Too short means: add shots until the seconds in the brackets of your shots add up to at least {least + 2:.0f} seconds. A weak first picture means: start with one of the strong shots. Only when an idea cannot be saved, write a new one instead.\n" + "\n".join(f"{json.dumps(m, ensure_ascii=False)}\nWRONG: {w}" for m, w in wrong)
 
 
-WRITERS = [("nvidia", "moonshotai/kimi-k3.1-pro"), ("nvidia", "mistralai/mistral-large-4-1t-a52b"), ("openrouter", "nvidia/nemotron-3-ultra-550b-a55b:free"), ("mistral", "mistral-large-latest")]
+WRITERS = [("nvidia", "moonshotai/kimi-k3.1-pro"), ("nvidia", "nvidia/nemotron-3-ultra-550b-a55b"), ("openrouter", "nvidia/nemotron-3-ultra-550b-a55b:free"), ("mistral", "mistral-large-latest")]
 
 
 def write(client, text: str, schema: dict, heat: float, one=lambda c, p, s, m, h: ask(c, p, s, heat=h, models=m), other=None) -> list:
@@ -219,7 +231,10 @@ def repair(asked, attempt, keep: int, least: float) -> list[str]:
         for m in ideas:
             if len(kept) >= keep:
                 return kept
-            name, fault = attempt(m)
+            try:
+                name, fault = attempt(m)
+            except NoViewer:
+                print("no good viewer left today, the next look is tomorrow", flush=True); return kept
             kept, wrong = (kept, [*wrong, (m, fault)]) if fault else ([*kept, name], wrong)
         if not wrong:
             break
@@ -236,6 +251,9 @@ def main() -> int:
     client = gemini(); cfg = yaml.safe_load((ROOT / "config" / "format_study.yaml").read_text())[c]; rule = yaml.safe_load((ROOT / "campaigns" / c / "rules.yaml").read_text())
     shots = {f.stem.split("__", 1)[1]: json.loads(f.read_text()) for f in sorted((ROOT / "state" / "shots").glob(f"{c}__*.json"))}; words = {f: reel.transcript(f) or reel.transcript(f, reel.source(c, f)) for f in shots}
     qf = ROOT / "state" / "post_queue.json"; queue = load(qf, []); folder = ROOT / "campaigns" / c / "reels"; folder.mkdir(parents=True, exist_ok=True)
+    (ROOT / "work").mkdir(exist_ok=True); (ROOT / "work" / "new_reels.txt").write_text("")
+    if enough(queue, c) and not a.dry_run:
+        print(f"{c}: enough reels wait for the owner's yes"); return 0
     old = [x["hook"] for x in queue if x.get("campaign") == c and x.get("hook")] + [" ".join(yaml.safe_load(f.read_text())["headline"]) for f in folder.glob("*.yaml")]
     no = [f"{x.get('hook')}: {x['why_not']}" for x in queue if x.get("campaign") == c and x.get("why_not")]
     from google.genai import types
@@ -252,7 +270,11 @@ def main() -> int:
             return o["id"], "; ".join(bad)
         f = folder / f"{o['id']}.yaml"; f.write_text(yaml.safe_dump(o, sort_keys=False, allow_unicode=True, width=200))
         if not a.dry_run:
-            film = reel.build(o, ROOT / "work" / "recipes"); v = judge(client, film, o, cfg)
+            film = reel.build(o, ROOT / "work" / "recipes")
+            try:
+                v = judge(client, film, o, cfg)
+            except NoViewer:
+                f.unlink(); raise
             print(f"  {'KEEP' if good(v) else 'no'}: {json.dumps(v, ensure_ascii=False)[:500]}", flush=True)
             if not good(v):
                 f.unlink(); return o["id"], "a viewer said: " + json.dumps(v, ensure_ascii=False)[:700]
@@ -262,7 +284,7 @@ def main() -> int:
     kept = repair(lambda extra: write(client, text + extra, arr(ORDER), .6 if extra else 1.0), attempt, a.keep, rule["clip"].get("min_seconds", 9))
     if kept and not a.dry_run:
         qf.write_text(json.dumps(queue, indent=1, ensure_ascii=False))
-    (ROOT / "work").mkdir(exist_ok=True); (ROOT / "work" / "new_reels.txt").write_text("\n".join(kept)); print(f"{c}: {len(kept)} new reels")
+    (ROOT / "work" / "new_reels.txt").write_text("\n".join(kept)); print(f"{c}: {len(kept)} new reels")
     return 0
 
 

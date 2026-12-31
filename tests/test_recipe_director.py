@@ -90,6 +90,19 @@ assert "sign in" in " ".join(Y.key_note([{"id": "y", "campaign": "pokemon"}], []
 used = []
 def one(client, parts, schema, models, heat): used.append(models[0]); return [{"n": 1}] if models[0].endswith("lite") else None
 def other(prompt, schema, tier, model): used.append(model); return (_ for _ in ()).throw(RuntimeError("HTTP 429")) if "kimi" in model else {"orders": [{"n": 2}]}
-assert D.write(None, "text", {"type": "ARRAY"}, .6, one, other) == [{"n": 2}] and used == ["gemini-3.6-flash", "moonshotai/kimi-k3.1-pro", "mistralai/mistral-large-4-1t-a52b"], used
+assert D.write(None, "text", {"type": "ARRAY"}, .6, one, other) == [{"n": 2}] and used == ["gemini-3.6-flash", "moonshotai/kimi-k3.1-pro", D.WRITERS[1][1]], used
 used.clear(); assert D.write(None, "text", {"type": "ARRAY"}, .6, one, lambda *a: (_ for _ in ()).throw(RuntimeError("down"))) == [{"n": 1}] and used[-1] == "gemini-3.5-flash-lite", used
+
+# only a good model judges. None left today: nothing more is kept, what was kept before stays, and the idea is free again tomorrow
+from types import SimpleNamespace as N  # noqa: E402
+seen, used = [], []
+assert D.repair(lambda extra: [1, 2, 3], lambda m: seen.append(m) or (("a", "") if m == 1 else (_ for _ in ()).throw(D.NoViewer())), 3, 15) == ["a"] and seen == [1, 2], seen
+D.ask = lambda client, parts, schema, models=None, **k: used.append(models)
+try:
+    D.judge(N(files=N(upload=lambda file: N(state=N(name="ACTIVE"), uri="u", name="n"))), Path("x.mp4"), o, cfg); raise SystemExit("a reel went through without a good viewer")
+except D.NoViewer:
+    assert used == [["gemini-3.6-flash", "gemini-3.5-flash"]], used
+
+# four reels already wait for the owner's answer: no more until some are answered
+assert D.enough([{"campaign": "boxabl", "status": "asked"}] * 4, "boxabl") and not D.enough([{"campaign": "boxabl", "status": "asked"}] * 3 + [{"campaign": "pokemon", "status": "asked"}], "boxabl")
 print("PROVEN")

@@ -281,10 +281,10 @@ class Words:
 
 # ---------- film and sound
 def steady(s: dict, cuts: list[float]) -> dict:
-    """A shot must not begin or end with a few frames of its neighbour: move it by that much. cuts = seconds after its start. A shot with a voice stays, its words are timed."""
+    """A shot must not begin or end with a few frames of its neighbour: move it by that much. cuts = seconds after its start. A shot with a voice stays, its words are timed. So does one with sync: it belongs to a sound that runs on under several shots."""
     n = s["out"] - s["in"]; head, tail = max((x for x in cuts if x < .6), default=0), min((x for x in cuts if x > n - .5), default=n)
     by = head + .04 if head else tail - n - .04 if tail < n else 0
-    return s if not by or s.get("say") else s | {"in": round(s["in"] + by, 3), "out": round(s["out"] + by, 3)}
+    return s if not by or s.get("say") or s.get("sync") else s | {"in": round(s["in"] + by, 3), "out": round(s["out"] + by, 3)}
 
 
 def cuts_in(f: Path, a: float, b: float) -> list[float]:
@@ -301,7 +301,7 @@ def cut(f: Path, s: dict, frames: int, out: Path, tall: int = H, top: int = 0, g
     ch = min(h, w * tall / W) / s.get("zoom", 1); cw = ch * W / tall; d, p = frames / FPS, s.get("push", .05 if grade else 0)
     size = lambda n: f"trunc({n}*(1+{p}*t/{d:.3f})/2)*2"
     sh("ffmpeg", "-nostdin", "-y", "-v", "error", "-ss", s["in"], "-t", s["out"] - s["in"] + .3, "-i", f, "-an", "-vf",
-       f"setpts=(PTS-STARTPTS)/{s.get('speed', 1)},fps={FPS},crop={cw:.0f}:{ch:.0f}:{(w - cw) * s.get('x', .5):.0f}:{(h - ch) * s.get('y', .5):.0f},scale=w='{size(W)}':h='{size(tall)}':eval=frame:flags=bicubic,crop={W}:{tall},"
+       f"setpts=(PTS-STARTPTS)/{s.get('speed', 1)},fps={FPS},crop={cw:.0f}:{ch:.0f}:{(w - cw) * s.get('x', .5):.0f}:{(h - ch) * s.get('y', .5):.0f},scale=w='{size(W)}':h='{size(tall)}':eval=frame:flags=bicubic:out_range=tv,crop={W}:{tall},"
        f"{grade}tpad=stop_mode=clone:stop_duration=2,pad={W}:{H}:0:{top}:black,setsar=1,format=yuv420p", "-frames:v", frames, "-c:v", "libx264", "-preset", "veryfast", "-crf", 15, out)
 
 

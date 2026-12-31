@@ -40,4 +40,14 @@ assert bad["youtube"][0]["tries"] == 1 and bad["recipes"] == one["recipes"], "a 
 
 text = F.page("boxabl", one)
 assert re.search(r"^- 900000 views, 20s: Tiny channel, huge Short https://youtube\.com/shorts/a$", text, re.M) and "## Recipe 1: r" in text, text
+
+# bulk questions stay with the small model: the good ones have only 20 answers a day, those are for writing and judging
+import importlib  # noqa: E402
+F = importlib.reload(F); used = []; F.time.sleep = lambda s: None
+class Dead:
+    class models:
+        @staticmethod
+        def generate_content(model, **k): used.append(model); raise RuntimeError("503")
+assert F.ask(Dead, [], {}) is None and set(used) == {"gemini-3.5-flash-lite"} and len(used) >= 4, used
+used.clear(); F.ask(Dead, [], {}, best=True); assert used[:3] == ["gemini-3.6-flash", "gemini-3.5-flash", "gemini-3.5-flash-lite"], used
 print("PROVEN")

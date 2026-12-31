@@ -32,6 +32,19 @@ early, late = w.page(0), w.page(9); assert early.getpixel((60, 250))[3] < 200 an
 assert B.font(50).getname()[0] == "TikTok Sans" and B.Words({"headline": ["a"]}, []) and B.font(50).getname()[0] == "Montserrat"
 assert "eq=" in B.look({}) and "unsharp" in B.look({}) and B.look({"plain": True}) == ""
 
+# pictures that belong to a running sound (a live show) are never moved, or the lips are off
+assert B.steady({"in": 5, "out": 7}, [.3])["in"] == 5.34 and B.steady({"in": 5, "out": 7, "sync": True}, [.3])["in"] == 5
+
+# a phone film with the full brightness range between others: its bars stay as black as theirs, or the edges flicker
+import subprocess as _sp, tempfile as _tf  # noqa: E402
+with _tf.TemporaryDirectory() as _t:
+    _d = Path(_t); _black = []
+    for _k, _r in (("tv", "yuv420p"), ("pc", "yuvj420p")):
+        _sp.run(["ffmpeg", "-nostdin", "-y", "-v", "error", "-f", "lavfi", "-i", "color=gray:s=270x480:d=1", "-pix_fmt", _r, "-color_range", _k, str(_d / f"{_k}.mp4")], check=True)
+        B.cut(_d / f"{_k}.mp4", {"in": 0, "out": .3}, 6, _d / f"{_k}_out.mp4", 1000, 400)
+        _black.append(_sp.run(["ffmpeg", "-nostdin", "-v", "error", "-i", str(_d / f"{_k}_out.mp4"), "-frames:v", "1", "-vf", "extractplanes=y,crop=2:900:500:300", "-f", "rawvideo", "-"], capture_output=True, check=True).stdout)
+    assert _black[0][0] == _black[1][0] and abs(_black[0][-1] - _black[1][-1]) <= 2, (_black[0][0], _black[1][0], _black[0][-1], _black[1][-1])
+
 # the number of a place never covers a letter of the card's name ("yranitar", 31 Dec)
 ink = lambda im: sum(p[3] > 200 and max(p[:3]) < 60 for p in im.getdata())  # noqa: E731
 box = lambda name: B.Words({"headline": ["a"], "box": True, "board": {"boxes": [{"n": 1, "name": name, "steps": [[0, "$870"]]}]}}, []).price(0, 0, 194, True)  # noqa: E731

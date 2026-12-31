@@ -1,0 +1,138 @@
+id: harley-wrestling-cruise
+campaign: harley-cameron
+title: 'POV: the wrestler starts singing on a wrestling cruise 🚢🤘 #HarleyCameron #Shorts'
+caption: 'A wrestling cruise, and one of the wrestlers has her own rock band 🤘 Would you book it? 👇
+
+
+  #HarleyCameron #aew #wrestling #rock #cruise #livemusic #concert'
+why: POV form, a place nobody expects (a cruise only for wrestling fans) and the ship is in the picture; starts with the last scream and ends just before it, so it loops without a seam; only her live sound
+headline:
+- 'POV: you''re on a *WRESTLING CRUISE* 🚢'
+- and the wrestler starts singing 🤯
+head_until: 18.25
+tall: 1350
+head_y: 205
+shots:
+- src: show-b
+  in: 27.95
+  out: 29.25
+  zoom: 1.0
+  x: 0.79
+  y: 0
+  sync: true
+- src: show-b
+  in: 11.0
+  out: 12.2
+  zoom: 1.0
+  x: 0.295
+  y: 0
+  sync: true
+- src: show-b
+  in: 12.2
+  out: 13.3
+  zoom: 1.2
+  x: 0.243
+  y: 0.16
+  sync: true
+- src: show-b
+  in: 13.3
+  out: 14.5
+  zoom: 1.0
+  x: 0.295
+  y: 0
+  sync: true
+- src: show-a
+  in: 17.0
+  out: 18.2
+  zoom: 1.7
+  x: 1
+  y: 0.594
+  sync: true
+- src: show-b
+  in: 15.7
+  out: 17.1
+  zoom: 1.2
+  x: 0.477
+  y: 0.8
+  sync: true
+- src: show-a
+  in: 6.4
+  out: 7.6
+  zoom: 2.2
+  x: 1
+  y: 0.4525
+  sync: true
+- src: show-b
+  in: 18.3
+  out: 19.4
+  zoom: 1.2
+  x: 0.51
+  y: 0.4
+  sync: true
+- src: show-b
+  in: 19.4
+  out: 20.4
+  zoom: 1.0
+  x: 0.57
+  y: 0
+  sync: true
+- src: show-b
+  in: 20.4
+  out: 21.5
+  zoom: 1.0
+  x: 0.635
+  y: 0
+  sync: true
+- src: show-b
+  in: 21.5
+  out: 22.6
+  zoom: 1.0
+  x: 0.68
+  y: 0
+  sync: true
+- src: show-b
+  in: 22.6
+  out: 23.9
+  zoom: 1.2
+  x: 0.786
+  y: 0.1
+  sync: true
+- src: show-b
+  in: 23.9
+  out: 25.2
+  zoom: 1.0
+  x: 0.79
+  y: 0
+  sync: true
+- src: show-b
+  in: 25.2
+  out: 26.4
+  zoom: 1.15
+  x: 0.88
+  y: 0.2
+  sync: true
+- src: show-b
+  in: 26.4
+  out: 27.95
+  zoom: 1.0
+  x: 0.79
+  y: 0
+  sync: true
+voice:
+- src: show-b
+  in: 27.95
+  out: 29.25
+  at: 0
+  mute_words: true
+- src: show-b
+  in: 11.0
+  out: 27.95
+  at: 1.3
+  mute_words: true
+notes:
+- at: 12.95
+  until: 18.25
+  text: would you book this? 👇
+  size: 84
+  y: 1360
+  fx: pop

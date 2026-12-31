@@ -1,7 +1,7 @@
 name: New reels in the winners' form
-# Every day after the format study, without the Mac: catalogue of the films, orders, building, a strict look, then the question to the owner by mail.
+# Every day right after the free quota starts anew (08:00 UTC) and before the studies, because writing and judging need the 20 good answers of the day. Without the Mac: catalogue of the films, orders, building, a strict look, then the question to the owner by mail.
 on:
-  schedule: [{cron: "10 9 * * *"}]
+  schedule: [{cron: "4 8 * * *"}]
   workflow_dispatch:
     inputs:
       campaign: {description: "campaign", default: "boxabl"}

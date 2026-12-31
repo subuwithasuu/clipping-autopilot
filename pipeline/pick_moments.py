@@ -196,7 +196,8 @@ FREE_PROVIDERS = [
     ("openrouter", "https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY",
      "nvidia/nemotron-3-ultra-550b-a55b:free"),
     ("nvidia", "https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY", os.environ.get("NVIDIA_API_KEY_MODEL", "moonshotai/kimi-k3.1-pro")),
-    ("nvidia", "https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY", "mistralai/mistral-large-4-1t-a52b"),
+    ("nvidia", "https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY", "nvidia/nemotron-3-ultra-550b-a55b"),
+    ("nvidia", "https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY", "z-ai/glm-5.3-flash"),
     ("nvidia", "https://integrate.api.nvidia.com/v1/chat/completions", "NVIDIA_API_KEY", "nvidia/nemotron-3.5-lightning-30b-a3b"),   # NIM free tier ~40 req/min
     ("mistral", "https://api.mistral.ai/v1/chat/completions", "MISTRAL_API_KEY", os.environ.get("MISTRAL_API_KEY_MODEL", "mistral-small-latest")),
     ("mistral", "https://api.mistral.ai/v1/chat/completions", "MISTRAL_API_KEY", "mistral-large-latest"),
