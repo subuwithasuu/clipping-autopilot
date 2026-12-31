@@ -74,4 +74,18 @@ with tempfile.TemporaryDirectory() as t:
     assert one[0]["channels"] == ["dealdeskdaily"] and one[0]["instagram"] == "posted" and one[0]["youtube"] == "ready", one      # already on Instagram: never there again; the chosen channel stays
     q = comment(Y.OWNER, "yes 1\nno 2 boring")
     assert q[0]["youtube"] == "ready" and len(q[0]["channels"]) == 1 and q[1]["why_not"] == "boring" and "youtube" not in q[1] and said[-1][:2] == ("issue", "close")
+
+# a yes for a campaign whose only channel still needs the owner's sign-in is kept and says so
+import tempfile  # noqa: E402
+with tempfile.TemporaryDirectory() as t:
+    keep, Y.ROOT = Y.ROOT, Path(t); (Y.ROOT / "config").mkdir(); (Y.ROOT / "config/channels.yaml").write_text("youtube: {a: {campaigns: [boxabl]}, b: {campaigns: [boxabl], new: true}, c: {campaigns: [pokemon], new: true}, d: {campaigns: [parrot], weak: true}}")
+    q = [{"id": i, "campaign": c, "status": "asked"} for i, c in (("x", "boxabl"), ("y", "pokemon"), ("z", "parrot"))]; said = Y.apply(q, ["x", "y", "z"], {1: (True, ""), 2: (True, ""), 3: (True, "")}); Y.ROOT = keep
+    assert [x.get("channels") for x in q] == [["a"], ["c"], None] and q[1]["youtube"] == "ready" and "sign in" in said[1] and "sign in" not in said[0] and "no YouTube channel" in said[2], (q, said)
+
+# the writer: the two good Gemini models, then the big free ones, the small one only at the very end
+used = []
+def one(client, parts, schema, models, heat): used.append(models[0]); return [{"n": 1}] if models[0].endswith("lite") else None
+def other(prompt, schema, tier, model): used.append(model); return (_ for _ in ()).throw(RuntimeError("HTTP 429")) if "kimi" in model else {"orders": [{"n": 2}]}
+assert D.write(None, "text", {"type": "ARRAY"}, .6, one, other) == [{"n": 2}] and used == ["gemini-3.6-flash", "moonshotai/kimi-k3.1-pro", "mistralai/mistral-large-4-1t-a52b"], used
+used.clear(); assert D.write(None, "text", {"type": "ARRAY"}, .6, one, lambda *a: (_ for _ in ()).throw(RuntimeError("down"))) == [{"n": 1}] and used[-1] == "gemini-3.5-flash-lite", used
 print("PROVEN")

@@ -25,4 +25,6 @@ assert "1 reels wait" in w and "1 reels are ready" in w and "Boxabl" in w and "P
 now = datetime.now(timezone.utc); z = lambda m: (now - timedelta(minutes=m)).isoformat()
 w = " ".join(A.waiting([], {}, [{"id": "fast", "status": "done", "posted_at": z(60), "handed_in_at": z(58)}, {"id": "slow", "status": "done", "posted_at": z(60), "handed_in_at": z(49)}, {"id": "gone", "status": "expired", "posted_at": z(500)}, {"id": "old", "status": "expired", "posted_at": z(30000)}]))
 assert "handed in: 2, the slowest 11 minutes" in w and "gone" in w and "old" not in w, w
+w = " ".join(A.waiting([{"youtube": "ready", "channels": ["poke"]}, {"youtube": "ready", "channels": ["ok"]}], {}, [], {"poke"}))
+assert "1 approved reels wait for your sign-in** on poke" in w and "- 1 reels are ready" in w, w
 print("PROVEN")

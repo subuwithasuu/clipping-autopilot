@@ -8,6 +8,8 @@ Order file:
   voice: [{src: VIDEO_ID, in: 1.0, out: 4.2, at: 0.5}]     somebody speaks over other pictures, with captions
   bubbles: [{at: 0.2, until: 5, who: them|me, text: ...}]    a chat      notes: [{at: 1, until: 2, text: ..., y: 900, size: 90}]    big words
   clock: [[at, seconds on the clock], ...]     a stopwatch between known times      list: {title: ..., rows: [{at: 1.5, text: ...}]}    a ranking, last row first
+  board: {y: 250, boxes: [{n: 5, name: "app $0.48", steps: [[0.4, "$4"], [2.9, "$42"]]}, ...]}     a row of boxes whose numbers jump, the last step of each rings the till; before the first step only its place n and "?"
+  box: true     black text on white boxes in TikTok Sans      plain: true     no colour filter, no sharpening, no slow zoom (brands that forbid them)
   tall: 1400     height of the picture when a whole house must be seen: black above (headline) and below; pic_y = its top edge
   music: {genre: phonk, seed: 3, turn: 4.2, gain: 0.8}     turn = second of the drop"""
 from __future__ import annotations
@@ -18,6 +20,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import threading
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -27,7 +30,8 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 ROOT = Path(__file__).resolve().parent.parent
 SCORE = ROOT / "pipeline" / "score"
 W, H, FPS, SR = 1080, 1920, 30, 48000
-FONT, YELLOW, WHITE = str(ROOT / "assets" / "fonts" / "Montserrat-ExtraBold.ttf"), (255, 214, 10), (255, 255, 255)
+FONT, YELLOW, WHITE, BLACK = str(ROOT / "assets" / "fonts" / "Montserrat-ExtraBold.ttf"), (255, 214, 10), (255, 255, 255), (12, 12, 12)
+TIKTOK = str(ROOT / "assets" / "fonts" / "TikTokSans.ttf")      # SIL Open Font License 1.1, github.com/tiktok/TikTokSans
 EMOJI = re.compile(r"([\U0001F000-\U0001FAFF☀-➿]️?)")
 SPELL = {"boxable": "BOXABL", "boxables": "BOXABLs", "boxabl": "BOXABL"}
 
@@ -39,14 +43,19 @@ def sh(*a, **k) -> subprocess.CompletedProcess:
     return r
 
 
+ONE = threading.Lock()
+
+
 def source(campaign: str, src: str) -> Path:
     """The film on this computer, or from the GitHub release `sources` (scripts/fetch_sources.py puts it there)."""
-    for f in (ROOT / src, ROOT / "campaigns" / campaign / "source" / f"{src}.mp4", ROOT / "work" / "sources" / f"{campaign}__{src}.mp4"):
-        if f.is_file():
-            return f
-    f.parent.mkdir(parents=True, exist_ok=True)
-    sh("gh", "release", "download", "sources", "--pattern", f.name, "--dir", f.parent, "--clobber")
-    return f
+    with ONE:                                                               # several shots are cut at once: one of them fetches the film, the others wait
+        for f in (ROOT / src, ROOT / "campaigns" / campaign / "source" / f"{src}.mp4", ROOT / "work" / "sources" / f"{campaign}__{src}.mp4"):
+            if f.is_file():
+                return f
+        f.parent.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=f.parent) as t:                # a download that breaks off never looks like a film
+            sh("gh", "release", "download", "sources", "--pattern", f.name, "--dir", t); (Path(t) / f.name).replace(f)
+        return f
 
 
 def lengths(shots: list[dict]) -> list[tuple[float, float]]:
@@ -112,10 +121,15 @@ def transcript(src: str, film: Path | None = None) -> list:
 
 # ---------- pictures of words
 _F: dict = {}
+face = FONT
 
 
 def font(size: int):
-    return _F.setdefault(size, ImageFont.truetype(FONT, size))
+    if (face, size) not in _F:
+        _F[face, size] = f = ImageFont.truetype(face, size)
+        if face == TIKTOK:
+            f.set_variation_by_name("ExtraBold")
+    return _F[face, size]
 
 
 def smile(ch: str, size: int) -> Image.Image | None:
@@ -193,9 +207,35 @@ class Words:
     """All text of the reel. state(t) says what stands there, page(t) draws it: a new picture only when something changed."""
 
     def __init__(self, o: dict, caps: list[dict]):
-        self.o, self.caps, self.made = o, caps, {}
-        self.head = pill([fit(x, 66, 900) for x in o["headline"]], back=(0, 0, 0, 0 if "tall" in o else 235)) if o.get("headline") else None
+        global face
+        self.o, self.caps, self.made, face = o, caps, {}, TIKTOK if o.get("box") else FONT
+        self.head = None if not o.get("headline") else self.boxed(o["headline"], 54) if o.get("box") else pill([fit(x, 66, 900) for x in o["headline"]], back=(0, 0, 0, 0 if "tall" in o else 235))
         self.top = o.get("head_y", 330)
+
+    def boxed(self, lines: list[str], size: int, back=(*WHITE, 255)) -> Image.Image:
+        return pill([fit(x, size, 960, fill=BLACK, key=BLACK) for x in lines], back=back, pad=(26, 12), gap=-8, r=14)
+
+    def text(self, t: str, size: int, wide: int, fill=WHITE) -> Image.Image:
+        return self.boxed([t], round(size * .62)) if self.o.get("box") else fit(t, size, wide, fill=fill, edge=9)
+
+    def board(self, t: float) -> tuple:
+        """(which step, frames since it came) of every box; -1 = still waiting."""
+        out = []
+        for b in (self.o.get("board") or {}).get("boxes", []):
+            k = max((i for i, (at, _) in enumerate(b["steps"]) if at <= t + 1e-6), default=-1); out.append((k, min(3, int((t - b["steps"][k][0]) * FPS + .01)) if k >= 0 else 0))
+        return tuple(out)
+
+    def label(self, i: int, k: int) -> str:
+        b = self.o["board"]["boxes"][i]; return b["name"] if k >= 0 or "n" not in b else ""
+
+    def price(self, i: int, k: int, wide: int, live: bool) -> Image.Image:
+        b = self.o["board"]["boxes"][i]; im = Image.new("RGBA", (wide, 150)); d = ImageDraw.Draw(im)
+        d.rounded_rectangle((0, 10, wide - 1, 149), 14, fill=(*WHITE, 255 if k >= 0 else 150), outline=(46, 224, 60, 255) if live else None, width=7 if live else 0)
+        for text, size, y in ((self.label(i, k), 38, 22), (b["steps"][k][1] if k >= 0 else "?", 70, 56 if k >= 0 else 36)):
+            p = fit(text, size, wide - 24, fill=BLACK, key=BLACK); im.alpha_composite(p, (max(0, (wide - p.width) // 2), y + (round(size * 1.34) - p.height) // 2))
+        if "n" in b:
+            d.ellipse((0, 0, 47, 47), fill=(*BLACK, 255), outline=(*WHITE, 255), width=3); d.text((24, 24), str(b["n"]), font=font(30), fill=(*WHITE, 255), anchor="mm")
+        return im
 
     def clock(self, t: float) -> str:
         c = self.o.get("clock")
@@ -207,10 +247,10 @@ class Words:
     def state(self, t: float) -> tuple:
         live = lambda xs: tuple((i, min(3, int((t - x["at"]) * FPS + .01))) for i, x in enumerate(xs) if x["at"] <= t + 1e-6 and t < x.get("until", 1e9))
         rows = (self.o.get("list") or {}).get("rows", [])
-        return t < self.o.get("head_until", 1e9), live(self.caps), live(self.o.get("bubbles", [])), live(self.o.get("notes", [])), live(rows), self.clock(t)
+        return t < self.o.get("head_until", 1e9), live(self.caps), live(self.o.get("bubbles", [])), live(self.o.get("notes", [])), live(rows), self.clock(t), self.board(t)
 
     def page(self, t: float) -> Image.Image:
-        head, caps, bubs, notes, rows, clock = self.state(t)
+        head, caps, bubs, notes, rows, clock, board = self.state(t)
         im = Image.new("RGBA", (W, H)); get = lambda k, f: self.made[k] if k in self.made else self.made.setdefault(k, f())
         if head and self.head:
             put(im, self.head, W / 2, self.top)
@@ -220,9 +260,13 @@ class Words:
             put(im, pop(p, age / FPS), W - 70 - p.width / 2 if b["who"] == "me" else 70 + p.width / 2, y + p.height / 2); y += p.height + 20
         for i, age in notes:
             n = self.o["notes"][i]; col = tuple(n.get("color", WHITE))
-            put(im, pop(get(("n", i), lambda: fit(n["text"], n.get("size", 92), 960, fill=col, edge=9)), age / FPS), n.get("x", W / 2), n.get("y", 1240))
+            put(im, pop(get(("n", i), lambda: self.text(n["text"], n.get("size", 92), 960, col)), age / FPS), n.get("x", W / 2), n.get("y", 1240))
         for i, age in caps:
-            put(im, pop(get(("c", i), lambda: fit(self.caps[i]["text"], 84, 940, edge=9)), age / FPS), W / 2, self.o.get("caps_y", 1290))
+            put(im, pop(get(("c", i), lambda: self.text(self.caps[i]["text"], 84, 940)), age / FPS), W / 2, self.o.get("caps_y", 1290))
+        if board:
+            n, wide = len(board), (W - 60 - 12 * (len(board) - 1)) // len(board); live = max((i for i in range(n) if board[i][0] >= 0), key=lambda i: self.o["board"]["boxes"][i]["steps"][board[i][0]][0], default=-1)
+            for i, (k, age) in enumerate(board):
+                put(im, pop(get(("p", i, k, i == live), lambda: self.price(i, k, wide, i == live)), age / FPS), 30 + wide / 2 + i * (wide + 12), self.o["board"].get("y", 250))
         if clock:
             put(im, get(("t", clock), lambda: pill([words_img(clock, 74, fill=(255, 69, 58))], pad=(30, 8), r=24)), W / 2, self.o.get("clock_y", 505))
         if self.o.get("list"):
@@ -247,13 +291,17 @@ def cuts_in(f: Path, a: float, b: float) -> list[float]:
     return [float(x) for x in re.findall(rb"pts_time:([\d.]+)", r.stderr)]
 
 
-def cut(f: Path, s: dict, frames: int, out: Path, tall: int = H, top: int = 0) -> None:
+def look(o: dict) -> str:
+    return "" if o.get("plain") else "unsharp=5:5:0.5,eq=contrast=1.05:saturation=1.12,"
+
+
+def cut(f: Path, s: dict, frames: int, out: Path, tall: int = H, top: int = 0, grade: str = look({})) -> None:
     w, h = (int(x) for x in sh("ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", f).stdout.decode().strip().strip(",").split(",")[:2])
-    ch = min(h, w * tall / W) / s.get("zoom", 1); cw = ch * W / tall; d, p = frames / FPS, s.get("push", .05)
+    ch = min(h, w * tall / W) / s.get("zoom", 1); cw = ch * W / tall; d, p = frames / FPS, s.get("push", .05 if grade else 0)
     size = lambda n: f"trunc({n}*(1+{p}*t/{d:.3f})/2)*2"
     sh("ffmpeg", "-nostdin", "-y", "-v", "error", "-ss", s["in"], "-t", s["out"] - s["in"] + .3, "-i", f, "-an", "-vf",
        f"setpts=(PTS-STARTPTS)/{s.get('speed', 1)},fps={FPS},crop={cw:.0f}:{ch:.0f}:{(w - cw) * s.get('x', .5):.0f}:{(h - ch) * s.get('y', .5):.0f},scale=w='{size(W)}':h='{size(tall)}':eval=frame:flags=bicubic,crop={W}:{tall},"
-       f"unsharp=5:5:0.5,eq=contrast=1.05:saturation=1.12,tpad=stop_mode=clone:stop_duration=2,pad={W}:{H}:0:{top}:black,setsar=1,format=yuv420p", "-frames:v", frames, "-c:v", "libx264", "-preset", "veryfast", "-crf", 15, out)
+       f"{grade}tpad=stop_mode=clone:stop_duration=2,pad={W}:{H}:0:{top}:black,setsar=1,format=yuv420p", "-frames:v", frames, "-c:v", "libx264", "-preset", "veryfast", "-crf", 15, out)
 
 
 def sound(o: dict, shots: list[dict], when: list, total: float, d: Path) -> Path:
@@ -270,6 +318,7 @@ def sound(o: dict, shots: list[dict], when: list, total: float, d: Path) -> Path
     import fx as F
     R = np.random.default_rng(o.get("music", {}).get("seed", 1))
     marks = [(a, s["fx"], .32) for s, (a, _) in zip(shots, when) if s.get("fx")] + [(b["at"], "pop", .30) for b in o.get("bubbles", [])] + [(r["at"], "ding", .34) for r in (o.get("list") or {}).get("rows", [])] + [(x["at"], x["fx"], .34) for x in o.get("notes", []) if x.get("fx")]
+    marks += [(at, "cash" if i == len(b["steps"]) - 1 else "tick", .4 if i == len(b["steps"]) - 1 else .2) for b in (o.get("board") or {}).get("boxes", []) for i, (at, _) in enumerate(b["steps"])]
     for t, kind, g in marks:
         made = F.make(kind if kind in F.KINDS else "pop", R, .5); x, lead = made if isinstance(made, tuple) else (made, 0)
         i = max(0, int((t - lead) * SR)); x = x[: n - i]; fx[i:i + len(x)] += x * g
@@ -296,7 +345,7 @@ def build(o: dict, out: Path) -> Path:
         d = Path(t)
         with ThreadPoolExecutor(4) as ex:
             wav = ex.submit(sound, o, shots, when, total, d)
-            list(ex.map(lambda k: cut(source(o["campaign"], shots[k]["src"]), shots[k], round((when[k][1] - when[k][0]) * FPS), d / f"{k:03d}.mp4", o.get("tall", H), o.get("pic_y", (H - o.get("tall", H)) // 2 + (45 if "tall" in o else 0))), range(len(shots))))
+            list(ex.map(lambda k: cut(source(o["campaign"], shots[k]["src"]), shots[k], round((when[k][1] - when[k][0]) * FPS), d / f"{k:03d}.mp4", o.get("tall", H), o.get("pic_y", (H - o.get("tall", H)) // 2 + (45 if "tall" in o else 0)), look(o)), range(len(shots))))
             wav = wav.result()
         (d / "all.txt").write_text("".join(f"file '{d}/{k:03d}.mp4'\n" for k in range(len(shots))))
         p = subprocess.Popen(["ffmpeg", "-nostdin", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(d / "all.txt"), "-f", "rawvideo", "-pix_fmt", "rgba", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "pipe:0", "-i", str(wav),

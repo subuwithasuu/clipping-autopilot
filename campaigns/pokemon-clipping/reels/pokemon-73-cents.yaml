@@ -1,0 +1,111 @@
+campaign: pokemon-clipping
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+id: pokemon-73-cents
+title: 'The app says $0.73. Then the bids started 😳 #Shorts'
+caption: 'The app says 73 cents. The chat says something else. Who is right? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: one card, one race, the number climbs and nobody leaves before it stops (form of 'How Much MONEY Does It Take')
+headline:
+- The app says this card is *$0.73*
+- now watch the bids 😳
+head_until: 11.9
+shots:
+- src: fresh2/15
+  in: 3.45
+  out: 5.0
+  y: 0.04
+  zoom: 1.36
+- src: fresh2/15
+  in: 5.0
+  out: 31.6
+  speed: 3
+  y: 0.04
+  fx: whoosh
+  zoom: 1.36
+- src: fresh2/15
+  in: 32.0
+  out: 33.5
+  y: 0.04
+  fx: impact
+  zoom: 1.36
+- src: fresh2/15
+  in: 35.9
+  out: 38.2
+  y: 0.04
+  zoom: 1.36
+voice:
+- src: fresh2/15
+  in: 3.6
+  out: 5.02
+  at: 0.15
+  mute_words: true
+- src: fresh2/15
+  in: 36.62
+  out: 38.2
+  at: 12.62
+  mute_words: true
+notes:
+- at: 11.9
+  until: 14.2
+  text: 'SOLD. who is right: app or chat? 👇'
+  size: 86
+  y: 148
+  fx: pop
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $0.73
+  - name: they bid
+    steps:
+    - - 0.5
+      - $1
+    - - 1.53
+      - $2
+    - - 1.87
+      - $5
+    - - 2.2
+      - $8
+    - - 2.53
+      - $12
+    - - 2.87
+      - $21
+    - - 3.2
+      - $27
+    - - 3.53
+      - $43
+    - - 3.87
+      - $51
+    - - 4.2
+      - $61
+    - - 4.53
+      - $71
+    - - 4.87
+      - $81
+    - - 5.53
+      - $84
+    - - 6.2
+      - $92
+    - - 6.87
+      - $100
+    - - 7.87
+      - $125
+    - - 8.87
+      - $140
+    - - 9.87
+      - $155
+    - - 10.45
+      - $170
+music:
+  genre: phonk
+  seed: 23
+  turn: 10.4
+  gain: 0.8

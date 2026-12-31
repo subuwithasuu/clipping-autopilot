@@ -71,11 +71,11 @@ def gemini():
     return genai.Client(api_key=os.environ["GEMINI_API_KEY"], http_options=genai.types.HttpOptions(timeout=120_000))
 
 
-def ask(client, parts: list, schema: dict, best: bool = False, heat: float = .2):
+def ask(client, parts: list, schema: dict, best: bool = False, heat: float = .2, models: list | None = None):
     """best = the strongest model first (few, important questions), otherwise the cheapest first."""
     from google.genai import types
     from pick_moments import MODELS
-    for m in (MODELS if best else MODELS[::-1]) * 2:
+    for m in (models or (MODELS if best else MODELS[::-1])) * 2:
         try:
             r = client.models.generate_content(model=m, contents=types.Content(role="user", parts=parts), config=types.GenerateContentConfig(response_mime_type="application/json", response_schema=schema, temperature=heat))
             return json.loads(r.text)

@@ -24,6 +24,14 @@ w = B.Words({"headline": ["a *b*"], "notes": [{"at": 1, "until": 2, "text": "x"}
 assert w.state(0) == w.state(.01) and w.state(.5) != w.state(1.0) and w.clock(1) == "01:00" and w.clock(2.4) == "02:00" and w.clock(3) == ""
 assert B.words_img("a", 60).width < B.words_img("a *b*", 60).width and B.fit("x" * 80, 90, 900).width <= 905
 
+# a board of prices that jump (Pokemon: black text on a white box in the brand's font, no filter on the picture)
+w = B.Words({"headline": ["a *b*"], "box": True, "tall": 1600, "board": {"y": 250, "boxes": [{"n": 2, "name": "app $1", "steps": [[1, "$4"], [2, "$42"]]}, {"n": 1, "name": "app $7", "steps": [[3, "$9"]]}]}}, [])
+assert w.board(0) == ((-1, 0), (-1, 0)) and w.board(1.5) == ((0, 3), (-1, 0)) and w.board(2.0)[0] == (1, 0) and w.board(9) == ((1, 3), (0, 3)), w.board(2.0)
+assert w.state(0) == w.state(.5) != w.state(1.0) and w.head.getpixel((w.head.width // 2, 3)) == (255, 255, 255, 255)
+early, late = w.page(0), w.page(9); assert early.getpixel((60, 250))[3] < 200 and late.getpixel((60, 250)) == (255, 255, 255, 255) and early.tobytes() != late.tobytes() and w.label(1, -1) == "" and w.label(1, 0) == "app $7"      # number 1 keeps its secret; a box that waits is pale, a price makes it white
+assert B.font(50).getname()[0] == "TikTok Sans" and B.Words({"headline": ["a"]}, []) and B.font(50).getname()[0] == "Montserrat"
+assert "eq=" in B.look({}) and "unsharp" in B.look({}) and B.look({"plain": True}) == ""
+
 for f in sorted((R / "campaigns").glob("*/reels/*.yaml")):
     o, rule = yaml.safe_load(f.read_text()), yaml.safe_load((f.parent.parent / "rules.yaml").read_text())
     text, sec, clip = f"{o['title']} {o['caption']}", B.lengths(o["shots"])[-1][1], rule.get("clip", {})
@@ -31,4 +39,17 @@ for f in sorted((R / "campaigns").glob("*/reels/*.yaml")):
     assert all(m.lower() in o["caption"].lower() for m in clip.get("required_mentions", []) + clip.get("required_hashtags", [])), (f.name, "a mention is missing")
     assert clip.get("min_seconds", 5) <= sec <= clip.get("max_seconds", 60), (f.name, sec)
     assert "kanye" not in text.lower() and all(s["out"] > s["in"] for s in o["shots"]) and o.get("headline"), f.name
+
+# four shots of one film are cut at the same time: the film is fetched once, and nobody reads half a film (cloud run of 31 Dec: "file exists")
+import tempfile, time  # noqa: E402, E401
+from concurrent.futures import ThreadPoolExecutor  # noqa: E402
+with tempfile.TemporaryDirectory() as t:
+    keep, B.ROOT, got = (B.ROOT, B.sh), Path(t), []
+    def slow(*a, **k):
+        f = Path(a[a.index("--dir") + 1]) / a[a.index("--pattern") + 1]; got.append(f); assert not f.exists(), "file exists"
+        f.write_bytes(b"half"); time.sleep(.05); f.write_bytes(b"whole film")
+    B.sh = slow
+    with ThreadPoolExecutor(4) as ex:
+        read = list(ex.map(lambda _: B.source("boxabl", "v").read_bytes(), range(4)))
+    B.ROOT, B.sh = keep; assert len(got) == 1 and set(read) == {b"whole film"}, (len(got), read)
 print("PROVEN")

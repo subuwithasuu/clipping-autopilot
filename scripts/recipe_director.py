@@ -193,6 +193,24 @@ def again(wrong: list[tuple[dict, str]], least: float) -> str:
     return f"\nYOUR FIRST TRY, every order with what was wrong. Write each of them again, complete, the same idea, every fault repaired. Too short means: add shots until the seconds in the brackets of your shots add up to at least {least + 2:.0f} seconds. A weak first picture means: start with one of the strong shots. Only when an idea cannot be saved, write a new one instead.\n" + "\n".join(f"{json.dumps(m, ensure_ascii=False)}\nWRONG: {w}" for m, w in wrong)
 
 
+WRITERS = [("nvidia", "moonshotai/kimi-k3.1-pro"), ("nvidia", "mistralai/mistral-large-4-1t-a52b"), ("openrouter", "nvidia/nemotron-3-ultra-550b-a55b:free"), ("mistral", "mistral-large-latest")]
+
+
+def write(client, text: str, schema: dict, heat: float, one=lambda c, p, s, m, h: ask(c, p, s, heat=h, models=m), other=None) -> list:
+    """The orders from the strongest writer with quota left today: the good Gemini models, the big free ones, the small Gemini (it copies our old ideas) last."""
+    from pick_moments import MODELS, ask_via
+    if got := one(client, [{"text": text}], schema, MODELS[:2], heat):
+        return got
+    for tier, model in WRITERS:
+        try:
+            got = (other or ask_via)(text, {"type": "OBJECT", "properties": {"orders": schema}, "required": ["orders"]}, tier, model).get("orders")
+        except (Exception, SystemExit) as e:  # noqa: BLE001 - no key here, or no quota: the next one
+            print(f"  {model}: {str(e)[:120]}", file=sys.stderr); continue
+        if got:
+            print(f"  written by {model}", flush=True); return got
+    return one(client, [{"text": text}], schema, MODELS[2:], heat) or []
+
+
 def repair(asked, attempt, keep: int, least: float) -> list[str]:
     """Ask for orders, try them and hand every fault back to be repaired, until enough are good or three rounds are over."""
     kept, wrong = [], []
@@ -241,7 +259,7 @@ def main() -> int:
             queue.append({"id": o["id"], "campaign": c, "file": f"work/recipes/{o['id']}.mp4", "caption": o["caption"], "title": o["title"], "hook": " ".join(o["headline"]), "hook_style": "recipe", "source": o["shots"][0]["src"], "created": datetime.now(timezone.utc).isoformat(timespec="seconds"), "status": "asked", "note": "waits for the owner's yes", "marks": {k: v[k] for k in ("stops_the_thumb", "clear_without_sound", "makes_you_feel")}})
         old.append(" ".join(o["headline"])); return o["id"], ""
 
-    kept = repair(lambda extra: ask(client, [types.Part(text=text + extra)], arr(ORDER), best=True, heat=.6 if extra else 1.0) or [], attempt, a.keep, rule["clip"].get("min_seconds", 9))
+    kept = repair(lambda extra: write(client, text + extra, arr(ORDER), .6 if extra else 1.0), attempt, a.keep, rule["clip"].get("min_seconds", 9))
     if kept and not a.dry_run:
         qf.write_text(json.dumps(queue, indent=1, ensure_ascii=False))
     (ROOT / "work").mkdir(exist_ok=True); (ROOT / "work" / "new_reels.txt").write_text("\n".join(kept)); print(f"{c}: {len(kept)} new reels")

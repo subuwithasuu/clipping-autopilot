@@ -53,11 +53,15 @@ def verdicts(text: str, n: int) -> dict[int, tuple[bool, str]]:
     return out
 
 
+def youtube() -> dict:
+    return yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"]
+
+
 def channel_for(campaign: str, queue: list[dict]) -> str | None:
-    """The channel of this campaign with the fewest reels waiting."""
-    chans = [k for k, v in yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"].items() if campaign in v.get("campaigns", []) and not v.get("new") and not v.get("weak")]
+    """The channel of this campaign with the fewest reels waiting. One without a key yet only when there is no other: the reel goes out as soon as the owner signed in."""
+    chans = {k: v for k, v in youtube().items() if campaign in v.get("campaigns", []) and not v.get("weak")}
     waiting = Counter(c for x in queue if x.get("youtube") == "ready" for c in x.get("channels", []))
-    return min(chans, key=lambda c: waiting[c], default=None)
+    return min(chans, key=lambda c: (bool(chans[c].get("new")), waiting[c]), default=None)
 
 
 def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]]) -> list[str]:
@@ -69,7 +73,7 @@ def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]]) 
         if not yes:
             x |= {"status": "rejected", "why_not": why or "no reason given", "note": "the owner said no"}; lines.append(f"{i}: not posted" + (f" ({why}), the next reels will respect that" if why else "")); continue
         ch = (x.get("channels") or [channel_for(x["campaign"], queue)])[0]; x |= {"status": "approved", "note": "approved by the owner"} | ({"youtube": "ready", "channels": [ch]} if ch else {}) | {"instagram": x.get("instagram") or "ready"}      # goes out as soon as a page of the campaign has a key
-        lines.append(f"{i}: goes out on YouTube, {ch}, in the next free posting window" if ch else f"{i}: approved, but no YouTube channel with a key belongs to {x['campaign']}")
+        lines.append(f"{i}: approved, but {ch} has no key yet. It goes out as soon as you sign in to that channel once" if ch and youtube().get(ch, {}).get("new") else f"{i}: goes out on YouTube, {ch}, in the next free posting window" if ch else f"{i}: approved, but no YouTube channel with a key belongs to {x['campaign']}")
     return lines
 
 
