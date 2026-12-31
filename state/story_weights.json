@@ -1,8 +1,8 @@
 {
  "shapes": {
-  "hidden_leverage": 0.87,
+  "hidden_leverage": 0.757,
   "contrarian_truth": 0.87
  },
- "pace": 1.322,
+ "pace": 1.5,
  "looks_off": []
 }

@@ -1,16 +1,38 @@
 {
- "read": "2026-12-27T15:58+00:00",
+ "read": "2026-12-31T09:24+00:00",
  "campaigns": {
+  "712b873b-e8ab-4006-a0d8-d70c110bf849": {
+   "name": "Ryleeex YouTube Campaign",
+   "brand": "Balance Reddit Marketing",
+   "budget": 1000.0,
+   "spent": 819.5,
+   "open": true,
+   "almost_full": false,
+   "people": 106,
+   "approved_clips": 153,
+   "views": 124470,
+   "pay": {},
+   "flat": {
+    "youtube": 5.0
+   },
+   "draft_first": false,
+   "show_audience": false,
+   "bio_link": "",
+   "topics": [
+    "personal-brand"
+   ],
+   "rules": "1. Content & Source\n• Approved Material: Use only the official @ryleeex ASMR videos from the Drive folder (don't rip compressed audio from YouTube).\n• No Single Re-uploads: Every video must be a themed compilation mixing at least 3–4 different scenarios. Don't copy another clipper's clip order, thumbnail, or title.\n• Keep it SFW: Follow YouTube’s Advertiser-Friendly Guidelines (no NSFW, age-restrictions, or TOS violations).\n2. Editing\n• Length: 5 to 8 minutes (strictly between 5:00 and 8:30). Under 5 minutes = rejected.\n• Audio: Keep original binaural/stereo audio clean. No background music, SFX, or loud cuts. Use gentle 1–2 second crossfades between clips.\n• Pacing: Keep slow pauses intact—only cut mistakes or background noise.\n• Subtitles: Required.\n• Quality: 1080p (16:9) minimum, 320 kbps audio, no watermarks.\n3. Titles, Descriptions & Posting\n• Title: 100% lowercase only, using the format:  asmr compilation.\n• Yes: tapping asmr compilation, whispering asmr compilation…, mic brushing asmr compilation, my first asmr compilation…, her first asmr compilation…\n• No: Ryleeex Tapping ASMR, BEST ASMR 2026!!, Sleep Video\n• Description (Anti-Spam): Do not paste just the promo line or repeat identical text. Write 1–2 short, unique sentences about the triggers in that video, include the text: (her OF is ryleeex) cleanly in plain text.\n\n• Example: favorite soft-spoken and tapping moments for late-night sleep.\n(her OF is ryleeex)\n\nSchedule: Post 1 video per week for the first 2 weeks to warm up the account. After 2 weeks, you can scale up to 3 videos per week (space uploads out on separate days—no daily spamming).\n• Thumbnails: Clean, high-res cozy frame from the video.\n4. Account Setup & Branding\n• Account: Use an aged YouTube account you already own—do not create a brand-new account.\n• Channel Name / Handle: Make the channel name ASMRgirls or something similar (must include asmr in the name).\n• Channel Bio / Description: Must include:\nasmr fanpage for the goddess ryleeex! Not her official channel!  \n\nAdd in more things as well in the description to make it stand out"
+  },
   "9c29c69c-e20d-4eb2-bb00-691b825df7eb": {
    "name": "Mobile Edtech App | $2.50 CPM Slideshows & Clips",
    "brand": "Peptides Academy",
    "budget": 1000.0,
-   "spent": 563.84,
+   "spent": 912.73,
    "open": true,
-   "almost_full": false,
+   "almost_full": true,
    "people": 9,
-   "approved_clips": 36,
-   "views": 226536,
+   "approved_clips": 47,
+   "views": 367609,
    "pay": {
     "instagram": [
      2.5,
@@ -33,6 +55,7 @@
      100.0
     ]
    },
+   "flat": {},
    "draft_first": false,
    "show_audience": false,
    "bio_link": "https://peptidesacademy.co/?utm_source=contentrewards&utm_medium=ugc&utm_campaign=cr-test-1",
@@ -44,13 +67,13 @@
   "401f9458-d426-47fb-9f8f-83002a162cb5": {
    "name": "Jason Wojo Clipping | Coach & Mentor | Viral Clips",
    "brand": "Jason Wojo",
-   "budget": 18400.0,
-   "spent": 17688.0,
+   "budget": 20400.0,
+   "spent": 19428.17,
    "open": true,
    "almost_full": true,
-   "people": 449,
-   "approved_clips": 5416,
-   "views": 15156904,
+   "people": 453,
+   "approved_clips": 5536,
+   "views": 16838963,
    "pay": {
     "tiktok": [
      1.0,
@@ -73,6 +96,7 @@
      250.0
     ]
    },
+   "flat": {},
    "draft_first": true,
    "show_audience": false,
    "bio_link": "",
@@ -85,12 +109,12 @@
    "name": "Pokemon Clipping !",
    "brand": "Clipperazzi",
    "budget": 4600.0,
-   "spent": 2504.49,
+   "spent": 2948.86,
    "open": true,
    "almost_full": false,
-   "people": 102,
-   "approved_clips": 1082,
-   "views": 1750605,
+   "people": 119,
+   "approved_clips": 1317,
+   "views": 2022214,
    "pay": {
     "tiktok": [
      1.5,
@@ -108,6 +132,7 @@
      250.0
     ]
    },
+   "flat": {},
    "draft_first": false,
    "show_audience": false,
    "bio_link": "https://apps.apple.com/in/app/whatprice/id6808504126",
@@ -125,7 +150,7 @@
    "almost_full": false,
    "people": 17,
    "approved_clips": 34,
-   "views": 494089,
+   "views": 494090,
    "pay": {
     "instagram": [
      1.5,
@@ -143,6 +168,7 @@
      250.0
     ]
    },
+   "flat": {},
    "draft_first": true,
    "show_audience": false,
    "bio_link": "",
@@ -151,51 +177,16 @@
    ],
    "rules": "Use a strong hook within the first 2 seconds of the video\nInclude on-screen text overlay: \"Download Parrot on iOS & Android\"\nHighlight key Shark Tank pitch moments\nMust tag @ParrotFinance in the caption\nMust include #ParrotPartner in the caption\nInclude clear, high-contrast burned-in subtitles on every video\nFormat videos in 9:16 vertical aspect ratio (1080x1920)\nNo raw unedited rips or low-resolution clips allowed\nCTA required in caption: \"Link in bio to download Parrot\"\nNo financial advice, stock recommendations, or earnings guarantees\nDo not name or tag Shark Tank or ABC in captions or on-screen text\nInclude direct app store link in bio: https://apps.apple.com/us/app/parrot-finance-easy-investing/id6448766645"
   },
-  "27373fdf-e0f4-436e-a420-1102914639f4": {
-   "name": "Stylit AI Outfit App | Up to $1,000 per Video",
-   "brand": "Gorka Studio",
-   "budget": 4949.89,
-   "spent": 2949.13,
-   "open": false,
-   "almost_full": false,
-   "people": 38,
-   "approved_clips": 60,
-   "views": 910371,
-   "pay": {
-    "tiktok": [
-     3.0,
-     3.0,
-     1000.0
-    ],
-    "instagram": [
-     3.0,
-     3.0,
-     1000.0
-    ],
-    "youtube": [
-     3.0,
-     3.0,
-     1000.0
-    ]
-   },
-   "draft_first": false,
-   "show_audience": false,
-   "bio_link": "",
-   "topics": [
-    "fashion"
-   ],
-   "rules": "Hook in the first 2 seconds. Proven formats: iMessage prank to a parent. Dream Closet IRL (the Clueless computer), Nothing to Wear rescue\n\nSay or show \"Stylit\" in the video and write \"Stylit\" in the caption.\n\nIf any part is AI-generated, turn on the platform's AI label to avoid getting restricted.\n\nOriginal content only: no reposts, no fake reviews or testimonials, no competitor apps on screen.\n\nJoin our creator Discord for scripts, examples and coaching: https://discord.gg/eEgW54zdKD"
-  },
   "72dee9ef-6d23-46b4-b3d7-f5ff07e0a741": {
    "name": "Content Rewards x WayinVideo UGC",
    "brand": "Content Rewards x WayinVideo",
    "budget": 10000.0,
-   "spent": 3012.16,
+   "spent": 3756.24,
    "open": true,
    "almost_full": false,
    "people": 11,
-   "approved_clips": 77,
-   "views": 566600,
+   "approved_clips": 83,
+   "views": 758270,
    "pay": {
     "tiktok": [
      4.0,
@@ -213,6 +204,7 @@
      300.0
     ]
    },
+   "flat": {},
    "draft_first": false,
    "show_audience": false,
    "bio_link": "",
@@ -221,16 +213,81 @@
    ],
    "rules": "Create a talking-head video showing how WayinVideo and Content Rewards work together: discover campaigns, create clips, publish, and submit for rewards. Clearly demonstrate both platforms’ value. Ask viewers to comment a keyword, then send a DM containing your own referral links for both platforms. 40% T1 Audience is required."
   },
+  "5ad699cd-7aed-44f7-9b57-489fdd6e2628": {
+   "name": "Superstore: Your Shop in One Link",
+   "brand": "Supersto.re",
+   "budget": 1000.0,
+   "spent": 0.0,
+   "open": null,
+   "almost_full": false,
+   "people": 0,
+   "approved_clips": 0,
+   "views": 0,
+   "pay": {},
+   "flat": {
+    "tiktok": 10.0,
+    "instagram": 10.0,
+    "youtube": 10.0
+   },
+   "draft_first": true,
+   "show_audience": false,
+   "bio_link": "https://supersto.re",
+   "topics": [
+    "business"
+   ],
+   "rules": "What we need:\n- 1 vertical video, 15–45 seconds, 9:16\n- Show the order arriving in WhatsApp — that's the key moment\n- End with supersto.re\n\nYou'll get our creator kit with stickers, end cards and a short brief. No minimum followers. Small sellers welcome."
+  },
+  "99dea944-a29a-4169-8aaf-d6bd6b9ab5bc": {
+   "name": "Psyopanime Clippers — $3 per 1,000 views",
+   "brand": "PsyopAnime",
+   "budget": 1000.0,
+   "spent": 0.0,
+   "open": null,
+   "almost_full": false,
+   "people": 0,
+   "approved_clips": 0,
+   "views": 0,
+   "pay": {
+    "tiktok": [
+     3.0,
+     6.0,
+     210.0
+    ],
+    "instagram": [
+     3.0,
+     6.0,
+     210.0
+    ],
+    "youtube": [
+     3.0,
+     6.0,
+     210.0
+    ],
+    "x": [
+     3.0,
+     6.0,
+     210.0
+    ]
+   },
+   "flat": {},
+   "draft_first": true,
+   "show_audience": false,
+   "bio_link": "",
+   "topics": [
+    "entertainment"
+   ],
+   "rules": "Clip from PSYOPANIME NEWS NETWORK, WORLD WAR 3, PSYOPQUEEN, ENEMIES OF DISCLOSURE, or any NEWS UPDATES. Masters are in Source Footage after you join. If there is something you see on our socials or website that you want to clip, but can't find in Source Footage, let us know. We can provide it.\nKeep the original audio. Do not replace it with trending sounds.\nReframe to 9:16. Keep the subject's face out of the top and bottom 15% so captions and UI don't cover it.\nState the series name in the caption or as an on-screen title.\nNo added branding, watermarks, or logos over the footage (besides ours).\nDo not alter the color grade.\nCredit @psyopanime in the caption.\nCross-platform posting is accepted.\nHook in the first two seconds. Lead with the strongest moment, not a slow build.\nAudience: at least 50% of views must be Tier 1 (US, UK, Canada, Australia, New Zealand, Ireland, Germany, France, Netherlands, Sweden, Norway, Denmark, Switzerland, Austria, Belgium). Submit country analytics with the clip. Majority Tier 2/3 traffic will be rejected."
+  },
   "188c3e39-7850-4896-94df-e7a5be0cfec3": {
    "name": "Boxabl Official Clipping",
    "brand": "Clip Farm",
    "budget": 110065.95,
-   "spent": 32621.03,
+   "spent": 34495.57,
    "open": true,
    "almost_full": false,
-   "people": 1078,
-   "approved_clips": 5082,
-   "views": 49833715,
+   "people": 1120,
+   "approved_clips": 5287,
+   "views": 51579560,
    "pay": {
     "youtube": [
      1.0,
@@ -253,6 +310,7 @@
      500.0
     ]
    },
+   "flat": {},
    "draft_first": false,
    "show_audience": true,
    "bio_link": "",
