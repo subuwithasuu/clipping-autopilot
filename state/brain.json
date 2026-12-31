@@ -1,40 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-10T08:38+00:00",
-   "stage": "skip",
-   "result": "growth reel built nothing (run 48501685750)",
-   "next_action": "diagnose read the job summary",
-   "to": "diagnose",
-   "done": false
-  },
-  {
-   "at": "2026-12-10T08:54+00:00",
-   "stage": "skip",
-   "result": "growth reel built nothing (run 48506918373)",
-   "next_action": "diagnose read the job summary",
-   "to": "diagnose",
-   "done": false
-  },
-  {
-   "at": "2026-12-10T09:08+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0856 animation score 9.0/10 (weakest: motion)",
-   "next_action": "animation: fix Ensure all caption text maintains consistent vertical alignment across cuts to prevent minor jumping between frames.",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48513884350"
-  },
-  {
-   "at": "2026-12-10T09:08+00:00",
-   "stage": "produce",
-   "result": "growth reel growth_20261210-0856",
-   "next_action": "publish: post in a US window",
-   "to": "publish",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
    "at": "2026-12-10T09:21+00:00",
    "stage": "skip",
    "result": "growth reel built nothing (run 48511571655)",
@@ -1744,13 +1710,45 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": false
+  },
+  {
+   "at": "2026-12-31T13:28+00:00",
+   "stage": "score",
+   "result": "growth_20261223-1011 animation score 7.0/10 (weakest: motion)",
+   "next_action": "animation: fix Animate the background elements or introduce dynamic camera zooms between cuts to enhance overall motion.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-31T13:28+00:00",
+   "stage": "score",
+   "result": "growth_20261226-1008 animation score 5.0/10 (weakest: motion)",
+   "next_action": "animation: fix Unify the background grading and eliminate the redundant bottom caption layer so that only one clear, bold text focal po",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-31T13:28+00:00",
+   "stage": "score",
+   "result": "growth_20261227-1048 animation score 5.5/10 (weakest: legibility)",
+   "next_action": "animation: fix Increase caption font weight and add a solid dark backdrop box to boost legibility against changing video backgrounds.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2026-12-31T13:28+00:00",
+   "stage": "score",
+   "result": "growth_20261231-1118 animation score 6.75/10 (weakest: legibility)",
+   "next_action": "animation: fix ",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
   "none": 1.0,
-  "hanazi": 0.87,
+  "hanazi": 0.88,
   "ref-fDa0DayIpsie": 1.04,
-  "ref-fDedej7cjpIf": 0.98,
+  "ref-fDedej7cjpIf": 0.99,
   "ref-6rNkFGbzBd4": 1.0,
   "ref-fDcvVpQof2x": 1.01,
   "ref-fDgINKMTxm68": 1.01,
@@ -1758,11 +1756,11 @@
   "ref-fDXdtUc2D77x": 1.09,
   "ref-Df7WCLIhioY": 1.07,
   "ref-fDetbkyuOUL8": 1.1,
-  "ref-DfXWSw-B7du": 0.89,
-  "ref-fDd5k6mwToFt": 0.98,
+  "ref-DfXWSw-B7du": 0.9,
+  "ref-fDd5k6mwToFt": 0.99,
   "ref-UHOZRdaz4iQ": 0.96,
   "ref-UjXxWtYbz3c": 1.0,
-  "ref-Dd5k6mwToFt": 1.01,
-  "ref-fDfXaWfLBk1b": 0.96
+  "ref-Dd5k6mwToFt": 0.98,
+  "ref-fDfXaWfLBk1b": 0.94
  }
 }

@@ -1979,5 +1979,77 @@
   },
   "fix": "Incorporate consistent ambient motion in the background plates to unify the 3D foreground elements and live-action environments.",
   "ref": "ref-fDfXaWfLBk1b"
+ },
+ {
+  "id": "growth_20261223-1011",
+  "style": "ref-UjXxWtYbz3c",
+  "at": "2026-12-31T13:28+00:00",
+  "motion": 6.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.0,
+  "reasons": {
+   "motion": "Good use of kinetic typography pop-ins and highlighting keywords in red, though some background video loops feel static between text updates.",
+   "legibility": "Bold white all-caps text with high contrast against dark, tinted backgrounds makes it very easy to read on mobile.",
+   "composition": "Centered vertical layout is clean and follows standard safe zones, though background visual elements sometimes compete with the text.",
+   "polish": "Consistent styling and clean typography treatments throughout, though some minor overlapping of multi-line captions could be refined."
+  },
+  "fix": "Animate the background elements or introduce dynamic camera zooms between cuts to enhance overall motion.",
+  "ref": "ref-UjXxWtYbz3c"
+ },
+ {
+  "id": "growth_20261226-1008",
+  "style": "ref-Dd5k6mwToFt",
+  "at": "2026-12-31T13:28+00:00",
+  "motion": 5.0,
+  "legibility": 5.0,
+  "composition": 5.0,
+  "polish": 5.0,
+  "total": 5.0,
+  "reasons": {
+   "motion": "The cuts are frequent and sync to voice, but the 3D assets and backgrounds feel static with minimal internal animation across frames.",
+   "legibility": "Multiple text layers fight for attention between large center cards and small bottom captions with pill highlights, reducing instant readability.",
+   "composition": "Elements are centered vertically but background plates lack depth and thematic consistency, feeling disconnected from the financial topic.",
+   "polish": "Inconsistent background styles, jarring color grading shifts between frames, and redundant overlapping text elements betray an automated template look."
+  },
+  "fix": "Unify the background grading and eliminate the redundant bottom caption layer so that only one clear, bold text focal point remains per frame.",
+  "ref": "ref-Dd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261227-1048",
+  "style": "ref-fDfXaWfLBk1b",
+  "at": "2026-12-31T13:28+00:00",
+  "motion": 6.0,
+  "legibility": 5.0,
+  "composition": 5.0,
+  "polish": 6.0,
+  "total": 5.5,
+  "reasons": {
+   "motion": "3D icons and characters change across cuts, but individual frames rely mostly on static positioning with minimal internal easing or dynamic motion.",
+   "legibility": "Captions at the bottom are small, thin, and frequently blend into varying photographic backgrounds with minimal contrast.",
+   "composition": "Cluttered layout with floating 3D assets awkwardly superimposed over generic architectural video backgrounds, lacking unified framing.",
+   "polish": "Inconsistent background styles, jarring color filters per cut, and plain default font styling reduce professional finish."
+  },
+  "fix": "Increase caption font weight and add a solid dark backdrop box to boost legibility against changing video backgrounds.",
+  "ref": "ref-fDfXaWfLBk1b"
+ },
+ {
+  "id": "growth_20261231-1118",
+  "style": "none",
+  "at": "2026-12-31T13:28+00:00",
+  "motion": 7.0,
+  "legibility": 6.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 6.75,
+  "reasons": {
+   "motion": "The reel features continuous 3D animated elements, character movements, and dynamic kinetic typography that change rapidly across frames.",
+   "legibility": "Subtitles are often duplicated (top and bottom) and sometimes overlap or have low contrast against complex 3D backgrounds.",
+   "composition": "The vertical 9:16 format utilizes 3D dioramas and character models effectively, though text placement occasionally clutters the focal point.",
+   "polish": "Consistent style with cohesive 3D assets and branded color accents, though slight subtitle glitches and overlapping text reduce overall finish."
+  },
+  "fix": "",
+  "ref": "ref-zYBuSyT79q8"
  }
 ]

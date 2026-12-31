@@ -1,22 +1,17 @@
 {
- "generated": "2026-12-30T13:07+00:00",
+ "generated": "2026-12-31T13:28+00:00",
  "n_recipes": 213,
  "outliers_ranked": 40,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 160.79,
-   "example": "Blue pump lifts water into pot"
+   "weight": 161.52,
+   "example": "Comedian speaking into microphone with bold animated captions"
   },
   {
    "item": "story_open_loop",
    "weight": 95.92,
    "example": "Crowd of identical stick figures marching in dark uniform rhythm."
-  },
-  {
-   "item": "stakes",
-   "weight": 16.83,
-   "example": "red hospital voiceover danger"
   },
   {
    "item": "direct_question",
@@ -32,6 +27,11 @@
    "item": "mistake_warning",
    "weight": 13.51,
    "example": "Stick figure on wavy line, text appears"
+  },
+  {
+   "item": "shock_fact",
+   "weight": 12.38,
+   "example": "Blade in fire hotter than melting point"
   }
  ],
  "script_structures": [
@@ -62,12 +62,12 @@
  ],
  "animation": [
   {
-   "item": "None",
-   "weight": 34.08
+   "item": "Hard cuts",
+   "weight": 38.94
   },
   {
-   "item": "Hard cuts",
-   "weight": 33.57
+   "item": "None",
+   "weight": 34.08
   },
   {
    "item": "none",
@@ -92,10 +92,6 @@
    "weight": 9.77
   },
   {
-   "item": "Vertical split screen",
-   "weight": 6.64
-  },
-  {
    "item": "centered vertical miniature diorama",
    "weight": 6.13
   },
@@ -110,6 +106,10 @@
   {
    "item": "bold sans-serif with yellow highlight",
    "weight": 5.95
+  },
+  {
+   "item": "centered",
+   "weight": 5.87
   }
  ],
  "pace": [
@@ -147,16 +147,16 @@
  "psychology": {
   "emotional_trigger": [
    {
-    "item": "Curiosity",
-    "weight": 11.4
-   },
-   {
     "item": "Amusement",
     "weight": 10.94
    },
    {
     "item": "fascination",
     "weight": 8.0
+   },
+   {
+    "item": "Curiosity",
+    "weight": 6.77
    }
   ],
   "curiosity_gap": [
@@ -193,12 +193,12 @@
     "weight": 15.0
    },
    {
-    "item": "final seconds",
-    "weight": 10.81
-   },
-   {
     "item": "Near the end",
     "weight": 10.65
+   },
+   {
+    "item": "Final frame",
+    "weight": 6.62
    }
   ],
   "retention_mechanics": [
@@ -218,15 +218,15 @@
   "social_proof": [
    {
     "item": "High view count",
-    "weight": 19.91
+    "weight": 20.66
    },
    {
     "item": "viral view count",
-    "weight": 15.07
+    "weight": 10.43
    },
    {
-    "item": "None visible",
-    "weight": 7.0
+    "item": "High view count relative to subscriber base",
+    "weight": 10.24
    }
   ],
   "shareable_because": [
@@ -245,13 +245,13 @@
   ]
  },
  "rules": [
-  "Open your animated short with a high-weight curiosity gap hook using an unexplained physical action or transformation within the first secon",
-  "Structure your script using the high-performing narrative arc of hook, action, escalation, climax, and loop to ensure seamless re-watching.",
-  "Employ fast rhythmic hard cuts every 1.5 to 2 seconds to maintain high visual pacing and prevent mid-video drop-off.",
-  "Build your visual format using a vertical 9:16 centered minimalist diorama or split-screen frame to optimize mobile viewing engagement.",
-  "Incorporate open loops and unresolved narrative tension\u2014such as impending structural failure or character survival\u2014that forces viewers to wa",
-  "Trigger emotional fascination and amusement by leveraging rapid physical transformations like clay molding or miniature dioramas.",
-  "Design your retention mechanics around extreme visual contrast and unexpected action sequences that immediately subvert viewer expectations ",
-  "Time your ultimate payoff and loop transition precisely at the end of the clip to artificially inflate your view-duration metrics."
+  "Open your animated short with a curiosity-gap hook backed by bold animated captions to maximize immediate outlier retention.",
+  "Structure your script using the sequence hook > action > escalation > climax > loop to force seamless algorithmic rewatches.",
+  "Execute rapid, hard-cut transitions every 1.5 to 2 seconds to maintain high viewer pacing and prevent drop-off.",
+  "Design your layout using a vertical 9:16 centered tabletop or miniature diorama format with minimalist title overlays.",
+  "Deploy tactile craft elements like brown clay or plasticine combined with rapid visual transformations to trigger viewer fascination.",
+  "Build an unresolving psychological open loop or narrative tension that defers its ultimate payoff entirely to the final frame.",
+  "Trigger audience amusement and curiosity by framing the core visual drama around relatable human paradigms or miniature dilemmas.",
+  "Drive high shareability by anchoring the narrative in extreme visual contrast and an unresolved tension that demands social validation."
  ]
 }
