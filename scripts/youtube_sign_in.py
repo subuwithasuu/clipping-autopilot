@@ -19,7 +19,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "addons"), str(ROOT)]
 import youtube_api_upload as yt  # noqa: E402
 
-KEYS, WAIT = ROOT / "secrets" / "yt_tokens", 600
+KEYS, WAIT = ROOT / "secrets" / "yt_tokens", 3600
 
 
 def missing(cfg: dict, keys: Path) -> list[str]:
@@ -32,8 +32,9 @@ def whose(handle: str, cfg: dict) -> str | None:
     return next((n for n, c in cfg.items() if handle.lstrip("@").lower() == c.get("handle", n).lower()), None)
 
 
-def say(text: str, title: str) -> None:
-    subprocess.Popen(["osascript", "-e", "on run a", "-e", 'display dialog (item 1 of a) with title (item 2 of a) buttons {"OK"} default button 1 giving up after 25', "-e", "end run", text, title], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+def say(text: str, title: str) -> subprocess.Popen:
+    """A small notice that stays on the screen; it goes away with OK or when the channel is done."""
+    return subprocess.Popen(["osascript", "-e", "on run a", "-e", 'display dialog (item 1 of a) with title (item 2 of a) buttons {"OK"} default button 1 giving up after 3600', "-e", "end run", text, title], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 
 class Window(webbrowser.BaseBrowser):
@@ -51,13 +52,15 @@ def sign_in(name: str, cfg: dict, nth: str) -> str:
     """-> 'ok', 'testing' (the app is not published yet) or the reason it did not work."""
     from google_auth_oauthlib.flow import InstalledAppFlow
     handle = cfg[name].get("handle", name); webbrowser.register("clip-window", None, Window(handle)); seat = (yaml.safe_load((ROOT / "config" / "pipeline.yaml").read_text())["windows"].get(f"youtube {handle}") or [0, 0])[2:]
-    say(f"Google page for  @{handle}\n\n1. Choose the channel  @{handle}  (not the main account)\n2. \"Google hasn't verified this app\": Advanced, then Go to ...\n3. Tick both boxes, press Continue\n\nThe next channel opens by itself.", f"Channel {nth}")
+    box = say(f"Google page for  @{handle}\n\n1. Choose the channel  @{handle}  (not the main account)\n2. \"Google hasn't verified this app\": Advanced, then Go to ...\n3. Tick both boxes, press Continue\n\nThe next channel opens by itself.", f"Channel {nth}")
     flow = InstalledAppFlow.from_client_secrets_file(str(yt.CLIENT), yt.SCOPES)
     try:
         c = flow.run_local_server(port=0, browser="clip-window", timeout_seconds=WAIT, authorization_prompt_message="", success_message=f"Done. You can close this window, the next channel opens by itself.",
                                   prompt="consent", **({"authuser": seat[0]} if seat else {}))
     except Exception as e:  # noqa: BLE001  the owner closed the page or a box was not ticked: say it, go on with the next channel
         return f"{type(e).__name__}: {str(e)[:120]}"
+    finally:
+        box.terminate()
     if not all(s in (c.granted_scopes or c.scopes or []) for s in yt.SCOPES):
         return "one of the two boxes was not ticked"
     got = yt.handle_of(c.token); mine = whose(got, cfg)
@@ -80,7 +83,7 @@ def main() -> int:
             project = json.loads(yt.CLIENT.read_text())["installed"]["project_id"]; subprocess.run(["open", f"https://console.cloud.google.com/auth/audience?project={project}"])
             say("The Google app is still in Testing: this key would end in 7 days.\n\nPress  Publish app  on the page that just opened, then  Confirm.", "First publish the app"); return 3
         if said.startswith("WSGITimeoutError"):
-            print("nobody pressed anything for 10 minutes: stopped, start me again when the owner is there"); break
+            print("nobody pressed anything for an hour: stopped, start me again when the owner is there"); break
         if said != "ok" and tries[name] < 2:
             todo.append(name)                                   # once more at the end
     left = missing(cfg, KEYS); print("still without a key:", ", ".join(left) or "none")
