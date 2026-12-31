@@ -1,0 +1,25 @@
+name: Why no views, every page every day
+on:
+  schedule: [{cron: "50 8 * * *"}]     # after the format study, before the new reels
+  workflow_dispatch: {inputs: {tell: {description: "write the comment that GitHub mails", default: "yes"}}}
+permissions: {contents: write, issues: write}
+concurrency: {group: account-study}
+jobs:
+  study:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements-cloud.txt}
+      - run: pip install -q -r requirements-cloud.txt
+      - run: python scripts/account_study.py ${{ inputs.tell != 'no' && '--tell' || '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/account_study.json state/account_study.md; git diff --cached --quiet || { git commit -qm "Daily study of our pages"; git pull -q --rebase --autostash; git push -q; }

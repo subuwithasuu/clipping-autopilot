@@ -1,0 +1,23 @@
+#!/usr/bin/env python3
+"""The daily study counts right: bunches, twins, sleeping pages, dead first audience; fresh posts are not judged; a page that cannot be read is named, not guessed."""
+import sys
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+R = Path(__file__).resolve().parent.parent
+sys.path[:0] = [str(R / "scripts"), str(R / "pipeline")]
+import account_study as A  # noqa: E402
+
+now = datetime(2026, 12, 31, 12, tzinfo=timezone.utc)
+post = lambda h, v, t="t", s=30: {"url": "u", "title": t, "views": v, "likes": 1, "comments": 0, "secs": s, "at": (now - timedelta(hours=h)).strftime("%Y-%m-%dT%H:%M:%SZ")}
+f = lambda posts, sis=(), win=None: A.facts("p", {"followers": 3, "posts": posts}, list(sis), win or {"secs": 30}, now)
+has = lambda x, w: any(w in y for y in x["findings"])
+x = f([post(100 + i, 20, f"different words {i * 7919}") for i in range(6)])
+assert x["middle_views"] == 20 and has(x, "6 of 6 posts stay under 200") and has(x, "5 posts came less than 3 hours") and has(x, "no new post for 4 days"), x
+assert "sleeps" in f([post(24 * 40, 9)])["findings"][0] and "older than a day" in f([post(3, 0)])["findings"][0]
+y = f([post(30 + 24 * i, 900, w) for i, w in enumerate(["I bought a house", "Dogs in space", "Why he left"])], ["I bought a house!", "Dogs in space", "Why he left"], {"secs": 12})
+assert has(y, "3 posts look like another post of ours") and has(y, "30 seconds long, the winners 12") and not has(y, "under 200"), y
+z = {"day": "d", "campaigns": {"c": {"winners": {"middle_views": 50000, "secs": 20}, "pages": [y | {"before": 800, "why": "w", "change": "c"}], "unread": ["q (Instagram)"]}}}
+t = A.report(z)
+assert "winners get 50,000 views" in t and "middle 900 views (+100 since last time)" in t and "- Change: c" in t and "q (Instagram)" in t, t
+print("PROVEN")
