@@ -100,8 +100,10 @@ def transcript(src: str, film: Path | None = None) -> list:
     if f.exists():
         d = json.loads(f.read_text())
     else:
+        import numpy as np
         from faster_whisper import WhisperModel
-        d = [{"w": w.word, "s": w.start, "e": w.end} for x in WhisperModel("small.en", compute_type="int8").transcribe(str(film), word_timestamps=True, vad_filter=True)[0] for w in x.words]
+        sound = np.frombuffer(sh("ffmpeg", "-nostdin", "-v", "error", "-i", film, "-vn", "-ac", 1, "-ar", 16000, "-f", "f32le", "-").stdout, np.float32)      # not the file: its own reader breaks with new versions of PyAV
+        d = [{"w": w.word, "s": w.start, "e": w.end} for x in WhisperModel("small.en", compute_type="int8").transcribe(sound, word_timestamps=True, vad_filter=True)[0] for w in x.words]
     ws = d["words"] if isinstance(d, dict) and "words" in d else [w for s in d["segments"] for w in s.get("words") or []] if isinstance(d, dict) else d
     out = joined([((w.get("word") or w.get("w") or w.get("text") or "").strip(), float(w.get("start", w.get("s", 0))), float(w.get("end", w.get("e", 0)))) for w in ws])
     kept.parent.mkdir(parents=True, exist_ok=True); kept.write_text(json.dumps([[w, round(a, 2), round(b, 2)] for w, a, b in out], ensure_ascii=False))
@@ -309,7 +311,7 @@ def build(o: dict, out: Path) -> Path:
         p.stdin.close(); err = p.stderr.read().decode(errors="replace")
         if p.wait():
             raise SystemExit(f"ffmpeg failed: {err[-600:]}")
-    sh("ffmpeg", "-nostdin", "-y", "-v", "error", "-i", film, "-vf", f"fps=16/{total:.3f},scale=202:-1,tile=8x2", "-frames:v", 1, "-q:v", 4, out / f"{o['id']}.jpg")
+    sh("ffmpeg", "-nostdin", "-y", "-v", "error", "-i", film, "-vf", f"fps=16/{total:.3f},scale=135:240,tile=8x2", "-frames:v", 1, "-q:v", 6, out / f"{o['id']}.jpg")
     return film
 
 

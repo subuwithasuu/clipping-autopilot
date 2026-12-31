@@ -75,13 +75,13 @@ def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]]) 
 
 def ask(ids: list[str]) -> None:
     queue = {x["id"]: x for x in json.loads(QUEUE.read_text())}; asks = json.loads(ASKED.read_text()) if ASKED.exists() else {}
-    files = [str(f) for i in ids for f in (ROOT / "work" / "recipes" / f"{i}.mp4", ROOT / "work" / "recipes" / f"{i}.jpg")]
+    files = [str(ROOT / "work" / "recipes" / f"{i}.mp4") for i in ids]
     if files := [f for f in files if Path(f).exists()]:                 # made elsewhere = already there
         gh("release", "upload", "clips", *files, "--clobber")
-    url, name = f"https://github.com/{REPO}/releases/download/clips", ", ".join(sorted({queue[i]["campaign"] for i in ids}))
+    url, pics, name = f"https://github.com/{REPO}/releases/download/clips", f"https://raw.githubusercontent.com/{REPO}/main/state/previews", ", ".join(sorted({queue[i]["campaign"] for i in ids}))
     body = [f"@{OWNER} {len(ids)} new reel{'s' * (len(ids) > 1)} for {name}. Answer this mail:", "", "- `yes` = post all", "- `yes 1` = only number 1", "- `no 2 the text is too small` = not this one, and why", ""]
     for k, i in enumerate(ids, 1):
-        body += [f"### {k}. {queue[i]['title']}", f"[Watch the reel]({url}/{i}.mp4)", "", f"![one picture per second]({url}/{i}.jpg)", ""]
+        body += [f"### {k}. {queue[i]['title']}", f"[Watch the reel]({url}/{i}.mp4)", "", f"![pictures from the reel]({pics}/{i}.jpg)", ""]
     subprocess.run(["gh", "label", "create", LABEL, "-R", REPO, "--color", "FBCA04", "--description", "the owner says yes or no", "--force"], capture_output=True)
     n = gh("issue", "create", "--title", f"Yes or no? {len(ids)} new reel{'s' * (len(ids) > 1)} for {name}", "--body", "\n".join(body), "--label", LABEL, "--assignee", OWNER).rsplit("/", 1)[-1]
     asks[n] = ids; ASKED.write_text(json.dumps(asks, indent=1)); print(f"issue {n}: {len(ids)} reels")
