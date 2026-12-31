@@ -1,4 +1,5 @@
 {
+  "_warning": "Old and wrong for YouTube keys (found on 31 Dec 2026). The proven list is config/channels.yaml.",
   "boxabl": {
     "youtube": [
       {"name": "Scale Mindset Daily", "port": 9226, "profile": "~/.cliphelper-chrome"},
