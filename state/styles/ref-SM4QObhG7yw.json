@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Resilience against conformity",
+  "curiosity_gap": "Will the lone stick figure break free?",
+  "open_loop": "Can individual grit overcome the hypnotized crowd?",
+  "payoff_timing": "Climactic resolution at final second",
+  "retention_mechanics": "Fast-paced visual storytelling with high contrast",
+  "social_proof": "High view count relative to subscriber base",
+  "shareable_because": "Relatable underdog theme resonates with ambitious viewers"
+ },
+ "hook": {
+  "formula": "you_address",
+  "first_3s": "Bold text flashes 'YOU FELL. NOW GET UP.' over a solitary stick figure standing before a marching crowd.",
+  "why": "Directly confronts the viewer with an immediate call to action and emotional stake."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power1.inOut"
+  ],
+  "speed_ramps": "Variable pacing matching dramatic narrative beats",
+  "transitions": "Hard cuts and smooth pan movements",
+  "kinetic_type": "Pop-in and highlight tracking"
+ },
+ "graphics": {
+  "layout": "Centered vertical composition with horizontal character blocking",
+  "type_treatment": "Heavy bold sans-serif with stroke and drop shadow",
+  "palette_mood": "Moody dark cyberpunk contrast"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector animation",
+  "lighting": "Cinematic rim lighting with glowing red accents",
+  "stop_motion_feel": "Fluid digital frame-by-frame vector motion",
+  "depth": "Multiplane parallax scrolling backgrounds"
+ },
+ "sound": {
+  "music": "Cinematic ambient dark electronic build",
+  "sfx": "Impact thuds and mechanical whirs",
+  "voice": "Authoritative deep motivational narration"
+ },
+ "script_structure": "hook > conflict > struggle > breakthrough > resolution",
+ "camera": "Tracking lateral shots and push-ins",
+ "caption_style": "Centered bold alternating color phrases",
+ "id": "ref-SM4QObhG7yw",
+ "name": "Stick Figure Motivation",
+ "colors": {
+  "bg": "#121216",
+  "accent": "#FF3B30",
+  "text": "#FFFFFF",
+  "extra": [
+   "#8E8E93",
+   "#2C2C35",
+   "#E5E5EA"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power1.inOut"
+ ],
+ "pace": "Medium fast with punchy rhythmic edits",
+ "signature": [
+  "Underdog stick narrative",
+  "Cyberpunk aesthetic",
+  "Resilience theme"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/SM4QObhG7yw"
+}

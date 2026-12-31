@@ -158,7 +158,8 @@
   "views": 1821553,
   "title": "British vs Jaat King #3danimation #3d #indianhistory #historyfacts #history #jaat",
   "niche": "3D animated explainer",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "0KdXL8zvEHM": {
   "outlier": 3185.2,
@@ -188,7 +189,8 @@
   "views": 175995,
   "title": "How CM Vijay Z+ Convoy Protects Him! \ud83e\udd2f\ud83d\udd25 | Tamil 3D Explainer",
   "niche": "3D animated explainer",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "5SSXNJ-FWuU": {
   "outlier": 3121.3,
@@ -240,7 +242,8 @@
   "views": 164964,
   "title": "15 \u0b85\u0b9f\u0bbf \u0b95\u0bc0\u0bb4 \u0b87\u0bb0\u0bc1\u0b95\u0bcd\u0b95\u0bb1 \u0ba4\u0ba3\u0bcd\u0ba3\u0bbf \u0bae\u0bc7\u0bb2 \u0b8e\u0baa\u0bcd\u0baa\u0b9f\u0bbf \u0bb5\u0bb0\u0bc1\u0ba4\u0bc1? \ud83d\ude2e \u0b85\u0b9f\u0bbf \u0baa\u0bae\u0bcd\u0baa\u0bcd \u0bb0\u0b95\u0b9a\u0bbf\u0baf\u0bae\u0bcd #shorts #tamil3danimation #explainer",
   "niche": "3D animated explainer",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "I-klXiGOpdY": {
   "outlier": 41737.2,
@@ -497,5 +500,26 @@
   "ok": false,
   "tries": 1,
   "err": "no vision model: nvidia: HTTP Error 503: Service Unavailable; nvidia: HTTP Error 404: Not Found; ope"
+ },
+ "UM88Wq45zaE": {
+  "outlier": 23902.9,
+  "views": 2728703,
+  "title": "I Got An F For Saying Blood Is Red",
+  "niche": "animated story time shorts",
+  "ok": true
+ },
+ "MAN1Ld0Gd7g": {
+  "outlier": 23528.0,
+  "views": 4236469,
+  "title": "What Happens If You Fold Paper 42 Times? #didyouknow #animation #funfacts #3danimation #shorts",
+  "niche": "paper craft animation",
+  "ok": true
+ },
+ "SM4QObhG7yw": {
+  "outlier": 21643.4,
+  "views": 12528867,
+  "title": "You fell. now get up. #motivation #obsession #humanity #stickman #discipline #foryou#inspiration",
+  "niche": "stick figure animation story",
+  "ok": true
  }
 }

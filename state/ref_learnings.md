@@ -1,22 +1,3 @@
-- [hook] (ref-lW_Y4AAh1K0) formula curiosity_gap: Bold red text 'REALITY OF LIFE' appears over a blurry background with a plate of white cubes (Establishes a philosophical and shocking premise instantly, making viewers pause to investigate)
-- [psychology] (ref-lW_Y4AAh1K0) trigger Shock and disillusionment; curiosity gap What is the hidden truth behind everyday things?; open loop Will the next comparison reveal something disturbing?; payoff Quick 2-second cuts providing immediate visual contrast; retention Fast-paced compilation of bizarre and jarring footage; shareable because Viewers want to make their friends question reality too
-- [script] (ref-lW_Y4AAh1K0) hook > comparison 1 > comparison 2 > loop
-- [animation] (ref-lW_Y4AAh1K0) easing: ['power2.out', 'none']; speed_ramps: Constant high-speed cuts with no slow motion; transitions: Hard cuts; kinetic_type: Static header text with flashing red highlights
-- [graphics] (ref-lW_Y4AAh1K0) layout: Centered boxed video within blurred vertical container with top header text; type_treatment: All-caps bold sans-serif header with red accent color; palette_mood: Dark, serious, and contrasting; camera Fixed framing with heavy crop and blurred duplicate background; captions Minimal persistent header text
-- [sound] (ref-lW_Y4AAh1K0) music: Phonk or dramatic dark bass-heavy instrumental; sfx: Whooshes and heavy bass drops on cuts; voice: None
-- [hook] (ref-ofEV0OC6kVk) formula curiosity_gap: Viewer sees a wedding photo with an unusually muscular bride and a skeleton animation at the bottom (Immediate visual absurdity stops the scroll)
-- [psychology] (ref-ofEV0OC6kVk) trigger Shock and humor; curiosity gap How is the bride so muscular?; open loop Waiting for the husband's reaction; payoff Middle of video; retention Weird/surprising visual juxtaposition; shareable because Absurd marriage comparison humor
-- [script] (ref-ofEV0OC6kVk) hook > visual reveal > reaction > loop
-- [animation] (ref-ofEV0OC6kVk) easing: ['power2.out']; speed_ramps: ['standard 1x speed']; transitions: ['hard cuts between frames']; kinetic_type: ['static header text with dynamic placement']
-- [graphics] (ref-ofEV0OC6kVk) layout: Stacked vertical with central curved frame, blurred side panels, and animated footer figure; type_treatment: Clean sans-serif boxes with bold outlines; palette_mood: High contrast meme aesthetic; camera static framing with inset photo sequence; captions minimalistic top banner text
-- [sound] (ref-ofEV0OC6kVk) music: phonk meme beat; sfx: none; voice: none
-- [hook] (ref-vM4GSJG7eVs) formula curiosity_gap: Speaker talks about automatic resistance with bold centered captions flashing word by word (Immediate visual and auditory engagement prevents early scrolling)
-- [psychology] (ref-vM4GSJG7eVs) trigger Curiosity about human psychology; curiosity gap What is the automatic resistance?; open loop Unresolved tension about natural habits; payoff Delivered at the final third; retention Rapid speaker cuts and kinetic captions; shareable because Relatable psychological concept simplified
-- [script] (ref-vM4GSJG7eVs) hook > problem > explanation > payoff > loop
-- [animation] (ref-vM4GSJG7eVs) easing: ['power2.out', 'back.out']; speed_ramps: ['1.0x', '1.2x zoom on key words']; transitions: ['hard cut', 'quick jump cut']; kinetic_type: word-by-word highlight pop
-- [graphics] (ref-vM4GSJG7eVs) layout: centered vertical crop; type_treatment: bold sans-serif uppercase tracking wide; palette_mood: dark moody professional studio; camera fixed tripod podcast angle with digital punch-ins; captions centered bold yellow and white word highlight
-- [sound] (ref-vM4GSJG7eVs) music: low subtle underscore; sfx: whoosh on cuts; voice: clear studio-quality dialogue
-- [hook] (ref-xyM6JPad6tY) formula direct_question: Host speaks over split screen with laughing emoji overlay (Immediate emotional engagement through relatable inquiry)
 - [psychology] (ref-xyM6JPad6tY) trigger Amusement; curiosity gap What is the guest about to claim?; open loop Will the audience agree?; payoff At the punchline; retention Dual visual layout; shareable because Relatable humor
 - [script] (ref-xyM6JPad6tY) hook > setup > debate > punchline > loop
 - [animation] (ref-xyM6JPad6tY) easing: ['power2.out']; speed_ramps: ['1x']; transitions: ['instant cut']; kinetic_type: ['fade in']
@@ -238,3 +219,22 @@
 - [animation] (ref-hP25MbmuBAQ) easing: ['power2.out', 'power1.inOut']; speed_ramps: subtle slow-mo on impact frames; transitions: smooth crossfades and pans; kinetic_type: fade up with slight scale
 - [graphics] (ref-hP25MbmuBAQ) layout: vertical 9:16 centered character focus; type_treatment: clean sans serif with drop shadow; palette_mood: muted nostalgic drama; camera slow vertical tracking shot; captions centered bottom two-line subtitle
 - [sound] (ref-hP25MbmuBAQ) music: ambient melancholic piano; sfx: whooshes and soft impacts; voice: warm emotive narration
+- [hook] (ref-UM88Wq45zaE) formula shock_fact: Character holds failing test showing red blood marked wrong (Defies common sense immediately)
+- [psychology] (ref-UM88Wq45zaE) trigger Outrage over unfair grading; curiosity gap How is blood not red?; open loop Teacher says blood is blue; payoff At 28 seconds; retention Fast character reactions and zooms; shareable because Absurd school story
+- [script] (ref-UM88Wq45zaE) hook > conflict > escalation > climax > resolution
+- [animation] (ref-UM88Wq45zaE) easing: ['power2.out', 'back.out']; speed_ramps: Fast zoom cuts on dialogue beats; transitions: Hard cuts; kinetic_type: Pop-up subtitles word by word
+- [graphics] (ref-UM88Wq45zaE) layout: Vertical 9:16 centered 3D character; type_treatment: Bold outline uppercase text; palette_mood: Vibrant school classroom; camera Dynamic push-ins and character pans; captions Yellow and white bold kinetic text
+- [sound] (ref-UM88Wq45zaE) music: Lofi background beat; sfx: Whooshes and paper rustle; voice: Expressive narration voiceover
+- [hook] (ref-MAN1Ld0Gd7g) formula curiosity_gap: Title question with visual zoom into folded stack (Instantly poses an impossible-sounding physical scenario)
+- [psychology] (ref-MAN1Ld0Gd7g) trigger Mind-blown disbelief; curiosity gap How tall can paper actually get?; open loop Will it reach outer space?; payoff Climax at the final fold in seconds; retention Escalating scale from table to moon; shareable because Defies common sense intuition
+- [script] (ref-MAN1Ld0Gd7g) hook > escalation > space > moon > payoff
+- [animation] (ref-MAN1Ld0Gd7g) easing: ['power2.out', 'back.out']; speed_ramps: Fast zoom out per fold milestone; transitions: Seamless vertical camera pan up; kinetic_type: Pop-in numbers with drop shadow
+- [graphics] (ref-MAN1Ld0Gd7g) layout: Vertical stack centered with HUD text above; type_treatment: Bold outlined sans-serif numbers; palette_mood: Cosmic educational documentary; camera Continuous upward vertical dolly zoom; captions Minimal white text with yellow accent words
+- [sound] (ref-MAN1Ld0Gd7g) music: Rising orchestral tension loop; sfx: Whoosh transitions and heavy thuds; voice: Clear energetic narrator
+- [craft] (ref-MAN1Ld0Gd7g) material 3D rendered paper texture; lighting Directional sun casting long shadows; stop-motion False; depth High depth of field from city to space
+- [hook] (ref-SM4QObhG7yw) formula you_address: Bold text flashes 'YOU FELL. NOW GET UP.' over a solitary stick figure standing before a marching crowd. (Directly confronts the viewer with an immediate call to action and emotional stake.)
+- [psychology] (ref-SM4QObhG7yw) trigger Resilience against conformity; curiosity gap Will the lone stick figure break free?; open loop Can individual grit overcome the hypnotized crowd?; payoff Climactic resolution at final second; retention Fast-paced visual storytelling with high contrast; shareable because Relatable underdog theme resonates with ambitious viewers
+- [script] (ref-SM4QObhG7yw) hook > conflict > struggle > breakthrough > resolution
+- [animation] (ref-SM4QObhG7yw) easing: ['power2.out', 'power1.inOut']; speed_ramps: Variable pacing matching dramatic narrative beats; transitions: Hard cuts and smooth pan movements; kinetic_type: Pop-in and highlight tracking
+- [graphics] (ref-SM4QObhG7yw) layout: Centered vertical composition with horizontal character blocking; type_treatment: Heavy bold sans-serif with stroke and drop shadow; palette_mood: Moody dark cyberpunk contrast; camera Tracking lateral shots and push-ins; captions Centered bold alternating color phrases
+- [sound] (ref-SM4QObhG7yw) music: Cinematic ambient dark electronic build; sfx: Impact thuds and mechanical whirs; voice: Authoritative deep motivational narration

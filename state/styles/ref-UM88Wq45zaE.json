@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Outrage over unfair grading",
+  "curiosity_gap": "How is blood not red?",
+  "open_loop": "Teacher says blood is blue",
+  "payoff_timing": "At 28 seconds",
+  "retention_mechanics": "Fast character reactions and zooms",
+  "social_proof": "High view count",
+  "shareable_because": "Absurd school story"
+ },
+ "hook": {
+  "formula": "shock_fact",
+  "first_3s": "Character holds failing test showing red blood marked wrong",
+  "why": "Defies common sense immediately"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": "Fast zoom cuts on dialogue beats",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Pop-up subtitles word by word"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 centered 3D character",
+  "type_treatment": "Bold outline uppercase text",
+  "palette_mood": "Vibrant school classroom"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Soft studio classroom lighting",
+  "stop_motion_feel": false,
+  "depth": "Shallow depth of field"
+ },
+ "sound": {
+  "music": "Lofi background beat",
+  "sfx": "Whooshes and paper rustle",
+  "voice": "Expressive narration voiceover"
+ },
+ "script_structure": "hook > conflict > escalation > climax > resolution",
+ "camera": "Dynamic push-ins and character pans",
+ "caption_style": "Yellow and white bold kinetic text",
+ "id": "ref-UM88Wq45zaE",
+ "name": "Animated Blood F",
+ "colors": {
+  "bg": "#1A1A2E",
+  "accent": "#E94560",
+  "text": "#FFFFFF",
+  "extra": [
+   "#F39C12",
+   "#3498DB"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "Fast cut rhythm every 2 seconds",
+ "signature": [
+  "3D animated story",
+  "School drama",
+  "Plot twist ending"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/UM88Wq45zaE"
+}

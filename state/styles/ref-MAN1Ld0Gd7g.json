@@ -1,0 +1,71 @@
+{
+ "psychology": {
+  "emotional_trigger": "Mind-blown disbelief",
+  "curiosity_gap": "How tall can paper actually get?",
+  "open_loop": "Will it reach outer space?",
+  "payoff_timing": "Climax at the final fold in seconds",
+  "retention_mechanics": "Escalating scale from table to moon",
+  "social_proof": "Millions of views validating the hook",
+  "shareable_because": "Defies common sense intuition"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Title question with visual zoom into folded stack",
+  "why": "Instantly poses an impossible-sounding physical scenario"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": "Fast zoom out per fold milestone",
+  "transitions": "Seamless vertical camera pan up",
+  "kinetic_type": "Pop-in numbers with drop shadow"
+ },
+ "graphics": {
+  "layout": "Vertical stack centered with HUD text above",
+  "type_treatment": "Bold outlined sans-serif numbers",
+  "palette_mood": "Cosmic educational documentary"
+ },
+ "craft": {
+  "applies": true,
+  "material": "3D rendered paper texture",
+  "lighting": "Directional sun casting long shadows",
+  "stop_motion_feel": false,
+  "depth": "High depth of field from city to space"
+ },
+ "sound": {
+  "music": "Rising orchestral tension loop",
+  "sfx": "Whoosh transitions and heavy thuds",
+  "voice": "Clear energetic narrator"
+ },
+ "script_structure": "hook > escalation > space > moon > payoff",
+ "camera": "Continuous upward vertical dolly zoom",
+ "caption_style": "Minimal white text with yellow accent words",
+ "id": "ref-MAN1Ld0Gd7g",
+ "name": "Exponential Fold Scale",
+ "colors": {
+  "bg": "#0B0F19",
+  "accent": "#FF5722",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1E88E5",
+   "#FFC107"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "Fast cuts syncing with exponential growth",
+ "signature": [
+  "Exponential scale graphics",
+  "Rapid zoom progression",
+  "Milestone comparison labels"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/MAN1Ld0Gd7g"
+}
