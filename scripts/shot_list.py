@@ -1,11 +1,10 @@
 #!/usr/bin/env python3
-"""What is in our footage: every shot of a source film with its exact start and end, what it shows, where the subject stands, how strong it is, whether text is burned in, what is said.
-The cuts come from ffmpeg (exact), the words from the speech model, the description from one look of Gemini at numbered pictures. Every film once, kept in state/shots/<campaign>__<film>.json.
+"""What is in our footage: every shot of a source film with its exact start and end, what it shows, where the subject stands, how strong it is, whether text is burned in.
+The cuts come from ffmpeg (exact), the description from one look of Gemini at numbered pictures. Every film once, kept in state/shots/<campaign>__<film>.json.
   python scripts/shot_list.py boxabl uu5aORByttg [...]"""
 from __future__ import annotations
 
 import json
-import os
 import re
 import subprocess
 import sys
@@ -17,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "pipeline")]
-from format_study import ask  # noqa: E402   (it also reads the keys)
+from format_study import ask, gemini  # noqa: E402   (it also reads the keys)
 from recipe_reel import FONT, sh, source, transcript  # noqa: E402
 
 COLS, ROWS, CW, CH = 8, 6, 240, 135
@@ -55,12 +54,12 @@ def sheets(film: Path, shots: list) -> list[tuple[int, bytes]]:
 
 def make(client, campaign: str, film: str) -> list[dict]:
     from google.genai import types
-    f = source(campaign, film); shots, words = shots_of(f), transcript(film, f)
+    f = source(campaign, film); shots = shots_of(f); transcript(film, f)
     looks: dict[int, dict] = {}
     for i, jpg in sheets(f, shots):
         for x in ask(client, [types.Part.from_bytes(data=jpg, mime_type="image/jpeg"), types.Part(text=ASK.format(film=film, campaign=campaign))], LOOK) or []:
             looks[x["n"]] = x
-    out = [{"n": n, "a": a, "b": b, "what": looks[n]["what"][:110], "x": round(min(1, max(0, looks[n]["x"])), 2), "strong": looks[n]["strong"], "text": looks[n]["text"], "said": " ".join(w for w, p, q in words if a <= p < b)[:220]} for n, (a, b) in enumerate(shots) if n in looks]
+    out = [{"n": n, "a": a, "b": b, "what": looks[n]["what"][:110], "x": round(min(1, max(0, looks[n]["x"])), 2), "strong": looks[n]["strong"], "text": looks[n]["text"]} for n, (a, b) in enumerate(shots) if n in looks]
     if len(out) < .7 * len(shots):
         raise SystemExit(f"{film}: only {len(out)} of {len(shots)} shots described")
     (ROOT / "state" / "shots").mkdir(parents=True, exist_ok=True)
@@ -70,6 +69,5 @@ def make(client, campaign: str, film: str) -> list[dict]:
 
 
 if __name__ == "__main__":
-    from google import genai
     for name in sys.argv[2:]:
-        make(genai.Client(api_key=os.environ["GEMINI_API_KEY"]), sys.argv[1], name)
+        make(gemini(), sys.argv[1], name)

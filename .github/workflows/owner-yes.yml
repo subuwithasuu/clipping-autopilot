@@ -1,0 +1,18 @@
+name: Yes or no from the phone
+# The owner answers the mail about new reels. Only the owner's own comment on such an issue starts this.
+on:
+  issue_comment: {types: [created]}
+permissions: {contents: write, issues: write}
+concurrency: {group: owner-yes}
+jobs:
+  answer:
+    if: github.event.comment.user.login == github.repository_owner && contains(github.event.issue.labels.*.name, 'reel-yes')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q PyYAML && python scripts/owner_yes.py answer
+        env: {GH_TOKEN: "${{ github.token }}"}
+      - run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/post_queue.json; git diff --cached --quiet || { git commit -qm "Owner's answer about new reels"; git pull -q --rebase --autostash; git push -q; }

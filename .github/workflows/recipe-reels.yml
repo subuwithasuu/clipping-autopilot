@@ -1,0 +1,44 @@
+name: New reels in the winners' form
+# Every day after the format study, without the Mac: catalogue of the films, orders, building, a strict look, then the question to the owner by mail.
+on:
+  schedule: [{cron: "10 9 * * *"}]
+  workflow_dispatch:
+    inputs:
+      campaign: {description: "campaign", default: "boxabl"}
+      make: {description: "orders to write", default: "5"}
+      keep: {description: "reels to keep", default: "2"}
+      ids: {description: "only ask about these finished orders (built when needed)", default: ""}
+permissions: {contents: write, issues: write}
+concurrency: {group: recipe-reels}
+jobs:
+  reels:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      C: ${{ inputs.campaign || 'boxabl' }}
+      IDS: ${{ inputs.ids }}
+      MAKE: ${{ inputs.make || '5' }}
+      KEEP: ${{ inputs.keep || '2' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements-cloud.txt}
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg fonts-noto-color-emoji > /dev/null && pip install -q -r requirements-cloud.txt scipy soundfile
+      - uses: actions/cache@v4
+        with: {path: state/words, key: "words-${{ github.run_id }}", restore-keys: words-}
+      - name: Catalogue of up to two new films
+        run: |
+          gh release view sources --json assets -q '.assets[].name' | grep "^${C}__.*\.mp4$" | sed "s/^${C}__//; s/\.mp4$//" | while read -r v; do [ -f "state/shots/${C}__$v.json" ] || echo "$v"; done | head -2 | xargs -r python scripts/shot_list.py "$C" || true
+      - name: Orders, building, strict look
+        run: |
+          if [ -n "$IDS" ]; then have=$(gh release view clips --json assets -q '.assets[].name'); for i in $IDS; do echo "$have" | grep -qx "$i.mp4" || python scripts/recipe_reel.py "campaigns/$C/reels/$i.yaml"; done; mkdir -p work; echo "$IDS" | tr ' ' '\n' > work/new_reels.txt
+          else python scripts/recipe_director.py "$C" --make "$MAKE" --keep "$KEEP"; fi
+      - name: Ask the owner
+        run: "[ -s work/new_reels.txt ] && xargs python scripts/owner_yes.py ask < work/new_reels.txt || echo 'nothing good enough today'"
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/shots state/post_queue.json state/reel_asks.json campaigns/*/reels 2>/dev/null || true
+          git diff --cached --quiet || { git commit -qm "New reels wait for the owner's yes"; git pull -q --rebase --autostash; git push -q; }

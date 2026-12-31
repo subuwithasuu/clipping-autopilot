@@ -65,12 +65,19 @@ def winners(queries: list[str], days: int, floor: int) -> list[dict]:
     return sorted(out, key=lambda x: -x["per_day"])
 
 
-def ask(client, parts: list, schema: dict) -> dict | None:
+def gemini():
+    """A call that hangs ends after two minutes, then ask() takes the next model."""
+    from google import genai
+    return genai.Client(api_key=os.environ["GEMINI_API_KEY"], http_options=genai.types.HttpOptions(timeout=120_000))
+
+
+def ask(client, parts: list, schema: dict, best: bool = False, heat: float = .2):
+    """best = the strongest model first (few, important questions), otherwise the cheapest first."""
     from google.genai import types
     from pick_moments import MODELS
-    for m in MODELS[::-1] * 2:
+    for m in (MODELS if best else MODELS[::-1]) * 2:
         try:
-            r = client.models.generate_content(model=m, contents=types.Content(role="user", parts=parts), config=types.GenerateContentConfig(response_mime_type="application/json", response_schema=schema, temperature=.2))
+            r = client.models.generate_content(model=m, contents=types.Content(role="user", parts=parts), config=types.GenerateContentConfig(response_mime_type="application/json", response_schema=schema, temperature=heat))
             return json.loads(r.text)
         except Exception as e:  # noqa: BLE001 - the next model, then give up on this one film
             print(f"  {m}: {str(e)[:110]}", file=sys.stderr)
@@ -149,8 +156,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(); ap.add_argument("campaign", nargs="*"); ap.add_argument("--watch", type=int, default=3)
     a = ap.parse_args()
     cfg = yaml.safe_load((ROOT / "config" / "format_study.yaml").read_text())
-    from google import genai
-    client, old = genai.Client(api_key=os.environ["GEMINI_API_KEY"]), json.loads(OUT.read_text()) if OUT.exists() else {}
+    client, old = gemini(), json.loads(OUT.read_text()) if OUT.exists() else {}
     names, bad = a.campaign or list(cfg), 0
     with ThreadPoolExecutor(4) as ex:
         jobs = {ex.submit(study, client, n, cfg[n], old.get(n, {}), a.watch): n for n in names}

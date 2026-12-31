@@ -4,6 +4,11 @@ boxabl:
   instagram: [boxabl, tinyhouse, tinyhousemovement, livingbig, architectanddesign, designboom]
   footage: "BOXABL's own videos: founder talking, factory, a house that folds out of a box in an hour, drone shots, finished rooms"
   rules: "Caption mentions @BOXABL. Only approved footage. No Kanye West. Music allowed."
+  facts: ["it costs about $50,000", "a crew opens it in about 1 hour, under an hour", "they folded it in 23 minutes in one film"]
+  must_show: "house|home|casita|modular|building|interior|kitchen|bed|room|crane"
+  never: "\\b(stock|ticker|shares?|invest\\w*|kanye|ye|trump|biden|election|politic\\w*|guarantee\\w*|scam|cheap)\\b"
+  brief: "The product: a real house that arrives folded in a box and is opened by a crew. Write BOXABL in capital letters. At least one shot shows the house from outside."
+
 pokemon-clipping:
   youtube: ["pokemon card pull", "pokemon cards live stream", "whatnot pokemon", "pokemon card worth money", "pokemon childhood nostalgia", "rare pokemon card reaction"]
   instagram: [pokemontcg, whatnot, tcgplayer, psacard, pokebeach, pokemon]
