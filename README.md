@@ -13,10 +13,10 @@ Separate from `pinterest-autopilot`.
 
 ## The loop
 
-You pick a campaign and say yes or no to finished reels. The rest runs by itself:
+You pick a campaign. The rest runs by itself, reels go out without a question since 31 December 2026 (`ask_owner: false` in `config/autopilot.yaml`; `true` brings the approval mail back):
 
 campaign list by mail → your pick → best unused moment (or a finished script for drawn characters) → story, headline, looks, music, effects →
-checks → approval mail with a preview → your "yes" → brand draft or post → views after 3, 12, 24 and 72 hours → the reason when views are low →
+checks → brand draft or post → views after 3, 12, 24 and 72 hours → the reason when views are low →
 one better second version, and new weights for the next reels.
 
 - The list comes once a week, and at once when you have joined a new campaign (the Mac helper reads its brief in the evening) or when the one you picked closes. It also names the best open campaigns to join, by what accepted clips earned there, what each is about and whether it fits the page that posts by itself. The site shows a campaign's rules only after you join, so those are checked then.

@@ -620,14 +620,14 @@
  {
   "id": "boxabl-studio-12",
   "campaign": "boxabl",
-  "file": "work/boxabl/finals/boxabl-studio-12.mp4",
-  "caption": "Why Elon Musk Picked This Tiny Home — inside the foldable BOXABL Casita. @BOXABL #boxabl #tinyhome #elonmusk #housing",
-  "hook": "WHY ELON MUSK PICKED THIS TINY HOME",
+  "file": "work/recipes/boxabl-studio-12.mp4",
+  "caption": "Folded it is only 8.5 feet wide, so it travels on a normal trailer. What would you put in yours? @boxabl",
+  "hook": "FULL KITCHEN HIDDEN INSIDE A TINY BOX",
   "hook_style": "studio_batch",
   "source": "0Cdqs2Q1Vis",
   "start": 126.36,
   "created": "2026-12-29T18:00+00:00",
-  "status": "look",
+  "status": "approved",
   "accounts": [
    "instagram",
    "facebook",
@@ -637,19 +637,25 @@
    "scalemindsetdaily",
    "scale-mindset-daily"
   ],
-  "note": "held 31 Dec 2026: headline and picture must be compared first (Antigravity's batch, posted ones got 11 to 122 views)"
+  "title": "A full-size kitchen AND bathroom are inside this box 😳 @boxabl #Shorts",
+  "channels": [
+   "founderpitchdaily"
+  ],
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
  },
  {
   "id": "boxabl-studio-13",
   "campaign": "boxabl",
-  "file": "work/boxabl/finals/boxabl-studio-13.mp4",
-  "caption": "Watch This Entire House Fold In Seconds — inside the foldable BOXABL Casita. @BOXABL #boxabl #tinyhome #elonmusk #housing",
-  "hook": "WATCH THIS ENTIRE HOUSE FOLD IN SECONDS",
+  "file": "work/recipes/boxabl-studio-13.mp4",
+  "caption": "No drywall in here: the walls are ceramic concrete panels. Would you live in it? @boxabl",
+  "hook": "THE FULL-SIZE BATHROOM INSIDE A FOLDABLE BOX",
   "hook_style": "studio_batch",
   "source": "0Cdqs2Q1Vis",
   "start": 273.42,
   "created": "2026-12-29T18:00+00:00",
-  "status": "look",
+  "status": "approved",
   "accounts": [
    "instagram",
    "facebook",
@@ -659,7 +665,13 @@
    "scalemindsetdaily",
    "scale-mindset-daily"
   ],
-  "note": "held 31 Dec 2026: headline and picture must be compared first (Antigravity's batch, posted ones got 11 to 122 views)"
+  "title": "The walk-in shower inside a FOLDING house 🚿 @boxabl #Shorts",
+  "channels": [
+   "foldablehomeclipshq"
+  ],
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
  },
  {
   "id": "boxabl-studio-14",
@@ -1721,6 +1733,40 @@
   "channels": [
    "ringsiderockeditshq"
   ],
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-reel-3",
+  "campaign": "harley-cameron",
+  "created": "2026-12-31T17:33:23+00:00",
+  "file": "work/recipes/harley-reel-3.mp4",
+  "title": "Wrestler by day, rockstar by night 🤘 #Shorts",
+  "caption": "Ring or stage: where is she better? 👇\n\n#wrestling #rock #livemusic #concert\n\n#HarleyCameron",
+  "hook": "WRESTLER BY DAY, ROCKSTAR BY NIGHT: HARLEY CAMERON",
+  "hook_style": "studio_batch",
+  "status": "approved",
+  "channels": [
+   "ringsiderockeditshq"
+  ],
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-reel-8",
+  "campaign": "harley-cameron",
+  "created": "2026-12-31T17:33:23+00:00",
+  "file": "work/recipes/harley-reel-8.mp4",
+  "title": "Harley Cameron and The Wrath, live 🎤🔥 #Shorts",
+  "caption": "Volume up. Rate this voice from 1 to 10 👇\n\n#wrestling #rock #livemusic #concert\n\n#HarleyCameron",
+  "hook": "HARLEY CAMERON AND THE WRATH UNLEASHED LIVE",
+  "hook_style": "studio_batch",
+  "status": "approved",
+  "channels": [
+   "wrathstageclipshq"
+  ],
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
   "instagram": "ready"
  }
 ]
