@@ -1159,40 +1159,48 @@
   "model": "groq/None"
  },
  "https://www.youtube.com/shorts/_gygRLgkpIQ": {
-  "status": "failed",
+  "status": "built",
   "why": "no candidate produced",
-  "tries": 5
+  "tries": 5,
+  "slug": "stickman_bridge_bend",
+  "score": 7.7,
+  "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://www.youtube.com/shorts/4sivzMhchRY": {
   "status": "failed",
-  "why": "nothing moves",
-  "tries": 5
+  "why": "vision score 6.0 < 7.0: Refine the scaling transition in frame 3 so the circle expands smoothly without harsh clipping or abrupt color flashing.",
+  "tries": 2
  },
  "https://www.youtube.com/shorts/nBNJBK6jr8w": {
   "status": "failed",
-  "why": "vision score 6.3 < 7.0: Replace the generic yellow block with a detailed device illustration to create a clear visual link between the alarm light and the gauge.",
-  "tries": 4
+  "why": "nothing moves",
+  "tries": 2
  },
  "https://www.youtube.com/shorts/ZLz-2G2pH0c": {
-  "status": "built",
+  "status": "failed",
   "slug": "snow_level_rise",
   "score": 7.7,
-  "model": "groq/qwen/qwen3.8-27b"
+  "model": "groq/qwen/qwen3.8-27b",
+  "why": "nothing moves | vision score 5.3 < 7.0: Increase contrast and size of the 'RECORD SNOWFALL' text so it stands out clearly against the light background.",
+  "tries": 2
  },
  "https://www.youtube.com/shorts/6LdoulM5vkM": {
-  "status": "failed",
+  "status": "built",
   "why": "vision score 5.3 < 7.0: Remove the overlapping semi-transparent text box on ITEM 0 in frame 3 and clean up the sudden stack layout shift in frames 3-4.",
-  "tries": 4
+  "tries": 4,
+  "slug": "autonomous_detour",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/PRV08-Vy3NY": {
   "status": "built",
-  "slug": "sell_rent_race",
+  "slug": "sell_rent_compare",
   "score": 7.7,
-  "model": "groq/qwen/qwen3.8-27b"
+  "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://www.youtube.com/shorts/1Z6qXscbtks": {
   "status": "failed",
-  "why": "no candidate produced",
-  "tries": 3
+  "why": "forbidden construct (script/img/http/random/timer/rAF): beats must be seek-safe | vision score 5.3 < 7.0: Increase contrast of the blue text box and adjust element positioning so the floating capsule doesn't clip awkwardly into the sun graphic.",
+  "tries": 1
  }
 }

@@ -8,3 +8,4 @@
 - rejected before: linear/none easing looks cheap
 - rejected before: render failed
 - rejected before: blank render
+- rejected before: stagger N s too slow
