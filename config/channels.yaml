@@ -15,6 +15,10 @@ youtube:
   dealdeskdaily: {key: yt_tokens/9336_pitchroom.json, handle: dealdeskdaily-w9c, video: N9BMRCxTnog, campaigns: [parrot-finance]}
   ventureclipdaily: {key: yt_tokens/9332_startupstage.json, video: MYIuLWmppRw, campaigns: [parrot-finance]}
   capitalbriefdailyhq: {key: yt_tokens/9337_dealdesk.json, video: SZW6W9Q8i18, campaigns: [parrot-finance]}
+  wrathstageclipshq: {key: yt_tokens/wrathstageclipshq.json, new: true, campaigns: [harley-cameron]}
+  ringsiderockeditshq: {key: yt_tokens/ringsiderockeditshq.json, new: true, campaigns: [harley-cameron]}
+  90sovaarchive: {key: yt_tokens/90sovaarchive.json, new: true, campaigns: [psyopanime]}
+  retroanimedispatchhq: {key: yt_tokens/retroanimedispatchhq.json, new: true, campaigns: [psyopanime]}
 # The one page behind the GitHub key, @scalemindsetdaily on Instagram and Facebook (scripts/post_next.py): it takes reels of these campaigns only.
 meta_page: {campaigns: [boxabl, jason-wojo]}
 # Instagram pages (scripts/ig_channels.py). Keys: secrets/ig_tokens.json, one per page. A page without a key is skipped. scalemindsetdaily posts through scripts/post_next.py.

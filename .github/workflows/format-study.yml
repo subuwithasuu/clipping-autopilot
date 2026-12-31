@@ -4,6 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       watch: {description: "Films to watch per campaign", default: "3"}
+      campaign: {description: "only this campaign (empty = all)", default: ""}
   schedule: [{cron: "20 8 * * *"}]          # after 08:00 UTC the free limits of Google and YouTube are new again
 permissions:
   contents: write
@@ -22,7 +23,7 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
-        run: python scripts/format_study.py --watch ${{ inputs.watch || '3' }}
+        run: python scripts/format_study.py ${{ inputs.campaign }} --watch ${{ inputs.watch || '3' }}
       - name: Save
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
