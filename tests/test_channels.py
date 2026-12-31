@@ -97,6 +97,13 @@ assert real_yt.wrong_channel("key", "One", "") == "" and "@one" in real_yt.wrong
 import youtube_sign_in as S  # noqa: E402
 tk = Path(tempfile.mkdtemp()); (tk / "b.json").write_text("{}"); cf = {"a": {"weak": True}, "b": {}, "c": {"handle": "C-9x"}, "d": {"new": True}}
 assert S.missing(cf, tk) == ["d", "c", "a"] and S.whose("@c-9X", cf) == "c" and S.whose("@stranger", cf) is None
+# the whole evening in one go: the app is still in Testing -> the owner publishes it and presses the button -> the same channel again -> the sentence for Antigravity lies in the clipboard
+said, ran, argv, ck = ["testing", "ok"], [], sys.argv, tk / "client.json"; ck.write_text('{"installed": {"project_id": "p"}}')
+S.sign_in, S.KEYS, S.yt.CLIENT, sys.argv = (lambda n, c, k: ((tk / f"{n}.json").write_text("{}") if said[0] == "ok" else 0, said.pop(0))[1]), tk, ck, ["x", "pokepricedailyhq"]
+S.say = lambda *a: type("Box", (), {"communicate": lambda self: (b"button returned:It is published, gave up:false", b"")})(); S.subprocess = type("Run", (), {"run": staticmethod(lambda a, **k: ran.append((a, k.get("input", b""))))})
+assert S.main() == 1 and not said and ran[0][0][1].endswith("audience?project=p") and [a[0] for a, _ in ran[1:]] == ["pbcopy", "open"] and b"pokepricedailyhq" in ran[1][1] and b"Oracle" in ran[1][1]
+said = ["testing"]; S.say = lambda *a: type("Box", (), {"communicate": lambda self: (b"button returned:, gave up:true", b"")})(); sys.argv = ["x", "wrathstageclipshq"]
+assert S.main() == 3; sys.argv = argv      # nobody there: stop, no endless circle
 
 # the key under the channel's own name comes first, the older one is used until it is there
 was_ = C.ROOT; C.ROOT = Path(tempfile.mkdtemp()); (C.ROOT / "secrets/yt_tokens").mkdir(parents=True); ch_ = {"key": "yt_tokens/9331_old.json"}

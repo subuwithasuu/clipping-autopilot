@@ -20,6 +20,7 @@ sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "addons"), str(ROOT)]
 import youtube_api_upload as yt  # noqa: E402
 
 KEYS, WAIT = ROOT / "secrets" / "yt_tokens", 3600
+HAND_OVER = """In clipping-autopilot, folder secrets/yt_tokens, there are new channel keys: {names}. Copy these files into the same folder on my Oracle server, readable only for the owner (mode 600), as you did on 30 December. Do not print what is in them and do not put them on GitHub. Then run there: .venv/bin/python scripts/channels.py --keys, and tell me which channels have a key now."""
 
 
 def missing(cfg: dict, keys: Path) -> list[str]:
@@ -32,9 +33,9 @@ def whose(handle: str, cfg: dict) -> str | None:
     return next((n for n, c in cfg.items() if handle.lstrip("@").lower() == c.get("handle", n).lower()), None)
 
 
-def say(text: str, title: str) -> subprocess.Popen:
+def say(text: str, title: str, button: str = "OK") -> subprocess.Popen:
     """A small notice that stays on the screen; it goes away with OK or when the channel is done."""
-    return subprocess.Popen(["osascript", "-e", "on run a", "-e", 'display dialog (item 1 of a) with title (item 2 of a) buttons {"OK"} default button 1 giving up after 3600', "-e", "end run", text, title], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    return subprocess.Popen(["osascript", "-e", "on run a", "-e", 'display dialog (item 1 of a) with title (item 2 of a) buttons {item 3 of a} default button 1 giving up after 3600', "-e", "end run", text, title, button], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
 
 
 class Window(webbrowser.BaseBrowser):
@@ -81,11 +82,17 @@ def main() -> int:
         said = sign_in(name, cfg, f"{len(cfg) - len(missing(cfg, KEYS)) + 1} of {len(cfg)}"); tries[name] = tries.get(name, 0) + 1; print(f"{name}: {said}", flush=True)
         if said == "testing":
             project = json.loads(yt.CLIENT.read_text())["installed"]["project_id"]; subprocess.run(["open", f"https://console.cloud.google.com/auth/audience?project={project}"])
-            say("The Google app is still in Testing: this key would end in 7 days.\n\nPress  Publish app  on the page that just opened, then  Confirm.", "First publish the app"); return 3
+            pressed = say("The Google app is still in Testing: a key would end in 7 days.\n\n1. On the page that just opened press  Publish app, then  Confirm.\n2. Then press the button here, the sign-in goes on.", "First publish the app", "It is published").communicate()[0]
+            if tries[name] > 2 or b"It is published" not in pressed or b"gave up:true" in pressed:
+                return 3
+            todo.insert(0, name); continue
         if said.startswith("WSGITimeoutError"):
             print("nobody pressed anything for an hour: stopped, start me again when the owner is there"); break
         if said != "ok" and tries[name] < 2:
             todo.append(name)                                   # once more at the end
+    if new := sorted(f.stem for f in KEYS.glob("*.json") if f.stat().st_mtime > start and f.stem in cfg):
+        subprocess.run(["pbcopy"], input=HAND_OVER.format(names=", ".join(new)).encode()); subprocess.run(["open", "-a", "Antigravity"])
+        say(f"{len(new)} channels are signed in.\n\nLast step: click into Antigravity's message box, press Cmd+V, send. It brings the keys to the server.", "Last step")
     left = missing(cfg, KEYS); print("still without a key:", ", ".join(left) or "none")
     return 1 if left else 0
 
