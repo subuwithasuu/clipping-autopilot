@@ -77,6 +77,9 @@ with tempfile.TemporaryDirectory() as t:
     two = [{"id": "p", "campaign": "parrot-finance", "status": "asked", "channels": ["pitchroomdaily"], "caption": "c", "instagram": "posted"}]; Y.apply(two, ["p"], {1: (True, "")}, sent); assert sent[1]["pages"] == ["pitchroomdaily-d7h"], sent      # on Instagram already: only the YouTube channel is new for the brand
     assert "sends them there" in " ".join(Y.key_note([sent[0]], [])) and "already said yes" in " ".join(Y.key_note([sent[0] | {"cleared": {"youtube": ["pitchroomdaily"]}}], []))
     assert Y.unasked([{"id": i, "campaign": c, "status": s} for i, c, s in (("a", "x", "asked"), ("b", "y", "asked"), ("c", "x", "asked"), ("d", "x", "ready"))], {"7": ["a"]}) == {"y": ["b"], "x": ["c"]}
+    many = [{"id": f"m{i}", "campaign": "x", "status": "asked", "hook": f"h{i % 9}", "cleared": {"youtube": ["t"]}, "channels": ["t"]} for i in range(20)]
+    assert Y.unasked(many, {"7": ["m0", "m1"]}) == {"x": ["m2", "m3", "m4", "m5"]}, "six at a time, those already in a question count"
+    assert Y.unasked([{"id": "ig", "campaign": "x", "status": "asked", "hook": "h", "cleared": {"youtube": [], "instagram": ["p"]}}, many[0] | {"hook": "h"}], {}) == {"x": ["m0"]}, "only what a channel can post, and it must not take the headline of a reel that can"
     q = comment(Y.OWNER, "yes 1\nno 2 boring")
     assert q[0]["youtube"] == "ready" and len(q[0]["channels"]) == 1 and q[1]["why_not"] == "boring" and "youtube" not in q[1] and said[-1][:2] == ("issue", "close")
 

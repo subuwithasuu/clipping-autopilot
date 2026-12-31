@@ -19,7 +19,7 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO, OWNER, LABEL = os.environ.get("GITHUB_REPOSITORY") or "subuwithasuu/clipping-autopilot", "subuwithasuu", "reel-yes"
-QUEUE, ASKED = ROOT / "state" / "post_queue.json", ROOT / "state" / "reel_asks.json"
+QUEUE, ASKED, MOST = ROOT / "state" / "post_queue.json", ROOT / "state" / "reel_asks.json", 6
 YES, NO = "yes|y|ok|okay|approve|approved|post|go|haan|ha|good", "no|n|nope|reject|skip|nahi|change"
 WORD = re.compile(rf"(?:^|(?<=[\s,;.]))(?P<w>{YES}|{NO})(?=$|[\s,;.:!])[\s,:]*(?P<n>(?:\d{{1,2}}(?:\s*(?:,|&|and)?\s*(?=\d)|(?=\D|$)))*)", re.I)
 
@@ -100,12 +100,13 @@ def key_note(reels: list[dict], queue: list[dict]) -> list[str]:
 
 
 def unasked(queue: list[dict], asks: dict) -> dict[str, list[str]]:
-    """Reels that wait for the owner and are in no question yet, per campaign. One for each headline: no headline runs twice."""
+    """Reels that wait for the owner and are in no question yet, per campaign. One for each headline, because no headline runs twice; at most MOST waiting per campaign, the rest after the answer.
+    shortcut: a reel the brand approved for Instagram only is left out, because no Instagram page has a key yet (31 Dec 2026)."""
     known, head, out = {i for ids in asks.values() for i in ids}, lambda x: re.sub(r"\W+", " ", x.get("hook") or x["id"]).strip().lower(), {}
-    used = {head(x) for x in queue if x["status"] != "asked" or x["id"] in known}
+    used, waits = {head(x) for x in queue if x["status"] != "asked" or x["id"] in known}, Counter(x["campaign"] for x in queue if x["status"] == "asked" and x["id"] in known)
     for x in queue:
-        if x["status"] == "asked" and x["id"] not in known and head(x) not in used:
-            used.add(head(x)); out.setdefault(x["campaign"], []).append(x["id"])
+        if x["status"] == "asked" and x["id"] not in known and head(x) not in used and waits[x["campaign"]] < MOST and (x.get("channels") or not x.get("cleared")):
+            used.add(head(x)); waits[x["campaign"]] += 1; out.setdefault(x["campaign"], []).append(x["id"])
     return out
 
 
