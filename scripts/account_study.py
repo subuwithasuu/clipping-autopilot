@@ -118,6 +118,7 @@ def main() -> int:
     ap = argparse.ArgumentParser(); ap.add_argument("--tell", action="store_true"); a = ap.parse_args(); now = datetime.now(timezone.utc)
     load = lambda f: json.loads(f.read_text()) if f.exists() else {}
     ours, study, old = yaml.safe_load((ROOT / "config" / "our_pages.yaml").read_text()), load(ROOT / "state" / "format_study.json"), load(OUT); client = gemini()
+    told = {p["page"]: {k: p[k] for k in ("why", "missing_feeling", "change", "headlines") if k in p} for x in old.get("campaigns", {}).values() for p in x["pages"]}      # a busy model must not cost the last answer
     before = {p["page"]: p.get("middle_views") for x in old.get("campaigns", {}).values() for p in x["pages"]}; new = {"day": f"{now:%Y-%m-%d}", "campaigns": {}}
     for c, names in ours.items():
         jobs = [(f"{n} (YouTube)", youtube, n) for n in names.get("youtube", [])] + [(f"{n} (Instagram)", instagram, n) for n in names.get("instagram", [])]
@@ -126,7 +127,7 @@ def main() -> int:
         w = [x for x in study.get(c, {}).get("youtube", []) if x["days"] <= 60]; win = {"secs": round(st.median([x["secs"] for x in w])), "middle_views": round(st.median([x["views"] for x in w]))} if w else {}
         pages = [facts(n, d, [p["title"] for m, e in got.items() if e and m != n and m.split("(")[1] == n.split("(")[1] for p in e["posts"] if p["title"]], win, now) | {"before": before.get(n)} for n, d in got.items() if d]
         said = words_for(client, c, [p for p in pages if "middle_views" in p], study.get(c, {})) if any("middle_views" in p for p in pages) else {}
-        new["campaigns"][c] = {"winners": win, "pages": [p | {k: v for k, v in said.get(p["page"], {}).items() if k != "page"} for p in pages], "unread": [n for n, d in got.items() if not d]}
+        new["campaigns"][c] = {"winners": win, "pages": [p | told.get(p["page"], {}) | {k: v for k, v in said.get(p["page"], {}).items() if k != "page"} for p in pages], "unread": [n for n, d in got.items() if not d]}
         print(f"{c}: {len(pages)} pages read, {len(new['campaigns'][c]['unread'])} not readable, {len(said)} explained", flush=True)
     new["history"] = {**old.get("history", {}), new["day"]: {p["page"]: p["middle_views"] for x in new["campaigns"].values() for p in x["pages"] if "middle_views" in p}}
     OUT.write_text(json.dumps(new, indent=1, ensure_ascii=False)); text = report(new); OUT.with_suffix(".md").write_text(text)
