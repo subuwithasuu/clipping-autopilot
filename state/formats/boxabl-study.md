@@ -61,3 +61,20 @@
 - 11100610 views, 69s: I build Tiny house Inside Two Green Plastic Tanks #offgrid #build #bunker #cozy  https://youtube.com/shorts/AEMz-3kmeWc
 - 6747873 views, 58s: Folding Containers for Builder House Labour Home Hotel Resort Restaurant Cafe Ba https://youtube.com/shorts/MF5YE8H3_Dg
 - 6645822 views, 45s: Americans are buying houses on Amazon. 👀🏠 https://youtube.com/shorts/KZIgzyamSOw
+
+## Reels that beat their page
+- tinyhousemovement: 2186 likes (16.7 times normal) https://www.instagram.com/reel/C0LIAO-rvH-/ Day 843 of wanting to see ori_living in a tiny home 😭 When I first came across their produ
+- tinyhousemovement: 1548 likes (11.8 times normal) https://www.instagram.com/reel/C8stG-dMhzq/ I’m so ticked I didn’t build this tiny house on wheels 🤣. Well done rubitracks on this ama
+- tinyhouse: 183219 views (8.4 times normal) https://www.instagram.com/reel/Dgp891OzBvD/ Home renovation goals: getting it done in a snap. If only reality were that swift! 🏡 Via f
+- tinyhouse: 135498 views (6.2 times normal) https://www.instagram.com/reel/Dg-jAHGgbnK/ From couch to bunk bed in a snap 😱 Credits: fritztinyhomes, smart furniture by resourcefur
+- boxabl: 145264 views (5.8 times normal) https://www.instagram.com/reel/DY5UU55yxb-/ Turn Your Backyard into Recurring Monthly Income! According to Google, the average rent fo
+- tinyhousemovement: 691 likes (5.3 times normal) https://www.instagram.com/reel/CspkmNeMoId/ Got a chance to look at an amazing project that’s been over 10 years in the making. Can yo
+- tinyhouse: 112459 views (5.2 times normal) https://www.instagram.com/reel/DhTJ4kLy4iY/ Absolutely genius! All credit to ecorenovationhome! 🤩
+- architectanddesign: 2572517 views (4.5 times normal) https://www.instagram.com/reel/DgpnMzIs3c3/ In 2016, a dog fell into the Sairan Reservoir in Almaty, #Kazakhstan, and became trapped b
+- tinyhouse: 94202 views (4.3 times normal) https://www.instagram.com/reel/DhI2cd7ui35/ Mancave essentials! Credits to _spencerross
+- tinyhouse: 84178 views (3.9 times normal) https://www.instagram.com/reel/DezZrfWgDQ9/ Clever! 👏 🏡: apextinyhouse 🔨: liberation_tiny_homes Credits: tiny_house_expedition
+- designboom: 490601 views (3.2 times normal) https://www.instagram.com/reel/DhSOpuwRk7I/ the elevator that never stops 😳 this is a paternoster: a continuously moving loop of open 
+- tinyhouse: 64179 views (2.9 times normal) https://www.instagram.com/reel/DhBH6i-h3aK/ Van adventures, with a side of sweet dreams! Turns out, comfort on the road is possible 🚐💤
+- designboom: 444746 views (2.9 times normal) https://www.instagram.com/reel/Dhd1_YNhly6/ #satisfying woodwork by 910mokko.woodwork #designboom #japanese #woodwork #joinery
+- tinyhouse: 60785 views (2.8 times normal) https://www.instagram.com/reel/DhLbOZgOzBl/ Breakfast with a view? Sign me up! 🌲 All credits to theglobewanderers - give them a follow
+- tinyhouse: 57794 views (2.6 times normal) https://www.instagram.com/reel/DhddKPGBBGt/ Can we take a moment to appreciate this rooftop tent setup? So sleek and practical! Credit

@@ -37,3 +37,20 @@
 - 16379508 views, 59s: La EMPRESA de $1 🍩🐰 https://youtube.com/shorts/bWfE_KoPBW8
 - 16375610 views, 60s: This Negotiation Made Lori Greiner a LEGEND 👑🔥| Shark Tank US https://youtube.com/shorts/15KIMlxFa_w
 - 15952892 views, 58s: 🤯 These Magnetic 3 in 1 Spoons Are Pure GENIUS! | Shark Tank US https://youtube.com/shorts/ZRPcd078xaQ
+
+## Reels that beat their page
+- garyvee: 1132748 views (532.6 times normal) https://www.instagram.com/reel/DhghqenM-zD/ So many of you need to hear this this ☀️ … the amount of dwelling and looking backwards th
+- garyvee: 753598 views (354.3 times normal) https://www.instagram.com/reel/DhiPueOOLfT/ Listen I love Netflix …. But … let there be no confusion … so many of you aren’t living yo
+- garyvee: 728895 views (342.7 times normal) https://www.instagram.com/reel/Dhkz3QYA_O_/ I’ve been saying this since 2008 and will continue to say it in 2027… Whether you like it 
+- garyvee: 563668 views (265.0 times normal) https://www.instagram.com/reel/DhjXZGBMcM6/ That 2007 energy is still alive and well on 2027 … 20 years later I hope this message hits
+- kevinolearytv: 7375773 views (38.7 times normal) https://www.instagram.com/reel/DhdTqYRovF7/ Heading into 2027 like…
+- kevinolearytv: 4044595 views (21.2 times normal) https://www.instagram.com/reel/DhOI-8PIu3f/ There’s a big difference between looking rich and actually being wealthy. My definition of
+- garyvee: 23892 views (11.2 times normal) https://www.instagram.com/reel/DhirBjSBSQg/ Don’t be scared to make decisions - You wouldn’t know the alternatives anyway … fear is cr
+- kevinolearytv: 2120272 views (11.1 times normal) https://www.instagram.com/reel/DhbGSAhobtQ/ I started with nothing and worked my tail off. America isn’t perfect, but its ability to c
+- garyvee: 19762 views (9.3 times normal) https://www.instagram.com/reel/DhmUZ44pdBq/ What If This Was the Last Monday Morning of Your Life?
+- kevinolearytv: 1600285 views (8.4 times normal) https://www.instagram.com/reel/DhivsxaRc9-/ Don’t buy stuff you don’t need. It’s the three-question rule. Question number one, do I re
+- barbaracorcoran: 349466 views (6.6 times normal) https://www.instagram.com/reel/Dg-xkDhy7PE/ Every one of my best successes building my business came after an insult. Somebody would t
+- barbaracorcoran: 353076 views (6.6 times normal) https://www.instagram.com/reel/Dg0Dn_bTt7s/ I’m not saying I bought this apartment just so calebwsimpson would stop by, but he is my f
+- sharktankabc: 190500 views (5.9 times normal) https://www.instagram.com/reel/DfsfCm2jft1/ When it comes to investing, she always takes the crown. 👑 Congrats to lorigreinershark on 
+- barbaracorcoran: 295145 views (5.5 times normal) https://www.instagram.com/reel/DgK71-PzHd_/ Making my dad’s famous apple pie! I’ll let you be the judge of how it turned out 😂
+- kevinolearytv: 1021552 views (5.4 times normal) https://www.instagram.com/reel/Dhi_3Gio4_Q/ Steve Jobs walks into the Tank with the first iPhone. You think I’m letting him walk out w

@@ -61,3 +61,15 @@
 - 10197813 views, 68s: Getting His Favorite Pokemon Card! https://youtube.com/shorts/buqopfR2lkI
 - 9743498 views, 6s: Pokemon is SUS 💀 https://youtube.com/shorts/NinTV9pssT4
 - 9683967 views, 21s: $1 VS $1000 Pokémon Card Evolution CUT... https://youtube.com/shorts/ZfZrWlKGWRc
+
+## Reels that beat their page
+- psacard: 1300830 views (27.1 times normal) https://www.instagram.com/reel/Dg_24H6Malu/ Can joejonas do what a grader gotta do? The Jonas Brothers star took the Grader University
+- whatnot: 869699 views (10.7 times normal) https://www.instagram.com/reel/DgqBF-DiLFw/ GIVEAWAY CLOSED 🚨 Winner has been notified via dm We asked artimus_ink to create a custom 
+- whatnot: 427540 views (5.2 times normal) https://www.instagram.com/reel/Dgif51fSlUV/ this is THEE ‘90s kid’s dream room #showmeyourgoodies #90skids #physicalmedia #90snostalgi
+- whatnot: 364166 views (4.5 times normal) https://www.instagram.com/reel/Dg0faHlCd-h/ when we asked for “a sign” we didn’t mean THIS many
+- whatnot: 322372 views (4.0 times normal) https://www.instagram.com/reel/DgshoxYiejw/ Yu-Gi-Oh! was NEVER supposed to be about the cards… #yugioh #yugiohcards #tcg
+- pokemon: 4576942 views (3.6 times normal) https://www.instagram.com/reel/DhTe8SAhny9/ 💛⚡️
+- psacard: 160624 views (3.3 times normal) https://www.instagram.com/reel/DhOyOlygVdp/ Flying home for the holidays? Ask your pilot for a trading card. ✈️
+- pokemontcg: 1143528 views (2.6 times normal) https://www.instagram.com/reel/Dfdydh0IzlQ/ Strut, dance, play, speed up, repeat. Pikachu can do it all with cuteness to spare ✨🎶 Befr
+- psacard: 110935 views (2.3 times normal) https://www.instagram.com/reel/DhJZiQ2KdcX/ Not all creases are created equal. Did you know their direction can impact a card’s grade?
+- whatnot: 162969 views (2.0 times normal) https://www.instagram.com/reel/DgvJ6M3icUU/ Cute stuff on stuff. It makes so much sense. #hellokitty #hellokittylover #hellokittycolle

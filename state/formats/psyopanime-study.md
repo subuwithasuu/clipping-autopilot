@@ -59,3 +59,11 @@
 - 6373487 views, 16s: BLUELOCK BACHIRA EDIT | FUNK ABNORMAL (SLOWED) https://youtube.com/shorts/fVqDdsNWVSQ
 - 5377445 views, 25s: The Golden Era🥺 | Childhood TV Shows x Heat Waves Edit❤️‍🔥 https://youtube.com/shorts/JS3xnLPGMs4
 - 5248308 views, 25s: This Song Never Gets Old | CKay - Love Nwantiti (Slowed) Edit/AMV https://youtube.com/shorts/6Pex1OpppQk
+
+## Reels that beat their page
+- psyopanime: 112457 views (4.5 times normal) https://www.instagram.com/reel/DgHFeV1hf0T/ daddy’s home
+- crunchyroll: 30456 likes (3.2 times normal) https://www.instagram.com/reel/Dhg6J6ziEYZ/ This one never gets old 🔥 The Black Clover Season 2 Episode 2 insert song scene, set to th
+- psyopanime: 78574 views (3.1 times normal) https://www.instagram.com/reel/DhA-msLB25U/ You asked for it ‼️
+- crunchyroll: 26766 likes (2.8 times normal) https://www.instagram.com/reel/DhcFkOwpHKa/ Asta's trip to the Spade Kingdom didn't go as planned 😅 (via Black Clover Season 2)
+- psyopanime: 58118 views (2.3 times normal) https://www.instagram.com/reel/DhD6uvGBoP7/ Canon event that shaped our traumas
+- psyopanime: 57572 views (2.3 times normal) https://www.instagram.com/reel/Df8i8JFh03q/ as anticipation for Grand Theft Auto VI reaches a fever pitch, industry analysts are prais
