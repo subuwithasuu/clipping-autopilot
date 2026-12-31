@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """YouTube posting from the server: one reel per channel and window, each reel and each headline only once, the right key, a dead key or a failed upload stops nobody else. Nothing is uploaded."""
-import contextlib, io, json, shutil, sys, tempfile
+import contextlib, csv, io, json, shutil, sys, tempfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -75,6 +75,8 @@ with tempfile.TemporaryDirectory() as t:
     assert (T / "campaigns/boxabl/posted.csv").read_text().count("youtube,") == 2 and len(json.loads((T / "state/channel_posts.json").read_text())) == 2
 cfg = yaml.safe_load((R / "config/channels.yaml").read_text())
 assert len({c["key"] for c in cfg["youtube"].values()}) == len(cfg["youtube"]), "every channel has its own key"
+late = [(p.parent.name, r["clip_id"]) for p in (R / "campaigns").glob("*/posted.csv") for r in csv.DictReader(p.open()) if r.get("posted_at") and not datetime.fromisoformat(r["posted_at"].replace("Z", "+00:00")).tzinfo]
+assert not late, f"a post without a time zone stops the daily count of views and the daily mail: {late[:3]}"
 import urllib.error  # noqa: E402
 import youtube_api_upload as real_yt  # noqa: E402
 def says(message, code=403):
