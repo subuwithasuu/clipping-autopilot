@@ -81,7 +81,7 @@
   "length": 41
  },
  "boxabl-studio-01": {
-  "hours": 33.9,
+  "hours": 34.5,
   "watch_ratio": -0.03,
   "views_per_h": 0.38,
   "look": "",
@@ -90,27 +90,27 @@
   "length": -87
  },
  "boxabl-studio-02": {
-  "hours": 20.5,
+  "hours": 21.1,
   "watch_ratio": -0.19,
-  "views_per_h": 5.95,
+  "views_per_h": 5.78,
   "look": "",
   "hook_style": "studio_batch",
   "formula": "",
   "length": -38
  },
  "boxabl-studio-03": {
-  "hours": 15.5,
+  "hours": 16.1,
   "watch_ratio": -0.02,
-  "views_per_h": 5.68,
+  "views_per_h": 5.65,
   "look": "",
   "hook_style": "studio_batch",
   "formula": "",
   "length": -207
  },
  "boxabl-studio-04": {
-  "hours": 10.5,
+  "hours": 11.1,
   "watch_ratio": -0.006,
-  "views_per_h": 0.95,
+  "views_per_h": 0.9,
   "look": "",
   "hook_style": "studio_batch",
   "formula": "",
