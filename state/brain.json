@@ -1597,14 +1597,6 @@
    "closed_by": "unknown"
   },
   {
-   "at": "2026-12-30T12:44+00:00",
-   "stage": "outlier",
-   "result": "1 new outlier recipe(s)",
-   "next_action": "style: favour the fresh ref recipes",
-   "to": "style",
-   "done": false
-  },
-  {
    "at": "2026-12-30T13:08+00:00",
    "stage": "score",
    "result": "growth_20261222-1036 animation score 7.0/10 (weakest: motion)",
@@ -1696,14 +1688,6 @@
    "done": false
   },
   {
-   "at": "2026-12-31T13:00+00:00",
-   "stage": "outlier",
-   "result": "3 new outlier recipe(s)",
-   "next_action": "style: favour the fresh ref recipes",
-   "to": "style",
-   "done": false
-  },
-  {
    "at": "2026-12-31T13:28+00:00",
    "stage": "score",
    "result": "growth_20261223-1011 animation score 7.0/10 (weakest: motion)",
@@ -1742,6 +1726,24 @@
    "next_action": "diagnose weak clips (review3) and tell the picker",
    "to": "diagnose",
    "done": false
+  },
+  {
+   "at": "2026-12-30T12:44+00:00",
+   "stage": "outlier",
+   "result": "1 new outlier recipe(s)",
+   "next_action": "style: favour the fresh ref recipes",
+   "to": "style",
+   "done": true,
+   "closed_by": "unknown"
+  },
+  {
+   "at": "2026-12-31T13:00+00:00",
+   "stage": "outlier",
+   "result": "3 new outlier recipe(s)",
+   "next_action": "style: favour the fresh ref recipes",
+   "to": "style",
+   "done": true,
+   "closed_by": "unknown"
   }
  ],
  "weights": {

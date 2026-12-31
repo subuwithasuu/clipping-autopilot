@@ -1157,5 +1157,42 @@
   "slug": "skeleton_shock",
   "score": 7.7,
   "model": "groq/None"
+ },
+ "https://www.youtube.com/shorts/_gygRLgkpIQ": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/4sivzMhchRY": {
+  "status": "failed",
+  "why": "nothing moves",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/nBNJBK6jr8w": {
+  "status": "failed",
+  "why": "vision score 6.3 < 7.0: Replace the generic yellow block with a detailed device illustration to create a clear visual link between the alarm light and the gauge.",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/ZLz-2G2pH0c": {
+  "status": "built",
+  "slug": "snow_level_rise",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/6LdoulM5vkM": {
+  "status": "failed",
+  "why": "vision score 5.3 < 7.0: Remove the overlapping semi-transparent text box on ITEM 0 in frame 3 and clean up the sudden stack layout shift in frames 3-4.",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/PRV08-Vy3NY": {
+  "status": "built",
+  "slug": "sell_rent_race",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/1Z6qXscbtks": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
  }
 }
