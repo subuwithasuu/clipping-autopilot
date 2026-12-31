@@ -108,5 +108,16 @@
    "South Africa": 1.0
   },
   "us_pct": 10.8
+ },
+ {
+  "day": "2026-12-31",
+  "youtube": {
+   "India": 26.6,
+   "United States": 12.8,
+   "United Kingdom": 3.9,
+   "Canada": 3.3,
+   "South Africa": 2.9
+  },
+  "us_pct": 12.8
  }
 ]

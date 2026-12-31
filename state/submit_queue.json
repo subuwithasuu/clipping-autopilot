@@ -330,5 +330,35 @@
   "submitted": {
    "youtube": "ok"
   }
+ },
+ {
+  "id": "boxabl-studio-01_yt",
+  "campaign": "boxabl",
+  "hook": "WATCH THIS ENTIRE HOUSE FOLD IN SECONDS",
+  "caption": "Watch This Entire House Fold In Seconds \u2014 inside the foldable BOXABL Casita. @BOXABL #boxabl #tinyhome #elonmusk #housing",
+  "links": {
+   "youtube": "https://youtube.com/shorts/I_7SRJzyp_0"
+  },
+  "posted_at": "2026-12-31T16:07:22Z",
+  "status": "done",
+  "submitted": {
+   "youtube": "ok"
+  },
+  "handed_in_at": "2026-12-31T16:07:51+00:00"
+ },
+ {
+  "id": "boxabl-studio-02_yt",
+  "campaign": "boxabl",
+  "hook": "INSIDE THE MASSIVE BOXABL MEGA-FACTORY",
+  "caption": "Inside The Massive Boxabl Mega-Factory \u2014 inside the foldable BOXABL Casita. @BOXABL #boxabl #tinyhome #elonmusk #housing",
+  "links": {
+   "youtube": "https://youtube.com/shorts/NFh_KjSsGlk"
+  },
+  "posted_at": "2026-12-31T16:12:46Z",
+  "status": "done",
+  "submitted": {
+   "youtube": "ok"
+  },
+  "handed_in_at": "2026-12-31T16:13:15+00:00"
  }
 ]
