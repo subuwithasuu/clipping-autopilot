@@ -2418,14 +2418,13 @@
  {
   "id": "parrot-fecae0b4",
   "campaign": "parrot-finance",
-  "file": "work/parrot/approved_from_cr/parrot_approved_19_fecae0b4.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-fecae0b4.mp4",
   "caption": "Where does the data come from?\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
   "title": "Where does the data come from? 🔍 @ParrotFinance #Shorts",
   "hook": "Where does the data come from? 🔍",
   "hook_style": "headline",
   "source": "syBO69j5SjI",
-  "draft": "fecae0b4-7991-4a7f-b6d0-e81dcacecda2",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "approved by the owner, waits for the brand",
   "channels": [
    "capitalbriefdailyhq"
@@ -2435,19 +2434,24 @@
   ],
   "owner_yes": true,
   "uploaded": true,
-  "created": "2026-12-31T17:11+00:00"
+  "created": "2026-12-31T17:11+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "e34e5960",
+  "draft_submitted_at": "2026-12-31T17:32+00:00"
  },
  {
   "id": "parrot-83c29585",
   "campaign": "parrot-finance",
-  "file": "work/parrot/approved_from_cr/parrot_approved_23_83c29585.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-83c29585.mp4",
   "caption": "Your brokerage + their portfolios, in one app.\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
   "title": "Your brokerage + their portfolios, in one app 📲 @ParrotFinance #Shorts",
   "hook": "Your brokerage + their portfolios, in one app 📲",
   "hook_style": "headline",
   "source": "syBO69j5SjI",
-  "draft": "83c29585-6cfd-493f-b6f6-050c82fdddb2",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "approved by the owner, waits for the brand",
   "channels": [
    "pitchroomdaily"
@@ -2458,6 +2462,12 @@
   ],
   "owner_yes": true,
   "uploaded": true,
-  "created": "2026-12-31T17:11+00:00"
+  "created": "2026-12-31T17:11+00:00",
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "bb7f02a7",
+  "draft_submitted_at": "2026-12-31T17:32+00:00"
  }
 ]
