@@ -93,6 +93,13 @@ def last_on_page() -> datetime | None:
     return max((datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00")) for r in runs if r["conclusion"] in ("success", "")), default=None)      # "": it is posting right now
 
 
+def for_this_page(queue: list[dict]) -> list[dict]:
+    """This program feeds one page, @scalemindsetdaily: only its campaigns (meta_page in config/channels.yaml), no headline twice, reels in the winners' form first."""
+    f = ROOT / "config" / "channels.yaml"; theme = ((yaml.safe_load(f.read_text()) if f.exists() else {}).get("meta_page") or {}).get("campaigns"); same = lambda h: re.sub(r"\W+", " ", h or "").strip().lower()  # noqa: E731
+    said = {same(r.get("hook_text")) for p in (ROOT / "campaigns").glob("*/posted.csv") for r in csv.DictReader(open(p, encoding="utf-8")) if r["platform"] == "instagram"} - {""}
+    return sorted((x for x in queue if (not theme or x["campaign"] in theme) and same(x.get("hook")) not in said), key=lambda x: x.get("hook_style") != "recipe")
+
+
 class SkipYT(Exception):
     pass
 
@@ -201,7 +208,7 @@ def main() -> int:
         posted_ids |= {r["clip_id"] for r in csv.DictReader(open(f, encoding="utf-8"))}
     pq = [x for x in load(STATE / "post_queue.json", []) if x["id"] not in posted_ids]
     gq = [x for x in load(STATE / "growth_queue.json", []) if x["id"] not in posted_ids]
-    item = None if a.growth_only or not on else next(({**x, "kind": "campaign"} for x in pq if x["status"] in (("mac_approved",) if a.mac else ("ready", "approved")) and campaign_due(x["campaign"])), None)
+    item = None if a.growth_only or not on else next(({**x, "kind": "campaign"} for x in for_this_page(pq) if x["status"] in (("mac_approved",) if a.mac else ("ready", "approved")) and campaign_due(x["campaign"])), None)
     if not item and growth.get("enabled") and not a.mac and campaign_due("_growth"):
         g = next((x for x in gq if x["status"] == "ready" and ((ROOT / x["file"]).exists() or Path(x["file"]).exists() or x.get("uploaded"))), None)   # growth files live on the Mac: skip them elsewhere
         if g:

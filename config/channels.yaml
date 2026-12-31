@@ -15,6 +15,8 @@ youtube:
   dealdeskdaily: {key: yt_tokens/9336_pitchroom.json, handle: dealdeskdaily-w9c, video: N9BMRCxTnog, campaigns: [parrot-finance]}
   ventureclipdaily: {key: yt_tokens/9332_startupstage.json, video: MYIuLWmppRw, campaigns: [parrot-finance]}
   capitalbriefdailyhq: {key: yt_tokens/9337_dealdesk.json, video: SZW6W9Q8i18, campaigns: [parrot-finance]}
+# The one page behind the GitHub key, @scalemindsetdaily on Instagram and Facebook (scripts/post_next.py): it takes reels of these campaigns only.
+meta_page: {campaigns: [boxabl, jason-wojo]}
 # Instagram pages (scripts/ig_channels.py). Keys: secrets/ig_tokens.json, one per page. A page without a key is skipped. scalemindsetdaily posts through scripts/post_next.py.
 instagram:
   founderpitchdaily: {campaigns: [boxabl]}

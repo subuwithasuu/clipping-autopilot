@@ -34,4 +34,17 @@ with tempfile.TemporaryDirectory() as t:
     assert post(ago(0.02, "")) == [], "the server is posting right now"
     assert post(ago(6)) == ["a"] and post() == ["a"]
     assert post(ago(1, "failure"), ago(6)) == ["a"], "a post that failed takes no room"
+
+    # one page, one subject: no Pokemon reel on the house page, no headline twice, the reels in the winners' form before the old ones
+    (Path(t) / "config/channels.yaml").write_text("meta_page: {campaigns: [boxabl]}")
+    (Path(t) / "campaigns/boxabl/posted.csv").write_text("platform,url,posted_at,clip_id,hook_text\ninstagram,u,2026-01-01T00:00:00Z,old1,Inside the MEGA-factory\n")
+    row = lambda i, camp="boxabl", **k: {"id": i, "campaign": camp, "status": "ready", "file": "a.mp4", "caption": "x", "hook": i, **k}  # noqa: E731
+    queue = [row("poke", "pokemon-clipping", status="approved"), row("again", hook="INSIDE THE MEGA FACTORY"), row("old", hook="A bed in a box"), row("new", status="approved", hook_style="recipe")]
+    runs[:] = []; took = []
+    for _ in range(3):
+        (P.STATE / "post_queue.json").write_text(json.dumps(queue)); out.clear(); sys.argv = ["post_next.py"]
+        with contextlib.redirect_stdout(io.StringIO()):
+            P.main()
+        took += out; queue = [x for x in queue if x["id"] not in out]
+    assert took == ["new", "old"], took
 print("PROVEN")
