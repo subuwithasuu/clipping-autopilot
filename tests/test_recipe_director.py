@@ -31,6 +31,19 @@ except ValueError:
     pass
 for k, word in (({"headline": ["Only *$9,999*"]}, "9,999"), ({"shots": [shot(1), *m["shots"]]}, "weak"), ({"shots": [*m["shots"], shot(2)]}, "burned"), ({"title": "best stock tip"}, "forbidden"), ({"headline": ["no key word"]}, "key"), ({"shots": m["shots"][:2]}, "seconds")):
     assert any(word in b for b in bad(make(**k))), (word, bad(make(**k)))
+long = {"f": [(w, 4.2 + i * .5, 4.6 + i * .5) for i, w in enumerate("you open the box and one hour later it is a home".split())]}      # 5.4 seconds of talking
+v = D.order_of(m | {"shots": [shot(0), shot(1, quote="you open the box and one hour later it is a home"), shot(3, 1.5, note="gone"), shot(3, 3, skip=4, note="gone too"), shot(0, 3, note="stays")]}, "boxabl", shots, long)
+one = v["voice"][0]; man = v["shots"][1]
+assert 1.9 < man["out"] - man["in"] < 2.7 and one["in"] == man["out"] and abs(one["at"] - (2.5 + man["out"] - man["in"])) < .04 and [n["text"] for n in v["notes"]] == ["stays"], v      # he is seen for two seconds, then the pictures run over his words
+assert "voice" not in o
+buy = {"f": [(w, 4.2 + i * .5, 4.6 + i * .5) for i, w in enumerate("you open the box and one hour later buy our stock now".split())]}
+v = D.order_of(m | {"shots": [shot(0), shot(1, quote="you open the box and one hour later buy our stock now"), shot(3, 1.5), shot(3, 3, skip=4), shot(0, 3)]}, "boxabl", shots, buy)
+assert v["voice"] and any("forbidden word: stock" in b for b in D.problems(D.dress(v, rule["clip"]), rule, cfg, shots, buy, [])), "a word the brand forbids may not be spoken either"
+say = lambda text: {"f": [(w, i * .3, i * .3 + .25) for i, w in enumerate(text.split())]}
+boss, list_ = say("and once we are fully dialed in with factory two, I'm thinking around 15 minutes to build a complete home"), say("such a big wait list now for the product that's got over 160,000 names on it")
+assert "15 minutes" in D.only_a_hope("15", boss) and D.only_a_hope("160,000", list_) == "" and D.only_a_hope("15", boss | {"g": say("this one took 15 minutes")["f"]}) == ""      # one clean sentence is enough
+assert any("plan or a guess" in b for b in D.problems(D.dress(D.order_of(m | {"headline": ["A house", "in *15 MINUTES*"]}, "boxabl", shots, words), rule["clip"]), rule, cfg, shots, words | {"g": boss["f"]}, []))      # the reel of 31 Dec that was taken back
+assert any("too slow" in b for b in bad(make(shots=[shot(0), shot(3, 8), shot(0), shot(0), shot(0)]))) and not any("too slow" in b for b in bad(o))
 assert any("before" in b for b in bad(o, ["I stopped paying RENT"]))
 heard = []
 def asked(extra):
