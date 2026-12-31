@@ -128,3 +128,55 @@ Clips measured: 10. Evidence is thin (few clips): treat as hypotheses.
 - Eliminate top banners and lower-third graphic boxes that clutter the frame and distract from captions.
 - Ensure the hook pairs high-energy movement with immediate visual interest to stop the scroll.
 (3) SYSTEMATIC: yes
+
+
+# 3-day visual review 2026-12-31
+
+### WEAK boxabl-studio-01 (2.6s watch, 13 views)
+- Framing: Static wide interior shot with blurry letterbox/pillarbox fill, failing to utilize full vertical 9:16 screen estate.
+- Movement: Zero visual change between 0s, 1s, and 3s (locked-off kitchen pan); first cut happens at 6s to a factory floor.
+- Text: Large, high-contrast hook at the top ("WATCH THIS ENTIRE HOUSE FOLD IN SECONDS") but it remains static for the entire clip.
+- Pace: Extremely slow; lingering on a still kitchen for 5 seconds kills momentum and explains the 2.6s average watch time.
+- Hook/Retention: Hook text is visible instantly at 0-1s, but failing to show the promised house folding immediately causes massive drop-off.
+
+### WEAK boxabl-studio-04 (2.8s watch, 11 views)
+- **Framing & Aspect:** Letterboxed 16:9 inside a 9:16 vertical frame wastes over 50% of screen real estate with blurry filler.
+- **Hook & Pace:** Static wide shot with zero visual motion from 0s–3s fails to hook; viewers bounce before the 2.8s avg watch time.
+- **Text:** Top title box is clear and legible, but persistent dead-space burns potential for dynamic captions.
+- **Movement:** Zero camera movement and no action cuts between 1s and 3s; visual stagnation kills retention.
+
+### WEAK boxabl_8JMrfSFQdpo_443 (3.3s watch, 19 views)
+- **Hook & Framing:** Hook is text-only on a static graphic for the first 2 seconds; lacks immediate visual action.
+- **Pacing & Movement:** Extremely slow; the first-cut dynamic action only starts at 3 seconds, killing early retention.
+- **Editing Frequency:** Zero camera cuts or major visual changes in the first 2 seconds; static title screen causes drop-off.
+- **Text & Readability:** Text is large and legible, but the lower-third blocks ("Every 90 Mins" card) overlap and crowd the mid-frame.
+- **Verdict:** Poor retention (3.3s avg) is driven by a weak static text hook instead of starting with in-factory B-roll.
+
+### STRONG wojo_clip_1 (8.0s watch, 153 views)
+- Framing: Medium-wide static shot (0s-3s) jumping to a tighter, cropped punch-in (6s-10s).
+- Movement: Zero camera movement or B-roll; static locked-off tripod shot relying solely on a jump-cut zoom.
+- Text: Large, high-contrast captions with minimal overlap, though stacked across 4 lines initially.
+- Pace: Slow and monotonous; no visual pattern interrupts, transitions, or graphic changes every 2-3 seconds.
+- Hook: Clear hook ("GRANT CARDONE SHARED MY VIDEO") is immediately visible in frame 0-1s.
+
+### STRONG boxabl-0cdqs2q1vis-0 (8.1s watch, 140 views)
+- Framing starts medium (factory floor) and cuts to wide drone shots and close-ups every 3-4 seconds.
+- Movement is consistent with cuts and panning, but frame 0-1s lacks high-impact visual pop despite showing the hook.
+- Text is bold white and yellow with high contrast, cleanly positioned without overlap.
+- Pacing drags around 3-6s with a static drone shot, hurting retention despite a strong hook.
+- Hook ("Elon Musk purchased...") is clearly visible in frames 0-1s, driving initial clicks.
+
+### STRONG boxabl-uu5aorbyttg-13 (8.2s watch, 132 views)
+- Framing: Medium close-up, static shot of a person in safety gear (0-1s), switching to B-roll and graphics later.
+- Movement: Low visual momentum; person stands in one spot talking with minimal motion for the first 3 seconds.
+- Text: Large, high-contrast captions with yellow highlights, but top text covers the frame and lower captions overlap awkwardly with graphics.
+- Pace: Slow and dragging in the first 3 seconds, leading to a drop before visual shifts occur at 3-6s.
+- Hook: Visible in 0-1s via top text ("You could live in..."), but fails to immediately grab attention due to static framing and lack of action.
+
+## Likely reasons + rules
+1) Weak reels lose viewers due to static, unmoving opening frames lasting longer than 3 seconds without immediate action, heavy reliance on boring text-only hooks, and wasted screen estate from letterboxing.
+- Start every reel with immediate, high-motion visual action or B-roll in the first frame instead of static title cards or wide resting shots.
+- Never use 16:9 letterboxing inside a 9:16 vertical frame; always crop or fill the entire screen real estate.
+- Cut or change the visual angle at least once within the first 2 to 3 seconds to prevent early drop-off.
+- Deliver on the promise of the text hook instantly rather than making viewers wait through stagnant establishing shots.
+SYSTEMATIC: yes
