@@ -1,0 +1,40 @@
+#!/usr/bin/env python3
+"""Instagram pages: one reel per page and window, only pages with a key, no twins, old keys renewed, dead keys reported, a key never printed."""
+import contextlib
+import io
+import json
+import sys
+import tempfile
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+
+R = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(R / "scripts"))
+import ig_channels as I  # noqa: E402
+
+now = datetime.now(timezone.utc)
+with tempfile.TemporaryDirectory() as t:
+    I.C.STATE, I.KEYS, I.DONE, calls, sent, noted = Path(t), Path(t) / "k.json", Path(t) / "ig.json", [], [], []
+    I.C.due = lambda name, sched, per_day, done, at: not any(p["channel"] == name for p in done)
+    I.C.video, I.C.note = lambda x: "film.mp4", lambda *a: noted.append(a[0])
+    reel = lambda i, hook, **k: {"id": i, "campaign": "boxabl", "hook": hook, "caption": "c", "instagram": "ready"} | k
+    q = [reel("a", "One"), reel("b", "one!"), reel("c", "Two", campaign="parrot-finance"), reel("d", "Three", instagram="no"), reel("e", "Four")]
+    (I.C.STATE / "post_queue.json").write_text(json.dumps(q))
+    key = lambda n, days: {"token": f"SECRET-{n}", "user_id": n, "made": (now - timedelta(days=days)).isoformat()}
+    I.save({"founderpitchdaily": key("1", 40), "startupstagedaily": key("2", 1), "foldablehomeclipshq": key("3", 40)})
+    assert oct(I.KEYS.stat().st_mode)[-3:] == "600"
+
+    def call(method, url, params=None, **k):
+        calls.append(url)
+        if params["access_token"] == "SECRET-3":
+            sys.exit("Graph API error 400: key SECRET is dead")
+        return {"access_token": "SECRET-new"}
+    I.pm.call, I.pm.post_instagram = call, lambda video, cap: sent.append((I.pm.IG, I.pm.TOKEN)) or f"https://instagram.com/reel/{I.pm.IG}"
+    out = io.StringIO(); sys.argv = ["x"]
+    with contextlib.redirect_stdout(out):
+        code = I.main()
+    q = {x["id"]: x["instagram"] for x in json.loads((I.C.STATE / "post_queue.json").read_text())}
+    assert sent == [("1", "SECRET-new"), ("2", "SECRET-2")] and code == 3 and "new key needed: foldablehomeclipshq" in out.getvalue() and "SECRET-" not in out.getvalue(), (sent, code, out.getvalue())
+    assert q["a"].endswith("/1") and q["b"] == "ready" and q["e"].endswith("/2") and q["c"] == "ready" and q["d"] == "no" and noted == ["instagram"] * 2, q
+    assert [x["id"] for x in json.loads((I.C.STATE / "submit_queue.json").read_text())] == ["a_ig", "e_ig"]
+print("PROVEN")

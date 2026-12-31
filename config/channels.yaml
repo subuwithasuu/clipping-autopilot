@@ -8,3 +8,19 @@ youtube:
   dealdeskdaily: {key: yt_tokens/9332_startupstage.json, campaigns: [parrot-finance]}
   ventureclipdaily: {key: yt_tokens/9336_pitchroom.json, campaigns: [parrot-finance]}
   capitalbriefdailyhq: {key: yt_tokens/9337_dealdesk.json, campaigns: [parrot-finance]}
+# Instagram pages (scripts/ig_channels.py). Keys: secrets/ig_tokens.json, one per page. A page without a key is skipped. scalemindsetdaily posts through scripts/post_next.py.
+instagram:
+  founderpitchdaily: {campaigns: [boxabl]}
+  startupstagedaily: {campaigns: [boxabl]}
+  foldablehomeclipshq: {campaigns: [boxabl]}
+  boardroomdailyhq: {campaigns: [parrot-finance]}
+  pitchroomdaily: {campaigns: [parrot-finance]}
+  capitalbriefdailyhq: {campaigns: [parrot-finance]}
+  ventureclipdaily: {campaigns: [parrot-finance]}
+  dealdeskdailyhq: {campaigns: [parrot-finance]}
+  pokepricedaily.hq: {campaigns: [pokemon-clipping]}
+  tcgpricedetective.hq: {campaigns: [pokemon-clipping]}
+  90sovaarchive: {campaigns: [psyopanime]}
+  retroanimedispatchhq: {campaigns: [psyopanime]}
+  wrathstageclipshq: {campaigns: [harley-cameron]}
+  ringsiderockeditshq: {campaigns: [harley-cameron]}

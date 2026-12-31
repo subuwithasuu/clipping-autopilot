@@ -68,7 +68,7 @@ def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]]) 
             lines.append(f"{i}: already decided"); continue
         if not yes:
             x |= {"status": "rejected", "why_not": why or "no reason given", "note": "the owner said no"}; lines.append(f"{i}: not posted" + (f" ({why}), the next reels will respect that" if why else "")); continue
-        ch = channel_for(x["campaign"], queue); x |= {"status": "approved", "note": "approved by the owner"} | ({"youtube": "ready", "channels": [ch]} if ch else {})
+        ch = channel_for(x["campaign"], queue); x |= {"status": "approved", "note": "approved by the owner"} | ({"youtube": "ready", "channels": [ch]} if ch else {}) | {"instagram": "ready"}      # goes out as soon as a page of the campaign has a key
         lines.append(f"{i}: goes out on YouTube, {ch}, in the next free posting window" if ch else f"{i}: approved, but no YouTube channel with a key belongs to {x['campaign']}")
     return lines
 

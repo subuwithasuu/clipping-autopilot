@@ -50,10 +50,10 @@ def same(hook: str) -> str:
     return re.sub(r"\W+", " ", hook or "").strip().lower()
 
 
-def pick(name: str, ch: dict, queue: list[dict], done: list[dict]) -> dict | None:
+def pick(name: str, ch: dict, queue: list[dict], done: list[dict], field: str = "youtube", only: str = "channels") -> dict | None:
     """The next reel of this channel. A headline that already ran on any of our channels is not used again: viewers and YouTube both take twins for spam."""
     used, ran = {same(p["hook"]) for p in done}, {p.get("clip") for p in done}
-    return next((x for x in queue if x.get("youtube") == "ready" and x["id"] not in ran and x["campaign"] in ch["campaigns"] and name in (x.get("channels") or [name]) and same(x.get("hook")) not in used), None)
+    return next((x for x in queue if x.get(field) == "ready" and x["id"] not in ran and x["campaign"] in ch["campaigns"] and name in (x.get(only) or [name]) and same(x.get("hook")) not in used), None)
 
 
 def video(x: dict) -> str:
@@ -80,13 +80,24 @@ def title_of(x: dict) -> str:
     return (x.get("title") or re.split(r"(?<=[.!?])\s", yt_caption(x).strip())[0])[:92]
 
 
+def note(platform: str, url: str, x: dict, now: datetime) -> None:
+    with open(ROOT / "campaigns" / x["campaign"] / "posted.csv", "a", newline="", encoding="utf-8") as f:
+        csv.DictWriter(f, fieldnames=FIELDS).writerow({"platform": platform, "url": url, "posted_at": now.isoformat(timespec="seconds"), "clip_id": x["id"], "source_video": x.get("source", ""), "start_s": x.get("start", ""), "end_s": x.get("end", ""),
+                                                       "length_s": "", "hook_style": x.get("hook_style", ""), "hook_text": x.get("hook", ""), "ab_group": "A", "music_track": "none", "music_licence": "none", "quality_gate": "pass"})
+
+
+def hand_in(x: dict, short: str, platform: str, url: str, now: datetime) -> None:
+    """The link goes to Content Rewards in the same run: it takes a link only within 30 minutes."""
+    sq = load(STATE / "submit_queue.json", [])
+    sq.append({"id": f"{x['id']}_{short}", "campaign": x["campaign"], "hook": x.get("hook", ""), "caption": x["caption"], "links": {platform: url}, "posted_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "status": "pending"})
+    (STATE / "submit_queue.json").write_text(json.dumps(sq, indent=1))
+
+
 def post(name: str, ch: dict, x: dict, now: datetime) -> dict:
     said = yt.send(video(x), title_of(x), yt_caption(x), token_path=ROOT / "secrets" / ch["key"])
     url, stamp = f"https://www.youtube.com/shorts/{said['id']}", now.isoformat(timespec="seconds")
     p = {"channel": name, "shown_as": said.get("snippet", {}).get("channelTitle", ""), "clip": x["id"], "campaign": x["campaign"], "hook": x.get("hook", ""), "format": x.get("format", ""), "url": url, "at": stamp}
-    with open(ROOT / "campaigns" / x["campaign"] / "posted.csv", "a", newline="", encoding="utf-8") as f:
-        csv.DictWriter(f, fieldnames=FIELDS).writerow({"platform": "youtube", "url": url, "posted_at": stamp, "clip_id": x["id"], "source_video": x.get("source", ""), "start_s": x.get("start", ""), "end_s": x.get("end", ""),
-                                                       "length_s": "", "hook_style": x.get("hook_style", ""), "hook_text": x.get("hook", ""), "ab_group": "A", "music_track": "none", "music_licence": "none", "quality_gate": "pass"})
+    note("youtube", url, x, now)
     return p
 
 
@@ -125,9 +136,7 @@ def main() -> int:
             print(f"channels: {name} {x['id']} not posted: {said}")
         else:
             p["public"] = public(p["url"].rsplit("/", 1)[1]); done.append(p); x["youtube"] = p["url"]
-            sq = load(STATE / "submit_queue.json", [])
-            sq.append({"id": x["id"] + "_yt", "campaign": x["campaign"], "hook": x.get("hook", ""), "caption": x["caption"], "links": {"youtube": p["url"]}, "posted_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "status": "pending"})
-            (STATE / "submit_queue.json").write_text(json.dumps(sq, indent=1)); (STATE / "channel_posts.json").write_text(json.dumps(done, indent=1, ensure_ascii=False))
+            hand_in(x, "yt", "youtube", p["url"], now); (STATE / "channel_posts.json").write_text(json.dumps(done, indent=1, ensure_ascii=False))
             print(f"channels: {p['url']} on {p['shown_as'] or name}, public: {p['public']}")
         (STATE / "post_queue.json").write_text(json.dumps(q, indent=1))
     if dead:
