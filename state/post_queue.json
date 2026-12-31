@@ -122,38 +122,6 @@
   "youtube": "https://youtube.com/shorts/1jRDKg1Uln8"
  },
  {
-  "id": "parrot-fecae0b4",
-  "campaign": "parrot-finance",
-  "file": "work/parrot/approved_from_cr/parrot_approved_19_fecae0b4.mp4",
-  "caption": "Where does the data come from?\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
-  "title": "Where does the data come from? 🔍 @ParrotFinance #Shorts",
-  "hook": "Where does the data come from? 🔍",
-  "hook_style": "headline",
-  "source": "syBO69j5SjI",
-  "draft": "fecae0b4-7991-4a7f-b6d0-e81dcacecda2",
-  "status": "asked",
-  "note": "approved by the brand, waits for the owner's yes",
-  "channels": [
-   "capitalbriefdailyhq"
-  ]
- },
- {
-  "id": "parrot-83c29585",
-  "campaign": "parrot-finance",
-  "file": "work/parrot/approved_from_cr/parrot_approved_23_83c29585.mp4",
-  "caption": "Your brokerage + their portfolios, in one app.\n\nLink in bio to download Parrot\n@ParrotFinance\n#ParrotPartner",
-  "title": "Your brokerage + their portfolios, in one app 📲 @ParrotFinance #Shorts",
-  "hook": "Your brokerage + their portfolios, in one app 📲",
-  "hook_style": "headline",
-  "source": "syBO69j5SjI",
-  "draft": "83c29585-6cfd-493f-b6f6-050c82fdddb2",
-  "status": "asked",
-  "note": "approved by the brand, waits for the owner's yes",
-  "channels": [
-   "pitchroomdaily"
-  ]
- },
- {
   "id": "wojo_clip_2",
   "campaign": "jason-wojo",
   "file": "/Users/shubhamkandpal/pro edit/clipping-autopilot/campaigns/jason-wojo/clips/draft_upload/wojo_clip_2.mp4",
@@ -1472,8 +1440,13 @@
   "hook_style": "recipe",
   "source": "0Cdqs2Q1Vis",
   "created": "2026-12-31T11:45:59+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes"
+  "status": "approved",
+  "note": "approved by the owner",
+  "youtube": "ready",
+  "channels": [
+   "startupstagedaily"
+  ],
+  "instagram": "ready"
  },
  {
   "id": "boxabl-kicks-a-house",
@@ -1485,8 +1458,13 @@
   "hook_style": "recipe",
   "source": "uu5aORByttg",
   "created": "2026-12-31T11:45:59+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes"
+  "status": "approved",
+  "note": "approved by the owner",
+  "youtube": "ready",
+  "channels": [
+   "startupstagedaily"
+  ],
+  "instagram": "ready"
  },
  {
   "id": "boxabl-like-pizza",
@@ -1498,8 +1476,13 @@
   "hook_style": "recipe",
   "source": "0Cdqs2Q1Vis",
   "created": "2026-12-31T11:45:59+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes"
+  "status": "approved",
+  "note": "approved by the owner",
+  "youtube": "ready",
+  "channels": [
+   "startupstagedaily"
+  ],
+  "instagram": "ready"
  },
  {
   "id": "boxabl-rent-raise",
@@ -1511,8 +1494,13 @@
   "hook_style": "recipe",
   "source": "8JMrfSFQdpo",
   "created": "2026-12-31T11:45:59+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes"
+  "status": "approved",
+  "note": "approved by the owner",
+  "youtube": "ready",
+  "channels": [
+   "startupstagedaily"
+  ],
+  "instagram": "ready"
  },
  {
   "id": "boxabl-reel-waitlist-v2",
@@ -1562,13 +1550,18 @@
   "hook_style": "recipe",
   "source": "fresh2/10",
   "created": "2026-12-31T15:35:45+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes",
+  "status": "approved",
+  "note": "approved by the owner",
   "marks": {
    "stops_the_thumb": 8,
    "clear_without_sound": 8,
    "makes_you_feel": 7
-  }
+  },
+  "youtube": "ready",
+  "channels": [
+   "pokepricedailyhq"
+  ],
+  "instagram": "ready"
  },
  {
   "id": "pokemon-childhood",
@@ -1580,13 +1573,18 @@
   "hook_style": "recipe",
   "source": "fresh2/20",
   "created": "2026-12-31T15:35:45+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes",
+  "status": "approved",
+  "note": "approved by the owner",
   "marks": {
    "stops_the_thumb": 8,
    "clear_without_sound": 8,
    "makes_you_feel": 8
-  }
+  },
+  "youtube": "ready",
+  "channels": [
+   "pokepricedailyhq"
+  ],
+  "instagram": "ready"
  },
  {
   "id": "pokemon-app-vs-paid",
@@ -1598,13 +1596,18 @@
   "hook_style": "recipe",
   "source": "fresh2/6",
   "created": "2026-12-31T15:35:45+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes",
+  "status": "approved",
+  "note": "approved by the owner",
   "marks": {
    "stops_the_thumb": 8,
    "clear_without_sound": 8,
    "makes_you_feel": 8
-  }
+  },
+  "youtube": "ready",
+  "channels": [
+   "pokepricedailyhq"
+  ],
+  "instagram": "ready"
  },
  {
   "id": "pokemon-73-cents",
@@ -1616,13 +1619,18 @@
   "hook_style": "recipe",
   "source": "fresh2/15",
   "created": "2026-12-31T15:35:46+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes",
+  "status": "approved",
+  "note": "approved by the owner",
   "marks": {
    "stops_the_thumb": 7,
    "clear_without_sound": 8,
    "makes_you_feel": 8
-  }
+  },
+  "youtube": "ready",
+  "channels": [
+   "pokepricedailyhq"
+  ],
+  "instagram": "ready"
  },
  {
   "id": "harley-pro-wrestler",
@@ -1634,13 +1642,18 @@
   "hook_style": "recipe",
   "source": "show-a",
   "created": "2026-12-31T16:06:21+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes",
+  "status": "approved",
+  "note": "approved by the owner",
   "marks": {
    "stops_the_thumb": 8,
    "clear_without_sound": 8,
    "makes_you_feel": 7
-  }
+  },
+  "youtube": "ready",
+  "channels": [
+   "wrathstageclipshq"
+  ],
+  "instagram": "ready"
  },
  {
   "id": "harley-wrestling-cruise",
@@ -1652,12 +1665,17 @@
   "hook_style": "recipe",
   "source": "show-b",
   "created": "2026-12-31T16:06:21+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes",
+  "status": "approved",
+  "note": "approved by the owner",
   "marks": {
    "stops_the_thumb": 7,
    "clear_without_sound": 8,
    "makes_you_feel": 7
-  }
+  },
+  "youtube": "ready",
+  "channels": [
+   "ringsiderockeditshq"
+  ],
+  "instagram": "ready"
  }
 ]
