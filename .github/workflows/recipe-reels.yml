@@ -8,6 +8,7 @@ on:
       make: {description: "orders to write", default: "5"}
       keep: {description: "reels to keep", default: "2"}
       ids: {description: "only ask about these finished orders (built when needed)", default: ""}
+      ask: {description: "no = a trial: keep the films as a download, no mail to the owner", default: "yes"}
 permissions: {contents: write, issues: write}
 concurrency: {group: recipe-reels}
 jobs:
@@ -35,6 +36,9 @@ jobs:
         run: |
           if [ -n "$IDS" ]; then have=$(gh release view clips --json assets -q '.assets[].name'); for i in $IDS; do echo "$have" | grep -qx "$i.mp4" || python scripts/recipe_reel.py "campaigns/$C/reels/$i.yaml"; done; mkdir -p work; echo "$IDS" | tr ' ' '\n' > work/new_reels.txt
           else python scripts/recipe_director.py "$C" --make "$MAKE" --keep "$KEEP"; fi
+      - if: always() && inputs.ask == 'no'
+        uses: actions/upload-artifact@v4
+        with: {name: films, path: "work/recipes/*.mp4", retention-days: 2, if-no-files-found: ignore}
       - name: Pictures first, a mail can only show what is already in the repository
         run: |
           mkdir -p state/previews; for i in $(cat work/new_reels.txt); do cp "work/recipes/$i.jpg" state/previews/ 2>/dev/null || true; done
@@ -45,6 +49,7 @@ jobs:
           X
           bash save.sh
       - name: Ask the owner
+        if: inputs.ask != 'no'
         run: "[ -s work/new_reels.txt ] && xargs python scripts/owner_yes.py ask < work/new_reels.txt && bash save.sh || echo 'nothing good enough today'"
       - if: failure()
         run: "[ -f save.sh ] && bash save.sh || true"
