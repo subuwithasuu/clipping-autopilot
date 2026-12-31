@@ -2,15 +2,6 @@
  "log": [
   {
    "at": "2026-12-10T05:27+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0524 animation score 6.5/10 (weakest: motion)",
-   "next_action": "animation: fix Add dynamic scaling and easing curves to text transitions and replace static icons with animated count-up data elements.",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48479844120"
-  },
-  {
-   "at": "2026-12-10T05:27+00:00",
    "stage": "produce",
    "result": "growth reel growth_20261210-0524",
    "next_action": "publish: post in a US window",
@@ -1689,7 +1680,8 @@
    "result": "posted boxabl-studio-02 (instagram)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-30T12:44+00:00",
@@ -1737,7 +1729,8 @@
    "result": "posted boxabl-studio-03 (instagram)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2026-12-30T22:33+00:00",
@@ -1745,6 +1738,15 @@
    "result": "posted boxabl-studio-04 (instagram)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
+   "done": true,
+   "closed_by": "unknown"
+  },
+  {
+   "at": "2026-12-31T09:02+00:00",
+   "stage": "early_signals",
+   "result": "13 clips, median watch 14%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
    "done": false
   }
  ],
