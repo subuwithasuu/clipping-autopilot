@@ -53,9 +53,18 @@ def same(hook: str) -> str:
     return re.sub(r"\W+", " ", hook or "").strip().lower()
 
 
+def posted(platform: str) -> set[str]:
+    """Every clip that is on this platform already, also those posted by hand (campaigns/*/posted.csv)."""
+    out = set()
+    for f in (ROOT / "campaigns").glob("*/posted.csv"):
+        with open(f, encoding="utf-8") as h:
+            out |= {r.get("clip_id") for r in csv.DictReader(h) if r.get("platform") == platform}
+    return out
+
+
 def pick(name: str, ch: dict, queue: list[dict], done: list[dict], field: str = "youtube", only: str = "channels") -> dict | None:
     """The next reel of this channel. A headline that already ran on any of our channels is not used again: viewers and YouTube both take twins for spam."""
-    used, ran = {same(p["hook"]) for p in done}, {p.get("clip") for p in done}
+    used, ran = {same(p["hook"]) for p in done}, {p.get("clip") for p in done} | posted(field)
     return next((x for x in queue if x.get(field) == "ready" and x["id"] not in ran and x["campaign"] in ch["campaigns"] and name in (x.get(only) or [name]) and same(x.get("hook")) not in used), None)
 
 
@@ -142,6 +151,8 @@ def main() -> int:
         if a.dry_run:
             print("would post", x["id"], "on", name); done.append({"channel": name, "at": now.isoformat(), "hook": x.get("hook", "")}); continue
         try:
+            if why := yt.wrong_channel(ROOT / "secrets" / ch["key"], ch.get("handle", name), ch.get("video", "")):
+                print(f"channels: nothing posted on {name}: {why}"); dead += [name] if "another channel" in why else []; continue
             p = post(name, ch, x, now)
         except (Exception, SystemExit) as e:  # noqa: BLE001 - one channel must not stop the others
             said = f"{type(e).__name__}: {e}"[:200]

@@ -25,7 +25,7 @@ with tempfile.TemporaryDirectory() as t:
     for d in ("config", "state", "campaigns/boxabl", "campaigns/pokemon", "secrets"):
         (T / d).mkdir(parents=True)
     (T / "config/posting.yaml").write_text(yaml.safe_dump({"schedule": {"timezone": "UTC", "windows": ["00:00-23:59"]}}))
-    (T / "config/channels.yaml").write_text(yaml.safe_dump({"per_day": 3, "youtube": {"waits": {"key": "k0", "new": True, "campaigns": ["boxabl"]}, "one": {"key": "k1", "campaigns": ["boxabl"]}, "two": {"key": "k2", "campaigns": ["boxabl"]}, "three": {"key": "k3", "campaigns": ["pokemon"]}}}))
+    (T / "config/channels.yaml").write_text(yaml.safe_dump({"per_day": 3, "youtube": {"waits": {"key": "k0", "new": True, "campaigns": ["boxabl"]}, "one": {"key": "k1", "handle": "one-x1", "video": "v1", "campaigns": ["boxabl"]}, "two": {"key": "k2", "campaigns": ["boxabl"]}, "three": {"key": "k3", "campaigns": ["pokemon"]}}}))
     reel = lambda i, hook, camp="boxabl", **k: {"id": i, "campaign": camp, "hook": hook, "caption": f"{hook}. More @boxabl", "file": f"{i}.mp4", "status": "ready", "youtube": "ready", **k}
     old = {**reel("old", "Old pile"), "youtube": ""}; old.pop("youtube")
     q = [old, reel("a", "They dropped a car on it"), reel("b", "they dropped a CAR on it!"), reel("c", "It folds"), reel("p", "Pikachu", "pokemon")]
@@ -38,7 +38,8 @@ with tempfile.TemporaryDirectory() as t:
         if Path(f).stem == "c" and not sent[1:]:
             sent.append("c failed"); raise OSError("cut off")
         sent.append((Path(f).stem, token_path.name, title)); return {"id": "vid" + Path(f).stem, "snippet": {"channelTitle": token_path.name}}
-    C.yt = type("Y", (), {"send": staticmethod(send)})
+    foreign, looked = set(), []
+    C.yt = type("Y", (), {"send": staticmethod(send), "wrong_channel": staticmethod(lambda key, handle, video: looked.append((key.name, handle, video)) or ("the key belongs to another channel" if key.name in foreign else ""))})
 
     def run(*flags):
         (T / "state/post_queue.json").write_text(json.dumps(q)); sys.argv = ["channels.py", *flags]; out = io.StringIO()
@@ -50,7 +51,10 @@ with tempfile.TemporaryDirectory() as t:
     assert run()[0] == 0 and not sent, "the switch is off"
     (T / "config/autopilot.yaml").write_text("youtube_channels: true\n")
     assert run("--dry-run")[0] == 0 and not sent and not (T / "state/channel_posts.json").exists()
-    code, said = run()
+    foreign.update(("k1", "k2", "k3")); code, said = run(); foreign.clear()
+    assert code == 3 and not sent and "one" in said and "another channel" in said and [x.get("youtube") for x in q[1:]] == ["ready"] * 4 and ("k1", "one-x1", "v1") in looked, (code, said, sent)      # a key of another channel: nothing goes out, the owner hears it
+    (T / "campaigns/boxabl/posted.csv").write_text("platform,url,clip_id\nyoutube,https://y/1,h\ninstagram,https://i/1,a\n"); q.insert(1, reel("h", "Posted by hand long ago"))      # on YouTube already: never again. a was only on Instagram: goes out
+    code, said = run(); assert q.pop(1)["youtube"] == "ready"; f = T / "campaigns/boxabl/posted.csv"; f.write_text("".join(x for x in f.read_text().splitlines(True) if "/1,h" not in x and "/1,a" not in x))
     assert sent == [("a", "k1", "They dropped a car on it."), "c failed"], sent                 # b has the headline of a: left out. c failed: tried again next time. The old pile is never touched
     assert code == 3 and "sign in again: three" in said and [x.get("youtube") for x in q] == [None, "https://www.youtube.com/shorts/vida", "ready", "ready", "ready"], (code, said, q)
     code, said = run()
@@ -69,4 +73,15 @@ with tempfile.TemporaryDirectory() as t:
     assert (T / "campaigns/boxabl/posted.csv").read_text().count("youtube,") == 2 and len(json.loads((T / "state/channel_posts.json").read_text())) == 2
 cfg = yaml.safe_load((R / "config/channels.yaml").read_text())
 assert len({c["key"] for c in cfg["youtube"].values()}) == len(cfg["youtube"]), "every channel has its own key"
+import urllib.error  # noqa: E402
+import youtube_api_upload as real_yt  # noqa: E402
+def says(message, code=403):
+    def no(*a, **k):
+        raise urllib.error.HTTPError("u", code, "x", {}, io.BytesIO(json.dumps({"error": {"message": message}}).encode()))
+    real_yt.urllib.request.urlopen = no; return real_yt.wrong_channel("key", "one", "v1")
+keep, real_yt.creds = real_yt.urllib.request.urlopen, lambda login, token_path=None: type("K", (), {"token": "t", "scopes": ["https://www.googleapis.com/auth/youtube.upload"]})
+assert says("The authenticated user doesn't have permissions to upload and set custom video thumbnails.") == "" and says("The provided image content is invalid.", 400) == ""
+assert "another channel" in says("The thumbnail can't be set for the specified video. The request might not be properly authorized.") and "quota" in says("quota exceeded") and "another channel" not in says("quota exceeded")
+real_yt.creds = lambda login, token_path=None: type("K", (), {"token": "t", "scopes": real_yt.SCOPES}); real_yt.urllib.request.urlopen = lambda *a, **k: contextlib.closing(io.BytesIO(b'{"items": [{"snippet": {"customUrl": "@one"}}]}'))
+assert real_yt.wrong_channel("key", "One", "") == "" and "@one" in real_yt.wrong_channel("key", "two", ""); real_yt.urllib.request.urlopen = keep
 print("PROVEN")

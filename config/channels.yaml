@@ -1,17 +1,20 @@
 # YouTube channels the server posts on by itself (scripts/channels.py). key = file in secrets/ (never in git). One reel per posting window (config/posting.yaml), so per_day needs as many windows.
 # new: true = no key yet; take it out after the first sign-in, then reels are sent there too
 per_day: 3            # the owner, 31 Dec 2026: "from 2 posts we can do 3"
+# Every key was matched to its real channel on 31 Dec 2026 (the file names are old and say nothing). channels.py checks it again before every upload: handle = the channel, video = one of its own videos, needed for keys that can only upload.
+# weak: true = YouTube shows it to nobody (four posts, 0 to 11 views, while the sister channels get 1,300): no new reels until that changes.
+# New key: python scripts/youtube_api_upload.py --login saves it as yt_tokens/<channel>.json; then take out new: true here.
 youtube:
-  founderpitchdaily: {key: yt_tokens/9333_capitalbrief.json, campaigns: [boxabl]}
-  startupstagedaily: {key: yt_tokens/9334_founderpitch.json, campaigns: [boxabl]}
-  foldablehomeclipshq: {key: yt_tokens/foldablehome.json, new: true, campaigns: [boxabl]}        # waits for its first sign-in: scripts/youtube_api_upload.py --login --token secrets/yt_tokens/foldablehome.json
-  scalemindsetdaily: {key: yt_tokens/scalemindset.json, new: true, campaigns: [boxabl]}          # the same with scalemindset.json
-  pokepricedailyhq: {key: yt_tokens/pokeprice.json, new: true, campaigns: [pokemon-clipping]}    # the same with pokeprice.json
-  boardroomdailyhq: {key: youtube_token.json, campaigns: [parrot-finance]}
-  pitchroomdaily: {key: yt_tokens/9331_boardroom.json, campaigns: [parrot-finance]}
-  dealdeskdaily: {key: yt_tokens/9332_startupstage.json, campaigns: [parrot-finance]}
-  ventureclipdaily: {key: yt_tokens/9336_pitchroom.json, campaigns: [parrot-finance]}
-  capitalbriefdailyhq: {key: yt_tokens/9337_dealdesk.json, campaigns: [parrot-finance]}
+  founderpitchdaily: {key: yt_tokens/founderpitchdaily.json, new: true, campaigns: [boxabl]}
+  startupstagedaily: {key: yt_tokens/9331_boardroom.json, video: FUfVliDrR4Y, campaigns: [boxabl]}
+  foldablehomeclipshq: {key: yt_tokens/foldablehomeclipshq.json, new: true, campaigns: [boxabl]}
+  scalemindsetdaily: {key: yt_tokens/scalemindsetdaily.json, new: true, campaigns: [boxabl]}
+  pokepricedailyhq: {key: yt_tokens/pokepricedailyhq.json, new: true, campaigns: [pokemon-clipping]}
+  boardroomdailyhq: {key: yt_tokens/9333_capitalbrief.json, video: VUpPJzZTGDc, weak: true, campaigns: [parrot-finance]}
+  pitchroomdaily: {key: yt_tokens/9334_founderpitch.json, handle: pitchroomdaily-d7h, video: SmerBmtwbfc, campaigns: [parrot-finance]}
+  dealdeskdaily: {key: yt_tokens/9336_pitchroom.json, handle: dealdeskdaily-w9c, video: N9BMRCxTnog, campaigns: [parrot-finance]}
+  ventureclipdaily: {key: yt_tokens/9332_startupstage.json, video: MYIuLWmppRw, campaigns: [parrot-finance]}
+  capitalbriefdailyhq: {key: yt_tokens/9337_dealdesk.json, video: SZW6W9Q8i18, campaigns: [parrot-finance]}
 # Instagram pages (scripts/ig_channels.py). Keys: secrets/ig_tokens.json, one per page. A page without a key is skipped. scalemindsetdaily posts through scripts/post_next.py.
 instagram:
   founderpitchdaily: {campaigns: [boxabl]}

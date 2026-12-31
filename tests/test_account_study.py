@@ -22,4 +22,7 @@ t = A.report(z)
 assert "winners get 50,000 views" in t and "middle 900 views (+100 since last time)" in t and "- Change: c" in t and "q (Instagram)" in t, t
 w = " ".join(A.waiting([{"status": "asked"}, {"youtube": "ready"}], {"brands": {"a": {"campaign": "Boxabl", "how": "this brand takes no messages on Content Rewards"}, "b": {"campaign": "Parrot", "how": "sent"}}}))
 assert "1 reels wait" in w and "1 reels are ready" in w and "Boxabl" in w and "Parrot" not in w and "Nothing is ready" in " ".join(A.waiting([], {})), w
+now = datetime.now(timezone.utc); z = lambda m: (now - timedelta(minutes=m)).isoformat()
+w = " ".join(A.waiting([], {}, [{"id": "fast", "status": "done", "posted_at": z(60), "handed_in_at": z(58)}, {"id": "slow", "status": "done", "posted_at": z(60), "handed_in_at": z(49)}, {"id": "gone", "status": "expired", "posted_at": z(500)}, {"id": "old", "status": "expired", "posted_at": z(30000)}]))
+assert "handed in: 2, the slowest 11 minutes" in w and "gone" in w and "old" not in w, w
 print("PROVEN")

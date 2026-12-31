@@ -415,6 +415,8 @@ def cmd_submit(headless: bool) -> int:
                     elif x["submitted"].get(plat) == "ok":
                         x["submitted"][plat] = "error: the window closed, but the site does not have the link"
                 x["status"] = "retry" if there is None else "done" if all(x["submitted"].get(k) == "ok" for k in x["links"]) else "urgent" if age(x) <= 28 else "expired"
+                if x["status"] == "done":
+                    x.setdefault("handed_in_at", datetime.now(timezone.utc).isoformat(timespec="seconds"))
                 log(f"{x['id']}: {x['status']} {x['submitted']}")
             todo = [x for x in todo if x["status"] == "urgent"]
             if not todo:
