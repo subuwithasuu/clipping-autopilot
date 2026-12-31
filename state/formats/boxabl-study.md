@@ -1,5 +1,41 @@
 # boxabl: what wins right now (2026-12-31)
 
+## Recipe 1: The Impossible Delivery
+- find in footage: Crane dropping a box, factory assembly line, finished room interior
+- first second: A crane dropping a giant mysterious box onto an empty snowy or suburban lot with dramatic text
+- headline pattern: Watch A House Drop From The [LOCATION] In [TIME]
+- seconds: [15, 25]
+  Crane holding the box package above ground at 0 seconds
+  Box opens up and unfolds rapidly at 4 seconds
+  Factory manufacturing process of the modular walls at 8 seconds
+  Interior reveal of the luxury finished rooms at 14 seconds
+  Final shot of the completed house ready for living at 19 seconds
+- headlines: Watch A House Drop From The Sky In Seconds | They Actually Dropped A House From The Sky | Watch This Entire House Unfold In Sixty Seconds | They Delivered A Fully Built House By Crane
+
+## Recipe 2: The Factory Secret
+- find in footage: Founder talking, high tech robotic factory assembly lines, drone shots
+- first second: Founder looking intensely at the camera talking about a massive housing revolution
+- headline pattern: How This Billionaire Is Fixing The [ISSUE] Crisis
+- seconds: [18, 25]
+  Founder introduces the concept at 0 seconds
+  Drone shots flying over the massive manufacturing facility at 4 seconds
+  Assembly line machines building walls at 8 seconds
+  The box unfolding on site into a liveable space at 14 seconds
+  Final reveal of the fully furnished interior at 19 seconds
+- headlines: How This Factory Is Changing The Housing Market Forever | Inside The Secret Factory Building Houses In An Hour | Why Everyone Is Ordering This Revolutionary New Home | This New Manufacturing Plant Will Solve The Housing Crisis
+
+## Recipe 3: The Ultimate Upgrade
+- find in footage: Messy room or stressful living situation, folded house opening up, luxury finished rooms
+- first second: A chaotic scene representing a bad housing situation with bold text on top
+- headline pattern: Stop Paying Rent And Get A [ADJECTIVE] House Instead
+- seconds: [20, 35]
+  Showing a frustrating living space or roommate conflict at 0 seconds
+  Introducing the solution with @BOXABL mentioned at 5 seconds
+  Fast clip of the house unfolding out of a box at 12 seconds
+  Panning across the luxury finished interior rooms at 18 seconds
+  Final satisfying shot of the new home exterior at 24 seconds
+- headlines: How To Upgrade Your Living Situation Instantly | Stop Paying Ridiculous Rent For Terrible Apartments | This Folding House Is Better Than Your Current Apartment | Upgrade Your Life With This One Weird House Trick
+
 ## Shorts that beat their channel
 - 1551038 views, 42s: Eats your food, skips rent, throws parties 💀 @BOXABL https://youtube.com/shorts/Nm08mCLTJ2o
 - 1271099 views, 61s: Abandoned School Bus Turned Into a Luxury Forest Cottage! https://youtube.com/shorts/jmEtxN9qU0k

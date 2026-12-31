@@ -1,0 +1,99 @@
+id: boxabl-rent-raise
+campaign: boxabl
+title: 'My landlord raised the rent so I unboxed a house 😭📦 @BOXABL #Shorts'
+caption: The best answer to a rent raise comes in a box 📦 Would you do it? @boxabl
+tall: 1400
+headline:
+- My landlord raised
+- the *RENT* again 😭
+head_y: 215
+shots:
+- src: 8JMrfSFQdpo
+  in: 624.0
+  out: 627.6
+  x: 0.5
+  noise: 0.3
+- src: 8JMrfSFQdpo
+  in: 634.0
+  out: 636.3
+  x: 0.45
+  noise: 0.3
+- src: 0Cdqs2Q1Vis
+  in: 12.6
+  out: 18.9
+  x: 0.55
+  speed: 1.6
+  fx: impact
+- src: 0Cdqs2Q1Vis
+  in: 80.7
+  out: 81.8
+  x: 0.85
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 85.0
+  out: 86.1
+  x: 0.5
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 417.5
+  out: 418.6
+  x: 0.4
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 539.7
+  out: 540.8
+  x: 0.6
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 156.1
+  out: 158.3
+  x: 0.5
+  zoom: 1.16
+  y: 1
+  fx: impact
+bubbles:
+- at: 0
+  until: 5.9
+  who: them
+  text: Rent goes up $600 next month 🙂
+- at: 1.7
+  until: 5.9
+  who: me
+  text: ok, I'm moving out
+- at: 3.1
+  until: 5.9
+  who: them
+  text: lol. where to??
+- at: 4.5
+  until: 5.9
+  who: me
+  text: look outside 😌
+- at: 15.23
+  who: them
+  text: wait. where do I get one? 😳
+notes:
+- at: 9.83
+  until: 10.93
+  text: bedroom ✅
+  y: 1380
+- at: 10.93
+  until: 12.03
+  text: kitchen ✅
+  y: 1380
+- at: 12.03
+  until: 13.13
+  text: living room ✅
+  y: 1380
+- at: 13.13
+  until: 14.23
+  text: bathroom ✅
+  y: 1380
+- at: 14.23
+  text: landlord ❌
+  y: 1380
+music:
+  genre: phonk
+  seed: 9
+  turn: 5.9
+  gain: 1.0
+  start: problem

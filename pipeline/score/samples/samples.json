@@ -1,0 +1,579 @@
+{
+"celspic_C1_1": {
+"midi": 36,
+"src": "vsco: Strings/Cello Section/spic/spic_C1_v2_RR1.wav"
+},
+"celspic_C1_2": {
+"midi": 36,
+"src": "vsco: Strings/Cello Section/spic/spic_C1_v2_RR2.wav"
+},
+"celspic_G1_1": {
+"midi": 43,
+"src": "vsco: Strings/Cello Section/spic/spic_G1_v2_RR1.wav"
+},
+"celspic_G1_2": {
+"midi": 43,
+"src": "vsco: Strings/Cello Section/spic/spic_G1_v2_RR2.wav"
+},
+"celspic_D2_1": {
+"midi": 50,
+"src": "vsco: Strings/Cello Section/spic/spic_D2_v2_RR1.wav"
+},
+"celspic_D2_2": {
+"midi": 50,
+"src": "vsco: Strings/Cello Section/spic/spic_D2_v2_RR2.wav"
+},
+"celspic_A2_1": {
+"midi": 57,
+"src": "vsco: Strings/Cello Section/spic/spic_A2_v2_RR1.wav"
+},
+"celspic_A2_2": {
+"midi": 57,
+"src": "vsco: Strings/Cello Section/spic/spic_A2_v2_RR2.wav"
+},
+"celspic_E3_1": {
+"midi": 64,
+"src": "vsco: Strings/Cello Section/spic/spic_E3_v2_RR1.wav"
+},
+"celspic_E3_2": {
+"midi": 64,
+"src": "vsco: Strings/Cello Section/spic/spic_E3_v2_RR2.wav"
+},
+"celspic_B3_1": {
+"midi": 71,
+"src": "vsco: Strings/Cello Section/spic/spic_B3_v2_RR1.wav"
+},
+"celspic_B3_2": {
+"midi": 71,
+"src": "vsco: Strings/Cello Section/spic/spic_B3_v2_RR2.wav"
+},
+"vlnspic_G2_1": {
+"midi": 55,
+"src": "vsco: Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr1.wav"
+},
+"vlnspic_G2_2": {
+"midi": 55,
+"src": "vsco: Strings/Violin Section/Spic/VlnEns_Spic_G2_v2_rr2.wav"
+},
+"vlnspic_D3_1": {
+"midi": 62,
+"src": "vsco: Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr1.wav"
+},
+"vlnspic_D3_2": {
+"midi": 62,
+"src": "vsco: Strings/Violin Section/Spic/VlnEns_Spic_D3_v2_rr2.wav"
+},
+"vlnspic_A3_1": {
+"midi": 69,
+"src": "vsco: Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr1.wav"
+},
+"vlnspic_A3_2": {
+"midi": 69,
+"src": "vsco: Strings/Violin Section/Spic/VlnEns_Spic_A3_v2_rr2.wav"
+},
+"vlnspic_E4_1": {
+"midi": 76,
+"src": "vsco: Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr1.wav"
+},
+"vlnspic_E4_2": {
+"midi": 76,
+"src": "vsco: Strings/Violin Section/Spic/VlnEns_Spic_E4_v2_rr2.wav"
+},
+"vlnspic_B4_1": {
+"midi": 83,
+"src": "vsco: Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr1.wav"
+},
+"vlnspic_B4_2": {
+"midi": 83,
+"src": "vsco: Strings/Violin Section/Spic/VlnEns_Spic_B4_v2_rr2.wav"
+},
+"bspic_E0_1": {
+"midi": 28,
+"src": "vsco: Strings/Solo Contrabass/Spic/BKCtbss_Spic_E0_v3_rr1.wav"
+},
+"bspic_C1_1": {
+"midi": 24,
+"src": "vsco: Strings/Solo Contrabass/Spic/BKCtbss_Spic_C1_v3_rr1.wav"
+},
+"bspic_E1_1": {
+"midi": 40,
+"src": "vsco: Strings/Solo Contrabass/Spic/BKCtbss_Spic_E1_v3_rr1.wav"
+},
+"celsus_C1_1": {
+"midi": 36,
+"src": "vsco: Strings/Cello Section/susvib/susvib_C1_v3_1.wav"
+},
+"celsus_G1_1": {
+"midi": 43,
+"src": "vsco: Strings/Cello Section/susvib/susvib_G1_v3_1.wav"
+},
+"celsus_D2_1": {
+"midi": 50,
+"src": "vsco: Strings/Cello Section/susvib/susvib_D2_v3_1.wav"
+},
+"celsus_A2_1": {
+"midi": 57,
+"src": "vsco: Strings/Cello Section/susvib/susvib_A2_v3_1.wav"
+},
+"celsus_E3_1": {
+"midi": 64,
+"src": "vsco: Strings/Cello Section/susvib/susvib_E3_v3_1.wav"
+},
+"vlnsus_G2_1": {
+"midi": 55,
+"src": "vsco: Strings/Violin Section/susVib/VlnEns_susVib_G2_v2.wav"
+},
+"vlnsus_D3_1": {
+"midi": 62,
+"src": "vsco: Strings/Violin Section/susVib/VlnEns_susVib_D3_v2.wav"
+},
+"vlnsus_A3_1": {
+"midi": 69,
+"src": "vsco: Strings/Violin Section/susVib/VlnEns_susVib_A3_v2.wav"
+},
+"vlnsus_E4_1": {
+"midi": 76,
+"src": "vsco: Strings/Violin Section/susVib/VlnEns_susVib_E4_v2.wav"
+},
+"vlnsus_B4_1": {
+"midi": 83,
+"src": "vsco: Strings/Violin Section/susVib/VlnEns_susVib_B4_v2.wav"
+},
+"vlntrem_D3_1": {
+"midi": 62,
+"src": "vsco: Strings/Violin Section/Trem/VlnEns_Trem_D3_v2.wav"
+},
+"vlntrem_A3_1": {
+"midi": 69,
+"src": "vsco: Strings/Violin Section/Trem/VlnEns_Trem_A3_v2.wav"
+},
+"vlntrem_E4_1": {
+"midi": 76,
+"src": "vsco: Strings/Violin Section/Trem/VlnEns_Trem_E4_v2.wav"
+},
+"horn_A#1_1": {
+"midi": 46,
+"src": "vsco: Brass/F Horn/sus/MOHorn_sus_A#1_v3_1.wav"
+},
+"horn_F2_1": {
+"midi": 53,
+"src": "vsco: Brass/F Horn/sus/MOHorn_sus_F2_v3_1.wav"
+},
+"horn_C3_1": {
+"midi": 60,
+"src": "vsco: Brass/F Horn/sus/MOHorn_sus_C3_v3_1.wav"
+},
+"tbn_F1_1": {
+"midi": 41,
+"src": "vsco: Brass/Tenor Trombone/sus/tenortbn_sus_F1_v3_1.wav"
+},
+"tbn_A#1_1": {
+"midi": 46,
+"src": "vsco: Brass/Tenor Trombone/sus/tenortbn_sus_A#1_v3_1.wav"
+},
+"tbn_D2_1": {
+"midi": 50,
+"src": "vsco: Brass/Tenor Trombone/sus/tenortbn_sus_D2_v3_1.wav"
+},
+"tbn_F2_1": {
+"midi": 53,
+"src": "vsco: Brass/Tenor Trombone/sus/tenortbn_sus_F2_v3_1.wav"
+},
+"tbnstac_A#0_1": {
+"midi": 34,
+"src": "vsco: Brass/Tenor Trombone/stac/tenortbn_stac_A#0_v4_rr1.wav"
+},
+"tbnstac_F1_1": {
+"midi": 41,
+"src": "vsco: Brass/Tenor Trombone/stac/tenortbn_stac_F1_v4_rr1.wav"
+},
+"tbnstac_A#1_1": {
+"midi": 46,
+"src": "vsco: Brass/Tenor Trombone/stac/tenortbn_stac_A#1_v4_rr1.wav"
+},
+"tuba_A#0_1": {
+"midi": 34,
+"src": "vsco: Brass/Tuba/sus/Tuba3_sus_A#0_v2_rr1_Mid.wav"
+},
+"tuba_D#1_1": {
+"midi": 39,
+"src": "vsco: Brass/Tuba/sus/Tuba3_sus_D#1_v2_rr1_Mid.wav"
+},
+"harp_A2_1": {
+"midi": 45,
+"src": "vsco: Strings/Harp/KSHarp_A2_mf.wav"
+},
+"harp_D4_1": {
+"midi": 62,
+"src": "vsco: Strings/Harp/KSHarp_D4_mf.wav"
+},
+"harp_A4_1": {
+"midi": 69,
+"src": "vsco: Strings/Harp/KSHarp_A4_mf.wav"
+},
+"harp_E5_1": {
+"midi": 76,
+"src": "vsco: Strings/Harp/KSHarp_E5_mf.wav"
+},
+"glock_C5_1": {
+"midi": 84,
+"src": "vsco: Percussion/Glock/glock_medium_C5.wav"
+},
+"glock_G5_1": {
+"midi": 91,
+"src": "vsco: Percussion/Glock/glock_medium_G5.wav"
+},
+"glock_C6_1": {
+"midi": 96,
+"src": "vsco: Percussion/Glock/glock_medium_C6.wav"
+},
+"bd_1": {
+"midi": null,
+"src": "vcsl: Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_ff.wav"
+},
+"bd_2": {
+"midi": null,
+"src": "vcsl: Membranophones/Struck Membranophones/Bass Drum 2/bassdrum_hit_f.wav"
+},
+"timp_1": {
+"midi": null,
+"src": "vcsl: Membranophones/Struck Membranophones/Timpani 1/Hit/Timpani1_Hit_v4_rr1_Sum.wav"
+},
+"timp_2": {
+"midi": null,
+"src": "vcsl: Membranophones/Struck Membranophones/Timpani 1/Hit/Timpani3_Hit_v4_rr1_Sum.wav"
+},
+"timp_3": {
+"midi": null,
+"src": "vcsl: Membranophones/Struck Membranophones/Timpani 1/Hit/Timpani5_Hit_v4_rr1_Sum.wav"
+},
+"timproll_1": {
+"midi": null,
+"src": "vcsl: Membranophones/Struck Membranophones/Timpani 1/Roll/Timpani3_Roll_v5_rr1_Sum.wav"
+},
+"cymcresc_1": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_2s.wav"
+},
+"cymcresc_2": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_4s.wav"
+},
+"crash_1": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Clash Cymbals 1/cymbal_crash1_ff2.wav"
+},
+"scrape_1": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_scrape_1.wav"
+},
+"gong_1": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Gong 1/gong_fff.wav"
+},
+"anvil_1": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Anvil/Anvil_Hit1_v3_rr1_Mid.wav"
+},
+"brake_1": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Brake Drum/BrakeDrum1_Hammer_v3_rr1_Mid.wav"
+},
+"snare_1": {
+"midi": null,
+"src": "vcsl: Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v9_rr1_Mid.wav"
+},
+"snare_2": {
+"midi": null,
+"src": "vcsl: Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_HitSN_v9_rr2_Mid.wav"
+},
+"snareroll_1": {
+"midi": null,
+"src": "vcsl: Membranophones/Struck Membranophones/Snare Drum, Modern 1/Snare2_rollSN_v5_rr2_Mid.wav"
+},
+"clap_1": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Claps/Clap_rr1.wav"
+},
+"clap_2": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Claps/Clap_rr2.wav"
+},
+"clap_3": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Claps/Clap_rr3.wav"
+},
+"hat_1": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v3_rr1_Mid.wav"
+},
+"hat_2": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitC_v3_rr2_Mid.wav"
+},
+"hato_1": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Hi-Hat Cymbal/HiHat_HitO_rr1_Mid.wav"
+},
+"tom_1": {
+"midi": null,
+"src": "vcsl: Membranophones/Struck Membranophones/Tom 1/Mallet/TomH_HitM_v4_rr1_Mid.wav"
+},
+"tom_2": {
+"midi": null,
+"src": "vcsl: Membranophones/Struck Membranophones/Tom 1/Mallet/TomH_HitM_v4_rr2_Mid.wav"
+},
+"shk_1": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerHighFaster_Down_rr1.wav"
+},
+"shk_2": {
+"midi": null,
+"src": "vcsl: Idiophones/Struck Idiophones/Shaker, Small/Mid_ShakerHighFaster_Up_rr1.wav"
+},
+"pno_C1_1": {
+"midi": 36,
+"src": "vcsl: Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_C1_v2_rr1_Player.wav"
+},
+"pno_A1_1": {
+"midi": 45,
+"src": "vcsl: Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A1_v2_rr1_Player.wav"
+},
+"pno_A#2_1": {
+"midi": 58,
+"src": "vcsl: Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#2_v2_rr1_Player.wav"
+},
+"pno_A#3_1": {
+"midi": 70,
+"src": "vcsl: Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#3_v2_rr1_Player.wav"
+},
+"pno_A#4_1": {
+"midi": 82,
+"src": "vcsl: Chordophones/Zithers/Grand Piano, Kawai/Sustains/GPiano_sus_A#4_v2_rr1_Player.wav"
+},
+"fx_wing_1": {
+"src": "wing_bat_1.mp3"
+},
+"fx_wing_2": {
+"src": "wing_bat_1.mp3"
+},
+"fx_wing_3": {
+"src": "flag_flap_1.mp3"
+},
+"fx_wing_4": {
+"src": "flag_flap_1.mp3"
+},
+"fx_wing_5": {
+"src": "flag_flap_1.mp3"
+},
+"fx_wing_6": {
+"src": "wing_pigeon_1.flac"
+},
+"fx_whooshrec_1": {
+"src": "whoosh_huge_1.flac"
+},
+"fx_whooshrec_2": {
+"src": "whoosh_low_1.flac"
+},
+"fx_growl_1": {
+"src": "bull_growl_bellow_1.mp3"
+},
+"fx_growl_2": {
+"src": "bull_growl_bellow_1.mp3"
+},
+"fx_growl_3": {
+"src": "alligator_bellow_1.mp3"
+},
+"fx_growl_4": {
+"src": "alligator_bellow_1.mp3"
+},
+"fx_roar_1": {
+"src": "tiger_angry_1.wav"
+},
+"fx_roar_2": {
+"src": "tiger_angry_1.wav"
+},
+"fx_roar_3": {
+"src": "tiger_angry_1.wav"
+},
+"fx_roar_4": {
+"src": "bear_grizzly_roar_1.mp3"
+},
+"fx_roar_5": {
+"src": "bear_grizzly_roar_1.mp3"
+},
+"fx_roar_6": {
+"src": "lion_roar_1.ogg"
+},
+"fx_roar_7": {
+"src": "lion_roar_1.ogg"
+},
+"fx_thunder_1": {
+"src": "thunder_close_1.mp3"
+},
+"fx_thunder_2": {
+"src": "thunder_close_1.mp3"
+},
+"fx_thunder_3": {
+"src": "thunder_close_2.mp3"
+},
+"fx_explosion_1": {
+"src": "explosion_1.flac"
+},
+"fx_explosion_2": {
+"src": "explosion_mortar_1.mp3"
+},
+"fx_rock_1": {
+"src": "debris_crash_1.flac"
+},
+"fx_rock_2": {
+"src": "rocks_stones_1.flac"
+},
+"fx_rock_3": {
+"src": "rocks_stones_1.flac"
+},
+"fx_metal_1": {
+"src": "metal_hit_1.flac"
+},
+"fx_metal_2": {
+"src": "metal_hit_2.flac"
+},
+"fx_shing_1": {
+"src": "metal_scrape_1.mp3"
+},
+"fx_shing_2": {
+"src": "sword_hits_shings_1.mp3"
+},
+"fx_shing_3": {
+"src": "sword_hits_shings_1.mp3"
+},
+"fx_shing_4": {
+"src": "sword_hits_shings_1.mp3"
+},
+"fx_shing_5": {
+"src": "sword_hits_2.mp3"
+},
+"fx_glass_1": {
+"src": "glass_break_1.flac"
+},
+"fx_glass_2": {
+"src": "glass_break_2.flac"
+},
+"fx_impact_1": {
+"src": "wood_crack_1.flac"
+},
+"fx_impact_2": {
+"src": "wood_crack_1.flac"
+},
+"fx_impact_3": {
+"src": "door_slam_1.flac"
+},
+"fx_splash_1": {
+"src": "splash_big_1.flac"
+},
+"fx_splash_2": {
+"src": "splash_big_2.mp3"
+},
+"fx_splash_3": {
+"src": "splash_big_2.mp3"
+},
+"fx_shutter_1": {
+"src": "camera_shutter_1.flac"
+},
+"fx_shutter_2": {
+"src": "camera_shutter_2.flac"
+},
+"fx_tear_1": {
+"src": "paper_tear_1.flac"
+},
+"fx_tear_2": {
+"src": "paper_tear_2.flac"
+},
+"fx_typing_1": {
+"src": "typewriter_1.mp3"
+},
+"fx_typing_2": {
+"src": "typewriter_1.mp3"
+},
+"fx_typing_3": {
+"src": "typewriter_1.mp3"
+},
+"fx_step_1": {
+"src": "footsteps_horse_1.mp3"
+},
+"fx_step_2": {
+"src": "footsteps_horse_1.mp3"
+},
+"fx_step_3": {
+"src": "footsteps_horse_1.mp3"
+},
+"fx_zap_1": {
+"src": "electric_arcs_1.mp3"
+},
+"fx_zap_2": {
+"src": "electric_arcs_1.mp3"
+},
+"fx_zap_3": {
+"src": "electric_arcs_1.mp3"
+},
+"fx_jet_1": {
+"src": "jet_flyby_1.flac"
+},
+"fx_cash_1": {
+"src": "coins_drop_1.flac"
+},
+"fx_cash_2": {
+"src": "coins_drop_2.flac"
+},
+"fx_cash_3": {
+"src": "cash_register_1.ogg"
+},
+"fx_bell_1": {
+"src": "bell_church_1.mp3"
+},
+"fx_click_1": {
+"src": "ui_click_1.flac"
+},
+"fx_crowd_1": {
+"src": "crowd_applause_1.ogg"
+},
+"fx_gasp_1": {
+"src": "crowd_gasp_1.ogg"
+},
+"fx_firecrackle_1": {
+"src": "fire_campfire_1.mp3"
+},
+"fx_firecrackle_2": {
+"src": "fire_campfire_1.mp3"
+},
+"fx_heart_1": {
+"src": "heartbeat_1.ogg"
+},
+"fx_amb-wind_1": {
+"src": "wind_trees_1.mp3"
+},
+"fx_amb-snow_1": {
+"src": "wind_blizzard_1.mp3"
+},
+"fx_amb-rain_1": {
+"src": "rain_1.mp3"
+},
+"fx_amb-night_1": {
+"src": "night_crickets_1.mp3"
+},
+"fx_amb-fire_1": {
+"src": "fire_campfire_1.mp3"
+},
+"fx_amb-ocean_1": {
+"src": "ocean_waves_capferrat_2.mp3"
+},
+"fx_amb-forest_1": {
+"src": "jungle_rainforest_1.mp3"
+},
+"fx_amb-city_1": {
+"src": "city_traffic_1.mp3"
+},
+"fx_amb-underwater_1": {
+"src": "underwater_bubbles_1.mp3"
+}
+}

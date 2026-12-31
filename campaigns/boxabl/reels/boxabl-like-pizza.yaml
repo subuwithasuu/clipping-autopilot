@@ -1,0 +1,68 @@
+id: boxabl-like-pizza
+campaign: boxabl
+title: 'POV: your house gets delivered like pizza 🍕🏠 @BOXABL #Shorts'
+caption: Delivered in a box, open in minutes 🍕🏠 Where would you put it? @boxabl
+tall: 1400
+headline:
+- 'POV: your house gets'
+- delivered like *PIZZA* 🍕
+head_y: 215
+shots:
+- src: 0Cdqs2Q1Vis
+  in: 99.2
+  out: 101.6
+  x: 0.75
+  fx: impact
+- src: 0Cdqs2Q1Vis
+  in: 349.75
+  out: 355.9
+  x: 0.5
+  speed: 1.2
+  fx: whoosh
+- src: uu5aORByttg
+  in: 431.9
+  out: 433.0
+  x: 0.45
+  fx: whoosh
+- src: eS-fnedN2yI
+  in: 252.4
+  out: 253.5
+  x: 0.5
+  fx: whoosh
+- src: eS-fnedN2yI
+  in: 281.5
+  out: 282.6
+  x: 0.4
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 0.3
+  out: 5.0
+  x: 0.5
+  speed: 1.0
+  fx: whoosh
+notes:
+- at: 2.5
+  until: 7.53
+  text: opening the box...
+  y: 1400
+  size: 80
+- at: 7.53
+  until: 8.63
+  text: + bedroom
+  y: 1400
+- at: 8.63
+  until: 9.73
+  text: + kitchen
+  y: 1400
+- at: 9.73
+  until: 10.83
+  text: + bathroom
+  y: 1400
+- at: 11.13
+  text: tip the driver 😭
+  y: 1400
+music:
+  genre: trap
+  seed: 6
+  turn: 2.4
+  gain: 1.0

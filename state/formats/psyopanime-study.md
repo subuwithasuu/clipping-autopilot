@@ -1,5 +1,42 @@
 # psyopanime: what wins right now (2026-12-31)
 
+## Recipe 1: The Nostalgic Childhood Panic
+- find in footage: A 1990s anime scene where a character comes home late and faces an angry parent.
+- first second: Children playing outside in a village street during golden hour
+- headline pattern: Do you remember this childhood [noun]?
+- seconds: [25, 35]
+  cricket game begins
+  ball is hit high
+  evening falls
+  boy reaches home
+  mother gets angry
+  safe inside hiding
+- headlines: Do you remember this childhood fear? | Do you remember this childhood panic? | The most stressful childhood memory ever | Going home late as a 90s kid
+
+## Recipe 2: The Absurd Comedy Reveal
+- find in footage: A 1990s anime character coming home and reacting with shock to a family member.
+- first second: A young man opening the front door and stepping inside
+- headline pattern: When you have an [adjective] [noun]
+- seconds: [30, 45]
+  young man comes home and enters
+  he realizes he has a baby sibling
+  he meets his dad who made it happen
+  he is left alone with the baby
+  he realizes the absurd age difference
+- headlines: When you have an 8-month-old little sister | When your dad surprises you with a sibling | Worst age gap in anime history | He did NOT expect to see this at home
+
+## Recipe 3: The Sudden Action Drop
+- find in footage: A 1990s anime martial arts scene with massive destruction and heavy impacts.
+- first second: An anime character shows martial arts moves in a desert.
+- headline pattern: [Number] items of [noun] power
+- seconds: [15, 30]
+  start of the action
+  mountain shot with original sound
+  rings thrown causing destruction
+  boy punches and destroys mountain
+  abrupt loop or fade
+- headlines: Just 3 bracelets power | Bro unleashed 10 percent of his power | When he finally stops holding back | The most satisfying anime destruction
+
 ## Shorts that beat their channel
 - 4038074 views, 17s: Bro was NOT skating, that was Loki's Godspeed 😭🙏⚡ | Loki Edit | song - Montagem  https://youtube.com/shorts/XQInSKSR7xw
 - 6347646 views, 30s: Do you remember this childhood fear? 😰 #ghibli #shorts #childhood #anime https://youtube.com/shorts/vxLpZLZEJhM

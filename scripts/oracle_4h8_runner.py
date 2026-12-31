@@ -86,6 +86,10 @@ def main() -> int:
             "Check state/submit_queue.json and submit any pending links on contentrewards.com/c/drafts.",
         )
 
+    # 4b. A brand that has said nothing for two days gets one message (looks twice a day)
+    br = run([PY, "scripts/brand_reminder.py"], timeout=600)
+    print((br.stdout + br.stderr[-300:]).strip(), flush=True)
+
     # 5. Run alert_issues.py so any urgent/stuck item emails the owner
     run([PY, "scripts/alert_issues.py"], timeout=120)
     return 0

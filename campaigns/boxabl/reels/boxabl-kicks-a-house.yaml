@@ -1,0 +1,125 @@
+id: boxabl-kicks-a-house
+campaign: boxabl
+title: 'Why is he kicking a whole house? 😭 @BOXABL #Shorts'
+caption: Six people, one stopwatch, and a house that has to become a box. He gave it everything 😭 @boxabl
+headline:
+- Why is he *KICKING*
+- a whole *HOUSE?* 😭
+shots:
+- src: uu5aORByttg
+  in: 720.9
+  out: 722.7
+  x: 0.57
+  noise: 1
+  fx: slam
+- src: uu5aORByttg
+  in: 644.95
+  out: 646.9
+  x: 0.35
+  say: true
+- src: uu5aORByttg
+  in: 652.35
+  out: 654.2
+  x: 0.5
+  say: true
+  fx: tick
+- src: uu5aORByttg
+  in: 688.5
+  out: 690.35
+  x: 0.5
+  zoom: 1.4
+  y: 0
+  say: true
+- src: uu5aORByttg
+  in: 693.2
+  out: 694.85
+  x: 0.6
+  say: true
+- src: uu5aORByttg
+  in: 701.3
+  out: 704.55
+  x: 0.42
+  say: true
+- src: uu5aORByttg
+  in: 717.25
+  out: 719.3
+  x: 0.65
+  say: true
+- src: uu5aORByttg
+  in: 719.9
+  out: 722.7
+  x: 0.57
+  say: true
+  fx: slam
+- src: uu5aORByttg
+  in: 723.95
+  out: 725.25
+  x: 0.5
+  say: true
+- src: uu5aORByttg
+  in: 726.75
+  out: 728.8
+  x: 0.5
+  say: true
+- src: uu5aORByttg
+  in: 732.4
+  out: 735.35
+  x: 0.42
+  say: true
+- src: uu5aORByttg
+  in: 752.6
+  out: 753.9
+  x: 0.55
+  zoom: 1.3
+  y: 0
+  noise: 0.6
+  fx: tick
+- src: uu5aORByttg
+  in: 757.7
+  out: 758.95
+  x: 0.5
+  say: true
+- src: uu5aORByttg
+  in: 761.2
+  out: 763.4
+  x: 0.6
+  noise: 0.8
+- src: uu5aORByttg
+  in: 774.0
+  out: 775.9
+  x: 0.42
+  say: true
+  mute_words: true
+  fx: impact
+- src: uu5aORByttg
+  in: 777.7
+  out: 779.5
+  x: 0.3
+  say: true
+- src: 0Cdqs2Q1Vis
+  in: 5.0
+  out: 7.6
+  x: 0.62
+  zoom: 1.25
+  y: 0.8
+  fx: impact
+clock:
+- - 4.63
+  - 0
+- - 23.5
+  - 1016
+- - 24.8
+  - 1017
+- - 28.27
+  - 1387
+clock_hold: 3.8
+notes:
+- at: 32.07
+  text: it unfolds into *THIS* 🏠
+  y: 1290
+  size: 84
+music:
+  genre: phonk
+  seed: 4
+  turn: 14.4
+  gain: 0.75

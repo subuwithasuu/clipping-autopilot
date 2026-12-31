@@ -1,0 +1,72 @@
+id: boxabl-elon-50k
+campaign: boxabl
+title: 'Elon Musk bought THIS for $50,000?! 😳 @BOXABL #Shorts'
+caption: A foldable home for $50,000, open in under an hour. Would you live in it? @boxabl
+tall: 1400
+headline:
+- Elon Musk bought *THIS*
+- for *$50,000* 😳
+head_y: 215
+caps_y: 1400
+shots:
+- src: 0Cdqs2Q1Vis
+  in: 10.8
+  out: 12.1
+  x: 0.85
+  fx: impact
+- src: 0Cdqs2Q1Vis
+  in: 152.3
+  out: 155.2
+  x: 0.5
+  zoom: 1.12
+  y: 1
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 155.85
+  out: 158.4
+  x: 0.5
+  zoom: 1.12
+  y: 1
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 8.75
+  out: 12.55
+  x: 0.85
+  say: true
+- src: 0Cdqs2Q1Vis
+  in: 80.6
+  out: 82.1
+  x: 0.85
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 85.0
+  out: 86.5
+  x: 0.5
+- src: 0Cdqs2Q1Vis
+  in: 417.5
+  out: 419.0
+  x: 0.4
+- src: 0Cdqs2Q1Vis
+  in: 539.5
+  out: 541.1
+  x: 0.6
+- src: 0Cdqs2Q1Vis
+  in: 0.3
+  out: 3.6
+  x: 0.5
+  speed: 1.8
+  fx: whoosh
+voice:
+- src: 0Cdqs2Q1Vis
+  in: 0.28
+  out: 7.02
+  at: 0
+- src: uu5aORByttg
+  in: 31.86
+  out: 37.96
+  at: 10.57
+music:
+  genre: trap
+  seed: 11
+  turn: 10.57
+  gain: 0.7

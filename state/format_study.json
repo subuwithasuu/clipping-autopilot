@@ -14,7 +14,51 @@
     "likes": 37898,
     "comments": 240,
     "search": "boxabl",
-    "form": null
+    "form": {
+     "first_second": "A stressed man holding a lunchbox while his messy roommate eats his food.",
+     "first_words": "Tyler, that was my lunch! It had my name on it.",
+     "headline": "Enough Bro!!",
+     "headline_place": "top from 0 to 42",
+     "picture": "full screen",
+     "voice": "the original people",
+     "music": "upbeat, fast tempo, playful, low volume",
+     "sound_effects": "none",
+     "captions": "medium size, middle, white, 2-3 words at a time",
+     "hook_trick": "A frustrating daily conflict (roommate eating food) that is instantly relatable.",
+     "why_people_stay": "Will the annoyed roommate finally get rid of the freeloader?",
+     "feeling": "frustrated, comedic, satisfying",
+     "ending": "The annoying roommate is left outside, loops back to the start.",
+     "copy_it": "Show a frustrating roommate situation escalating, then introduce a clever housing solution as revenge. Keep the pacing fast with quick dialogue and clear visual gags.",
+     "cuts_per_10s": 12,
+     "payoff_at": 33,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Roommate steals lunch"
+      },
+      {
+       "t": 4,
+       "what": "Tyler disrupts sleep"
+      },
+      {
+       "t": 10,
+       "what": "Demanding rent money"
+      },
+      {
+       "t": 15,
+       "what": "Buying a Boxable home"
+      },
+      {
+       "t": 24,
+       "what": "Evicting the roommate"
+      },
+      {
+       "t": 35,
+       "what": "Roommate shows up at the new place"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "jmEtxN9qU0k",
@@ -28,7 +72,59 @@
     "likes": 14187,
     "comments": 16,
     "search": "tiny home tour",
-    "form": null
+    "form": {
+     "first_second": "A blonde woman in overalls standing next to an old rusty school bus in a forest.",
+     "first_words": "",
+     "headline": "",
+     "headline_place": "",
+     "picture": "full screen",
+     "voice": "nobody",
+     "music": "ambient acoustic instrumental, medium tempo, inspiring, louder than effects, drops at the end",
+     "sound_effects": "chainsaw cutting, drilling, hammering, sanding, footsteps, gravel shoveling",
+     "captions": "",
+     "hook_trick": "transforming a totally wrecked old bus in the woods",
+     "why_people_stay": "to see what the fully renovated bus looks like at the end",
+     "feeling": "amazed, inspired, satisfied",
+     "ending": "the woman poses proudly in front of the fully renovated bus and garden, fades out",
+     "copy_it": "Show a ruined, abandoned vehicle or structure in a natural setting. Fast-forward through the entire renovation process step-by-step from destruction to a cozy finished home and landscaped exterior.",
+     "cuts_per_10s": 8,
+     "payoff_at": 55,
+     "beats": [
+      {
+       "t": 0,
+       "what": "inspecting the rusty bus"
+      },
+      {
+       "t": 6,
+       "what": "cutting away vines and bushes"
+      },
+      {
+       "t": 12,
+       "what": "stripping the inside of the bus"
+      },
+      {
+       "t": 18,
+       "what": "sanding and painting the exterior yellow"
+      },
+      {
+       "t": 30,
+       "what": "installing wooden flooring and cabinets"
+      },
+      {
+       "t": 44,
+       "what": "building the bathroom and kitchen"
+      },
+      {
+       "t": 49,
+       "what": "landscaping the yard with gravel and flowers"
+      },
+      {
+       "t": 55,
+       "what": "revealing the final result"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "-Mlx7AayZTI",
@@ -42,7 +138,43 @@
     "likes": 26989,
     "comments": 56,
     "search": "boxabl",
-    "form": null
+    "form": {
+     "first_second": "Grandpa wearing a Santa hat looking up at a crane dropping a box with a house inside in the snow",
+     "first_words": "Santa, is that you?",
+     "headline": "POV: snow dumped on GRANDPA 😱🎄",
+     "headline_place": "top, 0-20s",
+     "picture": "full screen",
+     "voice": "the original people",
+     "music": "playful cinematic holiday music, loud",
+     "sound_effects": "whooshes, snow dumping, cutting, door opening, crashing sounds",
+     "captions": "medium, bottom, white with black outline, 1-3 words at a time",
+     "hook_trick": "Absurd event in the first seconds: a house dropped from the sky onto a grumpy grandpa in the snow",
+     "why_people_stay": "Will the house smash grandpa and what is inside it?",
+     "feeling": "funny, surprised, joyful",
+     "ending": "Grandpa gets a house for Christmas, it does not loop",
+     "copy_it": "Start with an absurd object falling from the sky onto an old person outdoors. Show their funny reaction and reveal a surprise inside.",
+     "cuts_per_10s": 3,
+     "payoff_at": 16,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Grandpa looks up at a crane holding a box"
+      },
+      {
+       "t": 4,
+       "what": "The box drops and snow hits grandpa"
+      },
+      {
+       "t": 10,
+       "what": "The box cuts open"
+      },
+      {
+       "t": 16,
+       "what": "The door opens to reveal a Christmas tree inside"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "til6eyL4F4c",
@@ -56,7 +188,47 @@
     "likes": 56596,
     "comments": 530,
     "search": "boxabl",
-    "form": null
+    "form": {
+     "first_second": "A 3D house on giant springs with a counter reading $496,000",
+     "first_words": "In this town, the more you crack, the more money you make.",
+     "headline": "",
+     "headline_place": "",
+     "picture": "full screen",
+     "voice": "a narrator",
+     "music": "upbeat mobile game soundtrack, medium loud, continuous",
+     "sound_effects": "spring bouncing and laughing sounds",
+     "captions": "none",
+     "hook_trick": "showing a high money counter and a bouncing house immediately",
+     "why_people_stay": "will the narrator get revenge on his ex-wife and increase his house value?",
+     "feeling": "funny and dramatic",
+     "ending": "the house is worth a fortune and the ex-wife is shocked, loops back to the start",
+     "copy_it": "show a simulation game with a fast-increasing counter and tell a personal revenge story over it. Use quick scene cuts corresponding to the narration narrative.",
+     "cuts_per_10s": 5,
+     "payoff_at": 51,
+     "beats": [
+      {
+       "t": 0,
+       "what": "intro to the bouncing house town and rule"
+      },
+      {
+       "t": 4,
+       "what": "introduction of the ex-wife living next door"
+      },
+      {
+       "t": 15,
+       "what": "narrator is stuck at nine dollars while ex-wife laughs"
+      },
+      {
+       "t": 32,
+       "what": "new neighbor Tina moves in and they team up"
+      },
+      {
+       "t": 44,
+       "what": "nighttime bouncing party that skyrockets the house price"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "dp8ApbsNdH4",
@@ -70,7 +242,43 @@
     "likes": 2122,
     "comments": 9,
     "search": "boxabl",
-    "form": null
+    "form": {
+     "first_second": "Santa Claus in the snow talking to a homeless woman wrapped in a blanket",
+     "first_words": "Hey, where is your home?",
+     "headline": "BOXABL FOR CHRISTMAS",
+     "headline_place": "top, 0-9s",
+     "picture": "full screen",
+     "voice": "the original people",
+     "music": "sad cinematic piano, slow tempo, high emotion, medium volume against voice, drops at 0-7s",
+     "sound_effects": "snow wind and truck reverse beep",
+     "captions": "medium size, middle, white and purple, 3 words at a time",
+     "hook_trick": "Santa asking a homeless woman about her home in the middle of a snowy street",
+     "why_people_stay": "waiting to see how Santa is going to help the homeless woman",
+     "feeling": "sadness turning into immense relief and joy",
+     "ending": "Santa and the woman standing happily in front of the new house, does not loop",
+     "copy_it": "Start with a well-known character doing a random good deed for a stranger in need. Resolve the tension by revealing a huge gift right before the end.",
+     "cuts_per_10s": 5,
+     "payoff_at": 7,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Santa asks the homeless woman about her home"
+      },
+      {
+       "t": 2,
+       "what": "The woman replies she doesn't have a home"
+      },
+      {
+       "t": 4,
+       "what": "A tow truck arrives delivering a Boxabl tiny house"
+      },
+      {
+       "t": 7,
+       "what": "Santa and the woman stand in front of the assembled house wishing Merry Christmas"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "B2oeHrr_-q4",
@@ -98,7 +306,47 @@
     "likes": 13150,
     "comments": 958,
     "search": "boxabl",
-    "form": null
+    "form": {
+     "first_second": "Joe Rogan's face cuts to him screaming at UFC, then to Rick Caruso in a suit.",
+     "first_words": "Joe Rogan was shocked when this billionaire said this",
+     "headline": "Solution To Homelessness 🤯",
+     "headline_place": "Top, 00:00 to 00:21",
+     "picture": "full screen",
+     "voice": "Narrator intro, followed by original podcast guest audio.",
+     "music": "Upbeat dramatic beat at low background volume.",
+     "sound_effects": "Whoosh transitions.",
+     "captions": "Large centered white text, 1-2 words at a time.",
+     "hook_trick": "Celebrity reaction combined with a bold claim about homelessness.",
+     "why_people_stay": "To see the proposed solution to homelessness.",
+     "feeling": "Curious, optimistic.",
+     "ending": "Ends abruptly during the speaker's final sentence without looping.",
+     "copy_it": "Hook viewers with a celebrity clip and a bold promise. Flash relevant footage every few seconds while explaining an innovative solution.",
+     "cuts_per_10s": 7.1,
+     "payoff_at": 19,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Narrator introduces the hook using Joe Rogan reaction clip."
+      },
+      {
+       "t": 3,
+       "what": "Billionaire guest introduces the housing solution company."
+      },
+      {
+       "t": 6,
+       "what": "Footage displays the modular house specs and pricing."
+      },
+      {
+       "t": 13,
+       "what": "Factory manufacturing footage is shown with details."
+      },
+      {
+       "t": 19,
+       "what": "Billionaire states his plan to order 30,000 units."
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "8mhH--gzeN0",
@@ -126,7 +374,8 @@
     "likes": 1484,
     "comments": 19,
     "search": "boxabl",
-    "form": null
+    "form": null,
+    "tries": 1
    },
    {
     "id": "S8mgTOdhSXg",
@@ -140,7 +389,8 @@
     "likes": 832,
     "comments": 0,
     "search": "boxabl",
-    "form": null
+    "form": null,
+    "tries": 1
    },
    {
     "id": "NrAycy-ZEjA",
@@ -340,7 +590,259 @@
    }
   ],
   "instagram": [],
-  "recipes": null
+  "recipes": {
+   "recipes": [
+    {
+     "name": "The Impossible Delivery",
+     "find_in_footage": "Crane dropping a box, factory assembly line, finished room interior",
+     "first_second": "A crane dropping a giant mysterious box onto an empty snowy or suburban lot with dramatic text",
+     "headline_pattern": "Watch A House Drop From The [LOCATION] In [TIME]",
+     "headlines": [
+      "Watch A House Drop From The Sky In Seconds",
+      "They Actually Dropped A House From The Sky",
+      "Watch This Entire House Unfold In Sixty Seconds",
+      "They Delivered A Fully Built House By Crane"
+     ],
+     "beats": [
+      "Crane holding the box package above ground at 0 seconds",
+      "Box opens up and unfolds rapidly at 4 seconds",
+      "Factory manufacturing process of the modular walls at 8 seconds",
+      "Interior reveal of the luxury finished rooms at 14 seconds",
+      "Final shot of the completed house ready for living at 19 seconds"
+     ],
+     "seconds": [
+      15,
+      25
+     ],
+     "proof": [
+      "-Mlx7AayZTI",
+      "dp8ApbsNdH4",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "OX7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o",
+      "til6eyL4F4c",
+      "Ox7Saq6Kan5"
+     ]
+    },
+    {
+     "name": "The Factory Secret",
+     "find_in_footage": "Founder talking, high tech robotic factory assembly lines, drone shots",
+     "first_second": "Founder looking intensely at the camera talking about a massive housing revolution",
+     "headline_pattern": "How This Billionaire Is Fixing The [ISSUE] Crisis",
+     "headlines": [
+      "How This Factory Is Changing The Housing Market Forever",
+      "Inside The Secret Factory Building Houses In An Hour",
+      "Why Everyone Is Ordering This Revolutionary New Home",
+      "This New Manufacturing Plant Will Solve The Housing Crisis"
+     ],
+     "beats": [
+      "Founder introduces the concept at 0 seconds",
+      "Drone shots flying over the massive manufacturing facility at 4 seconds",
+      "Assembly line machines building walls at 8 seconds",
+      "The box unfolding on site into a liveable space at 14 seconds",
+      "Final reveal of the fully furnished interior at 19 seconds"
+     ],
+     "seconds": [
+      18,
+      25
+     ],
+     "proof": [
+      "Ox7Saq6KMlU",
+      "jmEtxN9qU0k",
+      "Nm08mCLTJ2o"
+     ]
+    },
+    {
+     "name": "The Ultimate Upgrade",
+     "find_in_footage": "Messy room or stressful living situation, folded house opening up, luxury finished rooms",
+     "first_second": "A chaotic scene representing a bad housing situation with bold text on top",
+     "headline_pattern": "Stop Paying Rent And Get A [ADJECTIVE] House Instead",
+     "headlines": [
+      "How To Upgrade Your Living Situation Instantly",
+      "Stop Paying Ridiculous Rent For Terrible Apartments",
+      "This Folding House Is Better Than Your Current Apartment",
+      "Upgrade Your Life With This One Weird House Trick"
+     ],
+     "beats": [
+      "Showing a frustrating living space or roommate conflict at 0 seconds",
+      "Introducing the solution with @BOXABL mentioned at 5 seconds",
+      "Fast clip of the house unfolding out of a box at 12 seconds",
+      "Panning across the luxury finished interior rooms at 18 seconds",
+      "Final satisfying shot of the new home exterior at 24 seconds"
+     ],
+     "seconds": [
+      20,
+      35
+     ],
+     "proof": [
+      "Nm08mCLTJ2o",
+      "-Mlx7AayZTI",
+      "til6eyL4F4c"
+     ]
+    }
+   ],
+   "avoid": [
+    "Using unverified or random third party actors.",
+    "Including any references or footage of Kanye West.",
+    "Forgetting to mention @BOXABL in the captions."
+   ]
+  }
  },
  "parrot-finance": {
   "day": "2026-12-31",
@@ -357,7 +859,43 @@
     "likes": 69386,
     "comments": 211,
     "search": "shark tank pitch",
-    "form": null
+    "form": {
+     "first_second": "A man in a yellow cap speaking into a microphone with captions on screen.",
+     "first_words": "I watched every Shark Tank episode ten times.",
+     "headline": "SHARK TANK EPISODE",
+     "headline_place": "bottom, 0-39",
+     "picture": "stacked",
+     "voice": "the original people",
+     "music": "upbeat, rhythmic, medium tempo, low background music",
+     "sound_effects": "laughter sounds in between",
+     "captions": "medium size, bottom, white text with black outline, 3-4 words at a time",
+     "hook_trick": "Mentioning watching every Shark Tank episode 10 times to preempt a Shark.",
+     "why_people_stay": "Waiting to hear how he preemptively rejected the shark on national television.",
+     "feeling": "Amused, triumphant, and entertaining",
+     "ending": "Ends on a humorous punchline as the shark sinks in his chair, cuts abruptly to loop.",
+     "copy_it": "Record a guest telling an epic behind-the-scenes story of how they turned the tables on an authority figure or expert. Intercut archival footage of the actual event and reactions from other podcast hosts to visually emphasize the narrative peaks.",
+     "cuts_per_10s": 7.0,
+     "payoff_at": 31,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Guest shares he watched every Shark Tank episode ten times."
+      },
+      {
+       "t": 11,
+       "what": "Recounts the lowball offer from the shark."
+      },
+      {
+       "t": 21,
+       "what": "Describes laughing and knowing it was disrespectful."
+      },
+      {
+       "t": 31,
+       "what": "Delivers the punchline: You're out."
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "oUhdFbgD1W8",
@@ -371,7 +909,47 @@
     "likes": 283092,
     "comments": 2072,
     "search": "shark tank pitch",
-    "form": null
+    "form": {
+     "first_second": "A young girl standing next to an adult man on Shark Tank with the year 2014 written above her.",
+     "first_words": "This little girl went on Shark Tank in 2014.",
+     "headline": "2014",
+     "headline_place": "top, 0-2",
+     "picture": "full screen",
+     "voice": "a narrator",
+     "music": "upbeat corporate pop, medium tempo, inspiring, lower than the voice",
+     "sound_effects": "none",
+     "captions": "medium size, bottom center, green and white, 2-3 words at a time",
+     "hook_trick": "showing a childhood Shark Tank clip followed by painful traditional bandage usage to spark curiosity",
+     "why_people_stay": "wanting to see how the product evolved and if it actually works",
+     "feeling": "amazed",
+     "ending": "call to action or brand shot, does not loop",
+     "copy_it": "Start with a nostalgic Shark Tank clip of a young founder, then show the pain point of the old product. Reveal the grown-up founder showcasing the modern invention with live demonstration.",
+     "cuts_per_10s": 9,
+     "payoff_at": 14,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Shark tank 2014 flashback"
+      },
+      {
+       "t": 3,
+       "what": "Pain points of traditional bandages"
+      },
+      {
+       "t": 10,
+       "what": "Grown-up founder reveals eco bandage product"
+      },
+      {
+       "t": 15,
+       "what": "Demonstration of brushing it on and waterproof test"
+      },
+      {
+       "t": 25,
+       "what": "Comparison showing one bottle replaces 100 bandages"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "ZLC8XylzUZ8",
@@ -385,7 +963,43 @@
     "likes": 65719,
     "comments": 1505,
     "search": "shark tank pitch",
-    "form": null
+    "form": {
+     "first_second": "little girl on Shark Tank",
+     "first_words": "When this little girl walked onto Shark Tank to pitch her idea",
+     "headline": "",
+     "headline_place": "",
+     "picture": "full screen with bars",
+     "voice": "narrator",
+     "music": "dramatic cinematic beat, loud",
+     "sound_effects": "whoosh, sad gasp sound",
+     "captions": "medium size, middle, white and yellow words, 2-3 words",
+     "hook_trick": "little girl rejected by sharks",
+     "why_people_stay": "will she prove them wrong?",
+     "feeling": "inspirational and dramatic",
+     "ending": "stops at 25 million valuation, loops",
+     "copy_it": "show a hated startup idea in the beginning, then fast forward to its massive success. keep the pacing very fast with text overlays every second.",
+     "cuts_per_10s": 5,
+     "payoff_at": 45,
+     "beats": [
+      {
+       "t": 0,
+       "what": "intro on shark tank"
+      },
+      {
+       "t": 12,
+       "what": "problem statement"
+      },
+      {
+       "t": 23,
+       "what": "product reveal"
+      },
+      {
+       "t": 40,
+       "what": "success and company value"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "D7wi1rN3zWE",
@@ -399,7 +1013,55 @@
     "likes": 43890,
     "comments": 293,
     "search": "shark tank pitch",
-    "form": null
+    "form": {
+     "first_second": "A woman sitting on a talk show panel asking a question",
+     "first_words": "You have anything better to show us?",
+     "headline": "",
+     "headline_place": "",
+     "picture": "full screen",
+     "voice": "the original people",
+     "music": "upbeat, fast tempo, motivational, loud against the voice",
+     "sound_effects": "none",
+     "captions": "medium size, middle, white and yellow words, 1-2 words at a time",
+     "hook_trick": "Shark Tank clip paired with a bizarre product pitch",
+     "why_people_stay": "to see what the bizarre fruit hat product actually is and if the sharks invest",
+     "feeling": "amused and curious",
+     "ending": "abrupt cutoff with a shocked face",
+     "copy_it": "Start with a high-stakes TV show clip, cut rapidly to a funny absurd product demonstration, and intercut with dramatic reactions from the judges.",
+     "cuts_per_10s": 7,
+     "payoff_at": 8,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Shark asking a challenging question"
+      },
+      {
+       "t": 2,
+       "what": "Cut to doctor talking about fruit"
+      },
+      {
+       "t": 4,
+       "what": "Cut to person eating fast food"
+      },
+      {
+       "t": 6,
+       "what": "Pitcher introducing hats for fruit"
+      },
+      {
+       "t": 10,
+       "what": "Shark asking about the crazy idea"
+      },
+      {
+       "t": 12,
+       "what": "Pitcher asking for 30 million dollars"
+      },
+      {
+       "t": 15,
+       "what": "Shark reacting with shock"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "3d8VLRQIdh4",
@@ -413,7 +1075,47 @@
     "likes": 0,
     "comments": 192,
     "search": "shark tank pitch",
-    "form": null
+    "form": {
+     "first_second": "Mark Cuban asking founders if they would take $30 million for the company",
+     "first_words": "If I offered you $30 million dollars for the company, would you take it?",
+     "headline": "Biggest Shark Tank Offer",
+     "headline_place": "top, 0-26",
+     "picture": "full screen",
+     "voice": "the original people",
+     "music": "heavy trap beat, slow, confident, loud, never drops",
+     "sound_effects": "none",
+     "captions": "medium, bottom, white with black outline, two to four words at a time",
+     "hook_trick": "Mark Cuban talking about a massive $30M offer on Shark Tank",
+     "why_people_stay": "Wanting to know why founders turned down $30 million",
+     "feeling": "admiration, shock, confidence",
+     "ending": "ends with black screen and text 'Know your worth'",
+     "copy_it": "Take a famous clip from Shark Tank where founders reject a huge offer. Cut out all fluff, keep only the question, the rejection, and the explanation why, then end with a powerful punchline.",
+     "cuts_per_10s": 7,
+     "payoff_at": 25,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Mark Cuban asks the $30 million question"
+      },
+      {
+       "t": 3,
+       "what": "Founders calmly say no"
+      },
+      {
+       "t": 11,
+       "what": "Founders explain their valuation target of $800M"
+      },
+      {
+       "t": 21,
+       "what": "Shark reacts to them not even flinching"
+      },
+      {
+       "t": 26,
+       "what": "Final message on screen"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "QGHAyDGCRsA",
@@ -427,7 +1129,43 @@
     "likes": 9037,
     "comments": 26,
     "search": "shark tank pitch",
-    "form": null
+    "form": {
+     "first_second": "Shark Tank judges reacting to a pitch",
+     "first_words": "market itni thodi hai",
+     "headline": "THE FUTURE OF MEAT IS PLANT-BASED",
+     "headline_place": "top, 0-1",
+     "picture": "stacked",
+     "voice": "the original people",
+     "music": "upbeat talk show background music, medium volume",
+     "sound_effects": "memes sound effects",
+     "captions": "medium, bottom, white",
+     "hook_trick": "judges reacting with disbelief",
+     "why_people_stay": "will the business make a profit?",
+     "feeling": "curiosity",
+     "ending": "fades out",
+     "copy_it": "take a shark tank pitch, edit it to show the financial numbers jumping fast, and use memes for judges reactions.",
+     "cuts_per_10s": 5,
+     "payoff_at": 28,
+     "beats": [
+      {
+       "t": 0,
+       "what": "intro"
+      },
+      {
+       "t": 7,
+       "what": "plant-based meat brand"
+      },
+      {
+       "t": 28,
+       "what": "sales numbers"
+      },
+      {
+       "t": 41,
+       "what": "growth projection"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "OfP0UPUbt4Y",
@@ -441,7 +1179,51 @@
     "likes": 18771,
     "comments": 71,
     "search": "shark tank pitch",
-    "form": null
+    "form": {
+     "first_second": "A woman in a blue dress reacting with surprise and saying 'Oh'",
+     "first_words": "Oh, my lord.",
+     "headline": "",
+     "headline_place": "",
+     "picture": "full screen",
+     "voice": "the original people",
+     "music": "upbeat, fast tempo, comedic, louder than voice",
+     "sound_effects": "laughter, comedic sound effects",
+     "captions": "medium, middle, white and yellow, one word at a time",
+     "hook_trick": "funny and bizarre pitch on Shark Tank",
+     "why_people_stay": "wondering if the sharks will invest in such a ridiculous product",
+     "feeling": "funny, humorous",
+     "ending": "ends with Mark Cuban laughing out loud",
+     "copy_it": "Take clips of a funny pitch on a TV show and intercut them with ridiculous product demonstrations. Keep the pacing extremely fast with multiple cuts per 10 seconds.",
+     "cuts_per_10s": 7,
+     "payoff_at": 24,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Shark reacting with surprise"
+      },
+      {
+       "t": 4,
+       "what": "Pitcher showing the kid cone product"
+      },
+      {
+       "t": 9,
+       "what": "Demonstrating the traffic cone on children"
+      },
+      {
+       "t": 16,
+       "what": "Child walking safely in the cone"
+      },
+      {
+       "t": 20,
+       "what": "Manufacturing process shown"
+      },
+      {
+       "t": 24,
+       "what": "Mark Cuban laughing at the pricing strategy"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "Q_A6auVrTck",
@@ -455,7 +1237,51 @@
     "likes": 6750,
     "comments": 17,
     "search": "shark tank pitch",
-    "form": null
+    "form": {
+     "first_second": "A man in a suit shouting 'Shut up' during a heated television pitch negotiation.",
+     "first_words": "Shut up.",
+     "headline": "A Crazy Bidding War OVER JUST ONE PRODUCT!🤯",
+     "headline_place": "top, 0:00-1:06",
+     "picture": "vertical crop with top graphic banner",
+     "voice": "original people",
+     "music": "soft acoustic guitar playing continuously in background",
+     "sound_effects": "",
+     "captions": "medium size, centered, white font, 1-4 words at a time",
+     "hook_trick": "Starts abruptly with an aggressive outburst to immediately hook attention.",
+     "why_people_stay": "To see which shark offer the entrepreneurs accept in the high-stakes bidding war.",
+     "feeling": "dramatic and intense",
+     "ending": "Entrepreneurs select Kevin O'Leary as the clip cuts off.",
+     "copy_it": "Hook viewers with an aggressive or unexpected dialogue snippet right at second zero. Rapidly cut between competing offers and reaction shots to maintain tension until the final deal.",
+     "cuts_per_10s": 5.5,
+     "payoff_at": 65,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Aggressive outburst sets tense mood."
+      },
+      {
+       "t": 4,
+       "what": "First massive offer announced."
+      },
+      {
+       "t": 14,
+       "what": "Competing shark counters with alternative terms."
+      },
+      {
+       "t": 30,
+       "what": "Shark drops equity requirement lower."
+      },
+      {
+       "t": 57,
+       "what": "Entrepreneurs attempt a risky counter-offer to all sharks."
+      },
+      {
+       "t": 65,
+       "what": "Entrepreneurs select an investor."
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "ok-VkuFa2AA",
@@ -700,7 +1526,47 @@
     "likes": 48714,
     "comments": 1661,
     "search": "anime edit phonk",
-    "form": null
+    "form": {
+     "first_second": "two girls talking on an ice rink with an anime overlay in the top right corner",
+     "first_words": "Tatua",
+     "headline": "",
+     "headline_place": "",
+     "picture": "full screen",
+     "voice": "the original people",
+     "music": "fast electronic beat with anime vibes",
+     "sound_effects": "whooshes and transition effects",
+     "captions": "small, bottom, white",
+     "hook_trick": "the transition from real life ice skating to an anime edit",
+     "why_people_stay": "to see the epic anime transformation and moves matching the beat",
+     "feeling": "hype and energetic",
+     "ending": "fades to black sharply, loops smoothly",
+     "copy_it": "Start with real-life footage and transition into an anime edit with matching choreography. Use fast-paced beats and sync cuts with the music.",
+     "cuts_per_10s": 7,
+     "payoff_at": 8,
+     "beats": [
+      {
+       "t": 0,
+       "what": "girls talking on ice rink"
+      },
+      {
+       "t": 3,
+       "what": "guy skating in background"
+      },
+      {
+       "t": 8,
+       "what": "anime transformation drop"
+      },
+      {
+       "t": 11,
+       "what": "action anime punch"
+      },
+      {
+       "t": 14,
+       "what": "fast character close up"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "vxLpZLZEJhM",
@@ -714,7 +1580,51 @@
     "likes": 0,
     "comments": 24,
     "search": "anime childhood nostalgia",
-    "form": null
+    "form": {
+     "first_second": "Children playing cricket in a village street",
+     "first_words": "",
+     "headline": "",
+     "headline_place": "",
+     "picture": "full screen",
+     "voice": "nobody",
+     "music": "upbeat retro anime style background music with sound effects",
+     "sound_effects": "cricket bat hit sound, children cheering, evening ambient sounds, running footsteps, mother holding a stick",
+     "captions": "",
+     "hook_trick": "nostalgic cartoon style and lively outdoor cricket game action",
+     "why_people_stay": "wanting to see what happens when the boy goes home late after playing cricket",
+     "feeling": "nostalgic, playful, tense, relieved",
+     "ending": "the boy hides inside the house from his angry mother, smiling with relief",
+     "copy_it": "show a nostalgic childhood moment of playing outside followed by the late return home and funny interaction with an angry parent. keep cuts dynamic and follow the narrative arc closely.",
+     "cuts_per_10s": 5,
+     "payoff_at": 18,
+     "beats": [
+      {
+       "t": 0,
+       "what": "cricket game begins"
+      },
+      {
+       "t": 3,
+       "what": "ball is hit high"
+      },
+      {
+       "t": 9,
+       "what": "evening falls"
+      },
+      {
+       "t": 17,
+       "what": "boy reaches home"
+      },
+      {
+       "t": 19,
+       "what": "mother gets angry"
+      },
+      {
+       "t": 26,
+       "what": "safe inside hiding"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "58-k14_1c44",
@@ -728,7 +1638,47 @@
     "likes": 50548,
     "comments": 341,
     "search": "retro anime edit",
-    "form": null
+    "form": {
+     "first_second": "A young man coming home",
+     "first_words": "I'm home",
+     "headline": "8-month-old little sister",
+     "headline_place": "top, 0-13",
+     "picture": "full screen",
+     "voice": "original people",
+     "music": "upbeat anime comedy music, medium volume",
+     "sound_effects": "gasp sound, anime surprise effects",
+     "captions": "medium, bottom, yellow, 1-4 words at a time",
+     "hook_trick": "character is shocked to find a baby in his house",
+     "why_people_stay": "will he realize how old he is compared to his sister?",
+     "feeling": "shocked, hilarious, lighthearted",
+     "ending": "he holds his baby sister while complaining about the age gap",
+     "copy_it": "take an anime clip with high comedic shock value. add captions telling the core premise and let the dialogue drive the humor.",
+     "cuts_per_10s": 7,
+     "payoff_at": 43,
+     "beats": [
+      {
+       "t": 0,
+       "what": "young man comes home and enters"
+      },
+      {
+       "t": 10,
+       "what": "he realizes he has an 8-month-old sister"
+      },
+      {
+       "t": 20,
+       "what": "he meets his dad who made it happen"
+      },
+      {
+       "t": 30,
+       "what": "he is left alone with the baby"
+      },
+      {
+       "t": 41,
+       "what": "he realizes the absurd age difference"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "W8onDeAgHTU",
@@ -742,7 +1692,8 @@
     "likes": 50161,
     "comments": 1174,
     "search": "anime edit phonk",
-    "form": null
+    "form": null,
+    "tries": 1
    },
    {
     "id": "_uB1CVp-zqE",
@@ -756,7 +1707,8 @@
     "likes": 0,
     "comments": 10,
     "search": "anime childhood nostalgia",
-    "form": null
+    "form": null,
+    "tries": 1
    },
    {
     "id": "7SCq9VQXo3s",
@@ -770,7 +1722,8 @@
     "likes": 0,
     "comments": 2312,
     "search": "anime edit phonk",
-    "form": null
+    "form": null,
+    "tries": 1
    },
    {
     "id": "KnGG04QRed8",
@@ -784,7 +1737,47 @@
     "likes": 0,
     "comments": 244,
     "search": "ai anime episode",
-    "form": null
+    "form": {
+     "first_second": "An anime character shows martial arts moves in a desert.",
+     "first_words": "",
+     "headline": "",
+     "headline_place": "",
+     "picture": "wide picture with bars",
+     "voice": "nobody",
+     "music": "phonk, fast, aggressive, loud with drop at 00:02",
+     "sound_effects": "punch, shockwave, and explosion sounds",
+     "captions": "",
+     "hook_trick": "An anime action scene with intense impact and fast phonk music starting immediately.",
+     "why_people_stay": "Waiting to see the outcome of the martial arts training and destruction of the mountain.",
+     "feeling": "epic, energetic, badass",
+     "ending": "fades out with a subscribe button",
+     "copy_it": "Take an anime martial arts scene and sync every heavy hit and destruction with a fast phonk music drop. Cut quickly on every impact to keep the energy high.",
+     "cuts_per_10s": 7,
+     "payoff_at": 23,
+     "beats": [
+      {
+       "t": 0,
+       "what": "start of the action"
+      },
+      {
+       "t": 2,
+       "what": "mountain shot with drop"
+      },
+      {
+       "t": 10,
+       "what": "rings thrown causing destruction"
+      },
+      {
+       "t": 20,
+       "what": "boy punches and destroys mountain"
+      },
+      {
+       "t": 26,
+       "what": "subscribe overlay ending"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "YRuXp5Ho4tM",
@@ -798,7 +1791,47 @@
     "likes": 0,
     "comments": 4561,
     "search": "anime edit phonk",
-    "form": null
+    "form": {
+     "first_second": "A Japanese urban legend, anime style, rainy street at night",
+     "first_words": "In Japan, there's an urban legend about a woman who asks children if she's pretty.",
+     "headline": "A JAPANESE URBAN LEGEND",
+     "headline_place": "top, 0-3s",
+     "picture": "full screen",
+     "voice": "narrator",
+     "music": "phonk, heavy beat, high tempo, dramatic, loud, drop at 0:20",
+     "sound_effects": "rain sounds, gun cocking, body slam impact",
+     "captions": "medium, bottom, white text with red highlights, 2-4 words at a time",
+     "hook_trick": "text promises a Japanese urban legend with creepy mask visual",
+     "why_people_stay": "waiting to see how the boy survives the scary urban legend",
+     "feeling": "suspenseful, funny, badass",
+     "ending": "boy body slams the urban legend, anime character aura reveal, ends abruptly",
+     "copy_it": "Start with a creepy urban legend hook and fast anime-style visuals. Escalate the conflict with unexpected humorous action beats and high-tempo phonk music.",
+     "cuts_per_10s": 7,
+     "payoff_at": 32,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Urban legend setup"
+      },
+      {
+       "t": 8,
+       "what": "Woman confronts Ren"
+      },
+      {
+       "t": 17,
+       "what": "Ren pulls out a gun"
+      },
+      {
+       "t": 26,
+       "what": "Woman charges at Ren"
+      },
+      {
+       "t": 32,
+       "what": "Ren body slams her with anime glow payoff"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "0obfabYxLJ8",
@@ -1012,7 +2045,94 @@
    }
   ],
   "instagram": [],
-  "recipes": null
+  "recipes": {
+   "recipes": [
+    {
+     "name": "The Nostalgic Childhood Panic",
+     "find_in_footage": "A 1990s anime scene where a character comes home late and faces an angry parent.",
+     "first_second": "Children playing outside in a village street during golden hour",
+     "headline_pattern": "Do you remember this childhood [noun]?",
+     "headlines": [
+      "Do you remember this childhood fear?",
+      "Do you remember this childhood panic?",
+      "The most stressful childhood memory ever",
+      "Going home late as a 90s kid"
+     ],
+     "beats": [
+      "cricket game begins",
+      "ball is hit high",
+      "evening falls",
+      "boy reaches home",
+      "mother gets angry",
+      "safe inside hiding"
+     ],
+     "seconds": [
+      25,
+      35
+     ],
+     "proof": [
+      "vxLpZLZEJhM"
+     ]
+    },
+    {
+     "name": "The Absurd Comedy Reveal",
+     "find_in_footage": "A 1990s anime character coming home and reacting with shock to a family member.",
+     "first_second": "A young man opening the front door and stepping inside",
+     "headline_pattern": "When you have an [adjective] [noun]",
+     "headlines": [
+      "When you have an 8-month-old little sister",
+      "When your dad surprises you with a sibling",
+      "Worst age gap in anime history",
+      "He did NOT expect to see this at home"
+     ],
+     "beats": [
+      "young man comes home and enters",
+      "he realizes he has a baby sibling",
+      "he meets his dad who made it happen",
+      "he is left alone with the baby",
+      "he realizes the absurd age difference"
+     ],
+     "seconds": [
+      30,
+      45
+     ],
+     "proof": [
+      "58-k14_1c44"
+     ]
+    },
+    {
+     "name": "The Sudden Action Drop",
+     "find_in_footage": "A 1990s anime martial arts scene with massive destruction and heavy impacts.",
+     "first_second": "An anime character shows martial arts moves in a desert.",
+     "headline_pattern": "[Number] items of [noun] power",
+     "headlines": [
+      "Just 3 bracelets power",
+      "Bro unleashed 10 percent of his power",
+      "When he finally stops holding back",
+      "The most satisfying anime destruction"
+     ],
+     "beats": [
+      "start of the action",
+      "mountain shot with original sound",
+      "rings thrown causing destruction",
+      "boy punches and destroys mountain",
+      "abrupt loop or fade"
+     ],
+     "seconds": [
+      15,
+      30
+     ],
+     "proof": [
+      "KnGG04QRed8"
+     ]
+    }
+   ],
+   "avoid": [
+    "Using trending songs on top of the original anime sound",
+    "Changing the original 1990s anime color palette",
+    "Placing faces inside the top and bottom 15 percent of the frame"
+   ]
+  }
  },
  "pokemon-clipping": {
   "day": "2026-12-31",
@@ -1057,7 +2177,43 @@
     "likes": 6348,
     "comments": 3,
     "search": "rare pokemon card reaction",
-    "form": null
+    "form": {
+     "first_second": "Poke balls rolling down tracks to trigger Pokemon card dominoes",
+     "first_words": "",
+     "headline": "",
+     "headline_place": "",
+     "picture": "full screen",
+     "voice": "nobody",
+     "music": "rhythmic beeping synth sound effects synced with falling dominoes, medium loudness",
+     "sound_effects": "electronic beeps and mechanical clicking sounds matched with the domino fall",
+     "captions": "",
+     "hook_trick": "Satisfying domino chain reaction using Pokemon cards and rolling balls in a cozy room",
+     "why_people_stay": "Waiting to see if the complex domino path successfully triggers the final setup",
+     "feeling": "satisfying, nostalgic, playful",
+     "ending": "the chain reaction reaches the end near the fireplace and stops",
+     "copy_it": "Create a satisfying domino run using collectible cards or toys on a wooden floor in a cozy setting. Film from a low-angle tracking shot following the action.",
+     "cuts_per_10s": 0,
+     "payoff_at": 11,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Balls released down tracks"
+      },
+      {
+       "t": 3,
+       "what": "Card dominoes falling in parallel rows"
+      },
+      {
+       "t": 7,
+       "what": "Rows curving and merging together"
+      },
+      {
+       "t": 11,
+       "what": "Final cards falling near the fireplace"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "7r70ztOi82U",
@@ -1127,7 +2283,47 @@
     "likes": 3236,
     "comments": 201,
     "search": "pokemon card pull",
-    "form": null
+    "form": {
+     "first_second": "POV opening Pokemon cards on a table with a mess around",
+     "first_words": "Oh my god",
+     "headline": "WE DID IT GUYS",
+     "headline_place": "top, 0-2",
+     "picture": "full screen",
+     "voice": "the original people",
+     "music": "epic choir music, fast pace, intense, loud",
+     "sound_effects": "card sliding sound",
+     "captions": "medium, center, white, 2-4 words at a time",
+     "hook_trick": "flashback to the reaction of pulling the cards",
+     "why_people_stay": "to see the prices and the final reaction",
+     "feeling": "amazed",
+     "ending": "meme face reaction, doesn't loop",
+     "copy_it": "Start with a fast-paced compilation of card pulls, build tension with dramatic choir music, and end with a shocked meme face reaction and price labels.",
+     "cuts_per_10s": 7,
+     "payoff_at": 42,
+     "beats": [
+      {
+       "t": 0,
+       "what": "opening cards"
+      },
+      {
+       "t": 4,
+       "what": "flashback"
+      },
+      {
+       "t": 8,
+       "what": "showing card price"
+      },
+      {
+       "t": 24,
+       "what": "showing more expensive card"
+      },
+      {
+       "t": 42,
+       "what": "revealing all good cards with prices"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "Rl2QS7de3dk",
@@ -1141,7 +2337,43 @@
     "likes": 11883,
     "comments": 353,
     "search": "rare pokemon card reaction",
-    "form": null
+    "form": {
+     "first_second": "A man in a cowboy hat is holding up cards.",
+     "first_words": "I don't know who to show, I don't know who to show.",
+     "headline": "MAN FINDS DREAM POKEMON CARD 21 YEARS LATER",
+     "headline_place": "top, 0-16",
+     "picture": "full screen",
+     "voice": "the original people",
+     "music": "upbeat ambient background music, medium volume",
+     "sound_effects": "shouting, crying, excitement noise",
+     "captions": "white capital letters with black outline, top, centered",
+     "hook_trick": "headline promises a dream find",
+     "why_people_stay": "to see if it is really the dream card",
+     "feeling": "amazement and joy",
+     "ending": "shows the card close up, no loop",
+     "copy_it": "Show someone opening something and reacting with intense emotion to finding something they waited years for. Keep the camera close and cut to their reactions.",
+     "cuts_per_10s": 7,
+     "payoff_at": 6,
+     "beats": [
+      {
+       "t": 0,
+       "what": "man shows cards"
+      },
+      {
+       "t": 5,
+       "what": "man gets excited and screams"
+      },
+      {
+       "t": 8,
+       "what": "woman reacts"
+      },
+      {
+       "t": 13,
+       "what": "close up on the card"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "ulDdadyBkh4",
@@ -1155,7 +2387,51 @@
     "likes": 4750,
     "comments": 22,
     "search": "pokemon card pull",
-    "form": null
+    "form": {
+     "first_second": "A man looking at a collection of Pokemon cards while talking to the camera",
+     "first_words": "I saw this happen live",
+     "headline": "Ranking Best Pokemon Card Moment",
+     "headline_place": "top, 0-18",
+     "picture": "full screen",
+     "voice": "the original people",
+     "music": "upbeat, fast tempo, energetic, loud against the voice",
+     "sound_effects": "whooshes, dings, and surprise vocal sounds",
+     "captions": "medium size, bottom and middle, yellow and white, word by word",
+     "hook_trick": "Ranking list with numbered medals on the left side and an intriguing statement in the first seconds",
+     "why_people_stay": "to see the best Pokemon card moment ranked as number one",
+     "feeling": "amazed, amused, and excited",
+     "ending": "ends abruptly after the final card reveal",
+     "copy_it": "Compile five viral clips of a specific niche ranked from lower to higher tiers. Add dynamic captions, sound effects, and a ranking sidebar to keep viewers engaged.",
+     "cuts_per_10s": 7,
+     "payoff_at": 16,
+     "beats": [
+      {
+       "t": 0,
+       "what": "introduction of the ranking format"
+      },
+      {
+       "t": 3,
+       "what": "first clip reveal with surprise reaction"
+      },
+      {
+       "t": 6,
+       "what": "second clip with casual 300 dollar card pull"
+      },
+      {
+       "t": 10,
+       "what": "third clip revealing a card transformation"
+      },
+      {
+       "t": 13,
+       "what": "fourth clip with a kid shouting in shock"
+      },
+      {
+       "t": 16,
+       "what": "final number one ranking card reveal"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "cZcBLAHBOWc",
@@ -1211,7 +2487,43 @@
     "likes": 348588,
     "comments": 2256,
     "search": "pokemon card pull",
-    "form": null
+    "form": {
+     "first_second": "A man opening a Pokemon card pack with excitement.",
+     "first_words": "Ini Reza. Reza, Reza!",
+     "headline": "AFIF YULISTIAN BREWEK POKEMON DAPET KARTU 50 JUTA!",
+     "headline_place": "middle from 0 to 41s",
+     "picture": "stacked",
+     "voice": "the original people",
+     "music": "energetic upbeat background music with sudden drops on big pulls",
+     "sound_effects": "pack ripping sound, excited shouting, crowd cheering sound effects",
+     "captions": "medium size, bottom center, white and yellow text, one to three words at a time",
+     "hook_trick": "opening a high-value item pack with intense reactions immediately",
+     "why_people_stay": "waiting to see if they actually pull the expensive card mentioned in the headline",
+     "feeling": "extremely excited, hyped, joyful",
+     "ending": "shows the ultimate card price valuation and celebrates",
+     "copy_it": "show someone opening valuable collectible packs with a reaction cam on top and card cam on bottom. build hype with fast cuts and bold text overlays showing prices.",
+     "cuts_per_10s": 7,
+     "payoff_at": 38,
+     "beats": [
+      {
+       "t": 0,
+       "what": "Opening the first pack of Pokemon cards"
+      },
+      {
+       "t": 11,
+       "what": "Revealing the first low value cards"
+      },
+      {
+       "t": 22,
+       "what": "Opening the second pack"
+      },
+      {
+       "t": 38,
+       "what": "Pulling the 51 million IDR Mega Charizard card"
+      }
+     ]
+    },
+    "tries": 1
    },
    {
     "id": "LxIafE1jMhc",
@@ -1239,7 +2551,8 @@
     "likes": 330635,
     "comments": 2754,
     "search": "rare pokemon card reaction",
-    "form": null
+    "form": null,
+    "tries": 1
    },
    {
     "id": "-H8NvLm6f-4",
@@ -1253,7 +2566,8 @@
     "likes": 295408,
     "comments": 454,
     "search": "pokemon card pull",
-    "form": null
+    "form": null,
+    "tries": 1
    },
    {
     "id": "rKlD3fprcd4",
@@ -1267,7 +2581,8 @@
     "likes": 137880,
     "comments": 3241,
     "search": "pokemon card pull",
-    "form": null
+    "form": null,
+    "tries": 1
    },
    {
     "id": "-xpjzikFPPY",
@@ -1355,6 +2670,105 @@
    }
   ],
   "instagram": [],
-  "recipes": null
+  "recipes": {
+   "recipes": [
+    {
+     "name": "Raw Stream Pull vs App Real Value Reveal",
+     "find_in_footage": "Streamer screaming during a live raw Pokemon card pull, followed by scanning or searching the card on the app to reveal the actual market value.",
+     "first_second": "Streamer reacting hysterically while pulling a rare card out of a pack.",
+     "headline_pattern": "THOUGHT THIS CARD WAS CHEAP UNTIL APP SHOWED [PRICE]",
+     "picture": "Full screen live stream video with app value pop-up graphic overlaid at the payoff.",
+     "sound": "Original stream screaming, upbeat dramatic background music, cash register chime on price reveal.",
+     "ending": "App value badge stays on screen over the streamer shock face for two seconds.",
+     "why": "Curiosity gap between emotional reaction and exact monetary value.",
+     "headlines": [
+      "THOUGHT THIS CARD WAS CHEAP UNTIL APP SHOWED VALUE",
+      "STREAMER HAS NO IDEA THIS CARD IS WORTH THOUSANDS",
+      "PULLED THIS LIVE AND THE APP SAID THIS",
+      "RAW CARD LIVE PULL ACCIDENTALLY HITS JACKPOT"
+     ],
+     "beats": [
+      "Streamer opens live pack and starts yelling",
+      "Close up on raw pulled card with mystery text",
+      "Switching to app scan interface checking card name",
+      "App reveals thousands of dollars in value",
+      "Streamer loses mind over app valuation result"
+     ],
+     "seconds": [
+      15,
+      45
+     ],
+     "proof": [
+      "GCZKXNTo8BM",
+      "J8zq7L8BFDk"
+     ]
+    },
+    {
+     "name": "Ranking Live Stream Pulls by App Price",
+     "find_in_footage": "Three to four distinct stream clips showing different card pulls ranging from cheap rare cards to high value grails with app pricing.",
+     "first_second": "Fast montage cut of three cards with number ranking badges in the corner.",
+     "headline_pattern": "TOP [NUMBER] MOST EXPENSIVE LIVE STREAM CARD PULLS",
+     "picture": "Full screen clip with dynamic ranking sidebar numbers and app price overlays.",
+     "sound": "Fast energetic music track, audio whooshes between ranking cuts, live stream voice over.",
+     "ending": "Final number one ranked card displayed next to high app valuation price.",
+     "why": "Gamified ranking structure forces viewer retention to see the highest value card.",
+     "headlines": [
+      "TOP 3 MOST EXPENSIVE LIVE STREAM CARD PULLS",
+      "RANKING LIVE POKEMON CARDS BY APP VALUE",
+      "CHEAPEST TO MOST EXPENSIVE LIVE STREAM PULLS",
+      "4 CARDS THAT BROKE THE APP PRICE SCANNER"
+     ],
+     "beats": [
+      "Ranking format intro with quick teaser shot",
+      "Clip number 3 reveal with app valuation tag",
+      "Clip number 2 reveal showing higher app price",
+      "Clip number 1 top pull reveal with massive price"
+     ],
+     "seconds": [
+      18,
+      40
+     ],
+     "proof": [
+      "ulDdadyBkh4",
+      "J8zq7L8BFDk"
+     ]
+    },
+    {
+     "name": "Streamer Realizes Dream Card Value",
+     "find_in_footage": "Emotional footage of a streamer crying or shouting after pulling a vintage card, followed by app proof showing the exact worth.",
+     "first_second": "Streamer in utter shock holding a freshly pulled card close to camera.",
+     "headline_pattern": "STREAMER FINDS DREAM CARD AND APP CONFIRMS [VALUE]",
+     "picture": "Close-up shot of the raw card with app valuation card graphic pop-up.",
+     "sound": "Building emotional synth music mixing into excited shouting from live stream.",
+     "ending": "Close-up on raw card next to app market value badge.",
+     "why": "Emotional identification paired with real monetary proof.",
+     "headlines": [
+      "STREAMER FINDS DREAM CARD AND APP CONFIRMS VALUE",
+      "WAITED YEARS FOR THIS PULL AND APP PROVES IT",
+      "REAL REACTION TO PULLING APP TOP VALUED CARD",
+      "THIS POKEMON CARD PULL CHANGED HIS LIFE LIVE"
+     ],
+     "beats": [
+      "Streamer realizes card pull and begins shouting",
+      "Extreme close up of raw card features",
+      "App price scanner pops up on screen",
+      "Final streamer reaction to the confirmed app price"
+     ],
+     "seconds": [
+      15,
+      30
+     ],
+     "proof": [
+      "Rl2QS7de3dk",
+      "GCZKXNTo8BM"
+     ]
+    }
+   ],
+   "avoid": [
+    "Slow intro animations without dialogue or excitement in second one.",
+    "Showing card pulls without displaying real app price tags.",
+    "Ending the video abruptly before showing the final value payoff."
+   ]
+  }
  }
 }
