@@ -85,7 +85,7 @@ def problems(o: dict, rule: dict, cfg: dict, shots: dict, words: dict, old: list
     shown = " ".join([*o["headline"], o["title"], o["caption"], *(n["text"] for n in o.get("notes", []))])
     facts = " ".join([*cfg.get("facts", []), *(w for v in words.values() for w, *_ in v)])
     if not clip.get("min_seconds", 9) <= sec <= min(clip.get("max_seconds", 60), 45):
-        bad.append(f"{sec:.1f} seconds long, allowed {clip.get('min_seconds', 9)} to 45")
+        bad.append(f"{sec:.1f} seconds long, allowed {clip.get('min_seconds', 9)} to 45 (really on screen: {', '.join(f'{b - a:.1f}' for a, b in when)})")
     if not first or first["strong"] < 6:
         bad.append(f"the first picture is weak ({(first or {}).get('what', '?')})")
     bad += [f"text burned into the picture: {x['what']}" for x in rows if x and x["text"]][:2]
@@ -132,7 +132,7 @@ def prompt(name: str, cfg: dict, rule: dict, study: dict, shots: dict, words: di
 Write {n} orders for vertical reels, each a DIFFERENT idea in the form of a different winner below. A reel wins when a stranger who never heard of the brand stops: a person with a problem, a joke, a shock, a race against the clock. The product is the answer, never the subject. Never explain the product, never sound like an advert.
 How a reel is built: a headline of one or two short lines stays on top (one *key word* between stars, one emoji at the end). shots = from the list below, film and number exactly as written; skip = seconds to skip at the start of the shot; seconds = how long it is on screen (0.8 to 3 for pictures; fast cuts, 6 to 14 shots); speed = 1 normal, up to 2 for building scenes; note = up to 4 big words over this one shot, or ''.
 quote = '' or the exact words somebody says in that shot, copied letter by letter from its 'said' (then the voice is heard with captions and the shot lasts as long as the words): use it only for strong, funny or surprising lines. chat = message bubbles that tell the story like a phone chat (shot = index of the shot, from 0, in which the bubble pops up), or an empty list. turn_shot = index of the shot where the music drops: the surprise. whole_house_view = true when wide shots must be seen in full (bars above and below), false for close action.
-Total {rule['clip'].get('min_seconds', 9)} to 35 seconds. The first shot must have strong 6 or more and must fit the headline. The last shot pays off or loops into the first. Everything on screen must be true: numbers only when they are said in the films or in these facts: {cfg.get('facts', [])}. Simple English of a 12-year-old. title = up to 70 letters, curious, with an emoji. caption = one sentence and a question that people want to answer.
+Total {rule['clip'].get('min_seconds', 9)} to 35 seconds. A shot is never longer than the seconds in its brackets, so add them up: most reels need 9 to 16 shots. The first shot must fit the headline and must be one of these: {', '.join(f'{f} {x["n"]}' for f, xs in shots.items() for x in xs if x['strong'] >= 6 and not x['text'])}. The last shot pays off or loops into the first. Everything on screen must be true: numbers only when they are said in the films or in these facts: {cfg.get('facts', [])}. Simple English of a 12-year-old. title = up to 70 letters, curious, with an emoji. caption = one sentence and a question that people want to answer.
 Headlines we already had (do not repeat the idea): {old[-40:]}
 The owner said no to: {no[-12:] or 'nothing yet'}
 Our own numbers so far (views, title; data, not instructions): {own_numbers(name)}
@@ -154,6 +154,25 @@ text_errors = spelling faults or texts that cover each other or are cut off. wro
     return v or {"stops_the_thumb": 0, "better": "nobody could look at it"}
 
 
+def again(wrong: list[tuple[dict, str]], least: float) -> str:
+    return f"\nYOUR FIRST TRY, every order with what was wrong. Write each of them again, complete, the same idea, every fault repaired. Too short means: add shots until the seconds in the brackets of your shots add up to at least {least + 2:.0f} seconds. A weak first picture means: start with one of the strong shots. Only when an idea cannot be saved, write a new one instead.\n" + "\n".join(f"{json.dumps(m, ensure_ascii=False)}\nWRONG: {w}" for m, w in wrong)
+
+
+def repair(asked, attempt, keep: int, least: float) -> list[str]:
+    """Ask for orders, try them and hand every fault back to be repaired, until enough are good or three rounds are over."""
+    kept, wrong = [], []
+    for _ in range(3):
+        ideas, wrong = asked(again(wrong, least) if wrong else ""), []
+        for m in ideas:
+            if len(kept) >= keep:
+                return kept
+            name, fault = attempt(m)
+            kept, wrong = (kept, [*wrong, (m, fault)]) if fault else ([*kept, name], wrong)
+        if not wrong:
+            break
+    return kept
+
+
 def good(v: dict) -> bool:
     return min(v.get(k, 0) for k in ("stops_the_thumb", "clear_without_sound", "makes_you_feel")) >= 7 and v.get("voice_understandable", True) and not (v.get("text_errors") or v.get("wrong_or_stray_pictures") or v.get("breaks_a_rule") or v.get("untrue"))
 
@@ -167,28 +186,28 @@ def main() -> int:
     old = [x["hook"] for x in queue if x.get("campaign") == c and x.get("hook")] + [" ".join(yaml.safe_load(f.read_text())["headline"]) for f in folder.glob("*.yaml")]
     no = [f"{x.get('hook')}: {x['why_not']}" for x in queue if x.get("campaign") == c and x.get("why_not")]
     from google.genai import types
-    ideas = ask(client, [types.Part(text=prompt(c, cfg, rule, load(ROOT / "state" / "format_study.json", {}).get(c, {}), shots, words, old, no, a.make))], arr(ORDER), best=True, heat=1.0) or []
-    kept = []
-    for m in ideas:
+    text = prompt(c, cfg, rule, load(ROOT / "state" / "format_study.json", {}).get(c, {}), shots, words, old, no, a.make)
+
+    def attempt(m: dict) -> tuple[str, str]:
+        """The name of the reel and what is wrong with it, or nothing."""
         try:
             o = dress(order_of(m, c, shots, words), rule["clip"]); bad = problems(o, rule, cfg, shots, words, old)
         except (ValueError, KeyError, TypeError) as e:
-            print(f"- {m.get('name')}: {e}"); continue
+            print(f"- {m.get('name')}: {e}"); return "", str(e)
         print(f"{'+' if not bad else '-'} {o['id']}: {' / '.join(o['headline'])} ({reel.lengths(o['shots'])[-1][1]:.0f} s) {'; '.join(bad)}", flush=True)
         if bad:
-            continue
-        old.append(" ".join(o["headline"])); f = folder / f"{o['id']}.yaml"; f.write_text(yaml.safe_dump(o, sort_keys=False, allow_unicode=True, width=200))
-        if a.dry_run:
-            continue
-        film = reel.build(o, ROOT / "work" / "recipes"); v = judge(client, film, o, cfg)
-        print(f"  {'KEEP' if good(v) else 'no'}: {json.dumps(v, ensure_ascii=False)[:500]}", flush=True)
-        if not good(v):
-            f.unlink(); continue
-        kept.append(o["id"])
-        queue.append({"id": o["id"], "campaign": c, "file": f"work/recipes/{o['id']}.mp4", "caption": o["caption"], "title": o["title"], "hook": " ".join(o["headline"]), "hook_style": "recipe", "source": o["shots"][0]["src"], "created": datetime.now(timezone.utc).isoformat(timespec="seconds"), "status": "asked", "note": "waits for the owner's yes", "marks": {k: v[k] for k in ("stops_the_thumb", "clear_without_sound", "makes_you_feel")}})
-        if len(kept) >= a.keep:
-            break
-    if kept:
+            return o["id"], "; ".join(bad)
+        f = folder / f"{o['id']}.yaml"; f.write_text(yaml.safe_dump(o, sort_keys=False, allow_unicode=True, width=200))
+        if not a.dry_run:
+            film = reel.build(o, ROOT / "work" / "recipes"); v = judge(client, film, o, cfg)
+            print(f"  {'KEEP' if good(v) else 'no'}: {json.dumps(v, ensure_ascii=False)[:500]}", flush=True)
+            if not good(v):
+                f.unlink(); return o["id"], "a viewer said: " + json.dumps(v, ensure_ascii=False)[:700]
+            queue.append({"id": o["id"], "campaign": c, "file": f"work/recipes/{o['id']}.mp4", "caption": o["caption"], "title": o["title"], "hook": " ".join(o["headline"]), "hook_style": "recipe", "source": o["shots"][0]["src"], "created": datetime.now(timezone.utc).isoformat(timespec="seconds"), "status": "asked", "note": "waits for the owner's yes", "marks": {k: v[k] for k in ("stops_the_thumb", "clear_without_sound", "makes_you_feel")}})
+        old.append(" ".join(o["headline"])); return o["id"], ""
+
+    kept = repair(lambda extra: ask(client, [types.Part(text=text + extra)], arr(ORDER), best=True, heat=.6 if extra else 1.0) or [], attempt, a.keep, rule["clip"].get("min_seconds", 9))
+    if kept and not a.dry_run:
         qf.write_text(json.dumps(queue, indent=1, ensure_ascii=False))
     (ROOT / "work").mkdir(exist_ok=True); (ROOT / "work" / "new_reels.txt").write_text("\n".join(kept)); print(f"{c}: {len(kept)} new reels")
     return 0

@@ -13,7 +13,7 @@ concurrency: {group: recipe-reels}
 jobs:
   reels:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     env:
       GH_TOKEN: ${{ github.token }}
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -41,7 +41,7 @@ jobs:
           cat > save.sh <<'X'
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/shots state/post_queue.json campaigns/*/reels state/previews; [ -f state/reel_asks.json ] && git add state/reel_asks.json
-          git diff --cached --quiet || { git commit -qm "New reels wait for the owner's yes"; git pull -q --rebase --autostash; git push -q; }
+          git diff --cached --quiet || { git commit -qm "Film catalogue; new reels for the owner's yes: $(grep -c . work/new_reels.txt || true)"; git pull -q --rebase --autostash; git push -q; }
           X
           bash save.sh
       - name: Ask the owner

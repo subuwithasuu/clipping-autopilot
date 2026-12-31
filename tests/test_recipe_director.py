@@ -32,6 +32,17 @@ except ValueError:
 for k, word in (({"headline": ["Only *$9,999*"]}, "9,999"), ({"shots": [shot(1), *m["shots"]]}, "weak"), ({"shots": [*m["shots"], shot(2)]}, "burned"), ({"title": "best stock tip"}, "forbidden"), ({"headline": ["no key word"]}, "key"), ({"shots": m["shots"][:2]}, "seconds")):
     assert any(word in b for b in bad(make(**k))), (word, bad(make(**k)))
 assert any("before" in b for b in bad(o, ["I stopped paying RENT"]))
+heard = []
+def asked(extra):
+    heard.append(extra); return [m] if extra else [m | {"shots": m["shots"][:2]}, m | {"shots": [shot(1, quote="invented words here")]}]
+def attempt(x):
+    try:
+        o = make(**x); return o["id"], "; ".join(bad(o))
+    except ValueError as e:
+        return "", str(e)
+assert D.repair(asked, attempt, 1, 10) == ["boxabl-rent-is-dead"] and len(heard) == 2, heard           # too short at first: the faults go back, the second order is good
+assert "really on screen: 2.5, 1.7" in heard[1] and "nobody says this" in heard[1] and "at least 12 seconds" in heard[1], heard[1]
+assert D.repair(lambda extra: [m | {"shots": m["shots"][:2]}], attempt, 1, 10) == []                   # never good: it gives up after three rounds
 assert D.good({"stops_the_thumb": 8, "clear_without_sound": 7, "makes_you_feel": 7}) and not D.good({"stops_the_thumb": 8, "clear_without_sound": 7, "makes_you_feel": 7, "text_errors": ["x"]})
 
 v = Y.verdicts
