@@ -1,15 +1,8 @@
 {
- "checked": "2026-12-31T14:29+00:00",
+ "checked": "2026-12-31T16:48+00:00",
  "where": "github",
  "ok": false,
  "issues": [
-  {
-   "id": "growth-stalled",
-   "who": "you",
-   "title": "No new growth Reel for 3 days",
-   "detail": "the cloud workflow growth-reel.yml keeps skipping (LLM quota, fact check or QC)",
-   "fix": "Open Actions > Growth reel and read the last run's warning; usually free LLM quota, it recovers by itself."
-  },
   {
    "id": "metrics-errors",
    "who": "auto",
