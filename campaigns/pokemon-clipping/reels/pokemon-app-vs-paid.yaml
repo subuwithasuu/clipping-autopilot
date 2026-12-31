@@ -14,20 +14,20 @@ why: ranking 1 to 5 with a board that fills (form of 'RANKING INSANE POKEMON PUL
 headline:
 - App price vs what people *PAID* 😳
 - wait for number 1 🤯
-head_until: 20.43
+head_until: 19.97
 shots:
-- src: fresh2/16
-  in: 0.5
-  out: 24.5
-  speed: 8
-  y: 0.04
+- src: fresh2/6
+  in: 37
+  out: 46.9
+  speed: 3.5
   fx: whoosh
   zoom: 1.36
-- src: fresh2/16
-  in: 30.75
-  out: 32.85
   y: 0.04
+- src: fresh2/6
+  in: 47
+  out: 48.8
   zoom: 1.36
+  y: 0.04
 - src: fresh1/12
   in: 0
   out: 2.6
@@ -63,114 +63,106 @@ shots:
   y: 0.62
   fx: slam
 - src: fresh1/3
-  in: 10.9
+  in: 10.3
   out: 13.5
   y: 0.62
 voice:
-- src: fresh2/16
-  in: 30.78
-  out: 32.7
-  at: 3.03
+- src: fresh2/6
+  in: 35.48
+  out: 37.7
+  at: 0.2
   mute_words: true
 - src: fresh1/12
   in: 7.42
   out: 8.85
-  at: 5.9
+  at: 5.43
   mute_words: true
 - src: fresh2/17
   in: 27.42
   out: 29.1
-  at: 8.2
+  at: 7.73
   mute_words: true
 - src: fresh2/11
   in: 43.45
   out: 46.3
-  at: 12.53
+  at: 12.07
   mute_words: true
 - src: fresh1/3
   in: 11.35
   out: 12.98
-  at: 20.38
+  at: 20.52
   mute_words: true
 notes:
-- at: 20.43
-  until: 22.53
+- at: 19.97
+  until: 22.67
   text: steal or trap? 👇
   size: 100
   y: 148
   fx: pop
 board:
-  y: 316
+  y: 324
   boxes:
   - n: 5
-    name: app $0.48
+    name: app $7.47
     steps:
     - - 0.0
-      - $4
-    - - 0.19
-      - $9
-    - - 0.56
-      - $11
-    - - 1.06
-      - $13
-    - - 1.31
+      - $1
+    - - 0.86
+      - $15
+    - - 1.14
       - $21
-    - - 1.69
-      - $25
-    - - 2.19
-      - $34
-    - - 2.31
-      - $38
-    - - 2.81
-      - $42
+    - - 1.43
+      - $51
+    - - 2.0
+      - $55
   - n: 4
     name: app $4.68
     steps:
-    - - 5.6
+    - - 5.13
       - $74
   - n: 3
     name: app $0.48
     steps:
-    - - 7.7
+    - - 7.23
       - $1
-    - - 7.99
+    - - 7.52
       - $40
-    - - 8.41
+    - - 7.95
       - $48
-    - - 8.63
+    - - 8.16
       - $62
-    - - 9.13
+    - - 8.66
       - $77
-    - - 9.7
+    - - 9.23
       - $87
-    - - 10.27
+    - - 9.8
       - $92
   - n: 2
     name: app $200
     steps:
-    - - 12.13
+    - - 11.67
       - $1
-    - - 12.23
+    - - 11.77
       - $340
-    - - 12.63
+    - - 12.17
       - $490
-    - - 13.1
+    - - 12.63
       - $630
-    - - 13.93
+    - - 13.47
       - $772
-    - - 14.63
+    - - 14.17
       - $822
-    - - 15.47
+    - - 15.0
       - $873
-    - - 16.07
+    - - 15.6
       - $903
   - n: 1
     name: app $4,954
     steps:
-    - - 18.13
+    - - 17.67
       - $940
 music:
   genre: phonk
   seed: 11
-  turn: 17.53
+  turn: 17.07
   gain: 0.8

@@ -1,0 +1,179 @@
+campaign: pokemon-clipping
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+id: pokemon-childhood
+title: 'POV: you threw these away as a kid 😭 #Shorts'
+caption: 'Five cards from back then and what people pay for them now. Which one did you have? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'nostalgia: everybody had one of these (form of ''MAN FINDS DREAM POKEMON CARD 21 YEARS LATER''), a ranking that climbs'
+headline:
+- 'POV: you threw these away as a kid 😭'
+- look what people pay *NOW*
+head_until: 18.7
+shots:
+- src: fresh2/20
+  in: 10
+  out: 22.4
+  speed: 6
+  fx: whoosh
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/20
+  in: 22.6
+  out: 24.2
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/2
+  in: 49
+  out: 94.8
+  speed: 18
+  fx: whoosh
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/2
+  in: 95.2
+  out: 96.6
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/8
+  in: 8
+  out: 71.5
+  speed: 24
+  fx: whoosh
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/8
+  in: 72
+  out: 73.4
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/4
+  in: 1
+  out: 78
+  speed: 40
+  fx: whoosh
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/4
+  in: 118
+  out: 148.5
+  speed: 40
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/4
+  in: 149.3
+  out: 150.7
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/1
+  in: 3
+  out: 74.5
+  speed: 24
+  fx: whoosh
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/1
+  in: 75.2
+  out: 78.2
+  zoom: 1.36
+  y: 0.04
+notes:
+- at: 18.7
+  until: 21.7
+  text: which one did you have? 👇
+  size: 92
+  y: 148
+  fx: pop
+board:
+  y: 324
+  boxes:
+  - n: 5
+    name: Jigglypuff
+    steps:
+    - - 0.0
+      - $1
+    - - 0.67
+      - $4
+    - - 1.0
+      - $11
+    - - 1.33
+      - $16
+    - - 1.67
+      - $22
+  - n: 4
+    name: Kangaskhan
+    steps:
+    - - 3.67
+      - $10
+    - - 3.89
+      - $18
+    - - 4.44
+      - $23
+    - - 4.67
+      - $32
+    - - 4.83
+      - $50
+    - - 5.06
+      - $81
+    - - 5.67
+      - $122
+  - n: 3
+    name: Ponyta
+    steps:
+    - - 7.6
+      - $1
+    - - 8.06
+      - $11
+    - - 8.27
+      - $44
+    - - 8.56
+      - $75
+    - - 8.85
+      - $105
+    - - 9.35
+      - $145
+    - - 9.81
+      - $185
+  - n: 2
+    name: Magikarp
+    steps:
+    - - 11.63
+      - $2
+    - - 11.76
+      - $205
+    - - 11.91
+      - $510
+    - - 12.33
+      - $600
+    - - 13.23
+      - $630
+    - - 13.57
+      - $650
+  - n: 1
+    name: Tyranitar
+    steps:
+    - - 15.73
+      - $105
+    - - 15.98
+      - $300
+    - - 16.52
+      - $390
+    - - 17.11
+      - $550
+    - - 17.32
+      - $720
+    - - 17.61
+      - $810
+    - - 18.27
+      - $870
+music:
+  genre: wonder
+  seed: 5
+  mode: major
+  turn: 15.73
+  gain: 1.0
