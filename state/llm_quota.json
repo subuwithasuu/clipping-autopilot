@@ -1,11 +1,4 @@
 {
- "2026-12-14": {
-  "gemini:ok": 29,
-  "groq:ok": 26,
-  "groq:429": 10,
-  "openrouter:429": 1,
-  "openrouter:ok": 2
- },
  "2026-12-16": {
   "groq:ok": 14,
   "groq:429": 8
@@ -104,5 +97,8 @@
   "openrouter:429": 5,
   "openrouter:fail": 1,
   "openrouter:ok": 5
+ },
+ "2026-12-31": {
+  "gemini:ok": 2
  }
 }

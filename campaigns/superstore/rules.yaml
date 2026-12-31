@@ -1,0 +1,56 @@
+campaign:
+  name: 'Superstore: Your Shop in One Link'
+  url: https://contentrewards.com/c/campaigns/5ad699cd-7aed-44f7-9b57-489fdd6e2628
+  joined_on: '2026-12-31'
+  approved_by_owner: true
+  topics:
+  - business
+  created_by: cr_helper rules (Gemini) - check once
+creator:
+  name: Superstore
+  about: Superstore is a free online shop that lives in one link. Sellers add their products, share supersto.re/their-name,
+    and every order arrives in their WhatsApp already written out — no app for buyers, 0% commission.
+  names:
+  - Superstore
+  - Supersto.re
+format:
+  allowed_layouts:
+  - speaker_full
+  - speaker_card
+  - pip
+  face_min_share: 0.55
+  notes: Show the order arriving in WhatsApp — that's the key moment. End with supersto.re.
+payout:
+  rate_per_1k_views_usd: 0
+  budget_total_usd: 1000
+  budget_left_usd: 1000
+  min_payout_usd: 10
+  max_payout_per_clip_usd: 10
+  pays_countries: []
+sources:
+  video_list: []
+  provided_files:
+  - WhatsApp Video 2026-09-12 at 12:05:52 pm.mp4
+  - DirectAdInsta.mp4
+  authorising_text: Per approved post $10.00
+platforms_allowed:
+- Instagram
+- YouTube
+workflow:
+  drafts_need_preapproval: true
+  submit_link_after_posting: true
+audience:
+  target: US / tier-1 viewers
+clip:
+  min_seconds: 15
+  max_seconds: 45
+  required_mentions: []
+  required_hashtags: []
+  caption_style: Add link in bio https://supersto.re
+  banned_styles: []
+  hook_styles_allowed:
+  - cold_open
+  - bold_line
+  - open_loop
+questions_for_owner:
+- Are there any source YouTube videos available for clipping, or should we use the provided mp4 files?

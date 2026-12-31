@@ -1,0 +1,61 @@
+campaign:
+  name: Ryleeex YouTube Campaign
+  url: https://contentrewards.com/c/campaigns/712b873b-e8ab-4006-a0d8-d70c110bf849
+  joined_on: '2026-12-31'
+  approved_by_owner: true
+  topics:
+  - personal-brand
+  created_by: cr_helper rules (Gemini) - check once
+creator:
+  name: Ryleeex
+  about: Content creator making ASMR videos.
+  names:
+  - Ryleeex
+  - ryleeex
+format:
+  allowed_layouts:
+  - speaker_full
+  face_min_share: 0.55
+  notes: Must be 5 to 8 minutes long (between 5:00 and 8:30). Horizontal 1080p (16:9) minimum, 320 kbps audio. Mix
+    at least 3-4 different scenarios into a themed compilation. Gentle 1-2 second crossfades between clips. Keep
+    slow pauses intact. Subtitles required.
+payout:
+  rate_per_1k_views_usd: 0
+  budget_total_usd: 1000
+  budget_left_usd: 819
+  min_payout_usd: 5
+  max_payout_per_clip_usd: 5
+  pays_countries: []
+sources:
+  video_list: []
+  provided_files:
+  - https://drive.google.com/drive/folders/11A4VY3XFHQijncZ-dwydKk6LeiRj8y2U
+  authorising_text: Post asmr compilation videos of ryleeex on YouTube .
+platforms_allowed:
+- YouTube
+workflow:
+  drafts_need_preapproval: false
+  submit_link_after_posting: true
+audience:
+  target: US / tier-1 viewers
+clip:
+  min_seconds: 300
+  max_seconds: 510
+  required_mentions:
+  - '@ryleeex'
+  required_hashtags: []
+  caption_style: 'Title must be 100% lowercase in format: [trigger] asmr compilation. Description must be 1-2 short
+    unique sentences about triggers and include plain text: (her OF is ryleeex).'
+  banned_styles:
+  - background music
+  - SFX
+  - loud cuts
+  - watermarks
+  - single re-uploads
+  hook_styles_allowed:
+  - cold_open
+  - bold_line
+  - open_loop
+questions_for_owner:
+- This campaign requires 5 to 8 minute horizontal (16:9) YouTube compilations rather than short vertical clips.
+  Can our pipeline produce long-form compilations?

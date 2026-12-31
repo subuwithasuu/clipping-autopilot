@@ -1,216 +1,135 @@
 {
- "read": "2026-12-29T11:46+00:00",
+ "read": "2026-12-31T11:46+00:00",
  "campaigns": {
-  "edf90ec0-6bcc-41ba-b97a-3d61fd421467": {
-   "name": "Bringing Extinct Animals Back to Life",
-   "brand": "ClipHaus",
-   "budget": 20000.0,
-   "spent": 4360.85,
-   "people": 57,
-   "approved_clips": 139,
-   "views": 5632430,
+  "90a254f2-0bb4-4ef0-9fab-0f75628f4433": {
+   "name": "Rods App Clipping",
+   "brand": "Rods",
+   "budget": 3000.0,
+   "spent": 0.0,
+   "people": 0,
+   "approved_clips": 0,
+   "views": 0,
    "pay": {
-    "instagram": [
-     1.0,
-     2.0,
-     200.0
-    ],
     "tiktok": [
      1.0,
-     2.0,
-     200.0
+     1.0,
+     400.0
+    ],
+    "instagram": [
+     1.0,
+     1.0,
+     400.0
     ],
     "youtube": [
      1.0,
-     2.0,
-     200.0
-    ],
-    "x": [
      1.0,
-     2.0,
-     200.0
+     400.0
+    ],
+    "facebook": [
+     1.0,
+     1.0,
+     400.0
     ]
    },
    "topics": [
-    "interview-podcast",
-    "entertainment",
-    "podcast"
+    "automotive",
+    "lifestyle"
    ],
    "apply": false,
-   "rules": "What if we could bring extinct animals back to life? 🦣🧬 Clip the most fascinating moments from scientists and animal experts exploring de-extinction, groundbreaking discoveries, wildlife conservation, and the future of bringing lost species back. Turn mind-blowing conversations into short clips!"
+   "rules": "Make short videos for Rods, the app that calls every corner before you reach it. We give you the clips, hook ideas and examples. You edit and post. $1 per 1,000 views. Up to $400 per video, per platform. No followers needed. Free to join. Fast support."
   },
-  "5bdc4837-a209-4f74-9ed0-ae10f2fbce19": {
-   "name": "Highstack Clipping Campaign",
-   "brand": "Highstack",
-   "budget": 1000.0,
-   "spent": 749.71,
-   "people": 83,
-   "approved_clips": 321,
-   "views": 312145,
+  "f912d8c8-5fed-4ef2-8b36-74714f93fc56": {
+   "name": "Kit Barrus",
+   "brand": "Beefcake Creates LLC",
+   "budget": 5000.0,
+   "spent": 65.83,
+   "people": 7,
+   "approved_clips": 9,
+   "views": 31024,
    "pay": {
     "tiktok": [
      2.0,
-     1.0,
+     5.0,
      200.0
     ],
     "instagram": [
      2.0,
-     1.0,
+     5.0,
      200.0
     ],
     "youtube": [
      2.0,
-     1.0,
-     200.0
-    ],
-    "x": [
-     2.0,
-     1.0,
+     5.0,
      200.0
     ],
     "facebook": [
      2.0,
-     1.0,
+     5.0,
      200.0
-    ]
-   },
-   "topics": [
-    "gambling"
-   ],
-   "apply": false,
-   "rules": "Clip stream VODs from the 6 different Highstack KICK Streamers Create viral, high-energy short-form clips promoting Highstack. Feature exciting gameplay, big wins, streamer reactions, entertaining moments and memorable highlights."
-  },
-  "19859ab5-057c-4cff-847c-93155c896827": {
-   "name": "The Chris Heyn Show Clipping",
-   "brand": "Chris Heyn Jr. Clipping",
-   "budget": 2500.0,
-   "spent": 1980.72,
-   "people": 141,
-   "approved_clips": 1948,
-   "views": 1482140,
-   "pay": {
-    "tiktok": [
-     1.5,
-     1.5,
-     300.0
-    ],
-    "instagram": [
-     1.5,
-     1.5,
-     300.0
-    ],
-    "youtube": [
-     1.5,
-     1.5,
-     300.0
-    ]
-   },
-   "topics": [
-    "podcast",
-    "entertainment"
-   ],
-   "apply": true,
-   "rules": "Clip the newest Chris Heyn Show episode. Find the best moments, make them engaging, and post on TikTok, Reels and Shorts. Get paid per view."
-  },
-  "f1b86935-38b6-438b-8ef7-c4934e8c137d": {
-   "name": "CSLand",
-   "brand": "CSLand",
-   "budget": 1000.0,
-   "spent": 615.35,
-   "people": 8,
-   "approved_clips": 30,
-   "views": 1892084,
-   "pay": {
-    "tiktok": [
-     1.5,
-     4.0,
-     100.0
-    ],
-    "instagram": [
-     1.5,
-     4.0,
-     100.0
-    ],
-    "youtube": [
-     1.5,
-     4.0,
-     100.0
-    ]
-   },
-   "topics": [
-    "gambling"
-   ],
-   "apply": false,
-   "rules": "Create English-language CS/CS2 content or edit clips from our supplied CSLand streams. Submission without provided streamers must include the provided CSLand banner, clearly visible. Random photos and content unrelated to Counter-Strike are not accepted."
-  },
-  "d19077f3-1249-4292-8cd8-efd0a01542bd": {
-   "name": "Mo Gawdat on AI & the Global South | $2/1K",
-   "brand": "Global Southing Podcast",
-   "budget": 1949.6,
-   "spent": 1185.35,
-   "people": 155,
-   "approved_clips": 266,
-   "views": 642975,
-   "pay": {
-    "instagram": [
-     2.0,
-     3.0,
-     200.0
-    ],
-    "youtube": [
-     2.0,
-     3.0,
-     200.0
-    ],
-    "tiktok": [
-     2.0,
-     3.0,
-     200.0
-    ]
-   },
-   "topics": [
-    "interview-podcast",
-    "entertainment",
-    "podcast"
-   ],
-   "apply": false,
-   "rules": "Clip the Global Southing Podcast episode with Mo Gawdat on AI and the future of the Global South. Vertical clips with captions on TikTok, Instagram or YouTube Shorts, Global Southing logo on screen the whole clip, and the @globalsouthing tag or the full episode link in the caption."
-  },
-  "3b30c572-c464-444d-9928-443a906c3f65": {
-   "name": "FR ZK Campagne Casino",
-   "brand": "ZK CLIPPING",
-   "budget": 1000.0,
-   "spent": 465.26,
-   "people": 6,
-   "approved_clips": 190,
-   "views": 206648,
-   "pay": {
-    "instagram": [
-     3.75,
-     3.75,
-     100.0
     ],
     "x": [
-     3.75,
-     3.75,
-     100.0
-    ],
-    "youtube": [
-     2.5,
-     2.5,
-     100.0
+     2.0,
+     5.0,
+     200.0
     ]
    },
    "topics": [
-    "casino",
-    "gambling"
+    "personal-brand"
    ],
-   "apply": true,
-   "rules": "Transforme le contenu casino de ZK en clips viraux et gagne 2$ pour chaque 1000 vues. Rejoins le serveur Discord pour devenir clipper."
+   "apply": false,
+   "rules": "Create viral edits of Kit Barrus (@kitthebeefcake)! We're looking for cinematic fan edits, funny moments, bold opinions, and fitness edits that showcase her looks, intelligence, humor, and confidence. Be creative, tag @kitthebeefcake, and keep content platform-safe Use any of her media appearances"
   },
-  "fc9839e0-1814-4fa8-aed5-e045d36c7b45": {
-   "name": "Vero 3 AI Video App | $1.25 / 1K Views",
-   "brand": "Vero 3",
+  "d8326de6-db71-44a8-a33b-5131d401863d": {
+   "name": "Anime Duels",
+   "brand": "BloxClips",
+   "budget": 1000.0,
+   "spent": 0.0,
+   "people": 0,
+   "approved_clips": 0,
+   "views": 0,
+   "pay": {
+    "tiktok": [
+     1.0,
+     1.0,
+     200.0
+    ],
+    "instagram": [
+     1.0,
+     1.0,
+     200.0
+    ],
+    "youtube": [
+     1.0,
+     2.5,
+     200.0
+    ]
+   },
+   "topics": [
+    "roblox",
+    "gaming"
+   ],
+   "apply": false,
+   "rules": "Make short videos with your own gameplay of Anime Duels, an upcoming Roblox anime fighting game with 1v1, 2v2 and free-for-all fights and flashy awakenings. Get viewers to join the Discord at discord.gg/infinityanime"
+  },
+  "6a032be8-8fc4-4643-bd5f-783a1f21b9c0": {
+   "name": "$2,650 Lacy World Record Pool Campaign",
+   "brand": "Reach",
+   "budget": 2650.0,
+   "spent": 0.0,
+   "people": 2,
+   "approved_clips": 2,
+   "views": 4232,
+   "pay": {},
+   "topics": [
+    "streamer",
+    "personal-brand"
+   ],
+   "apply": false,
+   "rules": "Clip Lacy and compete for the top spot! Turn Lacy's attempt at the world record for the most viewed TikTok into short-form content. Clip the the video itself and the reactions to it. Only the top 3 creators with the most total approved views, win."
+  },
+  "1b0e5b7a-13ab-48c7-9658-4cf741f2ae0a": {
+   "name": "DiMaggioVoss Clipping",
+   "brand": "DiMaggio Clips",
    "budget": 1500.0,
    "spent": 0.0,
    "people": 0,
@@ -218,471 +137,56 @@
    "views": 0,
    "pay": {
     "tiktok": [
-     1.25,
-     3.75,
-     250.0
-    ],
-    "instagram": [
-     1.25,
-     3.75,
-     250.0
-    ]
-   },
-   "topics": [
-    "app",
-    "technology"
-   ],
-   "apply": false,
-   "rules": "Make short, viral TikTok & Reels clips showing Vero 3 AI video effects (Talking Avatars, 3D Toy, Earth Zoom Out, AI Dance). Ready-to-edit before/after clips included for free. Fresh accounts and faceless pages welcome. Earn $1.25 per 1,000 verified views."
-  },
-  "8fefeeda-01f8-43bc-980a-af74e92952fa": {
-   "name": "ZenCreator UGC | AI Image & Video Tutorials",
-   "brand": "ZenCreator",
-   "budget": 1000.0,
-   "spent": 0.0,
-   "people": 0,
-   "approved_clips": 0,
-   "views": 0,
-   "pay": {
-    "tiktok": [
-     3.0,
-     5.0,
-     100.0
-    ],
-    "instagram": [
-     3.0,
-     5.0,
-     100.0
-    ],
-    "youtube": [
-     5.0,
-     5.0,
+     0.7,
+     1.0,
      150.0
     ],
-    "x": [
+    "instagram": [
+     0.8,
+     1.0,
+     150.0
+    ],
+    "youtube": [
+     0.5,
      2.0,
-     5.0,
-     75.0
+     150.0
     ]
    },
    "topics": [
-    "artificial-intelligence",
-    "technology"
+    "personal-brand"
    ],
    "apply": false,
-   "rules": "Show how you turn a prompt into an image and animate it in ZenCreator. Make an on-camera short, a faceless screen recording or a full YouTube tutorial. Keep every public demo non-explicit. Show the steps and your result."
+   "rules": "Get paid to clip content for DiMaggioVoss — a personal brand with content that's proven easy to go viral. Repost his clips across TikTok, Instagram, and YouTube using our approved formats to drive views and grow his reach."
   },
-  "3f3eb3ee-c242-4dc8-a25b-1563aa9b7017": {
-   "name": "pips.orbs.world | Free Games, Play Now",
-   "brand": "NXID",
+  "a1f55697-e8ba-47fa-9008-156f18da6133": {
+   "name": "Milevskate reach",
+   "brand": "Milevskate",
    "budget": 2000.0,
    "spent": 0.0,
    "people": 0,
    "approved_clips": 0,
    "views": 0,
-   "pay": {},
-   "topics": [
-    "gaming"
-   ],
-   "apply": false,
-   "rules": "Free browser games, no download. Go to pips.orbs.world, sign up, film yourself playing. On camera or faceless with voiceover. Captions required on every video. Watch the example videos in this campaign and match that format. Real gameplay only."
-  },
-  "027f8e38-8b9e-467a-967f-83aba816ce89": {
-   "name": "Xizzxy Clips",
-   "brand": "meow",
-   "budget": 1000.0,
-   "spent": 0.0,
-   "people": 0,
-   "approved_clips": 0,
-   "views": 0,
    "pay": {
-    "tiktok": [
-     0.2,
-     1.0,
-     100.0
-    ],
-    "instagram": [
-     0.2,
-     1.0,
-     100.0
-    ],
-    "youtube": [
-     0.1,
-     1.0,
-     100.0
-    ],
-    "x": [
-     0.1,
-     1.0,
-     100.0
-    ]
-   },
-   "topics": [
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "Make edits of Xizzxy or clip funny, viral moments from her Twitch streams. $0.20 per 1K approved views, 5K view minimum per video. Post on TikTok, IG Reels or YT Shorts, tag @xizzxy and tell viewers to follow her. Read the full guidelines (google doc) before posting."
-  },
-  "6a48403c-e909-4a85-acab-c76af509fcd6": {
-   "name": "Julzzess Edits",
-   "brand": "meow",
-   "budget": 1000.0,
-   "spent": 7.31,
-   "people": 5,
-   "approved_clips": 10,
-   "views": 34948,
-   "pay": {
-    "tiktok": [
-     0.2,
-     1.0,
-     100.0
-    ],
-    "instagram": [
-     0.2,
-     1.0,
-     100.0
-    ],
-    "youtube": [
-     0.2,
-     1.0,
-     100.0
-    ],
-    "x": [
-     0.2,
-     1.0,
-     100.0
-    ]
-   },
-   "topics": [
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "Make comparison, looksmaxxing and lookalike edits of Jules (@julzzess). $0.20 per 1K approved views, 5K view minimum per clip. Post on TikTok, IG Reels or YT Shorts, tag @julzzess and tell viewers to follow her. Read the full guidelines (Google Doc) before posting"
-  },
-  "204649e0-a930-4021-afa5-fa53671837fc": {
-   "name": "$4,000 Young Jonn \"Glass in the Air\" Campaign",
-   "brand": "ClippedIn",
-   "budget": 4000.0,
-   "spent": 0.0,
-   "people": 0,
-   "approved_clips": 0,
-   "views": 0,
-   "pay": {
-    "tiktok": [
-     1.0,
-     2.0,
-     150.0
-    ],
-    "instagram": [
-     1.0,
-     2.0,
-     150.0
-    ]
-   },
-   "topics": [
-    "music"
-   ],
-   "apply": false,
-   "rules": "Make New Year, celebration and winning edits to \"Glass in the Air\" by Young Jonn on TikTok and Instagram Reels. Official sound only, text hook on screen, \"Glass in the Air by Young Jonn\" in the caption. $1 per 1K views, up to $150 per clip. Full rules in the guidelines."
-  },
-  "664cc1b4-a1a3-41a1-b981-b7c1f869a03e": {
-   "name": "TerraGreen - Nature Pool Campaign (1 MONTH)",
-   "brand": "Clipping Culture",
-   "budget": 8000.0,
-   "spent": 0.0,
-   "people": 538,
-   "approved_clips": 4545,
-   "views": 39798412,
-   "pay": {},
-   "topics": [
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "Clip short moments from TerraGreen's long YouTube videos. One clear moment per post. Cut it down to the best part. Post to TikTok, Instagram Reels, and YouTube Shorts."
-  },
-  "ab601e43-9404-4375-8e1e-2b49db1aef26": {
-   "name": "Mumford & Sons / Chris Stapleton Live Performance",
-   "brand": "The Clip Ship",
-   "budget": 12431.0,
-   "spent": 8007.53,
-   "people": 119,
-   "approved_clips": 372,
-   "views": 3714295,
-   "pay": {
-    "tiktok": [
-     2.0,
-     3.0,
-     600.0
-    ],
     "instagram": [
      2.0,
-     3.0,
-     600.0
-    ],
-    "youtube": [
-     2.0,
-     3.0,
-     600.0
-    ]
-   },
-   "topics": [
-    "music"
-   ],
-   "apply": false,
-   "rules": "Clip the live performance of Mumford & Sons and Chris Stapleton from the approved folder. Every clip should show that this crossover sounds even better live."
-  },
-  "816157c7-7b7f-4970-9f5c-ef83e469189c": {
-   "name": "EDC DUSK TILL DAWN",
-   "brand": "Artist Influence",
-   "budget": 2000.0,
-   "spent": 1004.57,
-   "people": 13,
-   "approved_clips": 19,
-   "views": 899360,
-   "pay": {
-    "tiktok": [
-     1.0,
-     1.0,
-     150.0
-    ],
-    "instagram": [
-     1.0,
-     1.0,
-     150.0
-    ]
-   },
-   "topics": [
-    "music"
-   ],
-   "apply": false,
-   "rules": "Get paid per view to make EDC Las Vegas 2027 “Dusk Till Dawn” content on TikTok + IG. Earn $1 per 1K views. For the first time ever, EDC is a 12-day Las Vegas experience. The start of EDC's next chapter. Dusk May 14–16. Dawn May 21–23. Multiple Posts Allowed. Max Payout $200+"
-  },
-  "9994e5a7-0b76-4ff9-92ee-3d86a9640abf": {
-   "name": "$30,000 Lacy Pool Campaign",
-   "brand": "Reach",
-   "budget": 30000.0,
-   "spent": 0.0,
-   "people": 1931,
-   "approved_clips": 10205,
-   "views": 112818480,
-   "pay": {},
-   "topics": [
-    "streamer",
-    "personal-brand"
-   ],
-   "apply": false,
-   "rules": "Clip Lacy and get paid from the pool! This month's Lacy campaign runs across TikTok, Instagram Reels, YouTube Shorts and X. Read the Rules & Requirements: https://reachclipping.whop.site/brief/Vv9Z2oFFG0FCtPJY8ovUhXtY"
-  },
-  "f61f31ed-09bf-4394-8309-4533cbebcabe": {
-   "name": "$30,000 CORE Pool Campaign",
-   "brand": "Reach",
-   "budget": 30000.0,
-   "spent": 0.0,
-   "people": 1838,
-   "approved_clips": 14286,
-   "views": 272171961,
-   "pay": {},
-   "topics": [
-    "streamer",
-    "personal-brand"
-   ],
-   "apply": false,
-   "rules": "Get paid to clip the best/funniest moments from CORE content! ⬇️ https://x.com/thecoreboys https://www.instagram.com/createownruneverything https://www.tiktok.com/@core https://www.youtube.com/@createownruneverything"
-  },
-  "2cf93185-6bb3-4507-ae54-40c46aac0a33": {
-   "name": "$9,000 Jason Pool Campaign",
-   "brand": "Reach",
-   "budget": 9000.0,
-   "spent": 0.0,
-   "people": 1278,
-   "approved_clips": 10342,
-   "views": 156325358,
-   "pay": {},
-   "topics": [
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "Get paid to clip JasonTheWeen's content! https://www.youtube.com/@JasonTheWeenie twitch.tv/jasontheween tiktok.com/@jasontheween instagram.com/jasontheween"
-  },
-  "2950c5e8-e346-4494-9ebc-ed6665ff7b50": {
-   "name": "$10,000 o13 Sound Pool Campaign",
-   "brand": "ClippedIn",
-   "budget": 10000.0,
-   "spent": 8906.35,
-   "people": 32,
-   "approved_clips": 164,
-   "views": 25230478,
-   "pay": {
-    "tiktok": [
-     1.0,
-     2.0,
-     200.0
-    ],
-    "instagram": [
-     1.0,
-     2.0,
+     5.0,
      200.0
     ]
    },
    "topics": [
-    "music"
+    "lifestyle"
    ],
    "apply": false,
-   "rules": "o13 Sound Pool: 13 songs, one budget. Pick one song per clip and use its official sound, all other audio muted. Caption must include \"Song by Artist\". 60%+ Tier 1 audience. $1 CPM, up to $200 per clip. Full rules and the song list in the guidelines."
-  },
-  "de90f251-a49f-420d-af26-1da73ba09e8f": {
-   "name": "Clips Hablando - 1$ por cada 1000 visitas",
-   "brand": "Carlos Esparraga Clipping",
-   "budget": 10000.0,
-   "spent": 5296.79,
-   "people": 34,
-   "approved_clips": 174,
-   "views": 15437100,
-   "pay": {
-    "tiktok": [
-     0.3,
-     7.5,
-     50.0
-    ],
-    "instagram": [
-     1.0,
-     10.0,
-     100.0
-    ],
-    "youtube": [
-     0.25,
-     5.0,
-     35.0
-    ]
-   },
-   "topics": [
-    "personal-brand"
-   ],
-   "apply": true,
-   "rules": "Gana dinero clipeando a Carlos Esparraga."
-  },
-  "49df0005-b73e-4cc8-a49b-8c11ef072fa9": {
-   "name": "BOXABL \"The Deranged AI\"",
-   "brand": "Clip Farm",
-   "budget": 35000.0,
-   "spent": 32420.61,
-   "people": 70,
-   "approved_clips": 642,
-   "views": 25171502,
-   "pay": {
-    "tiktok": [
-     2.0,
-     5.0,
-     400.0
-    ],
-    "instagram": [
-     2.0,
-     5.0,
-     400.0
-    ],
-    "youtube": [
-     2.0,
-     5.0,
-     400.0
-    ],
-    "x": [
-     2.0,
-     5.0,
-     400.0
-    ],
-    "facebook": [
-     2.0,
-     5.0,
-     400.0
-    ]
-   },
-   "topics": [
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "Make funny AI videos starring BOXABL. Flying houses, celebrity cameos, the founders, pop culture, total chaos. The more deranged, the better. You have full creative freedom with two conditions: BOXABL is the star of the video, and everyone in it looks good."
-  },
-  "ed654eb8-7204-4e57-9a9d-e3c9f1f8a67d": {
-   "name": "Yugi $3,000 Pool Campaign",
-   "brand": "Reach",
-   "budget": 3000.0,
-   "spent": 0.0,
-   "people": 227,
-   "approved_clips": 2323,
-   "views": 23106011,
-   "pay": {},
-   "topics": [
-    "streamer",
-    "personal-brand"
-   ],
-   "apply": false,
-   "rules": "Content must be sourced from Yugi's livestreams and/or YouTube footage. https://www.twitch.tv/yugi2x https://www.youtube.com/@Yugi2xLive Rules & Requirements: https://reachclipping.com/Yugi Ending 4th of January."
-  },
-  "f83b0119-767b-4232-90fa-8468e4bdceba": {
-   "name": "Hop In The Cybertruck — ThatBoyDrew22",
-   "brand": "ClipNest",
-   "budget": 2000.0,
-   "spent": 1833.69,
-   "people": 21,
-   "approved_clips": 231,
-   "views": 17813370,
-   "pay": {
-    "tiktok": [
-     1.0,
-     15.0,
-     75.0
-    ],
-    "x": [
-     1.0,
-     15.0,
-     75.0
-    ],
-    "instagram": [
-     0.25,
-     15.0,
-     50.0
-    ]
-   },
-   "topics": [
-    "music"
-   ],
-   "apply": false,
-   "rules": "Create and post engaging short-form videos promoting ThatBoyDrew22's song \"Hop In The Cybertruck.\" Use movie edits, memes, dance and vibe edits, music edits, anime edits, and other creative formats to help push the song across social media."
-  },
-  "76ab0c80-c6c6-4ba1-a4fd-e9e48578dee4": {
-   "name": "Avengers: Doomsday Clipping Campaign",
-   "brand": "Placements",
-   "budget": 1250.0,
-   "spent": 1028.98,
-   "people": 11,
-   "approved_clips": 40,
-   "views": 15665800,
-   "pay": {
-    "tiktok": [
-     0.5,
-     2.0,
-     35.0
-    ],
-    "instagram": [
-     0.5,
-     2.0,
-     35.0
-    ]
-   },
-   "topics": [
-    "music"
-   ],
-   "apply": false,
-   "rules": "Create Avengers: Doomsday content with the required audo."
+   "rules": "We're boosting the reach of instagram account @milevskate. Luxury lifestyle, fashion, personal brand."
   },
   "d286059b-767b-4b53-a807-8a965c3b6fca": {
    "name": "TUCKER CARLSON CLIPPING",
    "brand": "ClipHaus",
    "budget": 5000.0,
-   "spent": 2036.25,
+   "spent": 3752.55,
    "people": 37,
-   "approved_clips": 95,
-   "views": 1978202,
+   "approved_clips": 133,
+   "views": 3605302,
    "pay": {
     "tiktok": [
      1.0,
@@ -710,10 +214,10 @@
    "name": "CrownCards (Easy clipping!)",
    "brand": "ClipMatrix",
    "budget": 1000.0,
-   "spent": 256.24,
-   "people": 35,
-   "approved_clips": 78,
-   "views": 101334,
+   "spent": 286.14,
+   "people": 37,
+   "approved_clips": 83,
+   "views": 112572,
    "pay": {
     "tiktok": [
      3.0,
@@ -741,10 +245,10 @@
    "name": "Groups Watcher",
    "brand": "Clip Mansion",
    "budget": 1000.0,
-   "spent": 174.97,
+   "spent": 184.26,
    "people": 67,
-   "approved_clips": 181,
-   "views": 50366,
+   "approved_clips": 180,
+   "views": 49897,
    "pay": {
     "tiktok": [
      4.0,
@@ -777,10 +281,10 @@
    "name": "ExoticLoot (Roblox)",
    "brand": "ClipMatrix",
    "budget": 1000.0,
-   "spent": 76.91,
-   "people": 60,
-   "approved_clips": 155,
-   "views": 62767,
+   "spent": 91.5,
+   "people": 61,
+   "approved_clips": 161,
+   "views": 71908,
    "pay": {
     "tiktok": [
      1.5,
@@ -809,10 +313,10 @@
    "name": "Swizztech - Vodka Only (Club Mix) | GTA VI, Party",
    "brand": "Artist Influence",
    "budget": 1050.0,
-   "spent": 18.95,
-   "people": 3,
-   "approved_clips": 3,
-   "views": 17575,
+   "spent": 181.45,
+   "people": 4,
+   "approved_clips": 4,
+   "views": 670386,
    "pay": {
     "tiktok": [
      1.0,
@@ -835,10 +339,10 @@
    "name": "Howard Lutnick Clipping",
    "brand": "ClipUp Official",
    "budget": 7000.0,
-   "spent": 3409.36,
-   "people": 51,
-   "approved_clips": 167,
-   "views": 2428484,
+   "spent": 4845.6,
+   "people": 70,
+   "approved_clips": 254,
+   "views": 3455837,
    "pay": {
     "instagram": [
      1.35,
@@ -856,10 +360,10 @@
    "name": "Sparkle: the G7X look + AI Retake in one tap",
    "brand": "Sparkle Photo Editor",
    "budget": 1000.0,
-   "spent": 519.15,
-   "people": 19,
-   "approved_clips": 62,
-   "views": 260774,
+   "spent": 663.87,
+   "people": 18,
+   "approved_clips": 64,
+   "views": 240671,
    "pay": {
     "tiktok": [
      2.0,
@@ -885,6 +389,21 @@
    "apply": false,
    "rules": "Sparkle offers camera filters, AI Retakes, and vintage photo restore. Post short videos showing off features (Retake recommended). For free Premium, send your Sparkle account email by Instagram DM to @sparkle.app or email Support@looksmaxify.me."
   },
+  "664cc1b4-a1a3-41a1-b981-b7c1f869a03e": {
+   "name": "TerraGreen - Nature Pool Campaign (1 MONTH)",
+   "brand": "Clipping Culture",
+   "budget": 8000.0,
+   "spent": 0.0,
+   "people": 604,
+   "approved_clips": 5211,
+   "views": 42235580,
+   "pay": {},
+   "topics": [
+    "entertainment"
+   ],
+   "apply": false,
+   "rules": "Clip short moments from TerraGreen's long YouTube videos. One clear moment per post. Cut it down to the best part. Post to TikTok, Instagram Reels, and YouTube Shorts."
+  },
   "72400b5a-845f-4120-8ddb-fa0ebd675f4e": {
    "name": "SKARS LYRIC CLIPPING CAMPAIGN",
    "brand": "Clip Time",
@@ -892,33 +411,64 @@
    "spent": 0.0,
    "people": 14,
    "approved_clips": 19,
-   "views": 4352,
+   "views": 4432,
    "pay": {
     "tiktok": [
-     0.75,
+     1.0,
      5.0,
-     150.0
+     75.0
     ],
     "instagram": [
-     0.75,
+     1.0,
      5.0,
-     150.0
+     75.0
     ]
    },
    "topics": [
     "music"
    ],
    "apply": false,
-   "rules": "Join the Skars lyric campaign! Turn his music into captivating lyric edits, share them across social media, and get paid for the views you generate. 0.75$- 1000views"
+   "rules": "Join the Skars lyric campaign! Turn his music into captivating lyric edits, share them across social media, and get paid for the views you generate. 1 $- 1000views"
+  },
+  "eaa90991-b29d-4713-9985-92e2f5b72912": {
+   "name": "pips.orbs.world | Free Games, Play Now",
+   "brand": "NXID",
+   "budget": 2000.0,
+   "spent": 5.2,
+   "people": 4,
+   "approved_clips": 4,
+   "views": 3786,
+   "pay": {
+    "tiktok": [
+     1.5,
+     1.0,
+     100.0
+    ],
+    "instagram": [
+     1.5,
+     1.0,
+     100.0
+    ],
+    "youtube": [
+     1.5,
+     1.0,
+     100.0
+    ]
+   },
+   "topics": [
+    "gaming"
+   ],
+   "apply": false,
+   "rules": "Make short videos of yourself playing Pips, a free browser arcade. Dozens of original games, no download, instant play. Show real gameplay and say Pips. Face or faceless with voiceover. Play: https://pips.orbs.world/?utm_source=whop&utm_medium=ugc&utm_campaign=whop01&audience=brief"
   },
   "66e35ada-546a-4fb6-be9e-9974798c03f3": {
    "name": "Countdown NYE '26 | Repository Edits + Reposts",
    "brand": "Artist Influence",
    "budget": 2000.0,
-   "spent": 504.02,
+   "spent": 506.04,
    "people": 13,
    "approved_clips": 21,
-   "views": 471963,
+   "views": 474282,
    "pay": {
     "tiktok": [
      1.0,
@@ -941,10 +491,10 @@
    "name": "Jamie Jones x Emmanuel Jal - Shawang | Live Footag",
    "brand": "Artist Influence",
    "budget": 1150.0,
-   "spent": 82.49,
-   "people": 39,
-   "approved_clips": 66,
-   "views": 81112,
+   "spent": 88.75,
+   "people": 43,
+   "approved_clips": 72,
+   "views": 87605,
    "pay": {
     "tiktok": [
      1.0,
@@ -968,40 +518,14 @@
    "apply": false,
    "rules": "Get paid per view to clip Jamie Jones x Emmanuel Jal's \"Shawang\" on TikTok, IG Reels & YT Shorts. Official live footage from Jamie's world tour: land the chant as the crowd goes up. Performance, quotes, on the road, Track ID & collab edits. Read brief below."
   },
-  "508cacc7-530a-42f5-95b4-9b9c59488cbc": {
-   "name": "Will Clarke - Dance With Me | Drive Edits + Repost",
-   "brand": "Artist Influence",
-   "budget": 1150.0,
-   "spent": 242.05,
-   "people": 3,
-   "approved_clips": 4,
-   "views": 224166,
-   "pay": {
-    "tiktok": [
-     1.0,
-     1.0,
-     150.0
-    ],
-    "instagram": [
-     1.0,
-     1.0,
-     150.0
-    ]
-   },
-   "topics": [
-    "music"
-   ],
-   "apply": false,
-   "rules": "Get paid per view to clip Will Clarke's \"Dance With Me\" on TikTok. Make high-energy edits from the official content repository, or rework and repost edits from our edit repo. Hook in 2s, biggest moment on the drop. Tag @djwillclarke. Multiple posts allowed. Read brief below. Max Payout $200+"
-  },
   "d2faac69-c6a1-45e9-9c12-6e31055a700d": {
    "name": "DJMIAMI - Vive Bonito | Beach/Lyric/Spanish Edits",
    "brand": "Artist Influence",
    "budget": 1100.0,
-   "spent": 91.97,
+   "spent": 106.98,
    "people": 8,
-   "approved_clips": 11,
-   "views": 87521,
+   "approved_clips": 12,
+   "views": 102226,
    "pay": {
     "tiktok": [
      1.0,
@@ -1020,14 +544,71 @@
    "apply": false,
    "rules": "Get paid per view to clip DJMIAMI's \"Vive Bonito\" on TikTok. Spanish quote & buenos días posts, line-by-line lyric videos, and beach/travel lifestyle edits with \"Vive bonito\" on screen. Sunset vibes, warm and shareable. Multiple posts allowed. Read brief below. Max Payout $200+"
   },
+  "508cacc7-530a-42f5-95b4-9b9c59488cbc": {
+   "name": "Will Clarke - Dance With Me | Drive Edits + Repost",
+   "brand": "Artist Influence",
+   "budget": 1150.0,
+   "spent": 258.37,
+   "people": 2,
+   "approved_clips": 2,
+   "views": 158886,
+   "pay": {
+    "tiktok": [
+     1.0,
+     1.0,
+     150.0
+    ],
+    "instagram": [
+     1.0,
+     1.0,
+     150.0
+    ]
+   },
+   "topics": [
+    "music"
+   ],
+   "apply": false,
+   "rules": "Get paid per view to clip Will Clarke's \"Dance With Me\" on TikTok. Make high-energy edits from the official content repository, or rework and repost edits from our edit repo. Hook in 2s, biggest moment on the drop. Tag @djwillclarke. Multiple posts allowed. Read brief below. Max Payout $200+"
+  },
+  "1db63081-715e-4e04-9b11-fbc1d4e8e700": {
+   "name": "Basic Clipping",
+   "brand": "BloxClips",
+   "budget": 268400.35,
+   "spent": 266102.51,
+   "people": 4313,
+   "approved_clips": 36429,
+   "views": 360023681,
+   "pay": {
+    "tiktok": [
+     1.0,
+     1.0,
+     1000.0
+    ],
+    "instagram": [
+     1.0,
+     1.0,
+     1000.0
+    ],
+    "youtube": [
+     0.5,
+     1.0,
+     500.0
+    ]
+   },
+   "topics": [
+    "technology"
+   ],
+   "apply": false,
+   "rules": "Clip provided ForgeGUI footage into short-form content and get paid for the views you generate. ForgeGUI is an AI tool that helps Roblox developers create GUIs, models, thumbnails, scripts, and more."
+  },
   "20d56579-a0c2-46dd-96d3-3f68df810602": {
    "name": "Modo Rips Clipping",
    "brand": "Clip Farm",
    "budget": 120000.0,
-   "spent": 3628.73,
-   "people": 237,
-   "approved_clips": 397,
-   "views": 2250609,
+   "spent": 4337.35,
+   "people": 258,
+   "approved_clips": 462,
+   "views": 2686211,
    "pay": {
     "tiktok": [
      1.5,
@@ -1051,62 +632,14 @@
    "apply": false,
    "rules": "Modo Rips is a new app from Modo. You open packs to pull cards and prizes. We made a video. People dressed as Pikachu rip cards in a movie theater. Clip the best pulls and the big hype. You earn money for every view."
   },
-  "1a35fd13-ae5b-4dbe-b7b6-bc5398ac6a9b": {
-   "name": "Lindsey Stirling [8631]",
-   "brand": "TikCut",
-   "budget": 1000.0,
-   "spent": 513.36,
-   "people": 46,
-   "approved_clips": 49,
-   "views": 468394,
-   "pay": {
-    "tiktok": [
-     1.0,
-     1.0,
-     100.0
-    ]
-   },
-   "topics": [
-    "music"
-   ],
-   "apply": false,
-   "rules": "Clippers will post TikTok videos from the content folder provided set to the official audio. Mute the clip and use the tiktok audio link provided."
-  },
-  "8b5b59b6-2171-4353-a148-f8b52c4b0dba": {
-   "name": "Terror on Tubi Clipping",
-   "brand": "ClipLaunch",
-   "budget": 7500.0,
-   "spent": 6145.56,
-   "people": 213,
-   "approved_clips": 416,
-   "views": 5238421,
-   "pay": {
-    "tiktok": [
-     1.0,
-     2.0,
-     300.0
-    ],
-    "instagram": [
-     1.0,
-     2.0,
-     300.0
-    ]
-   },
-   "topics": [
-    "movie-tv-show",
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips that create buzz and get viewers to stream free on Tubi."
-  },
   "9e1b1db7-348a-4818-897e-3baf9590a71e": {
    "name": "GTA 6 x Foltyn",
    "brand": "Clipping Hall of Fame",
    "budget": 4500.0,
-   "spent": 1353.25,
-   "people": 21,
-   "approved_clips": 28,
-   "views": 839276,
+   "spent": 2557.86,
+   "people": 30,
+   "approved_clips": 44,
+   "views": 1605811,
    "pay": {
     "tiktok": [
      1.5,
@@ -1125,28 +658,107 @@
    "apply": false,
    "rules": "Clip any Foltyn GTA 6 video and get paid!"
   },
+  "9994e5a7-0b76-4ff9-92ee-3d86a9640abf": {
+   "name": "$30,000 Lacy Pool Campaign",
+   "brand": "Reach",
+   "budget": 30000.0,
+   "spent": 0.0,
+   "people": 2498,
+   "approved_clips": 14978,
+   "views": 193759995,
+   "pay": {},
+   "topics": [
+    "streamer",
+    "personal-brand"
+   ],
+   "apply": false,
+   "rules": "Clip Lacy and get paid from the pool! This month's Lacy campaign runs across TikTok, Instagram Reels, YouTube Shorts and X. Read the Rules & Requirements: https://reachclipping.whop.site/brief/Vv9Z2oFFG0FCtPJY8ovUhXtY"
+  },
+  "1a35fd13-ae5b-4dbe-b7b6-bc5398ac6a9b": {
+   "name": "Lindsey Stirling [8631]",
+   "brand": "TikCut",
+   "budget": 1000.0,
+   "spent": 476.67,
+   "people": 44,
+   "approved_clips": 47,
+   "views": 435055,
+   "pay": {
+    "tiktok": [
+     1.0,
+     1.0,
+     100.0
+    ]
+   },
+   "topics": [
+    "music"
+   ],
+   "apply": false,
+   "rules": "Clippers will post TikTok videos from the content folder provided set to the official audio. Mute the clip and use the tiktok audio link provided."
+  },
+  "8b5b59b6-2171-4353-a148-f8b52c4b0dba": {
+   "name": "Terror on Tubi Clipping",
+   "brand": "ClipLaunch",
+   "budget": 7500.0,
+   "spent": 6795.09,
+   "people": 219,
+   "approved_clips": 472,
+   "views": 5607339,
+   "pay": {
+    "tiktok": [
+     3.0,
+     6.0,
+     200.0
+    ],
+    "instagram": [
+     3.0,
+     6.0,
+     200.0
+    ]
+   },
+   "topics": [
+    "movie-tv-show",
+    "entertainment"
+   ],
+   "apply": false,
+   "rules": "This holiday season, Tubi is putting a horror twist on Christmas cheer with Tubi Live: Terror on Tubi, a live event where festive carolers aren't quite what they seem. Your mission is to turn the event footage into short, entertaining clips that create buzz and get viewers to stream free on Tubi."
+  },
+  "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738": {
+   "name": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
+   "brand": "Clipping Culture",
+   "budget": 46167.72,
+   "spent": 12401.9,
+   "people": 433,
+   "approved_clips": 1601,
+   "views": 9554399,
+   "pay": {},
+   "topics": [
+    "entertainment"
+   ],
+   "apply": false,
+   "rules": "Clip the best moments from the new Minami Story Trailer. Post to TikTok, Instagram, and YouTube Shorts."
+  },
   "5e1554aa-c435-4ae9-8430-7f251f60bc13": {
    "name": "My Mini Pregnant Doll V5 Clipping",
    "brand": "Clip Influence",
    "budget": 30000.0,
-   "spent": 5152.77,
-   "people": 41,
-   "approved_clips": 220,
-   "views": 5765754,
+   "spent": 15751.95,
+   "people": 134,
+   "approved_clips": 919,
+   "views": 16336481,
    "pay": {
     "tiktok": [
-     1.15,
-     1.15,
+     1.0,
+     1.1,
      500.0
     ],
     "instagram": [
-     1.15,
-     1.15,
+     1.0,
+     1.1,
      500.0
     ],
     "youtube": [
      1.0,
-     2.0,
+     2.5,
      500.0
     ]
    },
@@ -1156,55 +768,52 @@
    "apply": false,
    "rules": "Earn $1.15 per 1,000 verified views creating viral content for My Mini Pregnant Doll V5! Turn the doll into a character through pregnancy reveals, funny POVs, memes, baby-name debates, gender reveals, and doll drama."
   },
-  "2eae3b20-87f5-4fa2-9bc3-0c2bb62facc5": {
-   "name": "WatchMeWin Clipping",
-   "brand": "WMW CLIPPING",
-   "budget": 47196.0,
-   "spent": 46761.79,
-   "people": 206,
-   "approved_clips": 12720,
-   "views": 92376462,
+  "edf90ec0-6bcc-41ba-b97a-3d61fd421467": {
+   "name": "Bringing Extinct Animals Back to Life",
+   "brand": "ClipHaus",
+   "budget": 20000.0,
+   "spent": 13806.43,
+   "people": 129,
+   "approved_clips": 413,
+   "views": 17075036,
    "pay": {
     "instagram": [
-     0.8,
+     0.5,
      2.0,
-     50.0
+     200.0
     ],
     "tiktok": [
      0.5,
      2.0,
-     50.0
+     200.0
+    ],
+    "youtube": [
+     0.5,
+     2.0,
+     200.0
+    ],
+    "x": [
+     0.5,
+     2.0,
+     200.0
     ]
    },
    "topics": [
-    "entertainment"
+    "interview-podcast",
+    "entertainment",
+    "podcast"
    ],
    "apply": false,
-   "rules": "Clippo un nopelni 🎬💸"
-  },
-  "aa0b3e29-0080-42c8-9e0d-a1cce1d3a738": {
-   "name": "SEGA - STRANGER THAN HEAVEN Minami Story Trailer",
-   "brand": "Clipping Culture",
-   "budget": 46167.72,
-   "spent": 10734.06,
-   "people": 378,
-   "approved_clips": 1357,
-   "views": 9087937,
-   "pay": {},
-   "topics": [
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "Clip the best moments from the new Minami Story Trailer. Post to TikTok, Instagram, and YouTube Shorts."
+   "rules": "What if we could bring extinct animals back to life? 🦣🧬 Clip the most fascinating moments from scientists and animal experts exploring de-extinction, groundbreaking discoveries, wildlife conservation, and the future of bringing lost species back. Turn mind-blowing conversations into short clips!"
   },
   "97fc912b-9c74-4b32-91cf-6e944f87f878": {
    "name": "Cloud Girl Movie Clipping",
    "brand": "Eclipse",
-   "budget": 27333.24,
-   "spent": 16942.86,
-   "people": 173,
-   "approved_clips": 385,
-   "views": 11156883,
+   "budget": 37333.24,
+   "spent": 25946.04,
+   "people": 232,
+   "approved_clips": 562,
+   "views": 15899275,
    "pay": {
     "tiktok": [
      5.0,
@@ -1223,14 +832,45 @@
    "apply": false,
    "rules": "Clip the new animated movie Cloud Girl, in theaters January 8, 2027. The trailer, film clips, Faith Delaney's song and the making of are all in our Google Drive. React, trim and share, put #CloudGirl in your caption, and earn based on views."
   },
+  "736e22e1-bc63-4ff7-b6d2-679db5414744": {
+   "name": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
+   "brand": "ClipHaus",
+   "budget": 10000.0,
+   "spent": 4176.65,
+   "people": 68,
+   "approved_clips": 121,
+   "views": 3725999,
+   "pay": {
+    "tiktok": [
+     1.0,
+     1.5,
+     150.0
+    ],
+    "instagram": [
+     1.0,
+     1.5,
+     150.0
+    ],
+    "youtube": [
+     1.0,
+     1.5,
+     150.0
+    ]
+   },
+   "topics": [
+    "gaming"
+   ],
+   "apply": false,
+   "rules": "Create entertaining League of Legends clips featuring Coinbase’s Mundo Dodgeball challenge! Turn hilarious creator reactions, insane dodges, competitive moments and unexpected plays into viral gaming edits."
+  },
   "0afd04db-e183-4411-9957-0b890ef272b5": {
    "name": "Call of Duty MW4 عربي V2",
    "brand": "Arabic Clipping",
    "budget": 26300.0,
-   "spent": 19216.72,
+   "spent": 19646.68,
    "people": 147,
-   "approved_clips": 1316,
-   "views": 18300499,
+   "approved_clips": 1344,
+   "views": 19116307,
    "pay": {
     "tiktok": [
      0.8,
@@ -1254,55 +894,14 @@
    "apply": false,
    "rules": "🔥 Call of Duty MW4 انضم إلى حملة كليبينغ انشر مقاطع قصيرة عن اللعبة على حساباتك، واحصل على أرباح حسب عدد المشاهدات المحتوى جاهز عليك ان تقص و تنزل فقط"
   },
-  "86842687-ba2b-4638-a024-995dcf3d25a3": {
-   "name": "Michael Sartain's Clipping Army",
-   "brand": "Michael Sartain's Clipper Army",
-   "budget": 26000.0,
-   "spent": 25660.88,
-   "people": 40,
-   "approved_clips": 202,
-   "views": 16112859,
-   "pay": {
-    "tiktok": [
-     1.0,
-     10.0,
-     100.0
-    ],
-    "x": [
-     1.0,
-     10.0,
-     100.0
-    ],
-    "instagram": [
-     2.0,
-     19.0,
-     200.0
-    ],
-    "youtube": [
-     1.5,
-     15.0,
-     100.0
-    ],
-    "facebook": [
-     2.0,
-     19.0,
-     200.0
-    ]
-   },
-   "topics": [
-    "personal-brand"
-   ],
-   "apply": false,
-   "rules": "Please check the link for GUIDELINES to submit, all of the details are included there, including a link to our clipping chat."
-  },
   "18496202-6029-4a29-a44c-9fc33678fcb9": {
    "name": "Call of Duty MW4 (en Français)",
    "brand": "French Clipping",
    "budget": 23000.0,
-   "spent": 19793.82,
+   "spent": 19872.53,
    "people": 98,
-   "approved_clips": 2249,
-   "views": 11437067,
+   "approved_clips": 2266,
+   "views": 11508137,
    "pay": {
     "tiktok": [
      1.0,
@@ -1326,50 +925,45 @@
    "apply": false,
    "rules": "Rejoins la campagne de clipping française officielle de Call of Duty MW4🔥 Poste des clips sur MW4, et gagne de l'argent 💸"
   },
-  "7ea48b1f-51f6-485c-86ce-665fe92a4125": {
-   "name": "Scott Leonard YouTube",
-   "brand": "Scott Leonard",
-   "budget": 1000.0,
-   "spent": 534.41,
-   "people": 61,
-   "approved_clips": 112,
-   "views": 711565,
+  "de90f251-a49f-420d-af26-1da73ba09e8f": {
+   "name": "Clips Hablando - 1$ por cada 1000 visitas",
+   "brand": "Carlos Esparraga Clipping",
+   "budget": 10000.0,
+   "spent": 7690.53,
+   "people": 41,
+   "approved_clips": 261,
+   "views": 23571544,
    "pay": {
     "tiktok": [
-     0.5,
-     10.0,
-     100.0
+     0.3,
+     7.5,
+     50.0
     ],
     "instagram": [
-     0.5,
+     1.0,
      10.0,
      100.0
     ],
     "youtube": [
-     1.25,
-     10.0,
-     200.0
-    ],
-    "facebook": [
-     1.0,
-     10.0,
-     100.0
+     0.25,
+     5.0,
+     35.0
     ]
    },
    "topics": [
     "personal-brand"
    ],
-   "apply": false,
-   "rules": "Create short-form clips from Scott Leonard's YouTube channel. Find moments on motivation, mindset, personal growth, business, and commentary. Make engaging standalone clips for TikTok, Instagram, YouTube, X, and Facebook. Where possible, promote donelosing.com or show it as small on-screen text."
+   "apply": true,
+   "rules": "Gana dinero clipeando a Carlos Esparraga."
   },
   "0ac1cf8c-9b76-4ae4-843a-bc81b4797440": {
    "name": "Listable Slideshows",
    "brand": "Distributed",
    "budget": 20000.0,
-   "spent": 4656.26,
-   "people": 382,
-   "approved_clips": 5023,
-   "views": 6954824,
+   "spent": 5130.56,
+   "people": 400,
+   "approved_clips": 5386,
+   "views": 7782119,
    "pay": {
     "tiktok": [
      1.0,
@@ -1387,10 +981,10 @@
    "name": "Split-Screen UGC [English]",
    "brand": "Content Rewards",
    "budget": 18000.0,
-   "spent": 14259.11,
+   "spent": 14263.58,
    "people": 76,
-   "approved_clips": 499,
-   "views": 2512953,
+   "approved_clips": 500,
+   "views": 2514443,
    "pay": {
     "youtube": [
      1.5,
@@ -1417,55 +1011,14 @@
    "apply": false,
    "rules": "Post UGC for Content Rewards, and get paid $3 per 1k views. This is for English content that targets tier 1 audience."
   },
-  "89b82659-6fa2-42b8-8b91-37184ecb9171": {
-   "name": "Repost ALLIN Show Clips",
-   "brand": "Allin Show",
-   "budget": 2000.0,
-   "spent": 1709.35,
-   "people": 204,
-   "approved_clips": 441,
-   "views": 1581398,
-   "pay": {
-    "tiktok": [
-     1.0,
-     2.0,
-     100.0
-    ],
-    "instagram": [
-     1.0,
-     2.0,
-     100.0
-    ],
-    "youtube": [
-     1.0,
-     2.0,
-     100.0
-    ],
-    "x": [
-     1.0,
-     2.0,
-     100.0
-    ],
-    "facebook": [
-     1.0,
-     2.0,
-     100.0
-    ]
-   },
-   "topics": [
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "Repost ready-made ALLIN Show clips and get paid $1.00 per 1,000 views. No filming or editing needed. Grab any clip from our folder, post it on your TikTok, Instagram, YouTube or X with the kick.com/allinshow link in caption. Pays from 2,000 views, up to $100.00 per clip."
-  },
   "2549ea0b-bead-4e60-aeab-78c351446dfc": {
    "name": "Ziggy [Viral Slideshows]",
    "brand": "Bounty",
    "budget": 15000.0,
-   "spent": 7934.57,
-   "people": 63,
-   "approved_clips": 391,
-   "views": 9085693,
+   "spent": 9007.22,
+   "people": 70,
+   "approved_clips": 449,
+   "views": 10323362,
    "pay": {
     "tiktok": [
      1.0,
@@ -1480,14 +1033,71 @@
    "apply": false,
    "rules": "Make TikTok slideshows that get people curious about learning sign language and send them to Ziggy, the ASL learning app. Slideshows only, no videos. Pick one of our two formats and post from a dedicated account. Only use signs from the official Ziggy app. Read the full guidelines before posting."
   },
+  "ab601e43-9404-4375-8e1e-2b49db1aef26": {
+   "name": "Mumford & Sons / Chris Stapleton Live Performance",
+   "brand": "The Clip Ship",
+   "budget": 12431.0,
+   "spent": 9590.53,
+   "people": 128,
+   "approved_clips": 414,
+   "views": 4410089,
+   "pay": {
+    "tiktok": [
+     2.0,
+     3.0,
+     600.0
+    ],
+    "instagram": [
+     2.0,
+     3.0,
+     600.0
+    ],
+    "youtube": [
+     2.0,
+     3.0,
+     600.0
+    ]
+   },
+   "topics": [
+    "music"
+   ],
+   "apply": false,
+   "rules": "Clip the live performance of Mumford & Sons and Chris Stapleton from the approved folder. Every clip should show that this crossover sounds even better live."
+  },
+  "2950c5e8-e346-4494-9ebc-ed6665ff7b50": {
+   "name": "$10,000 o13 Sound Pool Campaign",
+   "brand": "ClippedIn",
+   "budget": 10000.0,
+   "spent": 9131.03,
+   "people": 31,
+   "approved_clips": 147,
+   "views": 28575658,
+   "pay": {
+    "tiktok": [
+     1.0,
+     2.0,
+     200.0
+    ],
+    "instagram": [
+     1.0,
+     2.0,
+     200.0
+    ]
+   },
+   "topics": [
+    "music"
+   ],
+   "apply": false,
+   "rules": "o13 Sound Pool: 13 songs, one budget. Pick one song per clip and use its official sound, all other audio muted. Caption must include \"Song by Artist\". 60%+ Tier 1 audience. $1 CPM, up to $200 per clip. Full rules and the song list in the guidelines."
+  },
   "488d8a64-6c64-446d-8038-b74001934705": {
    "name": "Mad Honey Hunters of the Himalayas – Clips",
    "brand": "NM Trade Company BV",
    "budget": 11500.0,
-   "spent": 8723.23,
-   "people": 88,
-   "approved_clips": 303,
-   "views": 2960960,
+   "spent": 8850.42,
+   "people": 94,
+   "approved_clips": 321,
+   "views": 3118110,
    "pay": {
     "tiktok": [
      1.5,
@@ -1527,10 +1137,10 @@
    "name": "Eneba - Never Pay Full Price for Games",
    "brand": "Eneba",
    "budget": 10100.77,
-   "spent": 5876.37,
+   "spent": 5877.06,
    "people": 60,
    "approved_clips": 260,
-   "views": 2487798,
+   "views": 2492328,
    "pay": {
     "tiktok": [
      2.5,
@@ -1554,57 +1164,77 @@
    "apply": false,
    "rules": "Make original short-form videos that send gamers to ne.ba/clip. Use code CLIP for 5% off games, gift cars and PSN/Xbox top-ups on Eneba. Post on TikTok, Reels or Shorts. Include #Ad. Read the full brief and rues before posting."
   },
-  "acfaab94-d1ca-4ed0-9834-7d69b5a4cb4b": {
-   "name": "GLP-1 Animation Clipping • $3 CPM",
-   "brand": "CoreAge Rx",
-   "budget": 6250.0,
-   "spent": 6040.74,
-   "people": 55,
-   "approved_clips": 200,
-   "views": 1492425,
+  "796d5d55-c4ae-4172-9670-4afd85668a4d": {
+   "name": "Clip Rex Orange County, No Comfort + North West",
+   "brand": "D&S Distribution & Seeding",
+   "budget": 10000.0,
+   "spent": 9022.72,
+   "people": 120,
+   "approved_clips": 802,
+   "views": 15680165,
    "pay": {
     "tiktok": [
-     3.0,
-     3.0,
-     300.0
+     1.0,
+     2.0,
+     100.0
     ],
     "instagram": [
-     3.0,
-     3.0,
-     300.0
+     1.0,
+     2.0,
+     100.0
     ],
     "youtube": [
-     3.0,
-     3.0,
-     300.0
+     1.0,
+     2.0,
+     100.0
     ],
     "x": [
-     3.0,
-     3.0,
-     300.0
-    ],
-    "facebook": [
-     3.0,
-     3.0,
-     300.0
+     1.0,
+     2.0,
+     100.0
     ]
    },
    "topics": [
-    "weight-loss",
-    "health",
-    "health-wellness"
+    "hip-hop-rap",
+    "music"
    ],
    "apply": false,
-   "rules": "Earn easy money posting GLP-1 weight loss content to TikTok, Instagram Reels, and YouTube Shorts. Edit our source footage, create your own content, or mix our b-roll into your edits. Strong hooks, relatable storytelling, real-feeling transformation content."
+   "rules": "Clip the newest Call It A Day: Rex Orange County (just dropped, clip this first). Also open: Nepal on No Comfort Detours, plus one proven winner, North West on Call It A Day. TikTok, Reels, Shorts and X. $1 per 1K views, up to $100 a clip."
+  },
+  "40046522-56d9-45ad-9198-faea8eca90c6": {
+   "name": "GTA 6 Music Clipping Campaign",
+   "brand": "Placements",
+   "budget": 7850.69,
+   "spent": 7308.22,
+   "people": 42,
+   "approved_clips": 285,
+   "views": 97032586,
+   "pay": {
+    "tiktok": [
+     0.5,
+     2.0,
+     36.0
+    ],
+    "instagram": [
+     0.5,
+     2.0,
+     36.0
+    ]
+   },
+   "topics": [
+    "music"
+   ],
+   "apply": false,
+   "rules": "Create GTA 6 themed content using specified audio."
   },
   "c9617009-53cb-4885-8ffc-b655f7c128b3": {
    "name": "TradeLens [SLIDESHOWS]",
    "brand": "Reachify",
    "budget": 6000.0,
-   "spent": 3253.35,
+   "spent": 3259.92,
    "people": 35,
-   "approved_clips": 445,
-   "views": 2460093,
+   "approved_clips": 446,
+   "views": 2464755,
    "pay": {
     "tiktok": [
      1.25,
@@ -1619,46 +1249,14 @@
    "apply": false,
    "rules": "Create tiktok slideshows about the tradelens app following the guidelines"
   },
-  "27373fdf-e0f4-436e-a420-1102914639f4": {
-   "name": "Stylit AI Outfit App | Up to $1,000 per Video",
-   "brand": "Gorka Studio",
-   "budget": 4949.89,
-   "spent": 2954.15,
-   "people": 38,
-   "approved_clips": 60,
-   "views": 912244,
-   "pay": {
-    "tiktok": [
-     3.0,
-     3.0,
-     1000.0
-    ],
-    "instagram": [
-     3.0,
-     3.0,
-     1000.0
-    ],
-    "youtube": [
-     3.0,
-     3.0,
-     1000.0
-    ]
-   },
-   "topics": [
-    "fashion",
-    "lifestyle"
-   ],
-   "apply": false,
-   "rules": "Make short videos showing Stylit, the app that puts outfits on you with AI. Built for AI and faceless creators, real faces welcome too. Proven formats, scripts, AI video generator, and personal coaching in our creator Discord. No follower minimum. $3 per 1,000 views, up to $1,000 per video."
-  },
   "7b094e71-4021-4c56-95ad-e1c0c3cd7f1a": {
    "name": "META-KLAGE | $5,000 Budget | $2 CPM",
    "brand": "Clipping Outlaws",
    "budget": 5000.0,
-   "spent": 1654.76,
-   "people": 72,
-   "approved_clips": 426,
-   "views": 1055241,
+   "spent": 1673.92,
+   "people": 75,
+   "approved_clips": 433,
+   "views": 1070242,
    "pay": {
     "tiktok": [
      2.0,
@@ -1687,10 +1285,10 @@
    "name": "Clips Hablando de VALOR - Tiktok/Youtube/Instagram",
    "brand": "Carlotta Sabina Academy",
    "budget": 5000.0,
-   "spent": 3963.96,
+   "spent": 4232.08,
    "people": 41,
-   "approved_clips": 250,
-   "views": 27683916,
+   "approved_clips": 259,
+   "views": 28059856,
    "pay": {
     "youtube": [
      0.5,
@@ -1718,10 +1316,10 @@
    "name": "Pokemon Clipping !",
    "brand": "Clipperazzi",
    "budget": 4600.0,
-   "spent": 2727.1,
-   "people": 114,
-   "approved_clips": 1208,
-   "views": 1887166,
+   "spent": 2954.78,
+   "people": 119,
+   "approved_clips": 1318,
+   "views": 2025806,
    "pay": {
     "tiktok": [
      1.5,
@@ -1751,10 +1349,10 @@
    "name": "Kim Constable · FAN PAGE CLIPPING",
    "brand": "creatorXchange",
    "budget": 4500.0,
-   "spent": 985.01,
-   "people": 273,
-   "approved_clips": 2285,
-   "views": 1173785,
+   "spent": 1222.64,
+   "people": 275,
+   "approved_clips": 2306,
+   "views": 1284712,
    "pay": {
     "tiktok": [
      2.0,
@@ -1782,10 +1380,10 @@
    "name": "Bucket Golf [Clipping Campaign] [YT Content]",
    "brand": "ClipHouse",
    "budget": 4250.0,
-   "spent": 4097.78,
+   "spent": 4119.22,
    "people": 140,
-   "approved_clips": 817,
-   "views": 2299105,
+   "approved_clips": 820,
+   "views": 2311136,
    "pay": {
     "tiktok": [
      1.65,
@@ -1813,10 +1411,10 @@
    "name": "DumbMoneyHunter 's Clipping",
    "brand": "Dumb Money Hunter (Maven)",
    "budget": 4190.0,
-   "spent": 2978.7,
-   "people": 337,
-   "approved_clips": 5012,
-   "views": 1756348,
+   "spent": 2985.44,
+   "people": 335,
+   "approved_clips": 5010,
+   "views": 1758953,
    "pay": {
     "instagram": [
      1.2,
@@ -1847,10 +1445,10 @@
    "name": "Fundingpips Clipping",
    "brand": "FundingPips",
    "budget": 4000.0,
-   "spent": 2742.55,
-   "people": 3170,
-   "approved_clips": 25812,
-   "views": 1771391,
+   "spent": 2790.44,
+   "people": 3265,
+   "approved_clips": 26991,
+   "views": 1838021,
    "pay": {
     "instagram": [
      3.0,
@@ -1878,10 +1476,10 @@
    "name": "Dr. Deep Slideshow Campaign | $4k Budget",
    "brand": "Motion Clipping",
    "budget": 4000.0,
-   "spent": 1173.43,
+   "spent": 1184.4,
    "people": 133,
    "approved_clips": 439,
-   "views": 551047,
+   "views": 556525,
    "pay": {
     "tiktok": [
      1.0,
@@ -1904,10 +1502,10 @@
    "name": "Trades By Sci",
    "brand": "SCI’S CLIPPING TEAM",
    "budget": 4000.0,
-   "spent": 3291.4,
-   "people": 91,
-   "approved_clips": 670,
-   "views": 3008457,
+   "spent": 3559.23,
+   "people": 93,
+   "approved_clips": 696,
+   "views": 3256730,
    "pay": {
     "tiktok": [
      1.0,
@@ -1926,14 +1524,51 @@
    "apply": false,
    "rules": "Welcome to the official Trades By Sci Clipping Team. Turn content into views and views into money. Clip the best moments, post consistently, and get rewarded for your work. Stay active. Stay creative. Get paid."
   },
+  "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d": {
+   "name": "[FRANCE] Clip les actions humanitaires",
+   "brand": "GoGoClipper",
+   "budget": 3500.0,
+   "spent": 2238.59,
+   "people": 36,
+   "approved_clips": 307,
+   "views": 815701,
+   "pay": {
+    "tiktok": [
+     2.5,
+     2.5,
+     300.0
+    ],
+    "instagram": [
+     2.5,
+     2.5,
+     300.0
+    ],
+    "youtube": [
+     2.5,
+     2.5,
+     300.0
+    ],
+    "facebook": [
+     2.5,
+     2.5,
+     300.0
+    ]
+   },
+   "topics": [
+    "current-events",
+    "news-politics"
+   ],
+   "apply": false,
+   "rules": "Clip les opérations à Gaza de l'ONG et poste les sur TikTok, Youtube Short et Instagram Reels."
+  },
   "d425dd80-81d0-41ca-8d1e-b9a91660fd62": {
    "name": "MoorHouse Media Network - $2.50 CPM",
    "brand": "MoorHouse",
    "budget": 3218.77,
-   "spent": 2429.27,
-   "people": 29,
-   "approved_clips": 63,
-   "views": 652920,
+   "spent": 2725.86,
+   "people": 31,
+   "approved_clips": 75,
+   "views": 760831,
    "pay": {
     "tiktok": [
      2.5,
@@ -1961,10 +1596,10 @@
    "name": "Coach RAC | Savannah Banana Baseball Edits",
    "brand": "Coach RAC LLC",
    "budget": 3000.0,
-   "spent": 1444.01,
+   "spent": 1444.03,
    "people": 43,
    "approved_clips": 76,
-   "views": 877369,
+   "views": 877663,
    "pay": {
     "tiktok": [
      1.5,
@@ -1992,10 +1627,10 @@
    "name": "S9 Trades Clips",
    "brand": "S9Trades",
    "budget": 3000.0,
-   "spent": 1697.57,
-   "people": 955,
-   "approved_clips": 4128,
-   "views": 2302725,
+   "spent": 1925.12,
+   "people": 1097,
+   "approved_clips": 4637,
+   "views": 2537725,
    "pay": {
     "tiktok": [
      1.5,
@@ -2013,10 +1648,10 @@
    "name": "The Up Next Fighting Clipping Campaign",
    "brand": "Clipper Army",
    "budget": 3000.0,
-   "spent": 2541.2,
-   "people": 529,
-   "approved_clips": 6277,
-   "views": 5419012,
+   "spent": 2635.26,
+   "people": 535,
+   "approved_clips": 6745,
+   "views": 5659802,
    "pay": {
     "youtube": [
      1.0,
@@ -2042,10 +1677,10 @@
    "name": "Ryan Zofay - Clipping Campaign",
    "brand": "RYAN ZOFAY",
    "budget": 3000.0,
-   "spent": 1046.66,
-   "people": 44,
-   "approved_clips": 90,
-   "views": 1566459,
+   "spent": 1054.75,
+   "people": 47,
+   "approved_clips": 94,
+   "views": 1576307,
    "pay": {
     "instagram": [
      0.75,
@@ -2069,10 +1704,10 @@
    "name": "Lookist: get your face score, get paid per view",
    "brand": "Lookist",
    "budget": 3000.0,
-   "spent": 2322.97,
-   "people": 37,
-   "approved_clips": 280,
-   "views": 6070137,
+   "spent": 2370.14,
+   "people": 38,
+   "approved_clips": 274,
+   "views": 6094570,
    "pay": {
     "tiktok": [
      0.5,
@@ -2102,10 +1737,10 @@
    "name": "Organic Tarzan Clipping",
    "brand": "VitaClips",
    "budget": 2822.0,
-   "spent": 2521.47,
+   "spent": 2540.43,
    "people": 28,
    "approved_clips": 143,
-   "views": 6361421,
+   "views": 6468357,
    "pay": {
     "tiktok": [
      2.0,
@@ -2128,6 +1763,284 @@
    ],
    "apply": false,
    "rules": "Create viral clips from Organic Tarzan's (Austin) content. See the clipper brief below for rules & requirements."
+  },
+  "19859ab5-057c-4cff-847c-93155c896827": {
+   "name": "The Chris Heyn Show Clipping",
+   "brand": "Chris Heyn Jr. Clipping",
+   "budget": 2500.0,
+   "spent": 1980.84,
+   "people": 141,
+   "approved_clips": 1948,
+   "views": 1482339,
+   "pay": {
+    "tiktok": [
+     1.5,
+     1.5,
+     300.0
+    ],
+    "instagram": [
+     1.5,
+     1.5,
+     300.0
+    ],
+    "youtube": [
+     1.5,
+     1.5,
+     300.0
+    ]
+   },
+   "topics": [
+    "podcast",
+    "entertainment"
+   ],
+   "apply": true,
+   "rules": "Clip the newest Chris Heyn Show episode. Find the best moments, make them engaging, and post on TikTok, Reels and Shorts. Get paid per view."
+  },
+  "816157c7-7b7f-4970-9f5c-ef83e469189c": {
+   "name": "EDC DUSK TILL DAWN",
+   "brand": "Artist Influence",
+   "budget": 2000.0,
+   "spent": 1005.41,
+   "people": 13,
+   "approved_clips": 19,
+   "views": 899759,
+   "pay": {
+    "tiktok": [
+     1.0,
+     1.0,
+     150.0
+    ],
+    "instagram": [
+     1.0,
+     1.0,
+     150.0
+    ]
+   },
+   "topics": [
+    "music"
+   ],
+   "apply": false,
+   "rules": "Get paid per view to make EDC Las Vegas 2027 “Dusk Till Dawn” content on TikTok + IG. Earn $1 per 1K views. For the first time ever, EDC is a 12-day Las Vegas experience. The start of EDC's next chapter. Dusk May 14–16. Dawn May 21–23. Multiple Posts Allowed. Max Payout $200+"
+  },
+  "f61f31ed-09bf-4394-8309-4533cbebcabe": {
+   "name": "$30,000 CORE Pool Campaign",
+   "brand": "Reach",
+   "budget": 30000.0,
+   "spent": 0.0,
+   "people": 1984,
+   "approved_clips": 15695,
+   "views": 312517686,
+   "pay": {},
+   "topics": [
+    "streamer",
+    "personal-brand"
+   ],
+   "apply": false,
+   "rules": "Get paid to clip the best/funniest moments from CORE content! ⬇️ https://x.com/thecoreboys https://www.instagram.com/createownruneverything https://www.tiktok.com/@core https://www.youtube.com/@createownruneverything"
+  },
+  "2cf93185-6bb3-4507-ae54-40c46aac0a33": {
+   "name": "$9,000 Jason Pool Campaign",
+   "brand": "Reach",
+   "budget": 9000.0,
+   "spent": 0.0,
+   "people": 1348,
+   "approved_clips": 10948,
+   "views": 173617916,
+   "pay": {},
+   "topics": [
+    "entertainment"
+   ],
+   "apply": false,
+   "rules": "Get paid to clip JasonTheWeen's content! https://www.youtube.com/@JasonTheWeenie twitch.tv/jasontheween tiktok.com/@jasontheween instagram.com/jasontheween"
+  },
+  "0649d617-c731-43ea-a825-5860c7e2b59f": {
+   "name": "YourRAGE $10,000 Pool Campaign",
+   "brand": "Reach",
+   "budget": 10000.0,
+   "spent": 0.0,
+   "people": 425,
+   "approved_clips": 3592,
+   "views": 30569379,
+   "pay": {},
+   "topics": [
+    "streamer",
+    "personal-brand"
+   ],
+   "apply": false,
+   "rules": "Clip YourRAGE and get paid from the pool! For the next 30 days, turn Rage's streams and social posts into short-form content for TikTok, Instagram Reels, YouTube Shorts and X. Read the Rules & Requirements here: https://reachclipping.whop.site/brief/He88OtOXA7F1hy5AtJTq6tB0"
+  },
+  "7120a2f6-c50b-49f5-8b31-748782428546": {
+   "name": "\"T Bird\" feature film campaign",
+   "brand": "Filmchilla",
+   "budget": 2259.06,
+   "spent": 1984.77,
+   "people": 12,
+   "approved_clips": 18,
+   "views": 35539639,
+   "pay": {
+    "tiktok": [
+     1.0,
+     10.0,
+     100.0
+    ],
+    "instagram": [
+     1.0,
+     10.0,
+     100.0
+    ],
+    "youtube": [
+     1.0,
+     10.0,
+     100.0
+    ],
+    "x": [
+     1.0,
+     10.0,
+     100.0
+    ]
+   },
+   "topics": [
+    "entertainment"
+   ],
+   "apply": false,
+   "rules": "Clipping the feature film \"T Bird\" all over social media. Description must say \" T BIRD movie streaming now \" audience engagement matters Instagram tag: @chilla"
+  },
+  "5bdc4837-a209-4f74-9ed0-ae10f2fbce19": {
+   "name": "Highstack Clipping Campaign",
+   "brand": "Highstack",
+   "budget": 1000.0,
+   "spent": 862.97,
+   "people": 83,
+   "approved_clips": 320,
+   "views": 362500,
+   "pay": {
+    "tiktok": [
+     2.0,
+     1.0,
+     200.0
+    ],
+    "instagram": [
+     2.0,
+     1.0,
+     200.0
+    ],
+    "youtube": [
+     2.0,
+     1.0,
+     200.0
+    ],
+    "x": [
+     2.0,
+     1.0,
+     200.0
+    ],
+    "facebook": [
+     2.0,
+     1.0,
+     200.0
+    ]
+   },
+   "topics": [
+    "gambling"
+   ],
+   "apply": false,
+   "rules": "Clip stream VODs from the 6 different Highstack KICK Streamers Create viral, high-energy short-form clips promoting Highstack. Feature exciting gameplay, big wins, streamer reactions, entertaining moments and memorable highlights."
+  },
+  "f1b86935-38b6-438b-8ef7-c4934e8c137d": {
+   "name": "CSLand",
+   "brand": "CSLand",
+   "budget": 1000.0,
+   "spent": 615.72,
+   "people": 8,
+   "approved_clips": 30,
+   "views": 1892238,
+   "pay": {
+    "tiktok": [
+     1.5,
+     4.0,
+     100.0
+    ],
+    "instagram": [
+     1.5,
+     4.0,
+     100.0
+    ],
+    "youtube": [
+     1.5,
+     4.0,
+     100.0
+    ]
+   },
+   "topics": [
+    "gambling"
+   ],
+   "apply": false,
+   "rules": "Create English-language CS/CS2 content or edit clips from our supplied CSLand streams. Submission without provided streamers must include the provided CSLand banner, clearly visible. Random photos and content unrelated to Counter-Strike are not accepted."
+  },
+  "d19077f3-1249-4292-8cd8-efd0a01542bd": {
+   "name": "Mo Gawdat on AI & the Global South | $2/1K",
+   "brand": "Global Southing Podcast",
+   "budget": 1949.6,
+   "spent": 1266.92,
+   "people": 154,
+   "approved_clips": 271,
+   "views": 652683,
+   "pay": {
+    "instagram": [
+     2.0,
+     3.0,
+     200.0
+    ],
+    "youtube": [
+     2.0,
+     3.0,
+     200.0
+    ],
+    "tiktok": [
+     2.0,
+     3.0,
+     200.0
+    ]
+   },
+   "topics": [
+    "interview-podcast",
+    "entertainment",
+    "podcast"
+   ],
+   "apply": false,
+   "rules": "Clip the Global Southing Podcast episode with Mo Gawdat on AI and the future of the Global South. Vertical clips with captions on TikTok, Instagram or YouTube Shorts, Global Southing logo on screen the whole clip, and the @globalsouthing tag or the full episode link in the caption."
+  },
+  "3b30c572-c464-444d-9928-443a906c3f65": {
+   "name": "FR ZK Campagne Casino",
+   "brand": "ZK CLIPPING",
+   "budget": 1000.0,
+   "spent": 495.39,
+   "people": 6,
+   "approved_clips": 205,
+   "views": 221812,
+   "pay": {
+    "instagram": [
+     3.75,
+     3.75,
+     100.0
+    ],
+    "x": [
+     3.75,
+     3.75,
+     100.0
+    ],
+    "youtube": [
+     2.5,
+     2.5,
+     100.0
+    ]
+   },
+   "topics": [
+    "casino",
+    "gambling"
+   ],
+   "apply": true,
+   "rules": "Transforme le contenu casino de ZK en clips viraux et gagne 2$ pour chaque 1000 vues. Rejoins le serveur Discord pour devenir clipper."
   },
   "cd30789b-ecc7-48eb-98db-123dc84f5a25": {
    "name": "No Tomorrow Audio Campaign | Soccer/Friendship/Nostalgia Edits",
@@ -2181,10 +2094,10 @@
    "name": "LarpLabs | Record your phone, get paid",
    "brand": "Larp Labs",
    "budget": 2000.0,
-   "spent": 1404.66,
+   "spent": 1501.01,
    "people": 309,
-   "approved_clips": 1576,
-   "views": 879338,
+   "approved_clips": 1582,
+   "views": 945315,
    "pay": {
     "tiktok": [
      0.25,
@@ -2207,10 +2120,10 @@
    "name": "Stealthy.lol [Faceless Screen Recording] - $2 CPM",
    "brand": "Clip Max",
    "budget": 2000.0,
-   "spent": 1163.03,
-   "people": 28,
-   "approved_clips": 490,
-   "views": 611477,
+   "spent": 1172.37,
+   "people": 31,
+   "approved_clips": 501,
+   "views": 619667,
    "pay": {
     "tiktok": [
      2.0,
@@ -2228,10 +2141,10 @@
    "name": "Adam Saleh x Amino Club Clipping Campaign",
    "brand": "Amino Club",
    "budget": 2000.0,
-   "spent": 1642.84,
+   "spent": 1725.77,
    "people": 110,
    "approved_clips": 373,
-   "views": 559979,
+   "views": 629101,
    "pay": {
     "tiktok": [
      2.0,
@@ -2245,14 +2158,45 @@
    "apply": false,
    "rules": "Earn from creating and posting content featuring Adam Saleh and Amino Club. Adam Saleh was sponsored by Amino Club for his fight vs Licence on Unhinged Promotions. Adam repped Amino Club at the press conference and on fight night. We are paying creators for clips featuring Amino Club."
   },
+  "63d6a48f-54de-4e75-84f9-eca6ef13023b": {
+   "name": "Vulcan Pest Clipping (Shark Tank)",
+   "brand": "Vulcan Pest",
+   "budget": 2000.0,
+   "spent": 1434.09,
+   "people": 26,
+   "approved_clips": 110,
+   "views": 1061055,
+   "pay": {
+    "tiktok": [
+     1.5,
+     2.5,
+     200.0
+    ],
+    "instagram": [
+     1.5,
+     2.5,
+     200.0
+    ],
+    "youtube": [
+     1.5,
+     2.5,
+     200.0
+    ]
+   },
+   "topics": [
+    "business"
+   ],
+   "apply": false,
+   "rules": "Clip Vulcan Pest, the reusable rat trap that keeps catching. Use their Shark Tank pitch, the founder podcast, real catch footage and product demos. All footage is provided, and you’re paid per view on TikTok, Reels and Shorts."
+  },
   "ebc7dd27-5d08-4d06-86d5-659706286077": {
    "name": "CLIPPING ESPAÑOL - Daniel Curto",
    "brand": "ClippiXStudio Español",
    "budget": 2000.0,
-   "spent": 1497.72,
+   "spent": 1500.3,
    "people": 67,
    "approved_clips": 507,
-   "views": 1523913,
+   "views": 1525145,
    "pay": {
     "tiktok": [
      1.0,
@@ -2275,10 +2219,10 @@
    "name": "PromptBlox AI (Roblox)",
    "brand": "ClipMatrix",
    "budget": 2000.0,
-   "spent": 919.18,
-   "people": 72,
-   "approved_clips": 238,
-   "views": 864800,
+   "spent": 1326.79,
+   "people": 80,
+   "approved_clips": 281,
+   "views": 1640442,
    "pay": {
     "tiktok": [
      1.0,
@@ -2307,10 +2251,10 @@
    "name": "NYE - Event Clips Clipping [8590]",
    "brand": "Sound Network",
    "budget": 2000.0,
-   "spent": 1276.61,
+   "spent": 1889.6,
    "people": 41,
-   "approved_clips": 104,
-   "views": 1232458,
+   "approved_clips": 114,
+   "views": 1732220,
    "pay": {},
    "topics": [
     "entertainment"
@@ -2322,10 +2266,10 @@
    "name": "Clip The Other Side of Hard with Ken Rideout",
    "brand": "RIDEOUT",
    "budget": 2000.0,
-   "spent": 1483.96,
-   "people": 140,
-   "approved_clips": 493,
-   "views": 3389593,
+   "spent": 1637.42,
+   "people": 144,
+   "approved_clips": 500,
+   "views": 3588768,
    "pay": {
     "tiktok": [
      1.0,
@@ -2349,16 +2293,16 @@
     "podcast"
    ],
    "apply": true,
-   "rules": "New: Trent Dilfer and Todd Chrisley. Clip Dustin Poirier and Missy Franklin first, they perform best. 9 episodes: Dustin Poirier, Missy Franklin, Trent Dilfer, Todd Chrisley, Shawn Johnson East, Chris Herren, Greg Kelley, Rich Roll, Casey Neistat. $1 per 1,000 views, $10 to $100 per clip."
+   "rules": "New: Mike Posner on Barstool and Dave Portnoy (2:26:42). Keep clipping Dustin Poirier, Missy Franklin, Todd Chrisley and Trent Dilfer. 10 episodes: also Shawn Johnson East, Chris Herren, Greg Kelley, Rich Roll, Casey Neistat. $1 per 1,000 views, $10 to $100 per clip."
   },
   "1ac16fd4-1149-4f53-8960-3c4d693e3221": {
    "name": "SAMSUNG - SEA (PH/TH/VN/ID/SG/MY)",
    "brand": "Artist Influence",
    "budget": 2000.0,
-   "spent": 1170.95,
-   "people": 87,
-   "approved_clips": 182,
-   "views": 1113895,
+   "spent": 1258.17,
+   "people": 101,
+   "approved_clips": 218,
+   "views": 1196409,
    "pay": {
     "youtube": [
      1.0,
@@ -2381,10 +2325,10 @@
    "name": "Roblox Content Repost– Make Shorts, Get Paid Fast!",
    "brand": "GSN Clips",
    "budget": 2000.0,
-   "spent": 1629.75,
-   "people": 984,
-   "approved_clips": 2097,
-   "views": 1617314,
+   "spent": 1638.89,
+   "people": 987,
+   "approved_clips": 2101,
+   "views": 1625698,
    "pay": {
     "youtube": [
      1.0,
@@ -2398,50 +2342,14 @@
    "apply": false,
    "rules": "Create Roblox Content by Merging 3 Provided Clips and Voila! You're Ready to Go Viral $Super Easy$"
   },
-  "4e1d0f2e-5f82-4f88-8358-49d9b7950066": {
-   "name": "dash emzed - another hit | Audio Only Campaign",
-   "brand": "Music Promo Clippers",
-   "budget": 1940.5,
-   "spent": 1655.64,
-   "people": 271,
-   "approved_clips": 735,
-   "views": 5148185,
-   "pay": {
-    "instagram": [
-     1.0,
-     3.5,
-     100.0
-    ],
-    "youtube": [
-     1.0,
-     3.5,
-     100.0
-    ],
-    "tiktok": [
-     1.0,
-     3.5,
-     100.0
-    ],
-    "x": [
-     1.0,
-     30.0,
-     30.0
-    ]
-   },
-   "topics": [
-    "music"
-   ],
-   "apply": false,
-   "rules": "Use your best content to promote this song by adding its audio and optionally lyrics to your content, and adding the song & artist name in the description/comments and visible on the video itself with text. Also tag the artist. Example: \"dash emzed - another hit\" on the bottom center of the video."
-  },
   "6beafb1b-9cb4-4b4c-9026-dca1bc878165": {
    "name": "Enrico Beltrão Clips",
    "brand": "Brazil Clips",
    "budget": 1950.0,
-   "spent": 1360.87,
+   "spent": 1364.59,
    "people": 25,
    "approved_clips": 261,
-   "views": 7292242,
+   "views": 7296838,
    "pay": {
     "instagram": [
      0.25,
@@ -2462,10 +2370,10 @@
    "name": "The Hunting Wives - Syd Taylor - \"Heaven\"",
    "brand": "Verge Records",
    "budget": 1500.0,
-   "spent": 1205.0,
+   "spent": 1214.5,
    "people": 57,
    "approved_clips": 204,
-   "views": 1724770,
+   "views": 1739998,
    "pay": {
     "tiktok": [
      0.5,
@@ -2479,45 +2387,14 @@
    "apply": false,
    "rules": "With the new season of The Hunting Wives just around the corner, you're putting together some of the steamiest and most exciting scenes from Season 1 and pairing them with a climactic song that brings the viewer to the edge of their seat."
   },
-  "5bfb30be-9c85-4e59-9cac-de2b81729e44": {
-   "name": "Make AI videos with Sloyd – $2 per 1,000 views",
-   "brand": "Sloyd",
-   "budget": 1000.0,
-   "spent": 756.53,
-   "people": 53,
-   "approved_clips": 454,
-   "views": 664319,
-   "pay": {
-    "tiktok": [
-     2.0,
-     0.5,
-     125.0
-    ],
-    "instagram": [
-     2.0,
-     0.5,
-     125.0
-    ],
-    "youtube": [
-     2.0,
-     0.5,
-     125.0
-    ]
-   },
-   "topics": [
-    "technology"
-   ],
-   "apply": true,
-   "rules": "Sloyd is an AI creative suite for videos, as well as images, 3D models and audio. Make a video about Sloyd's AI video tool and post it in your accounts."
-  },
   "4da4d429-ca05-496c-bf3a-060d104761a5": {
    "name": "Willie Oval Clips",
    "brand": "No Validation (OVAL)",
    "budget": 1000.0,
-   "spent": 324.26,
-   "people": 227,
-   "approved_clips": 3130,
-   "views": 1587923,
+   "spent": 426.08,
+   "people": 276,
+   "approved_clips": 3667,
+   "views": 1928441,
    "pay": {
     "youtube": [
      1.0,
@@ -2555,10 +2432,10 @@
    "name": "Lick The Rapper Podcast Clipping Campaign",
    "brand": "Wavs Digital",
    "budget": 1000.0,
-   "spent": 354.65,
-   "people": 534,
-   "approved_clips": 2150,
-   "views": 879305,
+   "spent": 523.31,
+   "people": 545,
+   "approved_clips": 2164,
+   "views": 1004504,
    "pay": {
     "youtube": [
      1.5,
@@ -2583,78 +2460,93 @@
    "apply": false,
    "rules": "Clip the wildest moments from the Lick The Rapper Podcast and post them on your TikTok, Instagram or YouTube. You get paid for every 1,000 views your clips pull. Full episodes are linked below. Funny, shocking and quotable moments perform best."
   },
-  "cef221f8-63ce-46b6-b27b-e4145d110b62": {
-   "name": "J.D. Greear X Oceans.com",
-   "brand": "Atlis",
+  "4cc2d971-d46b-4586-a96d-6d91ed221b55": {
+   "name": "KSHMR ft. Sarah Herz – My Baby's Gone | Clipping",
+   "brand": "Dance Advisor",
    "budget": 1000.0,
-   "spent": 756.27,
-   "people": 43,
-   "approved_clips": 103,
-   "views": 948860,
+   "spent": 546.62,
+   "people": 103,
+   "approved_clips": 218,
+   "views": 567649,
    "pay": {
     "tiktok": [
      1.0,
-     3.0,
-     10.0
+     2.0,
+     100.0
     ],
     "instagram": [
      1.0,
-     3.0,
-     10.0
-    ],
-    "youtube": [
-     1.0,
-     3.0,
-     10.0
+     2.0,
+     100.0
     ]
    },
    "topics": [
-    "christian",
-    "faith-spirituality"
+    "music"
    ],
    "apply": false,
-   "rules": "Join Oceans.com to clip for Pastor J.D. Greear of The Summit Church, one of the most influential Christian leaders reaching people around the world through biblical teaching and a growing digital presence. Earn $1.00 per 1,000 views by clipping and sharing his content with an additional $500 rewards"
+   "rules": "KSHMR ft. Sarah Herz – My Baby’s Gone | CLIPPING CAMPAIGN | NO BOTTING Artist: KSHMR ft. Sarah Herz – My Baby’s Gone Focus: HEARTBREAK + “THEY’RE GONE” EDITS — FOOTBALL FAREWELLS, GTA 6 ROMANCE, DATING-SHOW BREAKUPS, CRYING-IN-THE-CLUB ENERGY Platforms: TikTok + Instagram Reels"
   },
-  "91425ed7-9f78-4c5e-a215-43f30a051095": {
-   "name": "Make Roblox games with AI (RoCode clips)",
-   "brand": "RoCode",
+  "5b5a37cc-66d7-4581-b3cd-3cb17aff63c3": {
+   "name": "Pacewell: Women's Running App Slideshows",
+   "brand": "pacewell",
    "budget": 1000.0,
-   "spent": 878.77,
-   "people": 64,
-   "approved_clips": 246,
-   "views": 1199473,
+   "spent": 569.64,
+   "people": 73,
+   "approved_clips": 262,
+   "views": 516364,
    "pay": {
     "tiktok": [
-     0.7,
      1.0,
-     70.0
-    ],
-    "instagram": [
-     0.7,
      1.0,
-     70.0
-    ],
-    "youtube": [
-     0.7,
-     1.0,
-     70.0
+     200.0
     ]
    },
    "topics": [
-    "roblox",
+    "app",
+    "technology"
+   ],
+   "apply": false,
+   "rules": "Ready-made TikTok slideshows for Pacewell, a women's running & wellness app. Zero filming or editing — grab slideshows & captions at https://pacewell-slideshows.clipping-bot.workers.dev/. Earn $1/1K eligible views (up to $200/post). Requires 40%+ US/UK/CA/AU/NZ & 60%+ female viewers."
+  },
+  "efcdffcc-d036-4553-97eb-b85f5adb5b84": {
+   "name": "MISFITZ Clipping | $1,000 Budget",
+   "brand": "Clipping Collective",
+   "budget": 1000.0,
+   "spent": 41.64,
+   "people": 721,
+   "approved_clips": 4776,
+   "views": 566446,
+   "pay": {
+    "tiktok": [
+     1.0,
+     1.5,
+     150.0
+    ],
+    "instagram": [
+     1.0,
+     1.5,
+     150.0
+    ],
+    "youtube": [
+     1.0,
+     1.5,
+     150.0
+    ]
+   },
+   "topics": [
     "gaming"
    ],
    "apply": false,
-   "rules": "Make short videos of RoCode building Roblox games and get paid for every 1,000 views. RoCode is an AI agent for Roblox Studio: type one prompt and it builds the game for you. Show the prompt, the build and the finished game. Link rocode.app in your bio."
+   "rules": "Get paid $1.00 per 1,000 views to clip MISFITZ, a free mobile extraction shooter. 1) Download footage from the link below. 2) Make your own edit. 3) Post it on TikTok, Reels or Shorts. 4) Submit your post link here. Clips pay from 1,500 views, up to $150 each. New pages welcome."
   },
   "1a4c73b9-2a34-4231-93f0-0c2385047c24": {
    "name": "Sakoudo || Maghreb Song || Arabic Campaign",
    "brand": "EMPWR Clip House",
    "budget": 1000.0,
-   "spent": 879.83,
+   "spent": 890.05,
    "people": 35,
    "approved_clips": 171,
-   "views": 5326682,
+   "views": 5359770,
    "pay": {
     "tiktok": [
      0.5,
@@ -2695,7 +2587,7 @@
    "spent": 647.92,
    "people": 51,
    "approved_clips": 206,
-   "views": 727371,
+   "views": 727372,
    "pay": {
     "tiktok": [
      0.4,
@@ -2754,10 +2646,10 @@
    "name": "CIRCE by Zak Azoury — Anime / TV Edits",
    "brand": "Zak Azoury",
    "budget": 1000.0,
-   "spent": 626.6,
+   "spent": 633.74,
    "people": 159,
    "approved_clips": 265,
-   "views": 2407677,
+   "views": 2431432,
    "pay": {
     "tiktok": [
      0.25,
@@ -2775,10 +2667,10 @@
    "name": "Oxillery Clips",
    "brand": "meow",
    "budget": 1000.0,
-   "spent": 181.91,
-   "people": 76,
-   "approved_clips": 566,
-   "views": 12030594,
+   "spent": 195.48,
+   "people": 80,
+   "approved_clips": 592,
+   "views": 12265212,
    "pay": {
     "instagram": [
      0.2,
@@ -2811,10 +2703,10 @@
    "name": "EVERYTHING $0.2 CPM ALLOWED",
    "brand": "Naarly's Music Promo",
    "budget": 1000.0,
-   "spent": 540.86,
+   "spent": 541.31,
    "people": 29,
    "approved_clips": 60,
-   "views": 5125122,
+   "views": 5210134,
    "pay": {
     "tiktok": [
      0.2,
@@ -2862,47 +2754,14 @@
    "apply": false,
    "rules": "Gana clipeando videos de Como Eliminar Virus del Telefono"
   },
-  "ab5d3166-40cc-466e-ab4c-82d525624918": {
-   "name": "Brad Mondo: Hairdresser Reacts",
-   "brand": "Brad Mondo",
-   "budget": 1000.0,
-   "spent": 575.51,
-   "people": 28,
-   "approved_clips": 49,
-   "views": 560659,
-   "pay": {
-    "tiktok": [
-     1.0,
-     5.0,
-     100.0
-    ],
-    "instagram": [
-     1.0,
-     5.0,
-     100.0
-    ],
-    "youtube": [
-     1.0,
-     5.0,
-     100.0
-    ]
-   },
-   "topics": [
-    "reactions",
-    "comedy",
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "Go wild with funny Hairdresser Reacts edits. Brad and the person he reacts to should be recognizable and reasonably visible; perfection is not required. Watermarks welcome. Vertical preferred; landscape welcome. Use the 10 approved episodes only, at least 21 days old."
-  },
   "bb11120c-865b-4d12-911f-aec4e701767c": {
    "name": "G2G Channel Clipping Campaign",
    "brand": "G2G Clippers",
    "budget": 1000.0,
-   "spent": 330.18,
+   "spent": 330.19,
    "people": 149,
    "approved_clips": 993,
-   "views": 490213,
+   "views": 490217,
    "pay": {
     "tiktok": [
      1.5,
@@ -2921,45 +2780,29 @@
    "apply": false,
    "rules": "We are looking for experienced, creative video editors to join the G2G Channel team! Help us transform our best live stream moments, highlights, and reactions into engaging, high-performing short clips. What We're Looking For: Proven experience in video editing and clipping stream highlights. A strong eye for pacing, storytelling, and viral-ready content. Familiarity with our content, community, and dynamic live stream style"
   },
-  "63d6a48f-54de-4e75-84f9-eca6ef13023b": {
-   "name": "Vulcan Pest Clipping (Shark Tank)",
-   "brand": "Vulcan Pest",
-   "budget": 2000.0,
-   "spent": 1242.85,
-   "people": 23,
-   "approved_clips": 103,
-   "views": 945131,
-   "pay": {
-    "tiktok": [
-     1.5,
-     2.5,
-     200.0
-    ],
-    "instagram": [
-     1.5,
-     2.5,
-     200.0
-    ],
-    "youtube": [
-     1.5,
-     2.5,
-     200.0
-    ]
-   },
+  "4d2c7463-840f-4630-9dd7-5b1f9ad96723": {
+   "name": "CT · COLORBLIND (AudioTree 2026)",
+   "brand": "Cupid Theory",
+   "budget": 1000.0,
+   "spent": 0.0,
+   "people": 39,
+   "approved_clips": 75,
+   "views": 485875,
+   "pay": {},
    "topics": [
-    "business"
+    "music"
    ],
    "apply": false,
-   "rules": "Clip Vulcan Pest, the reusable rat trap that keeps catching. Use their Shark Tank pitch, the founder podcast, real catch footage and product demos. All footage is provided, and you’re paid per view on TikTok, Reels and Shorts."
+   "rules": "Colorblind has launched a live performance video with Audiotree. We would like to launch UGC clips of the performance to showcase high-talent performance moments throughout the session."
   },
   "b237ddaf-6320-48da-b7d7-a8d8791eb30e": {
    "name": "Clips do Digui",
    "brand": "Comunidade Alpha",
    "budget": 2000.0,
-   "spent": 1734.58,
+   "spent": 1735.04,
    "people": 23,
    "approved_clips": 65,
-   "views": 1497644,
+   "views": 1497821,
    "pay": {
     "tiktok": [
      1.0,
@@ -2988,10 +2831,10 @@
    "name": "Shuffle Logo - Brazil",
    "brand": "Shuffle Clipping",
    "budget": 45000.0,
-   "spent": 44356.75,
+   "spent": 44408.08,
    "people": 18,
    "approved_clips": 2381,
-   "views": 154284490,
+   "views": 154506348,
    "pay": {
     "instagram": [
      0.2,
@@ -3024,10 +2867,10 @@
    "name": "Clippe Bryan",
    "brand": "Bryan Clipping",
    "budget": 2862.0,
-   "spent": 2057.79,
+   "spent": 2110.38,
    "people": 22,
-   "approved_clips": 598,
-   "views": 6919676,
+   "approved_clips": 620,
+   "views": 7004321,
    "pay": {
     "tiktok": [
      1.0,
@@ -3045,28 +2888,6 @@
    ],
    "apply": false,
    "rules": "Clippe le contenu de Bryan RGT. Poste sur TikTok ou Insta depuis un compte à son image, payé aux vues."
-  },
-  "5b5a37cc-66d7-4581-b3cd-3cb17aff63c3": {
-   "name": "Pacewell: Women's Running App Slideshows",
-   "brand": "pacewell",
-   "budget": 1000.0,
-   "spent": 522.03,
-   "people": 66,
-   "approved_clips": 242,
-   "views": 471732,
-   "pay": {
-    "tiktok": [
-     1.0,
-     1.0,
-     200.0
-    ]
-   },
-   "topics": [
-    "app",
-    "technology"
-   ],
-   "apply": false,
-   "rules": "Ready-made TikTok slideshows for Pacewell, a women's running & wellness app. Zero filming or editing — grab slideshows & captions at https://pacewell-slideshows.clipping-bot.workers.dev/. Earn $1/1K eligible views (up to $200/post). Requires 40%+ US/UK/CA/AU/NZ & 60%+ female viewers."
   },
   "45508e74-e67d-4922-b89d-53dafe4cf70d": {
    "name": "Austin Millz Clips",
@@ -3095,45 +2916,14 @@
    "apply": false,
    "rules": "Get paid to create viral clips from Austin Millz livestreams! Earn $1 per 1,000 views clipping Austin Millz streams 🚨 TOP PRIORITY: AUSTIN MILLZ × DJ SODA STREAM 🚨 The Austin Millz and DJ Soda livestream is the #1 priority for this campaign. Look at reference document for clipping content."
   },
-  "736e22e1-bc63-4ff7-b6d2-679db5414744": {
-   "name": "COINBASE x LEAGUE OF LEGENDS - Mundo Dodgeball",
-   "brand": "ClipHaus",
-   "budget": 10000.0,
-   "spent": 519.85,
-   "people": 57,
-   "approved_clips": 92,
-   "views": 732728,
-   "pay": {
-    "tiktok": [
-     1.0,
-     1.5,
-     150.0
-    ],
-    "instagram": [
-     1.0,
-     1.5,
-     150.0
-    ],
-    "youtube": [
-     1.0,
-     1.5,
-     150.0
-    ]
-   },
-   "topics": [
-    "gaming"
-   ],
-   "apply": false,
-   "rules": "Create entertaining League of Legends clips featuring Coinbase’s Mundo Dodgeball challenge! Turn hilarious creator reactions, insane dodges, competitive moments and unexpected plays into viral gaming edits."
-  },
   "d71362ee-26cf-40a1-9a83-ab526625d197": {
    "name": "Seb clipping",
    "brand": "Seb clipping",
    "budget": 1080.0,
-   "spent": 362.17,
+   "spent": 362.3,
    "people": 34,
-   "approved_clips": 455,
-   "views": 454308,
+   "approved_clips": 474,
+   "views": 462383,
    "pay": {
     "tiktok": [
      1.5,
@@ -3157,40 +2947,14 @@
    "apply": false,
    "rules": "Clippe Sébastien et soit payé aux vues."
   },
-  "93546c59-a734-4ec0-aa39-ef1c8265854c": {
-   "name": "Deniz Inan High Energy Clipping",
-   "brand": "Deniz Inan Clipping",
-   "budget": 4000.0,
-   "spent": 3812.25,
-   "people": 20,
-   "approved_clips": 134,
-   "views": 7829021,
-   "pay": {
-    "instagram": [
-     1.0,
-     25.0,
-     130.0
-    ],
-    "tiktok": [
-     1.0,
-     25.0,
-     130.0
-    ]
-   },
-   "topics": [
-    "lifestyle"
-   ],
-   "apply": false,
-   "rules": "Die beste Clipping Kampagne in Deutschland Free für Jeden und die einfachsten Regeln!"
-  },
   "660c0c2b-d5f6-40c2-85be-36ec4b5727e5": {
    "name": "Ult",
    "brand": "Acrune",
    "budget": 2000.0,
-   "spent": 477.36,
-   "people": 20,
-   "approved_clips": 129,
-   "views": 3284413,
+   "spent": 520.56,
+   "people": 21,
+   "approved_clips": 149,
+   "views": 3668172,
    "pay": {},
    "topics": [
     "trading",
@@ -3199,38 +2963,40 @@
    "apply": false,
    "rules": "Ult is a trading app for first-time traders, with crypto, stocks, gold and more from $10. Post faceless slideshows or clips on TikTok, Instagram or YouTube Shorts. End with ULTNOW (Philippines) or GETULT (US). Use the matching bio link. At least 40% of viewers must be in the US or Philippines."
   },
-  "6d3f7630-4033-43f7-8a88-b25b6516427c": {
-   "name": "\"Trading Kannada Clips — ₹/$2 per 1K Views\"",
-   "brand": "Trading Kannada",
+  "ea01fb60-4d7a-435f-b0b3-08fd2459d1eb": {
+   "name": "JUSTE – Live @ M1 (Lithuania) | Music campaign",
+   "brand": "OFFSCRIPT",
    "budget": 1000.0,
-   "spent": 667.95,
-   "people": 20,
-   "approved_clips": 126,
-   "views": 769159,
+   "spent": 712.01,
+   "people": 21,
+   "approved_clips": 183,
+   "views": 680226,
    "pay": {
-    "youtube": [
-     3.0,
-     5.0,
-     200.0
+    "tiktok": [
+     1.0,
+     1.0,
+     100.0
     ],
     "instagram": [
-     2.0,
-     5.0,
-     200.0
+     1.0,
+     1.0,
+     100.0
     ]
    },
-   "topics": [],
-   "apply": true,
-   "rules": "Trading Kannada creates trading & investing education content in Kannada for Karnataka/South Indian traders. We're looking for clippers to turn our long-form YouTube videos, live trading sessions, and market breakdowns into short, high-retention clips. - CREATE a new fan page ( like Trading kannada clips, trading kannada fans ,trading clips etc ) - Upload one sample video in that page and send a request - we will check and approve"
+   "topics": [
+    "music"
+   ],
+   "apply": false,
+   "rules": "🎤 Justė is a Lithuanian-born DJ and producer signed to Spinnin' Records. Clip her live M1 performance with the pre-release sound. 🎯 GOAL: Make Lithuania proud. Viewers should think: \"She's one of ours🇱🇹\""
   },
   "954cf1f2-1a69-4f0f-b46c-18a9dfddb219": {
    "name": "BrettLiftsXP Fortnite Infinite Clipping Campaign",
    "brand": "Funnel Clips Community",
    "budget": 1000.0,
-   "spent": 501.36,
-   "people": 96,
-   "approved_clips": 176,
-   "views": 447991,
+   "spent": 507.89,
+   "people": 97,
+   "approved_clips": 179,
+   "views": 455004,
    "pay": {
     "tiktok": [
      2.0,
@@ -3255,14 +3021,85 @@
    "apply": false,
    "rules": "Clip Bretts Content from recent streams only! Old clips from old streams will not be accepted. Check Requirement Doc for more details"
   },
+  "93546c59-a734-4ec0-aa39-ef1c8265854c": {
+   "name": "Deniz Inan High Energy Clipping",
+   "brand": "Deniz Inan Clipping",
+   "budget": 4000.0,
+   "spent": 3840.78,
+   "people": 20,
+   "approved_clips": 135,
+   "views": 7859959,
+   "pay": {
+    "instagram": [
+     1.0,
+     25.0,
+     130.0
+    ],
+    "tiktok": [
+     1.0,
+     25.0,
+     130.0
+    ]
+   },
+   "topics": [
+    "lifestyle"
+   ],
+   "apply": false,
+   "rules": "Die beste Clipping Kampagne in Deutschland Free für Jeden und die einfachsten Regeln!"
+  },
+  "6d3f7630-4033-43f7-8a88-b25b6516427c": {
+   "name": "\"Trading Kannada Clips — ₹/$2 per 1K Views\"",
+   "brand": "Trading Kannada",
+   "budget": 1000.0,
+   "spent": 667.95,
+   "people": 20,
+   "approved_clips": 126,
+   "views": 769170,
+   "pay": {
+    "youtube": [
+     3.0,
+     5.0,
+     200.0
+    ],
+    "instagram": [
+     2.0,
+     5.0,
+     200.0
+    ]
+   },
+   "topics": [],
+   "apply": true,
+   "rules": "Trading Kannada creates trading & investing education content in Kannada for Karnataka/South Indian traders. We're looking for clippers to turn our long-form YouTube videos, live trading sessions, and market breakdowns into short, high-retention clips. - CREATE a new fan page ( like Trading kannada clips, trading kannada fans ,trading clips etc ) - Upload one sample video in that page and send a request - we will check and approve"
+  },
+  "c78dfc62-45dc-45cd-896c-75b63a4f674c": {
+   "name": "Joey x Streetbike Tommy Jet Ski Backflip",
+   "brand": "meetjoey",
+   "budget": 2500.0,
+   "spent": 1047.66,
+   "people": 327,
+   "approved_clips": 645,
+   "views": 447472,
+   "pay": {
+    "instagram": [
+     2.0,
+     1.0,
+     100.0
+    ]
+   },
+   "topics": [
+    "entertainment"
+   ],
+   "apply": false,
+   "rules": "Create and share your best clips from Streetbike Tommy’s YouTube video. Use the provided footage, include the approved Joey logo with its warning label, and tag both Joey and Streetbike Tommy. Authentic organic views only. See campaign requirements for full details."
+  },
   "d0db699f-c8a5-4105-9f5f-5e34e589abf8": {
    "name": "Yass Ouzzif Clipping",
    "brand": "Just Do Clip",
    "budget": 1000.0,
-   "spent": 822.77,
+   "spent": 822.79,
    "people": 38,
    "approved_clips": 765,
-   "views": 444049,
+   "views": 444070,
    "pay": {
     "tiktok": [
      2.0,
@@ -3323,29 +3160,14 @@
    "apply": false,
    "rules": "Payments is a fresh niche with less competition and tons of untapped stories. We provide the content, you make it viral. Post on TikTok, Reels & Shorts. $2 CPM."
   },
-  "4d2c7463-840f-4630-9dd7-5b1f9ad96723": {
-   "name": "CT · COLORBLIND (AudioTree 2026)",
-   "brand": "Cupid Theory",
-   "budget": 1000.0,
-   "spent": 0.0,
-   "people": 40,
-   "approved_clips": 76,
-   "views": 444114,
-   "pay": {},
-   "topics": [
-    "music"
-   ],
-   "apply": false,
-   "rules": "Colorblind has launched a live performance video with Audiotree. We would like to launch UGC clips of the performance to showcase high-talent performance moments throughout the session."
-  },
   "188c3e39-7850-4896-94df-e7a5be0cfec3": {
    "name": "Boxabl Official Clipping",
    "brand": "Clip Farm",
    "budget": 110065.95,
-   "spent": 33561.94,
-   "people": 1098,
-   "approved_clips": 5186,
-   "views": 50712454,
+   "spent": 34578.11,
+   "people": 1120,
+   "approved_clips": 5298,
+   "views": 51656227,
    "pay": {
     "youtube": [
      1.0,
@@ -3373,6 +3195,42 @@
    ],
    "apply": false,
    "rules": "Clip the best moments from BOXABL's approved footage, including factory tours, home walkthroughs, product demos and celebrity collaborations. Make BOXABL the star of every clip. New content is available in the brief, UGC is allowed, and Kanye West footage is strictly prohibited."
+  },
+  "2ee5b0a2-e10c-4c94-af25-44f3e90941c0": {
+   "name": "Julia & Raph - Lifestyle Campaign",
+   "brand": "Julia & Raph Clipping",
+   "budget": 5000.0,
+   "spent": 3105.07,
+   "people": 18,
+   "approved_clips": 162,
+   "views": 6999666,
+   "pay": {
+    "instagram": [
+     0.8,
+     5.0,
+     200.0
+    ],
+    "youtube": [
+     0.5,
+     5.0,
+     200.0
+    ],
+    "facebook": [
+     0.4,
+     4.0,
+     150.0
+    ],
+    "tiktok": [
+     0.3,
+     4.0,
+     150.0
+    ]
+   },
+   "topics": [
+    "personal-brand"
+   ],
+   "apply": false,
+   "rules": "Lifestyle, cool/aura, edits, quotes, showing Julia's and Raph's lifestyle & achievements. Join our whop to read the Full Guidelines"
   },
   "ea416af3-f1aa-4b56-9c8b-f2a51e6d6df4": {
    "name": "Arz Urus Clipping Campaign",
@@ -3405,143 +3263,50 @@
    "apply": false,
    "rules": "¡Bienvenido a la campaña oficial de ARZ Urus! 🚀 Buscamos clippers que saquen los mejores momentos de su contenido y los conviertan en clips virales para TikTok, Instagram y YouTube Shorts. Cuantas más visualizaciones consigas, más ganas."
   },
-  "2ee5b0a2-e10c-4c94-af25-44f3e90941c0": {
-   "name": "Julia & Raph - Lifestyle Campaign",
-   "brand": "Julia & Raph Clipping",
-   "budget": 5000.0,
-   "spent": 2757.22,
-   "people": 17,
-   "approved_clips": 136,
-   "views": 6062509,
+  "f460c271-fa15-4af4-8de3-4b13c448747d": {
+   "name": "Skel100x clips",
+   "brand": "HIT",
+   "budget": 7000.0,
+   "spent": 4628.57,
+   "people": 71,
+   "approved_clips": 108,
+   "views": 415469,
    "pay": {
     "instagram": [
-     0.8,
-     5.0,
-     200.0
+     2.5,
+     20.0,
+     250.0
     ],
     "youtube": [
-     0.5,
-     5.0,
-     200.0
+     2.5,
+     20.0,
+     250.0
     ],
-    "facebook": [
-     0.4,
-     4.0,
-     150.0
+    "x": [
+     2.5,
+     20.0,
+     250.0
     ],
     "tiktok": [
-     0.3,
-     4.0,
-     150.0
+     2.5,
+     20.0,
+     250.0
     ]
    },
    "topics": [
-    "personal-brand"
+    "lifestyle"
    ],
    "apply": false,
-   "rules": "Lifestyle, cool/aura, edits, quotes, showing Julia's and Raph's lifestyle & achievements. Join our whop to read the Full Guidelines"
-  },
-  "ea01fb60-4d7a-435f-b0b3-08fd2459d1eb": {
-   "name": "JUSTE – Live @ M1 (Lithuania) | Music campaign",
-   "brand": "OFFSCRIPT",
-   "budget": 1000.0,
-   "spent": 633.41,
-   "people": 17,
-   "approved_clips": 166,
-   "views": 605594,
-   "pay": {
-    "tiktok": [
-     1.0,
-     1.0,
-     100.0
-    ],
-    "instagram": [
-     1.0,
-     1.0,
-     100.0
-    ]
-   },
-   "topics": [
-    "music"
-   ],
-   "apply": false,
-   "rules": "🎤 Justė is a Lithuanian-born DJ and producer signed to Spinnin' Records. Clip her live M1 performance with the pre-release sound. 🎯 GOAL: Make Lithuania proud. Viewers should think: \"She's one of ours🇱🇹\""
-  },
-  "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91": {
-   "name": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
-   "brand": "Clipping Culture",
-   "budget": 22000.0,
-   "spent": 9021.83,
-   "people": 246,
-   "approved_clips": 1821,
-   "views": 6999350,
-   "pay": {},
-   "topics": [
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "Clip highlight moments from the STRANGER THAN HEAVEN Prologue Demo. Combat, cinematics, exploration, and side content are all good to clip. Post to TikTok, Instagram Reels, or YouTube Shorts."
-  },
-  "8e776e0c-9225-4ec0-8dce-2beba746435b": {
-   "name": "@matiasmatti campaign #1",
-   "brand": "TMS Clipping 🇪🇸",
-   "budget": 1000.0,
-   "spent": 637.64,
-   "people": 16,
-   "approved_clips": 68,
-   "views": 767613,
-   "pay": {
-    "tiktok": [
-     0.6,
-     1.8,
-     80.0
-    ],
-    "instagram": [
-     0.8,
-     2.4,
-     80.0
-    ],
-    "youtube": [
-     1.0,
-     3.0,
-     80.0
-    ]
-   },
-   "topics": [
-    "personal-brand"
-   ],
-   "apply": false,
-   "rules": "Nuevo creador de contenido que va a hacer clipping. Se llama Matías Matti (@matiasmattii), trader e inversor afincado en Dubái. El contenido irá sobre los vídeo que ha sacado en YouTube: contenido motivación"
-  },
-  "c78dfc62-45dc-45cd-896c-75b63a4f674c": {
-   "name": "Joey x Streetbike Tommy Jet Ski Backflip",
-   "brand": "meetjoey",
-   "budget": 2500.0,
-   "spent": 956.16,
-   "people": 327,
-   "approved_clips": 645,
-   "views": 404180,
-   "pay": {
-    "instagram": [
-     2.0,
-     1.0,
-     100.0
-    ]
-   },
-   "topics": [
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "Create and share your best clips from Streetbike Tommy’s YouTube video. Use the provided footage, include the approved Joey logo with its warning label, and tag both Joey and Streetbike Tommy. Authentic organic views only. See campaign requirements for full details."
+   "rules": "Use a strong hook in the first 1 second Clip SKEL100X content into fast-paced short-form videos Focus on luxury lifestyle, supercars, jets, business, tech, crypto Make the edit feel viral, clean and high energy Use captions on screen throughout the video - tag @skel100x on ig, @skel on X"
   },
   "18a8213e-7e3f-4d13-a532-2cead64c2ebd": {
    "name": "Skin.Club CS2 Clipping",
    "brand": "ClipLaunch",
    "budget": 3500.0,
-   "spent": 155.44,
-   "people": 33,
-   "approved_clips": 126,
-   "views": 290104,
+   "spent": 194.84,
+   "people": 35,
+   "approved_clips": 149,
+   "views": 363585,
    "pay": {
     "tiktok": [
      0.5,
@@ -3565,42 +3330,72 @@
    "apply": false,
    "rules": "Clip funny moments, insane plays, streamer reactions and relatable Counter-Strike 2 memes for Skin.Club! Create entertaining content that reaches adult CS2 fans, grows brand awareness and introduces new users to Skin.Club."
   },
-  "5776f8a8-d3f0-4dc8-81cd-161b5eaf218d": {
-   "name": "[FRANCE] Clip les actions humanitaires",
-   "brand": "GoGoClipper",
-   "budget": 3500.0,
-   "spent": 1279.26,
-   "people": 18,
-   "approved_clips": 198,
-   "views": 466518,
+  "8e776e0c-9225-4ec0-8dce-2beba746435b": {
+   "name": "@matiasmatti campaign #1",
+   "brand": "TMS Clipping 🇪🇸",
+   "budget": 1000.0,
+   "spent": 638.37,
+   "people": 16,
+   "approved_clips": 68,
+   "views": 768684,
    "pay": {
     "tiktok": [
-     2.5,
-     2.5,
-     300.0
+     0.6,
+     1.8,
+     80.0
     ],
     "instagram": [
-     2.5,
-     2.5,
-     300.0
+     0.8,
+     2.4,
+     80.0
     ],
     "youtube": [
-     2.5,
-     2.5,
-     300.0
-    ],
-    "facebook": [
-     2.5,
-     2.5,
-     300.0
+     1.0,
+     3.0,
+     80.0
     ]
    },
    "topics": [
-    "current-events",
-    "news-politics"
+    "personal-brand"
    ],
    "apply": false,
-   "rules": "Clip les opérations à Gaza de l'ONG et poste les sur TikTok, Youtube Short et Instagram Reels."
+   "rules": "Nuevo creador de contenido que va a hacer clipping. Se llama Matías Matti (@matiasmattii), trader e inversor afincado en Dubái. El contenido irá sobre los vídeo que ha sacado en YouTube: contenido motivación"
+  },
+  "a849c31f-e39d-449b-898a-4b9aa0f5fed4": {
+   "name": "Elliot $1,000 Clipping Campaign",
+   "brand": "Bloxi Studios",
+   "budget": 1000.0,
+   "spent": 213.38,
+   "people": 23,
+   "approved_clips": 53,
+   "views": 426404,
+   "pay": {
+    "tiktok": [
+     1.0,
+     5.0,
+     50.0
+    ],
+    "youtube": [
+     0.75,
+     5.0,
+     50.0
+    ],
+    "instagram": [
+     1.0,
+     5.0,
+     50.0
+    ],
+    "x": [
+     0.5,
+     2.5,
+     25.0
+    ]
+   },
+   "topics": [
+    "gaming"
+   ],
+   "apply": false,
+   "rules": "Clip Elliot's \"1 Pro vs 9 Hunters\" video!"
   },
   "ec435568-738a-4aeb-85af-cc4ef281d29d": {
    "name": "Buy Turnkey Investments from Harry Gold",
@@ -3640,36 +3435,31 @@
    "apply": false,
    "rules": "I want viewers of my content and brand get excited about real estate investing, and take action by buying turnkey real estate rentals from me. I also serve Section 8 buyers."
   },
-  "efcdffcc-d036-4553-97eb-b85f5adb5b84": {
-   "name": "MISFITZ Clipping | $1,000 Budget",
-   "brand": "Clipping Collective",
-   "budget": 1000.0,
-   "spent": 58.44,
-   "people": 511,
-   "approved_clips": 2823,
-   "views": 394322,
+  "ae79610a-a86d-4ec8-b6ba-8782c78bd8af": {
+   "name": "Tim Chao | Official Clipping Campaign",
+   "brand": "Tim Chao Clips",
+   "budget": 5000.0,
+   "spent": 2189.93,
+   "people": 14,
+   "approved_clips": 54,
+   "views": 998442,
    "pay": {
     "tiktok": [
-     1.0,
-     1.5,
-     150.0
+     3.0,
+     6.0,
+     200.0
     ],
     "instagram": [
-     1.0,
-     1.5,
-     150.0
-    ],
-    "youtube": [
-     1.0,
-     1.5,
-     150.0
+     3.0,
+     6.0,
+     200.0
     ]
    },
    "topics": [
-    "gaming"
+    "business"
    ],
    "apply": false,
-   "rules": "Get paid $1.00 per 1,000 views to clip MISFITZ, a free mobile extraction shooter. 1) Download footage from the link below. 2) Make your own edit. 3) Post it on TikTok, Reels or Shorts. 4) Submit your post link here. Clips pay from 1,500 views, up to $150 each. New pages welcome."
+   "rules": "Get paid to create and distribute short-form clips of Tim Chao. Use approved content covering AI, entrepreneurship, business, and mindset. Follow campaign guidelines, submit your original videos, and earn rewards based on eligible organic views."
   },
   "1077608b-3026-4535-9cf4-7990aa95d64f": {
    "name": "Earn $1 Per 1k Views For McQueen Clips",
@@ -3696,6 +3486,21 @@
    ],
    "apply": false,
    "rules": "Go viral clipping for MegaMcqueen"
+  },
+  "a41d2260-f9c7-4af3-9c69-a6cc9b13ce91": {
+   "name": "SEGA - STRANGER THAN HEAVEN Prologue Demo Clipping",
+   "brand": "Clipping Culture",
+   "budget": 22000.0,
+   "spent": 12287.04,
+   "people": 329,
+   "approved_clips": 2490,
+   "views": 10017725,
+   "pay": {},
+   "topics": [
+    "entertainment"
+   ],
+   "apply": false,
+   "rules": "Clip highlight moments from the STRANGER THAN HEAVEN Prologue Demo. Combat, cinematics, exploration, and side content are all good to clip. Post to TikTok, Instagram Reels, or YouTube Shorts."
   },
   "42bd1430-c907-48b5-ba71-57559ee2da94": {
    "name": "Clips podcast y hablando - Instagram/Tiktok/Youtube",
@@ -3726,14 +3531,133 @@
    "apply": false,
    "rules": ""
   },
+  "16372325-26c7-4171-876b-d345899673f1": {
+   "name": "16MB Games - Terra Campaign",
+   "brand": "16MB Games",
+   "budget": 1000.0,
+   "spent": 314.83,
+   "people": 198,
+   "approved_clips": 398,
+   "views": 366357,
+   "pay": {
+    "instagram": [
+     1.0,
+     3.0,
+     75.0
+    ],
+    "youtube": [
+     1.0,
+     3.0,
+     75.0
+    ]
+   },
+   "topics": [
+    "gaming"
+   ],
+   "apply": false,
+   "rules": "Start with a tiny needle and destroy an entire city! Upgrade your tools, unlock explosives and deploy demolition machines in Demolition Earth. Create engaging gameplay clips and show the world this incredible free browser game. No downloads required. Play now at 16MBgames.com!"
+  },
+  "7ea48b1f-51f6-485c-86ce-665fe92a4125": {
+   "name": "Scott Leonard YouTube",
+   "brand": "Scott Leonard",
+   "budget": 1000.0,
+   "spent": 335.93,
+   "people": 42,
+   "approved_clips": 76,
+   "views": 356745,
+   "pay": {
+    "tiktok": [
+     1.5,
+     5.0,
+     100.0
+    ],
+    "instagram": [
+     1.5,
+     5.0,
+     100.0
+    ],
+    "youtube": [
+     1.5,
+     5.0,
+     100.0
+    ],
+    "facebook": [
+     1.5,
+     5.0,
+     100.0
+    ]
+   },
+   "topics": [
+    "personal-brand"
+   ],
+   "apply": false,
+   "rules": "Create short-form clips from Scott Leonard's YouTube LIVE streams tab. Find moments on motivation, mindset, personal growth, business, and commentary. Make engaging standalone clips for TikTok, IG, YouTube, and Facebook."
+  },
+  "027f8e38-8b9e-467a-967f-83aba816ce89": {
+   "name": "Xizzxy Clips",
+   "brand": "meow",
+   "budget": 1000.0,
+   "spent": 270.35,
+   "people": 50,
+   "approved_clips": 81,
+   "views": 1294200,
+   "pay": {
+    "tiktok": [
+     0.1,
+     1.0,
+     100.0
+    ],
+    "instagram": [
+     0.1,
+     1.0,
+     100.0
+    ],
+    "youtube": [
+     0.1,
+     1.0,
+     100.0
+    ],
+    "x": [
+     0.1,
+     1.0,
+     100.0
+    ]
+   },
+   "topics": [
+    "entertainment"
+   ],
+   "apply": false,
+   "rules": "Make edits of Xizzxy or clip funny, viral moments from her Twitch streams. $0.10 per 1K approved views, 5K view minimum per video. Post on TikTok, IG Reels or YT Shorts, tag @xizzxy and tell viewers to follow her. Read the full guidelines (google doc) before posting."
+  },
+  "20c83b6d-cc54-47a2-83e5-91befe9552f2": {
+   "name": "TREAM × KATI K – LIEDER | ARD-Weihnachtssingen",
+   "brand": "Tream GmbH",
+   "budget": 2400.0,
+   "spent": 260.36,
+   "people": 39,
+   "approved_clips": 68,
+   "views": 244531,
+   "pay": {
+    "tiktok": [
+     1.5,
+     10.0,
+     75.0
+    ]
+   },
+   "topics": [
+    "music"
+   ],
+   "apply": false,
+   "rules": "Post a TikTok clip of “LIEDER” by TREAM × KATI K between December 27 and 31, 2026. Which moment from the ARD Weihnachtssingen sticks with you? A glance between the two or the entire stadium during the chorus? Use only approved footage with the original live audio."
+  },
   "72dee9ef-6d23-46b4-b3d7-f5ff07e0a741": {
    "name": "Content Rewards x WayinVideo UGC",
    "brand": "Content Rewards x WayinVideo",
    "budget": 10000.0,
-   "spent": 4262.55,
-   "people": 12,
-   "approved_clips": 84,
-   "views": 927865,
+   "spent": 3759.48,
+   "people": 11,
+   "approved_clips": 83,
+   "views": 759103,
    "pay": {
     "tiktok": [
      4.0,
@@ -3757,47 +3681,6 @@
    "apply": false,
    "rules": "Create UGC videos featuring both Content Rewards and WayinVideo and get paid for your views."
   },
-  "82f06d4e-5536-4ff2-b1c7-2600360a305a": {
-   "name": "NEOmera | Medicine Engineered for One",
-   "brand": "Neo7BioScience",
-   "budget": 1500.0,
-   "spent": 1378.54,
-   "people": 30,
-   "approved_clips": 37,
-   "views": 438016,
-   "pay": {
-    "tiktok": [
-     2.75,
-     2.0,
-     200.0
-    ],
-    "instagram": [
-     2.75,
-     2.0,
-     200.0
-    ],
-    "youtube": [
-     2.75,
-     2.0,
-     200.0
-    ],
-    "x": [
-     2.75,
-     2.0,
-     200.0
-    ],
-    "facebook": [
-     2.75,
-     2.0,
-     200.0
-    ]
-   },
-   "topics": [
-    "health-wellness"
-   ],
-   "apply": false,
-   "rules": "Help Neo7Bioscience introduce NEOmera and the science of individualized medicine to the world. Share our cinematic video exploring why individual biology matters in healthcare. Repost the approved video, raise awareness and spark meaningful conversations about precision medicine."
-  },
   "e1c76ee8-18b6-4352-b2f7-4e8b9cb3853a": {
    "name": "Sam Wolfe",
    "brand": "MPT",
@@ -3805,7 +3688,7 @@
    "spent": 319.0,
    "people": 33,
    "approved_clips": 34,
-   "views": 446629,
+   "views": 446744,
    "pay": {},
    "topics": [
     "music"
@@ -3813,65 +3696,23 @@
    "apply": false,
    "rules": "UPDATED: most entries didn't follow the UGC brief, so this is now a GTA campaign. Record your own GTA gameplay cut to Sam Wolfe's EDM track \"Control Delete\": escapes, heists, wanted-level wipes, night drives that match the hook. Min 1,000 followers. $10 per approved video."
   },
-  "a4559c6b-082e-4ba4-a6fd-040ae55a2cb6": {
-   "name": "NicoIsCold Clipping - $1 Per 1k Views",
-   "brand": "Nico Clips",
-   "budget": 1000.0,
-   "spent": 765.93,
-   "people": 15,
-   "approved_clips": 28,
-   "views": 725278,
-   "pay": {
-    "tiktok": [
-     1.0,
-     25.0,
-     250.0
-    ],
-    "instagram": [
-     1.0,
-     25.0,
-     250.0
-    ],
-    "youtube": [
-     1.0,
-     25.0,
-     250.0
-    ],
-    "x": [
-     1.0,
-     25.0,
-     250.0
-    ],
-    "facebook": [
-     1.0,
-     25.0,
-     250.0
-    ]
-   },
-   "topics": [
-    "comedy",
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "Turn the funniest moments from NicoIsCold's Zoom call videos into short clips for TikTok, Instagram Reels, Facebook Reels and YouTube Shorts."
-  },
   "b069e7cb-f580-48b5-9a0c-87b9f74678a5": {
    "name": "Sad Baby X Nook Nooks Clipping",
    "brand": "Clip Influence",
    "budget": 20000.0,
-   "spent": 14122.4,
-   "people": 77,
-   "approved_clips": 586,
-   "views": 12115565,
+   "spent": 14632.01,
+   "people": 78,
+   "approved_clips": 614,
+   "views": 12637613,
    "pay": {
     "instagram": [
-     1.75,
-     1.75,
+     1.6,
+     1.6,
      500.0
     ],
     "tiktok": [
-     1.75,
-     1.75,
+     1.6,
+     1.6,
      500.0
     ]
    },
@@ -3880,38 +3721,6 @@
    ],
    "apply": false,
    "rules": "Get paid $2 per 1,000 verified views to clip for the official Sad Baby x Nook Nooks campaign. Share unboxings, super-rare hunts, collectible displays, tiny Nook Nooks details, and relatable Sad Baby moments. Position both collections as must-have toys."
-  },
-  "60e6cbf1-73fb-4c96-b7f8-3b94d5806a31": {
-   "name": "Makeup Store Simulator by e.l.f",
-   "brand": "BloxClips",
-   "budget": 17500.0,
-   "spent": 4680.36,
-   "people": 109,
-   "approved_clips": 2398,
-   "views": 4346248,
-   "pay": {
-    "youtube": [
-     1.0,
-     5.0,
-     300.0
-    ],
-    "instagram": [
-     1.0,
-     1.0,
-     300.0
-    ],
-    "tiktok": [
-     1.0,
-     1.0,
-     300.0
-    ]
-   },
-   "topics": [
-    "roblox",
-    "gaming"
-   ],
-   "apply": false,
-   "rules": "Make Roblox videos for girls about Makeup Store Simulator e.l.f. UP! on a new girl-branded account, and get viewers to play it"
   },
   "e8d74b92-038a-4ffa-9c85-d0b6cdbc03b6": {
    "name": "Vi City Edits Clipping| Icy + Him Special",
@@ -3948,10 +3757,10 @@
    "name": "Fanvue Clipping Campaign [VIRAL]",
    "brand": "Bounty",
    "budget": 12600.0,
-   "spent": 1148.84,
-   "people": 62,
-   "approved_clips": 234,
-   "views": 664274,
+   "spent": 1264.26,
+   "people": 64,
+   "approved_clips": 245,
+   "views": 735855,
    "pay": {
     "instagram": [
      1.5,
@@ -3971,63 +3780,6 @@
    ],
    "apply": false,
    "rules": "Make short videos and slideshows about making money with AI girls, and show people they can create their own on creatorinseconds.com, Fanvue's free AI creator builder. 7 proven formats, no filming needed. TikTok + IG, $1.50 per 1K views, up to $200 per post. Read the Notion before posting."
-  },
-  "ae79610a-a86d-4ec8-b6ba-8782c78bd8af": {
-   "name": "Tim Chao | Official Clipping Campaign",
-   "brand": "Tim Chao Clips",
-   "budget": 5000.0,
-   "spent": 1286.95,
-   "people": 14,
-   "approved_clips": 43,
-   "views": 696358,
-   "pay": {
-    "tiktok": [
-     3.0,
-     6.0,
-     200.0
-    ],
-    "instagram": [
-     3.0,
-     6.0,
-     200.0
-    ]
-   },
-   "topics": [
-    "business"
-   ],
-   "apply": false,
-   "rules": "Get paid to create and distribute short-form clips of Tim Chao. Use approved content covering AI, entrepreneurship, business, and mindset. Follow campaign guidelines, submit your original videos, and earn rewards based on eligible organic views."
-  },
-  "214bf1e1-be34-4cb0-be20-2fff2e2c9c35": {
-   "name": "NBA FRANCE",
-   "brand": "ClipHaus",
-   "budget": 10000.0,
-   "spent": 6235.82,
-   "people": 208,
-   "approved_clips": 747,
-   "views": 6278150,
-   "pay": {
-    "tiktok": [
-     1.0,
-     2.0,
-     150.0
-    ],
-    "instagram": [
-     1.0,
-     2.0,
-     150.0
-    ],
-    "youtube": [
-     1.0,
-     2.0,
-     150.0
-    ]
-   },
-   "topics": [
-    "sports"
-   ],
-   "apply": false,
-   "rules": "Clip the biggest NBA moments from Prime Video! 🔥 Dunks, buzzer-beaters, clutch plays, French NBA stars, and exclusive interviews. 🎬 Use the provided NBA highlights to create engaging edits for French basketball fans. 🇫🇷 50%+ French audience required"
   },
   "e7d41210-0f7e-4385-87e7-f708d73f6720": {
    "name": "Clip Don's Raids (Twitch Raids but on YT)",
@@ -4065,14 +3817,66 @@
    "apply": false,
    "rules": "Make content out of the raids Don Benitez does. Check the link for a list of raided people's VODs. The VODs in the list are each accompanied by a timestamp for when the raid actually occurs. You can also just clip anything you want from DB's streams, but the raids are a goldmine, so I suggest them."
   },
+  "778eff52-25a2-4ff2-a8d1-bb396ab645c9": {
+   "name": "Santa Cruz Medicinals Clipping",
+   "brand": "VitaClips",
+   "budget": 13888.0,
+   "spent": 5707.85,
+   "people": 23,
+   "approved_clips": 96,
+   "views": 8799214,
+   "pay": {
+    "tiktok": [
+     1.0,
+     5.0,
+     200.0
+    ],
+    "instagram": [
+     1.0,
+     5.0,
+     200.0
+    ],
+    "youtube": [
+     1.0,
+     5.0,
+     200.0
+    ]
+   },
+   "topics": [
+    "lifestyle"
+   ],
+   "apply": false,
+   "rules": "This campaign is for creating viral clips from Santa Cruz Medicinals recent long form content. See the Clipper Brief & Rules Document for Full Details."
+  },
+  "e1afc70e-3809-49dd-99fa-1897c3853f78": {
+   "name": "Pozea: we make the slideshows. You get paid.",
+   "brand": "Pozea",
+   "budget": 1000.0,
+   "spent": 498.74,
+   "people": 15,
+   "approved_clips": 76,
+   "views": 454560,
+   "pay": {
+    "tiktok": [
+     1.0,
+     1.0,
+     150.0
+    ]
+   },
+   "topics": [
+    "technology"
+   ],
+   "apply": false,
+   "rules": "Earn from TikTok, literally anywhere. We send you finished slideshows in a format that has passed 1M views on more than 50 of our posts these last 2 months. You warm up an account and press post."
+  },
   "601a9528-46cf-43b2-b181-3260a7abcb12": {
    "name": "علي الحامد",
    "brand": "Arabic Clipping",
    "budget": 6000.0,
-   "spent": 4299.37,
-   "people": 46,
-   "approved_clips": 358,
-   "views": 10409770,
+   "spent": 4613.93,
+   "people": 48,
+   "approved_clips": 417,
+   "views": 11114773,
    "pay": {
     "tiktok": [
      0.5,
@@ -4095,10 +3899,10 @@
    "name": "$5,000 Ultimate Fighting Bots Campaign",
    "brand": "ClippedIn",
    "budget": 5000.0,
-   "spent": 4617.48,
-   "people": 73,
-   "approved_clips": 349,
-   "views": 2058606,
+   "spent": 4535.22,
+   "people": 74,
+   "approved_clips": 153,
+   "views": 1843159,
    "pay": {
     "tiktok": [
      2.0,
@@ -4117,40 +3921,40 @@
    "apply": false,
    "rules": "Ultimate Bots live at TwitchCon, Nov 13 to 15. Clip the robot boxing, kickboxing and dancing from twitch.tv/ufb0ts. \"Follow @ufbots on Instagram #UltimateBots\" in every caption. Call it boxing, kickboxing or dancing only. $2 CPM, up to $150 per clip. Full rules in the guidelines."
   },
-  "16372325-26c7-4171-876b-d345899673f1": {
-   "name": "16MB Games - Terra Campaign",
-   "brand": "16MB Games",
-   "budget": 1000.0,
-   "spent": 331.08,
-   "people": 104,
-   "approved_clips": 187,
-   "views": 336458,
+  "683bb39d-b656-477f-be79-d808093d1232": {
+   "name": "Pocket Money Faceless Edits",
+   "brand": "Distributed",
+   "budget": 5000.0,
+   "spent": 1163.54,
+   "people": 38,
+   "approved_clips": 364,
+   "views": 1271919,
    "pay": {
+    "tiktok": [
+     1.0,
+     1.0,
+     300.0
+    ],
     "instagram": [
      1.0,
-     3.0,
-     75.0
-    ],
-    "youtube": [
      1.0,
-     3.0,
-     75.0
+     300.0
     ]
    },
    "topics": [
-    "gaming"
+    "finance"
    ],
    "apply": false,
-   "rules": "Start with a tiny needle and destroy an entire city! Upgrade your tools, unlock explosives and deploy demolition machines in Demolition Earth. Create engaging gameplay clips and show the world this incredible free browser game. No downloads required. Play now at 16MBgames.com!"
+   "rules": "Post Faceless content for Pocket Money using proven VIRAL formats we give you. $1 CPM + Success Guide & 1-on-1 coaching."
   },
   "fb91efff-025b-4d50-b88f-55d67cf76c7a": {
    "name": "Fliff | NFL Season Kickoff | $3.5K Budget $.75 CPM",
    "brand": "ContentFund",
    "budget": 3411.69,
-   "spent": 2133.32,
+   "spent": 2149.29,
    "people": 10,
-   "approved_clips": 234,
-   "views": 2836524,
+   "approved_clips": 235,
+   "views": 2855757,
    "pay": {
     "tiktok": [
      0.75,
@@ -4179,10 +3983,10 @@
    "name": "Todd V",
    "brand": "Clipperazzi",
    "budget": 3400.0,
-   "spent": 2748.05,
+   "spent": 2921.57,
    "people": 61,
-   "approved_clips": 1411,
-   "views": 2440581,
+   "approved_clips": 1469,
+   "views": 2584385,
    "pay": {
     "tiktok": [
      1.5,
@@ -4236,49 +4040,18 @@
    "apply": false,
    "rules": "I Hate Models × Clipr Agency Join the official clipping campaign for I Hate Models. Create and post short-form clips to help push the artist to new audiences across TikTok, Instagram Reels, and YouTube Shorts. High-quality edits, strong hooks, and engaging moments perform best."
   },
-  "4546085f-8a37-40a3-8233-79d3f97be678": {
-   "name": "The Womack Sisters Clipping | Part 2",
-   "brand": "The Clip Ship",
-   "budget": 2194.0,
-   "spent": 2036.01,
-   "people": 47,
-   "approved_clips": 112,
-   "views": 2390596,
-   "pay": {
-    "tiktok": [
-     1.0,
-     1.0,
-     300.0
-    ],
-    "instagram": [
-     1.0,
-     1.0,
-     300.0
-    ],
-    "youtube": [
-     1.0,
-     1.0,
-     300.0
-    ]
-   },
-   "topics": [
-    "music"
-   ],
-   "apply": false,
-   "rules": "Cut clips from the approved folder that make people feel like they are discovering The Womack Sisters first. Viewers should come away wanting to look the trio up and play the record."
-  },
   "0a324da0-1e7f-4a4f-97ec-345d97e3bd5e": {
    "name": "LOCK IN - SLIDESHOWS",
    "brand": "curated",
    "budget": 1500.0,
-   "spent": 873.34,
+   "spent": 940.25,
    "people": 10,
-   "approved_clips": 83,
-   "views": 556322,
+   "approved_clips": 86,
+   "views": 592392,
    "pay": {
     "tiktok": [
-     1.5,
-     3.0,
+     1.0,
+     2.0,
      500.0
     ]
    },
@@ -4292,10 +4065,10 @@
    "name": "Stunnah Beatz - Moments | Audio Only Campaign",
    "brand": "Music Promo Clippers",
    "budget": 1700.0,
-   "spent": 1461.03,
-   "people": 303,
-   "approved_clips": 943,
-   "views": 9383098,
+   "spent": 1538.83,
+   "people": 304,
+   "approved_clips": 949,
+   "views": 9485725,
    "pay": {
     "tiktok": [
      0.75,
@@ -4328,10 +4101,10 @@
    "name": "The Weeknd - Hong Kong Performance Clipping",
    "brand": "Artist Influence",
    "budget": 1500.0,
-   "spent": 1021.34,
+   "spent": 1031.84,
    "people": 56,
-   "approved_clips": 77,
-   "views": 659027,
+   "approved_clips": 78,
+   "views": 665523,
    "pay": {
     "tiktok": [
      1.5,
@@ -4354,10 +4127,10 @@
    "name": "Sammer - No Te Alcanzan (GTA VI)",
    "brand": "Verge Records",
    "budget": 1000.0,
-   "spent": 203.04,
+   "spent": 203.12,
    "people": 48,
    "approved_clips": 115,
-   "views": 544753,
+   "views": 544906,
    "pay": {
     "tiktok": [
      1.0,
@@ -4376,31 +4149,31 @@
    "apply": false,
    "rules": "This is a Spanish-language clipping campaign that pairs pensive, nostalgic animated scenes and GTA 6 moments with Sammer's new single. The song is romantic and nostalgic. It's about giving everything to someone and feeling like it's never enough: the \"te amos\" don't reach them."
   },
-  "1f57b73e-5d13-4094-89f6-3c47fdd2df70": {
-   "name": "$2,500 Blue 'Oh, Lover' Sound Campaign",
-   "brand": "ClippedIn",
-   "budget": 2500.0,
-   "spent": 1714.77,
-   "people": 20,
-   "approved_clips": 52,
-   "views": 4073141,
+  "76ab0c80-c6c6-4ba1-a4fd-e9e48578dee4": {
+   "name": "Avengers: Doomsday Clipping Campaign",
+   "brand": "Placements",
+   "budget": 1750.0,
+   "spent": 1389.96,
+   "people": 14,
+   "approved_clips": 58,
+   "views": 20512051,
    "pay": {
     "tiktok": [
-     1.0,
+     0.5,
      2.0,
-     150.0
+     35.0
     ],
     "instagram": [
-     1.0,
+     0.5,
      2.0,
-     150.0
+     35.0
     ]
    },
    "topics": [
     "music"
    ],
    "apply": false,
-   "rules": "Blue \"oh, lover\" Sound Campaign. Delusion edits: rom com fantasy, then reality hits on the next \"oh, lover\". Official sound only, mute all original audio. Caption must include \"oh, lover by Blue\". 60%+ Tier 1 audience. $1 CPM, up to $150 per clip. Full rules in the guidelines."
+   "rules": "Create Avengers: Doomsday content with the required audo."
   },
   "44d6e9e6-42b6-4ff3-b646-4e5a1395b601": {
    "name": "Parrot (shark tank episode) - $1.5/1k views",
@@ -4433,45 +4206,14 @@
    "apply": false,
    "rules": "Clip our Shark Tank episode and get paid $1.50 per 1,000 views! Focus on high-energy pitches, intense negotiations, and creator reactions. Submissions must include captions and tag our account. Clean edits only—no bots or fake views. Grab raw footage and post now!"
   },
-  "d9aa9f9e-79d7-4e0a-81bd-57179f58c79a": {
-   "name": "Viral.Clipz X Ahmed Al-Kadri",
-   "brand": "Viral Clipz",
-   "budget": 1400.0,
-   "spent": 330.84,
-   "people": 19,
-   "approved_clips": 49,
-   "views": 382328,
-   "pay": {
-    "youtube": [
-     0.75,
-     1.0,
-     80.0
-    ],
-    "tiktok": [
-     0.75,
-     1.0,
-     80.0
-    ],
-    "instagram": [
-     0.75,
-     1.0,
-     80.0
-    ]
-   },
-   "topics": [
-    "entertainment"
-   ],
-   "apply": false,
-   "rules": "💪🏽 Help Ahmed Al Kadri take over the internet! Clip his funniest moments, wildest reactions, and most relatable jokes into viral content. Post across TikTok, Instagram Reels, and YouTube Shorts. Make people laugh, stop the scroll, and turn every clip into a potential viral hit! 🔥"
-  },
   "4f8f51e7-91b7-4e91-8f6d-ef160f2d0374": {
    "name": "TDCTRADES CLIPPING CAMPAIGN",
    "brand": "STRATFORGE",
    "budget": 2690.0,
-   "spent": 2361.17,
+   "spent": 2361.74,
    "people": 13,
    "approved_clips": 41,
-   "views": 894665,
+   "views": 894928,
    "pay": {
     "tiktok": [
      1.0,
@@ -4518,47 +4260,58 @@
    "apply": false,
    "rules": "Make TikTok slideshows for Agent Arcade: An app where AI trades for you. We have the formats and copy ready for you, all you have to do is get a little creative and post."
   },
-  "2bd47926-f513-4cf1-8222-e9921749a18b": {
-   "name": "HINT: Can You Guess the Card?",
-   "brand": "Hint",
+  "ce16667f-ec16-4269-9fe2-fb81a13debb7": {
+   "name": "herCULES – GTA (feat. KSHMR) | GTA 6 CLIPPING",
+   "brand": "Dance Advisor",
    "budget": 1000.0,
-   "spent": 810.7,
-   "people": 25,
-   "approved_clips": 43,
-   "views": 355669,
+   "spent": 437.4,
+   "people": 16,
+   "approved_clips": 26,
+   "views": 3869152,
    "pay": {
     "tiktok": [
-     5.0,
-     20.0,
-     200.0
+     1.0,
+     2.0,
+     100.0
     ],
     "instagram": [
-     5.0,
-     20.0,
-     200.0
-    ],
-    "youtube": [
-     5.0,
-     20.0,
-     200.0
-    ],
-    "x": [
-     5.0,
-     20.0,
-     200.0
-    ],
-    "facebook": [
-     5.0,
-     20.0,
-     200.0
+     1.0,
+     2.0,
+     100.0
     ]
    },
    "topics": [
-    "mobile-gaming",
-    "gaming"
+    "music"
    ],
    "apply": false,
-   "rules": "Make short videos playing HINT, a free daily guessing game for iPhone and Android. Each card reveals clues one by one: film yourself, friends or family trying to guess the answer before the last hint. Show the app on screen and tell viewers to download HINT for free."
+   "rules": "The song is called GTA. Make GTA 6 clips with it. Pick a lane from the brief or bring your own idea, put your biggest moment on the drop, and post with the official sound."
+  },
+  "104361d6-7cf6-4e00-b8d6-7c24368aef9f": {
+   "name": "Clippe Marcos Twitch-Streams",
+   "brand": "Apex Insulae Limited",
+   "budget": 1000.0,
+   "spent": 296.51,
+   "people": 8,
+   "approved_clips": 421,
+   "views": 1397058,
+   "pay": {
+    "tiktok": [
+     0.25,
+     2.0,
+     100.0
+    ],
+    "instagram": [
+     0.25,
+     2.0,
+     100.0
+    ]
+   },
+   "topics": [
+    "streamer",
+    "personal-brand"
+   ],
+   "apply": true,
+   "rules": "Schneide die besten Momente aus meinen Twitch-Streams über Business, Unternehmertum und Personal Branding und poste sie als Kurzvideo auf TikTok, Reels oder Shorts. Du wirst pro 1.000 Aufrufe bezahlt. Nur Stream-Material, Twitch-Name in die Caption, keine Bots."
   },
   "79a61158-2a13-4b5a-9a96-5e4c3d54a752": {
    "name": "FlexShot Clipping · 0,50 $ / 1 000 vues",
@@ -4589,64 +4342,6 @@
    "apply": true,
    "rules": "Poste des vidéos qui montrent des photos générées avec FlexShot. Formats prêts à tourner et exemples fournis dans le Discord."
   },
-  "104361d6-7cf6-4e00-b8d6-7c24368aef9f": {
-   "name": "Clippe Marcos Twitch-Streams",
-   "brand": "Apex Insulae Limited",
-   "budget": 1000.0,
-   "spent": 260.24,
-   "people": 7,
-   "approved_clips": 418,
-   "views": 1261608,
-   "pay": {
-    "tiktok": [
-     0.25,
-     2.0,
-     100.0
-    ],
-    "instagram": [
-     0.25,
-     2.0,
-     100.0
-    ]
-   },
-   "topics": [
-    "streamer",
-    "personal-brand"
-   ],
-   "apply": true,
-   "rules": "Schneide die besten Momente aus meinen Twitch-Streams über Business, Unternehmertum und Personal Branding und poste sie als Kurzvideo auf TikTok, Reels oder Shorts. Du wirst pro 1.000 Aufrufe bezahlt. Nur Stream-Material, Twitch-Name in die Caption, keine Bots."
-  },
-  "778eff52-25a2-4ff2-a8d1-bb396ab645c9": {
-   "name": "Santa Cruz Medicinals Clipping",
-   "brand": "VitaClips",
-   "budget": 13888.0,
-   "spent": 2051.9,
-   "people": 18,
-   "approved_clips": 53,
-   "views": 3789903,
-   "pay": {
-    "tiktok": [
-     1.0,
-     5.0,
-     200.0
-    ],
-    "instagram": [
-     1.0,
-     5.0,
-     200.0
-    ],
-    "youtube": [
-     1.0,
-     5.0,
-     200.0
-    ]
-   },
-   "topics": [
-    "lifestyle"
-   ],
-   "apply": false,
-   "rules": "This campaign is for creating viral clips from Santa Cruz Medicinals recent long form content. See the Clipper Brief & Rules Document for Full Details."
-  },
   "5dc87b78-0362-486e-8d32-58985e8d0fa3": {
    "name": "Yan Deschênes Clipping",
    "brand": "Yan Deschênes Clips",
@@ -4676,14 +4371,35 @@
    "apply": false,
    "rules": "Clip le contenu de Yan Deschênes et gagne 2$ pour chaque 1000 vues."
   },
+  "078aa88a-713d-4170-ba30-8c1e157a1cf0": {
+   "name": "Sacha SLIDESHOWS [HEALTH]",
+   "brand": "Reachify",
+   "budget": 3638.0,
+   "spent": 3084.56,
+   "people": 20,
+   "approved_clips": 368,
+   "views": 1929347,
+   "pay": {
+    "tiktok": [
+     1.0,
+     1.0,
+     400.0
+    ]
+   },
+   "topics": [
+    "health-wellness"
+   ],
+   "apply": false,
+   "rules": "Get paid for views you generate creating content about Sacha"
+  },
   "c76cecac-adfd-462f-8a13-d16b44d45a99": {
    "name": "Driveitlikestoleit Clips",
    "brand": "Brazil Clips",
    "budget": 1350.0,
-   "spent": 721.71,
+   "spent": 721.81,
    "people": 20,
    "approved_clips": 220,
-   "views": 2211135,
+   "views": 2217840,
    "pay": {
     "tiktok": [
      0.3,
@@ -4706,6 +4422,65 @@
    ],
    "apply": false,
    "rules": "Gerar o maior número possível de cortes através dos vídeos presentes nas redes do Driveitlikestoleit , use sua criatividade, procure os formatos mais virais, e seja pago por cada clipe enviado. Seja criativo."
+  },
+  "4e4d33a8-0513-4066-90e0-6adb05b9c621": {
+   "name": "Blind Dating Show - $3000",
+   "brand": "CLIP IT UP",
+   "budget": 3000.0,
+   "spent": 670.29,
+   "people": 14,
+   "approved_clips": 28,
+   "views": 1060355,
+   "pay": {
+    "tiktok": [
+     0.6,
+     2.0,
+     100.0
+    ],
+    "instagram": [
+     0.6,
+     2.0,
+     100.0
+    ]
+   },
+   "topics": [
+    "relationships-dating",
+    "lifestyle"
+   ],
+   "apply": false,
+   "rules": "Get paid to turn the best moments from our real-life dating show into short-form clips. Share funny interactions, unexpected reactions and standout personalities while directing viewers to the creator's official profiles. Campaign budget: $3,000 | Rate: $0.60 per 1,000 eligible views"
+  },
+  "2609068d-e13d-45d1-9ad4-f2375a391f92": {
+   "name": "AI Language Learn App Clipping [Viral]",
+   "brand": "ClipScales",
+   "budget": 1000.0,
+   "spent": 491.2,
+   "people": 31,
+   "approved_clips": 227,
+   "views": 306117,
+   "pay": {
+    "tiktok": [
+     1.4,
+     1.4,
+     300.0
+    ],
+    "instagram": [
+     1.5,
+     1.5,
+     300.0
+    ],
+    "youtube": [
+     1.1,
+     1.1,
+     300.0
+    ]
+   },
+   "topics": [
+    "app",
+    "technology"
+   ],
+   "apply": false,
+   "rules": "Create engaging short-form videos or slideshows of Slova, an AI that teaches you the Russian language. Use my tool to make videos in one click. Easy Virality. Earn Big."
   },
   "2033c62a-d8b3-4c35-ad95-c6a51e03c1e2": {
    "name": "ETCréations OCTOBRE 26",
@@ -4786,6 +4561,48 @@
    "apply": true,
    "rules": "Tellonym ist eine anonyme Frage-Antwort-App, mit der man anonyme Fragen, Beichten und Nachrichten von Followern, Freunden oder Fremden bekommt — beliebt für Q&As, Geständnisse und \"Get to know me\"-Content."
   },
+  "027d2b59-4d8c-4eb6-b44a-bdd58d94805d": {
+   "name": "Clip a cannabis-science film: $1.50 per 1K views",
+   "brand": "Justin Hartfield",
+   "budget": 2000.0,
+   "spent": 395.75,
+   "people": 133,
+   "approved_clips": 215,
+   "views": 287395,
+   "pay": {
+    "youtube": [
+     2.0,
+     2.0,
+     500.0
+    ]
+   },
+   "topics": [
+    "education"
+   ],
+   "apply": false,
+   "rules": "Cut 15-60 second vertical clips from my 15-minute film on why people smoke weed every day: running low before your first joint, smoking vs. eating, omega-3s, and the 4-week test. $1.50 per 1K views on YouTube Shorts and Instagram, $1.00 on X. From 2,000 views, up to $100 a clip."
+  },
+  "99f5b3fa-3510-4e0f-a959-dbef5f525e1b": {
+   "name": "SapphireUnique (Song Promo) Altona beach",
+   "brand": "Clipping Angel - Music Clipping & UGC",
+   "budget": 1000.0,
+   "spent": 279.11,
+   "people": 10,
+   "approved_clips": 40,
+   "views": 3033145,
+   "pay": {
+    "tiktok": [
+     0.4,
+     10.0,
+     20.0
+    ]
+   },
+   "topics": [
+    "music"
+   ],
+   "apply": false,
+   "rules": "Share your content with Altona Beach Tiktok Sound and get paid for UGC/clipping views."
+  },
   "6c1e22d1-3a86-471f-958d-212b5e96cd7c": {
    "name": "Fantasy by Aria (Any Content)",
    "brand": "Promote Song Crossfaded by HXPETRAIN",
@@ -4809,10 +4626,10 @@
    "name": "Clip for GRAMMY® Winner Al Walser",
    "brand": "Cut The Bull Ent.",
    "budget": 1000.0,
-   "spent": 785.11,
+   "spent": 785.12,
    "people": 15,
    "approved_clips": 29,
-   "views": 1580738,
+   "views": 1580837,
    "pay": {
     "tiktok": [
      1.5,
@@ -4830,6 +4647,59 @@
    ],
    "apply": false,
    "rules": "Make it big! Turn GRAMMY® winner Al Walser’s “But I’m Still Your Baby” into the song everyone’s sharing. Get paid for real views. Your concept. Your style. Music video optional. This one’s wide open — post any type of content or use parts of the music video below."
+  },
+  "2ba8417f-4dc1-4720-a919-430cab574796": {
+   "name": "Yousri El Anbri - Netherlands or Morocco?",
+   "brand": "Voetbalinc",
+   "budget": 1000.0,
+   "spent": 275.25,
+   "people": 84,
+   "approved_clips": 176,
+   "views": 293314,
+   "pay": {
+    "tiktok": [
+     1.0,
+     2.0,
+     100.0
+    ]
+   },
+   "topics": [
+    "football-soccer",
+    "sports"
+   ],
+   "apply": false,
+   "rules": "Clip Yousri El Anbri, 20-year-old defender at VVV-Venlo (Dutch KKD). Born in NL to Moroccan parents, he can still choose the Netherlands or Morocco. Make him go viral with Dutch and Moroccan football fans. Highlight footage provided. Paid per 1K views."
+  },
+  "82314cbe-ba22-4a26-b8ac-53362c1f2d39": {
+   "name": "Michael Gene Clipping [$500 Payout]",
+   "brand": "Dreaming Digital",
+   "budget": 993.91,
+   "spent": 218.91,
+   "people": 117,
+   "approved_clips": 619,
+   "views": 288910,
+   "pay": {
+    "youtube": [
+     1.1,
+     2.0,
+     500.0
+    ],
+    "instagram": [
+     1.1,
+     2.0,
+     500.0
+    ],
+    "tiktok": [
+     1.1,
+     2.0,
+     500.0
+    ]
+   },
+   "topics": [
+    "personal-brand"
+   ],
+   "apply": false,
+   "rules": "Help drive awareness, views, and followers to Michael Gene’s personal brand across Instagram and TikTok. Michael Gene, known as @TheAppDaddy, is a multi-millionaire SaaS founder sharing lessons on building apps, SaaS companies, entrepreneurship, bootstrapping, AI, reselling, and scaling online products. Your goal is to repurpose his content into viral short-form clips that introduce more people to Michael Gene and encourage them to follow @TheAppDaddy on Instagram and TikTok."
   }
  }
 }
