@@ -43,7 +43,7 @@ class Window(webbrowser.BaseBrowser):
 
     def __init__(self, handle: str):
         super().__init__(); from stats import window
-        self.folder = window("youtube", handle)[0]
+        self.folder = window("google" if handle == "app" else "youtube", handle)[0]
 
     def open(self, url, new=0, autoraise=True):
         return subprocess.run(["open", "-na", "Google Chrome", "--args", f"--user-data-dir={self.folder}", "--no-first-run", "--no-default-browser-check", "--new-window", url]).returncode == 0
@@ -81,7 +81,7 @@ def main() -> int:
             continue                                            # another window gave it already
         said = sign_in(name, cfg, f"{len(cfg) - len(missing(cfg, KEYS)) + 1} of {len(cfg)}"); tries[name] = tries.get(name, 0) + 1; print(f"{name}: {said}", flush=True)
         if said == "testing":
-            project = json.loads(yt.CLIENT.read_text())["installed"]["project_id"]; subprocess.run(["open", f"https://console.cloud.google.com/auth/audience?project={project}"])
+            project = json.loads(yt.CLIENT.read_text())["installed"]["project_id"]; Window("app").open(f"https://console.cloud.google.com/auth/audience?project={project}&authuser=0")      # only this account made the app, others see "access blocked"
             pressed = say("The Google app is still in Testing: a key would end in 7 days.\n\n1. On the page that just opened press  Publish app, then  Confirm.\n2. Then press the button here, the sign-in goes on.", "First publish the app", "It is published").communicate()[0]
             if tries[name] > 2 or b"It is published" not in pressed or b"gave up:true" in pressed:
                 return 3

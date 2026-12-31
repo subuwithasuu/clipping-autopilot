@@ -28,6 +28,7 @@ windows:                        # page: [its own Chrome profile, port]. Where it
   youtube wrathstageclipshq: [chrome-brands/startupstage, 9332]
   youtube boardroomdailyhq: [chrome-brands/capitalbrief, 9333]
   youtube founderpitchdaily: [chrome-brands/ventureclip, 9335, 2]
+  google app: [chrome-brands/ventureclip, 9335, 0]      # the account that made the Google app for the uploads
   youtube dealdeskdaily-w9c: [chrome-brands/pitchroom, 9336]
   youtube ringsiderockeditshq: [chrome-brands/pitchroom, 9336]
   youtube capitalbriefdailyhq: [chrome-brands/dealdesk, 9337]
