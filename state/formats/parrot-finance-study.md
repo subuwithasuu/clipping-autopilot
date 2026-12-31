@@ -1,5 +1,17 @@
 # parrot-finance: what wins right now (2026-12-31)
 
+## Recipe 1: The Valuation Showdown
+- find in footage: A pitch segment where an investor offers a massive buyout or multi-million dollar cash offer and the founders calmly reject it.
+- first second: Investor asking founders directly if they would accept a huge multi-million cash offer for the entire company.
+- headline pattern: WHY THEY REJECTED A $[number] MILLION [offer]
+- seconds: [20, 35]
+  0s: Investor drops a massive cash buyout offer on the table.
+  3s: Founders instantly and calmly reject the multimillion-dollar check.
+  10s: Investor expresses shock and demands an explanation.
+  18s: Founders reveal their huge revenue growth projection.
+  26s: Final investor reaction and bold takeaway message.
+- headlines: WHY THEY REJECTED A $30 MILLION OFFER | HE TURNED DOWN A $10 MILLION CHECK | THE $50 MILLION CASH OFFER THEY REFUSED | WHY THIS FOUNDER SAID NO TO MILLIONS
+
 ## Shorts that beat their channel
 - 1798773 views, 39s: Scrub Daddy’s poker face https://youtube.com/shorts/6Te-Ub13Xj0
 - 14894578 views, 30s: The Future of Band-Aids https://youtube.com/shorts/oUhdFbgD1W8

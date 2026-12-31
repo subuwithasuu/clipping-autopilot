@@ -1,41 +1,39 @@
 # psyopanime: what wins right now (2026-12-31)
 
-## Recipe 1: The Nostalgic Childhood Panic
-- find in footage: A 1990s anime scene where a character comes home late and faces an angry parent.
-- first second: Children playing outside in a village street during golden hour
+## Recipe 1: The Nostalgic Childhood Prank
+- find in footage: Characters running outside near a traditional house or gateway, followed by an angry adult reacting.
+- first second: Children running joyfully towards a front gate with whimsical 1990s anime style.
 - headline pattern: Do you remember this childhood [noun]?
-- seconds: [25, 35]
-  cricket game begins
-  ball is hit high
-  evening falls
-  boy reaches home
-  mother gets angry
-  safe inside hiding
-- headlines: Do you remember this childhood fear? | Do you remember this childhood panic? | The most stressful childhood memory ever | Going home late as a 90s kid
+- seconds: [30, 35]
+  Two kids running joyfully towards the front gate at second 0
+  The boy plays and opens the gate at second 6
+  An angry authority figure walks out to scold them at second 17
+  The kids escape and hide behind a tree laughing at second 23
+- headlines: Do you remember this childhood gate swing? | When you stayed out too late playing outside | The childhood fear of being caught by mom | Do you remember this childhood hiding spot?
 
-## Recipe 2: The Absurd Comedy Reveal
-- find in footage: A 1990s anime character coming home and reacting with shock to a family member.
-- first second: A young man opening the front door and stepping inside
-- headline pattern: When you have an [adjective] [noun]
-- seconds: [30, 45]
-  young man comes home and enters
-  he realizes he has a baby sibling
-  he meets his dad who made it happen
-  he is left alone with the baby
-  he realizes the absurd age difference
-- headlines: When you have an 8-month-old little sister | When your dad surprises you with a sibling | Worst age gap in anime history | He did NOT expect to see this at home
+## Recipe 2: The Shocking Home Revelation
+- find in footage: A character entering a home and reacting with pure shock or confusion to a sudden family member.
+- first second: A young man coming home and opening the door in 90s aesthetic.
+- headline pattern: When you have an [adjective] little [noun]
+- seconds: [40, 45]
+  Young man comes home and enters the house at second 0
+  He realizes he has an unexpected family member at second 10
+  He meets the parent responsible at second 20
+  He is left alone to deal with the absurd situation at second 30
+  He complains about the situation as the scene peaks at second 41
+- headlines: When you have an 8-month-old little sister | When your dad brings home a surprise sibling | When you realize the age gap with your sibling | When you come home to total family chaos
 
-## Recipe 3: The Sudden Action Drop
-- find in footage: A 1990s anime martial arts scene with massive destruction and heavy impacts.
-- first second: An anime character shows martial arts moves in a desert.
-- headline pattern: [Number] items of [noun] power
-- seconds: [15, 30]
-  start of the action
-  mountain shot with original sound
-  rings thrown causing destruction
-  boy punches and destroys mountain
-  abrupt loop or fade
-- headlines: Just 3 bracelets power | Bro unleashed 10 percent of his power | When he finally stops holding back | The most satisfying anime destruction
+## Recipe 3: The Urban Legend Counterattack
+- find in footage: A rainy or dark street scene at night with an eerie character confrontation turning into action.
+- first second: A rainy urban street at night in classic 90s anime aesthetic.
+- headline pattern: A JAPANESE URBAN LEGEND about [noun]
+- seconds: [35, 40]
+  Urban legend setup on a rainy street at second 0
+  A spooky character confronts the protagonist at second 8
+  The protagonist pulls out a weapon or fights back at second 17
+  The monster charges aggressively at second 26
+  The protagonist body slams the legend with an anime glow payoff at second 32
+- headlines: A JAPANESE URBAN LEGEND that went wrong | When the urban legend meets the wrong person | A scary Japanese urban legend face off | When a creepy urban legend gets destroyed
 
 ## Shorts that beat their channel
 - 4038074 views, 17s: Bro was NOT skating, that was Loki's Godspeed 😭🙏⚡ | Loki Edit | song - Montagem  https://youtube.com/shorts/XQInSKSR7xw

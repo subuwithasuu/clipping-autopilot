@@ -1,50 +1,40 @@
 # pokemon-clipping: what wins right now (2026-12-31)
 
-## Recipe 1: Raw Stream Pull vs App Real Value Reveal
-- why: Curiosity gap between emotional reaction and exact monetary value.
-- find in footage: Streamer screaming during a live raw Pokemon card pull, followed by scanning or searching the card on the app to reveal the actual market value.
-- first second: Streamer reacting hysterically while pulling a rare card out of a pack.
-- headline pattern: THOUGHT THIS CARD WAS CHEAP UNTIL APP SHOWED [PRICE]
-- picture: Full screen live stream video with app value pop-up graphic overlaid at the payoff.
-- sound: Original stream screaming, upbeat dramatic background music, cash register chime on price reveal.
-- ending: App value badge stays on screen over the streamer shock face for two seconds.
-- seconds: [15, 45]
-  Streamer opens live pack and starts yelling
-  Close up on raw pulled card with mystery text
-  Switching to app scan interface checking card name
-  App reveals thousands of dollars in value
-  Streamer loses mind over app valuation result
-- headlines: THOUGHT THIS CARD WAS CHEAP UNTIL APP SHOWED VALUE | STREAMER HAS NO IDEA THIS CARD IS WORTH THOUSANDS | PULLED THIS LIVE AND THE APP SAID THIS | RAW CARD LIVE PULL ACCIDENTALLY HITS JACKPOT
+## Recipe 1: The Price Shock Reveal
+- find in footage: Live stream clip where a streamer opens a raw card, looks disappointed or confused, and then the app overlay reveals its true high value.
+- first second: A streamer staring blankly at a newly pulled raw Pokemon card on a live stream desk.
+- headline pattern: He Thought This Raw Card Was Worth [Nothing]...
+- seconds: [15, 25]
+  0s: Streamer pulls a card and looks at it casually
+  4s: Streamer sets the raw card down thinking it is common
+  9s: App pops up scanning the exact card on screen
+  14s: App shows the massive real valuation price tag
+  18s: Streamer notices the app value and shouts in shock
+- headlines: He Thought This Raw Card Was Worth Nothing... | Streamer Misses A [One Thousand] Dollar Card | They Pulled A [Rare] Card And Had No Idea | This Raw Card Is Worth More Than [You Think]
 
-## Recipe 2: Ranking Live Stream Pulls by App Price
-- why: Gamified ranking structure forces viewer retention to see the highest value card.
-- find in footage: Three to four distinct stream clips showing different card pulls ranging from cheap rare cards to high value grails with app pricing.
-- first second: Fast montage cut of three cards with number ranking badges in the corner.
-- headline pattern: TOP [NUMBER] MOST EXPENSIVE LIVE STREAM CARD PULLS
-- picture: Full screen clip with dynamic ranking sidebar numbers and app price overlays.
-- sound: Fast energetic music track, audio whooshes between ranking cuts, live stream voice over.
-- ending: Final number one ranked card displayed next to high app valuation price.
-- seconds: [18, 40]
-  Ranking format intro with quick teaser shot
-  Clip number 3 reveal with app valuation tag
-  Clip number 2 reveal showing higher app price
-  Clip number 1 top pull reveal with massive price
-- headlines: TOP 3 MOST EXPENSIVE LIVE STREAM CARD PULLS | RANKING LIVE POKEMON CARDS BY APP VALUE | CHEAPEST TO MOST EXPENSIVE LIVE STREAM PULLS | 4 CARDS THAT BROKE THE APP PRICE SCANNER
+## Recipe 2: The Top 4 Live Pull Countdown
+- find in footage: Best moments of raw cards being pulled live across multiple different live streams, showing intense reactions.
+- first second: A chaotic split-second flash of a streamer screaming as a rare holographic card hits the camera.
+- headline pattern: Ranking The Most Insane Live [Card] Pulls
+- seconds: [18, 45]
+  0s: Introduction of the ranking list with number four
+  4s: First live stream clip of a cheap bulk card pull
+  9s: Second live stream clip revealing a moderate hit
+  14s: Third clip showing a streamer jumping out of their seat
+  19s: Number one raw card pull revealed with app price overlay
+- headlines: Ranking The Most Insane Live Card Pulls | Top 4 Most Expensive Raw Pulls Live | Best Pokemon Live Stream Moments Ranked | Counting Down The Craziest Raw Card Finds
 
-## Recipe 3: Streamer Realizes Dream Card Value
-- why: Emotional identification paired with real monetary proof.
-- find in footage: Emotional footage of a streamer crying or shouting after pulling a vintage card, followed by app proof showing the exact worth.
-- first second: Streamer in utter shock holding a freshly pulled card close to camera.
-- headline pattern: STREAMER FINDS DREAM CARD AND APP CONFIRMS [VALUE]
-- picture: Close-up shot of the raw card with app valuation card graphic pop-up.
-- sound: Building emotional synth music mixing into excited shouting from live stream.
-- ending: Close-up on raw card next to app market value badge.
-- seconds: [15, 30]
-  Streamer realizes card pull and begins shouting
-  Extreme close up of raw card features
-  App price scanner pops up on screen
-  Final streamer reaction to the confirmed app price
-- headlines: STREAMER FINDS DREAM CARD AND APP CONFIRMS VALUE | WAITED YEARS FOR THIS PULL AND APP PROVES IT | REAL REACTION TO PULLING APP TOP VALUED CARD | THIS POKEMON CARD PULL CHANGED HIS LIFE LIVE
+## Recipe 3: The Raw Card Value Test
+- find in footage: A live streamer picking up random raw cards from a stack and checking them with the valuation app one by one.
+- first second: A close-up of fingers sliding a raw Pokemon card across a messy live stream desk.
+- headline pattern: Testing If These Raw Cards Are Actually Worth [Money]
+- seconds: [20, 65]
+  0s: Streamer picks up a stack of raw cards on stream
+  5s: App scans the first card and shows a low price
+  12s: App scans a second card and the price jumps high
+  22s: Streamer reacts to the surprising valuation difference
+  35s: Final massive raw card hit scanned with full price display
+- headlines: Testing If These Raw Cards Are Actually Worth Money | Checking Real Value Of Live Stream Raw Pulls | App Tests Every Raw Card On The Stream | Finding Out Which Raw Cards Are Actually Worth [Cash]
 
 ## Shorts that beat their channel
 - 7146710 views, 34s: He Pulled a Rare Pokémon Card in Front of 20,000 People 🤯⚡ https://youtube.com/shorts/NjaI9edqKvM

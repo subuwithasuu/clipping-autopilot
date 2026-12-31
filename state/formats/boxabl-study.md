@@ -1,40 +1,40 @@
 # boxabl: what wins right now (2026-12-31)
 
 ## Recipe 1: The Impossible Delivery
-- find in footage: Crane dropping a box, factory assembly line, finished room interior
-- first second: A crane dropping a giant mysterious box onto an empty snowy or suburban lot with dramatic text
-- headline pattern: Watch A House Drop From The [LOCATION] In [TIME]
-- seconds: [15, 25]
-  Crane holding the box package above ground at 0 seconds
-  Box opens up and unfolds rapidly at 4 seconds
-  Factory manufacturing process of the modular walls at 8 seconds
-  Interior reveal of the luxury finished rooms at 14 seconds
-  Final shot of the completed house ready for living at 19 seconds
-- headlines: Watch A House Drop From The Sky In Seconds | They Actually Dropped A House From The Sky | Watch This Entire House Unfold In Sixty Seconds | They Delivered A Fully Built House By Crane
+- find in footage: Crane lowering a boxed house in the snow, factory assembly, finished interior rooms
+- first second: A giant box being dropped from a crane in the snow with someone looking up in shock
+- headline pattern: POV: SANTA DROPPED A [housing type] ON [family member]!
+- seconds: [11, 21]
+  Crane holding the giant box in the snow
+  Box drops or opens up unexpectedly
+  House rapidly unfolds to full size
+  Reveal of the finished decorated interior
+  Happy reaction from the recipient
+- headlines: POV: SANTA DROPPED A HOUSE ON GRANDPA! | When Santa delivers a [BOXABL] to your yard | They dropped a whole house in the snow! | Unboxing a [BOXABL] in a blizzard
 
-## Recipe 2: The Factory Secret
-- find in footage: Founder talking, high tech robotic factory assembly lines, drone shots
-- first second: Founder looking intensely at the camera talking about a massive housing revolution
-- headline pattern: How This Billionaire Is Fixing The [ISSUE] Crisis
-- seconds: [18, 25]
-  Founder introduces the concept at 0 seconds
-  Drone shots flying over the massive manufacturing facility at 4 seconds
-  Assembly line machines building walls at 8 seconds
-  The box unfolding on site into a liveable space at 14 seconds
-  Final reveal of the fully furnished interior at 19 seconds
-- headlines: How This Factory Is Changing The Housing Market Forever | Inside The Secret Factory Building Houses In An Hour | Why Everyone Is Ordering This Revolutionary New Home | This New Manufacturing Plant Will Solve The Housing Crisis
+## Recipe 2: The Instant Build Speedrun
+- find in footage: Factory building process, house folding out of a box in an hour, drone shots of the property, finished rooms
+- first second: A closed box sitting empty on an empty plot of land or in a massive factory
+- headline pattern: How To Build A [luxury home] In [time frame]
+- seconds: [42, 61]
+  Empty plot of land or closed box
+  Factory manufacturing process closeup
+  House unfolding rapidly in under an hour
+  Interior installation of furniture and kitchen
+  Drone shot of the completely finished luxury home
+- headlines: How To Build A House In One Hour | They built this mansion in [60 seconds] | Watch this box turn into a luxury home | The fastest house installation ever seen
 
-## Recipe 3: The Ultimate Upgrade
-- find in footage: Messy room or stressful living situation, folded house opening up, luxury finished rooms
-- first second: A chaotic scene representing a bad housing situation with bold text on top
-- headline pattern: Stop Paying Rent And Get A [ADJECTIVE] House Instead
-- seconds: [20, 35]
-  Showing a frustrating living space or roommate conflict at 0 seconds
-  Introducing the solution with @BOXABL mentioned at 5 seconds
-  Fast clip of the house unfolding out of a box at 12 seconds
-  Panning across the luxury finished interior rooms at 18 seconds
-  Final satisfying shot of the new home exterior at 24 seconds
-- headlines: How To Upgrade Your Living Situation Instantly | Stop Paying Ridiculous Rent For Terrible Apartments | This Folding House Is Better Than Your Current Apartment | Upgrade Your Life With This One Weird House Trick
+## Recipe 3: The Relatable Housing Crisis
+- find in footage: Founder talking, factory floor, luxury finished rooms, drone shots
+- first second: A stressed person complaining about rent or living conditions in a cramped space
+- headline pattern: Why Rent When You Can Buy A [BOXABL] For [price]
+- seconds: [21, 42]
+  Stressed person dealing with living issues
+  Founder introducing the modern housing solution
+  Factory tour showing mass production lines
+  Detailed tour of the finished interior rooms
+  Final overview of affordable modular living
+- headlines: How to escape paying rent forever | This billionaire solved the housing crisis | Why everyone is switching to [BOXABL] | The end of expensive housing is here
 
 ## Shorts that beat their channel
 - 1551038 views, 42s: Eats your food, skips rent, throws parties 💀 @BOXABL https://youtube.com/shorts/Nm08mCLTJ2o
