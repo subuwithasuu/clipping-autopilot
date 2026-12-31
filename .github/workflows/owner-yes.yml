@@ -3,7 +3,7 @@ name: Yes or no from the phone
 on:
   issue_comment: {types: [created]}
 permissions: {contents: write, issues: write}
-concurrency: {group: owner-yes}
+# no concurrency group: GitHub cancels a waiting run when a third answer comes in, and that yes would be lost
 jobs:
   answer:
     if: github.event.comment.user.login == github.repository_owner && contains(github.event.issue.labels.*.name, 'reel-yes')

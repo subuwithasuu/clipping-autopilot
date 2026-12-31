@@ -83,6 +83,10 @@ with tempfile.TemporaryDirectory() as t:
     q = comment(Y.OWNER, "yes 1\nno 2 boring")
     assert q[0]["youtube"] == "ready" and len(q[0]["channels"]) == 1 and q[1]["why_not"] == "boring" and "youtube" not in q[1] and said[-1][:2] == ("issue", "close")
 
+# four mails answered within a minute: GitHub cancels a run that waits in line behind another one, and its yes would be lost. So no line; scripts/push.sh joins what runs at the same time
+import yaml  # noqa: E402
+w = yaml.safe_load((R / ".github/workflows/owner-yes.yml").read_text()); assert "concurrency" not in w and "scripts/push.sh" in w["jobs"]["answer"]["steps"][-1]["run"]
+
 # a yes for a campaign whose only channel still needs the owner's sign-in is kept and says so
 import tempfile  # noqa: E402
 with tempfile.TemporaryDirectory() as t:
