@@ -21,7 +21,10 @@ PY = sys.executable
 
 
 def run(cmd: list[str], timeout: int = 900) -> subprocess.CompletedProcess:
-    return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, timeout=timeout)
+    try:
+        return subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True, timeout=timeout)
+    except subprocess.TimeoutExpired:                       # the steps after it, above all the alarms, must still run
+        return subprocess.CompletedProcess(cmd, 124, "", f"{Path(cmd[1]).name} took too long, more than {timeout} s")
 
 
 def alert_owner(issue_id: str, title: str, detail: str, fix: str) -> None:
@@ -97,7 +100,8 @@ def main() -> int:
 
     # 4a. Once a day: what the site really has (budgets, open or closed, every post and its verdict), also when the Mac is off
     f = STATE / "submitted.json"; read = json.loads(f.read_text()).get("read") if f.exists() else ""
-    if not read or datetime.now(timezone.utc) - datetime.fromisoformat(read) > timedelta(hours=20):
+    now = datetime.now(timezone.utc)
+    if now.hour % 4 == 1 and (not read or now - datetime.fromisoformat(read) > timedelta(hours=20)):        # a page that does not load is not opened again every half hour
         lk = run([PY, "scripts/cr_helper.py", "look", "--headless"], timeout=600)
         print((lk.stdout + lk.stderr[-300:]).strip(), flush=True)
 

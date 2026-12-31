@@ -31,4 +31,8 @@ assert who([D("c1", 900)], sent={"c1": {"at": ago(500), "n": 3, "how": "sent"}})
 assert who([D("c1", 60)], sent={"c1": {"at": ago(500), "n": 3, "how": "sent"}}) == ["c1"], "new work after the last reminder counts anew"
 assert who([D("c1", 90)], sent={"c1": {"at": ago(5), "n": 1, "how": "not sure it went out"}}) == [], "in doubt: not the same message twice"
 assert all("@" not in x["text"] and len(x["text"]) < 420 for x in due([D("c1", 90)], [P("c2", 90)]))
+# a step on the server that takes too long: the reminder and the alarms after it still run
+import oracle_4h8_runner as O  # noqa: E402
+r = O.run([sys.executable, "-c", "print('half', flush=True); import time; time.sleep(9)"], timeout=1); assert r.returncode == 124 and "too long" in r.stderr, r
+
 print("PROVEN")
