@@ -18,7 +18,20 @@ pages:                          # which page a campaign posts to. api: true = it
   peptideslabdaily.hq: {api: false, youtube: profitablein2025enn, for: [peptides-academy]}                        # second page: peptidescience.hq
   "a new cartoon page": {api: false, made: false, for: [studio-organic]}            # Gran explains tech: no page of yours fits her yet
 windows:                        # page: [its own Chrome profile, port]. Where its statistics are recorded when a brand asks for them. A page that is not here: you get a mail instead
-  youtube scalemindsetdaily: [chrome-youtube, 9226]
+  # YouTube channels: read from each window's own channel list on 31 Dec 2026. A third number = which of several Google accounts in that window
+  youtube scalemindsetdaily: [~/.cliphelper-chrome, 9226, 0]
+  youtube pitchroomdaily-d7h: [~/.cliphelper-chrome, 9226, 1]
+  youtube foldablehomeclipshq: [~/.cliphelper-chrome, 9226, 2]
+  youtube startupstagedaily: [chrome-brands/boardroom, 9331]
+  youtube 90sovaarchive: [chrome-brands/boardroom, 9331]
+  youtube ventureclipdaily: [chrome-brands/startupstage, 9332]
+  youtube wrathstageclipshq: [chrome-brands/startupstage, 9332]
+  youtube boardroomdailyhq: [chrome-brands/capitalbrief, 9333]
+  youtube founderpitchdaily: [chrome-brands/ventureclip, 9335, 2]
+  youtube dealdeskdaily-w9c: [chrome-brands/pitchroom, 9336]
+  youtube ringsiderockeditshq: [chrome-brands/pitchroom, 9336]
+  youtube capitalbriefdailyhq: [chrome-brands/dealdesk, 9337]
+  youtube retroanimedispatchhq: [chrome-brands/dealdesk, 9337]
   tcgpricedetective.hq: [chrome-brands/pokemon, 9341]
   lastry-q9u: [chrome-brands/pokemon, 9341]
   pokepricedaily.hq: [chrome-brands/pokemon-2, 9342]

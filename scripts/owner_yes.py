@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""The owner says yes or no from the phone: GitHub mails an issue with the new reels, the answer to that mail decides. No Mac, no mail password.
-  python scripts/owner_yes.py ask ID [ID ...]     one issue for these reels (on GitHub: it sends no mail about issues that you open yourself)
+"""New reels go out. Since 31 Dec 2026 without a question ("i cant approve everything so you post it"): what passed the strict look is posted by itself. ask_owner: true in config/autopilot.yaml brings the question back:
+GitHub mails an issue with the new reels, the owner's answer to that mail decides. No Mac, no mail password.
+  python scripts/owner_yes.py ask ID [ID ...]     these reels go out, or one issue for them when the owner wants to be asked (on GitHub: it sends no mail about issues that you open yourself)
   python scripts/owner_yes.py unasked             reels a brand has approved and nobody has asked the owner about: one line per campaign, "campaign ID ID ..."
   python scripts/owner_yes.py answer              reads the comment that started the workflow (GITHUB_EVENT_PATH); only the owner's own words count
 Answers: "yes" = all, "yes 1 3" = only these, "no 2 text too small" = the reason goes to the next orders."""
@@ -59,6 +60,17 @@ def youtube() -> dict:
     return yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"]
 
 
+def keyless() -> set[str]:
+    """Channels that cannot post yet: the server's own list counts (state/channel_keys.json, scripts/channels.py), before there is one the word "new" in config/channels.yaml."""
+    f, all_ = ROOT / "state" / "channel_keys.json", youtube()
+    return set(all_) - (set(json.loads(f.read_text())) if f.exists() else {n for n, c in all_.items() if not c.get("new")})
+
+
+def asks_first() -> bool:
+    """Whether the owner wants to be asked before a reel goes out."""
+    return bool((yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text()) or {}).get("ask_owner", True))
+
+
 def draft_first(root: Path, campaign: str) -> bool:
     """Whether this brand wants to see every reel before it is posted."""
     f = root / "campaigns" / campaign / "rules.yaml"
@@ -69,10 +81,10 @@ def channel_for(campaign: str, queue: list[dict]) -> str | None:
     """The channel of this campaign with the fewest reels waiting. One without a key yet only when there is no other: the reel goes out as soon as the owner signed in."""
     chans = {k: v for k, v in youtube().items() if campaign in v.get("campaigns", []) and not v.get("weak")}
     waiting = Counter(c for x in queue if x.get("youtube") == "ready" for c in x.get("channels", []))
-    return min(chans, key=lambda c: (bool(chans[c].get("new")), waiting[c]), default=None)
+    shut = keyless(); return min(chans, key=lambda c: (c in shut, waiting[c]), default=None)
 
 
-def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]], drafts: list[dict] | None = None) -> list[str]:
+def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]], drafts: list[dict] | None = None, how: str = "approved by the owner") -> list[str]:
     """What the owner decided goes into the post queue. A reel whose brand wants drafts first and has not seen it for this channel goes to drafts instead (state/draft_queue.json): posted without that it earns nothing."""
     lines, at = [], {x["id"]: x for x in queue}
     for i, (yes, why) in sorted(said.items()):
@@ -84,10 +96,10 @@ def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]], 
         seen = any((x.get("cleared") or {}).values()); ch = (x.get("channels") or [None if seen else channel_for(x["campaign"], queue)])[0]
         if drafts is not None and ch and not seen and draft_first(ROOT, x["campaign"]):
             queue.remove(x); names = [youtube().get(ch, {}).get("handle", ch), *([ch] if x.get("instagram") in (None, "ready") else [])]      # the names on the brand's form: the channel, and the Instagram page of the same name unless the reel is there already
-            drafts.append({**x, "status": "ready", "pages": list(dict.fromkeys(names)), "channels": [ch], "owner_yes": True, "uploaded": True, "created": datetime.now(timezone.utc).isoformat(timespec="minutes"), "note": "approved by the owner, waits for the brand"})
+            drafts.append({**x, "status": "ready", "pages": list(dict.fromkeys(names)), "channels": [ch], "owner_yes": True, "uploaded": True, "created": datetime.now(timezone.utc).isoformat(timespec="minutes"), "note": f"{how}, waits for the brand"})
             lines.append(f"{i}: goes to the brand first, for {ch}. It is posted by itself as soon as the brand says yes"); continue
-        x |= {"status": "approved", "note": "approved by the owner"} | ({"youtube": "ready", "channels": [ch]} if ch else {}) | {"instagram": x.get("instagram") or "ready"}      # goes out as soon as a page of the campaign has a key
-        lines.append(f"{i}: approved, but {ch} has no key yet. It goes out as soon as you sign in to that channel once" if ch and youtube().get(ch, {}).get("new") else f"{i}: goes out on YouTube, {ch}, in the next free posting window" if ch else f"{i}: approved, but no YouTube channel with a key belongs to {x['campaign']}")
+        x |= {"status": "approved", "note": how} | ({"youtube": "ready", "channels": [ch]} if ch else {}) | {"instagram": x.get("instagram") or "ready"}      # goes out as soon as a page of the campaign has a key
+        lines.append(f"{i}: approved, but {ch} has no key yet. It goes out as soon as you sign in to that channel once" if ch in keyless() else f"{i}: goes out on YouTube, {ch}, in the next free posting window" if ch else f"{i}: approved, but no YouTube channel with a key belongs to {x['campaign']}")
     return lines
 
 
@@ -95,7 +107,7 @@ def key_note(reels: list[dict], queue: list[dict]) -> list[str]:
     """What a yes does not do by itself: say it in the question."""
     brand = {c for x in reels if draft_first(ROOT, c := x["campaign"])}; seen = all(any((x.get("cleared") or {}).values()) for x in reels)
     first = ["The brand has already said yes to these.", ""] if brand and seen else ["This brand wants to see every reel first: your yes sends them there, and they are posted by themselves as soon as the brand says yes.", ""] if brand else []
-    shut = sorted({c for x in reels if (c := (x.get("channels") or [channel_for(x["campaign"], queue)])[0]) and youtube().get(c, {}).get("new")})
+    shut = sorted({c for x in reels if (c := (x.get("channels") or [channel_for(x["campaign"], queue)])[0]) in keyless()})
     return first + [f"**{c}** has no key yet: they go out by themselves as soon as you sign in to that channel once. Your yes is kept until then." for c in shut] + [""] * bool(shut)
 
 
@@ -111,12 +123,16 @@ def unasked(queue: list[dict], asks: dict) -> dict[str, list[str]]:
 
 
 def ask(ids: list[str]) -> None:
-    queue = {x["id"]: x for x in json.loads(QUEUE.read_text())}; asks = json.loads(ASKED.read_text()) if ASKED.exists() else {}
+    rows = json.loads(QUEUE.read_text()); queue = {x["id"]: x for x in rows}; asks = json.loads(ASKED.read_text()) if ASKED.exists() else {}
     if not (ids := [i for i in ids if not any(i in v for v in asks.values())]):
         print("all of them are in a question already"); return
     files = [str(ROOT / "work" / "recipes" / f"{i}.mp4") for i in ids]
     if files := [f for f in files if Path(f).exists()]:                 # made elsewhere = already there
         gh("release", "upload", "clips", *files, "--clobber")
+    if not asks_first():
+        f = QUEUE.with_name("draft_queue.json"); drafts = json.loads(f.read_text()) if f.exists() else []
+        print("\n".join(apply(rows, ids, {i: (True, "") for i in range(1, len(ids) + 1)}, drafts, "passed the strict look, goes out without asking")))
+        QUEUE.write_text(json.dumps(rows, indent=1, ensure_ascii=False)); f.write_text(json.dumps(drafts, indent=1, ensure_ascii=False)); return
     url, pics, name = f"https://github.com/{REPO}/releases/download/clips", f"https://raw.githubusercontent.com/{REPO}/main/state/previews", ", ".join(sorted({queue[i]["campaign"] for i in ids}))
     body = [f"@{OWNER} {len(ids)} new reel{'s' * (len(ids) > 1)} for {name}. Answer this mail:", "", "- `yes` = post all", "- `yes 1` = only number 1", "- `no 2 the text is too small` = not this one, and why", "", *key_note([queue[i] for i in ids], list(queue.values()))]
     for k, i in enumerate(ids, 1):

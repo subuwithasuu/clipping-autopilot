@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
 """The automatic director believes nothing: invented quotes, invented numbers, weak first pictures, burned-in text and forbidden words are refused; the owner's answer is read right and nobody else's counts."""
+import contextlib
+import io
 import json
 import os
 import sys
 import tempfile
 from pathlib import Path
 
+import yaml
+
 R = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(R / "scripts"), str(R / "pipeline")]
 import owner_yes as Y  # noqa: E402
 import recipe_director as D  # noqa: E402
+
+real_gh = Y.gh
 
 shots = {"f": [{"n": 0, "a": 0, "b": 4, "what": "crane drops a house", "x": .5, "strong": 8, "text": False}, {"n": 1, "a": 4, "b": 9, "what": "man talks", "x": .4, "strong": 4, "text": False}, {"n": 2, "a": 9, "b": 12, "what": "title", "x": .5, "strong": 7, "text": True}, {"n": 3, "a": 12, "b": 20, "what": "bed", "x": .5, "strong": 5, "text": False}]}
 words = {"f": [("This", 4.5, 4.7), ("house", 4.7, 5.0), ("costs", 5.0, 5.3), ("$50,000.", 5.3, 6.0)]}
@@ -83,12 +89,28 @@ with tempfile.TemporaryDirectory() as t:
     q = comment(Y.OWNER, "yes 1\nno 2 boring")
     assert q[0]["youtube"] == "ready" and len(q[0]["channels"]) == 1 and q[1]["why_not"] == "boring" and "youtube" not in q[1] and said[-1][:2] == ("issue", "close")
 
+# the owner, 31 Dec 2026: "i cant approve everything so you post it". With ask_owner off the same reels go out without a mail, a brand that wants drafts still sees them first
+Y.asks_first, was_asks = (lambda: False), Y.asks_first; box = Path(tempfile.mkdtemp()); (box / "state").mkdir(); keep_ = (Y.QUEUE, Y.ASKED); Y.QUEUE, Y.ASKED = box / "state" / "post_queue.json", box / "state" / "reel_asks.json"
+Y.QUEUE.write_text(json.dumps([{"id": "n1", "campaign": "boxabl", "status": "asked", "hook": "h1"}, {"id": "n2", "campaign": "parrot-finance", "status": "asked", "hook": "h2"}, {"id": "n3", "campaign": "boxabl", "status": "rejected", "hook": "h3"}]))
+Y.gh = lambda *a: (_ for _ in ()).throw(AssertionError("no mail, no upload of films that are not here: " + " ".join(a)))
+with contextlib.redirect_stdout(io.StringIO()) as said: Y.ask(["n1", "n2", "n3"])
+now_, sent_ = {x["id"]: x for x in json.loads(Y.QUEUE.read_text())}, json.loads((box / "state" / "draft_queue.json").read_text())
+assert now_["n1"]["status"] == "approved" and now_["n1"]["youtube"] == "ready" and "n2" not in now_ and sent_[0]["id"] == "n2" and sent_[0]["owner_yes"] and now_["n3"]["status"] == "rejected" and not Y.ASKED.exists(), (now_, sent_)
+assert "without asking" in now_["n1"]["note"], now_["n1"]
+Y.asks_first, (Y.QUEUE, Y.ASKED), Y.gh = was_asks, keep_, real_gh
+assert yaml.safe_load((R / "config" / "autopilot.yaml").read_text())["ask_owner"] is False and Y.asks_first() is False
+# which channels can post: the server's own list, before it exists the word "new" in the settings
+yt_, root_ = Y.youtube, Y.ROOT; Y.youtube = lambda: {"a": {"campaigns": ["boxabl"]}, "b": {"campaigns": ["boxabl"], "new": True}}; Y.ROOT = box
+assert Y.keyless() == {"b"} and Y.channel_for("boxabl", []) == "a"; (box / "state" / "channel_keys.json").write_text('["b"]'); assert Y.keyless() == {"a"} and Y.channel_for("boxabl", []) == "b"
+Y.youtube, Y.ROOT = yt_, root_
+# enough = what the campaign's channels post in two days, or four that wait for an answer
+wait_ = lambda n, **k: [{"campaign": "boxabl", **k} for _ in range(n)]
+assert D.enough(wait_(4, status="asked"), "boxabl") and not D.enough(wait_(5, status="approved", youtube="ready"), "boxabl", posts_a_day=3) and D.enough(wait_(6, status="approved", youtube="ready"), "boxabl", posts_a_day=3) and not D.enough(wait_(9, status="posted", youtube="https://x"), "boxabl", posts_a_day=3)
+
 # four mails answered within a minute: GitHub cancels a run that waits in line behind another one, and its yes would be lost. So no line; scripts/push.sh joins what runs at the same time
-import yaml  # noqa: E402
 w = yaml.safe_load((R / ".github/workflows/owner-yes.yml").read_text()); assert "concurrency" not in w and "scripts/push.sh" in w["jobs"]["answer"]["steps"][-1]["run"]
 
 # a yes for a campaign whose only channel still needs the owner's sign-in is kept and says so
-import tempfile  # noqa: E402
 with tempfile.TemporaryDirectory() as t:
     keep, Y.ROOT = Y.ROOT, Path(t); (Y.ROOT / "config").mkdir(); (Y.ROOT / "config/channels.yaml").write_text("youtube: {a: {campaigns: [boxabl]}, b: {campaigns: [boxabl], new: true}, c: {campaigns: [pokemon], new: true}, d: {campaigns: [parrot], weak: true}}")
     q = [{"id": i, "campaign": c, "status": "asked"} for i, c in (("x", "boxabl"), ("y", "pokemon"), ("z", "parrot"))]; said = Y.apply(q, ["x", "y", "z"], {1: (True, ""), 2: (True, ""), 3: (True, "")}); Y.ROOT = keep

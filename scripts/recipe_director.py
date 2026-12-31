@@ -181,9 +181,12 @@ class NoViewer(Exception):
     """The good models have no answer left today. The small one lets foreign houses and watermarks through, so its word is not enough."""
 
 
-def enough(queue: list[dict], campaign: str) -> bool:
-    """Four reels wait for the owner's yes: more would only be more mail."""
-    return sum(x.get("campaign") == campaign and x.get("status") == "asked" for x in queue) >= 4
+def enough(queue: list[dict], campaign: str, posts_a_day: int = 0) -> bool:
+    """Four reels wait for the owner's yes, or as many lie ready as the campaign's channels post in two days: more would only get old."""
+    if not posts_a_day:
+        c = yaml.safe_load((ROOT / "config" / "channels.yaml").read_text()); posts_a_day = c["per_day"] * sum(campaign in x["campaigns"] and not x.get("weak") for x in c["youtube"].values()) or c["per_day"]
+    mine = [x for x in queue if x.get("campaign") == campaign]
+    return sum(x.get("status") == "asked" for x in mine) >= 4 or sum(x.get("youtube") == "ready" for x in mine) >= 2 * posts_a_day
 
 
 def judge(client, film: Path, o: dict, cfg: dict) -> dict:
@@ -253,7 +256,7 @@ def main() -> int:
     qf = ROOT / "state" / "post_queue.json"; queue = load(qf, []); folder = ROOT / "campaigns" / c / "reels"; folder.mkdir(parents=True, exist_ok=True)
     (ROOT / "work").mkdir(exist_ok=True); (ROOT / "work" / "new_reels.txt").write_text("")
     if enough(queue, c) and not a.dry_run:
-        print(f"{c}: enough reels wait for the owner's yes"); return 0
+        print(f"{c}: enough reels wait to be posted"); return 0
     old = [x["hook"] for x in queue if x.get("campaign") == c and x.get("hook")] + [" ".join(yaml.safe_load(f.read_text())["headline"]) for f in folder.glob("*.yaml")]
     no = [f"{x.get('hook')}: {x['why_not']}" for x in queue if x.get("campaign") == c and x.get("why_not")]
     from google.genai import types

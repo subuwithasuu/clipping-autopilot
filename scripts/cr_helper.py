@@ -34,6 +34,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import merge_state
+import owner_yes
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
@@ -534,7 +535,7 @@ def open_draft_form(page, campaign: str) -> None:
 
 def cmd_drafts(headless: bool) -> int:
     """Read draft statuses on the Drafts page; approved drafts move to the post queue. New drafts are uploaded, and count as sent only when the site has them.
-    An approved reel for our own channels waits there for the owner's yes ("asked", scripts/owner_yes.py asks by mail), unless the owner said yes before it was sent ("owner_yes").
+    An approved reel for our own channels goes out by itself; it waits for the owner's yes ("asked", scripts/owner_yes.py) only when the owner wants to be asked (ask_owner) and has not said yes before it was sent ("owner_yes").
     "mac_..." = made by the loop on the Mac, where the video is: only the Mac handles those, and a failed upload is tried again (core/publisher.py reports it).
     On the server a failed upload is flagged needs_fix with a debug snapshot, and health.py reports it."""
     dq = load(STATE / "draft_queue.json", []); was_dq = copy.deepcopy(dq)
@@ -575,7 +576,8 @@ def cmd_drafts(headless: bool) -> int:
                     elif not film_up(x):
                         log(f"{x['id']}: approved, its film is still on the Mac"); continue
                     else:
-                        pq.append({**x, "cleared": ok, "note": "approved by the brand", "status": "approved" if x.get("owner_yes") else "asked", **({"channels": ok["youtube"]} if ok["youtube"] else {}),
+                        x["owner_yes"] = x.get("owner_yes") or not owner_yes.asks_first()
+                        pq.append({**x, "cleared": ok, "note": "approved by the brand", "status": "approved" if x["owner_yes"] else "asked", **({"channels": ok["youtube"]} if ok["youtube"] else {}),
                                    **({p: x.get(p) or "ready" for p in ok if ok[p]} if x.get("owner_yes") else {})})
                     x["status"] = "moved"
                 elif "reject" in d.get("status", "") or "change" in d.get("status", ""):

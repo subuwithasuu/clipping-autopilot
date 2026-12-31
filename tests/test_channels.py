@@ -93,4 +93,14 @@ assert says("The authenticated user doesn't have permissions to upload and set c
 assert "another channel" in says("The thumbnail can't be set for the specified video. The request might not be properly authorized.") and "quota" in says("quota exceeded") and "another channel" not in says("quota exceeded")
 real_yt.creds = lambda login, token_path=None: type("K", (), {"token": "t", "scopes": real_yt.SCOPES}); real_yt.urllib.request.urlopen = lambda *a, **k: contextlib.closing(io.BytesIO(b'{"items": [{"snippet": {"customUrl": "@one"}}]}'))
 assert real_yt.wrong_channel("key", "One", "") == "" and "@one" in real_yt.wrong_channel("key", "two", ""); real_yt.urllib.request.urlopen = keep
+# signing in: channels that cannot post at all come first, a weak one last; a key counts only under the channel's own name
+import youtube_sign_in as S  # noqa: E402
+tk = Path(tempfile.mkdtemp()); (tk / "b.json").write_text("{}"); cf = {"a": {"weak": True}, "b": {}, "c": {"handle": "C-9x"}, "d": {"new": True}}
+assert S.missing(cf, tk) == ["d", "c", "a"] and S.whose("@c-9X", cf) == "c" and S.whose("@stranger", cf) is None
+
+# the key under the channel's own name comes first, the older one is used until it is there
+was_ = C.ROOT; C.ROOT = Path(tempfile.mkdtemp()); (C.ROOT / "secrets/yt_tokens").mkdir(parents=True); ch_ = {"key": "yt_tokens/9331_old.json"}
+assert C.key_of("tube", ch_).name == "9331_old.json"; (C.ROOT / "secrets/yt_tokens/tube.json").write_text("{}"); assert C.key_of("tube", ch_).name == "tube.json"
+C.ROOT = was_
+
 print("PROVEN")

@@ -2,6 +2,7 @@
 # The owner flips them (or tells Claude "go live").
 production: false      # Mac helper makes campaign clips (download, transcribe, pick, render, QC, queue)
 growth_build: true     # growth Reels are built by .github/workflows/growth-reel.yml (cloud, daily) - the Mac no longer builds them
+ask_owner: false       # owner, 31 Dec 2026: "3 reels a day for these many campaign and accounts i cant approve everything so you post it": a reel that passed the strict look goes out by itself (brands that want drafts still see it first). true = one question by mail first
 posting: true         # campaign reels may leave: posts, brand drafts and links, on every machine. Growth reels have their own switch
 campaign_scout: true   # Mac helper reads Content Rewards Discover once a day (cr_helper.py discover)
 cloud_production: false # true = GitHub Action cloud-produce.yml renders clips; the Mac only fetches sources (scripts/fetch_sources.py). Flip after one tested cloud run.

@@ -132,10 +132,12 @@ def main():
     DRAFTS.extend({**draft(i, OLD, "Twin caption", yes), "accounts": [{"username": who, "platform": "youtube", "status": yes}]} for i, who, yes in (("t1", "tube-x1", "approved"), ("t2", "other", "pending"), ("t3", "tube-x1", "approved")))
     q = [{"id": n, "campaign": "old", "caption": "Twin caption", "hook": "", "file": "clip.mp4", "status": "draft_pending", "pages": [p], **more} for n, p, more in (("first", "tube-x1", {}), ("second", "other", {}), ("never", "nobody", {}), ("mine", "tube-x1", {"owner_yes": True, "draft": "t3"}), ("no record left", "tube-x1", {}), ("newer", "tube-x1", {"created": "2099-01-01T00:00+00:00"}))]
     DRAFTS[-3]["createdAt"] = "2026-12-29T10:00:00.000Z"
-    (T / "state/draft_queue.json").write_text(json.dumps(q)); ran.clear(); cr.cmd_drafts(True)
+    (T / "state/draft_queue.json").write_text(json.dumps(q)); ran.clear(); cr.owner_yes.asks_first = lambda: True; cr.cmd_drafts(True)
     assert {x["id"]: x["status"] for x in read("state/draft_queue.json")} == {"first": "moved", "second": "draft_pending", "never": "draft_pending", "mine": "moved", "no record left": "draft_pending", "newer": "draft_pending"}, read("state/draft_queue.json")
     a, b = read("state/post_queue.json"); assert ran == ["upload"] * 2, ran                 # the film goes where the owner can watch it
     assert (a["id"], a["status"], a["channels"], a.get("youtube")) == ("first", "asked", ["tube"], None) and a["draft"] == "t1" and a["cleared"] == {"youtube": ["tube"], "instagram": []} and (b["status"], b["youtube"], b.get("instagram")) == ("approved", "ready", None), (a, b)
+    (T / "state/draft_queue.json").write_text(json.dumps(q[:1])); (T / "state/post_queue.json").write_text("[]"); cr.owner_yes.asks_first = lambda: False; cr.cmd_drafts(True)
+    assert [(x["id"], x["status"], x.get("youtube"), x["channels"]) for x in read("state/post_queue.json")] == [("first", "approved", "ready", ["tube"])], "the owner does not want to be asked: the brand's yes is enough"
     print("ok  twins are told apart by their page, and a brand's yes counts for that page only")
 
     # drafts of the loop: the server leaves them alone; each goes out once, for all pages of ours on the form; one the site does not have is tried again

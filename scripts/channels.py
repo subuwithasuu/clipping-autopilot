@@ -11,6 +11,7 @@ import argparse
 import copy
 import csv
 import json
+import os
 import re
 import subprocess
 import sys
@@ -73,6 +74,12 @@ def pick(name: str, ch: dict, queue: list[dict], done: list[dict], field: str = 
     return next((x for x in queue if x.get(field) == "ready" and may(x) and x["id"] not in ran and x["campaign"] in ch["campaigns"] and name in (x.get(only) or [name]) and same(x.get("hook")) not in used), None)
 
 
+def key_of(name: str, ch: dict) -> Path:
+    """The key under the channel's own name (scripts/youtube_sign_in.py: it does not end) before the older one."""
+    own = ROOT / "secrets" / "yt_tokens" / f"{name}.json"
+    return own if own.exists() else ROOT / "secrets" / ch["key"]
+
+
 def video(x: dict) -> str:
     """The file from this computer, or from the GitHub release where the reels wait for the server."""
     here, away = ROOT / x["file"], ROOT / "work" / "release" / f"{x['id']}.mp4"
@@ -126,7 +133,7 @@ def link_is_in(link: str) -> bool:
 
 
 def post(name: str, ch: dict, x: dict, now: datetime) -> dict:
-    said = yt.send(video(x), title_of(x), yt_caption(x), token_path=ROOT / "secrets" / ch["key"])
+    said = yt.send(video(x), title_of(x), yt_caption(x), token_path=key_of(name, ch))
     url, stamp = f"https://www.youtube.com/shorts/{said['id']}", now.isoformat(timespec="seconds")
     p = {"channel": name, "shown_as": said.get("snippet", {}).get("channelTitle", ""), "clip": x["id"], "campaign": x["campaign"], "hook": x.get("hook", ""), "format": x.get("format", ""), "url": url, "at": stamp}
     note("youtube", url, x, now)
@@ -141,24 +148,26 @@ def main() -> int:
     if a.keys:
         for name, ch in cfg["youtube"].items():
             try:
-                yt.creds(False, ROOT / "secrets" / ch["key"]); print("ok  ", name)
+                yt.creds(False, key_of(name, ch)); print("ok  ", name)
             except (Exception, SystemExit) as e:  # noqa: BLE001 - say it for every channel
                 print("DEAD", name, type(e).__name__, str(e)[:90])
         return 0
     if not on and not a.dry_run:
         print("channels: switched off in config/autopilot.yaml"); return 0
     now, q, done = datetime.now(timezone.utc), load(STATE / "post_queue.json", []), load(STATE / "channel_posts.json", [])
-    was = copy.deepcopy(q)
+    was = copy.deepcopy(q); have = sorted(n for n, ch in cfg["youtube"].items() if key_of(n, ch).exists())
+    if os.environ.get("CR_STATE") and have != load(STATE / "channel_keys.json", []):
+        (STATE / "channel_keys.json").write_text(json.dumps(have, indent=1))           # names only: everybody else sees which channels can post
     for name, ch in cfg["youtube"].items():
         if not (a.now == name or not a.now and due(name, sched, cfg["per_day"], done, now)):
             continue
         x = pick(name, ch, q, done)
-        if not x or ch.get("new") and not (ROOT / "secrets" / ch["key"]).exists():      # new = waits for its first sign-in: no alarm
+        if not x or ch.get("new") and not key_of(name, ch).exists():      # new = waits for its first sign-in: no alarm
             continue
         if a.dry_run:
             print("would post", x["id"], "on", name); done.append({"channel": name, "at": now.isoformat(), "hook": x.get("hook", "")}); continue
         try:
-            if why := yt.wrong_channel(ROOT / "secrets" / ch["key"], ch.get("handle", name), ch.get("video", "")):
+            if why := yt.wrong_channel(key_of(name, ch), ch.get("handle", name), ch.get("video", "")):
                 print(f"channels: nothing posted on {name}: {why}"); dead += [name] if "another channel" in why else []; continue
             p = post(name, ch, x, now)
         except (Exception, SystemExit) as e:  # noqa: BLE001 - one channel must not stop the others

@@ -26,7 +26,7 @@ import trend_scout as ts  # noqa: E402
 from audit_submissions import audit  # noqa: E402
 from format_study import ask, gemini  # noqa: E402
 from metrics import ApiError, G, get  # noqa: E402
-from owner_yes import OWNER, REPO, gh  # noqa: E402
+from owner_yes import OWNER, REPO, gh, keyless  # noqa: E402
 
 OUT, NY, LABEL = ROOT / "state" / "account_study.json", ZoneInfo("America/New_York"), "daily-study"
 SAY = {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {k: {"type": "STRING"} for k in ("page", "why", "missing_feeling", "change")} | {"headlines": {"type": "ARRAY", "items": {"type": "STRING"}}}, "required": ["page", "why", "missing_feeling", "change", "headlines"]}}
@@ -114,7 +114,7 @@ def waiting(queue: list[dict], book: dict, links: list[dict] = (), new: set = fr
 
 
 def report(d: dict) -> str:
-    out = [f"## Every page, {d['day']}", "", *waiting(*(json.loads(f.read_text()) if f.exists() else e for f, e in ((ROOT / "state" / "post_queue.json", []), (ROOT / "state" / "brand_reminders.json", {}), (ROOT / "state" / "submit_queue.json", []))), {k for k, v in yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"].items() if v.get("new")}, [x for x in audit() if (datetime.now(timezone.utc) - when(x["posted"])).days < 7])]
+    out = [f"## Every page, {d['day']}", "", *waiting(*(json.loads(f.read_text()) if f.exists() else e for f, e in ((ROOT / "state" / "post_queue.json", []), (ROOT / "state" / "brand_reminders.json", {}), (ROOT / "state" / "submit_queue.json", []))), keyless(), [x for x in audit() if (datetime.now(timezone.utc) - when(x["posted"])).days < 7])]
     for c, x in d["campaigns"].items():
         out += [f"### {c}: winners get {x['winners']['middle_views']:,} views, {x['winners']['secs']} seconds long" if x["winners"].get("middle_views") else f"### {c}", ""]
         for p in sorted(x["pages"], key=lambda p: -p.get("middle_views", -1)):

@@ -36,8 +36,8 @@ jobs:
         run: |
           cat > save.sh <<'X'
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/shots state/post_queue.json campaigns/*/reels state/previews; [ -f state/reel_asks.json ] && git add state/reel_asks.json
-          git diff --cached --quiet || { git commit -qm "Film catalogue; new reels for the owner's yes: $(grep -c . work/new_reels.txt || true)"; bash scripts/push.sh; }
+          git add state/shots state/post_queue.json state/draft_queue.json campaigns/*/reels state/previews; [ -f state/reel_asks.json ] && git add state/reel_asks.json
+          git diff --cached --quiet || { git commit -qm "Film catalogue; new reels: $(grep -c . work/new_reels.txt || true)"; bash scripts/push.sh; }
           X
       - name: Catalogue of up to two new films
         run: |
@@ -54,7 +54,7 @@ jobs:
           mkdir -p state/previews work/ask; for i in $(cat work/new_reels.txt); do cp "work/recipes/$i.jpg" state/previews/ 2>/dev/null || [ -f "state/previews/$i.jpg" ] || {      # a film made elsewhere: its pictures from the release
             gh release download clips --pattern "$i.mp4" --dir work/ask --clobber && ffmpeg -nostdin -y -v error -i "work/ask/$i.mp4" -vf "fps=16/$(ffprobe -v error -show_entries format=duration -of csv=p=0 "work/ask/$i.mp4"),scale=135:240,tile=8x2" -frames:v 1 -q:v 6 "state/previews/$i.jpg"; } || true; done
           bash save.sh
-      - name: Ask the owner
+      - name: Off they go (or first a question to the owner, ask_owner in config/autopilot.yaml)
         if: inputs.ask != 'no'
         run: "[ -s work/new_reels.txt ] && xargs python scripts/owner_yes.py ask < work/new_reels.txt && bash save.sh || echo 'nothing good enough today'"
       - if: failure()
