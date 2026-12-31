@@ -80,9 +80,9 @@ shots:
   x: 0.5
   say: true
 - src: uu5aORByttg
-  in: 761.2
-  out: 763.4
-  x: 0.6
+  in: 762.45
+  out: 763.75
+  x: 0.58
   noise: 0.8
 - src: uu5aORByttg
   in: 774.0
@@ -110,7 +110,7 @@ clock:
   - 1016
 - - 24.8
   - 1017
-- - 28.27
+- - 27.37
   - 1387
 clock_hold: 3.8
 notes:
@@ -125,16 +125,16 @@ notes:
   y: 1240
   size: 80
 - at: 26.07
-  until: 28.27
+  until: 27.37
   text: last wall...
   y: 1240
   size: 84
-- at: 28.27
-  until: 30.17
+- at: 27.37
+  until: 29.27
   text: '*DONE* ✅'
   y: 1240
   size: 96
-- at: 32.07
+- at: 31.17
   text: it unfolds into *THIS* 🏠
   y: 1290
   size: 84
