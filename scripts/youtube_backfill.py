@@ -7,6 +7,7 @@ Needs config youtube_studio_upload: true (owner approval, AGENTS.md exception). 
 from __future__ import annotations
 
 import argparse
+import copy
 import csv
 import json
 import os
@@ -20,6 +21,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import merge_state  # noqa: E402
 from post_next import allowed, by_hand, yt_caption  # noqa: E402
 from youtube_upload import on_channel  # noqa: E402
 
@@ -72,7 +74,7 @@ def main() -> int:
         print("youtube_backfill: off or outside the window"); return 0
     if os.environ.get("YT_STATE") and not Path(os.environ["YT_STATE"]).exists():
         print("youtube_backfill: no ~/yt_state.json yet"); return 0
-    pq = load(STATE / "post_queue.json", [])
+    pq = load(STATE / "post_queue.json", []); was = copy.deepcopy(pq)
     cutoff = datetime.now(timezone.utc) - timedelta(days=14)
     todo = [x for x in pq if x.get("status") == "posted" and "youtube" not in x.get("links", {}) and not x.get("youtube") and x.get("yt_tries", 0) < 2 and x.get("campaign") and x["campaign"] not in by_hand() and allowed(x["campaign"], "youtube")
             and "youtube" in (x.get("accounts") or ["youtube"])                       # a draft the brand approved for Instagram only: its YouTube link would be refused
@@ -111,7 +113,7 @@ def main() -> int:
         if link:
             record(x, link)
             done += 1
-        (STATE / "post_queue.json").write_text(json.dumps(pq, indent=1))
+        was = merge_state.keep(STATE / "post_queue.json", was, pq)
         time.sleep(random.uniform(60, 120))
     print(f"youtube_backfill: {done} uploaded")
     return 0

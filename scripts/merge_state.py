@@ -2,6 +2,7 @@
 """Joins a state/*.json that two machines changed: merge_state.py BASE OURS THEIRS, called by git (.gitattributes, scripts/pull.sh), result into OURS.
 Line by line, git broke the queues or dropped an entry. Here what either side added, changed or removed counts, lists entry by entry.
 Both changed the same value: THEIRS, which is the machine that pulls."""
+import copy
 import json
 import sys
 from pathlib import Path
@@ -34,6 +35,14 @@ def read(path):
         return json.loads(Path(path).read_text())
     except ValueError:
         return GONE
+
+
+def keep(path, was, mine):
+    """For a program that works for minutes: write back only what it changed itself. was = the file as it read it. What others put in since then stays.
+    Returns what to give as was the next time."""
+    now = read(path) if Path(path).exists() else GONE
+    Path(path).write_text(json.dumps(join(was, mine, mine if now is GONE else now), indent=1, ensure_ascii=False))
+    return copy.deepcopy(mine)
 
 
 if __name__ == "__main__":

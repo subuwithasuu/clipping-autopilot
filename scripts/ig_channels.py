@@ -7,6 +7,7 @@ Where a key comes from: developers.facebook.com > our app > Instagram > API setu
 Pages and their campaigns: config/channels.yaml, part instagram. A reel takes part when state/post_queue.json says "instagram": "ready"."""
 from __future__ import annotations
 
+import copy
 import getpass
 import json
 import sys
@@ -17,6 +18,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import channels as C  # noqa: E402
+import merge_state  # noqa: E402
 import post_meta as pm  # noqa: E402
 
 KEYS, DONE, HOST = C.ROOT / "secrets" / "ig_tokens.json", C.STATE / "ig_posts.json", "https://graph.instagram.com"
@@ -63,6 +65,7 @@ def main() -> int:
     if "--keys" in sys.argv:
         print("\n".join(f"{'ok  ' if n in keys and n not in dead else 'none'} {n}" for n in pages["instagram"])); return 0
     sched, q, done = yaml.safe_load((C.ROOT / "config" / "posting.yaml").read_text())["schedule"], C.load(C.STATE / "post_queue.json", []), C.load(DONE, [])
+    was = copy.deepcopy(q)
     for name, page in pages["instagram"].items():
         x = C.pick(name, page, q, done, "instagram", "ig_pages") if name in keys and name not in dead and C.due(name, sched, pages["per_day"], done, now) else None
         if not x:
@@ -78,7 +81,7 @@ def main() -> int:
             print(f"instagram: {name} {x['id']} not posted: {said}")
         else:
             done.append(p); x["instagram"] = p["url"]; DONE.write_text(json.dumps(done, indent=1, ensure_ascii=False)); C.hand_in(x, "ig", "instagram", p["url"], now); print(f"instagram: {p['url']} on {name}")
-        (C.STATE / "post_queue.json").write_text(json.dumps(q, indent=1))
+        was = merge_state.keep(C.STATE / "post_queue.json", was, q)
         if x["instagram"].startswith("http") and not C.link_is_in(x["id"] + "_ig"):
             break
     if dead:

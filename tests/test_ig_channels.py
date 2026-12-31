@@ -29,13 +29,14 @@ with tempfile.TemporaryDirectory() as t:
         if params["access_token"] == "SECRET-3":
             sys.exit("Graph API error 400: key SECRET is dead")
         return {"access_token": "SECRET-new"}
-    I.pm.call, I.pm.post_instagram = call, lambda video, cap: sent.append((I.pm.IG, I.pm.TOKEN)) or f"https://instagram.com/reel/{I.pm.IG}"
-    I.C.link_is_in = lambda link: True
+    I.pm.call, I.pm.post_instagram = call, lambda video, cap: sent.append((I.pm.IG, I.pm.TOKEN)) or QF.write_text(json.dumps([x | {"note": "meanwhile"} if x["id"] == "d" else x for x in json.loads(QF.read_text())])) and f"https://instagram.com/reel/{I.pm.IG}"
+    I.C.link_is_in = lambda link: True; QF = I.C.STATE / "post_queue.json"
     out = io.StringIO(); sys.argv = ["x"]
     with contextlib.redirect_stdout(out):
         code = I.main()
     q = {x["id"]: x["instagram"] for x in json.loads((I.C.STATE / "post_queue.json").read_text())}
     assert sent == [("1", "SECRET-new"), ("2", "SECRET-2")] and code == 3 and "new key needed: foldablehomeclipshq" in out.getvalue() and "SECRET-" not in out.getvalue(), (sent, code, out.getvalue())
+    assert "meanwhile" in QF.read_text(), "what somebody else wrote into the queue during the post must stay"
     assert q["a"].endswith("/1") and q["b"] == "ready" and q["e"].endswith("/2") and q["c"] == "ready" and q["d"] == "no" and noted == ["instagram"] * 2, q
     assert [x["id"] for x in json.loads((I.C.STATE / "submit_queue.json").read_text())] == ["a_ig", "e_ig"]
 print("PROVEN")

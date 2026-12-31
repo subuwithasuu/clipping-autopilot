@@ -89,8 +89,8 @@ assert "sign in" in " ".join(Y.key_note([{"id": "y", "campaign": "pokemon"}], []
 # the writer: the two good Gemini models, then the big free ones, the small one only at the very end
 used = []
 def one(client, parts, schema, models, heat): used.append(models[0]); return [{"n": 1}] if models[0].endswith("lite") else None
-def other(prompt, schema, tier, model): used.append(model); return (_ for _ in ()).throw(RuntimeError("HTTP 429")) if "kimi" in model else {"orders": [{"n": 2}]}
-assert D.write(None, "text", {"type": "ARRAY"}, .6, one, other) == [{"n": 2}] and used == ["gemini-3.6-flash", "moonshotai/kimi-k3.1-pro", D.WRITERS[1][1]], used
+def other(prompt, schema, tier, model): used.append(model); return (_ for _ in ()).throw(RuntimeError("HTTP 429")) if tier == "nvidia" else {"orders": [{"n": 2}]}
+assert D.write(None, "text", {"type": "ARRAY"}, .6, one, other) == [{"n": 2}] and used == ["gemini-3.6-flash", D.WRITERS[0][1], D.WRITERS[1][1]], used
 used.clear(); assert D.write(None, "text", {"type": "ARRAY"}, .6, one, lambda *a: (_ for _ in ()).throw(RuntimeError("down"))) == [{"n": 1}] and used[-1] == "gemini-3.5-flash-lite", used
 
 # only a good model judges. None left today: nothing more is kept, what was kept before stays, and the idea is free again tomorrow

@@ -78,4 +78,4 @@ jobs:
         run: |
           git config user.name "clip-bot"; git config user.email "clip-bot@users.noreply.github.com"
           git add state/growth_queue.json; for f in llm_quota.json llm_exhausted.json style_uses.json anim_scores.json brain.json; do git add state/$f 2>/dev/null || true; done   # one missing file must not drop the score
-          git diff --cached --quiet || { git commit -qm "Growth reel: queue"; bash scripts/pull.sh && git push -q; }
+          git diff --cached --quiet || { git commit -qm "Growth reel: queue"; bash scripts/push.sh; }

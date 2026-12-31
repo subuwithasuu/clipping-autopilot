@@ -205,7 +205,7 @@ def again(wrong: list[tuple[dict, str]], least: float) -> str:
     return f"\nYOUR FIRST TRY, every order with what was wrong. Write each of them again, complete, the same idea, every fault repaired. Too short means: add shots until the seconds in the brackets of your shots add up to at least {least + 2:.0f} seconds. A weak first picture means: start with one of the strong shots. Only when an idea cannot be saved, write a new one instead.\n" + "\n".join(f"{json.dumps(m, ensure_ascii=False)}\nWRONG: {w}" for m, w in wrong)
 
 
-WRITERS = [("nvidia", "moonshotai/kimi-k3.1-pro"), ("nvidia", "nvidia/nemotron-3-ultra-550b-a55b"), ("openrouter", "nvidia/nemotron-3-ultra-550b-a55b:free"), ("mistral", "mistral-large-latest")]
+WRITERS = [("nvidia", "nvidia/nemotron-3-ultra-550b-a55b"), ("openrouter", "nvidia/nemotron-3-ultra-550b-a55b:free"), ("groq", "openai/gpt-oss-120b")]    # those that answered on 2026-12-31 (llm-ping.yml)
 
 
 def write(client, text: str, schema: dict, heat: float, one=lambda c, p, s, m, h: ask(c, p, s, heat=h, models=m), other=None) -> list:

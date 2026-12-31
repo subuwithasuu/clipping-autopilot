@@ -12,4 +12,4 @@ export CR_STATE=$HOME/cr_state.json
 PY=$HOME/pw/bin/python
 [ -f ~/yt_api.env ] && { set -a; . ~/yt_api.env; set +a; }
 $PY scripts/oracle_4h8_runner.py || true
-git add state/ campaigns/ && { git diff --cached --quiet || { git -c user.name=arm-cr -c user.email=arm-cr@users.noreply.github.com commit -qm "ARM: Content Rewards state" && bash scripts/pull.sh && git push -q; }; }
+git add state/ campaigns/ && { git diff --cached --quiet || { git -c user.name=arm-cr -c user.email=arm-cr@users.noreply.github.com commit -qm "ARM: Content Rewards state" && bash scripts/push.sh; }; }

@@ -19,6 +19,7 @@ weekly caretaker (or the owner) can fix the selector. Submissions older than 25 
 from __future__ import annotations
 
 import argparse
+import copy
 import fcntl
 import json
 import os
@@ -30,6 +31,8 @@ import time
 import yaml
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+import merge_state
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
@@ -509,7 +512,7 @@ def cmd_drafts(headless: bool) -> int:
     """Read draft statuses on the Drafts page; approved drafts move to the post queue. New drafts are uploaded, and count as sent only when the site has them.
     "mac_..." = made by the loop on the Mac, where the video is: only the Mac handles those, and a failed upload is tried again (core/publisher.py reports it).
     On the server a failed upload is flagged needs_fix with a debug snapshot, and health.py reports it."""
-    dq = load(STATE / "draft_queue.json", [])
+    dq = load(STATE / "draft_queue.json", []); was_dq = copy.deepcopy(dq)
     server = bool(os.environ.get("CR_STATE"))
     pending = [x for x in dq if x["status"] in ("ready", "draft_pending") or x["status"] in ("mac_ready", "mac_pending") and not server]
     if not pending:
@@ -523,7 +526,7 @@ def cmd_drafts(headless: bool) -> int:
         page.goto(f"{BASE}/c/drafts", wait_until="domcontentloaded")
         human_pause(3, 5)
         said, sent = {x["id"]: draft_of(page, x) or {} for x in pending}, []      # read first: uploading leaves this page
-        pq = load(STATE / "post_queue.json", [])
+        pq = load(STATE / "post_queue.json", []); was_pq = copy.deepcopy(pq)
         state = lambda x, word: ("mac_" if x["status"].startswith("mac_") else {"pending": "draft_"}.get(word, "")) + word
 
         def there(x, d):                       # the site has this draft, for these pages
@@ -591,8 +594,8 @@ def cmd_drafts(headless: bool) -> int:
                 x["error"] = "the form closed, but the site does not have it"
                 x["status"] = x["status"] if x["status"].startswith("mac_") else "draft_pending"
         ctx.close()
-    (STATE / "draft_queue.json").write_text(json.dumps(dq, indent=1))
-    (STATE / "post_queue.json").write_text(json.dumps(pq, indent=1))
+    merge_state.keep(STATE / "draft_queue.json", was_dq, dq)
+    merge_state.keep(STATE / "post_queue.json", was_pq, pq)
     return 0
 
 

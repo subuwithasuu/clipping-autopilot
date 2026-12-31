@@ -37,6 +37,7 @@ with tempfile.TemporaryDirectory() as t:
             raise RuntimeError("invalid_grant: Token has been expired or revoked.")
         if Path(f).stem == "c" and not sent[1:]:
             sent.append("c failed"); raise OSError("cut off")
+        f_q = T / "state/post_queue.json"; f_q.write_text(json.dumps([x | {"note": "written by somebody else meanwhile"} if x["id"] == "old" else x for x in json.loads(f_q.read_text())]))
         sent.append((Path(f).stem, token_path.name, title)); return {"id": "vid" + Path(f).stem, "snippet": {"channelTitle": token_path.name}}
     foreign, looked = set(), []
     C.yt = type("Y", (), {"send": staticmethod(send), "wrong_channel": staticmethod(lambda key, handle, video: looked.append((key.name, handle, video)) or ("the key belongs to another channel" if key.name in foreign else ""))})
@@ -55,6 +56,7 @@ with tempfile.TemporaryDirectory() as t:
     assert code == 3 and not sent and "one" in said and "another channel" in said and [x.get("youtube") for x in q[1:]] == ["ready"] * 4 and ("k1", "one-x1", "v1") in looked, (code, said, sent)      # a key of another channel: nothing goes out, the owner hears it
     (T / "campaigns/boxabl/posted.csv").write_text("platform,url,clip_id\nyoutube,https://y/1,h\ninstagram,https://i/1,a\n"); q.insert(1, reel("h", "Posted by hand long ago"))      # on YouTube already: never again. a was only on Instagram: goes out
     code, said = run(); assert q.pop(1)["youtube"] == "ready"; f = T / "campaigns/boxabl/posted.csv"; f.write_text("".join(x for x in f.read_text().splitlines(True) if "/1,h" not in x and "/1,a" not in x))
+    assert q[0].get("note"), "what somebody else wrote into the queue during the upload must stay"
     assert sent == [("a", "k1", "They dropped a car on it."), "c failed"], sent                 # b has the headline of a: left out. c failed: tried again next time. The old pile is never touched
     assert code == 3 and "sign in again: three" in said and [x.get("youtube") for x in q] == [None, "https://www.youtube.com/shorts/vida", "ready", "ready", "ready"], (code, said, q)
     code, said = run()

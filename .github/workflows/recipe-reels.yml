@@ -20,7 +20,7 @@ jobs:
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
-      MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       C: ${{ inputs.campaign || 'boxabl' }}
       IDS: ${{ inputs.ids }}
       MAKE: ${{ inputs.make || '5' }}
@@ -37,7 +37,7 @@ jobs:
           cat > save.sh <<'X'
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add state/shots state/post_queue.json campaigns/*/reels state/previews; [ -f state/reel_asks.json ] && git add state/reel_asks.json
-          git diff --cached --quiet || { git commit -qm "Film catalogue; new reels for the owner's yes: $(grep -c . work/new_reels.txt || true)"; for i in 1 2 3 4; do bash scripts/pull.sh && git push -q && exit 0; sleep 7; done; exit 1; }
+          git diff --cached --quiet || { git commit -qm "Film catalogue; new reels for the owner's yes: $(grep -c . work/new_reels.txt || true)"; bash scripts/push.sh; }
           X
       - name: Catalogue of up to two new films
         run: |

@@ -39,7 +39,7 @@ def main():
         run(t, "git init -q --bare -b main hub && git clone -q hub mac")
         for d in ("state", "campaigns/x", "scripts"):
             (mac / d).mkdir(parents=True)
-        for f in (".gitattributes", "scripts/pull.sh", "scripts/merge_state.py"):
+        for f in (".gitattributes", "scripts/pull.sh", "scripts/push.sh", "scripts/merge_state.py"):
             if (R / f).exists():
                 shutil.copy(R / f, mac / f)
         (mac / "state/post_queue.json").write_text(json.dumps([{"id": f"old{i}", "status": "ready"} for i in range(4)], indent=1))
@@ -77,6 +77,18 @@ def main():
         assert len(rows) == 7 == len(set(rows)), rows
         print("ok  the server never gets stuck. Both changed the same value: the one that pulls wins")
 
+        # somebody else saves in the very second between our pull and our push: on 31 December a finished reel was lost that way
+        change(mac, "instagram,m4", m4="mac_ready"); run(mac, "git add -A && git commit -qm x")
+        hook = arm / ".git/hooks/pre-push"
+        hook.write_text(f'#!/bin/bash\n[ -f "{t}/once" ] && exit 0\ntouch "{t}/once"; env -u GIT_DIR git -C "{mac}" push -q origin HEAD:main\n'); hook.chmod(0o755)
+        change(arm, "instagram,s4", s4="finished"); run(arm, "git add -A && git commit -qm x")
+        r = run(arm, "PAUSE=0 bash scripts/push.sh")
+        assert not r.returncode and (Path(t) / "once").exists(), r.stderr
+        assert not M.git_pull().returncode and {"m4", "s4"} <= set(queue(mac)), queue(mac)
+        print("ok  two save at the same moment: both are kept")
+
+    bare = [f.name for f in (*(R / ".github/workflows").glob("*.yml"), R / "scripts/arm_cr.sh") if "git push" in f.read_text()]
+    assert not bare, f"these save with one try only, not through scripts/push.sh: {bare}"
     bare = [f.name for f in (*(R / ".github/workflows").glob("*.yml"), R / "scripts/arm_cr.sh", R / "scripts/mac_helper.py") if re.search(r'git pull|"git", "pull"|pull -q', f.read_text().split('"""', 2)[-1])]
     assert not bare, f"these still pull in their own way: {bare}"
     print("PROVEN: every machine pulls through scripts/pull.sh")

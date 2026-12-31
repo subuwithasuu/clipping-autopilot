@@ -21,8 +21,9 @@ if sys.argv[1:] == ["youtube"]:                                   # needs the Py
     window.inside = lambda *_: True
     B.subprocess.run = lambda *a, **k: subprocess.CompletedProcess(a, 1, "", "Studio broke off")
     seen, sent = iter(["", "", "https://youtube.com/shorts/abcdefghijk"]), []
-    B.on_channel, B.record, B.time.sleep, sys.argv = lambda _t: next(seen, ""), lambda x, link: sent.append((x["id"], link)), lambda _s: None, ["x"]
-    B.main(); assert sent == [("r1", "https://youtube.com/shorts/abcdefghijk")], sent
+    B.on_channel, B.record, B.time.sleep, sys.argv = lambda _t: next(seen, ""), lambda x, link: (sent.append((x["id"], link)), Q.write_text(json.dumps([*json.loads(Q.read_text()), {"id": "new", "status": "asked"}]))), lambda _s: None, ["x"]
+    Q = T / "state" / "post_queue.json"; B.main(); assert sent == [("r1", "https://youtube.com/shorts/abcdefghijk")], sent
+    assert [(x["id"], x.get("yt_tries")) for x in json.loads(Q.read_text())] == [("r1", 1), ("new", None)], "a reel queued while the upload ran must stay (two were lost on 31 December)"
 else:
     from core import approval as A
     from core import db, publisher as P

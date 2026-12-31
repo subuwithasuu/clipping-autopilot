@@ -8,6 +8,7 @@ Switch: youtube_channels in config/autopilot.yaml. Channels, keys and their camp
 from __future__ import annotations
 
 import argparse
+import copy
 import csv
 import json
 import re
@@ -25,6 +26,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import youtube_api_upload as yt  # noqa: E402
+import merge_state  # noqa: E402
 from post_next import FIELDS, REPO, gh, load, yt_caption  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -142,6 +144,7 @@ def main() -> int:
     if not on and not a.dry_run:
         print("channels: switched off in config/autopilot.yaml"); return 0
     now, q, done = datetime.now(timezone.utc), load(STATE / "post_queue.json", []), load(STATE / "channel_posts.json", [])
+    was = copy.deepcopy(q)
     for name, ch in cfg["youtube"].items():
         if not (a.now == name or not a.now and due(name, sched, cfg["per_day"], done, now)):
             continue
@@ -166,7 +169,7 @@ def main() -> int:
             p["public"] = public(p["url"].rsplit("/", 1)[1]); done.append(p); x["youtube"] = p["url"]
             hand_in(x, "yt", "youtube", p["url"], now); (STATE / "channel_posts.json").write_text(json.dumps(done, indent=1, ensure_ascii=False))
             print(f"channels: {p['url']} on {p['shown_as'] or name}, public: {p['public']}")
-        (STATE / "post_queue.json").write_text(json.dumps(q, indent=1))
+        was = merge_state.keep(STATE / "post_queue.json", was, q)
         if x["youtube"].startswith("http") and not link_is_in(x["id"] + "_yt"):
             break
     if dead:

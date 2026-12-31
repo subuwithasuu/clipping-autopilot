@@ -21,6 +21,7 @@ Campaign clips go out only while `posting` is true in config/autopilot.yaml, whe
 from __future__ import annotations
 
 import argparse
+import copy
 import csv
 import json
 import os
@@ -33,6 +34,8 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import yaml
+
+import merge_state
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
@@ -185,6 +188,7 @@ def main() -> int:
     if not a.force and not in_window(cfg, now):
         print(json.dumps({"nothing_due": True, "why": "outside posting window"})); return 0
     raw = load(STATE / "post_queue.json", [])      # a clip posted with Facebook only (Instagram failed): retry Instagram alone, max 2 times
+    was = copy.deepcopy(raw)
     fix = next((x for x in raw if on and bool(x.get("mac")) == a.mac and x.get("status") == "posted" and ("instagram" not in x.get("links", {}) or ("facebook" not in x.get("links", {}) and allowed(x.get("campaign", ""), "facebook"))) and x.get("ig_tries", 0) < 3), None)
     if fix and not a.dry_run:
         fix["ig_tries"] = fix.get("ig_tries", 0) + 1
@@ -201,7 +205,7 @@ def main() -> int:
             sq.append({"id": fix["id"] + "_ig", "campaign": fix["campaign"], "hook": fix.get("hook", ""), "caption": fix["caption"], "links": {miss: ig},
                        "posted_at": stamp, "status": "pending"})
             (STATE / "submit_queue.json").write_text(json.dumps(sq, indent=1))
-        (STATE / "post_queue.json").write_text(json.dumps(raw, indent=1))
+        merge_state.keep(STATE / "post_queue.json", was, raw)
         print(json.dumps({"retry": fix["id"], "platform": miss, "link": ig})); return 0 if ig else 1
     posted_ids = set()                      # never post a clip twice, whoever posted it (task, helper, by hand)
     for f in (ROOT / "campaigns").glob("*/posted.csv"):

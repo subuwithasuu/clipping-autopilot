@@ -42,4 +42,4 @@ jobs:
           git add state/
           git diff --cached --quiet && exit 0
           git commit -q -m "Research brain $(date -u +%FT%H:%MZ)"
-          bash scripts/pull.sh && git push -q
+          bash scripts/push.sh
