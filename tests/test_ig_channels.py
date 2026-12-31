@@ -30,6 +30,7 @@ with tempfile.TemporaryDirectory() as t:
             sys.exit("Graph API error 400: key SECRET is dead")
         return {"access_token": "SECRET-new"}
     I.pm.call, I.pm.post_instagram = call, lambda video, cap: sent.append((I.pm.IG, I.pm.TOKEN)) or f"https://instagram.com/reel/{I.pm.IG}"
+    I.C.link_is_in = lambda link: True
     out = io.StringIO(); sys.argv = ["x"]
     with contextlib.redirect_stdout(out):
         code = I.main()

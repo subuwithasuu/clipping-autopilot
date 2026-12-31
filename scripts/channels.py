@@ -11,7 +11,9 @@ import argparse
 import csv
 import json
 import re
+import subprocess
 import sys
+import time
 import urllib.error
 import urllib.request
 import zlib
@@ -27,6 +29,7 @@ from post_next import FIELDS, REPO, gh, load, yt_caption  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
+START = time.monotonic()
 
 
 def window_start(sched: dict, now: datetime) -> datetime | None:
@@ -89,8 +92,22 @@ def note(platform: str, url: str, x: dict, now: datetime) -> None:
 def hand_in(x: dict, short: str, platform: str, url: str, now: datetime) -> None:
     """The link goes to Content Rewards in the same run: it takes a link only within 30 minutes."""
     sq = load(STATE / "submit_queue.json", [])
-    sq.append({"id": f"{x['id']}_{short}", "campaign": x["campaign"], "hook": x.get("hook", ""), "caption": x["caption"], "links": {platform: url}, "posted_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "status": "pending"})
+    sq.append({"id": f"{x['id']}_{short}", "campaign": x["campaign"], "hook": x.get("hook", ""), "caption": x["caption"], "links": {platform: url}, "posted_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "status": "pending"})
     (STATE / "submit_queue.json").write_text(json.dumps(sq, indent=1))
+
+
+def link_is_in(link: str) -> bool:
+    """Hands the link of the post that just went out to Content Rewards, before the next channel posts (the owner: within 15 minutes, or there is no money). Three tries. False = post nothing more in this run: a reel without its link earns nothing."""
+    for i in range(3):
+        time.sleep(45 if i else 0)
+        try:
+            r = subprocess.run([sys.executable, "scripts/cr_helper.py", "submit", "--headless"], cwd=ROOT, capture_output=True, text=True, timeout=240); print((r.stdout + r.stderr).strip()[-300:], flush=True)
+        except subprocess.TimeoutExpired:
+            print("handing in took too long, once more", flush=True)
+        if any(x["id"] == link and x["status"] == "done" for x in load(STATE / "submit_queue.json", [])):
+            return time.monotonic() - START < 900                       # the other channels post in the next run, long before the runner's time limit
+    print(f"the link {link} is not in: no more posts in this run", flush=True)
+    return False
 
 
 def post(name: str, ch: dict, x: dict, now: datetime) -> dict:
@@ -139,6 +156,8 @@ def main() -> int:
             hand_in(x, "yt", "youtube", p["url"], now); (STATE / "channel_posts.json").write_text(json.dumps(done, indent=1, ensure_ascii=False))
             print(f"channels: {p['url']} on {p['shown_as'] or name}, public: {p['public']}")
         (STATE / "post_queue.json").write_text(json.dumps(q, indent=1))
+        if x["youtube"].startswith("http") and not link_is_in(x["id"] + "_yt"):
+            break
     if dead:
         print("channels: sign in again: " + ", ".join(dead))
     return 3 if dead else 0

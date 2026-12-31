@@ -79,6 +79,8 @@ def main() -> int:
         else:
             done.append(p); x["instagram"] = p["url"]; DONE.write_text(json.dumps(done, indent=1, ensure_ascii=False)); C.hand_in(x, "ig", "instagram", p["url"], now); print(f"instagram: {p['url']} on {name}")
         (C.STATE / "post_queue.json").write_text(json.dumps(q, indent=1))
+        if x["instagram"].startswith("http") and not C.link_is_in(x["id"] + "_ig"):
+            break
     if dead:
         print("instagram: new key needed: " + ", ".join(dead))
     return 3 if dead else 0

@@ -64,6 +64,8 @@ def main() -> int:
     if pr.stdout.strip():
         print(pr.stdout.strip().splitlines()[-1], flush=True)
 
+    run([PY, "scripts/cr_helper.py", "submit", "--headless"], timeout=600)      # its link at once, before the other channels post; does nothing when no link waits
+
     # 2b. Every YouTube channel through the official API (config/channels.yaml)
     ch = run([PY, "scripts/channels.py"], timeout=1700)
     print((ch.stdout + ch.stderr[-300:]).strip(), flush=True)

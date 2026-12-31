@@ -21,6 +21,7 @@ assert not C.due("a", sched, 3, [{"channel": "a", "at": (at(13, 20) - timedelta(
 
 with tempfile.TemporaryDirectory() as t:
     T = Path(t); C.ROOT, C.STATE = T, T / "state"
+    real, handed = C.link_is_in, []; C.link_is_in = lambda link: handed.append((link, len(json.loads((T / "state/submit_queue.json").read_text())))) or True
     for d in ("config", "state", "campaigns/boxabl", "campaigns/pokemon", "secrets"):
         (T / d).mkdir(parents=True)
     (T / "config/posting.yaml").write_text(yaml.safe_dump({"schedule": {"timezone": "UTC", "windows": ["00:00-23:59"]}}))
@@ -55,6 +56,15 @@ with tempfile.TemporaryDirectory() as t:
     code, said = run()
     assert sent[-1][:2] == ("c", "k2") and len(sent) == 3
     links = json.loads((T / "state/submit_queue.json").read_text())
+    assert handed == [(x["id"], i + 1) for i, x in enumerate(links)] and links, handed               # each link goes in right after its own post, before the next channel posts
+    Q, waits, runs = T / "state/submit_queue.json", [], []; C.time.sleep = waits.append
+    def fake(good_at):
+        def run(*a, **k):
+            runs.append(1); Q.write_text(json.dumps([{"id": "z_yt", "status": "done" if len(runs) >= good_at else "urgent"}])); return type("R", (), {"stdout": "", "stderr": ""})
+        return run
+    C.subprocess = type("S", (), {"run": staticmethod(fake(2)), "TimeoutExpired": TimeoutError}); assert real("z_yt") and len(runs) == 2 and sum(waits) < 120, (runs, waits)      # failed once: tried again within two minutes
+    runs.clear(); C.subprocess.run = staticmethod(fake(9)); assert not real("z_yt") and len(runs) == 3                                                                     # never in: no more posts
+    Q.write_text(json.dumps(links))
     assert [(x["id"], x["links"]["youtube"][-4:], x["status"]) for x in links] == [("a_yt", "vida", "pending"), ("c_yt", "vidc", "pending")]
     assert (T / "campaigns/boxabl/posted.csv").read_text().count("youtube,") == 2 and len(json.loads((T / "state/channel_posts.json").read_text())) == 2
 cfg = yaml.safe_load((R / "config/channels.yaml").read_text())
