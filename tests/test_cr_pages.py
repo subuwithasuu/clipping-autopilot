@@ -185,6 +185,8 @@ def main():
     assert cr.main() == 0 and order == ["waited", "ran"], order
     cr.time.sleep = nap
     print("ok  one run at a time")
+    flat = cr.fact({"name": "Shop", "configuration": {"budget": 100000, "payoutModel": [{"amount": 1000, "platform": "youtube"}]}})                       # pays per accepted post, not per view (Superstore, 28 Dec 2026)
+    assert flat["pay"] == {} and flat["flat"] == {"youtube": 10.0}
     print("PROVEN")
 
 

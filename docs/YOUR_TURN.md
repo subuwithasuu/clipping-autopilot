@@ -56,8 +56,7 @@ platform → log in and click *Allow*. Tell me when all 4 are linked and I'll su
 5. **Google Cloud project** (free) → enable "YouTube Data API v3" + "YouTube Analytics API" → OAuth consent screen
    (External, set to **In production**) → Credentials → OAuth client ID → *Desktop app* → download JSON →
    save as `clipping-autopilot/secrets/client_secret.json`.
-   Note: API uploads stay **locked private** until Google's audit passes (free, takes weeks). Until then: I prepare and
-   schedule, you bulk-upload in YouTube Studio (~10 min/week).
+   Note: since 2 Nov 2026 API uploads are public without Google's audit (developers.google.com/youtube/v3/revision_history).
 6. **Meta app** (Instagram + Facebook Reels): developers.facebook.com → create app (Business) → add Instagram + Facebook
    Pages products. Development mode is enough for your own accounts. App ID + secret via `scripts/set_key.sh`.
 7. **TikTok app**: developers.tiktok.com → create app → Content Posting API. Posts stay private until TikTok audits the
@@ -106,4 +105,4 @@ When done, just say "done" and I'll check all three.
    Credentials > Create OAuth client ID > Desktop app > download JSON, save as `secrets/youtube_client.json` in the repo folder.
 2. Terminal: `.venv/bin/python scripts/youtube_api_upload.py --login` (browser opens, approve with your channel account).
 3. Make a GitHub Pages page with the privacy text in docs/youtube-audit-application.md, then submit the audit form with those answers.
-4. When Google approves: set `youtube_api_upload: true` in config/autopilot.yaml. Until then uploads stay manual from your phone.
+4. Steps 3 and the audit are no longer needed: since 2 Nov 2026 API uploads are public without Google's audit (developers.google.com/youtube/v3/revision_history).

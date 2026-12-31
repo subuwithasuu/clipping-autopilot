@@ -6,7 +6,7 @@ never_post:
 accounts:
   instagram: scalemindsetdaily
   facebook_page: "61596844117351"   # Scale Mindset Daily
-  youtube: scalemindsetdaily        # API uploads locked private until Google audit -> post via YouTube Studio
+  youtube: scalemindsetdaily        # API uploads are public since 2 Nov 2026, no audit needed; switch: youtube_api_upload in autopilot.yaml
 schedule:
   timezone: America/New_York
   windows: ["07:30-09:30", "12:00-14:00", "17:00-19:00"]   # US morning, lunch, after work = 18:00-20:00, 22:30-00:30, 03:30-05:30 IST (18:00-20:00 = owner surely at the Mac)

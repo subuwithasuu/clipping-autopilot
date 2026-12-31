@@ -2,8 +2,8 @@
   python scripts/youtube_api_upload.py --login                 owner, once: opens the Google consent page in the browser
   python scripts/youtube_api_upload.py FILE TITLE DESCRIPTION  prints https://www.youtube.com/shorts/<id>
 Needs secrets/youtube_client.json (OAuth client the owner downloads from Google Cloud) and makes secrets/youtube_token.json
-(both gitignored). Until Google approves the API audit, uploads are forced PRIVATE: that is why post_next only uses this
-when config/autopilot.yaml has youtube_api_upload: true (owner flips it after approval).
+(both gitignored). Since 2 Nov 2026 API uploads are public without Google's audit (developers.google.com/youtube/v3/revision_history).
+post_next only uses this when config/autopilot.yaml has youtube_api_upload: true (the owner's switch).
 """
 import argparse
 import json
@@ -39,17 +39,21 @@ def creds(login: bool, token_path: str | Path | None = None):
     return c
 
 
+def send(file: str, title: str, desc: str, privacy: str = "public", token_path: str | Path | None = None) -> dict:
+    """Upload one video, plain web requests only (the server has no Google client library). -> YouTube's answer: id, and on which channel it is."""
+    import urllib.request
+    pas, size = creds(False, token_path=token_path).token, os.path.getsize(file)
+    body = {"snippet": {"title": title[:95], "description": desc[:4900], "categoryId": "22"}, "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
+    ask = urllib.request.Request("https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status", json.dumps(body).encode(),
+                                 {"Authorization": f"Bearer {pas}", "Content-Type": "application/json; charset=UTF-8", "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
+    with urllib.request.urlopen(ask, timeout=60) as r:
+        where = r.headers["Location"]
+    with open(file, "rb") as f, urllib.request.urlopen(urllib.request.Request(where, f, {"Content-Type": "video/mp4", "Content-Length": str(size)}, method="PUT"), timeout=1200) as r:
+        return json.loads(r.read())
+
+
 def upload(file: str, title: str, desc: str, privacy: str = "public", token_path: str | Path | None = None) -> str:
-    from googleapiclient.discovery import build
-    from googleapiclient.http import MediaFileUpload
-    yt = build("youtube", "v3", credentials=creds(False, token_path=token_path))
-    body = {"snippet": {"title": title[:95], "description": desc[:4900], "categoryId": "22"},
-            "status": {"privacyStatus": privacy, "selfDeclaredMadeForKids": False}}
-    req = yt.videos().insert(part="snippet,status", body=body, media_body=MediaFileUpload(file, chunksize=-1, resumable=True))
-    resp = None
-    while resp is None:
-        _, resp = req.next_chunk()
-    return f"https://www.youtube.com/shorts/{resp['id']}"
+    return f"https://www.youtube.com/shorts/{send(file, title, desc, privacy, token_path)['id']}"
 
 
 def main() -> int:

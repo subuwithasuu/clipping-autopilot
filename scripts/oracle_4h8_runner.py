@@ -64,6 +64,13 @@ def main() -> int:
     if pr.stdout.strip():
         print(pr.stdout.strip().splitlines()[-1], flush=True)
 
+    # 2b. Every YouTube channel through the official API (config/channels.yaml)
+    ch = run([PY, "scripts/channels.py"], timeout=1700)
+    print((ch.stdout + ch.stderr[-300:]).strip(), flush=True)
+    if ch.returncode == 3:
+        alert_owner("yt-keys", "A YouTube channel needs a new sign-in", ch.stdout.strip().splitlines()[-1],
+                    "Tell Claude or Antigravity: sign in to the YouTube channels again. They open the pages, you press Allow. If this comes every week: the Google app is still in test mode and must be published.")
+
     # 3. YouTube backfill (API backfill when youtube_api_backfill is enabled, else no-op)
     yb = run([PY, "scripts/youtube_backfill.py"], timeout=900)
     if yb.stdout.strip():

@@ -95,13 +95,13 @@ def main():
         local = lambda *i: (repo / "state/health.local.json").write_text(json.dumps({"issues": [{"id": x, "who": "you", "title": x, "detail": "d", "fix": "f"} for x in i]}))
         open_ = []
         I.gh = lambda *a, **_k: did.append(a) or (json.dumps(open_) if a[:2] == ("issue", "list") else "")
-        local("loop-off"); os.environ.pop("GITHUB_ACTIONS", None); I.main()
+        local("loop-off"); I.main()
         new = next(a for a in did if a[:2] == ("issue", "create")); body = new[new.index("--body") + 1]
         open_.append({"number": 7, "title": "loop-off", "body": body, "updatedAt": "2099-01-01T00:00:00Z"})
         closed = lambda: did.clear() or I.main() or any(a[:2] == ("issue", "close") for a in did)
-        (repo / "state/health.local.json").unlink(); os.environ["GITHUB_ACTIONS"] = "true"
+        (repo / "state/health.local.json").unlink(); I.MAC = False                                      # GitHub or the server, which closed "Google refused the mail password" after 2.5 hours (29 Dec 2026)
         assert not closed(), did
-        os.environ.pop("GITHUB_ACTIONS"); local()
+        I.MAC = True; local()
         assert closed(), did
         print("PROVEN: a Mac-only alert stays open until the Mac says it is gone")
 

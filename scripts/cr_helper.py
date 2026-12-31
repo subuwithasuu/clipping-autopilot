@@ -211,7 +211,8 @@ def fact(c: dict, q: dict | None = None) -> dict:
     return {"name": c["name"].strip(), "brand": (c.get("organization") or {}).get("name", ""), "budget": (k.get("budget") or 0) / 100, "spent": m.get("budgetSpentCents", 0) / 100,
             "open": q["intake"] == "open" if q.get("intake") else None, "almost_full": bool(q.get("almostFull")), "people": m.get("creatorCount", 0),
             "approved_clips": m.get("approvedSubmissionCount", 0), "views": m.get("totalViews", 0),
-            "pay": {p["platform"]: [p["rate"] / 100, p["minPayout"] / 100, p["maxPayout"] / 100] for p in k.get("payoutModel") or []},      # per 1K views, least, most
+            "pay": {p["platform"]: [p["rate"] / 100, p["minPayout"] / 100, p["maxPayout"] / 100] for p in k.get("payoutModel") or [] if p.get("rate")},      # per 1K views, least, most
+            "flat": {p["platform"]: p["amount"] / 100 for p in k.get("payoutModel") or [] if p.get("amount")},                                     # or a fixed sum per accepted post
             "draft_first": bool(need.get("preApproval")), "show_audience": bool(need.get("demographics")), "bio_link": need.get("linkInBioUrl") or "",
             "topics": [t["id"] for t in (k.get("content") or {}).get("contentCategories") or [] if isinstance(t, dict) and t.get("id")], "rules": (k.get("content") or {}).get("guidelines") or ""}
 

@@ -1,0 +1,139 @@
+#!/usr/bin/env python3
+"""Every YouTube channel posts by itself, from the server, through YouTube's official API. One reel per channel in each posting window (3 a day), each reel on one channel only.
+  python scripts/channels.py             post what is due (the server runs this every 30 minutes)
+  python scripts/channels.py --dry-run   say what would go where, post nothing
+  python scripts/channels.py --keys      try every channel key, post nothing
+  python scripts/channels.py --now NAME  post the next reel of one channel, whatever the hour
+Switch: youtube_channels in config/autopilot.yaml. Channels, keys and their campaigns: config/channels.yaml. A reel takes part when state/post_queue.json says "youtube": "ready"."""
+from __future__ import annotations
+
+import argparse
+import csv
+import json
+import re
+import sys
+import urllib.error
+import urllib.request
+import zlib
+from datetime import datetime, timedelta, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import yaml
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import youtube_api_upload as yt  # noqa: E402
+from post_next import FIELDS, REPO, gh, load, yt_caption  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE = ROOT / "state"
+
+
+def window_start(sched: dict, now: datetime) -> datetime | None:
+    """The start of the posting window we are in, or None."""
+    t = now.astimezone(ZoneInfo(sched["timezone"]))
+    for w in sched["windows"]:
+        a, b = ([int(x) for x in p.split(":")] for p in w.split("-"))
+        if a <= [t.hour, t.minute] <= b:
+            return t.replace(hour=a[0], minute=a[1], second=0, microsecond=0)
+    return None
+
+
+def due(name: str, sched: dict, per_day: int, done: list[dict], now: datetime) -> bool:
+    """Once per window, each channel a little later than the one before: not all in the same minute."""
+    start = window_start(sched, now)
+    mine = [datetime.fromisoformat(p["at"]) for p in done if p["channel"] == name]
+    return bool(start) and now >= start + timedelta(minutes=zlib.crc32(name.encode()) % 75) and not any(t >= start for t in mine) and sum(now - t < timedelta(hours=24) for t in mine) < per_day
+
+
+def same(hook: str) -> str:
+    return re.sub(r"\W+", " ", hook or "").strip().lower()
+
+
+def pick(name: str, ch: dict, queue: list[dict], done: list[dict]) -> dict | None:
+    """The next reel of this channel. A headline that already ran on any of our channels is not used again: viewers and YouTube both take twins for spam."""
+    used, ran = {same(p["hook"]) for p in done}, {p.get("clip") for p in done}
+    return next((x for x in queue if x.get("youtube") == "ready" and x["id"] not in ran and x["campaign"] in ch["campaigns"] and name in (x.get("channels") or [name]) and same(x.get("hook")) not in used), None)
+
+
+def video(x: dict) -> str:
+    """The file from this computer, or from the GitHub release where the reels wait for the server."""
+    here, away = ROOT / x["file"], ROOT / "work" / "release" / f"{x['id']}.mp4"
+    if here.exists():
+        return str(here)
+    if not away.exists():
+        away.parent.mkdir(parents=True, exist_ok=True)
+        gh("release", "download", "clips", "--pattern", f"{x['id']}.mp4", "-R", REPO, "--dir", str(away.parent), "--clobber")
+    return str(away)
+
+
+def public(vid: str) -> bool:
+    """Whether a stranger can watch it."""
+    try:
+        with urllib.request.urlopen(f"https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v={vid}", timeout=30) as r:
+            return r.status == 200
+    except urllib.error.HTTPError:
+        return False
+
+
+def title_of(x: dict) -> str:
+    return (x.get("title") or re.split(r"(?<=[.!?])\s", yt_caption(x).strip())[0])[:92]
+
+
+def post(name: str, ch: dict, x: dict, now: datetime) -> dict:
+    said = yt.send(video(x), title_of(x), yt_caption(x), token_path=ROOT / "secrets" / ch["key"])
+    url, stamp = f"https://www.youtube.com/shorts/{said['id']}", now.isoformat(timespec="seconds")
+    p = {"channel": name, "shown_as": said.get("snippet", {}).get("channelTitle", ""), "clip": x["id"], "campaign": x["campaign"], "hook": x.get("hook", ""), "format": x.get("format", ""), "url": url, "at": stamp}
+    with open(ROOT / "campaigns" / x["campaign"] / "posted.csv", "a", newline="", encoding="utf-8") as f:
+        csv.DictWriter(f, fieldnames=FIELDS).writerow({"platform": "youtube", "url": url, "posted_at": stamp, "clip_id": x["id"], "source_video": x.get("source", ""), "start_s": x.get("start", ""), "end_s": x.get("end", ""),
+                                                       "length_s": "", "hook_style": x.get("hook_style", ""), "hook_text": x.get("hook", ""), "ab_group": "A", "music_track": "none", "music_licence": "none", "quality_gate": "pass"})
+    return p
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser(); ap.add_argument("--dry-run", action="store_true"); ap.add_argument("--keys", action="store_true"); ap.add_argument("--now", default="")
+    a = ap.parse_args()
+    cfg, sched = yaml.safe_load((ROOT / "config" / "channels.yaml").read_text()), yaml.safe_load((ROOT / "config" / "posting.yaml").read_text())["schedule"]
+    on, dead = (yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text()) or {}).get("youtube_channels"), []
+    if a.keys:
+        for name, ch in cfg["youtube"].items():
+            try:
+                yt.creds(False, ROOT / "secrets" / ch["key"]); print("ok  ", name)
+            except (Exception, SystemExit) as e:  # noqa: BLE001 - say it for every channel
+                print("DEAD", name, type(e).__name__, str(e)[:90])
+        return 0
+    if not on and not a.dry_run:
+        print("channels: switched off in config/autopilot.yaml"); return 0
+    now, q, done = datetime.now(timezone.utc), load(STATE / "post_queue.json", []), load(STATE / "channel_posts.json", [])
+    for name, ch in cfg["youtube"].items():
+        if not (a.now == name or not a.now and due(name, sched, cfg["per_day"], done, now)):
+            continue
+        x = pick(name, ch, q, done)
+        if not x:
+            continue
+        if a.dry_run:
+            print("would post", x["id"], "on", name); done.append({"channel": name, "at": now.isoformat(), "hook": x.get("hook", "")}); continue
+        try:
+            p = post(name, ch, x, now)
+        except (Exception, SystemExit) as e:  # noqa: BLE001 - one channel must not stop the others
+            said = f"{type(e).__name__}: {e}"[:200]
+            if "invalid_grant" in said or "not logged in" in said:
+                dead.append(name)
+            else:
+                x["yt_fails"] = x.get("yt_fails", 0) + 1
+                x["youtube"] = "failed" if x["yt_fails"] > 1 else "ready"
+            print(f"channels: {name} {x['id']} not posted: {said}")
+        else:
+            p["public"] = public(p["url"].rsplit("/", 1)[1]); done.append(p); x["youtube"] = p["url"]
+            sq = load(STATE / "submit_queue.json", [])
+            sq.append({"id": x["id"] + "_yt", "campaign": x["campaign"], "hook": x.get("hook", ""), "caption": x["caption"], "links": {"youtube": p["url"]}, "posted_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "status": "pending"})
+            (STATE / "submit_queue.json").write_text(json.dumps(sq, indent=1)); (STATE / "channel_posts.json").write_text(json.dumps(done, indent=1, ensure_ascii=False))
+            print(f"channels: {p['url']} on {p['shown_as'] or name}, public: {p['public']}")
+        (STATE / "post_queue.json").write_text(json.dumps(q, indent=1))
+    if dead:
+        print("channels: sign in again: " + ", ".join(dead))
+    return 3 if dead else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

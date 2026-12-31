@@ -238,7 +238,7 @@ def main():
     refuse = True
     assert "Google refused" in supervisor.status(c) and any(x["id"] == "mail" and "refused" in x["title"] for x in auth_vault.problems(c))
     sys.modules["llm"] = types.SimpleNamespace(ask=lambda *_a, **_k: {"text": ""})
-    supervisor.incident = incident; supervisor.JOBS["note"] = lambda cc: mailer.alert(cc, "note", "A note", ["text"])
+    supervisor.incident = incident; supervisor.JOBS["note"] = lambda cc: [mailer.alert(cc, "note", "A note", ["text"]), 1 / 0]             # a refused mail alone no longer stops a job (test_dead_mail.py)
     assert [supervisor.run(c, "note") for _ in range(4)] == [False] * 4 and list((T / "data" / "incidents").glob("*_note.md"))   # goes on although the alarm mail fails too
     print("ok  mail: Google's password works with its spaces, a refused one is said at once and does not stop the loop")
     row = lambda n, day, page="pokepricedaily.hq": {"page": page, "platform": "instagram", "url": f"https://www.instagram.com/reel/Dh{n}/", "posted_at": f"2026-12-{day}T05:00:00.000Z"}
@@ -261,6 +261,13 @@ def main():
     c.execute("UPDATE mails SET at='2026-12-01T00:00:00+00:00' WHERE key='given:slow'"); publisher.sync(c)
     assert "hand:slow" in mails() and "--posted slow" not in todo.read_text()                              # a day without a post: it comes to you instead
     print("ok  Antigravity gets the approved reels of its pages, and what it does not post in a day comes to you")
+    new = {"pay": {"youtube": [3.0, 6.0, 210.0]}, "approved_clips": 0, "views": 0, "spent": 0.0}
+    assert approval.campaigns.earns(new) == "a clip pays from 2,000 views"                                  # nobody was accepted yet (Psyopanime), or a fixed sum per post (Superstore)
+    assert approval.campaigns.earns({**new, "pay": {}, "flat": {"youtube": 10.0}}) == "$10.00 per accepted post"
+    ran, jobs = [], supervisor.JOBS; supervisor.JOBS = {"note": lambda cc: ran.append(1) or ""}
+    db.put(c, "runs", {"job": "note", "last_try": db.now(), "fails": 10})
+    supervisor.loop(c, {"note": 10}, once=True); supervisor.JOBS = jobs
+    assert ran == [1]                                                                                       # started again after a repair: a job that failed ten times does not wait twelve more hours
     assert not supervisor.renewed(supervisor.newest()) and supervisor.renewed(1.0, wait=0) and not supervisor.renewed(1.0, wait=0, check="import no_such_module")
     print("ok  the loop starts again when its code was repaired, and stays on the old code when the new one is broken")
     from core import clip_miner as CM

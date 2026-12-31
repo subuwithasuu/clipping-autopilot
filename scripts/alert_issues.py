@@ -21,6 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REPO = os.environ.get("GITHUB_REPOSITORY") or "subuwithasuu/clipping-autopilot"
 OWNER = "subuwithasuu"
 LABEL = "needs-you"
+MAC = sys.platform == "darwin"
 
 
 def gh(*a, check=False) -> str:
@@ -178,8 +179,8 @@ def main() -> int:
         ym.write_text(json.dumps(yq, indent=1))
     ids = {p["id"] for p in current}
     for tag, i in by_id.items():
-        if os.environ.get("GITHUB_ACTIONS") and "seen-by: mac" in i["body"]:
-            continue                                                         # GitHub cannot see this Mac: only the Mac's own run may close it
+        if not MAC and "seen-by: mac" in i["body"]:
+            continue                                                         # GitHub and the server cannot see this Mac: only the Mac's own run may close it
         if tag not in ids and not tag.startswith(("watcher-", "ask-")):      # watcher issues are closed by scripts/watcher.py; ask-* are owner questions
             gh("issue", "close", str(i["number"]), "--comment", "Fixed: the autopilot no longer sees this problem.")
             print(f"closed: {i['title']}")

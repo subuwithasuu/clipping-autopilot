@@ -1,0 +1,10 @@
+# YouTube channels the server posts on by itself (scripts/channels.py). key = file in secrets/ (never in git). One reel per posting window (config/posting.yaml), so per_day needs as many windows.
+per_day: 3            # the owner, 31 Dec 2026: "from 2 posts we can do 3"
+youtube:
+  founderpitchdaily: {key: yt_tokens/9333_capitalbrief.json, campaigns: [boxabl]}
+  startupstagedaily: {key: yt_tokens/9334_founderpitch.json, campaigns: [boxabl]}
+  boardroomdailyhq: {key: youtube_token.json, campaigns: [parrot-finance]}
+  pitchroomdaily: {key: yt_tokens/9331_boardroom.json, campaigns: [parrot-finance]}
+  dealdeskdaily: {key: yt_tokens/9332_startupstage.json, campaigns: [parrot-finance]}
+  ventureclipdaily: {key: yt_tokens/9336_pitchroom.json, campaigns: [parrot-finance]}
+  capitalbriefdailyhq: {key: yt_tokens/9337_dealdesk.json, campaigns: [parrot-finance]}

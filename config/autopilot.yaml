@@ -5,8 +5,9 @@ growth_build: true     # growth Reels are built by .github/workflows/growth-reel
 posting: true         # campaign reels may leave: posts, brand drafts and links, on every machine. Growth reels have their own switch
 campaign_scout: true   # Mac helper reads Content Rewards Discover once a day (cr_helper.py discover)
 cloud_production: false # true = GitHub Action cloud-produce.yml renders clips; the Mac only fetches sources (scripts/fetch_sources.py). Flip after one tested cloud run.
-youtube_api_backfill: false  # true after the owner pasted the OAuth values into ARM ~/yt_api.env: ARM uploads posted clips via the YouTube Data API (private until the audit passes)
-youtube_api_upload: false  # true only AFTER Google approves the YouTube API audit (docs/youtube-audit-application.md) and secrets/youtube_token.json exists; unaudited API uploads are private
+youtube_api_backfill: false  # true after the owner pasted the OAuth values into ARM ~/yt_api.env: ARM uploads posted clips via the YouTube Data API (since 2 Nov 2026 API uploads are public without Google's audit (developers.google.com/youtube/v3/revision_history))
+youtube_api_upload: false  # since 2 Nov 2026 API uploads are public without Google's audit (developers.google.com/youtube/v3/revision_history). Before true: post_next.py must pick the channel by campaign (today a Boxabl reel would go to the channel of secrets/youtube_token.json), and the Google app must be published, else its keys end after 7 days
+youtube_channels: true  # the server posts on every channel in config/channels.yaml through YouTube's official API (scripts/channels.py). Owner's yes: 31 Dec 2026
 youtube_studio_upload: true  # true = Mac helper uploads each posted clip to YouTube Studio via the helper Chrome profile (scripts/youtube_backfill.py). Needs owner approval + AGENTS.md exception + the one-time helper login.
 youtube_manual_fallback: false  # true = open a needs-you issue so the owner uploads each clip to YouTube from the phone. OFF: owner wants zero manual work (YouTube waits for the API audit)
 

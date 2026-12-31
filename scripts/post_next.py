@@ -87,6 +87,12 @@ def gh(*a, check=True) -> str:
     return subprocess.run(["gh", *a], capture_output=True, text=True, check=check, cwd=ROOT).stdout
 
 
+def last_on_page() -> datetime | None:
+    """When the page last got a reel. The Mac and the server both post through this GitHub workflow, and neither sees the other's posted.csv in time."""
+    runs = json.loads(gh("run", "list", "-R", REPO, "-w", "post-clip.yml", "-L", "10", "--json", "createdAt,conclusion", check=False) or "[]")
+    return max((datetime.fromisoformat(r["createdAt"].replace("Z", "+00:00")) for r in runs if r["conclusion"] in ("success", "")), default=None)      # "": it is posting right now
+
+
 class SkipYT(Exception):
     pass
 
@@ -205,6 +211,8 @@ def main() -> int:
         print(json.dumps({"nothing_due": True, "why": "queues empty" if on else "posting is switched off in config/autopilot.yaml"})); return 0
     if a.dry_run:
         print(json.dumps({"would_post": item["id"], "campaign": item["campaign"]})); return 0
+    if not a.force and (t := last_on_page()) and now - t < timedelta(minutes=cfg["schedule"]["min_gap_minutes"]):
+        print(json.dumps({"nothing_due": True, "why": f"the page got a reel at {t:%H:%M} UTC"})); return 0
     if item["kind"] == "campaign" and not allowed(item["campaign"], "facebook"):
         item["only"] = "ig"                 # this campaign does not allow Facebook
     links = post_meta(item)

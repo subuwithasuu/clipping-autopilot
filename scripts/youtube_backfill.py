@@ -74,7 +74,7 @@ def main() -> int:
         print("youtube_backfill: no ~/yt_state.json yet"); return 0
     pq = load(STATE / "post_queue.json", [])
     cutoff = datetime.now(timezone.utc) - timedelta(days=14)
-    todo = [x for x in pq if x.get("status") == "posted" and "youtube" not in x.get("links", {}) and x.get("yt_tries", 0) < 2 and x.get("campaign") and x["campaign"] not in by_hand() and allowed(x["campaign"], "youtube")
+    todo = [x for x in pq if x.get("status") == "posted" and "youtube" not in x.get("links", {}) and not x.get("youtube") and x.get("yt_tries", 0) < 2 and x.get("campaign") and x["campaign"] not in by_hand() and allowed(x["campaign"], "youtube")
             and "youtube" in (x.get("accounts") or ["youtube"])                       # a draft the brand approved for Instagram only: its YouTube link would be refused
             and datetime.fromisoformat(x.get("posted_at", "2000-01-01T00:00:00Z").replace("Z", "+00:00")) > cutoff]
     room = MAX_PER_DAY - uploaded_today()
