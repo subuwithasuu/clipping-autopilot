@@ -81,7 +81,7 @@
 {"n": 79, "a": 532.99, "b": 540.15, "what": "Woman speaking looking slightly upwards.", "x": 0.5, "strong": 2, "text": false},
 {"n": 80, "a": 540.27, "b": 547.42, "what": "Woman speaking with serious expression.", "x": 0.5, "strong": 2, "text": false},
 {"n": 81, "a": 547.54, "b": 548.89, "what": "Woman speaking looking upwards.", "x": 0.5, "strong": 2, "text": false},
-{"n": 82, "a": 549.01, "b": 551.42, "what": "Office scene with two people talking.", "x": 0.5, "strong": 4, "text": false},
+{"n": 82, "a": 549.01, "b": 551.42, "what": "Office scene with two people talking.", "x": 0.5, "strong": 4, "text": true},
 {"n": 83, "a": 551.54, "b": 558.67, "what": "Woman speaking looking upwards with curious expression.", "x": 0.5, "strong": 3, "text": false},
 {"n": 84, "a": 558.79, "b": 565.92, "what": "Aerial view of a bridge over water.", "x": 0.5, "strong": 6, "text": false},
 {"n": 85, "a": 566.04, "b": 573.17, "what": "Woman speaking looking at camera.", "x": 0.5, "strong": 2, "text": false},
