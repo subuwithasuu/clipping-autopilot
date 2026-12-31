@@ -117,7 +117,7 @@ with tempfile.TemporaryDirectory() as t:
     assert [x.get("channels") for x in q] == [["a"], ["c"], None] and q[1]["youtube"] == "ready" and "sign in" in said[1] and "sign in" not in said[0] and "no YouTube channel" in said[2], (q, said)
 
 # the question itself says when a channel still needs the owner's sign-in
-Y.youtube = lambda: {"a": {"campaigns": ["boxabl"]}, "c": {"campaigns": ["pokemon"], "new": True}}
+Y.youtube = lambda: {"a": {"campaigns": ["boxabl"]}, "c": {"campaigns": ["pokemon"], "new": True}}; Y.keyless = lambda: {"c"}      # not the live list of the server
 assert "sign in" in " ".join(Y.key_note([{"id": "y", "campaign": "pokemon"}], [])) and Y.key_note([{"id": "x", "campaign": "boxabl"}], []) == []
 
 # the writer: the two good Gemini models, then the big free ones, the small one only at the very end
