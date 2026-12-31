@@ -120,9 +120,7 @@ def main() -> int:
         if not (a.now == name or not a.now and due(name, sched, cfg["per_day"], done, now)):
             continue
         x = pick(name, ch, q, done)
-        if x and not (ROOT / "secrets" / ch["key"]).exists():
-            print("channels: no key yet for", name); continue
-        if not x:
+        if not x or ch.get("new") and not (ROOT / "secrets" / ch["key"]).exists():      # new = waits for its first sign-in: no alarm
             continue
         if a.dry_run:
             print("would post", x["id"], "on", name); done.append({"channel": name, "at": now.isoformat(), "hook": x.get("hook", "")}); continue

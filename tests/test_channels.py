@@ -24,7 +24,7 @@ with tempfile.TemporaryDirectory() as t:
     for d in ("config", "state", "campaigns/boxabl", "campaigns/pokemon", "secrets"):
         (T / d).mkdir(parents=True)
     (T / "config/posting.yaml").write_text(yaml.safe_dump({"schedule": {"timezone": "UTC", "windows": ["00:00-23:59"]}}))
-    (T / "config/channels.yaml").write_text(yaml.safe_dump({"per_day": 3, "youtube": {"one": {"key": "k1", "campaigns": ["boxabl"]}, "two": {"key": "k2", "campaigns": ["boxabl"]}, "three": {"key": "k3", "campaigns": ["pokemon"]}}}))
+    (T / "config/channels.yaml").write_text(yaml.safe_dump({"per_day": 3, "youtube": {"waits": {"key": "k0", "new": True, "campaigns": ["boxabl"]}, "one": {"key": "k1", "campaigns": ["boxabl"]}, "two": {"key": "k2", "campaigns": ["boxabl"]}, "three": {"key": "k3", "campaigns": ["pokemon"]}}}))
     reel = lambda i, hook, camp="boxabl", **k: {"id": i, "campaign": camp, "hook": hook, "caption": f"{hook}. More @boxabl", "file": f"{i}.mp4", "status": "ready", "youtube": "ready", **k}
     old = {**reel("old", "Old pile"), "youtube": ""}; old.pop("youtube")
     q = [old, reel("a", "They dropped a car on it"), reel("b", "they dropped a CAR on it!"), reel("c", "It folds"), reel("p", "Pikachu", "pokemon")]
