@@ -20,4 +20,6 @@ assert has(y, "3 posts look like another post of ours") and has(y, "30 seconds l
 z = {"day": "d", "campaigns": {"c": {"winners": {"middle_views": 50000, "secs": 20}, "pages": [y | {"before": 800, "why": "w", "change": "c"}], "unread": ["q (Instagram)"]}}}
 t = A.report(z)
 assert "winners get 50,000 views" in t and "middle 900 views (+100 since last time)" in t and "- Change: c" in t and "q (Instagram)" in t, t
+w = " ".join(A.waiting([{"status": "asked"}, {"youtube": "ready"}], {"brands": {"a": {"campaign": "Boxabl", "how": "this brand takes no messages on Content Rewards"}, "b": {"campaign": "Parrot", "how": "sent"}}}))
+assert "1 reels wait" in w and "1 reels are ready" in w and "Boxabl" in w and "Parrot" not in w and "Nothing is ready" in " ".join(A.waiting([], {})), w
 print("PROVEN")

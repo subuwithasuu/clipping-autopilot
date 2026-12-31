@@ -30,9 +30,11 @@ def chat(page, x: dict, ts: list[dict], really: bool) -> str:
             return "another conversation opened"
     else:                                                            # the first message to this brand: the pen above the list, then its name
         page.get_by_role("button", name="New message").first.click(); page.wait_for_timeout(2500)
+        if (find := page.get_by_placeholder("Find agency")).count():      # the list shows only the first names
+            find.first.fill(x.get("brand") or "-"); page.wait_for_timeout(2200)
         who = page.locator("[role=dialog], [role=menu]").last.get_by_text(x.get("brand") or "-", exact=True)
         if not who.count():
-            return "no conversation with this brand yet"
+            return "this brand takes no messages on Content Rewards"
         who.first.click(); page.wait_for_timeout(4000)
     box, send = page.locator('textarea:visible, [contenteditable="true"]:visible').last, page.get_by_role("button", name="Send", exact=True).last
     if not box.count():

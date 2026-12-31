@@ -57,6 +57,8 @@ with tempfile.TemporaryDirectory() as t:
     def comment(who, text):
         Y.QUEUE.write_text(json.dumps([{"id": i, "campaign": "boxabl", "status": "asked"} for i in ("boxabl-a", "boxabl-b")])); f = Path(t) / "e.json"; f.write_text(json.dumps({"issue": {"number": 7}, "comment": {"user": {"login": who}, "body": text}})); os.environ["GITHUB_EVENT_PATH"] = str(f); Y.answer(); return json.loads(Y.QUEUE.read_text())
     assert all(x["status"] == "asked" for x in comment("stranger", "yes")) and not said
+    one = [{"id": "p", "campaign": "parrot-finance", "status": "asked", "channels": ["dealdeskdaily"], "instagram": "posted"}]; Y.apply(one, ["p"], {1: (True, "")})
+    assert one[0]["channels"] == ["dealdeskdaily"] and one[0]["instagram"] == "posted" and one[0]["youtube"] == "ready", one      # already on Instagram: never there again; the chosen channel stays
     q = comment(Y.OWNER, "yes 1\nno 2 boring")
     assert q[0]["youtube"] == "ready" and len(q[0]["channels"]) == 1 and q[1]["why_not"] == "boring" and "youtube" not in q[1] and said[-1][:2] == ("issue", "close")
 print("PROVEN")
