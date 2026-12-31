@@ -2,15 +2,6 @@
  "log": [
   {
    "at": "2026-12-10T06:01+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0546 animation score 7.25/10 (weakest: motion)",
-   "next_action": "animation: fix Enhance the 3D models with smoother lighting, soft drop shadows, and continuous camera movement (pans/zooms) instead of ",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48501685750"
-  },
-  {
-   "at": "2026-12-10T06:01+00:00",
    "stage": "produce",
    "result": "growth reel growth_20261210-0546",
    "next_action": "publish: post in a US window",
@@ -1744,6 +1735,15 @@
    "result": "posted boxabl-studio-05 (instagram)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
+   "done": true,
+   "closed_by": "unknown"
+  },
+  {
+   "at": "2026-12-31T12:41+00:00",
+   "stage": "early_signals",
+   "result": "13 clips, median watch 14%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
    "done": false
   }
  ],
