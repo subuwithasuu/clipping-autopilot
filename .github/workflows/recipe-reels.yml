@@ -32,6 +32,13 @@ jobs:
       - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg fonts-noto-color-emoji > /dev/null && pip install -q -r requirements-cloud.txt scipy soundfile
       - uses: actions/cache@v4
         with: {path: state/words, key: "words-${{ github.run_id }}", restore-keys: words-}
+      - name: How results are saved (first, so that a run that breaks off keeps its catalogues)
+        run: |
+          cat > save.sh <<'X'
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/shots state/post_queue.json campaigns/*/reels state/previews; [ -f state/reel_asks.json ] && git add state/reel_asks.json
+          git diff --cached --quiet || { git commit -qm "Film catalogue; new reels for the owner's yes: $(grep -c . work/new_reels.txt || true)"; for i in 1 2 3 4; do bash scripts/pull.sh && git push -q && exit 0; sleep 7; done; exit 1; }
+          X
       - name: Catalogue of up to two new films
         run: |
           gh release view sources --json assets -q '.assets[].name' | grep "^${C}__.*\.mp4$" | sed "s/^${C}__//; s/\.mp4$//" | while read -r v; do [ -f "state/shots/${C}__$v.json" ] || echo "$v"; done | head -2 | xargs -r python scripts/shot_list.py "$C" || true
@@ -45,11 +52,6 @@ jobs:
       - name: Pictures first, a mail can only show what is already in the repository
         run: |
           mkdir -p state/previews; for i in $(cat work/new_reels.txt); do cp "work/recipes/$i.jpg" state/previews/ 2>/dev/null || true; done
-          cat > save.sh <<'X'
-          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/shots state/post_queue.json campaigns/*/reels state/previews; [ -f state/reel_asks.json ] && git add state/reel_asks.json
-          git diff --cached --quiet || { git commit -qm "Film catalogue; new reels for the owner's yes: $(grep -c . work/new_reels.txt || true)"; git pull -q --rebase --autostash; git push -q; }
-          X
           bash save.sh
       - name: Ask the owner
         if: inputs.ask != 'no'

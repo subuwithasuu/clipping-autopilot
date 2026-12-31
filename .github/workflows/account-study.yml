@@ -22,4 +22,4 @@ jobs:
           META_IG_USER_ID: ${{ secrets.META_IG_USER_ID }}
       - run: |
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/account_study.json state/account_study.md; git diff --cached --quiet || { git commit -qm "Daily study of our pages"; git pull -q --rebase --autostash; git push -q; }
+          git add state/account_study.json state/account_study.md; git diff --cached --quiet || { git commit -qm "Daily study of our pages"; for i in 1 2 3 4; do bash scripts/pull.sh && git push -q && exit 0; sleep 7; done; exit 1; }
