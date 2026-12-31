@@ -1,9 +1,9 @@
 id: boxabl-kicks-a-house
 campaign: boxabl
-title: 'Why is he kicking a whole house? 😭 @BOXABL #Shorts'
+title: 'How fast can you fold a whole house? 😭 @BOXABL #Shorts'
 caption: Six people, one stopwatch, and a house that has to become a box. He gave it everything 😭 @boxabl
 headline:
-- Why is he *KICKING*
+- How fast can you *FOLD*
 - a whole *HOUSE?* 😭
 shots:
 - src: uu5aORByttg
@@ -114,6 +114,26 @@ clock:
   - 1387
 clock_hold: 3.8
 notes:
+- at: 0
+  until: 1.8
+  text: the wall is *STUCK* 💀
+  y: 1240
+  size: 84
+- at: 23.5
+  until: 24.8
+  text: still not flat 😩
+  y: 1240
+  size: 80
+- at: 26.07
+  until: 28.27
+  text: last wall...
+  y: 1240
+  size: 84
+- at: 28.27
+  until: 30.17
+  text: '*DONE* ✅'
+  y: 1240
+  size: 96
 - at: 32.07
   text: it unfolds into *THIS* 🏠
   y: 1290
