@@ -22,6 +22,7 @@ youtube:
 # The one page behind the GitHub key, @scalemindsetdaily on Instagram and Facebook (scripts/post_next.py): it takes reels of these campaigns only.
 meta_page: {campaigns: [boxabl, jason-wojo]}
 # Instagram pages (scripts/ig_channels.py). Keys: secrets/ig_tokens.json, one per page. A page without a key is skipped. scalemindsetdaily posts through scripts/post_next.py.
+# 31 Dec 2026: every YouTube channel above is connected on Content Rewards. Here dealdeskdailyhq and ringsiderockeditshq are not: connect them there before they get a key, the site refuses links from a page it does not know.
 instagram:
   founderpitchdaily: {campaigns: [boxabl]}
   startupstagedaily: {campaigns: [boxabl]}

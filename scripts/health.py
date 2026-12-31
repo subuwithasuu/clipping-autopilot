@@ -339,14 +339,14 @@ def run_checks(local: bool) -> list[dict]:
             add("ig-trends-stale", "auto", f"Instagram trend pass has not run for {age:.0f} days", "state/ig_status.json is old: scripts/ig_trends.py is not running on the Mac (mac_helper step ig_trends)",
                 "Mac helper must be open in the window; check ~/Library/Logs/clipping-helper.log for ig_trends lines")
     def unsubmitted():
-        """Every posted link must be submitted to Content Rewards (owner saw 242 views / 3 submissions vs far more posted)."""
+        """Every posted link must be submitted to Content Rewards (owner saw 242 views / 3 submissions vs far more posted). For the program's keeper: a late link cannot be saved, and the daily study tells the owner."""
         sys.path.insert(0, str(ROOT / "scripts"))
         import audit_submissions
-        miss = audit_submissions.audit()
+        miss = [m for m in audit_submissions.audit() if (now - datetime.fromisoformat(m["posted"])).days < 3]
         if miss:
-            add("unsubmitted-links", "you", f"{len(miss)} posted link(s) never submitted to Content Rewards",
+            add("unsubmitted-links", "auto", f"{len(miss)} post(s) of the last 3 days earn nothing: Content Rewards never got their link",
                 "; ".join(f"{m['campaign']}/{m['clip']} {m['platform']} ({m['why']})" for m in miss[:8]),
-                "Mac window: `.venv/bin/python scripts/cr_helper.py submit` inside 17:00-04:00 IST, or confirm on the CR Submissions page that they were submitted by hand")
+                "Too late for these: the site takes a link for 30 minutes only. Post with scripts/channels.py, ig_channels.py or post_next.py, they hand it in at once. Where the brand wants drafts first, the draft must cover the page that posts")
     guard("scout", scout_fresh)
     guard("ig_trends", trends_fresh)
     guard("unsubmitted", unsubmitted)

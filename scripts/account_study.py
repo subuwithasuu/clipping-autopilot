@@ -12,6 +12,7 @@ import os
 import statistics as st
 import subprocess
 import sys
+from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
@@ -22,6 +23,7 @@ import yaml
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "pipeline")]
 import trend_scout as ts  # noqa: E402
+from audit_submissions import audit  # noqa: E402
 from format_study import ask, gemini  # noqa: E402
 from metrics import ApiError, G, get  # noqa: E402
 from owner_yes import OWNER, REPO, gh  # noqa: E402
@@ -99,19 +101,20 @@ WINNERS on Instagram: {json.dumps(reels, ensure_ascii=False)[:3000]}""")], SAY, 
     return {x["page"]: x for x in r}
 
 
-def waiting(queue: list[dict], book: dict, links: list[dict] = (), new: set = frozenset()) -> list[str]:
-    """What waits for the owner, what is ready, which brands cannot be reminded."""
+def waiting(queue: list[dict], book: dict, links: list[dict] = (), new: set = frozenset(), never: list[dict] = ()) -> list[str]:
+    """What waits for the owner, what is ready, which brands cannot be reminded, which posts earn nothing (never = posts whose link nobody handed in)."""
     at = lambda x: datetime.fromisoformat(x.replace("Z", "+00:00")); week = [x for x in links if x.get("posted_at") and (datetime.now(timezone.utc) - at(x["posted_at"])).days < 7]
     mins, lost = [round((at(x["handed_in_at"]) - at(x["posted_at"])).total_seconds() / 60) for x in week if x.get("handed_in_at")], [x["id"] for x in week if x["status"] == "expired"]
     asked, ready = sum(x.get("status") == "asked" for x in queue), sum(x.get("youtube") == "ready" and not new & set(x.get("channels", [])) for x in queue); mute = [b["campaign"] for b in book.get("brands", {}).values() if b["how"].startswith("this brand takes no messages")]
     return [f"- **{asked} reels wait for your yes**: answer the mail \"Yes or no?\"" if asked else "- No reel waits for your yes.", f"- {ready} reels are ready and go out on YouTube by themselves." if ready else "- **Nothing is ready to post on YouTube.**",
             *([f"- **{len(shut)} approved reels wait for your sign-in** on {', '.join(sorted({c for x in shut for c in x['channels']}))}"] if (shut := [x for x in queue if x.get("youtube") == "ready" and new & set(x.get("channels", []))]) else []),
             *([f"- Links handed in: {len(mins)}, the slowest {max(mins)} minutes after its post (15 is the limit)."] if mins else []), *([f"- **Links that never arrived this week, no money for them**: {', '.join(lost)}"] if lost else []),
+            *([f"- **No money for these posts of the last 7 days, nobody handed their link in**: {', '.join(f'{n} {c} on {p}' for (c, p), n in Counter((x['campaign'], x['platform']) for x in never).items())}"] if never else []),
             *([f"- Silent for two days, and Content Rewards has no way to write to them: {', '.join(mute)}"] if mute else []), ""]
 
 
 def report(d: dict) -> str:
-    out = [f"## Every page, {d['day']}", "", *waiting(*(json.loads(f.read_text()) if f.exists() else e for f, e in ((ROOT / "state" / "post_queue.json", []), (ROOT / "state" / "brand_reminders.json", {}), (ROOT / "state" / "submit_queue.json", []))), {k for k, v in yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"].items() if v.get("new")})]
+    out = [f"## Every page, {d['day']}", "", *waiting(*(json.loads(f.read_text()) if f.exists() else e for f, e in ((ROOT / "state" / "post_queue.json", []), (ROOT / "state" / "brand_reminders.json", {}), (ROOT / "state" / "submit_queue.json", []))), {k for k, v in yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"].items() if v.get("new")}, [x for x in audit() if (datetime.now(timezone.utc) - when(x["posted"])).days < 7])]
     for c, x in d["campaigns"].items():
         out += [f"### {c}: winners get {x['winners']['middle_views']:,} views, {x['winners']['secs']} seconds long" if x["winners"].get("middle_views") else f"### {c}", ""]
         for p in sorted(x["pages"], key=lambda p: -p.get("middle_views", -1)):

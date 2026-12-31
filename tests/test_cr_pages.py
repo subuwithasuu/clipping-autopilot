@@ -91,7 +91,7 @@ def main():
     (T / "campaigns/old/rules.yaml").write_text(rule(OLD, False)); (T / "campaigns/_template/posted.csv").write_text("platform\n")
     ago = lambda **k: (dt.datetime.now(dt.timezone.utc) - dt.timedelta(**k)).strftime("%Y-%m-%dT%H:%MZ")
     reel = lambda n: f"https://www.instagram.com/reel/{n}/"
-    links = "checked_at,campaign,clip_id,platform,url,hours_since_post\n" + "".join(f"{ago(days=0 if n == 'new' else 2)},old,{n},instagram,{reel(n)},0.1\n" for n in ("5", "lost", "new", "given-up"))
+    links = "checked_at,campaign,clip_id,platform,url,hours_since_post\n" + "".join(f"{ago(days=0 if 'new' in n else 2)},old,{n},instagram,{reel(n)},0.1\n" for n in ("5", "lost", "new", "given-up", "by-hand", "new-by-hand"))
     (T / "campaigns/old/posted.csv").write_text(links); (T / "state/metrics.csv").write_text(links)
     (T / "state/submit_queue.json").write_text(json.dumps([{"id": n, "campaign": "old", "links": {"instagram": reel(n)}, "submitted": {"instagram": "ok"}, "status": s} for n, s in (("lost", "done"), ("new", "done"), ("given-up", "expired"))]))
     pages, asked = [], []
@@ -115,7 +115,7 @@ def main():
     assert not any("instagram.com/reel" in f.read_text() or "mypage" in f.read_text() for f in (*(T / "state/campaigns").glob("*.json"), T / "state/submitted.json"))
     import audit_submissions
     audit_submissions.ROOT = T; lost = audit_submissions.audit()
-    assert [(x["clip"], x["why"]) for x in lost] == [("lost", "the site does not have it")] and "5" in read("state/submitted.json")["links"], lost       # believed done, but it never arrived. "new" was posted after the last look
+    assert [(x["clip"], x["why"]) for x in lost] == [("lost", "the site does not have it"), ("by-hand", "never queued for submit")] and all(x["posted"] for x in lost) and "5" in read("state/submitted.json")["links"], lost       # believed done, but it never arrived. "new" was posted after the last look
     good = (T / "work/discover.txt").read_text(); PAGES["/c/discover?section=all"] = "<main>All campaigns " + "Open $2.00/1K " * 11 + "</main>"
     assert cr.cmd_discover(True) == 3 and (T / "work/discover.txt").read_text() == good
     print("ok  joined, open and posted read exactly; posts stay private; a short page never replaces a good list")

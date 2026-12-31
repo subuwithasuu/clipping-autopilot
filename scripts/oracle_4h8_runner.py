@@ -10,7 +10,7 @@ from __future__ import annotations
 import json
 import subprocess
 import sys
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
@@ -94,6 +94,12 @@ def main() -> int:
             sr.stdout[-400:] + "\n" + sr.stderr[-400:],
             "Check state/submit_queue.json and submit any pending links on contentrewards.com/c/drafts.",
         )
+
+    # 4a. Once a day: what the site really has (budgets, open or closed, every post and its verdict), also when the Mac is off
+    f = STATE / "submitted.json"; read = json.loads(f.read_text()).get("read") if f.exists() else ""
+    if not read or datetime.now(timezone.utc) - datetime.fromisoformat(read) > timedelta(hours=20):
+        lk = run([PY, "scripts/cr_helper.py", "look", "--headless"], timeout=600)
+        print((lk.stdout + lk.stderr[-300:]).strip(), flush=True)
 
     # 4b. A brand that has said nothing for two days gets one message (looks twice a day)
     br = run([PY, "scripts/brand_reminder.py"], timeout=600)
