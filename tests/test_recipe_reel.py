@@ -18,6 +18,8 @@ assert [c["text"] for c in caps] == ["for $50,000", "Let's go BOXABL"], caps
 assert abs(caps[0]["at"] - .1) < 1e-6 and caps[0]["until"] <= caps[1]["at"] < 2 and caps[1]["until"] <= 2
 over = B.spoken([{"src": "v", "in": 0, "out": 5}], {"v": ws}, [{"src": "v", "in": 10, "out": 11, "at": 3}])
 assert [round(c["at"], 2) for c in over] == [3.1], over
+s = {"in": 10, "out": 12}
+assert B.steady(s, []) == s and B.steady(s, [1.0]) == s and B.steady(s, [.2]) == {"in": 10.24, "out": 12.24} and B.steady(s, [1.8]) == {"in": 9.76, "out": 11.76} and B.steady(s | {"say": True}, [.2])["in"] == 10
 w = B.Words({"headline": ["a *b*"], "notes": [{"at": 1, "until": 2, "text": "x"}], "clock": [[0, 0], [2, 120]], "clock_hold": .5}, [])
 assert w.state(0) == w.state(.01) and w.state(.5) != w.state(1.0) and w.clock(1) == "01:00" and w.clock(2.4) == "02:00" and w.clock(3) == ""
 assert B.words_img("a", 60).width < B.words_img("a *b*", 60).width and B.fit("x" * 80, 90, 900).width <= 905

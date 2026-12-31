@@ -90,13 +90,22 @@ def joined(ws: list) -> list:
     return out
 
 
-def transcript(src: str) -> list:
-    f = ROOT / "work" / f"{Path(src).stem}.transcript.json"
-    if not f.exists():
+def transcript(src: str, film: Path | None = None) -> list:
+    """Every spoken word with its time: from the Mac's transcript, or state/words (made here once when the film is at hand)."""
+    f, kept = ROOT / "work" / f"{Path(src).stem}.transcript.json", ROOT / "state" / "words" / f"{Path(src).stem}.json"
+    if kept.exists():
+        return [tuple(w) for w in json.loads(kept.read_text())]
+    if not f.exists() and not film:
         return []
-    d = json.loads(f.read_text())
+    if f.exists():
+        d = json.loads(f.read_text())
+    else:
+        from faster_whisper import WhisperModel
+        d = [{"w": w.word, "s": w.start, "e": w.end} for x in WhisperModel("small.en", compute_type="int8").transcribe(str(film), word_timestamps=True, vad_filter=True)[0] for w in x.words]
     ws = d["words"] if isinstance(d, dict) and "words" in d else [w for s in d["segments"] for w in s.get("words") or []] if isinstance(d, dict) else d
-    return joined([((w.get("word") or w.get("w") or w.get("text") or "").strip(), float(w.get("start", w.get("s", 0))), float(w.get("end", w.get("e", 0)))) for w in ws])
+    out = joined([((w.get("word") or w.get("w") or w.get("text") or "").strip(), float(w.get("start", w.get("s", 0))), float(w.get("end", w.get("e", 0)))) for w in ws])
+    kept.parent.mkdir(parents=True, exist_ok=True); kept.write_text(json.dumps([[w, round(a, 2), round(b, 2)] for w, a, b in out], ensure_ascii=False))
+    return out
 
 
 # ---------- pictures of words
@@ -224,6 +233,18 @@ class Words:
 
 
 # ---------- film and sound
+def steady(s: dict, cuts: list[float]) -> dict:
+    """A shot must not begin or end with a few frames of its neighbour: move it by that much. cuts = seconds after its start. A shot with a voice stays, its words are timed."""
+    n = s["out"] - s["in"]; head, tail = max((x for x in cuts if x < .6), default=0), min((x for x in cuts if x > n - .5), default=n)
+    by = head + .04 if head else tail - n - .04 if tail < n else 0
+    return s if not by or s.get("say") else s | {"in": round(s["in"] + by, 3), "out": round(s["out"] + by, 3)}
+
+
+def cuts_in(f: Path, a: float, b: float) -> list[float]:
+    r = sh("ffmpeg", "-nostdin", "-hide_banner", "-ss", a, "-t", b - a, "-i", f, "-an", "-vf", "scale=160:-2,select='gt(scene,0.25)',showinfo", "-f", "null", "-")
+    return [float(x) for x in re.findall(rb"pts_time:([\d.]+)", r.stderr)]
+
+
 def cut(f: Path, s: dict, frames: int, out: Path, tall: int = H, top: int = 0) -> None:
     w, h = (int(x) for x in sh("ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", f).stdout.decode().strip().strip(",").split(",")[:2])
     ch = min(h, w * tall / W) / s.get("zoom", 1); cw = ch * W / tall; d, p = frames / FPS, s.get("push", .05)
@@ -265,7 +286,9 @@ def sound(o: dict, shots: list[dict], when: list, total: float, d: Path) -> Path
 
 
 def build(o: dict, out: Path) -> Path:
-    shots, when = o["shots"], lengths(o["shots"]); total = when[-1][1]; words = {s["src"]: transcript(s["src"]) for s in [*shots, *o.get("voice", [])] if s.get("say") or "at" in s}
+    with ThreadPoolExecutor(4) as ex:
+        shots = o["shots"] = list(ex.map(lambda s: steady(s, cuts_in(source(o["campaign"], s["src"]), s["in"], s["out"])), o["shots"]))
+    when = lengths(shots); total = when[-1][1]; words = {s["src"]: transcript(s["src"]) for s in [*shots, *o.get("voice", [])] if s.get("say") or "at" in s}
     out.mkdir(parents=True, exist_ok=True); film = out / f"{o['id']}.mp4"
     with tempfile.TemporaryDirectory() as t:
         d = Path(t)

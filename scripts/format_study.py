@@ -129,7 +129,9 @@ def study(client, name: str, c: dict, was: dict, n: int) -> dict:
         fresh = winners(c["youtube"], 30, 5_000)[:12]
         films = list({x["id"]: x for pair in zip_longest(fresh, year["films"]) for x in pair if x}.values())       # one new, one proven, one new ...
         films += [x for x in was.get("youtube", []) if x.get("form") and x["id"] not in {f["id"] for f in films}][:20]
-        was = was | {"year": year, "instagram": instagram(c["instagram"]) or was.get("instagram", [])}
+        was = was | {"year": year}
+    if was.get("day") != f"{today:%Y-%m-%d}" or not was.get("instagram"):                        # the Mac has no Instagram key: its study of the same day must not stop this one
+        was = was | {"instagram": instagram(c["instagram"]) or was.get("instagram", [])}
     films = [x | {"form": known.get(x["id"])} for x in films]
     own = name.split("-")[0]                                          # what wins about this very creator comes first
     todo = sorted((x for x in films if not x["form"] and x.get("tries", 0) < 2), key=lambda x: own not in x["title"].lower())[:n]
