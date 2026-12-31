@@ -1,0 +1,45 @@
+id: boxabl-reel-waitlist-v2
+campaign: boxabl
+title: 'Why are 160,000 people waiting for this house? 🤯 @BOXABL #Shorts'
+caption: Over 160,000 people on the waitlist for a house that opens in an hour. Would you join? @BOXABL
+why: People stay to see why over 160,000 people are waiting in line for a house. (form of a shock)
+headline:
+- 160,000 people on
+- this *WAITLIST* 🤯
+shots:
+- src: 8JMrfSFQdpo
+  x: 0.5
+  fx: whoosh
+  in: 35.65
+  out: 37.55
+  say: true
+- src: 0Cdqs2Q1Vis
+  x: 0.5
+  in: 84.56
+  out: 90.58
+  say: true
+- src: 8JMrfSFQdpo
+  x: 0.5
+  in: 1.72
+  out: 8.0
+  say: true
+- src: 0Cdqs2Q1Vis
+  x: 0.5
+  in: 12.88
+  out: 19.42
+  say: true
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  fx: ding
+  in: 81.78
+  out: 82.86
+music:
+  genre: suspense
+  seed: 11
+  turn: 7.933333333333334
+  gain: 0.75
+notes:
+- at: 20.783333333333335
+  until: 21.8
+  text: GET IN LINE ✅
+  y: 1240

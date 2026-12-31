@@ -1498,5 +1498,41 @@
   "created": "2026-12-31T11:45:59+00:00",
   "status": "asked",
   "note": "waits for the owner's yes"
+ },
+ {
+  "id": "boxabl-reel-waitlist-v2",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-reel-waitlist-v2.mp4",
+  "caption": "Over 160,000 people on the waitlist for a house that opens in an hour. Would you join? @BOXABL",
+  "title": "Why are 160,000 people waiting for this house? 🤯 @BOXABL #Shorts",
+  "hook": "160,000 people on this *WAITLIST* 🤯",
+  "hook_style": "recipe",
+  "source": "8JMrfSFQdpo",
+  "created": "2026-12-31T12:15:11+00:00",
+  "status": "asked",
+  "note": "waits for the owner's yes",
+  "marks": {
+   "stops_the_thumb": 8,
+   "clear_without_sound": 8,
+   "makes_you_feel": 7
+  }
+ },
+ {
+  "id": "boxabl-reel-factory-v3",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-reel-factory-v3.mp4",
+  "caption": "From factory floor to finished home in record time. Would you live in one? @BOXABL",
+  "title": "Building a whole house in just 15 minutes?! 🏭 @BOXABL #Shorts",
+  "hook": "Building a whole *HOUSE* in just *15 MINUTES* 🏭",
+  "hook_style": "recipe",
+  "source": "8JMrfSFQdpo",
+  "created": "2026-12-31T12:16:49+00:00",
+  "status": "asked",
+  "note": "waits for the owner's yes",
+  "marks": {
+   "stops_the_thumb": 8,
+   "clear_without_sound": 8,
+   "makes_you_feel": 7
+  }
  }
 ]
