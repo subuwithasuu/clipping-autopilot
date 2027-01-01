@@ -631,10 +631,14 @@
   "hook_style": "recipe",
   "source": "9ThVUNGj3To",
   "created": "2027-01-01T06:34:14+00:00",
-  "status": "approved",
+  "status": "posted",
   "note": "passed the strict look, goes out without asking",
-  "youtube": "ready",
-  "instagram": "ready"
+  "youtube": "https://www.youtube.com/shorts/0my8Xg5_ytw",
+  "instagram": "ready",
+  "posted_at": "2027-01-01T12:30:22Z",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DhpzsfXN-j9/"
+  }
  },
  {
   "id": "boxabl-studio-12",

@@ -390,5 +390,35 @@
    "youtube": "ok"
   },
   "handed_in_at": "2026-12-31T22:32:15+00:00"
+ },
+ {
+  "id": "boxabl-santa-late",
+  "campaign": "boxabl",
+  "hook": "Santa forgot *ONE* gift 🎁 it did not fit the chimney",
+  "caption": "Who in your family would get it? 🥹 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DhpzsfXN-j9/"
+  },
+  "posted_at": "2027-01-01T12:30:22Z",
+  "status": "done",
+  "submitted": {
+   "instagram": "ok"
+  },
+  "handed_in_at": "2027-01-01T12:32:30+00:00"
+ },
+ {
+  "id": "boxabl-santa-late_yt",
+  "campaign": "boxabl",
+  "hook": "Santa forgot *ONE* gift 🎁 it did not fit the chimney",
+  "caption": "Who in your family would get it? 🥹 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "links": {
+   "youtube": "https://www.youtube.com/shorts/0my8Xg5_ytw"
+  },
+  "posted_at": "2027-01-01T12:32:34Z",
+  "status": "done",
+  "submitted": {
+   "youtube": "ok"
+  },
+  "handed_in_at": "2027-01-01T12:33:12+00:00"
  }
 ]
