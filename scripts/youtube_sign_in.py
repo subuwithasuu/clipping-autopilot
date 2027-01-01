@@ -7,9 +7,14 @@ A key made while the Google app is in "Testing" ends after 7 days, so the first 
 from __future__ import annotations
 
 import json
+import re
 import subprocess
 import sys
+import threading
 import time
+import unicodedata
+import urllib.parse
+import urllib.request
 import webbrowser
 from pathlib import Path
 
@@ -43,25 +48,90 @@ class Window(webbrowser.BaseBrowser):
 
     def __init__(self, handle: str):
         super().__init__(); from stats import window
-        self.folder = window("google" if handle == "app" else "youtube", handle)[0]
+        self.folder, self.port = window("google" if handle == "app" else "youtube", handle)
 
     def open(self, url, new=0, autoraise=True):
         return subprocess.run(["open", "-na", "Google Chrome", "--args", f"--user-data-dir={self.folder}", "--no-first-run", "--no-default-browser-check", "--new-window", url]).returncode == 0
 
 
+OWNER = re.compile(r"passkey|really you|(verify|confirm) (that )?it.?s you|enter your password|2-step|captcha|not a robot|enter the code|unusual activity|try another way|signed out", re.I)
+
+
+def pick(names: list[str], handle: str) -> int:
+    """Which row of Google's list is this channel. 0 = the account itself: its own channel has no row of its own."""
+    plain = lambda s: re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower())  # noqa: E731
+    h = plain(handle); short = re.sub(r"(hq|d7h|w9c)$", "", h)
+    return next((i for i, n in enumerate(map(plain, names)) if n and (h.startswith(n) or n.startswith(short))), 0)
+
+
+class Walker(Window):
+    """Goes through Google's pages by itself: channel, both boxes, Continue (the owner's order of 31 Dec 2026). Where Google asks whether it is really the owner it waits for the finger or password and presses nothing."""
+
+    def __init__(self, handle: str):
+        super().__init__(handle); self.handle = handle
+
+    def open(self, url, new=0, autoraise=True):
+        try:
+            self.walk(url)
+        except Exception as e:  # noqa: BLE001  let the sign-in end at once instead of after an hour
+            print(f"   stopped: {type(e).__name__}", re.sub(r"\S+@\S+", "<mail>", str(e))[:140], flush=True); back = urllib.parse.parse_qs(urllib.parse.urlparse(url).query)["redirect_uri"][0]
+            threading.Thread(target=lambda: urllib.request.urlopen(back + "?error=stopped", timeout=20), daemon=True).start()
+        return True
+
+    def walk(self, url):
+        from playwright.sync_api import sync_playwright
+        from stats import up
+        if not up(self.port):
+            subprocess.run(["open", "-g", "-na", "Google Chrome", "--args", f"--user-data-dir={self.folder}", f"--remote-debugging-port={self.port}", "--no-first-run", "--no-default-browser-check", "about:blank"], check=True)
+            for _ in range(30):
+                time.sleep(.5)
+                if up(self.port):
+                    break
+            else:
+                raise RuntimeError("this Chrome window is open without its port: close it once, then start me again")
+        with sync_playwright() as p:
+            g = p.chromium.connect_over_cdp(f"http://127.0.0.1:{self.port}").contexts[0].new_page(); g.goto(url, wait_until="domcontentloaded", timeout=45000)
+            text = lambda: re.sub(r"\s+", " ", g.locator("body").inner_text()); sees = lambda q: q.count() and q.first.is_visible(); there = lambda: g.is_closed() or g.url.startswith("http://localhost")  # noqa: E731
+            for _ in range(30):
+                time.sleep(1.3)
+                if there():
+                    return
+                t = text()
+                if OWNER.search(t):
+                    print("   waits for the owner's finger or password", flush=True); g.bring_to_front(); self.front(); start = time.time()
+                    box = say(f"Google asks whether it is really you, for  @{self.handle}\n\nPress Continue on the page, then use your finger or password.\n\nEverything else goes by itself.", "Your finger, please")
+                    while time.time() - start < WAIT and not there() and OWNER.search(text()):
+                        time.sleep(1.5)
+                    box.terminate(); continue
+                unsafe, more, on = g.get_by_text(re.compile(r"^Go to .*unsafe", re.I)), g.get_by_text("Advanced", exact=True), g.get_by_role("button", name=re.compile(r"^(Continue|Allow)$"))
+                if sees(unsafe) or sees(more):                     # "Google hasn't verified this app": it is the owner's own app
+                    (unsafe if sees(unsafe) else more).first.click(); continue
+                if "Choose your account" in t or "Choose an account" in t:
+                    rows = [(r, x.split("\n")) for r in g.locator("[role=link], [data-identifier]").all() if r.is_visible() and (x := r.inner_text().strip()) and "Use another" not in x and x not in ("Help", "Privacy", "Terms")]
+                    rows[pick([x[1] if len(x) > 1 and len(x[0]) == 1 else x[0] for _, x in rows], self.handle)][0].click(); time.sleep(1.5); continue
+                for b in g.locator("input[type=checkbox]").all():
+                    if not b.is_checked():
+                        b.check(force=True); time.sleep(.4)
+                if sees(on):
+                    on.first.click(no_wait_after=True)
+            raise RuntimeError("no way on from this page: " + text()[:80])
+
+    def front(self):
+        pid = subprocess.run(["pgrep", "-f", f"MacOS/Google Chrome --user-data-dir={self.folder} "], capture_output=True, text=True).stdout.split()
+        if pid:
+            subprocess.run(["osascript", "-l", "JavaScript", "-e", f'ObjC.import("AppKit"); $.NSRunningApplication.runningApplicationWithProcessIdentifier({pid[0]}).activateWithOptions(3)'], capture_output=True)
+
+
 def sign_in(name: str, cfg: dict, nth: str) -> str:
     """-> 'ok', 'testing' (the app is not published yet) or the reason it did not work."""
     from google_auth_oauthlib.flow import InstalledAppFlow
-    handle = cfg[name].get("handle", name); webbrowser.register("clip-window", None, Window(handle)); seat = (yaml.safe_load((ROOT / "config" / "pipeline.yaml").read_text())["windows"].get(f"youtube {handle}") or [0, 0])[2:]
-    box = say(f"Google page for  @{handle}\n\n1. Choose the channel  @{handle}  (not the main account)\n2. \"Google hasn't verified this app\": Advanced, then Go to ...\n3. Tick both boxes, press Continue\n\nThe next channel opens by itself.", f"Channel {nth}")
+    handle = cfg[name].get("handle", name); webbrowser.register("clip-window", None, Walker(handle)); seat = (yaml.safe_load((ROOT / "config" / "pipeline.yaml").read_text())["windows"].get(f"youtube {handle}") or [0, 0])[2:]
     flow = InstalledAppFlow.from_client_secrets_file(str(yt.CLIENT), yt.SCOPES)
     try:
         c = flow.run_local_server(port=0, browser="clip-window", timeout_seconds=WAIT, authorization_prompt_message="", success_message=f"Done. You can close this window, the next channel opens by itself.",
                                   prompt="consent", **({"authuser": seat[0]} if seat else {}))
     except Exception as e:  # noqa: BLE001  the owner closed the page or a box was not ticked: say it, go on with the next channel
         return f"{type(e).__name__}: {str(e)[:120]}"
-    finally:
-        box.terminate()
     if not all(s in (c.granted_scopes or c.scopes or []) for s in yt.SCOPES):
         return "one of the two boxes was not ticked"
     got = yt.handle_of(c.token); mine = whose(got, cfg)

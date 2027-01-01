@@ -97,6 +97,8 @@ assert real_yt.wrong_channel("key", "One", "") == "" and "@one" in real_yt.wrong
 import youtube_sign_in as S  # noqa: E402
 tk = Path(tempfile.mkdtemp()); (tk / "b.json").write_text("{}"); cf = {"a": {"weak": True}, "b": {}, "c": {"handle": "C-9x"}, "d": {"new": True}}
 assert S.missing(cf, tk) == ["d", "c", "a"] and S.whose("@c-9X", cf) == "c" and S.whose("@stranger", cf) is None
+assert [S.pick(n, h) for n, h in ((["las try", "Foldable Home Clips"], "foldablehomeclipshq"), (["Shub", "Poké Price Daily"], "pokepricedailyhq"), (["x", "90s OVA Archive", "Startup Stage Daily"], "90sovaarchive"), (["Maddy", "Pitch Room Daily"], "pitchroomdaily-d7h"), (["Kala"], "dealdeskdaily-w9c"))] == [1, 1, 1, 1, 0]
+assert all(S.OWNER.search(t) for t in ("Use your passkey to confirm that it's really you", "Verify it's you", "Enter your password", "2-Step Verification")) and not S.OWNER.search("Scale Mindset Daily Uploader wants access to your Google Account. Select what it can access")      # those pages are the owner's, the program never presses anything there
 # the whole evening in one go: the app is still in Testing -> the owner publishes it and presses the button -> the same channel again -> the sentence for Antigravity lies in the clipboard
 said, ran, argv, ck = ["testing", "ok"], [], sys.argv, tk / "client.json"; ck.write_text('{"installed": {"project_id": "p"}}')
 S.sign_in, S.KEYS, S.yt.CLIENT, sys.argv = (lambda n, c, k: ((tk / f"{n}.json").write_text("{}") if said[0] == "ok" else 0, said.pop(0))[1]), tk, ck, ["x", "pokepricedailyhq"]
