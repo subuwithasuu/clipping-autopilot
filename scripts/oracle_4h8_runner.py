@@ -118,6 +118,12 @@ def main() -> int:
         nw = run([PY, "scripts/cr_helper.py", "rules", "--headless"], timeout=300)
         print((nw.stdout + nw.stderr[-300:]).strip(), flush=True)
 
+    # 4a3. Content Rewards wants a new sign-in for one of our pages: nothing is posted there until then
+    f = STATE / "cr_sign_in.json"; out = json.loads(f.read_text()) if f.exists() else {}; cfg = yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())
+    if gone := [f"@{n} on {p}" for p, k in (("Instagram", "instagram"), ("YouTube", "youtube")) for n, c in cfg[k].items() if c.get("campaigns") and c.get("handle", n).lower() in out.get(k, [])]:
+        alert_owner("cr-sign-in", "Content Rewards wants a new sign-in for " + ", ".join(gone), "Its sign-in for this page has expired. It takes no link of it, so nothing is posted there until you have signed in again. All other pages go on.",
+                    "On your Mac, in the folder of the clipping autopilot: .venv/bin/python scripts/cr_sign_in_again.py   A window opens, type the password of the page, the rest goes by itself.")
+
     # 4b. A brand that has said nothing for two days gets one message (looks twice a day)
     br = run([PY, "scripts/brand_reminder.py"], timeout=600)
     print((br.stdout + br.stderr[-300:]).strip(), flush=True)

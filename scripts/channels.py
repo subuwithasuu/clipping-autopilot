@@ -77,6 +77,11 @@ def pick(name: str, ch: dict, queue: list[dict], done: list[dict], field: str = 
     return next((x for x in queue if x.get(field) == "ready" and may(x) and x["id"] not in ran and x["campaign"] in ch["campaigns"] and name in (x.get(only) or [name]) and same(x.get("hook")) not in used), None)
 
 
+def signed_out(field: str, handle: str) -> bool:
+    """Content Rewards takes no link of this page until the owner has signed in to it again there (state/cr_sign_in.json, scripts/cr_sign_in_again.py). A post without its link earns nothing, so there is none."""
+    return handle.lower() in load(STATE / "cr_sign_in.json", {}).get(field, [])
+
+
 def key_of(name: str, ch: dict) -> Path:
     """The key under the channel's own name (scripts/youtube_sign_in.py: it does not end) before the older one."""
     own = ROOT / "secrets" / "yt_tokens" / f"{name}.json"
@@ -164,6 +169,8 @@ def main() -> int:
         (STATE / "channel_keys.json").write_text(json.dumps(have, indent=1))           # names only: everybody else sees which channels can post
     for name, ch in cfg["youtube"].items():
         if not (a.now == name or not a.now and due(name, sched, cfg["per_day"], done, now)):
+            continue
+        if signed_out("youtube", ch.get("handle", name)):
             continue
         x = pick(name, ch, sorted(q, key=lambda r: r.get("yt_fails", 0)), done)
         if not x or ch.get("new") and not key_of(name, ch).exists():      # new = waits for its first sign-in: no alarm

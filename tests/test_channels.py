@@ -52,6 +52,8 @@ with tempfile.TemporaryDirectory() as t:
             code = C.main()
         q[:] = json.loads((T / "state/post_queue.json").read_text()); return code, out.getvalue()
 
+    (T / "state/cr_sign_in.json").write_text(json.dumps({"youtube": ["one-x1"], "instagram": ["page"]})); assert C.signed_out("youtube", "one-x1") and C.signed_out("instagram", "page") and not C.signed_out("youtube", "page") and not C.signed_out("instagram", "one-x1")      # no link of such a page is taken, so nothing is posted there
+    (T / "config/autopilot.yaml").write_text("youtube_channels: true\n"); out_ = run("--dry-run")[1]; (T / "state/cr_sign_in.json").unlink(); assert " on one\n" not in out_ and " on one\n" in run("--dry-run")[1], out_
     # YouTube refuses a channel for a while (its own daily limit, for example): no reel is used up, the next try takes another one, after three refusals the owner hears of it
     (T / "config/autopilot.yaml").write_text("youtube_channels: true\n"); keep_ = (C.pick, C.post, [dict(x) for x in q]); tried_ = []; cy_ = (T / "config/channels.yaml").read_text(); (T / "config/channels.yaml").write_text("per_day: 3\nyoutube:\n  one: {key: k1, campaigns: [boxabl]}\n")
     def refuse(name, ch, x, now): tried_.append(x["id"]); raise OSError("uploadLimitExceeded")

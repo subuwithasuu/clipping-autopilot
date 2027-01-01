@@ -385,9 +385,40 @@ def confirm_notice(page, dlg, campaign: str) -> None:
     human_pause(1, 2)
 
 
+def signed_out(text: str) -> dict[str, list[str]]:
+    """Our pages that the site's settings mark with "Sign in again". It takes no link of them, so posts there earn nothing."""
+    out: dict[str, list[str]] = {}
+    for who, platform, rest in re.findall(r"@([\w.\-]+) (Instagram|YouTube|Facebook|TikTok)((?: (?!@)\S+)*)", text):
+        if "Sign in again" in rest:
+            out.setdefault(platform.lower(), []).append(who.lower())
+    return out
+
+
+def look_sign_ins(page) -> None:
+    """Keeps that list in state/cr_sign_in.json: nothing is posted on these pages (scripts/channels.py) until the owner has signed in again (scripts/cr_sign_in_again.py)."""
+    page.goto(f"{BASE}/c/settings", wait_until="domcontentloaded"); human_pause(4, 6)
+    tab = page.get_by_role("tab", name="Accounts"); (tab if tab.count() else page.get_by_text("Accounts", exact=True)).first.click(timeout=9000); human_pause(3, 5)
+    text = " ".join(page.locator("main").last.inner_text().split())
+    if "Connected" in text:                          # the list is there
+        (STATE / "cr_sign_in.json").write_text(json.dumps(signed_out(text), indent=1))
+
+
+def refusals(page) -> list[str]:
+    """Fills with the site's own words when it refuses a link: its form closes as if all was well."""
+    out: list[str] = []
+
+    def see(r):
+        if r.request.method == "POST" and r.url.split("?")[0].endswith("/submission/submissions") and not r.ok:
+            try:
+                out.append(r.json()["error"]["message"])
+            except Exception:  # noqa: BLE001
+                out.append(f"the site answered {r.status}")
+    page.on("response", see); return out
+
+
 def submit_one(page, item: dict) -> dict:
     """Submit each live URL of one posted clip. Returns {platform: "ok"|"error: ..."}. "ok" only says that the window closed: cmd_submit looks whether the link arrived."""
-    results = {}
+    results, no = {}, refusals(page)
     direct = None                       # campaigns without draft pre-approval: "Submit clip" on the campaign page opens the same link dialog
     try:
         import yaml
@@ -428,6 +459,11 @@ def submit_one(page, item: dict) -> dict:
             txt = dlg.inner_text().lower() if dlg.count() else ""
             if dlg.count() and final.count() and final.is_visible():       # dialog still open = refused. Its rules ("Not already submitted to a campaign") are always there: no sign of anything
                 results[plat] = "error: dialog stayed open: " + " ".join(txt[-420:].split())
+            elif no:
+                results[plat] = f"error: {no[-1]}"
+                if re.search("sign-?in", no[-1], re.I) and (who := re.search(r"@([\w.\-]+)", no[-1])):
+                    f = STATE / "cr_sign_in.json"; book = load(f, {}); book[plat] = sorted({*book.get(plat, []), who[1].lower().rstrip(".")}); f.write_text(json.dumps(book, indent=1))
+                no.clear()
             else:
                 results[plat] = "ok"                        # dialog closed = accepted
             page.keyboard.press("Escape")
@@ -785,6 +821,10 @@ def cmd_rules(headless: bool) -> int:
         if not logged_in(page):
             ctx.close(); log("LOGIN needed"); return 2
         new = [c for c in joined_now(page) if c["id"] not in known]
+        try:
+            look_sign_ins(page)
+        except Exception as e:  # noqa: BLE001 - the list stays as it was
+            log(f"settings not read: {type(e).__name__}"); page.goto("about:blank")
         if not new:
             ctx.close(); log("0 new campaign(s) set up"); return 0
         client = genai.Client(api_key=key) if key else None

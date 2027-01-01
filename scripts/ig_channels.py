@@ -76,7 +76,7 @@ def main() -> int:
     sched, q, done = yaml.safe_load((C.ROOT / "config" / "posting.yaml").read_text())["schedule"], C.load(C.STATE / "post_queue.json", []), C.load(DONE, [])
     was, book = copy.deepcopy(q), C.STATE / "ig_fails.json"; fails = C.load(book, {}); before = copy.deepcopy(fails)
     for name, page in pages["instagram"].items():
-        x = C.pick(name, page, sorted(q, key=lambda r: r.get("ig_fails", 0)), done, "instagram", "ig_pages") if name in keys and name not in dead and C.due(name, sched, pages["per_day"], done, now) else None
+        x = C.pick(name, page, sorted(q, key=lambda r: r.get("ig_fails", 0)), done, "instagram", "ig_pages") if name in keys and name not in dead and not C.signed_out("instagram", name) and C.due(name, sched, pages["per_day"], done, now) else None
         if not x:
             continue
         if dry:

@@ -52,6 +52,7 @@ TABS = "".join(f"<button role=tab onclick=\"tab('{t}')\"><span>{t}</span></butto
 tight = lambda x: json.dumps(x, separators=(",", ":"))          # as the real page writes it
 get = lambda *u: "<script>" + "".join(f"fetch({x!r});" for x in u) + "</script>"
 PAGES = {"/c/campaigns": "<main>Joined</main>" + get("/api/submission/submissions/intake?campaignIds=1"),
+         "/c/settings": "<main>Settings <button role=tab>Accounts</button> @mypage Instagram — Connected @otherpage YouTube 12 Sign in again</main>",
          "/c/drafts": "<main>" + TABS + "<div id=list></div></main><div role=dialog id=dlg><input placeholder='Paste a link' oninput=\"go.disabled = !value || value.includes('foreign')\"><p>@mypage can't be used here.</p><p>Not already submitted to a campaign</p><p>Posted within the last 30 minutes</p><label style='position:relative;display:block'><input type=checkbox id=box style='position:absolute;width:1px;height:1px'><span aria-hidden=true style='position:absolute;inset:0 auto auto 0;width:22px;height:22px;background:#fff'></span><span style='margin-left:30px'>I've read the requirements</span></label><button id=go disabled onclick=done_()>Submit clip</button></div>"
                       + "<script>self.__next_f = []; self.__next_f.push(@@)</script>"
                       + f"<script>const cards = {json.dumps(CARD % (V1, D1) + CARD % (V2, D2))}; let which; window.sent = []; const win = dlg; win.remove();"
@@ -209,6 +210,7 @@ def main():
     n = yaml.safe_load((T / "campaigns/new-one/rules.yaml").read_text())
     assert n["campaign"]["url"].endswith(NEW) and n["campaign"]["name"] == "New one" and n["campaign"]["topics"] == ["business"] and n["payout"]["rate_per_1k_views_usd"] == 1.5 and n["payout"]["min_payout_usd"] == 4.5 and n["workflow"]["drafts_need_preapproval"] is False and n["platforms_allowed"] == ["instagram", "youtube"] and n["sources"]["provided_files"] == [FOLDER], n
     assert cr.cmd_rules(True) == 0 and len(asked) == 1                                                 # known now: not set up twice
+    assert read("state/cr_sign_in.json") == {"youtube": ["otherpage"]}                                                 # looked at on the same visit, once an hour
     print("ok  a newly joined campaign is set up once, with the site's money and conditions")
 
     # 5. two runs at the same time (the helper and the loop share the profile): the second waits, then reads the queue
@@ -219,6 +221,9 @@ def main():
     print("ok  one run at a time")
     flat = cr.fact({"name": "Shop", "configuration": {"budget": 100000, "payoutModel": [{"amount": 1000, "platform": "youtube"}]}})                       # pays per accepted post, not per view (Superstore, 28 Dec 2026)
     assert flat["pay"] == {} and flat["flat"] == {"youtube": 10.0}
+    # pages whose sign-in on Content Rewards has expired (startupstagedaily, 2 Jan 2027: the form closed as if all was well, and the site had nothing)
+    row_ = lambda who, pl, st: f"<div><span>@{who}</span> <span>{pl}</span> — <button>{st}</button></div>"
+    assert cr.signed_out(" ".join(x for x in ("All 43", "Account Platform Followers Status Actions @getaroomedits.hq Instagram — Connected @pitchroomdaily Instagram — Sign in again @scalemindsetdaily YouTube 1 Connected @start-x1 YouTube 12 Sign in again @last Instagram"))) == {"instagram": ["pitchroomdaily"], "youtube": ["start-x1"]}
     # the server keeps the newer login of every visit, only this site's part, readable for nobody else; a visit without a login changes nothing
     f, ctx = T / "login.json", types.SimpleNamespace(storage_state=lambda: {"cookies": got_, "origins": [{"origin": "https://contentrewards.com", "localStorage": []}, {"origin": "https://ads.example", "localStorage": []}]}); f.write_text("old")
     got_ = [{"name": "x", "domain": ".ads.example"}]; cr.keep_login(ctx, str(f)); assert f.read_text() == "old"
