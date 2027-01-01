@@ -197,6 +197,11 @@ def waiting(drafts: list[dict], campaign: str) -> int:
     return sum(x.get("campaign") == campaign and x.get("status") in ("ready", "draft_pending") for x in drafts)
 
 
+def stale(tries: dict, campaign: str, now: datetime) -> bool:
+    """Its last run kept no reel, because the free models were busy or used up: worth another run after three hours."""
+    e = tries.get(f"{campaign} empty"); return bool(e) and e >= tries[campaign] and now - datetime.fromisoformat(e) >= timedelta(hours=3)
+
+
 def next_campaign(now: datetime) -> str:
     """The campaign whose reels run out first, of those GitHub makes alone: in config/format_study.yaml without "cloud: false", with a channel, with films it can load. Each only once on one day of the free models, which begins at 08:00 UTC."""
     load = lambda n, d: json.loads((ROOT / "state" / n).read_text()) if (ROOT / "state" / n).exists() else d
@@ -204,7 +209,7 @@ def next_campaign(now: datetime) -> str:
     due = {}
     for c, x in yaml.safe_load((ROOT / "config" / "format_study.yaml").read_text()).items():
         f = ROOT / "campaigns" / c / "rules.yaml"; rule = (yaml.safe_load(f.read_text()) or {}) if f.exists() else {}; src = rule.get("sources") or {}; posts = a_day(c)
-        if x.get("cloud", True) and posts and rule and rule.get("status", "active") == "active" and not enough(queue, c, posts, drafts) and not (c in tries and datetime.fromisoformat(tries[c]) >= day) \
+        if x.get("cloud", True) and posts and rule and rule.get("status", "active") == "active" and not enough(queue, c, posts, drafts) and not (c in tries and datetime.fromisoformat(tries[c]) >= day and not stale(tries, c, now)) \
                 and (any((ROOT / "state" / "shots").glob(f"{c}__*.json")) or any(h for h in [*(src.get("provided_files") or []), *(src.get("video_list") or [])] if "youtu" not in h)):
             due[c] = (sum(q.get("campaign") == c and q.get("youtube") == "ready" for q in queue) + waiting(drafts, c)) / posts
     return min(due, key=due.get, default="")
@@ -315,6 +320,8 @@ def main() -> int:
     if kept and not a.dry_run:
         qf.write_text(json.dumps(queue, indent=1, ensure_ascii=False))
     (ROOT / "work" / "new_reels.txt").write_text("\n".join(kept)); print(f"{c}: {len(kept)} new reels")
+    if not kept and not a.dry_run:
+        f = ROOT / "state" / "reel_tries.json"; f.write_text(json.dumps(json.loads(f.read_text()) | {f"{c} empty": datetime.now(timezone.utc).isoformat(timespec="seconds")}, indent=1))
     return 0
 
 

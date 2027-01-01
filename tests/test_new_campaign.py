@@ -95,5 +95,7 @@ q.write_text(json.dumps([{"campaign": "brand-aaa", "youtube": "ready"}] * 2)); a
 (T / "state/reel_tries.json").write_text(json.dumps({"brand-bbb": "2027-01-02T08:01:00+00:00"})); assert D.next_campaign(now) == "brand-aaa"                       # once per day of the free models
 (T / "state/reel_tries.json").write_text(json.dumps({"brand-bbb": "2027-01-02T07:59:00+00:00"})); assert D.next_campaign(now) == "brand-bbb"                       # that was yesterday's
 q.write_text(json.dumps([{"campaign": "brand-aaa", "youtube": "ready"}] * 18)); (T / "state/draft_queue.json").write_text(json.dumps([{"campaign": "brand-bbb", "status": "draft_pending"}] * 18)); assert D.next_campaign(now) == ""
+q.write_text("[]"); (T / "state/draft_queue.json").write_text("[]"); (T / "state/reel_tries.json").write_text(json.dumps({"brand-aaa": "2027-01-02T08:01:00+00:00", "brand-bbb": "2027-01-02T08:01:00+00:00", "brand-bbb empty": "2027-01-02T08:30:00+00:00"}))
+assert D.next_campaign(now) == "" and D.next_campaign(now.replace(hour=11, minute=31)) == "brand-bbb"                                                                 # no reel came out (the free models were busy or used up): again after three hours, not only tomorrow
 print("ok  the emptiest line gets new reels, once a day")
 shutil.rmtree(T)
