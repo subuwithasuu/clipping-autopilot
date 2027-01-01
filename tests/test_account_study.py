@@ -34,4 +34,6 @@ ready = lambda n: [{"youtube": "ready", "campaign": "pokemon"}] * (n - 1) + [{"y
 w = A.stock(ready(4), tube, [{"campaign": "parrot-finance", "status": "draft_pending"}] * 31 + [{"campaign": "parrot-finance", "status": "resolved"}], {"boxabl"}, {"shut"}, {"parrot-finance"})
 assert len(w) == 2 and "pokemon" in w[0] and "4 reels" in w[0] and "1 day" in w[0] and "parrot-finance" in w[1] and "31" in w[1] and "2 channels" in w[1], w
 one = {"poke": tube["poke"]}; assert len(A.stock(ready(6), one, [], set(), set(), set())) == 1 and not A.stock(ready(7), one, [], set(), set(), set())
+n_ = A.notices({"harley": {"text": "No rivals from now on", "first": "2027-01-02T10:00+00:00"}, "old": {"text": "x", "first": "2026-12-20T10:00+00:00"}}, A.datetime.fromisoformat("2027-01-03T12:00+00:00"))      # a brand's new notice is read to the owner for two days
+assert len(n_) == 1 and "harley" in n_[0] and "No rivals from now on" in n_[0], n_
 print("PROVEN")

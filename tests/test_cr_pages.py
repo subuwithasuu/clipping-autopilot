@@ -170,6 +170,16 @@ def main():
         DRAFTS[2]["accounts"] = [{"username": "mypage", "platform": "instagram", "status": "approved"}]                      # approved for Instagram only: the site refuses a YouTube link there (23 Parrot Shorts, December)
         r = cr.submit_one(page, {"id": "two", "campaign": "old", "caption": "Second caption \u201cquoted\u201d @brand", "links": {"youtube": "https://www.youtube.com/shorts/two"}})
         assert r["youtube"].startswith("error: no submit button") and page.evaluate("sent") == [], r
+        # a brand's notice in front of the link form (Harley Cameron, 1 Jan 2027: two posts earned nothing because of it)
+        note = lambda words: "<div role=dialog><p>Before you submit Updated 3d ago " + words + "</p><button onmousedown='t=Date.now()' onmouseup=\"if (Date.now() - t >= 250) this.parentNode.innerHTML = '<input placeholder=&quot;Paste a link&quot;>'\">Hold to confirm</button></div>"
+        page.set_content(note("you confirm that you have read and followed all campaign requirements.")); cr.confirm_notice(page, page.get_by_role("dialog").last, "old")
+        assert page.get_by_placeholder("Paste a link").count() == 1 and read("state/notices.json")["old"]["text"] == "Before you submit you confirm that you have read and followed all campaign requirements.", read("state/notices.json")
+        cr.confirm_notice(page, page.get_by_role("dialog").last, "old")                                                     # no notice: nothing happens
+        page.set_content(note("you have read the campaign requirements and agree to the new Terms of Service."))
+        try:
+            cr.confirm_notice(page, page.get_by_role("dialog").last, "old"); raise SystemExit("agreed to something that is the owner's to decide")
+        except RuntimeError as e:
+            assert "Terms of Service" in str(e) and page.get_by_placeholder("Paste a link").count() == 0
     print("ok  the link lands on its own draft and on no other")
 
     # the window names its rules on every visit ("Not already submitted to a campaign"), so its words prove nothing. Only the site's own list does

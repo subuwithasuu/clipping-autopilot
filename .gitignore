@@ -23,3 +23,6 @@ state/ref_inbox/*.part
 work/assets3d/
 logs/
 state/words/
+
+# a Chrome folder made here by mistake on 1 Jan 2027; the real helper windows live in ~/Library/Application Support/ClippingAutopilot
+/chrome-brands/

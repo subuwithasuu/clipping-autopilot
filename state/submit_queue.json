@@ -480,7 +480,7 @@
   "posted_at": "2027-01-01T14:01:43Z",
   "status": "expired",
   "submitted": {
-   "youtube": "error: Locator.fill: Timeout 25000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"dialog\").last.get_by_placeholder(re.compi /home/ubuntu/clipping-autopilot/data/cr_debug/20270101-140924_submit_youtube"
+   "youtube": "error: Locator.fill: Timeout 25000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"dialog\").last.get_by_placeholder(re.compi /Users/shubhamkandpal/pro edit/clipping-autopilot/data/cr_debug/20270101-195512_submit_youtube"
   }
  }
 ]

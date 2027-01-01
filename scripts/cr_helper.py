@@ -369,6 +369,22 @@ def tick(dlg) -> None:
         raise RuntimeError("the requirements box could not be ticked")
 
 
+def confirm_notice(page, dlg, campaign: str) -> None:
+    """Some brands put a notice before the link form: "Before you submit ... Hold to confirm you've read this". It is the same promise as the box in the form: we know the campaign's rules and keep to them.
+    Its words go to state/notices.json and from there into the owner's daily report, because they can hold a new rule. A notice about anything else (terms, money) is not agreed to here."""
+    b = dlg.get_by_role("button", name=re.compile(r"hold to confirm", re.I))
+    if not b.count():
+        return
+    text = re.sub(r"Updated \S+ ago ", "", " ".join(dlg.inner_text().split(b.first.inner_text())[0].split()))
+    if "campaign requirements" not in text.lower() or re.search(r"terms of|privacy|subscri|purchase|\bfees?\b", text, re.I):
+        raise RuntimeError("a notice that is not about the campaign's rules, the owner decides: " + text[:200])
+    f = STATE / "notices.json"; known = load(f, {})
+    if (known.get(campaign) or {}).get("text") != text:
+        f.write_text(json.dumps(known | {campaign: {"text": text, "first": datetime.now(timezone.utc).isoformat(timespec="minutes")}}, indent=1, ensure_ascii=False))
+    b.first.hover(); page.mouse.down(); page.wait_for_timeout(1500); page.mouse.up()
+    human_pause(1, 2)
+
+
 def submit_one(page, item: dict) -> dict:
     """Submit each live URL of one posted clip. Returns {platform: "ok"|"error: ..."}. "ok" only says that the window closed: cmd_submit looks whether the link arrived."""
     results = {}
@@ -398,6 +414,7 @@ def submit_one(page, item: dict) -> dict:
             cards.first.click()
             human_pause(2, 3)
             dlg = page.get_by_role("dialog").last
+            confirm_notice(page, dlg, item["campaign"])
             dlg.get_by_placeholder(re.compile(r"paste a link", re.I)).fill(url)
             human_pause(1, 2)
             tick(dlg)                                      # per-clip requirements box, part of the normal flow

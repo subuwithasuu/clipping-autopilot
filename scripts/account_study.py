@@ -125,10 +125,15 @@ def stock(queue: list[dict], tube: dict, drafts: list[dict], made: set, shut: se
     return out
 
 
+def notices(known: dict, now: datetime) -> list[str]:
+    """New words of a brand in front of its link form (scripts/cr_helper.py, confirm_notice), for two days: they can hold a new rule."""
+    return [f"- **New notice of {c}**, confirmed while handing in a link: \"{x['text']}\"" for c, x in known.items() if (now - datetime.fromisoformat(x["first"])).days < 2]
+
+
 def report(d: dict) -> str:
     read = lambda f, e: json.loads((ROOT / "state" / f).read_text()) if (ROOT / "state" / f).exists() else e; made = {c for c, x in yaml.safe_load((ROOT / "config" / "format_study.yaml").read_text()).items() if isinstance(x, dict) and x.get("cloud", True)}
     tube = yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"]; dry = stock(read("post_queue.json", []), tube, read("draft_queue.json", []), made, keyless(), {c for ch in tube.values() for c in ch["campaigns"] if draft_first(ROOT, c)})
-    out = [f"## Every page, {d['day']}", "", *dry, *waiting(*(json.loads(f.read_text()) if f.exists() else e for f, e in ((ROOT / "state" / "post_queue.json", []), (ROOT / "state" / "brand_reminders.json", {}), (ROOT / "state" / "submit_queue.json", []))), keyless(), [x for x in audit() if (datetime.now(timezone.utc) - when(x["posted"])).days < 7])]
+    out = [f"## Every page, {d['day']}", "", *dry, *notices(read("notices.json", {}), datetime.now(timezone.utc)), *waiting(*(json.loads(f.read_text()) if f.exists() else e for f, e in ((ROOT / "state" / "post_queue.json", []), (ROOT / "state" / "brand_reminders.json", {}), (ROOT / "state" / "submit_queue.json", []))), keyless(), [x for x in audit() if (datetime.now(timezone.utc) - when(x["posted"])).days < 7])]
     for c, x in d["campaigns"].items():
         out += [f"### {c}: winners get {x['winners']['middle_views']:,} views, {x['winners']['secs']} seconds long" if x["winners"].get("middle_views") else f"### {c}", ""]
         for p in sorted(x["pages"], key=lambda p: -p.get("middle_views", -1)):
