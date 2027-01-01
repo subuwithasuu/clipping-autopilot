@@ -1173,8 +1173,8 @@
  },
  "https://www.youtube.com/shorts/nBNJBK6jr8w": {
   "status": "failed",
-  "why": "vision score 6.0 < 7.0: Increase contrast between the main card and background grid, and remove the placeholder text 'TEST HEADLINE'.",
-  "tries": 5
+  "why": "forbidden construct (script/img/http/random/timer/rAF): beats must be seek-safe | nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/ZLz-2G2pH0c": {
   "status": "built",
@@ -1198,23 +1198,55 @@
  },
  "https://www.youtube.com/shorts/1Z6qXscbtks": {
   "status": "failed",
-  "why": "vision score 6.3 < 7.0: Add drop shadows or stronger visual weight to the moving yellow diamond markers so they stand out clearly against the dark background.",
-  "tries": 5
+  "why": "forbidden construct (script/img/http/random/timer/rAF): beats must be seek-safe | nothing moves",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/Nm08mCLTJ2o": {
   "status": "failed",
-  "why": "vision score 7.3 below the library median 7.7 (quality ratchet): Improve the color palette and contrast of the inner elements so the house structure and windows read instantly against the background",
-  "tries": 4
+  "why": "no candidate produced",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/svqKhLJDfs0": {
-  "status": "failed",
-  "why": "vision score 5.0 < 7.0: Improve visual polish by using a higher contrast color palette instead of muddy browns, and refine the character illustration.",
-  "tries": 3
+  "status": "built",
+  "slug": "wrestle_health_bar",
+  "score": 7.7,
+  "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://www.youtube.com/shorts/7OuZ6TMlV8E": {
   "status": "built",
   "slug": "bracket_clash",
   "score": 7.7,
   "model": "groq/qwen/qwen3.8-27b"
+ },
+ "https://www.youtube.com/shorts/1MNxORAgDrE": {
+  "status": "failed",
+  "why": "vision score 7.0 below the library median 7.7 (quality ratchet): Increase contrast of the green progress bar against the background panel and refine the phone's tilt animation in frame 4 so it doesn't look awkwardly semi-transparent.",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/89AU9wyvmUo": {
+  "status": "failed",
+  "why": "vision score 6.3 < 7.0: Add a distinct transition or particle effect when the dollar sign pill appears to improve motion clarity and polish. | vision score 6.3 < 7.0: Replace placeholder text 'TEST HEADLINE' and 'Item 0' with actual copy and refine asset spacing to avoid looking like a wireframe template.",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/q_1XF6dK-GE": {
+  "status": "failed",
+  "why": "draws almost nothing beyond text (coverage 0.120, need >= 0.148): enlarge the main shapes 3x as solid filled blobs/bars (200+ px, fill #60a5fa/#fbbf24/#4ade80), not outlines or small icons | vision score 6.3 < 7.0: Add a distinct zoom or rotation to the sword in frames 2-3 to make the action obvious | vision score 6.3 < 7.0: Remove the distracting debug tracking dots in frames 2 and 3 and refine the expanding green circle animation so it doesn't abruptly appear and disappear.",
+  "tries": 2
+ },
+ "https://www.youtube.com/shorts/jTMJ9DSFQfY": {
+  "status": "built",
+  "slug": "collagen_age_tick",
+  "score": 7.7,
+  "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://www.youtube.com/shorts/9U_cAvpe-uI": {
+  "status": "failed",
+  "why": "no eased entrance found: use expo.out or back.out | vision score 4.3 < 7.0: Replace the distracting glowing blob moving left and right with a clean, centered pulse animation on the green target graphic.",
+  "tries": 1
+ },
+ "https://www.youtube.com/shorts/jOD0XnFin0w": {
+  "status": "failed",
+  "why": "vision score 5.0 < 7.0: Increase contrast between the dark circle and text/background and refine the rough primitive shapes into polished UI elements.",
+  "tries": 1
  }
 }
