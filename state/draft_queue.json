@@ -2803,14 +2803,14 @@
  {
   "id": "parrot-250k-story",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-250k-story.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-250k-story.mp4",
   "caption": "From \"little teenagers\" to a deal. Which moment was the best?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "How 3 founders got $250K in one room 🤯",
   "hook": "How 3 founders got *$250K* in one room 🤯",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:57+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "dealdeskdaily-w9c",
@@ -2820,19 +2820,24 @@
    "dealdeskdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "youtube"
+  ],
+  "draft": "bc6ca711",
+  "draft_submitted_at": "2027-01-01T11:09+00:00"
  },
  {
   "id": "parrot-how-money",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-how-money.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-how-money.mp4",
   "caption": "Would you pay a monthly fee for this?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "25,000 users. So how do they make money? 🤔",
   "hook": "25,000 users. So how do they make *money*? 🤔",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:57+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "pitchroomdaily-d7h",
@@ -2842,19 +2847,25 @@
    "pitchroomdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "2947068a",
+  "draft_submitted_at": "2027-01-01T11:09+00:00"
  },
  {
   "id": "anime-eclipse-love",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-eclipse-love.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-eclipse-love.mp4",
   "caption": "She asked one question and got the saddest love story. Would you wait that long for someone?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "\"Mama, where does the eclipse come from?\" 🥺 | PSYOPANIME NEWS NETWORK",
   "hook": "Mama, where does the *eclipse* come from? 🥺",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_3_Barry.mp4",
   "created": "2027-01-01T09:57+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "90sovaarchive"
@@ -2863,19 +2874,25 @@
    "90sovaarchive"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "b144fd11",
+  "draft_submitted_at": "2027-01-01T11:09+00:00"
  },
  {
   "id": "anime-weather-no-filter",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-weather-no-filter.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-weather-no-filter.mp4",
   "caption": "Barry with the weather. Would you watch the news if it was like this?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "This anime weather man has NO filter 😭 | PSYOPANIME NEWS NETWORK",
   "hook": "The anime *weather man* has NO filter 😭",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_1_Barry.mp4",
   "created": "2027-01-01T09:57+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "retroanimedispatchhq"
@@ -2884,19 +2901,25 @@
    "retroanimedispatchhq"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "dee48753",
+  "draft_submitted_at": "2027-01-01T11:09+00:00"
  },
  {
   "id": "anime-europe-no-ac",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-europe-no-ac.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-europe-no-ac.mp4",
   "caption": "AC on or AC off? Tell me where you live.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "Europe in summer without AC 😭 | PSYOPANIME NEWS NETWORK",
   "hook": "Europe in summer without *AC* 😭",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_1_Barry.mp4",
   "created": "2027-01-01T09:57+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "90sovaarchive"
@@ -2905,19 +2928,25 @@
    "90sovaarchive"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "3db6eaa8",
+  "draft_submitted_at": "2027-01-01T11:09+00:00"
  },
  {
   "id": "anime-refuse-ac",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-refuse-ac.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-refuse-ac.mp4",
   "caption": "Who in your family is this?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "POV: you refuse to turn on the AC 😭 | PSYOPANIME NEWS NETWORK",
   "hook": "POV: you refuse to turn on the *AC* 😭",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_1_Barry.mp4",
   "created": "2027-01-01T09:57+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "retroanimedispatchhq"
@@ -2926,19 +2955,25 @@
    "retroanimedispatchhq"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "3aaf4f0e",
+  "draft_submitted_at": "2027-01-01T11:09+00:00"
  },
  {
   "id": "anime-breeze",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-breeze.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-breeze.mp4",
   "caption": "This scene had no right to go this hard. Are we still choosing the right thing?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "When even the air has to be earned 🥀 | PSYOPANIME NEWS NETWORK",
   "hook": "When even the *air* has to be earned 🥀",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_1_Barry.mp4",
   "created": "2027-01-01T09:58+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "90sovaarchive"
@@ -2947,19 +2982,25 @@
    "90sovaarchive"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "d5558bf2",
+  "draft_submitted_at": "2027-01-01T11:09+00:00"
  },
  {
   "id": "anime-ac-crime",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-ac-crime.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-ac-crime.mp4",
   "caption": "Wait for the other side of the world.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "\"Air conditioning is a crime\" 💀 | PSYOPANIME NEWS NETWORK",
   "hook": "\"Air conditioning is a *CRIME*\" 💀",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_1_Barry.mp4",
   "created": "2027-01-01T09:58+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "retroanimedispatchhq"
@@ -2968,19 +3009,25 @@
    "retroanimedispatchhq"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "bc9a9d1b",
+  "draft_submitted_at": "2027-01-01T11:09+00:00"
  },
  {
   "id": "anime-goddamn-hot",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-goddamn-hot.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-goddamn-hot.mp4",
   "caption": "No words needed. Which one is you in summer?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "How Europe is handling the heat 😭 | PSYOPANIME NEWS NETWORK",
   "hook": "How Europe is handling the *heat* 😭",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_2_Barry.mp4",
   "created": "2027-01-01T09:58+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "90sovaarchive"
@@ -2989,19 +3036,25 @@
    "90sovaarchive"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "dc21e5a5",
+  "draft_submitted_at": "2027-01-01T11:09+00:00"
  },
  {
   "id": "anime-wildfire",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-wildfire.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-wildfire.mp4",
   "caption": "Somebody drew the news like this. Pause it anywhere.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "The news, but it is a 90s anime 🔥 | PSYOPANIME NEWS NETWORK",
   "hook": "The most *beautiful* sad news ever drawn 🔥",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_2_Barry.mp4",
   "created": "2027-01-01T09:58+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "retroanimedispatchhq"
@@ -3010,19 +3063,25 @@
    "retroanimedispatchhq"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "f1a9ccbd",
+  "draft_submitted_at": "2027-01-01T11:09+00:00"
  },
  {
   "id": "anime-games-were-home",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-games-were-home.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-games-were-home.mp4",
   "caption": "Heroes, villains, cheat codes, secret endings. Which game was your escape?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "School was hell, games were home 🎮 | PSYOPANIME",
   "hook": "School was hell *games* were home 🎮",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/Asmongold_1.mp4",
   "created": "2027-01-01T09:58+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "90sovaarchive"
@@ -3031,19 +3090,25 @@
    "90sovaarchive"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "e1bc75a5",
+  "draft_submitted_at": "2027-01-01T11:09+00:00"
  },
  {
   "id": "anime-ten-out-of-ten",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-ten-out-of-ten.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-ten-out-of-ten.mp4",
   "caption": "We all trusted a score once. Which game did that to you?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "He saved 3 months for a 10/10 game 😭 | PSYOPQUEEN by PSYOPANIME",
   "hook": "He saved *3 months* for a 10/10 game 😭",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/Asmongold_1.mp4",
   "created": "2027-01-01T09:58+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "retroanimedispatchhq"
@@ -3052,7 +3117,13 @@
    "retroanimedispatchhq"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "0bdd12c8",
+  "draft_submitted_at": "2027-01-01T11:09+00:00"
  },
  {
   "id": "anime-what-fighting-for",
