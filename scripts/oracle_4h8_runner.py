@@ -8,6 +8,7 @@
 from __future__ import annotations
 
 import json
+import os
 import subprocess
 import sys
 from datetime import datetime, timedelta, timezone
@@ -122,7 +123,7 @@ def main() -> int:
     f = STATE / "cr_sign_in.json"; out = json.loads(f.read_text()) if f.exists() else {}; cfg = yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())
     if gone := [f"@{n} on {p}" for p, k in (("Instagram", "instagram"), ("YouTube", "youtube")) for n, c in cfg[k].items() if c.get("campaigns") and c.get("handle", n).lower() in out.get(k, [])]:
         alert_owner("cr-sign-in", "Content Rewards wants a new sign-in for " + ", ".join(gone), "Its sign-in for this page has expired. It takes no link of it, so nothing is posted there until you have signed in again. All other pages go on.",
-                    "On your Mac, in the folder of the clipping autopilot: .venv/bin/python scripts/cr_sign_in_again.py   A window opens, type the password of the page, the rest goes by itself.")
+                    "On your phone: open contentrewards.com, Settings, Accounts. Next to the page press Sign in again and type the password of that Instagram page. No Mac needed. It posts again within the hour.")
 
     # 4b. A brand that has said nothing for two days gets one message (looks twice a day)
     br = run([PY, "scripts/brand_reminder.py"], timeout=600)
@@ -135,6 +136,12 @@ def main() -> int:
         if bs.returncode == 3:
             alert_owner("brand-stats", "A brand wants to see your audience (countries, age)", bs.stdout.strip()[-400:],
                         "The numbers of our clips are sent already, if it says so above. The audience page can only be recorded on your Mac: open it for about 15 minutes, then it is recorded and sent by itself.")
+
+    # 4d. Films that went out days ago: the originals stay in the GitHub release, here they would only fill the disk
+    if os.environ.get("CR_STATE"):
+        for f in (ROOT / "work" / "release").glob("*.mp4"):
+            if datetime.now().timestamp() - f.stat().st_mtime > 3 * 86400:
+                f.unlink()
 
     # 5. Run alert_issues.py so any urgent/stuck item emails the owner
     run([PY, "scripts/alert_issues.py"], timeout=120)

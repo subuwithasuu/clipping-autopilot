@@ -18,6 +18,7 @@ youtube_proxy_primary: true  # owner approved 2026-12-05: cloud goes straight to
 youtube_proxy_fallback: true  # owner approved 2026-12-05 (AGENTS.md exception): cloud YouTube download via the IPRoyal proxy (secret IPROYAL_PROXY, budget state/proxy_budget.json)
 
 # Mac availability (IST, set by owner 2026-12-04). ONE place for the window: read via scripts/window.py.
+mac_expected: false              # the owner, 2 Jan 2027: "it can run without my mac". false = nobody is told that the Mac is off, and nothing that only the Mac did is missed
 mac_on_ist: "16:30-04:30"          # Mac is on + plugged in: "Mac helper not seen" alerts only inside this
 trend_jobs_ist: "00:00-24:00"     # owner 2026-12-18: read-only trend viewing (ig_trends) any time the Mac is on
 browser_jobs_ist: "17:00-04:00"    # account-touching browser jobs (IG sweep, Content Rewards scan, cookie YouTube fetch) only inside this

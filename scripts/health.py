@@ -49,6 +49,12 @@ except ImportError:
     pass
 
 
+def mac_expected() -> bool:
+    """false in config/autopilot.yaml: the Mac may stay closed for weeks, so it is no news that it is off and that its own jobs did not run."""
+    import yaml
+    return bool((yaml.safe_load((ROOT / "config" / "autopilot.yaml").read_text()) or {}).get("mac_expected", True))
+
+
 def http_json(url: str, params: dict) -> dict:
     url += "?" + urllib.parse.urlencode(params)
     try:
@@ -238,7 +244,7 @@ def run_checks(local: bool) -> list[dict]:
     def autopilot():
         st = ROOT / "state"
         hb = st / "mac_heartbeat.json"
-        if hb.exists():
+        if hb.exists() and mac_expected():
             at = datetime.fromisoformat(json.loads(hb.read_text())["at"])
             import window                      # Mac is only expected on 16:30-04:30 IST (config mac_on_ist)
             age = window.silent_hours(at if at.tzinfo else at.replace(tzinfo=timezone.utc), now)
@@ -322,6 +328,8 @@ def run_checks(local: bool) -> list[dict]:
     guard("sources_failing", sources_failing)
     def scout_fresh():
         """Campaign scout must never go silent again (Dec 3-10: cr_helper discover failed quietly for 7 days): newest state/campaigns/ranking-<date>.md older than 36 h -> needs-you."""
+        if not mac_expected():
+            return
         fs = sorted((ROOT / "state" / "campaigns").glob("ranking-*.md"))
         age = (now.timestamp() - fs[-1].stat().st_mtime) / 3600 if fs else 9999
         if os.environ.get("GITHUB_ACTIONS"):          # in CI mtimes are checkout time: use the date in the file name
@@ -332,6 +340,8 @@ def run_checks(local: bool) -> list[dict]:
                 "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked")
     def trends_fresh():
         """Instagram trend viewing silently stopped Dec 5-18 (short Mac mode skipped it): its status stamp older than 10 days -> issue."""
+        if not mac_expected():
+            return
         f = ROOT / "state" / "ig_status.json"
         at = datetime.fromisoformat(json.loads(f.read_text()).get("at", "2000-01-01T00:00+00:00")) if f.exists() else None
         age = (now - at).total_seconds() / 86400 if at else 9999
