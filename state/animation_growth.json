@@ -1168,21 +1168,19 @@
  },
  "https://www.youtube.com/shorts/4sivzMhchRY": {
   "status": "failed",
-  "why": "vision score 6.0 < 7.0: Refine the scaling transition in frame 3 so the circle expands smoothly without harsh clipping or abrupt color flashing.",
-  "tries": 2
+  "why": "vision score 5.3 < 7.0: Replace the generic placeholder 'TEST HEADLINE' with actual descriptive copy and refine the character's movement so the stacking action is visually clear. | vision score 7.3 below the library median 7.7 (quality ratchet): refine the alignment and proportions of the UI container so the elements look less cramped against the borders",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/nBNJBK6jr8w": {
   "status": "failed",
-  "why": "nothing moves",
-  "tries": 2
+  "why": "vision score 6.0 < 7.0: Increase contrast between the main card and background grid, and remove the placeholder text 'TEST HEADLINE'.",
+  "tries": 5
  },
  "https://www.youtube.com/shorts/ZLz-2G2pH0c": {
-  "status": "failed",
-  "slug": "snow_level_rise",
+  "status": "built",
+  "slug": "snow_gauge_rise",
   "score": 7.7,
-  "model": "groq/qwen/qwen3.8-27b",
-  "why": "nothing moves | vision score 5.3 < 7.0: Increase contrast and size of the 'RECORD SNOWFALL' text so it stands out clearly against the light background.",
-  "tries": 2
+  "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://www.youtube.com/shorts/6LdoulM5vkM": {
   "status": "built",
@@ -1200,7 +1198,23 @@
  },
  "https://www.youtube.com/shorts/1Z6qXscbtks": {
   "status": "failed",
-  "why": "forbidden construct (script/img/http/random/timer/rAF): beats must be seek-safe | vision score 5.3 < 7.0: Increase contrast of the blue text box and adjust element positioning so the floating capsule doesn't clip awkwardly into the sun graphic.",
-  "tries": 1
+  "why": "vision score 6.3 < 7.0: Add drop shadows or stronger visual weight to the moving yellow diamond markers so they stand out clearly against the dark background.",
+  "tries": 5
+ },
+ "https://www.youtube.com/shorts/Nm08mCLTJ2o": {
+  "status": "failed",
+  "why": "vision score 7.3 below the library median 7.7 (quality ratchet): Improve the color palette and contrast of the inner elements so the house structure and windows read instantly against the background",
+  "tries": 4
+ },
+ "https://www.youtube.com/shorts/svqKhLJDfs0": {
+  "status": "failed",
+  "why": "vision score 5.0 < 7.0: Improve visual polish by using a higher contrast color palette instead of muddy browns, and refine the character illustration.",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/7OuZ6TMlV8E": {
+  "status": "built",
+  "slug": "bracket_clash",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  }
 }

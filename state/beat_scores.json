@@ -81,5 +81,7 @@
  "snow_level_rise": 7.7,
  "autonomous_detour": 7.7,
  "sell_rent_compare": 7.7,
- "stickman_bridge_bend": 7.7
+ "stickman_bridge_bend": 7.7,
+ "snow_gauge_rise": 7.7,
+ "bracket_clash": 7.7
 }
