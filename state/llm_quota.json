@@ -98,6 +98,7 @@
   "gemini:ok": 2
  },
  "2027-01-01": {
-  "groq:ok": 1
+  "groq:ok": 6,
+  "gemini:ok": 11
  }
 }
