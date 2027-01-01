@@ -2,6 +2,7 @@
 """Content Rewards wants a new sign-in for an Instagram page from time to time ("Sign in again" in its settings). Until then it takes no link of that page, so its posts earn nothing.
 This opens the request in the page's own Chrome window on the Mac. The owner types the page's password, everything else goes by itself. The password is never read.
   .venv/bin/python scripts/cr_sign_in_again.py            every page of config/channels.yaml that needs it
+  .venv/bin/python scripts/cr_sign_in_again.py --typed    the same, when the password was typed in that window a moment ago and only the last step failed
 Windows: config/pipeline.yaml, "instagram <page>"."""
 from __future__ import annotations
 
@@ -52,16 +53,18 @@ def renew(p, c, g, page: str, folder: Path, port: int, wait: int = 1500) -> str:
             time.sleep(.5)
             if up(port):
                 break
-    w = p.chromium.connect_over_cdp(f"http://127.0.0.1:{port}").contexts[0].new_page(); w.route(OURS, lambda r: (back.append(r.request.url), r.abort())); w.goto(ask[0], wait_until="domcontentloaded", timeout=40000); w.bring_to_front()
+    w = p.chromium.connect_over_cdp(f"http://127.0.0.1:{port}").contexts[0].new_page(); w.route(OURS, lambda r: (back.append(r.request.url), r.abort())); calm = re.sub("&?force_reauth=[^&]*", "", ask[0]); w.goto(calm if "--typed" in sys.argv else ask[0], wait_until="domcontentloaded", timeout=40000); w.bring_to_front()
     pid = subprocess.run(["pgrep", "-f", f"MacOS/Google Chrome --user-data-dir={folder} "], capture_output=True, text=True).stdout.split()
     if pid:
         subprocess.run(["osascript", "-l", "JavaScript", "-e", f'ObjC.import("AppKit"); const a = $.NSRunningApplication.runningApplicationWithProcessIdentifier({pid[0]}); a.unhide; a.activateWithOptions(3)'], capture_output=True)
-    end, last = time.time() + wait, 0.0
+    end, last, again = time.time() + wait, 0.0, 0
     while time.time() < end and not back:
         w.wait_for_timeout(1000)
         try:
             if not w.locator("input[type=password]:visible").count() and time.time() - last > 5 and (s := w.evaluate(SPOT, ["continue", "allow", "save info", f"continue as {page}"])):
                 w.mouse.click(*s); last = time.time()
+            if again < 3 and w.url.startswith("http") and not re.search("/oauth/|/accounts/|/challenge/|contentrewards", w.url):      # after the password Instagram sometimes forgets where it was (2 Jan 2027): ask once more, without the password
+                again += 1; w.goto(calm, wait_until="domcontentloaded", timeout=40000)
         except Exception:  # noqa: BLE001 - the page is changing
             pass
     w.close()
@@ -78,6 +81,7 @@ def main() -> int:
         c = C.browser(p, headless=True); g = C.newpage(c); g.set_default_timeout(15000); todo = [n for n in needs(g) if (ours.get(n) or {}).get("campaigns")]; print("need a new sign-in:", ", ".join(todo) or "none", flush=True)
         for n in todo:
             folder, port = windows[f"instagram {n}"][:2]; said = renew(p, c, g, n, Path.home() / "Library" / "Application Support" / "ClippingAutopilot" / folder, port); bad += said != "done"; print(f"@{n}: {said}", flush=True)
+        C.look_sign_ins(g)                                                  # the server posts there again as soon as this list is pushed, or after its own look within the hour
     del lock
     return 1 if bad else 0
 
