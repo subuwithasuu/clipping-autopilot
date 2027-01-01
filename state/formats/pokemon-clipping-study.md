@@ -1,4 +1,4 @@
-# pokemon-clipping: what wins right now (2026-12-31)
+# pokemon-clipping: what wins right now (2027-01-01)
 
 ## Recipe 1: The Price Shock Reveal
 - find in footage: Live stream clip where a streamer opens a raw card, looks disappointed or confused, and then the app overlay reveals its true high value.
@@ -37,39 +37,41 @@
 - headlines: Testing If These Raw Cards Are Actually Worth Money | Checking Real Value Of Live Stream Raw Pulls | App Tests Every Raw Card On The Stream | Finding Out Which Raw Cards Are Actually Worth [Cash]
 
 ## Shorts that beat their channel
-- 7146710 views, 34s: He Pulled a Rare Pokémon Card in Front of 20,000 People 🤯⚡ https://youtube.com/shorts/NjaI9edqKvM
-- 4625447 views, 19s: RANKING INSANE POKÉMON PULLS, CORE ( F-TIER ) 😅 https://youtube.com/shorts/oHU74M5B1UM
-- 1439841 views, 13s: Perfect 100 Pokemon Card Domino Chain Reaction! 🔥 #pokemon #pokemoncards https://youtube.com/shorts/q48532ovaU0
-- 3668370 views, 16s: Gold Pokémon Cards Shuffling ASMR https://youtube.com/shorts/7r70ztOi82U
-- 146313 views, 24s: childhood legend, forever iconic. 🥹 #anime #ytshorts https://youtube.com/shorts/jqrCyMNkRKc
-- 999476 views, 36s: This Singer Pulled a GOLD Charizard Live! 🤯 https://youtube.com/shorts/MHPPEFjhd5U
-- 312702 views, 57s: How Much MONEY Does It Take to Pull a $1,000 Pokémon Card? https://youtube.com/shorts/8QgIEtC-RMk
+- 7487471 views, 34s: He Pulled a Rare Pokémon Card in Front of 20,000 People 🤯⚡ https://youtube.com/shorts/NjaI9edqKvM
+- 29730481 views, 34s: Ryan Reynolds reacting to his $56,000 2025 Topps Chrome Deadpool & Wolverine Dua https://youtube.com/shorts/lOx87UOWK1A
+- 7421079 views, 10s: Simu Liu Opening Pokémon Cards on the Avengers: Doomsday Set 😭 https://youtube.com/shorts/iMugLprMQcE
+- 27099018 views, 45s: @AfifYulistian DAPET KARTU POKEMON 50 JUTA!! https://youtube.com/shorts/GCZKXNTo8BM
+- 4923473 views, 19s: RANKING INSANE POKÉMON PULLS, CORE ( F-TIER ) 😅 https://youtube.com/shorts/oHU74M5B1UM
+- 26678105 views, 15s: CHECK FOR CONTEXT 😭😭 https://youtube.com/shorts/LxIafE1jMhc
+- 1449895 views, 13s: Perfect 100 Pokemon Card Domino Chain Reaction! 🔥 #pokemon #pokemoncards https://youtube.com/shorts/q48532ovaU0
+- 21309754 views, 65s: METAL DETECTION WORKS ON POKEMON CARDS?? #pokemon #pokemoncards https://youtube.com/shorts/HvwBax9nEOQ
+- 3679315 views, 16s: Gold Pokémon Cards Shuffling ASMR https://youtube.com/shorts/7r70ztOi82U
+- 20717847 views, 41s: Ranking the BEST Pokemon Card Pulls https://youtube.com/shorts/-H8NvLm6f-4
+- 191323 views, 24s: childhood legend, forever iconic. 🥹 #anime #ytshorts https://youtube.com/shorts/jqrCyMNkRKc
+- 16044602 views, 20s: He Thought He Pulled a Rare Pokemon Card 😭 https://youtube.com/shorts/rKlD3fprcd4
+- 1001636 views, 36s: This Singer Pulled a GOLD Charizard Live! 🤯 https://youtube.com/shorts/MHPPEFjhd5U
+- 14634069 views, 49s: Showing @KimKardashian a $100,000 Pokemon Card... https://youtube.com/shorts/-xpjzikFPPY
+- 315519 views, 57s: How Much MONEY Does It Take to Pull a $1,000 Pokémon Card? https://youtube.com/shorts/8QgIEtC-RMk
+- 14029505 views, 33s: Letting POKEMON Choose what I DRAW… ✍️👀 #artchallenge https://youtube.com/shorts/8boPZNjjbyE
+- 846426 views, 18s: MAN FINDS DREAM POKEMON CARD 21 YEARS LATER ❤️😭 https://youtube.com/shorts/Rl2QS7de3dk
+- 13882619 views, 65s: RANKING BEST CARD PULL MOMENTS https://youtube.com/shorts/M9OZfApwc2E
+- 270943 views, 63s: #trymacs https://youtube.com/shorts/cZcBLAHBOWc
+- 10204544 views, 68s: Getting His Favorite Pokemon Card! https://youtube.com/shorts/buqopfR2lkI
+- 765752 views, 46s: How Bad Vendors React To Your Pulls Based On Value #shorts https://youtube.com/shorts/8pCDNR7lxXk
+- 9754202 views, 21s: $1 VS $1000 Pokémon Card Evolution CUT... https://youtube.com/shorts/ZfZrWlKGWRc
+- 514959 views, 20s: How finding your childhood binder feels #pokemoncards #skit #pokemon #pokemonbin https://youtube.com/shorts/AKHYGknjn9E
+- 9743645 views, 6s: Pokemon is SUS 💀 https://youtube.com/shorts/NinTV9pssT4
 - 211802 views, 47s: CRAZY RGB MEW PULLED!😱 #edit #shorts #pokemon #mewtwo #30thcelebration #asmr #xm https://youtube.com/shorts/J8zq7L8BFDk
-- 843253 views, 18s: MAN FINDS DREAM POKEMON CARD 21 YEARS LATER ❤️😭 https://youtube.com/shorts/Rl2QS7de3dk
-- 992351 views, 19s: Ranking Best Pokemon Card Moments https://youtube.com/shorts/ulDdadyBkh4
-- 247463 views, 63s: #trymacs https://youtube.com/shorts/cZcBLAHBOWc
-- 754780 views, 46s: How Bad Vendors React To Your Pulls Based On Value #shorts https://youtube.com/shorts/8pCDNR7lxXk
-- 29631609 views, 34s: Ryan Reynolds reacting to his $56,000 2025 Topps Chrome Deadpool & Wolverine Dua https://youtube.com/shorts/lOx87UOWK1A
-- 27057537 views, 45s: @AfifYulistian DAPET KARTU POKEMON 50 JUTA!! https://youtube.com/shorts/GCZKXNTo8BM
-- 26639368 views, 15s: CHECK FOR CONTEXT 😭😭 https://youtube.com/shorts/LxIafE1jMhc
-- 21203082 views, 65s: METAL DETECTION WORKS ON POKEMON CARDS?? #pokemon #pokemoncards https://youtube.com/shorts/HvwBax9nEOQ
-- 20598420 views, 41s: Ranking the BEST Pokemon Card Pulls https://youtube.com/shorts/-H8NvLm6f-4
-- 16044183 views, 20s: He Thought He Pulled a Rare Pokemon Card 😭 https://youtube.com/shorts/rKlD3fprcd4
-- 14588484 views, 49s: Showing @KimKardashian a $100,000 Pokemon Card... https://youtube.com/shorts/-xpjzikFPPY
-- 14003298 views, 33s: Letting POKEMON Choose what I DRAW… ✍️👀 #artchallenge https://youtube.com/shorts/8boPZNjjbyE
-- 13827980 views, 65s: RANKING BEST CARD PULL MOMENTS https://youtube.com/shorts/M9OZfApwc2E
-- 10197813 views, 68s: Getting His Favorite Pokemon Card! https://youtube.com/shorts/buqopfR2lkI
-- 9743498 views, 6s: Pokemon is SUS 💀 https://youtube.com/shorts/NinTV9pssT4
-- 9683967 views, 21s: $1 VS $1000 Pokémon Card Evolution CUT... https://youtube.com/shorts/ZfZrWlKGWRc
 
 ## Reels that beat their page
-- psacard: 1300830 views (27.1 times normal) https://www.instagram.com/reel/Dg_24H6Malu/ Can joejonas do what a grader gotta do? The Jonas Brothers star took the Grader University
-- whatnot: 869699 views (10.7 times normal) https://www.instagram.com/reel/DgqBF-DiLFw/ GIVEAWAY CLOSED 🚨 Winner has been notified via dm We asked artimus_ink to create a custom 
-- whatnot: 427540 views (5.2 times normal) https://www.instagram.com/reel/Dgif51fSlUV/ this is THEE ‘90s kid’s dream room #showmeyourgoodies #90skids #physicalmedia #90snostalgi
-- whatnot: 364166 views (4.5 times normal) https://www.instagram.com/reel/Dg0faHlCd-h/ when we asked for “a sign” we didn’t mean THIS many
-- whatnot: 322372 views (4.0 times normal) https://www.instagram.com/reel/DgshoxYiejw/ Yu-Gi-Oh! was NEVER supposed to be about the cards… #yugioh #yugiohcards #tcg
-- pokemon: 4576942 views (3.6 times normal) https://www.instagram.com/reel/DhTe8SAhny9/ 💛⚡️
-- psacard: 160624 views (3.3 times normal) https://www.instagram.com/reel/DhOyOlygVdp/ Flying home for the holidays? Ask your pilot for a trading card. ✈️
-- pokemontcg: 1143528 views (2.6 times normal) https://www.instagram.com/reel/Dfdydh0IzlQ/ Strut, dance, play, speed up, repeat. Pikachu can do it all with cuteness to spare ✨🎶 Befr
-- psacard: 110935 views (2.3 times normal) https://www.instagram.com/reel/DhJZiQ2KdcX/ Not all creases are created equal. Did you know their direction can impact a card’s grade?
-- whatnot: 162969 views (2.0 times normal) https://www.instagram.com/reel/DgvJ6M3icUU/ Cute stuff on stuff. It makes so much sense. #hellokitty #hellokittylover #hellokittycolle
+- psacard: 1305724 views (25.1 times normal) https://www.instagram.com/reel/Dg_24H6Malu/ Can joejonas do what a grader gotta do? The Jonas Brothers star took the Grader University
+- whatnot: 870363 views (10.6 times normal) https://www.instagram.com/reel/DgqBF-DiLFw/ GIVEAWAY CLOSED 🚨 Winner has been notified via dm We asked artimus_ink to create a custom 
+- whatnot: 428177 views (5.2 times normal) https://www.instagram.com/reel/Dgif51fSlUV/ this is THEE ‘90s kid’s dream room #showmeyourgoodies #90skids #physicalmedia #90snostalgi
+- whatnot: 365553 views (4.5 times normal) https://www.instagram.com/reel/Dg0faHlCd-h/ when we asked for “a sign” we didn’t mean THIS many
+- whatnot: 323672 views (4.0 times normal) https://www.instagram.com/reel/DgshoxYiejw/ Yu-Gi-Oh! was NEVER supposed to be about the cards… #yugioh #yugiohcards #tcg
+- pokemon: 4690386 views (3.6 times normal) https://www.instagram.com/reel/DhTe8SAhny9/ 💛⚡️
+- psacard: 162843 views (3.1 times normal) https://www.instagram.com/reel/DhOyOlygVdp/ Flying home for the holidays? Ask your pilot for a trading card. ✈️
+- pokemontcg: 1144182 views (2.6 times normal) https://www.instagram.com/reel/Dfdydh0IzlQ/ Strut, dance, play, speed up, repeat. Pikachu can do it all with cuteness to spare ✨🎶 Befr
+- psacard: 111889 views (2.1 times normal) https://www.instagram.com/reel/DhJZiQ2KdcX/ Not all creases are created equal. Did you know their direction can impact a card’s grade?
+- whatnot: 167314 views (2.0 times normal) https://www.instagram.com/reel/DhVzINaiZrK/ GIVEAWAY ALERT 🚨 We asked maisie_matilda_art to create a custom set of four Harry Potter B
+- whatnot: 165718 views (2.0 times normal) https://www.instagram.com/reel/DgvJ6M3icUU/ Cute stuff on stuff. It makes so much sense. #hellokitty #hellokittylover #hellokittycolle
