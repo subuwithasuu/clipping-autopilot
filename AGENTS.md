@@ -69,6 +69,7 @@ One small order file makes one reel: `campaigns/<campaign>/reels/ID.yaml`. Form 
 2. The next `tick.yml` starts `.github/workflows/new-campaign.yml` (`scripts/new_campaign.py`): `rules.yaml`, an entry in `config/format_study.yaml`, two free YouTube channels and two free Instagram pages (`campaigns: []` in `config/channels.yaml`), one mail to the owner that says what runs and what only they can do. Gambling and adult campaigns are not started.
 3. The next tick makes its first reels. The films come from the brand's own public link (Drive, Dropbox), never from YouTube: GitHub may not load there.
 4. The server posts them, or sends them to the brand first and posts after its yes, and hands in the links.
+A brand that is silent: `scripts/brand_reminder.py` (server) writes after 2 days, again every 4 days, three times at most. A brand that asks for numbers: `scripts/brand_stats.py` (server, every two hours) answers with views and likes; countries and age only from the Mac (`addons/stats.py`), the owner gets a mail. Both machines note answers in `state/brand_stats.json`, never the brand's words.
 All daily jobs start from `tick.yml` (an outside timer calls it every hour). GitHub's own timers are often skipped, so nothing important may depend on them.
 
 ## Self-heal rule (owner, 2026-12-10)

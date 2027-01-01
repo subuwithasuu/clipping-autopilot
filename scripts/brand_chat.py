@@ -6,6 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SUPPORT = "https://contentrewards.com/c/support"
+NUMBERS, ASK = re.compile(r"(?i)analytic|insight|demograph|audience|statistic|\bstats\b|geograph"), re.compile(r"(?i)\b(?:send|share|show|provide|need|attach|upload|submit|verify|check|see|record)|screen ?shot")
+NAMES = {"youtube": "YouTube", "instagram": "Instagram", "facebook": "Facebook"}
 
 
 def threads(page) -> list[dict]:
@@ -53,3 +55,24 @@ def chat(page, x: dict, ts: list[dict], really: bool) -> str:
     send.click(); page.wait_for_timeout(8000)
     now = threads(page); n = next((n for n in now if t and n["id"] == t["id"]), None) or next((n for n in now if n["id"] not in {o["id"] for o in ts}), None)
     return "sent" if n and not n["theirs"] and n["count"] > (t or {"count": 0})["count"] else "not sure it went out"
+
+
+def tail(url: str) -> str:
+    return (re.findall(r"(?:v=|shorts/|youtu\.be/|reels?/|videos/)([\w-]+)", url) or [url])[0]
+
+
+def wanted(ts: list[dict], posts: list[dict], done: dict) -> list[dict]:
+    """Brands that ask for numbers and have no answer yet: in the chat, or in a rejection before any chat exists."""
+    asks = [{**t, "key": f"stats:{t['id']}:{t['at']}"} for t in ts if t["theirs"]]
+    asks += [{**p, "key": f"stats:{p['id']}", "id": "", "submission": p["id"], "text": p["reason"]} for p in posts if p.get("id") and p["status"] == "rejected" and p["id"] not in {t["submission"] for t in ts}]
+    return [x for x in asks if NUMBERS.search(x["text"]) and ASK.search(x["text"]) and done.get(x["key"], {}).get("tries", 0) < 2 and done.get(x["key"], {}).get("how") != "sent"]
+
+
+def clips(x: dict, posts: list[dict]) -> list[dict]:
+    """The clip the brand asks about. When it names other platforms, or no clip: the best post of that campaign on each."""
+    mine = sorted((p for p in posts if p["campaign_id"] == x["campaign_id"] and p["url"]), key=lambda p: p["views"])
+    named = {n for n in NAMES if n in x["text"].lower()}
+    this = next((p for p in mine if x["url"] and tail(p["url"]) == tail(x["url"])), None)
+    if x["url"] and (not this or not named - {this["platform"]}):
+        return [this] if this else []
+    return list({**{p["platform"]: p for p in mine if p["platform"] in (named or NAMES)}, **({this["platform"]: this} if this else {})}.values())

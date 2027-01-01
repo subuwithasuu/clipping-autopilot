@@ -51,16 +51,19 @@ go = lambda: (M.answer(c, ts, done), M.tell(c, done))[0]                        
 sent, mails = [], []; M.POSTS = T / "posts.json"; M.POSTS.write_text(json.dumps({"posts": po})); M.mailer.alert = lambda _c, key, subject, lines, dry=False: mails.append(subject)
 M.subprocess.run = lambda *a, **k: type("R", (), {"stdout": 'RESULT {"files": ["/x/film.mp4", "/x/1.png"]}'})(); M.browser = lambda todo, really=True: sent.append(todo[0]) or {"how": {todo[0]["id"]: "sent"}}
 (T / "campaigns").mkdir(exist_ok=True); (T / "campaigns" / "joined.json").write_text(json.dumps({"campaigns": {"c": {"brand": "Brand Inc"}}}))
-done = {}; assert go() == "statistics for Brand: sent" and sent[0]["brand"] == "Brand Inc" and "s1" in sent[0]["text"] and sent[0]["thread"] == "t1" and sent[0]["files"] == ["/x/film.mp4", "/x/1.png"] and mails == ["I sent your statistics to Brand"]
+done = {}; (T / "brand_stats.json").unlink(missing_ok=True); assert go() == "statistics for Brand: sent" and sent[0]["brand"] == "Brand Inc" and "s1" in sent[0]["text"] and sent[0]["thread"] == "t1" and sent[0]["files"] == ["/x/film.mp4", "/x/1.png"] and mails == ["I sent your statistics to Brand"]
 assert go() == "" and len(sent) == 1                                                                             # once
 M.browser = lambda todo, really=True: sent.append(todo[0]) or {"how": {todo[0]["id"]: "not sure it went out"}}
-done = {}; go(); assert go() == "" and len(sent) == 2 and mails[-1].endswith("please send them")     # in doubt: you, not the same message twice
+done = {}; (T / "brand_stats.json").unlink(missing_ok=True); go(); assert go() == "" and len(sent) == 2 and mails[-1].endswith("please send them")     # in doubt: you, not the same message twice
 M.subprocess.run = lambda *a, **k: type("R", (), {"stdout": 'RESULT {"why": "signed out"}'})()
-done = {}; n = len(mails); go(); assert len(mails) == n and go() and len(mails) == n + 1 and len(sent) == 2      # no recording: one more try, then a mail, and nothing to the brand
+done = {}; (T / "brand_stats.json").unlink(missing_ok=True); n = len(mails); go(); assert len(mails) == n and go() and len(mails) == n + 1 and len(sent) == 2      # no recording: one more try, then a mail, and nothing to the brand
 out = ["file"]; M.mailer.alert = lambda _c, key, subject, lines, dry=False: mails.append(subject) or out[0]
 M.subprocess.run = lambda *a, **k: type("R", (), {"stdout": 'RESULT {"files": ["/x/film.mp4"]}'})(); M.browser = lambda todo, really=True: sent.append(todo[0]) or {"how": {todo[0]["id"]: "sent"}}
-done = {}; go(); n = len(mails); assert "mail" in json.loads(M.TALK.read_text())["stats:t1:2026-12-27T10:00:00Z"]                  # the mail to you did not go out: it stays noted
+done = {}; (T / "brand_stats.json").unlink(missing_ok=True); go(); n = len(mails); assert "mail" in json.loads(M.TALK.read_text())["stats:t1:2026-12-27T10:00:00Z"]                  # the mail to you did not go out: it stays noted
 out[0] = "sent"; go(); assert len(mails) == n + 1 and len(sent) == 3 and "mail" not in json.loads(M.TALK.read_text())["stats:t1:2026-12-27T10:00:00Z"]; go(); assert len(mails) == n + 1      # next time it goes out, once, and the brand hears nothing twice
+quiet = [{**ts[0], "theirs": False}]; done = {}; (T / "brand_stats.json").unlink(missing_ok=True); n = len(sent); book = {"stats:t1:2026-12-27T10:00:00Z": {"thread": "t1", "asked": "2026-12-27T10:00:00Z", "how": "sent", "audience": True, "tries": 1}, "stats:s1": {"thread": "", "asked": "", "how": "sent", "audience": False, "tries": 1}}
+(T / "brand_stats.json").write_text(json.dumps(book)); M.answer(c, quiet, done); assert len(sent) == n + 1 and sent[-1]["thread"] == "t1"; M.answer(c, quiet, done); M.answer(c, quiet, done); assert len(sent) == n + 1      # the server sent the numbers while the Mac was closed: only the audience page is left for here, once
+assert any(k.startswith("stats:t1") and "audience" in k for k in json.loads((T / "brand_stats.json").read_text()))                       # and the server learns of it
 import subprocess as _s; M.subprocess = _s
 import stats as ST
 assert ST.PRIVATE.search("me.you@mail.com") and ST.PRIVATE.search("Estimated revenue") and not ST.PRIVATE.search("Your channel @pokeprice 60.2%") and ST.window("youtube", "scalemindsetdaily")[1] == 9226

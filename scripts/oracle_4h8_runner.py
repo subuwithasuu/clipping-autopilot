@@ -114,6 +114,14 @@ def main() -> int:
     br = run([PY, "scripts/brand_reminder.py"], timeout=600)
     print((br.stdout + br.stderr[-300:]).strip(), flush=True)
 
+    # 4c. A brand asks for our numbers: answered within two hours, also when the Mac is closed
+    if now.hour % 2 == 0 and now.minute >= 30:
+        bs = run([PY, "scripts/brand_stats.py"], timeout=400)
+        print((bs.stdout + bs.stderr[-300:]).strip(), flush=True)
+        if bs.returncode == 3:
+            alert_owner("brand-stats", "A brand wants to see your audience (countries, age)", bs.stdout.strip()[-400:],
+                        "The numbers of our clips are sent already, if it says so above. The audience page can only be recorded on your Mac: open it for about 15 minutes, then it is recorded and sent by itself.")
+
     # 5. Run alert_issues.py so any urgent/stuck item emails the owner
     run([PY, "scripts/alert_issues.py"], timeout=120)
     return 0
