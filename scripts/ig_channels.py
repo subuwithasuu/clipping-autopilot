@@ -4,6 +4,7 @@
   python scripts/ig_channels.py             post what is due (the server runs this every 30 minutes) and renew old keys
   python scripts/ig_channels.py --dry-run | --keys
 Where a key comes from: developers.facebook.com > our app > Instagram > API setup with Instagram login > Generate access tokens > Add account. It lives 60 days and renews itself here after 30.
+Since 1 Jan 2027 our app gets its keys through scripts/ig_connect.py instead: they do not end and work on graph.facebook.com ("host" in the key file).
 Pages and their campaigns: config/channels.yaml, part instagram. A reel takes part when state/post_queue.json says "instagram": "ready"."""
 from __future__ import annotations
 
@@ -39,7 +40,7 @@ def renew(keys: dict, now: datetime) -> list[str]:
     """Names whose key is dead."""
     dead = []
     for name, k in keys.items():
-        if now - datetime.fromisoformat(k["made"]) < timedelta(days=30):
+        if k.get("ends") is False or now - datetime.fromisoformat(k["made"]) < timedelta(days=30):
             continue
         try:
             k |= {"token": pm.call("GET", f"{HOST}/refresh_access_token", {"grant_type": "ig_refresh_token", "access_token": k["token"]})["access_token"], "made": now.isoformat(timespec="seconds")}; save(keys)
@@ -49,7 +50,7 @@ def renew(keys: dict, now: datetime) -> list[str]:
 
 
 def post(name: str, k: dict, x: dict, now: datetime) -> dict:
-    pm.G, pm.IG, pm.TOKEN = f"{HOST}/{pm.V}", k["user_id"], k["token"]
+    pm.G, pm.IG, pm.TOKEN = f"{k.get('host', HOST)}/{pm.V}", k["user_id"], k["token"]
     url = pm.post_instagram(C.video(x), x["caption"])
     C.note("instagram", url, x, now)
     return {"channel": name, "clip": x["id"], "campaign": x["campaign"], "hook": x.get("hook", ""), "url": url, "at": now.isoformat(timespec="seconds")}

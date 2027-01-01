@@ -42,4 +42,9 @@ with tempfile.TemporaryDirectory() as t:
     assert "meanwhile" in QF.read_text(), "what somebody else wrote into the queue during the post must stay"
     assert q["a"].endswith("/1") and q["b"] == "ready" and q["e"].endswith("/2") and q["c"] == "ready" and q["d"] == "no" and noted == ["instagram"] * 2, q
     assert [x["id"] for x in json.loads((I.C.STATE / "submit_queue.json").read_text())] == ["a_ig", "e_ig"]
+# since 1 Jan 2027 Meta gives keys that do not end and work on another address (scripts/ig_connect.py)
+seen_ = []; I.pm.call = lambda *k, **q: seen_.append(k) or {"access_token": "new"}; old_ = "2026-01-01T00:00:00+00:00"; ks = {"never": {"token": "T", "user_id": "9", "made": old_, "host": "https://graph.facebook.com", "ends": False}, "sixty": {"token": "T", "user_id": "8", "made": old_}}; I.save = lambda keys: None
+assert I.renew(ks, I.datetime.now(I.timezone.utc)) == [] and len(seen_) == 1 and ks["never"]["token"] == "T" and ks["sixty"]["token"] == "new", (seen_, ks)
+I.C.video, I.C.note, I.pm.post_instagram = lambda x: "film", lambda *k: None, lambda film, caption: I.pm.G; r_ = {"id": "x", "caption": "c", "campaign": "c"}
+assert I.post("never", ks["never"], r_, I.datetime.now(I.timezone.utc))["url"].startswith("https://graph.facebook.com/v") and I.post("sixty", ks["sixty"], r_, I.datetime.now(I.timezone.utc))["url"].startswith("https://graph.instagram.com/v")
 print("PROVEN")
