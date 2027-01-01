@@ -439,5 +439,19 @@
    "youtube": "ok"
   },
   "handed_in_at": "2027-01-01T13:00:59+00:00"
+ },
+ {
+  "id": "harley-pro-wrestler_yt",
+  "campaign": "harley-cameron",
+  "hook": "Wait… she's a pro *WRESTLER*?! 🤯 live on a wrestling cruise 🚢🎤",
+  "caption": "She fights in the ring and then does this on stage. Rock star or wrestler? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "links": {
+   "youtube": "https://www.youtube.com/shorts/VTTfBSFIZes"
+  },
+  "posted_at": "2027-01-01T13:30:33Z",
+  "status": "urgent",
+  "submitted": {
+   "youtube": "error: Locator.fill: Timeout 25000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"dialog\").last.get_by_placeholder(re.compi /home/ubuntu/clipping-autopilot/data/cr_debug/20270101-133814_submit_youtube"
+  }
  }
 ]
