@@ -1,22 +1,22 @@
 {
- "at": "2027-01-01T19:25+00:00",
+ "at": "2027-01-01T20:01+00:00",
  "results": {
   "pull": "Applied autostash.",
-  "kick": "tick fresh (1.0 h)",
+  "kick": "tick fresh (0.9 h)",
   "blockers": "no blockers",
-  "power": "battery 83% (> 60%)",
-  "youtube_backfill": "youtube_backfill: 3 uploaded",
+  "power": "charging (80%)",
+  "youtube_backfill": "youtube_backfill: 0 uploaded",
   "ref_fetch": "ref_intake fetch: 0 file(s) into state/ref_inbox",
   "ref_analyse": "ref_intake: 0 new recipe(s)",
   "discover": "read today already",
-  "new_campaign_rules": "00:49:50 another run is using the browser, waiting for it",
+  "new_campaign_rules": "01:25:48 another run is using the browser, waiting for it",
   "ig_trends": "done this week",
   "yt_audience": "done today",
   "keepalive": "done this week",
-  "mac_done": "told owner (workflow)",
+  "mac_done": "already told",
   "youtube_login": "profile_present",
   "health": "5 issue(s):",
   "daily_report": "not yet",
-  "alerts": "5 owner alert(s) active"
+  "alerts": "2 owner alert(s) active"
  }
 }
