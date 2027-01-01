@@ -1,15 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-10T20:48+00:00",
-   "stage": "outlier",
-   "result": "3 new outlier recipe(s)",
-   "next_action": "style: favour the fresh ref recipes",
-   "to": "style",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
    "at": "2026-12-10T21:20+00:00",
    "stage": "score",
    "result": "growth_20261210-0856 animation score 8.0/10 (weakest: motion)",
@@ -1702,7 +1693,8 @@
    "result": "posted boxabl-santa-late (instagram)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2027-01-01T13:33+00:00",
@@ -1742,6 +1734,14 @@
    "result": "growth_20270101-1112 animation score 6.75/10 (weakest: legibility)",
    "next_action": "animation: fix Use consistent font sizes and add a dark semi-transparent backdrop behind all text overlays to maximize contrast and leg",
    "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2027-01-01T14:13+00:00",
+   "stage": "early_signals",
+   "result": "15 clips, median watch 14%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
    "done": false
   }
  ],
