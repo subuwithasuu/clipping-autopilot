@@ -1,16 +1,16 @@
 {
- "read": "2027-01-01T05:31+00:00",
+ "read": "2027-01-01T14:10+00:00",
  "campaigns": {
   "060635de-eda4-4ed0-a019-b6ab1f5e2c46": {
    "name": "Harley Cameron | Viral Clipping Campaign",
    "brand": "harley cameron clipping",
    "budget": 1000.0,
-   "spent": 178.11,
+   "spent": 227.84,
    "open": true,
    "almost_full": false,
-   "people": 25,
-   "approved_clips": 39,
-   "views": 189544,
+   "people": 26,
+   "approved_clips": 40,
+   "views": 235009,
    "pay": {
     "tiktok": [
      1.0,
@@ -52,11 +52,11 @@
    "brand": "Balance Reddit Marketing",
    "budget": 1000.0,
    "spent": 819.5,
-   "open": true,
+   "open": false,
    "almost_full": false,
    "people": 106,
    "approved_clips": 153,
-   "views": 137571,
+   "views": 140014,
    "pay": {},
    "flat": {
     "youtube": 5.0
@@ -73,12 +73,12 @@
    "name": "Mobile Edtech App | $2.50 CPM Slideshows & Clips",
    "brand": "Peptides Academy",
    "budget": 1000.0,
-   "spent": 996.15,
-   "open": true,
-   "almost_full": true,
+   "spent": 998.71,
+   "open": false,
+   "almost_full": false,
    "people": 9,
    "approved_clips": 47,
-   "views": 404559,
+   "views": 411080,
    "pay": {
     "instagram": [
      2.5,
@@ -114,12 +114,12 @@
    "name": "Pokemon Clipping !",
    "brand": "Clipperazzi",
    "budget": 4600.0,
-   "spent": 3055.84,
+   "spent": 3104.22,
    "open": true,
    "almost_full": false,
-   "people": 120,
-   "approved_clips": 1367,
-   "views": 2087301,
+   "people": 122,
+   "approved_clips": 1388,
+   "views": 2116751,
    "pay": {
     "tiktok": [
      1.5,
@@ -186,12 +186,12 @@
    "name": "Content Rewards x WayinVideo UGC",
    "brand": "Content Rewards x WayinVideo",
    "budget": 10000.0,
-   "spent": 3791.2,
+   "spent": 3796.87,
    "open": true,
    "almost_full": false,
    "people": 11,
    "approved_clips": 84,
-   "views": 769458,
+   "views": 772160,
    "pay": {
     "tiktok": [
      4.0,
@@ -287,12 +287,12 @@
    "name": "Boxabl Official Clipping",
    "brand": "Clip Farm",
    "budget": 110065.95,
-   "spent": 34953.9,
+   "spent": 35158.25,
    "open": true,
    "almost_full": false,
-   "people": 1130,
-   "approved_clips": 5340,
-   "views": 52004779,
+   "people": 1135,
+   "approved_clips": 5368,
+   "views": 52194411,
    "pay": {
     "youtube": [
      1.0,
