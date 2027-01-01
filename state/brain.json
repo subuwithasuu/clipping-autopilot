@@ -2,15 +2,6 @@
  "log": [
   {
    "at": "2026-12-10T10:05+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0951 animation score 7.75/10 (weakest: motion)",
-   "next_action": "animation: fix Ensure smaller caption boxes scale properly to avoid tiny, cramped text formatting.",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48521834581"
-  },
-  {
-   "at": "2026-12-10T10:05+00:00",
    "stage": "produce",
    "result": "growth reel growth_20261210-0951",
    "next_action": "publish: post in a US window",
@@ -1737,6 +1728,14 @@
   },
   {
    "at": "2027-01-01T06:53+00:00",
+   "stage": "early_signals",
+   "result": "15 clips, median watch 14%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
+  },
+  {
+   "at": "2027-01-01T09:53+00:00",
    "stage": "early_signals",
    "result": "15 clips, median watch 14%; looks nudged {}",
    "next_action": "diagnose weak clips (review3) and tell the picker",
