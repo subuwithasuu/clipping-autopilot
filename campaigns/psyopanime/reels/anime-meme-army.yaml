@@ -1,0 +1,197 @@
+id: anime-meme-army
+campaign: psyopanime
+title: Their secret weapon? Call of Duty lobbies 💀 | WORLD WAR 3 by PSYOPANIME
+caption: 'If you survived those lobbies, you are a veteran.
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- Their secret weapon?
+- '*Call of Duty* lobbies 💀'
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/ww3.png
+  wide: 250
+  x: 165.0
+  y: 436.375
+shots:
+- src: work/psyopanime/source/WW3meme.mov
+  in: 57.0
+  out: 57.292
+  zoom: 1.6095
+  x: 0.457
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 57.292
+  out: 58.833
+  zoom: 1.6095
+  x: 1.0
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 58.833
+  out: 64.375
+  zoom: 1.6095
+  x: 0.3876
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 64.375
+  out: 68.333
+  zoom: 1.6095
+  x: 0.3168
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 68.333
+  out: 70.667
+  zoom: 1.6095
+  x: 0.3612
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 70.667
+  out: 72.208
+  zoom: 1.6095
+  x: 0.3973
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 72.208
+  out: 78.042
+  zoom: 1.6095
+  x: 0.55
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 78.042
+  out: 81.25
+  zoom: 1.6095
+  x: 0.2946
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 81.25
+  out: 85.542
+  zoom: 1.6095
+  x: 0.4375
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 85.542
+  out: 89.375
+  zoom: 1.6095
+  x: 0.2848
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 89.375
+  out: 90.0
+  zoom: 1.6095
+  x: 0.4639
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/WW3meme.mov
+  in: 57.0
+  out: 90.0
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.33
+  until: 2.0
+  text: Meme warfare..
+  y: 1470
+  size: 66
+- at: 2.0
+  until: 5.33
+  text: While our enemies celebrated
+  y: 1429
+  size: 66
+- at: 2.0
+  until: 5.33
+  text: our weakness the last 4 years,
+  y: 1511
+  size: 66
+- at: 5.33
+  until: 7.33
+  text: we were developing
+  y: 1429
+  size: 66
+- at: 5.33
+  until: 7.33
+  text: our memes.
+  y: 1511
+  size: 66
+- at: 7.67
+  until: 11.33
+  text: They cut deeper,
+  y: 1429
+  size: 66
+- at: 7.67
+  until: 11.33
+  text: went more viral.
+  y: 1511
+  size: 66
+- at: 15.33
+  until: 18.33
+  text: We recruited from
+  y: 1429
+  size: 66
+- at: 15.33
+  until: 18.33
+  text: the only cesspool
+  y: 1511
+  size: 66
+- at: 18.33
+  until: 20.67
+  text: capable of such
+  y: 1429
+  size: 66
+- at: 18.33
+  until: 20.67
+  text: 'sick minds:'
+  y: 1511
+  size: 66
+- at: 22.0
+  until: 24.33
+  text: Call of Duty lobbies.
+  y: 1470
+  size: 66
+- at: 24.67
+  until: 26.0
+  text: If they don't pay
+  y: 1429
+  size: 66
+- at: 24.67
+  until: 26.0
+  text: their tariffs...
+  y: 1511
+  size: 66
+- at: 26.0
+  until: 28.67
+  text: We will subject
+  y: 1429
+  size: 66
+- at: 26.0
+  until: 28.67
+  text: them to memes
+  y: 1511
+  size: 66
+- at: 28.67
+  until: 32.33
+  text: the likes of which they
+  y: 1429
+  size: 66
+- at: 28.67
+  until: 32.33
+  text: have never seen before!
+  y: 1511
+  size: 66

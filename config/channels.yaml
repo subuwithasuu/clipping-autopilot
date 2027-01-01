@@ -3,6 +3,7 @@
 per_day: 3            # the owner, 31 Dec 2026: "from 2 posts we can do 3"
 # Every key was matched to its real channel on 31 Dec 2026 (the file names are old and say nothing). channels.py checks it again before every upload: handle = the channel, video = one of its own videos, needed for keys that can only upload.
 # The owner, 1 Jan 2027: every campaign has 2 YouTube and 2 Instagram accounts. campaigns: [] = free, the next campaign the owner joins gets it. Parrot keeps five: the brand's yes counts only for the account on each draft; new drafts go to pitchroomdaily and dealdeskdaily (most views).
+# no_new: true = posts only what the brand has already cleared for it, gets no new drafts.
 # weak: true = YouTube shows it to nobody (four posts, 0 to 11 views, while the sister channels get 1,300): no new reels until that changes.
 # New key: python scripts/youtube_sign_in.py saves it as yt_tokens/<channel>.json; the server needs a copy. Which channels have one there: state/channel_keys.json
 youtube:
@@ -15,8 +16,8 @@ youtube:
   boardroomdailyhq: {key: yt_tokens/9333_capitalbrief.json, video: VUpPJzZTGDc, weak: true, campaigns: [parrot-finance]}
   pitchroomdaily: {key: yt_tokens/9334_founderpitch.json, handle: pitchroomdaily-d7h, video: SmerBmtwbfc, campaigns: [parrot-finance]}
   dealdeskdaily: {key: yt_tokens/9336_pitchroom.json, handle: dealdeskdaily-w9c, video: N9BMRCxTnog, campaigns: [parrot-finance]}
-  ventureclipdaily: {key: yt_tokens/9332_startupstage.json, video: MYIuLWmppRw, campaigns: [parrot-finance]}
-  capitalbriefdailyhq: {key: yt_tokens/9337_dealdesk.json, video: SZW6W9Q8i18, campaigns: [parrot-finance]}
+  ventureclipdaily: {key: yt_tokens/9332_startupstage.json, video: MYIuLWmppRw, no_new: true, campaigns: [parrot-finance]}
+  capitalbriefdailyhq: {key: yt_tokens/9337_dealdesk.json, video: SZW6W9Q8i18, no_new: true, campaigns: [parrot-finance]}
   wrathstageclipshq: {key: yt_tokens/wrathstageclipshq.json, campaigns: [harley-cameron]}
   ringsiderockeditshq: {key: yt_tokens/ringsiderockeditshq.json, campaigns: [harley-cameron]}
   90sovaarchive: {key: yt_tokens/90sovaarchive.json, campaigns: [psyopanime]}

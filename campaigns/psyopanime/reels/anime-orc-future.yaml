@@ -1,0 +1,440 @@
+id: anime-orc-future
+campaign: psyopanime
+title: The orc asked to see the future of his game 😭 | PSYOPANIME
+caption: '"I am just the messenger." What do you think he saw?
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- He asked to see the
+- '*future* of his game 😭'
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime.png
+  wide: 240
+  x: 160.0
+  y: 413.52
+shots:
+- src: work/psyopanime/source/Gaming.mp4
+  in: 19.9
+  out: 20.208
+  zoom: 1.6095
+  x: 0.2821
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 20.208
+  out: 22.333
+  zoom: 1.6095
+  x: 0.6569
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 22.333
+  out: 27.333
+  zoom: 1.6095
+  x: 0.432
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 27.333
+  out: 31.375
+  zoom: 1.6095
+  x: 0.568
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 31.375
+  out: 31.833
+  zoom: 1.6095
+  x: 0.5819
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 31.833
+  out: 32.25
+  zoom: 1.6095
+  x: 0.3626
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 32.25
+  out: 33.125
+  zoom: 1.6095
+  x: 0.5
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 33.125
+  out: 33.667
+  zoom: 1.6095
+  x: 0.5278
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 33.667
+  out: 34.125
+  zoom: 1.6095
+  x: 0.3654
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 34.125
+  out: 34.75
+  zoom: 1.6095
+  x: 0.364
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 34.75
+  out: 35.583
+  zoom: 1.6095
+  x: 0.3723
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 35.583
+  out: 36.375
+  zoom: 1.6095
+  x: 0.4084
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 36.375
+  out: 37.417
+  zoom: 1.6095
+  x: 0.4764
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 37.417
+  out: 38.125
+  zoom: 1.6095
+  x: 0.5666
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 38.125
+  out: 38.917
+  zoom: 1.6095
+  x: 0.3362
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 38.917
+  out: 42.333
+  zoom: 1.6095
+  x: 0.4139
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 42.333
+  out: 42.833
+  zoom: 1.6095
+  x: 0.5014
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 42.833
+  out: 43.5
+  zoom: 1.6095
+  x: 0.3431
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 43.5
+  out: 44.0
+  zoom: 1.6095
+  x: 0.4098
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 44.0
+  out: 44.542
+  zoom: 1.6095
+  x: 0.4528
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 44.542
+  out: 49.333
+  zoom: 1.6095
+  x: 0.3348
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 49.333
+  out: 51.833
+  zoom: 1.6095
+  x: 0.4098
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 51.833
+  out: 52.292
+  zoom: 1.6095
+  x: 0.3626
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 52.292
+  out: 53.208
+  zoom: 1.6095
+  x: 0.3765
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 53.208
+  out: 55.375
+  zoom: 1.6095
+  x: 0.5153
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 55.375
+  out: 56.583
+  zoom: 1.6095
+  x: 0.3307
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 56.583
+  out: 59.375
+  zoom: 1.6095
+  x: 0.2279
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 59.375
+  out: 60.708
+  zoom: 1.6095
+  x: 0.5333
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 60.708
+  out: 62.708
+  zoom: 1.6095
+  x: 0.3612
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 62.708
+  out: 63.8
+  zoom: 1.6095
+  x: 0.4931
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 80.0
+  out: 80.917
+  zoom: 1.6095
+  x: 0.3195
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 80.917
+  out: 82.167
+  zoom: 1.6095
+  x: 0.4126
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 82.167
+  out: 85.167
+  zoom: 1.6095
+  x: 0.3168
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 85.167
+  out: 88.917
+  zoom: 1.6095
+  x: 0.2862
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 88.917
+  out: 91.4
+  zoom: 1.6095
+  x: 0.6069
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/Gaming.mp4
+  in: 19.9
+  out: 63.8
+  at: 0.0
+  mute_words: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 80.0
+  out: 91.4
+  at: 43.9
+  mute_words: true
+notes:
+- at: 0.43
+  until: 2.43
+  text: They say you can
+  y: 1429
+  size: 66
+- at: 0.43
+  until: 2.43
+  text: see the future.
+  y: 1511
+  size: 66
+- at: 2.77
+  until: 4.43
+  text: Yes..
+  y: 1470
+  size: 66
+- at: 4.43
+  until: 6.1
+  text: But be warned,
+  y: 1429
+  size: 66
+- at: 4.43
+  until: 6.1
+  text: many have gone mad
+  y: 1511
+  size: 66
+- at: 6.1
+  until: 7.43
+  text: with knowledge of
+  y: 1429
+  size: 66
+- at: 6.1
+  until: 7.43
+  text: things to come.
+  y: 1511
+  size: 66
+- at: 7.43
+  until: 11.1
+  text: Battle after battle,
+  y: 1429
+  size: 66
+- at: 7.43
+  until: 11.1
+  text: I prove my strength
+  y: 1511
+  size: 66
+- at: 11.1
+  until: 13.1
+  text: and bring glory
+  y: 1429
+  size: 66
+- at: 11.1
+  until: 13.1
+  text: to the horde.
+  y: 1511
+  size: 66
+- at: 13.1
+  until: 16.43
+  text: I have slain many pink
+  y: 1429
+  size: 66
+- at: 13.1
+  until: 16.43
+  text: skins, and they tremble
+  y: 1511
+  size: 66
+- at: 16.43
+  until: 18.77
+  text: at the sound of my name.
+  y: 1470
+  size: 66
+- at: 18.77
+  until: 23.43
+  text: With each victory, we
+  y: 1429
+  size: 66
+- at: 18.77
+  until: 23.43
+  text: are closer to their end.
+  y: 1511
+  size: 66
+- at: 23.43
+  until: 25.1
+  text: Tell me -
+  y: 1470
+  size: 66
+- at: 25.1
+  until: 29.43
+  text: What does the future
+  y: 1429
+  size: 66
+- at: 25.1
+  until: 29.43
+  text: hold for us and our clan?
+  y: 1511
+  size: 66
+- at: 29.43
+  until: 35.43
+  text: Many victories shall be
+  y: 1429
+  size: 66
+- at: 29.43
+  until: 35.43
+  text: wrought in your name...
+  y: 1511
+  size: 66
+- at: 35.43
+  until: 39.43
+  text: Yet... I see
+  y: 1429
+  size: 66
+- at: 35.43
+  until: 39.43
+  text: something else, too...
+  y: 1511
+  size: 66
+- at: 40.43
+  until: 41.77
+  text: What is it?!
+  y: 1470
+  size: 66
+- at: 41.77
+  until: 42.77
+  text: Let me see!
+  y: 1470
+  size: 66
+- at: 42.77
+  until: 43.77
+  text: No, don't - !
+  y: 1470
+  size: 66
+- at: 44.23
+  until: 46.23
+  text: What is this?!
+  y: 1470
+  size: 66
+- at: 46.23
+  until: 47.9
+  text: I'm sorry - I'm
+  y: 1429
+  size: 66
+- at: 46.23
+  until: 47.9
+  text: just the messenger!
+  y: 1511
+  size: 66
+- at: 49.23
+  until: 52.9
+  text: What..am I fighting for?
+  y: 1470
+  size: 66
+- at: 52.9
+  until: 54.9
+  text: No, don't - !!
+  y: 1470
+  size: 66
+- at: 52.1
+  until: 55.3
+  text: what did he see? 👇
+  y: 1310
+  size: 78

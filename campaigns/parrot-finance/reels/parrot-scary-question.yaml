@@ -1,0 +1,120 @@
+id: parrot-scary-question
+campaign: parrot-finance
+title: The question every founder is scared of 😬
+caption: '"What are your sales?" How would you answer it?
+
+
+  Link in bio to download Parrot
+
+  @ParrotFinance @Parrot_Finance1
+
+
+  #ParrotPartner'
+headline:
+- The question every
+- founder is *scared* of 😬
+plain: true
+tall: 1180
+pic_y: 380
+head_y: 225
+caps_y: 1370
+shots:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 384.3
+  out: 384.5
+  zoom: 1.2587
+  x: 0.6354
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 384.5
+  out: 385.767
+  zoom: 1.2587
+  x: 0.4932
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 385.767
+  out: 387.4
+  zoom: 1.2587
+  x: 0.4239
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 387.4
+  out: 390.0
+  zoom: 1.2587
+  x: 0.3562
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 390.0
+  out: 392.267
+  zoom: 1.2587
+  x: 0.5068
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 392.267
+  out: 393.433
+  zoom: 1.2587
+  x: 0.5017
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 393.433
+  out: 394.833
+  zoom: 1.2587
+  x: 0.4086
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 394.833
+  out: 396.6
+  zoom: 1.2587
+  x: 0.742
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 396.6
+  out: 403.967
+  zoom: 1.2587
+  x: 0.4323
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 403.967
+  out: 407.767
+  zoom: 1.2587
+  x: 0.0228
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 407.767
+  out: 410.0
+  zoom: 1.2587
+  x: 0.4425
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 410.0
+  out: 411.0
+  zoom: 1.2587
+  x: 0.4442
+  y: 0.0
+  sync: true
+voice:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 384.3
+  out: 411.0
+  at: 0.0
+notes:
+- at: 0
+  until: 26.7
+  text: Download Parrot on iOS & Android
+  y: 1632
+  size: 50
+  color:
+  - 215
+  - 240
+  - 140

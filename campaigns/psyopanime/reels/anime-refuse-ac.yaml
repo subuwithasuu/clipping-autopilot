@@ -1,0 +1,222 @@
+id: anime-refuse-ac
+campaign: psyopanime
+title: 'POV: you refuse to turn on the AC 😭 | PSYOPANIME NEWS NETWORK'
+caption: 'Who in your family is this?
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- 'POV: you refuse to'
+- turn on the *AC* 😭
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime_news_network.png
+  wide: 250
+  x: 165.0
+  y: 428.25
+shots:
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 49.95
+  out: 50.083
+  zoom: 1.6095
+  x: 0.4417
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 50.083
+  out: 52.25
+  zoom: 1.6095
+  x: 0.5403
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 52.25
+  out: 54.208
+  zoom: 1.6095
+  x: 0.5514
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 54.208
+  out: 56.167
+  zoom: 1.6095
+  x: 0.5403
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 56.167
+  out: 59.0
+  zoom: 1.6095
+  x: 0.382
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 59.0
+  out: 61.333
+  zoom: 1.6095
+  x: 0.5777
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 61.333
+  out: 64.333
+  zoom: 1.6095
+  x: 0.3612
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 64.333
+  out: 66.583
+  zoom: 1.6095
+  x: 0.7665
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 66.583
+  out: 67.833
+  zoom: 1.6095
+  x: 0.206
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 67.833
+  out: 69.333
+  zoom: 1.6095
+  x: 0.5
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 69.333
+  out: 72.625
+  zoom: 1.6095
+  x: 0.3195
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 72.625
+  out: 75.292
+  zoom: 1.6095
+  x: 0.4709
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 75.292
+  out: 76.458
+  zoom: 1.6095
+  x: 0.4278
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 76.458
+  out: 77.625
+  zoom: 1.6095
+  x: 0.4084
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 77.625
+  out: 79.625
+  zoom: 1.6095
+  x: 0.2432
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 79.625
+  out: 82.5
+  zoom: 1.6095
+  x: 0.6735
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 49.95
+  out: 82.5
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.05
+  until: 2.38
+  text: But I don't know how
+  y: 1429
+  size: 66
+- at: 0.05
+  until: 2.38
+  text: much more I can take.
+  y: 1511
+  size: 66
+- at: 2.38
+  until: 4.38
+  text: Neither do I,
+  y: 1470
+  size: 66
+- at: 4.38
+  until: 6.38
+  text: but we have to hold out.
+  y: 1470
+  size: 66
+- at: 6.38
+  until: 8.72
+  text: If we use that
+  y: 1429
+  size: 66
+- at: 6.38
+  until: 8.72
+  text: machine...
+  y: 1511
+  size: 66
+- at: 9.38
+  until: 11.38
+  text: then what have
+  y: 1429
+  size: 66
+- at: 9.38
+  until: 11.38
+  text: we learned?
+  y: 1511
+  size: 66
+- at: 12.05
+  until: 14.38
+  text: What separates us
+  y: 1429
+  size: 66
+- at: 12.05
+  until: 14.38
+  text: from the animals
+  y: 1511
+  size: 66
+- at: 14.38
+  until: 16.72
+  text: isn't that we
+  y: 1429
+  size: 66
+- at: 14.38
+  until: 16.72
+  text: suffer less.
+  y: 1511
+  size: 66
+- at: 18.38
+  until: 22.72
+  text: It's that we choose
+  y: 1429
+  size: 66
+- at: 18.38
+  until: 22.72
+  text: to do what's right.
+  y: 1511
+  size: 66
+- at: 22.72
+  until: 25.38
+  text: Even when it hurts
+  y: 1470
+  size: 66
+- at: 27.72
+  until: 29.72
+  text: Granny!
+  y: 1470
+  size: 66

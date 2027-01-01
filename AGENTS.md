@@ -54,14 +54,22 @@ Test before you push: `.venv/bin/python scripts/health.py --local`, `scripts/pos
 
 ## Making a clipping reel (since 31 Dec 2026)
 One small order file makes one reel: `campaigns/<campaign>/reels/ID.yaml`. Form and examples: the text at the top of `scripts/recipe_reel.py`. What wins right now in each campaign: `state/format_study.json` and `state/account_study.md` (new every day). Use the Python named in `config/pipeline.yaml`.
-- Boxabl: the cloud does it alone every day (`scripts/recipe_director.py`, `.github/workflows/recipe-reels.yml`), because its films may be public.
+- Boxabl and every campaign joined later: the cloud does it alone (`scripts/recipe_director.py`, `.github/workflows/recipe-reels.yml`). Once a day `tick.yml` starts it for the campaign whose reels run out first. `cloud: false` in `config/format_study.yaml` = made by hand on the Mac.
 - Pokémon auctions: on the Mac, because the brand's clips are private (`campaigns/pokemon-clipping/source/`, never in git).
   1. `python scripts/price_read.py pokemon-clipping fresh3/1 fresh3/2` reads card, app price, every bid and the hammer into `prices.yaml`. Look at each clip once.
   2. Write the idea into `price_reels.yaml` (which cards, which cuts, headline). `python scripts/price_orders.py pokemon-clipping ID` makes the order. No number is typed by hand.
   3. `python scripts/recipe_reel.py campaigns/pokemon-clipping/reels/ID.yaml` builds the film. It stops when a swear word would be heard.
+- Parrot, Psyopanime, any brand with long 16:9 films: `campaigns/<campaign>/clips.yaml`, one line per clip (film, seconds, headline). `python scripts/sub_clips.py campaigns/<campaign>/clips.yaml` writes the orders: picture cut to the face of every scene, old subtitles and logos left out, words big and in time. Add `--look OUT` first and look at the cuts. Where the cuts and faces come from: `scenes.json` in the folder named under `work:`.
 - Look before it goes out. The very first picture shows the card or the house, not a card back, a banner or a price table. The headline is true for every card in the film ("double" means at least twice). No music from the seller's room, no rude chat line, text covers no card and no app window, about -14 LUFS.
 - Look at every film: `scripts/look_reels.sh OUT ID ID ...` makes one picture of up to 14 films and measures the loudness. Wrong: an empty square instead of an emoji, a cut-off face, a card back or banner as the first picture, a claim the brand never made.
 - Then `python scripts/line_up.py ID ID ...`: uploads the films, puts them into the line and checks that each one is complete on GitHub. The order of the line is the order of posting; any free channel of the campaign takes the next one. Drafts-first brands: the reel goes to the brand by itself. Commit and push `state/post_queue.json` with `bash scripts/push.sh`.
+
+## The owner joins a campaign, the rest happens by itself (since 1 Jan 2027)
+1. Every hour the server looks at the joined campaigns (`cr_helper.py rules`). A new one: the brand's own facts go to `state/new_campaigns/<id>.json`.
+2. The next `tick.yml` starts `.github/workflows/new-campaign.yml` (`scripts/new_campaign.py`): `rules.yaml`, an entry in `config/format_study.yaml`, two free YouTube channels and two free Instagram pages (`campaigns: []` in `config/channels.yaml`), one mail to the owner that says what runs and what only they can do. Gambling and adult campaigns are not started.
+3. The next tick makes its first reels. The films come from the brand's own public link (Drive, Dropbox), never from YouTube: GitHub may not load there.
+4. The server posts them, or sends them to the brand first and posts after its yes, and hands in the links.
+All daily jobs start from `tick.yml` (an outside timer calls it every hour). GitHub's own timers are often skipped, so nothing important may depend on them.
 
 ## Self-heal rule (owner, 2026-12-10)
 Any failure class must be fixed at the root AND guarded in the same pass (independent watchdog outside GitHub Actions, one deduped mail per 12 h). On a failed run with no logs, read the check-run annotations first (billing/limits). The repo is public so Actions minutes are free; never make it private again without a replacement.

@@ -1,0 +1,117 @@
+id: parrot-mascot
+campaign: parrot-finance
+title: A giant parrot crashed their pitch 😭
+caption: 'Best entrance ever or too much?
+
+
+  Link in bio to download Parrot
+
+  @ParrotFinance @Parrot_Finance1
+
+
+  #ParrotPartner'
+headline:
+- A giant *parrot*
+- crashed their pitch 😭
+plain: true
+tall: 1180
+pic_y: 380
+head_y: 225
+caps_y: 1370
+shots:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 133.8
+  out: 135.4
+  zoom: 1.2587
+  x: 0.4712
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 124.4
+  out: 126.633
+  zoom: 1.2587
+  x: 0.4594
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 126.633
+  out: 130.167
+  zoom: 1.2587
+  x: 0.5321
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 130.167
+  out: 131.4
+  zoom: 1.2587
+  x: 0.5372
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 131.4
+  out: 133.0
+  zoom: 1.2587
+  x: 0.5541
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 133.0
+  out: 135.967
+  zoom: 1.2587
+  x: 0.4712
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 135.967
+  out: 137.067
+  zoom: 1.2587
+  x: 0.4915
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 137.067
+  out: 138.5
+  zoom: 1.2587
+  x: 0.4154
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 138.5
+  out: 140.367
+  zoom: 1.2587
+  x: 0.6997
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 140.367
+  out: 142.533
+  zoom: 1.2587
+  x: 0.8469
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 142.533
+  out: 143.5
+  zoom: 1.2587
+  x: 0.4679
+  y: 0.0
+  sync: true
+voice:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 133.8
+  out: 135.4
+  at: 0.0
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 124.4
+  out: 143.5
+  at: 1.6
+notes:
+- at: 0
+  until: 20.7
+  text: Download Parrot on iOS & Android
+  y: 1632
+  size: 50
+  color:
+  - 215
+  - 240
+  - 140

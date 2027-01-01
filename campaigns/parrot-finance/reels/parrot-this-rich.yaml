@@ -1,0 +1,124 @@
+id: parrot-this-rich
+campaign: parrot-finance
+title: You need to be THIS rich to invest like them 🚀
+caption: 'The 1% have their own playbook. Did you know that?
+
+
+  Link in bio to download Parrot
+
+  @ParrotFinance @Parrot_Finance1
+
+
+  #ParrotPartner'
+headline:
+- You need to be *THIS* rich
+- to invest like them 🚀
+plain: true
+tall: 1180
+pic_y: 380
+head_y: 225
+caps_y: 1370
+shots:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 34.3
+  out: 35.567
+  zoom: 1.2587
+  x: 0.5118
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 35.567
+  out: 39.867
+  zoom: 1.2587
+  x: 0.9078
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 39.867
+  out: 41.333
+  zoom: 1.2587
+  x: 0.4103
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 41.333
+  out: 42.4
+  zoom: 1.2587
+  x: 0.4712
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 42.4
+  out: 45.133
+  zoom: 1.2587
+  x: 0.4154
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 45.133
+  out: 46.25
+  zoom: 1.2587
+  x: 0.4628
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 55.0
+  out: 56.067
+  zoom: 1.2587
+  x: 0.4695
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 56.067
+  out: 57.767
+  zoom: 1.2587
+  x: 0.1599
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 57.767
+  out: 60.6
+  zoom: 1.2587
+  x: 0.4898
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 60.6
+  out: 63.567
+  zoom: 1.2587
+  x: 0.8942
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 63.567
+  out: 69.033
+  zoom: 1.2587
+  x: 0.7267
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 69.033
+  out: 73.1
+  zoom: 1.2587
+  x: 0.4036
+  y: 0.0
+  sync: true
+voice:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 34.3
+  out: 46.25
+  at: 0.0
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 55.0
+  out: 73.1
+  at: 11.95
+notes:
+- at: 0
+  until: 30.05
+  text: Download Parrot on iOS & Android
+  y: 1632
+  size: 50
+  color:
+  - 215
+  - 240
+  - 140

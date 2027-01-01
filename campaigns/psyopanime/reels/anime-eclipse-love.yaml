@@ -1,0 +1,148 @@
+id: anime-eclipse-love
+campaign: psyopanime
+title: '"Mama, where does the eclipse come from?" 🥺 | PSYOPANIME NEWS NETWORK'
+caption: 'She asked one question and got the saddest love story. Would you wait that long for someone?
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- Mama, where does the
+- '*eclipse* come from? 🥺'
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime_news_network.png
+  wide: 250
+  x: 165.0
+  y: 428.25
+shots:
+- src: work/psyopanime/source/PNN_3_Barry.mp4
+  in: 124.0
+  out: 124.375
+  zoom: 1.6095
+  x: 0.7013
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Barry.mp4
+  in: 124.375
+  out: 126.667
+  zoom: 1.6095
+  x: 0.5264
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Barry.mp4
+  in: 126.667
+  out: 162.542
+  zoom: 1.6095
+  x: 0.332
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Barry.mp4
+  in: 162.542
+  out: 163.4
+  zoom: 1.6095
+  x: 0.8928
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/PNN_3_Barry.mp4
+  in: 124.0
+  out: 163.4
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.33
+  until: 2.67
+  text: Mama, where does the
+  y: 1429
+  size: 66
+- at: 0.33
+  until: 2.67
+  text: eclipse come from?
+  y: 1511
+  size: 66
+- at: 6.0
+  until: 7.0
+  text: A long time ago,
+  y: 1470
+  size: 66
+- at: 7.67
+  until: 10.0
+  text: the sun and the moon
+  y: 1429
+  size: 66
+- at: 7.67
+  until: 10.0
+  text: once loved each other,
+  y: 1511
+  size: 66
+- at: 11.67
+  until: 14.0
+  text: but because of
+  y: 1429
+  size: 66
+- at: 11.67
+  until: 14.0
+  text: time and distance,
+  y: 1511
+  size: 66
+- at: 14.67
+  until: 17.33
+  text: they were never
+  y: 1429
+  size: 66
+- at: 14.67
+  until: 17.33
+  text: meant to meet.
+  y: 1511
+  size: 66
+- at: 21.0
+  until: 25.0
+  text: So God created
+  y: 1429
+  size: 66
+- at: 21.0
+  until: 25.0
+  text: the eclipse
+  y: 1511
+  size: 66
+- at: 25.0
+  until: 27.0
+  text: so they could find
+  y: 1429
+  size: 66
+- at: 25.0
+  until: 27.0
+  text: each other again
+  y: 1511
+  size: 66
+- at: 29.0
+  until: 30.67
+  text: So if only for a moment,
+  y: 1470
+  size: 66
+- at: 31.67
+  until: 34.33
+  text: the world would know
+  y: 1470
+  size: 66
+- at: 34.67
+  until: 36.0
+  text: there is no such thing
+  y: 1429
+  size: 66
+- at: 34.67
+  until: 36.0
+  text: as impossible love.
+  y: 1511
+  size: 66
+- at: 36.2
+  until: 39.4
+  text: would you wait? 🥺
+  y: 1310
+  size: 78

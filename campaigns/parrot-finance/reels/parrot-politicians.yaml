@@ -1,0 +1,113 @@
+id: parrot-politicians
+campaign: parrot-finance
+title: Why people watch politicians' trades 👀
+caption: 'Would you want to see what they buy?
+
+
+  Link in bio to download Parrot
+
+  @ParrotFinance @Parrot_Finance1
+
+
+  #ParrotPartner'
+headline:
+- Why people watch
+- '*politicians''* trades 👀'
+plain: true
+tall: 1180
+pic_y: 380
+head_y: 225
+caps_y: 1370
+shots:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 425.2
+  out: 425.9
+  zoom: 1.2587
+  x: 0.4983
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 425.9
+  out: 429.533
+  zoom: 1.2587
+  x: 0.4831
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 429.533
+  out: 431.933
+  zoom: 1.2587
+  x: 0.9095
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 431.933
+  out: 432.867
+  zoom: 1.2587
+  x: 0.6811
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 432.867
+  out: 434.833
+  zoom: 1.2587
+  x: 0.0178
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 434.833
+  out: 440.633
+  zoom: 1.2587
+  x: 0.4323
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 440.633
+  out: 442.133
+  zoom: 1.2587
+  x: 0.4205
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 442.133
+  out: 443.9
+  zoom: 1.2587
+  x: 0.9585
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 443.9
+  out: 448.333
+  zoom: 1.2587
+  x: 0.0
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 448.333
+  out: 450.133
+  zoom: 1.2587
+  x: 0.4679
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 450.133
+  out: 452.6
+  zoom: 1.2587
+  x: 0.4255
+  y: 0.0
+  sync: true
+voice:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 425.2
+  out: 452.6
+  at: 0.0
+notes:
+- at: 0
+  until: 27.4
+  text: Download Parrot on iOS & Android
+  y: 1632
+  size: 50
+  color:
+  - 215
+  - 240
+  - 140

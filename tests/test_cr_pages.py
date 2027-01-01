@@ -154,6 +154,9 @@ def main():
     assert len(FORMS) == 3 and {x["id"]: x["status"] for x in read("state/draft_queue.json")}["lost"] == "mac_pending"
     (T / "state/draft_queue.json").write_text(json.dumps([{"id": "elsewhere", "campaign": "old", "caption": "Fifth caption", "hook": "", "file": "clip.mp4", "status": "mac_ready", "pages": ["otherpage", "not-connected"]}])); cr.cmd_drafts(True)
     assert FORMS[-1] == ["instagram"] and read("state/draft_queue.json")[0]["accounts"] == ["instagram"], FORMS                  # a campaign with its own page: that page, no other
+    (T / "state/draft_queue.json").write_text(json.dumps([{"id": f"many{i}", "campaign": "old", "caption": f"Caption number {i}", "hook": "", "file": "clip.mp4", "status": "ready"} for i in range(2)])); n_, cr.PER_ROUND = len(FORMS), 1
+    was = [cr.cmd_drafts(True) or [x["status"] for x in read("state/draft_queue.json")] for _ in range(2)]; cr.PER_ROUND = 12
+    assert was == [["draft_pending", "ready"], ["draft_pending", "draft_pending"]] and len(FORMS) == n_ + 2, was                 # many drafts at once: a part every round, because the posts wait behind them
     print("ok  a draft goes out once, for Instagram, YouTube and Facebook, and counts when the site has it")
 
     # 3. the link of an approved clip goes to its own draft, a clip without a draft goes nowhere
@@ -189,6 +192,9 @@ def main():
     cr.os.environ["GEMINI_API_KEY"] = "test"
     import sources
     sources.folder = lambda u, kind="video": ["https://drive.google.com/file/d/ONE/view"] if kind == "video" else []
+    key = cr.os.environ.pop("GEMINI_API_KEY"); left = T / f"state/new_campaigns/{NEW}.json"                                          # the server has no key: it leaves the brand's facts for GitHub, and nothing from the owner's page
+    assert cr.cmd_rules(True) == 0 and not asked and read(f"state/new_campaigns/{NEW}.json")["real"]["name"] == "New one" and "watch?v=abcdefghijk" in str(read(f"state/new_campaigns/{NEW}.json")["links"]) and not (T / "campaigns/new-one").exists()
+    was = left.read_text(); left.write_text("{}"); assert cr.cmd_rules(True) == 0 and left.read_text() == "{}"; left.unlink(); cr.os.environ["GEMINI_API_KEY"] = key; assert was      # waits already: not written again
     assert cr.cmd_rules(True) == 0 and len(asked) == 1 and "40%+ T1 AUDIENCE" in asked[0] and "watch?v=abcdefghijk" in asked[0]
     n = yaml.safe_load((T / "campaigns/new-one/rules.yaml").read_text())
     assert n["campaign"]["url"].endswith(NEW) and n["campaign"]["name"] == "New one" and n["campaign"]["topics"] == ["business"] and n["payout"]["rate_per_1k_views_usd"] == 1.5 and n["payout"]["min_payout_usd"] == 4.5 and n["workflow"]["drafts_need_preapproval"] is False and n["platforms_allowed"] == ["instagram", "youtube"] and n["sources"]["provided_files"] == [FOLDER], n

@@ -1,6 +1,6 @@
 name: Why no views, every page every day
+# Started once a day by tick.yml, because GitHub's own timer forgot it on 1 Jan 2027.
 on:
-  schedule: [{cron: "50 8 * * *"}]     # after the format study, before the new reels
   workflow_dispatch: {inputs: {tell: {description: "write the comment that GitHub mails", default: "yes"}}}
 permissions: {contents: write, issues: write}
 concurrency: {group: account-study}

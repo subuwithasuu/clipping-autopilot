@@ -1,0 +1,127 @@
+id: anime-weather-no-filter
+campaign: psyopanime
+title: This anime weather man has NO filter 😭 | PSYOPANIME NEWS NETWORK
+caption: 'Barry with the weather. Would you watch the news if it was like this?
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- The anime *weather man*
+- has NO filter 😭
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime_news_network.png
+  wide: 250
+  x: 165.0
+  y: 428.25
+shots:
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 2.0
+  out: 3.792
+  zoom: 1.6095
+  x: 0.45
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 3.792
+  out: 6.458
+  zoom: 1.6095
+  x: 0.4112
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 6.458
+  out: 9.667
+  zoom: 1.6095
+  x: 0.2127
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 9.667
+  out: 11.833
+  zoom: 1.6095
+  x: 0.3667
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 11.833
+  out: 14.667
+  zoom: 1.6095
+  x: 0.3279
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 14.667
+  out: 20.6
+  zoom: 1.6095
+  x: 0.2821
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 2.0
+  out: 20.6
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.0
+  until: 4.33
+  text: Barry with the weather!
+  y: 1470
+  size: 66
+- at: 4.67
+  until: 7.67
+  text: Man, it's hot as f##k!
+  y: 1470
+  size: 66
+- at: 7.67
+  until: 9.0
+  text: Look at this!
+  y: 1470
+  size: 66
+- at: 9.0
+  until: 10.0
+  text: Everywhere you look,
+  y: 1429
+  size: 66
+- at: 9.0
+  until: 10.0
+  text: it's blazing red!
+  y: 1511
+  size: 66
+- at: 10.0
+  until: 12.67
+  text: A heatwave is scorching
+  y: 1429
+  size: 66
+- at: 10.0
+  until: 12.67
+  text: the whole world!
+  y: 1511
+  size: 66
+- at: 12.67
+  until: 15.67
+  text: We go live to Europe,
+  y: 1429
+  size: 66
+- at: 12.67
+  until: 15.67
+  text: where they are
+  y: 1511
+  size: 66
+- at: 15.67
+  until: 18.6
+  text: dealing with this heatwave
+  y: 1429
+  size: 66
+- at: 15.67
+  until: 18.6
+  text: without air conditioners!
+  y: 1511
+  size: 66

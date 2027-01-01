@@ -1,0 +1,188 @@
+id: anime-send-the-memes
+campaign: psyopanime
+title: '"Send the memes" 💀 | WORLD WAR 3 by PSYOPANIME'
+caption: 'Nobody was ready for meme warfare.
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- The war was almost over
+- then came the *memes* 💀
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/ww3.png
+  wide: 250
+  x: 165.0
+  y: 436.375
+shots:
+- src: work/psyopanime/source/WW3meme.mov
+  in: 12.6
+  out: 15.5
+  zoom: 1.6095
+  x: 0.4681
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 15.5
+  out: 20.083
+  zoom: 1.6095
+  x: 0.4445
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 20.083
+  out: 22.083
+  zoom: 1.6095
+  x: 0.4986
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 22.083
+  out: 25.417
+  zoom: 1.6095
+  x: 0.4972
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 25.417
+  out: 30.208
+  zoom: 1.6095
+  x: 0.5514
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 30.208
+  out: 32.125
+  zoom: 1.6095
+  x: 0.3237
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 32.125
+  out: 34.792
+  zoom: 1.6095
+  x: 0.364
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 34.792
+  out: 35.583
+  zoom: 1.6095
+  x: 0.3071
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 35.583
+  out: 37.083
+  zoom: 1.6095
+  x: 0.3737
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 37.083
+  out: 37.5
+  zoom: 1.6095
+  x: 0.3626
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 37.5
+  out: 38.75
+  zoom: 1.6095
+  x: 0.9914
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 38.75
+  out: 39.625
+  zoom: 1.6095
+  x: 0.2765
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 39.625
+  out: 41.708
+  zoom: 1.6095
+  x: 0.4903
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/WW3meme.mov
+  in: 41.708
+  out: 43.2
+  zoom: 1.6095
+  x: 0.5083
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/WW3meme.mov
+  in: 12.6
+  out: 43.2
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.4
+  until: 2.07
+  text: I want everybody
+  y: 1429
+  size: 66
+- at: 0.4
+  until: 2.07
+  text: to understand that
+  y: 1511
+  size: 66
+- at: 2.07
+  until: 3.4
+  text: Canada is under attack.
+  y: 1470
+  size: 66
+- at: 3.4
+  until: 6.73
+  text: We will not negotiate
+  y: 1429
+  size: 66
+- at: 3.4
+  until: 6.73
+  text: unless America
+  y: 1511
+  size: 66
+- at: 6.73
+  until: 9.4
+  text: stops the
+  y: 1429
+  size: 66
+- at: 6.73
+  until: 9.4
+  text: torrent of memes!
+  y: 1511
+  size: 66
+- at: 10.73
+  until: 14.4
+  text: Sir, Canada is asking
+  y: 1429
+  size: 66
+- at: 10.73
+  until: 14.4
+  text: for a ceasefire!
+  y: 1511
+  size: 66
+- at: 14.4
+  until: 16.4
+  text: f##k 'em.
+  y: 1470
+  size: 66
+- at: 16.4
+  until: 17.73
+  text: Send the memes.
+  y: 1470
+  size: 66
+- at: 29.73
+  until: 30.6
+  text: What is it?!
+  y: 1470
+  size: 66

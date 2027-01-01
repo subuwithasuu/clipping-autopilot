@@ -1,0 +1,263 @@
+id: anime-halo
+campaign: psyopanime
+title: Halo fans are NOT ready for this 💔 | PSYOPANIME NEWS NETWORK
+caption: '"John, you made it." If you know, you know.
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- Halo fans are NOT
+- ready for *this* 💔
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime_news_network.png
+  wide: 250
+  x: 165.0
+  y: 428.25
+shots:
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 37.8
+  out: 40.667
+  zoom: 3.0581
+  x: 0.5
+  y: 0.1926
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 40.667
+  out: 44.458
+  zoom: 1.6095
+  x: 0.2876
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 44.458
+  out: 50.875
+  zoom: 1.6095
+  x: 0.4903
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 50.875
+  out: 54.292
+  zoom: 1.6095
+  x: 0.5472
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 54.292
+  out: 56.375
+  zoom: 1.6095
+  x: 0.4597
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 56.375
+  out: 57.042
+  zoom: 1.6095
+  x: 0.4445
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 57.042
+  out: 62.208
+  zoom: 1.6095
+  x: 0.2543
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 62.208
+  out: 63.458
+  zoom: 1.6095
+  x: 0.3584
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 63.458
+  out: 65.25
+  zoom: 1.6095
+  x: 0.4139
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 65.25
+  out: 67.375
+  zoom: 1.6095
+  x: 0.4361
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 67.375
+  out: 71.917
+  zoom: 1.6095
+  x: 0.5791
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 71.917
+  out: 75.042
+  zoom: 1.6095
+  x: 0.3293
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 75.042
+  out: 78.417
+  zoom: 1.6095
+  x: 0.314
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 78.417
+  out: 80.8
+  zoom: 1.6095
+  x: 0.3515
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/PNN_3_Asmongold2.mp4
+  in: 37.8
+  out: 80.8
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.53
+  until: 2.87
+  text: John..you made it.
+  y: 1470
+  size: 66
+- at: 2.87
+  until: 5.53
+  text: Cortana..
+  y: 1470
+  size: 66
+- at: 5.53
+  until: 6.53
+  text: You're alive?
+  y: 1470
+  size: 66
+- at: 6.53
+  until: 10.53
+  text: I created a place where
+  y: 1429
+  size: 66
+- at: 6.53
+  until: 10.53
+  text: we can be safe..for now.
+  y: 1511
+  size: 66
+- at: 11.2
+  until: 13.2
+  text: Safe from what?
+  y: 1470
+  size: 66
+- at: 13.2
+  until: 16.53
+  text: John, please, we have no
+  y: 1429
+  size: 66
+- at: 13.2
+  until: 16.53
+  text: time - they're coming - !
+  y: 1511
+  size: 66
+- at: 16.53
+  until: 18.53
+  text: I don't understand..
+  y: 1470
+  size: 66
+- at: 18.53
+  until: 19.2
+  text: Who's coming?!
+  y: 1470
+  size: 66
+- at: 19.2
+  until: 22.87
+  text: We're nothing but
+  y: 1429
+  size: 66
+- at: 19.2
+  until: 22.87
+  text: a source of energy
+  y: 1511
+  size: 66
+- at: 22.87
+  until: 25.53
+  text: for them to defile
+  y: 1429
+  size: 66
+- at: 22.87
+  until: 25.53
+  text: and corrupt!
+  y: 1511
+  size: 66
+- at: 25.53
+  until: 30.2
+  text: Until, in the end, we
+  y: 1429
+  size: 66
+- at: 25.53
+  until: 30.2
+  text: become an empty carcass..
+  y: 1511
+  size: 66
+- at: 30.2
+  until: 31.87
+  text: A carcass that
+  y: 1429
+  size: 66
+- at: 30.2
+  until: 31.87
+  text: doesn't even remember
+  y: 1511
+  size: 66
+- at: 31.87
+  until: 34.2
+  text: who we were or
+  y: 1429
+  size: 66
+- at: 31.87
+  until: 34.2
+  text: where we came from!
+  y: 1511
+  size: 66
+- at: 34.2
+  until: 35.87
+  text: I was wrong!
+  y: 1470
+  size: 66
+- at: 35.87
+  until: 37.53
+  text: You must activate
+  y: 1429
+  size: 66
+- at: 35.87
+  until: 37.53
+  text: the ring!
+  y: 1511
+  size: 66
+- at: 38.53
+  until: 40.53
+  text: But we destroyed
+  y: 1429
+  size: 66
+- at: 38.53
+  until: 40.53
+  text: the Flood!
+  y: 1511
+  size: 66
+- at: 40.53
+  until: 42.53
+  text: It's not the
+  y: 1429
+  size: 66
+- at: 40.53
+  until: 42.53
+  text: Flood! It's -!
+  y: 1511
+  size: 66

@@ -2469,5 +2469,775 @@
   ],
   "draft": "bb7f02a7",
   "draft_submitted_at": "2026-12-31T17:32+00:00"
+ },
+ {
+  "id": "parrot-teenagers",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-teenagers.mp4",
+  "caption": "Never judge a founder by their age.\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "They called them teenagers, then heard their jobs 😳",
+  "hook": "They called them *teenagers* then heard their jobs 😳",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:56+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "dealdeskdaily-w9c",
+   "dealdeskdaily"
+  ],
+  "channels": [
+   "dealdeskdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-twins",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-twins.mp4",
+  "caption": "Be honest: did you guess it right?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "Two of these founders are twins 👀 Can you tell which?",
+  "hook": "Two of these founders are *twins* 👀",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:56+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "pitchroomdaily-d7h",
+   "pitchroomdaily"
+  ],
+  "channels": [
+   "pitchroomdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-scary-question",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-scary-question.mp4",
+  "caption": "\"What are your sales?\" How would you answer it?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "The question every founder is scared of 😬",
+  "hook": "The question every founder is *scared* of 😬",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:56+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "dealdeskdaily-w9c",
+   "dealdeskdaily"
+  ],
+  "channels": [
+   "dealdeskdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-lit-up",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-lit-up.mp4",
+  "caption": "\"She's speaking my language!\" Which number was it?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "One number and this investor lit up 😂",
+  "hook": "One number and this investor *lit up* 😂",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:56+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "pitchroomdaily-d7h",
+   "pitchroomdaily"
+  ],
+  "channels": [
+   "pitchroomdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-this-rich",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-this-rich.mp4",
+  "caption": "The 1% have their own playbook. Did you know that?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "You need to be THIS rich to invest like them 🚀",
+  "hook": "You need to be *THIS* rich to invest like them 🚀",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:56+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "dealdeskdaily-w9c",
+   "dealdeskdaily"
+  ],
+  "channels": [
+   "dealdeskdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-free-apps",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-free-apps.mp4",
+  "caption": "If it is free, somebody else pays. Did you know this?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "How free trading apps really make money 💸",
+  "hook": "How *free* trading apps really make money 💸",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:56+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "pitchroomdaily-d7h",
+   "pitchroomdaily"
+  ],
+  "channels": [
+   "pitchroomdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-politicians",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-politicians.mp4",
+  "caption": "Would you want to see what they buy?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "Why people watch politicians' trades 👀",
+  "hook": "Why people watch *politicians'* trades 👀",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:56+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "dealdeskdaily-w9c",
+   "dealdeskdaily"
+  ],
+  "channels": [
+   "dealdeskdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-ten-percent",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-ten-percent.mp4",
+  "caption": "Four times more. Would you take it?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "They asked for 2.5%, then came this offer 💀",
+  "hook": "They asked for *2.5%* then came this offer 💀",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:56+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "pitchroomdaily-d7h",
+   "pitchroomdaily"
+  ],
+  "channels": [
+   "pitchroomdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-got-the-deal",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-got-the-deal.mp4",
+  "caption": "This is the second they will never forget.\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "Their faces when they got the deal 🥹",
+  "hook": "Their faces when they got the *deal* 🥹",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:56+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "dealdeskdaily-w9c",
+   "dealdeskdaily"
+  ],
+  "channels": [
+   "dealdeskdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-mascot",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-mascot.mp4",
+  "caption": "Best entrance ever or too much?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "A giant parrot crashed their pitch 😭",
+  "hook": "A giant *parrot* crashed their pitch 😭",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:57+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "pitchroomdaily-d7h",
+   "pitchroomdaily"
+  ],
+  "channels": [
+   "pitchroomdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-rich-richer",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-rich-richer.mp4",
+  "caption": "For decades only the wealthy could see this.\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "\"The rich keep getting richer\" 🤫",
+  "hook": "\"The *rich* keep getting richer\" 🤫",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:57+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "dealdeskdaily-w9c",
+   "dealdeskdaily"
+  ],
+  "channels": [
+   "dealdeskdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-fighting",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-fighting.mp4",
+  "caption": "\"She wasn't talking to you!\" Whose side are you on?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "Investors started fighting over this app 😭",
+  "hook": "Investors started *fighting* over this app 😭",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:57+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "pitchroomdaily-d7h",
+   "pitchroomdaily"
+  ],
+  "channels": [
+   "pitchroomdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-250k-story",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-250k-story.mp4",
+  "caption": "From \"little teenagers\" to a deal. Which moment was the best?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "How 3 founders got $250K in one room 🤯",
+  "hook": "How 3 founders got *$250K* in one room 🤯",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:57+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "dealdeskdaily-w9c",
+   "dealdeskdaily"
+  ],
+  "channels": [
+   "dealdeskdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "parrot-how-money",
+  "campaign": "parrot-finance",
+  "file": "work/recipes/parrot-how-money.mp4",
+  "caption": "Would you pay a monthly fee for this?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
+  "title": "25,000 users. So how do they make money? 🤔",
+  "hook": "25,000 users. So how do they make *money*? 🤔",
+  "hook_style": "recipe",
+  "source": "work/parrot/source_syBO69j5SjI.mp4",
+  "created": "2027-01-01T09:57+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "pitchroomdaily-d7h",
+   "pitchroomdaily"
+  ],
+  "channels": [
+   "pitchroomdaily"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-eclipse-love",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-eclipse-love.mp4",
+  "caption": "She asked one question and got the saddest love story. Would you wait that long for someone?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "\"Mama, where does the eclipse come from?\" 🥺 | PSYOPANIME NEWS NETWORK",
+  "hook": "Mama, where does the *eclipse* come from? 🥺",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_3_Barry.mp4",
+  "created": "2027-01-01T09:57+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "90sovaarchive"
+  ],
+  "channels": [
+   "90sovaarchive"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-weather-no-filter",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-weather-no-filter.mp4",
+  "caption": "Barry with the weather. Would you watch the news if it was like this?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "This anime weather man has NO filter 😭 | PSYOPANIME NEWS NETWORK",
+  "hook": "The anime *weather man* has NO filter 😭",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_1_Barry.mp4",
+  "created": "2027-01-01T09:57+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "retroanimedispatchhq"
+  ],
+  "channels": [
+   "retroanimedispatchhq"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-europe-no-ac",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-europe-no-ac.mp4",
+  "caption": "AC on or AC off? Tell me where you live.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "Europe in summer without AC 😭 | PSYOPANIME NEWS NETWORK",
+  "hook": "Europe in summer without *AC* 😭",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_1_Barry.mp4",
+  "created": "2027-01-01T09:57+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "90sovaarchive"
+  ],
+  "channels": [
+   "90sovaarchive"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-refuse-ac",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-refuse-ac.mp4",
+  "caption": "Who in your family is this?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "POV: you refuse to turn on the AC 😭 | PSYOPANIME NEWS NETWORK",
+  "hook": "POV: you refuse to turn on the *AC* 😭",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_1_Barry.mp4",
+  "created": "2027-01-01T09:57+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "retroanimedispatchhq"
+  ],
+  "channels": [
+   "retroanimedispatchhq"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-breeze",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-breeze.mp4",
+  "caption": "This scene had no right to go this hard. Are we still choosing the right thing?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "When even the air has to be earned 🥀 | PSYOPANIME NEWS NETWORK",
+  "hook": "When even the *air* has to be earned 🥀",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_1_Barry.mp4",
+  "created": "2027-01-01T09:58+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "90sovaarchive"
+  ],
+  "channels": [
+   "90sovaarchive"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-ac-crime",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-ac-crime.mp4",
+  "caption": "Wait for the other side of the world.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "\"Air conditioning is a crime\" 💀 | PSYOPANIME NEWS NETWORK",
+  "hook": "\"Air conditioning is a *CRIME*\" 💀",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_1_Barry.mp4",
+  "created": "2027-01-01T09:58+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "retroanimedispatchhq"
+  ],
+  "channels": [
+   "retroanimedispatchhq"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-goddamn-hot",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-goddamn-hot.mp4",
+  "caption": "No words needed. Which one is you in summer?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "How Europe is handling the heat 😭 | PSYOPANIME NEWS NETWORK",
+  "hook": "How Europe is handling the *heat* 😭",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_2_Barry.mp4",
+  "created": "2027-01-01T09:58+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "90sovaarchive"
+  ],
+  "channels": [
+   "90sovaarchive"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-wildfire",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-wildfire.mp4",
+  "caption": "Somebody drew the news like this. Pause it anywhere.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "The news, but it is a 90s anime 🔥 | PSYOPANIME NEWS NETWORK",
+  "hook": "The most *beautiful* sad news ever drawn 🔥",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_2_Barry.mp4",
+  "created": "2027-01-01T09:58+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "retroanimedispatchhq"
+  ],
+  "channels": [
+   "retroanimedispatchhq"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-games-were-home",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-games-were-home.mp4",
+  "caption": "Heroes, villains, cheat codes, secret endings. Which game was your escape?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "School was hell, games were home 🎮 | PSYOPANIME",
+  "hook": "School was hell *games* were home 🎮",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/Asmongold_1.mp4",
+  "created": "2027-01-01T09:58+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "90sovaarchive"
+  ],
+  "channels": [
+   "90sovaarchive"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-ten-out-of-ten",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-ten-out-of-ten.mp4",
+  "caption": "We all trusted a score once. Which game did that to you?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "He saved 3 months for a 10/10 game 😭 | PSYOPQUEEN by PSYOPANIME",
+  "hook": "He saved *3 months* for a 10/10 game 😭",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/Asmongold_1.mp4",
+  "created": "2027-01-01T09:58+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "retroanimedispatchhq"
+  ],
+  "channels": [
+   "retroanimedispatchhq"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-what-fighting-for",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-what-fighting-for.mp4",
+  "caption": "No gameplay, no story, no heroes. Be honest: which game is this about?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "Modern games in one anime scene 😭 | PSYOPANIME",
+  "hook": "Modern games in *one* anime scene 😭",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/Asmongold_1.mp4",
+  "created": "2027-01-01T09:58+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "90sovaarchive"
+  ],
+  "channels": [
+   "90sovaarchive"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-halo",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-halo.mp4",
+  "caption": "\"John, you made it.\" If you know, you know.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "Halo fans are NOT ready for this 💔 | PSYOPANIME NEWS NETWORK",
+  "hook": "Halo fans are NOT ready for *this* 💔",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_3_Asmongold2.mp4",
+  "created": "2027-01-01T09:58+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "retroanimedispatchhq"
+  ],
+  "channels": [
+   "retroanimedispatchhq"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-asmon-vs-hasan",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-asmon-vs-hasan.mp4",
+  "caption": "Who wins this one?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "Asmongold vs Hasan, but it is a 90s anime 🔥 | PSYOPANIME NEWS NETWORK",
+  "hook": "Asmongold vs Hasan but it's *90s anime* 🔥",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_3_Asmongold2.mp4",
+  "created": "2027-01-01T09:58+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "90sovaarchive"
+  ],
+  "channels": [
+   "90sovaarchive"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-enemy-friend",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-enemy-friend.mp4",
+  "caption": "Streamer beef, but drawn like 1994. Rate the fight from 1 to 10.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "\"The enemy of my enemy is my friend\" ⚔️ | PSYOPANIME NEWS NETWORK",
+  "hook": "\"The enemy of my enemy is my *friend*\" ⚔️",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_3_Asmongold2.mp4",
+  "created": "2027-01-01T10:00+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "retroanimedispatchhq"
+  ],
+  "channels": [
+   "retroanimedispatchhq"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-orc-future",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-orc-future.mp4",
+  "caption": "\"I am just the messenger.\" What do you think he saw?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "The orc asked to see the future of his game 😭 | PSYOPANIME",
+  "hook": "He asked to see the *future* of his game 😭",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/Gaming.mp4",
+  "created": "2027-01-01T10:00+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "90sovaarchive"
+  ],
+  "channels": [
+   "90sovaarchive"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-client-meeting",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-client-meeting.mp4",
+  "caption": "\"We made a few visual upgrades.\" Tag the designer who needs a hug.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "Every designer after the client meeting 😭 | PSYOPANIME",
+  "hook": "Every designer after the *client meeting* 😭",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/Gaming.mp4",
+  "created": "2027-01-01T10:00+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "retroanimedispatchhq"
+  ],
+  "channels": [
+   "retroanimedispatchhq"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-meme-army",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-meme-army.mp4",
+  "caption": "If you survived those lobbies, you are a veteran.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "Their secret weapon? Call of Duty lobbies 💀 | WORLD WAR 3 by PSYOPANIME",
+  "hook": "Their secret weapon? *Call of Duty* lobbies 💀",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/WW3meme.mov",
+  "created": "2027-01-01T10:00+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "90sovaarchive"
+  ],
+  "channels": [
+   "90sovaarchive"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-send-the-memes",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-send-the-memes.mp4",
+  "caption": "Nobody was ready for meme warfare.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "\"Send the memes\" 💀 | WORLD WAR 3 by PSYOPANIME",
+  "hook": "The war was almost over then came the *memes* 💀",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/WW3meme.mov",
+  "created": "2027-01-01T10:00+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "retroanimedispatchhq"
+  ],
+  "channels": [
+   "retroanimedispatchhq"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-school-trip",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-school-trip.mp4",
+  "caption": "\"Stay close, you don't want to get lost here.\"\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "Something is wrong with this school trip 👁️ | PSYOPANIME NEWS NETWORK",
+  "hook": "Something is *wrong* with this school trip 👁️",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_3_smithsonian.mp4",
+  "created": "2027-01-01T10:00+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "90sovaarchive"
+  ],
+  "channels": [
+   "90sovaarchive"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-news-intro",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-news-intro.mp4",
+  "caption": "Where do you get your news?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "If the news was a 90s anime 📺 | PSYOPANIME NEWS NETWORK",
+  "hook": "If the *news* was a 90s anime 📺",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_1_Mamdani.mp4",
+  "created": "2027-01-01T10:00+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "retroanimedispatchhq"
+  ],
+  "channels": [
+   "retroanimedispatchhq"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-halo-goodbye",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-halo-goodbye.mp4",
+  "caption": "We were not ready the first time either. Which game death hurt you the most?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "Not Cortana again 😭 | PSYOPANIME NEWS NETWORK",
+  "hook": "Not *Cortana* again 😭",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_3_Asmongold2.mp4",
+  "created": "2027-01-01T10:00+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "90sovaarchive"
+  ],
+  "channels": [
+   "90sovaarchive"
+  ],
+  "owner_yes": true,
+  "uploaded": true
+ },
+ {
+  "id": "anime-hard-life",
+  "campaign": "psyopanime",
+  "file": "work/recipes/anime-hard-life.mp4",
+  "caption": "\"What an unfair world.\" Said from a 2.7 million dollar house.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
+  "title": "Rich people explaining how hard life is 😭 | PSYOPANIME NEWS NETWORK",
+  "hook": "Rich people explaining how *hard* life is 😭",
+  "hook_style": "recipe",
+  "source": "work/psyopanime/source/PNN_1_Piker.mp4",
+  "created": "2027-01-01T10:00+00:00",
+  "status": "ready",
+  "note": "passed the strict look, goes out without asking, waits for the brand",
+  "pages": [
+   "retroanimedispatchhq"
+  ],
+  "channels": [
+   "retroanimedispatchhq"
+  ],
+  "owner_yes": true,
+  "uploaded": true
  }
 ]

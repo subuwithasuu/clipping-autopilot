@@ -1,0 +1,129 @@
+id: parrot-ten-percent
+campaign: parrot-finance
+title: They asked for 2.5%, then came this offer 💀
+caption: 'Four times more. Would you take it?
+
+
+  Link in bio to download Parrot
+
+  @ParrotFinance @Parrot_Finance1
+
+
+  #ParrotPartner'
+headline:
+- They asked for *2.5%*
+- then came this offer 💀
+plain: true
+tall: 1180
+pic_y: 380
+head_y: 225
+caps_y: 1370
+shots:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 25.9
+  out: 26.733
+  zoom: 1.2587
+  x: 0.4475
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 26.733
+  out: 28.1
+  zoom: 1.2587
+  x: 0.4391
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 28.1
+  out: 30.9
+  zoom: 1.2587
+  x: 0.5592
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 30.9
+  out: 31.3
+  zoom: 1.2587
+  x: 0.4865
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 527.3
+  out: 529.033
+  zoom: 1.2587
+  x: 0.4898
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 529.033
+  out: 530.9
+  zoom: 1.2587
+  x: 0.4932
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 530.9
+  out: 533.7
+  zoom: 1.2587
+  x: 0.8892
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 533.7
+  out: 536.3
+  zoom: 1.2587
+  x: 0.434
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 536.3
+  out: 538.133
+  zoom: 1.2587
+  x: 0.1091
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 538.133
+  out: 539.633
+  zoom: 1.2587
+  x: 0.4797
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 539.633
+  out: 544.0
+  zoom: 1.2587
+  x: 0.6354
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 544.0
+  out: 544.7
+  zoom: 1.2587
+  x: 0.3748
+  y: 0.0
+  sync: true
+voice:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 25.9
+  out: 31.3
+  at: 0.0
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 527.3
+  out: 544.7
+  at: 5.4
+notes:
+- at: 19.6
+  until: 22.8
+  text: would you take it? 👇
+  y: 1265
+  size: 78
+- at: 0
+  until: 22.8
+  text: Download Parrot on iOS & Android
+  y: 1632
+  size: 50
+  color:
+  - 215
+  - 240
+  - 140

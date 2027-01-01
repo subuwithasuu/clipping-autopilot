@@ -1,11 +1,11 @@
 name: Format study
 # Every day: which Shorts and Reels win in the subject of each campaign, taken apart by Gemini -> state/format_study.json and state/formats/*-study.md (scripts/format_study.py). Official APIs only.
+# Started once a day by tick.yml, because GitHub's own timer forgot it on 1 Jan 2027.
 on:
   workflow_dispatch:
     inputs:
       watch: {description: "Films to watch per campaign", default: "3"}
       campaign: {description: "only this campaign (empty = all)", default: ""}
-  schedule: [{cron: "20 8 * * *"}]          # after 08:00 UTC the free limits of Google and YouTube are new again
 permissions:
   contents: write
 concurrency: {group: format-study, cancel-in-progress: false}

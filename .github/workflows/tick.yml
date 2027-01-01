@@ -38,4 +38,13 @@ jobs:
           a=$(age research.yml); [ "$dow" = 7 ] && [ "$(date -u +%H)" -ge 9 ] && [ "$a" -ge 8640 ] && start research.yml "$a"
           # reels a brand has approved: one mail to the owner per campaign, yes or no
           pip install -q PyYAML && python scripts/owner_yes.py unasked | while read -r c ids; do [ -z "$c" ] || gh workflow run recipe-reels.yml -R "$REPO" -f campaign="$c" -f ids="$ids"; done
+          # the daily jobs of the free models, whose day begins at 08:00 UTC: new reels for the campaign that runs out first, then the two studies. One run at a time
+          since8=$(( ($(date -u +%-H) * 60 + $(date -u +%-M) + 960) % 1440 ))
+          busy() { [ "$(gh run list -R "$REPO" -w "$1" -L 5 --json status -q 'map(select(.status != "completed")) | length')" != 0 ]; }
+          pip install -q PyYAML Pillow
+          if ! busy recipe-reels.yml; then c=$(python scripts/recipe_director.py --next || true); [ -z "$c" ] || { echo "new reels for $c"; gh workflow run recipe-reels.yml -R "$REPO" -f campaign="$c"; }; fi
+          a=$(age format-study.yml);  [ "$since8" -ge 45 ]  && [ "$a" -gt "$since8" ] && start format-study.yml "$a"
+          a=$(age account-study.yml); [ "$since8" -ge 105 ] && [ "$a" -gt "$since8" ] && start account-study.yml "$a"
+          # a campaign the owner has just joined
+          n=$(python scripts/new_campaign.py todo || true); if [ -n "$n" ] && ! busy new-campaign.yml; then start new-campaign.yml 0; fi
           echo done

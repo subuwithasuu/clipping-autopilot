@@ -1,0 +1,99 @@
+id: parrot-lit-up
+campaign: parrot-finance
+title: One number and this investor lit up 😂
+caption: '"She''s speaking my language!" Which number was it?
+
+
+  Link in bio to download Parrot
+
+  @ParrotFinance @Parrot_Finance1
+
+
+  #ParrotPartner'
+headline:
+- One number and this
+- investor *lit up* 😂
+plain: true
+tall: 1180
+pic_y: 380
+head_y: 225
+caps_y: 1370
+shots:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 276.2
+  out: 278.133
+  zoom: 1.2587
+  x: 0.5795
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 278.133
+  out: 280.633
+  zoom: 1.2587
+  x: 0.9467
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 280.633
+  out: 285.9
+  zoom: 1.2587
+  x: 0.5102
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 285.9
+  out: 287.467
+  zoom: 1.2587
+  x: 0.5795
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 287.467
+  out: 289.1
+  zoom: 1.2587
+  x: 0.1565
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 289.1
+  out: 291.767
+  zoom: 1.2587
+  x: 0.5643
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 291.767
+  out: 293.433
+  zoom: 1.2587
+  x: 0.4797
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 293.433
+  out: 299.833
+  zoom: 1.2587
+  x: 0.5085
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 299.833
+  out: 300.4
+  zoom: 1.2587
+  x: 0.4645
+  y: 0.0
+  sync: true
+voice:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 276.2
+  out: 300.4
+  at: 0.0
+notes:
+- at: 0
+  until: 24.2
+  text: Download Parrot on iOS & Android
+  y: 1632
+  size: 50
+  color:
+  - 215
+  - 240
+  - 140

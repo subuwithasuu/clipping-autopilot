@@ -1,12 +1,12 @@
 name: New reels in the winners' form
-# Every day right after the free quota starts anew (08:00 UTC) and before the studies, because writing and judging need the 20 good answers of the day. Without the Mac: catalogue of the films, orders, building, a strict look, then the question to the owner by mail.
+# Started by tick.yml for the campaign whose reels run out first (recipe_director.py --next), each campaign once a day, from 08:00 UTC: then the free models have their 20 good answers again. GitHub's own timer forgot this on 1 Jan 2027.
+# Without the Mac: catalogue of the films, orders, building, a strict look, then the queue
 on:
-  schedule: [{cron: "4 8 * * *"}]
   workflow_dispatch:
     inputs:
       campaign: {description: "campaign", default: "boxabl"}
-      make: {description: "orders to write", default: "6"}
-      keep: {description: "reels to keep", default: "3"}
+      make: {description: "orders to write", default: "8"}
+      keep: {description: "reels to keep", default: "5"}
       ids: {description: "only ask about these finished orders (built when needed)", default: ""}
       ask: {description: "no = a trial: keep the films as a download, no mail to the owner", default: "yes"}
 permissions: {contents: write, issues: write}
@@ -23,8 +23,8 @@ jobs:
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       C: ${{ inputs.campaign || 'boxabl' }}
       IDS: ${{ inputs.ids }}
-      MAKE: ${{ inputs.make || '6' }}
-      KEEP: ${{ inputs.keep || '3' }}
+      MAKE: ${{ inputs.make || '8' }}
+      KEEP: ${{ inputs.keep || '5' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -36,12 +36,12 @@ jobs:
         run: |
           cat > save.sh <<'X'
           git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add state/shots state/post_queue.json state/draft_queue.json campaigns/*/reels state/previews; [ -f state/reel_asks.json ] && git add state/reel_asks.json
+          git add state/shots state/post_queue.json state/draft_queue.json campaigns/*/reels state/previews; [ -f state/reel_tries.json ] && git add state/reel_tries.json; [ -f state/reel_asks.json ] && git add state/reel_asks.json
           git diff --cached --quiet || { git commit -qm "Film catalogue; new reels: $(grep -c . work/new_reels.txt || true)"; bash scripts/push.sh; }
           X
       - name: Catalogue of up to two new films
         run: |
-          gh release view sources --json assets -q '.assets[].name' | grep "^${C}__.*\.mp4$" | sed "s/^${C}__//; s/\.mp4$//" | while read -r v; do [ -f "state/shots/${C}__$v.json" ] || echo "$v"; done | head -2 | xargs -r python scripts/shot_list.py "$C" || true
+          { gh release view sources --json assets -q '.assets[].name' | grep "^${C}__.*\.mp4$" | sed "s/^${C}__//; s/\.mp4$//"; python scripts/sources.py films "$C"; } | sort -u | while read -r v; do [ -f "state/shots/${C}__$v.json" ] || echo "$v"; done | head -2 | xargs -r python scripts/shot_list.py "$C" || true
       - name: Orders, building, strict look
         run: |
           if [ -n "$IDS" ]; then have=$(gh release view clips --json assets -q '.assets[].name'); for i in $IDS; do echo "$have" | grep -qx "$i.mp4" || python scripts/recipe_reel.py "campaigns/$C/reels/$i.yaml"; done; mkdir -p work; echo "$IDS" | tr ' ' '\n' > work/new_reels.txt

@@ -1,0 +1,139 @@
+id: anime-goddamn-hot
+campaign: psyopanime
+title: How Europe is handling the heat 😭 | PSYOPANIME NEWS NETWORK
+caption: 'No words needed. Which one is you in summer?
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- How Europe is
+- handling the *heat* 😭
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime_news_network.png
+  wide: 250
+  x: 165.0
+  y: 428.25
+shots:
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 0.5
+  out: 2.917
+  zoom: 1.6095
+  x: 0.4722
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 2.917
+  out: 6.625
+  zoom: 1.6095
+  x: 0.5708
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 6.625
+  out: 10.542
+  zoom: 1.6095
+  x: 0.4153
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 10.542
+  out: 15.208
+  zoom: 1.6095
+  x: 0.6457
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 15.208
+  out: 15.917
+  zoom: 1.6095
+  x: 0.4875
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 15.917
+  out: 16.833
+  zoom: 1.6095
+  x: 0.7165
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 16.833
+  out: 21.167
+  zoom: 1.6095
+  x: 0.239
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 21.167
+  out: 22.625
+  zoom: 1.6095
+  x: 0.4264
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 22.625
+  out: 25.292
+  zoom: 1.6095
+  x: 0.3307
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 25.292
+  out: 29.583
+  zoom: 1.6095
+  x: 0.4459
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 29.583
+  out: 30.667
+  zoom: 1.6095
+  x: 0.475
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 30.667
+  out: 34.6
+  zoom: 1.6095
+  x: 0.3265
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 0.5
+  out: 34.6
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.17
+  until: 2.5
+  text: It's Barry with
+  y: 1429
+  size: 66
+- at: 0.17
+  until: 2.5
+  text: the weather!
+  y: 1511
+  size: 66
+- at: 4.83
+  until: 6.5
+  text: goddamn, its hot!
+  y: 1470
+  size: 66
+- at: 6.5
+  until: 10.17
+  text: Lets see how Europe
+  y: 1429
+  size: 66
+- at: 6.5
+  until: 10.17
+  text: is handling the heat!
+  y: 1511
+  size: 66

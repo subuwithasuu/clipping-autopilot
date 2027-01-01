@@ -38,6 +38,7 @@ import owner_yes
 
 ROOT = Path(__file__).resolve().parent.parent
 STATE = ROOT / "state"
+PER_ROUND = 12      # drafts sent in one go, about 30 s each: the server gives this step 15 minutes, and the posts wait behind it
 # CR_PROFILE_DIR / CR_CHANNEL let the same helper run on a Linux server (Oracle) with its own logged-in profile; CR_CHANNEL="" = bundled Chromium
 PROFILE = Path(os.environ.get("CR_PROFILE_DIR") or Path.home() / "Library" / "Application Support" / "ClippingAutopilot" / "chrome-cr")
 DEBUG = ROOT / "data" / "cr_debug"            # pictures of the owner's pages: private, state/ is pushed to a public repo
@@ -583,6 +584,8 @@ def cmd_drafts(headless: bool) -> int:
                 elif "reject" in d.get("status", "") or "change" in d.get("status", ""):
                     x["status"], x["feedback"] = ("rejected" if "reject" in d["status"] else "changes_requested"), (notes or [""])[-1][:300]
                 continue
+            if len(sent) >= PER_ROUND:
+                continue
             try:                                     # status "ready": upload as a new draft
                 if not (ROOT / x["file"]).exists() and x.get("uploaded"):    # cloud-made clip lives in release `clips`
                     wd = ROOT / "work" / "release"; wd.mkdir(parents=True, exist_ok=True)
@@ -666,14 +669,84 @@ RULES_SCHEMA = {"type": "OBJECT", "properties": {
                  "allowed_layouts", "face_min_share", "style_notes", "questions_for_owner"]}
 
 
+def write_rules(client, ask, url: str, real: dict, links: list[str], text: str = "") -> str:
+    """campaigns/<folder>/rules.yaml from what a brand says about its campaign. real = fact(), text = more words of its page. -> folder, "" when the model has no answer now."""
+    import sources
+    footage = [h for h in links if "drive.google.com/file/d/" in h or "/folders/" in h and sources.folder(h)]
+    links = links + [d for h in links if "/folders/" in h for d in sources.folder(h, "doc")][:5]                    # the brief often lies in that folder
+    text = f"{real['name']}\n{real['rules']}\n\n{text}"
+    docs_text = ""                       # briefs in public Google Docs often hold the rules + source videos
+    for h in links:
+        m = re.search(r"docs\.google\.com/document/d/([\w-]+)", h)
+        if m:
+            try:
+                import urllib.request
+                with urllib.request.urlopen(f"https://docs.google.com/document/d/{m.group(1)}/export?format=txt",
+                                            timeout=30) as resp:
+                    docs_text += "\n--- BRIEF DOC ---\n" + resp.read().decode("utf-8", "replace")[:12000]
+            except Exception as e:  # noqa: BLE001
+                log(f"brief doc not readable: {e}")
+    r = ask(client, f"""This is the page of a Content Rewards clipping campaign the owner just joined. Fill the
+fields for our clipping pipeline (we clip their long-form videos into short vertical clips for Instagram Reels,
+Facebook Reels and YouTube Shorts; TikTok is impossible for us). Use ONLY what the page says; quote the exact text
+that allows clipping in authorising_text; put anything unclear in questions_for_owner. folder = short lowercase
+slug (e.g. jason-wojo). allowed_layouts: drop split unless required; drop graphic_full/kinetic_text if the brief
+demands the person/product on screen all the time; face_min_share 0.55 default, higher if they want the
+person/product visible. video_list = source video links the page gives (only those).
+Source videos are often listed in the brief doc: put every YouTube link there in video_list (not docs, not
+frame.io/drive folders; list those in provided_files instead).
+PAGE TEXT: {text}
+LINKS ON PAGE: {links[:60]}
+{docs_text}""", RULES_SCHEMA)
+    if not r:
+        return ""
+    r["provided_files"] = list(dict.fromkeys([*r["provided_files"], *footage]))              # the brand's own footage never depends on what the model noticed
+    if real["pay"]:                      # money and conditions come from the site, never from the model
+        r |= {"name": real["name"], "platforms_allowed": list(real["pay"]), "rate_per_1k_usd": max(p[0] for p in real["pay"].values()), "min_payout_usd": min(p[1] for p in real["pay"].values()),
+              "max_payout_per_clip_usd": max(p[2] for p in real["pay"].values()), "budget_total_usd": real["budget"], "budget_left_usd": round(real["budget"] - real["spent"]), "drafts_need_preapproval": real["draft_first"]}
+    folder = re.sub(r"[^a-z0-9-]+", "-", r["folder"].lower()).strip("-")[:40] or "campaign"
+    d = ROOT / "campaigns" / folder
+    if (d / "rules.yaml").exists():
+        folder += "-2"; d = ROOT / "campaigns" / folder
+    d.mkdir(parents=True, exist_ok=True)
+    rules = {
+        "campaign": {"name": r["name"], "url": url, "joined_on": datetime.now().strftime("%Y-%m-%d"),
+                     "approved_by_owner": True, "topics": real["topics"], "created_by": "cr_helper rules (Gemini) - check once"},
+        "creator": {"name": r["creator_name"], "about": r["creator_about"], "names": r["names"]},
+        "format": {"allowed_layouts": r["allowed_layouts"], "face_min_share": r["face_min_share"],
+                   "notes": r["style_notes"]},
+        "payout": {"rate_per_1k_views_usd": r["rate_per_1k_usd"], "budget_total_usd": r.get("budget_total_usd"),
+                   "budget_left_usd": r.get("budget_left_usd"), "min_payout_usd": r.get("min_payout_usd"),
+                   "max_payout_per_clip_usd": r.get("max_payout_per_clip_usd"),
+                   "pays_countries": r.get("pays_countries", [])},
+        "sources": {"video_list": r["video_list"], "provided_files": r["provided_files"],
+                    "authorising_text": r["authorising_text"]},
+        "platforms_allowed": r["platforms_allowed"],
+        "workflow": {"drafts_need_preapproval": r["drafts_need_preapproval"], "submit_link_after_posting": True},
+        "audience": {"target": "US / tier-1 viewers"},
+        "clip": {"min_seconds": r["min_seconds"] or 15, "max_seconds": r["max_seconds"] or 90,
+                 "required_mentions": r["required_mentions"], "required_hashtags": r["required_hashtags"],
+                 "caption_style": r["caption_rules"], "banned_styles": r["banned_styles"],
+                 "hook_styles_allowed": ["cold_open", "bold_line", "open_loop"]},
+        "questions_for_owner": r["questions_for_owner"]}
+    (d / "rules.yaml").write_text(yaml.safe_dump(rules, sort_keys=False, allow_unicode=True, width=110))
+    (d / "posted.csv").write_text((ROOT / "campaigns" / "_template" / "posted.csv").read_text())
+    if not r["video_list"] and not r["provided_files"]:
+        rules["status"] = "paused"
+        (d / "rules.yaml").write_text(yaml.safe_dump(rules, sort_keys=False, allow_unicode=True, width=110))
+    return folder
+
+
 def cmd_rules(headless: bool) -> int:
-    """Joined campaigns without campaigns/<folder>/rules.yaml: read the campaign page, Gemini writes the rules.
-    The owner joining = approval (owner rule 2026-11-28), so production starts on the next Mac-helper run."""
+    """Joined campaigns without campaigns/<folder>/rules.yaml. With the model's key (the Mac): read the campaign page, Gemini writes the rules. The server has no key: it leaves the brand's own facts in
+    state/new_campaigns/<id>.json, and GitHub goes on from there (scripts/new_campaign.py). Never the text of a page the owner is signed in to: the repository is public.
+    The owner joining = approval (owner rule 2026-11-28), so production starts by itself."""
     import yaml
-    sys.path.insert(0, str(ROOT / "pipeline"))
-    from pick_moments import ask
-    from google import genai
-    known = set()
+    key = os.environ.get("GEMINI_API_KEY"); wait = STATE / "new_campaigns"; known = {f.stem for f in wait.glob("*.json")}
+    if key:
+        sys.path.insert(0, str(ROOT / "pipeline"))
+        from pick_moments import ask
+        from google import genai
     for f in (ROOT / "campaigns").glob("*/rules.yaml"):
         known.add(((yaml.safe_load(f.read_text()) or {}).get("campaign") or {}).get("url", "").rstrip("/").split("/")[-1])
     from playwright.sync_api import sync_playwright
@@ -686,9 +759,13 @@ def cmd_rules(headless: bool) -> int:
         new = [c for c in joined_now(page) if c["id"] not in known]
         if not new:
             ctx.close(); log("0 new campaign(s) set up"); return 0
-        client = genai.Client(api_key=__import__("os").environ["GEMINI_API_KEY"])
+        client = genai.Client(api_key=key) if key else None
+        found = lambda us: list(dict.fromkeys(h for h in us if re.search(r"youtu|twitch\.tv|rumble\.com|archive\.org|drive\.google|dropbox|docs\.google", h)))
         for c in new[:3]:
-            url, real = f"{BASE}/c/campaigns/{c['id']}", fact(c)
+            url, real = f"{BASE}/c/campaigns/{c['id']}", fact(c); refs = [m.get("url") or "" for m in c["configuration"].get("referenceMaterial") or []]
+            if not key:
+                wait.mkdir(parents=True, exist_ok=True); (wait / f"{c['id']}.json").write_text(json.dumps({"url": url, "real": real, "links": found([*refs, *re.findall(r"https?://[^\s\"'<>)\]]+", real["rules"])])}, indent=1, ensure_ascii=False))
+                log(f"new campaign: {real['name']}, GitHub goes on with it"); made += 1; continue
             page.goto(url, wait_until="domcontentloaded")
             human_pause(4, 6)
             for b in page.get_by_text(re.compile(r"^show more$", re.I)).all()[:3]:
@@ -696,71 +773,8 @@ def cmd_rules(headless: bool) -> int:
                     b.click(); human_pause(1, 2)
                 except Exception:  # noqa: BLE001
                     pass
-            text = real["rules"] + "\n\n" + page.locator("main").last.inner_text()[:15000]
-            links = [h for h in dict.fromkeys([m.get("url") or "" for m in c["configuration"].get("referenceMaterial") or []] + page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)"))
-                     if re.search(r"youtu|twitch\.tv|rumble\.com|archive\.org|drive\.google|dropbox|docs\.google", h)]
-            import sources
-            footage = [h for h in links if "drive.google.com/file/d/" in h or "/folders/" in h and sources.folder(h)]
-            links += [d for h in links if "/folders/" in h for d in sources.folder(h, "doc")][:5]                    # the brief often lies in that folder
-            docs_text = ""                       # briefs in public Google Docs often hold the rules + source videos
-            for h in links:
-                m = re.search(r"docs\.google\.com/document/d/([\w-]+)", h)
-                if m:
-                    try:
-                        import urllib.request
-                        with urllib.request.urlopen(f"https://docs.google.com/document/d/{m.group(1)}/export?format=txt",
-                                                    timeout=30) as resp:
-                            docs_text += "\n--- BRIEF DOC ---\n" + resp.read().decode("utf-8", "replace")[:12000]
-                    except Exception as e:  # noqa: BLE001
-                        log(f"brief doc not readable: {e}")
-            r = ask(client, f"""This is the page of a Content Rewards clipping campaign the owner just joined. Fill the
-fields for our clipping pipeline (we clip their long-form videos into short vertical clips for Instagram Reels,
-Facebook Reels and YouTube Shorts; TikTok is impossible for us). Use ONLY what the page says; quote the exact text
-that allows clipping in authorising_text; put anything unclear in questions_for_owner. folder = short lowercase
-slug (e.g. jason-wojo). allowed_layouts: drop split unless required; drop graphic_full/kinetic_text if the brief
-demands the person/product on screen all the time; face_min_share 0.55 default, higher if they want the
-person/product visible. video_list = source video links the page gives (only those).
-Source videos are often listed in the brief doc: put every YouTube link there in video_list (not docs, not
-frame.io/drive folders; list those in provided_files instead).
-PAGE TEXT: {text}
-LINKS ON PAGE: {links[:60]}
-{docs_text}""", RULES_SCHEMA)
-            r["provided_files"] = list(dict.fromkeys([*r["provided_files"], *footage]))              # the brand's own footage never depends on what the model noticed
-            if real["pay"]:                      # money and conditions come from the site, never from the model
-                r |= {"name": real["name"], "platforms_allowed": list(real["pay"]), "rate_per_1k_usd": max(p[0] for p in real["pay"].values()), "min_payout_usd": min(p[1] for p in real["pay"].values()),
-                      "max_payout_per_clip_usd": max(p[2] for p in real["pay"].values()), "budget_total_usd": real["budget"], "budget_left_usd": round(real["budget"] - real["spent"]), "drafts_need_preapproval": real["draft_first"]}
-            folder = re.sub(r"[^a-z0-9-]+", "-", r["folder"].lower()).strip("-")[:40] or "campaign"
-            d = ROOT / "campaigns" / folder
-            if (d / "rules.yaml").exists():
-                folder += "-2"; d = ROOT / "campaigns" / folder
-            d.mkdir(parents=True, exist_ok=True)
-            rules = {
-                "campaign": {"name": r["name"], "url": url, "joined_on": datetime.now().strftime("%Y-%m-%d"),
-                             "approved_by_owner": True, "topics": real["topics"], "created_by": "cr_helper rules (Gemini) - check once"},
-                "creator": {"name": r["creator_name"], "about": r["creator_about"], "names": r["names"]},
-                "format": {"allowed_layouts": r["allowed_layouts"], "face_min_share": r["face_min_share"],
-                           "notes": r["style_notes"]},
-                "payout": {"rate_per_1k_views_usd": r["rate_per_1k_usd"], "budget_total_usd": r.get("budget_total_usd"),
-                           "budget_left_usd": r.get("budget_left_usd"), "min_payout_usd": r.get("min_payout_usd"),
-                           "max_payout_per_clip_usd": r.get("max_payout_per_clip_usd"),
-                           "pays_countries": r.get("pays_countries", [])},
-                "sources": {"video_list": r["video_list"], "provided_files": r["provided_files"],
-                            "authorising_text": r["authorising_text"]},
-                "platforms_allowed": r["platforms_allowed"],
-                "workflow": {"drafts_need_preapproval": r["drafts_need_preapproval"], "submit_link_after_posting": True},
-                "audience": {"target": "US / tier-1 viewers"},
-                "clip": {"min_seconds": r["min_seconds"] or 15, "max_seconds": r["max_seconds"] or 90,
-                         "required_mentions": r["required_mentions"], "required_hashtags": r["required_hashtags"],
-                         "caption_style": r["caption_rules"], "banned_styles": r["banned_styles"],
-                         "hook_styles_allowed": ["cold_open", "bold_line", "open_loop"]},
-                "questions_for_owner": r["questions_for_owner"]}
-            (d / "rules.yaml").write_text(yaml.safe_dump(rules, sort_keys=False, allow_unicode=True, width=110))
-            (d / "posted.csv").write_text((ROOT / "campaigns" / "_template" / "posted.csv").read_text())
-            if not r["video_list"] and not r["provided_files"]:
-                rules["status"] = "paused"
-                (d / "rules.yaml").write_text(yaml.safe_dump(rules, sort_keys=False, allow_unicode=True, width=110))
-            log(f"rules written: campaigns/{folder}/rules.yaml ({len(r['video_list'])} source videos)")
-            made += 1
+            links = found(refs + page.eval_on_selector_all("a[href]", "els => els.map(e => e.href)"))
+            made += bool(write_rules(client, ask, url, real, links, page.locator("main").last.inner_text()[:15000]))
         ctx.close()
     log(f"{made} new campaign(s) set up")
     return 0

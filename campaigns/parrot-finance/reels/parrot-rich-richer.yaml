@@ -1,0 +1,128 @@
+id: parrot-rich-richer
+campaign: parrot-finance
+title: '"The rich keep getting richer" 🤫'
+caption: 'For decades only the wealthy could see this.
+
+
+  Link in bio to download Parrot
+
+  @ParrotFinance @Parrot_Finance1
+
+
+  #ParrotPartner'
+headline:
+- '"The *rich* keep'
+- getting richer" 🤫
+plain: true
+tall: 1180
+pic_y: 380
+head_y: 225
+caps_y: 1370
+shots:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 73.2
+  out: 74.067
+  zoom: 1.2587
+  x: 0.5
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 74.067
+  out: 77.8
+  zoom: 1.2587
+  x: 0.1311
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 77.8
+  out: 79.95
+  zoom: 1.2587
+  x: 0.5203
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 103.0
+  out: 103.1
+  zoom: 1.2587
+  x: 0.4205
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 103.1
+  out: 104.533
+  zoom: 1.2587
+  x: 0.4729
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 104.533
+  out: 106.267
+  zoom: 1.2587
+  x: 0.4882
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 106.267
+  out: 108.3
+  zoom: 1.2587
+  x: 0.8773
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 114.2
+  out: 115.533
+  zoom: 1.2587
+  x: 0.4442
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 115.533
+  out: 117.033
+  zoom: 1.2587
+  x: 0.5
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 117.033
+  out: 119.367
+  zoom: 1.2587
+  x: 0.1125
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 119.367
+  out: 121.067
+  zoom: 1.2587
+  x: 0.4408
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 121.067
+  out: 123.9
+  zoom: 1.2587
+  x: 0.1108
+  y: 0.0
+  sync: true
+voice:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 73.2
+  out: 79.95
+  at: 0.0
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 103.0
+  out: 108.3
+  at: 6.75
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 114.2
+  out: 123.9
+  at: 12.05
+notes:
+- at: 0
+  until: 21.75
+  text: Download Parrot on iOS & Android
+  y: 1632
+  size: 50
+  color:
+  - 215
+  - 240
+  - 140

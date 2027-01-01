@@ -1,0 +1,153 @@
+id: anime-news-intro
+campaign: psyopanime
+title: If the news was a 90s anime 📺 | PSYOPANIME NEWS NETWORK
+caption: 'Where do you get your news?
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- If the *news* was
+- a 90s anime 📺
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime_news_network.png
+  wide: 250
+  x: 165.0
+  y: 428.25
+shots:
+- src: work/psyopanime/source/PNN_1_Mamdani.mp4
+  in: 0.3
+  out: 2.125
+  zoom: 1.6095
+  x: 0.5333
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Mamdani.mp4
+  in: 2.125
+  out: 4.25
+  zoom: 1.6095
+  x: 0.5958
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Mamdani.mp4
+  in: 4.25
+  out: 5.792
+  zoom: 1.6095
+  x: 0.4764
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Mamdani.mp4
+  in: 5.792
+  out: 9.375
+  zoom: 1.6095
+  x: 0.4167
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Mamdani.mp4
+  in: 9.375
+  out: 13.583
+  zoom: 1.6095
+  x: 0.4958
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Mamdani.mp4
+  in: 13.583
+  out: 14.625
+  zoom: 1.6095
+  x: 0.5028
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Mamdani.mp4
+  in: 14.625
+  out: 15.125
+  zoom: 1.6095
+  x: 0.4417
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Mamdani.mp4
+  in: 15.125
+  out: 18.125
+  zoom: 1.6095
+  x: 1.0
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Mamdani.mp4
+  in: 18.125
+  out: 22.4
+  zoom: 1.6095
+  x: 0.5069
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/PNN_1_Mamdani.mp4
+  in: 0.3
+  out: 22.4
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.03
+  until: 1.37
+  text: The flow of information
+  y: 1470
+  size: 66
+- at: 1.37
+  until: 3.7
+  text: is accelerating at an
+  y: 1429
+  size: 66
+- at: 1.37
+  until: 3.7
+  text: unprecedented rate.
+  y: 1511
+  size: 66
+- at: 4.7
+  until: 8.03
+  text: The world is changing
+  y: 1429
+  size: 66
+- at: 4.7
+  until: 8.03
+  text: faster than we can think.
+  y: 1511
+  size: 66
+- at: 9.7
+  until: 12.03
+  text: So let me ask you...
+  y: 1470
+  size: 66
+- at: 12.03
+  until: 13.7
+  text: Where do you
+  y: 1429
+  size: 66
+- at: 12.03
+  until: 13.7
+  text: get your news?
+  y: 1511
+  size: 66
+- at: 17.7
+  until: 20.03
+  text: Good evening,
+  y: 1429
+  size: 66
+- at: 17.7
+  until: 20.03
+  text: I'm Jinx Lee
+  y: 1511
+  size: 66
+- at: 20.03
+  until: 22.03
+  text: reporting live
+  y: 1429
+  size: 66
+- at: 20.03
+  until: 22.03
+  text: from New york.
+  y: 1511
+  size: 66

@@ -1,0 +1,184 @@
+id: parrot-fighting
+campaign: parrot-finance
+title: Investors started fighting over this app 😭
+caption: '"She wasn''t talking to you!" Whose side are you on?
+
+
+  Link in bio to download Parrot
+
+  @ParrotFinance @Parrot_Finance1
+
+
+  #ParrotPartner'
+headline:
+- Investors started *fighting*
+- over this app 😭
+plain: true
+tall: 1180
+pic_y: 380
+head_y: 225
+caps_y: 1370
+shots:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 545.9
+  out: 547.067
+  zoom: 1.2587
+  x: 0.4763
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 547.067
+  out: 548.533
+  zoom: 1.2587
+  x: 0.4611
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 548.533
+  out: 549.7
+  zoom: 1.2587
+  x: 0.3883
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 562.8
+  out: 563.733
+  zoom: 1.2587
+  x: 0.4712
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 563.733
+  out: 564.667
+  zoom: 1.2587
+  x: 0.4052
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 564.667
+  out: 565.933
+  zoom: 1.2587
+  x: 0.4746
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 565.933
+  out: 567.367
+  zoom: 1.2587
+  x: 0.5406
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 567.367
+  out: 568.5
+  zoom: 1.2587
+  x: 0.4272
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 568.5
+  out: 570.2
+  zoom: 1.2587
+  x: 0.4763
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 570.2
+  out: 571.0
+  zoom: 1.2587
+  x: 0.4865
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 595.0
+  out: 595.6
+  zoom: 1.2587
+  x: 0.5338
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 595.6
+  out: 597.6
+  zoom: 1.2587
+  x: 0.5169
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 597.6
+  out: 598.9
+  zoom: 1.2587
+  x: 0.5474
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 598.9
+  out: 599.7
+  zoom: 1.2587
+  x: 0.6963
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 599.7
+  out: 601.0
+  zoom: 1.2587
+  x: 0.5795
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 601.0
+  out: 602.267
+  zoom: 1.2587
+  x: 0.5677
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 602.267
+  out: 604.033
+  zoom: 1.2587
+  x: 0.5372
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 604.033
+  out: 604.667
+  zoom: 1.2587
+  x: 0.3832
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 604.667
+  out: 605.633
+  zoom: 1.2587
+  x: 0.6066
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 605.633
+  out: 606.2
+  zoom: 1.2587
+  x: 0.0076
+  y: 0.0
+  sync: true
+voice:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 545.9
+  out: 549.7
+  at: 0.0
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 562.8
+  out: 571.0
+  at: 3.8
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 595.0
+  out: 606.2
+  at: 12.0
+notes:
+- at: 0
+  until: 23.2
+  text: Download Parrot on iOS & Android
+  y: 1632
+  size: 50
+  color:
+  - 215
+  - 240
+  - 140

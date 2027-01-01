@@ -1,0 +1,208 @@
+id: anime-ac-crime
+campaign: psyopanime
+title: '"Air conditioning is a crime" 💀 | PSYOPANIME NEWS NETWORK'
+caption: 'Wait for the other side of the world.
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- '"Air conditioning'
+- is a *CRIME*" 💀
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+caps_y: 1490
+logo:
+  file: assets/brands/psyopanime_news_network.png
+  wide: 250
+  x: 165.0
+  y: 428.25
+shots:
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 111.3
+  out: 111.417
+  zoom: 1.7089
+  x: 0.3697
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 111.417
+  out: 112.417
+  zoom: 1.7089
+  x: 0.4566
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 112.417
+  out: 113.958
+  zoom: 1.7089
+  x: 0.4959
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 113.958
+  out: 114.792
+  zoom: 1.7089
+  x: 0.2923
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 114.792
+  out: 116.083
+  zoom: 1.7089
+  x: 0.4864
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 116.083
+  out: 116.875
+  zoom: 1.7089
+  x: 0.3357
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 116.875
+  out: 118.25
+  zoom: 1.7089
+  x: 0.3561
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 118.25
+  out: 118.792
+  zoom: 1.7089
+  x: 0.4851
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 118.792
+  out: 121.792
+  zoom: 1.7089
+  x: 0.329
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 121.792
+  out: 123.083
+  zoom: 1.7089
+  x: 0.4715
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 123.083
+  out: 127.917
+  zoom: 1.7089
+  x: 0.4403
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 127.917
+  out: 135.333
+  zoom: 1.7089
+  x: 0.3833
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 135.333
+  out: 140.875
+  zoom: 1.7089
+  x: 0.4729
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 140.875
+  out: 143.292
+  zoom: 1.7089
+  x: 0.4321
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 143.292
+  out: 148.875
+  zoom: 1.7089
+  x: 0.3819
+  y: 0.3125
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 148.875
+  out: 153.4
+  zoom: 1.7089
+  x: 0.481
+  y: 0.3125
+  sync: true
+voice:
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 111.3
+  out: 153.4
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.37
+  until: 2.7
+  text: Using air conditioning
+  y: 1429
+  size: 66
+- at: 0.37
+  until: 2.7
+  text: accelerates planetary collapse.
+  y: 1511
+  size: 66
+- at: 3.37
+  until: 4.7
+  text: Air conditioning
+  y: 1429
+  size: 66
+- at: 3.37
+  until: 4.7
+  text: is a crime -
+  y: 1511
+  size: 66
+- at: 5.7
+  until: 7.37
+  text: against humanity!
+  y: 1470
+  size: 66
+- at: 12.03
+  until: 16.37
+  text: China Xinjiang Province,
+  y: 1470
+  size: 66
+- at: 18.03
+  until: 21.37
+  text: Oh, looks like the weather
+  y: 1429
+  size: 66
+- at: 18.03
+  until: 21.37
+  text: is starting to warm up.
+  y: 1511
+  size: 66
+- at: 32.03
+  until: 35.03
+  text: Yea... I'd be
+  y: 1429
+  size: 66
+- at: 32.03
+  until: 35.03
+  text: complaining too!
+  y: 1511
+  size: 66
+- at: 37.7
+  until: 42.03
+  text: Oh my, better
+  y: 1429
+  size: 66
+- at: 37.7
+  until: 42.03
+  text: turn up the AC!
+  y: 1511
+  size: 66
+- at: 38.9
+  until: 42.1
+  text: AC on or off? 👇
+  y: 1310
+  size: 78

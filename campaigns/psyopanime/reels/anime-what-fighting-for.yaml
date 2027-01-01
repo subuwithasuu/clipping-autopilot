@@ -1,0 +1,150 @@
+id: anime-what-fighting-for
+campaign: psyopanime
+title: Modern games in one anime scene 😭 | PSYOPANIME
+caption: 'No gameplay, no story, no heroes. Be honest: which game is this about?
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- Modern games in
+- '*one* anime scene 😭'
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime.png
+  wide: 240
+  x: 160.0
+  y: 413.52
+shots:
+- src: work/psyopanime/source/Asmongold_1.mp4
+  in: 129.6
+  out: 136.292
+  zoom: 1.6095
+  x: 0.5264
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Asmongold_1.mp4
+  in: 136.292
+  out: 137.625
+  zoom: 1.6095
+  x: 0.432
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Asmongold_1.mp4
+  in: 137.625
+  out: 138.583
+  zoom: 1.6095
+  x: 0.5222
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Asmongold_1.mp4
+  in: 138.583
+  out: 139.458
+  zoom: 1.6095
+  x: 0.364
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Asmongold_1.mp4
+  in: 139.458
+  out: 143.542
+  zoom: 1.6095
+  x: 0.3293
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Asmongold_1.mp4
+  in: 143.542
+  out: 146.5
+  zoom: 1.6095
+  x: 0.4084
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Asmongold_1.mp4
+  in: 146.5
+  out: 146.917
+  zoom: 1.6095
+  x: 0.3654
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Asmongold_1.mp4
+  in: 146.917
+  out: 148.167
+  zoom: 1.6095
+  x: 0.5
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Asmongold_1.mp4
+  in: 148.167
+  out: 152.792
+  zoom: 1.6095
+  x: 0.3917
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Asmongold_1.mp4
+  in: 152.792
+  out: 155.2
+  zoom: 1.6095
+  x: 0.3667
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/Asmongold_1.mp4
+  in: 129.6
+  out: 155.2
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.4
+  until: 1.73
+  text: What are you
+  y: 1429
+  size: 66
+- at: 0.4
+  until: 1.73
+  text: fighting for..
+  y: 1511
+  size: 66
+- at: 1.73
+  until: 3.4
+  text: Asmongold?
+  y: 1470
+  size: 66
+- at: 3.73
+  until: 6.4
+  text: What am I fighting for?
+  y: 1470
+  size: 66
+- at: 10.73
+  until: 12.73
+  text: What am I fighting for?!
+  y: 1470
+  size: 66
+- at: 12.73
+  until: 14.07
+  text: You wouldn't understand!
+  y: 1470
+  size: 66
+- at: 16.07
+  until: 21.07
+  text: No gameplay mechanics,
+  y: 1429
+  size: 66
+- at: 16.07
+  until: 21.07
+  text: no stories, no heroes!
+  y: 1511
+  size: 66
+- at: 21.07
+  until: 25.07
+  text: A new era of
+  y: 1429
+  size: 66
+- at: 21.07
+  until: 25.07
+  text: gaming is upon us!
+  y: 1511
+  size: 66

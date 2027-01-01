@@ -105,6 +105,11 @@ def main() -> int:
         lk = run([PY, "scripts/cr_helper.py", "look", "--headless"], timeout=600)
         print((lk.stdout + lk.stderr[-300:]).strip(), flush=True)
 
+    # 4a2. Once an hour: has the owner joined a new campaign? GitHub sets it up from there (.github/workflows/new-campaign.yml)
+    if now.minute < 30:
+        nw = run([PY, "scripts/cr_helper.py", "rules", "--headless"], timeout=300)
+        print((nw.stdout + nw.stderr[-300:]).strip(), flush=True)
+
     # 4b. A brand that has said nothing for two days gets one message (looks twice a day)
     br = run([PY, "scripts/brand_reminder.py"], timeout=600)
     print((br.stdout + br.stderr[-300:]).strip(), flush=True)

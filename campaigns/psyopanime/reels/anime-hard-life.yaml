@@ -1,0 +1,182 @@
+id: anime-hard-life
+campaign: psyopanime
+title: Rich people explaining how hard life is 😭 | PSYOPANIME NEWS NETWORK
+caption: '"What an unfair world." Said from a 2.7 million dollar house.
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- Rich people explaining
+- how *hard* life is 😭
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime_news_network.png
+  wide: 250
+  x: 165.0
+  y: 428.25
+shots:
+- src: work/psyopanime/source/PNN_1_Piker.mp4
+  in: 53.9
+  out: 56.25
+  zoom: 1.6095
+  x: 0.4861
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Piker.mp4
+  in: 56.25
+  out: 64.708
+  zoom: 1.6095
+  x: 0.3154
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Piker.mp4
+  in: 64.708
+  out: 66.542
+  zoom: 1.6095
+  x: 0.3154
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Piker.mp4
+  in: 66.542
+  out: 68.375
+  zoom: 1.6095
+  x: 0.4986
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Piker.mp4
+  in: 68.375
+  out: 69.625
+  zoom: 1.6095
+  x: 0.4944
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Piker.mp4
+  in: 69.625
+  out: 71.542
+  zoom: 1.6095
+  x: 0.3487
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Piker.mp4
+  in: 71.542
+  out: 72.083
+  zoom: 1.6095
+  x: 0.3098
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Piker.mp4
+  in: 72.083
+  out: 75.917
+  zoom: 1.6095
+  x: 0.5014
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Piker.mp4
+  in: 75.917
+  out: 76.458
+  zoom: 1.6095
+  x: 0.3445
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Piker.mp4
+  in: 76.458
+  out: 81.875
+  zoom: 1.6095
+  x: 0.4403
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Piker.mp4
+  in: 81.875
+  out: 87.6
+  zoom: 1.6095
+  x: 0.4375
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/PNN_1_Piker.mp4
+  in: 53.9
+  out: 87.6
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.1
+  until: 2.1
+  text: Welcome to DSA Cribs!
+  y: 1470
+  size: 66
+- at: 2.77
+  until: 4.1
+  text: Five bedrooms,
+  y: 1470
+  size: 66
+- at: 4.1
+  until: 6.1
+  text: 3,800 square feet.
+  y: 1470
+  size: 66
+- at: 7.43
+  until: 10.1
+  text: And I got it for just
+  y: 1429
+  size: 66
+- at: 7.43
+  until: 10.1
+  text: 2.7 million dollars!
+  y: 1511
+  size: 66
+- at: 11.43
+  until: 12.77
+  text: Not bad, eh?
+  y: 1470
+  size: 66
+- at: 21.1
+  until: 22.1
+  text: Sorrry about that.
+  y: 1470
+  size: 66
+- at: 23.77
+  until: 25.43
+  text: Living in this
+  y: 1429
+  size: 66
+- at: 23.77
+  until: 25.43
+  text: country is hell.
+  y: 1511
+  size: 66
+- at: 26.43
+  until: 28.1
+  text: The rich indulge
+  y: 1429
+  size: 66
+- at: 26.43
+  until: 28.1
+  text: in luxury
+  y: 1511
+  size: 66
+- at: 28.1
+  until: 30.43
+  text: while the rest of
+  y: 1429
+  size: 66
+- at: 28.1
+  until: 30.43
+  text: us just suffer!
+  y: 1511
+  size: 66
+- at: 31.77
+  until: 33.7
+  text: Honestly, what
+  y: 1429
+  size: 66
+- at: 31.77
+  until: 33.7
+  text: an unfair world.
+  y: 1511
+  size: 66

@@ -1,0 +1,346 @@
+id: anime-school-trip
+campaign: psyopanime
+title: Something is wrong with this school trip 👁️ | PSYOPANIME NEWS NETWORK
+caption: '"Stay close, you don''t want to get lost here."
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- Something is *wrong*
+- with this school trip 👁️
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime_news_network.png
+  wide: 250
+  x: 165.0
+  y: 428.25
+shots:
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 65.2
+  out: 65.5
+  zoom: 1.6095
+  x: 0.4417
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 65.5
+  out: 67.958
+  zoom: 1.6095
+  x: 0.5805
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 67.958
+  out: 70.875
+  zoom: 1.6095
+  x: 0.4681
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 70.875
+  out: 71.625
+  zoom: 1.6095
+  x: 0.432
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 71.625
+  out: 72.792
+  zoom: 1.6095
+  x: 0.407
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 72.792
+  out: 74.875
+  zoom: 1.6095
+  x: 0.407
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 74.875
+  out: 76.667
+  zoom: 1.6095
+  x: 1.0
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 76.667
+  out: 77.917
+  zoom: 1.6095
+  x: 0.407
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 77.917
+  out: 79.042
+  zoom: 1.6095
+  x: 0.4556
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 79.042
+  out: 80.208
+  zoom: 1.6095
+  x: 0.3681
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 80.208
+  out: 81.208
+  zoom: 1.6095
+  x: 0.4639
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 81.208
+  out: 81.833
+  zoom: 1.6095
+  x: 0.3418
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 81.833
+  out: 82.667
+  zoom: 1.6095
+  x: 0.5611
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 82.667
+  out: 84.583
+  zoom: 1.6095
+  x: 0.4445
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 84.583
+  out: 85.708
+  zoom: 1.6095
+  x: 0.3681
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 85.708
+  out: 86.833
+  zoom: 1.6095
+  x: 0.5527
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 86.833
+  out: 89.208
+  zoom: 1.6095
+  x: 1.0
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 89.208
+  out: 90.458
+  zoom: 1.6095
+  x: 0.5028
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 90.458
+  out: 92.958
+  zoom: 1.6095
+  x: 0.4098
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 92.958
+  out: 95.917
+  zoom: 1.6095
+  x: 0.425
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 95.917
+  out: 103.542
+  zoom: 1.6095
+  x: 0.5777
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 103.542
+  out: 106.167
+  zoom: 1.6095
+  x: 0.4875
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 106.167
+  out: 114.125
+  zoom: 1.6095
+  x: 0.4639
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 114.125
+  out: 117.167
+  zoom: 1.6095
+  x: 0.4917
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 117.167
+  out: 119.125
+  zoom: 1.6095
+  x: 0.5569
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 119.125
+  out: 124.625
+  zoom: 1.6095
+  x: 0.4153
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 124.625
+  out: 130.042
+  zoom: 1.6095
+  x: 0.4944
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 130.042
+  out: 131.0
+  zoom: 1.6095
+  x: 0.5014
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/PNN_3_smithsonian.mp4
+  in: 65.2
+  out: 131.0
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.47
+  until: 1.13
+  text: Everyone, everyone!
+  y: 1470
+  size: 66
+- at: 2.8
+  until: 5.8
+  text: Get ready, we're
+  y: 1429
+  size: 66
+- at: 2.8
+  until: 5.8
+  text: almost at the museum!
+  y: 1511
+  size: 66
+- at: 21.8
+  until: 23.8
+  text: Everyone, stay together!
+  y: 1470
+  size: 66
+- at: 24.47
+  until: 27.47
+  text: Now then, please
+  y: 1429
+  size: 66
+- at: 24.47
+  until: 27.47
+  text: welcome our tour guide
+  y: 1511
+  size: 66
+- at: 31.13
+  until: 33.47
+  text: Hello everyone! Welcome
+  y: 1429
+  size: 66
+- at: 31.13
+  until: 33.47
+  text: to the Smithsonian Museum.
+  y: 1511
+  size: 66
+- at: 33.47
+  until: 35.47
+  text: Whos ready to go on an
+  y: 1429
+  size: 66
+- at: 33.47
+  until: 35.47
+  text: adventure into the past
+  y: 1511
+  size: 66
+- at: 35.8
+  until: 38.13
+  text: and see what
+  y: 1429
+  size: 66
+- at: 35.8
+  until: 38.13
+  text: we discover?
+  y: 1511
+  size: 66
+- at: 41.13
+  until: 43.13
+  text: Who can tell me the name
+  y: 1429
+  size: 66
+- at: 41.13
+  until: 43.13
+  text: of this animal and where...
+  y: 1511
+  size: 66
+- at: 44.8
+  until: 45.8
+  text: Now then...
+  y: 1470
+  size: 66
+- at: 46.47
+  until: 48.47
+  text: Come join me
+  y: 1470
+  size: 66
+- at: 51.13
+  until: 51.8
+  text: Come on,
+  y: 1470
+  size: 66
+- at: 52.47
+  until: 53.8
+  text: you don't want to
+  y: 1429
+  size: 66
+- at: 52.47
+  until: 53.8
+  text: get left behind.
+  y: 1511
+  size: 66
+- at: 59.47
+  until: 60.13
+  text: 'Now kids:'
+  y: 1470
+  size: 66
+- at: 60.13
+  until: 63.13
+  text: Stay close, you don't
+  y: 1429
+  size: 66
+- at: 60.13
+  until: 63.13
+  text: want to get lost here.
+  y: 1511
+  size: 66
+- at: 63.13
+  until: 65.47
+  text: I know everyone is excited
+  y: 1429
+  size: 66
+- at: 63.13
+  until: 65.47
+  text: to see the dinosaurs,
+  y: 1511
+  size: 66

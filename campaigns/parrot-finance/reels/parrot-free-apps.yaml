@@ -1,0 +1,103 @@
+id: parrot-free-apps
+campaign: parrot-finance
+title: How free trading apps really make money 💸
+caption: 'If it is free, somebody else pays. Did you know this?
+
+
+  Link in bio to download Parrot
+
+  @ParrotFinance @Parrot_Finance1
+
+
+  #ParrotPartner'
+headline:
+- How *free* trading apps
+- really make money 💸
+plain: true
+tall: 1180
+pic_y: 380
+head_y: 225
+caps_y: 1370
+shots:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 181.2
+  out: 182.067
+  zoom: 1.2587
+  x: 0.4069
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 182.067
+  out: 183.167
+  zoom: 1.2587
+  x: 0.4188
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 183.167
+  out: 184.9
+  zoom: 1.2587
+  x: 0.9332
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 185.6
+  out: 186.967
+  zoom: 1.2587
+  x: 0.3934
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 186.967
+  out: 188.4
+  zoom: 1.2587
+  x: 0.7538
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 188.4
+  out: 193.133
+  zoom: 1.2587
+  x: 1.0
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 193.133
+  out: 194.7
+  zoom: 1.2587
+  x: 1.0
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 194.7
+  out: 197.267
+  zoom: 1.2587
+  x: 0.5169
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 197.267
+  out: 199.1
+  zoom: 1.2587
+  x: 0.0
+  y: 0.0
+  sync: true
+voice:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 181.2
+  out: 184.9
+  at: 0.0
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 185.6
+  out: 199.1
+  at: 3.7
+notes:
+- at: 0
+  until: 17.2
+  text: Download Parrot on iOS & Android
+  y: 1632
+  size: 50
+  color:
+  - 215
+  - 240
+  - 140

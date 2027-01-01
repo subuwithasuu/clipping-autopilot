@@ -1,0 +1,118 @@
+id: parrot-twins
+campaign: parrot-finance
+title: Two of these founders are twins 👀 Can you tell which?
+caption: 'Be honest: did you guess it right?
+
+
+  Link in bio to download Parrot
+
+  @ParrotFinance @Parrot_Finance1
+
+
+  #ParrotPartner'
+headline:
+- Two of these founders
+- are *twins* 👀
+plain: true
+tall: 1180
+pic_y: 380
+head_y: 225
+caps_y: 1370
+shots:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 333.4
+  out: 334.433
+  zoom: 1.2587
+  x: 0.4543
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 334.433
+  out: 336.267
+  zoom: 1.2587
+  x: 0.9602
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 336.267
+  out: 338.4
+  zoom: 1.2587
+  x: 0.4611
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 338.4
+  out: 339.967
+  zoom: 1.2587
+  x: 0.5085
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 339.967
+  out: 344.433
+  zoom: 1.2587
+  x: 0.0195
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 344.433
+  out: 345.8
+  zoom: 1.2587
+  x: 0.5575
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 345.8
+  out: 348.967
+  zoom: 1.2587
+  x: 0.0228
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 348.967
+  out: 351.367
+  zoom: 1.2587
+  x: 0.3731
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 351.367
+  out: 353.3
+  zoom: 1.2587
+  x: 0.5609
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 353.3
+  out: 355.367
+  zoom: 1.2587
+  x: 0.2953
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 355.367
+  out: 357.0
+  zoom: 1.2587
+  x: 0.3528
+  y: 0.0
+  sync: true
+voice:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 333.4
+  out: 357.0
+  at: 0.0
+notes:
+- at: 0.3
+  until: 5.8
+  text: guess which two 👇
+  y: 1262
+  size: 74
+- at: 0
+  until: 23.6
+  text: Download Parrot on iOS & Android
+  y: 1632
+  size: 50
+  color:
+  - 215
+  - 240
+  - 140

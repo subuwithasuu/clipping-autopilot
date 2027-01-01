@@ -1,0 +1,99 @@
+id: parrot-how-money
+campaign: parrot-finance
+title: 25,000 users. So how do they make money? 🤔
+caption: 'Would you pay a monthly fee for this?
+
+
+  Link in bio to download Parrot
+
+  @ParrotFinance @Parrot_Finance1
+
+
+  #ParrotPartner'
+headline:
+- 25,000 users. So how do
+- they make *money*? 🤔
+plain: true
+tall: 1180
+pic_y: 380
+head_y: 225
+caps_y: 1370
+shots:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 254.3
+  out: 256.2
+  zoom: 1.2587
+  x: 0.4966
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 256.2
+  out: 258.267
+  zoom: 1.2587
+  x: 0.5118
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 258.267
+  out: 262.9
+  zoom: 1.2587
+  x: 0.0
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 262.9
+  out: 263.933
+  zoom: 1.2587
+  x: 0.4746
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 263.933
+  out: 265.067
+  zoom: 1.2587
+  x: 0.5423
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 265.067
+  out: 270.233
+  zoom: 1.2587
+  x: 0.5372
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 270.233
+  out: 272.6
+  zoom: 1.2587
+  x: 0.5321
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 272.6
+  out: 274.233
+  zoom: 1.2587
+  x: 0.4831
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 274.233
+  out: 276.3
+  zoom: 1.2587
+  x: 0.1785
+  y: 0.0
+  sync: true
+voice:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 254.3
+  out: 276.3
+  at: 0.0
+notes:
+- at: 0
+  until: 22.0
+  text: Download Parrot on iOS & Android
+  y: 1632
+  size: 50
+  color:
+  - 215
+  - 240
+  - 140

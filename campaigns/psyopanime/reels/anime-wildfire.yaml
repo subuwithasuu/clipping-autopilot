@@ -1,0 +1,106 @@
+id: anime-wildfire
+campaign: psyopanime
+title: The news, but it is a 90s anime 🔥 | PSYOPANIME NEWS NETWORK
+caption: 'Somebody drew the news like this. Pause it anywhere.
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- The most *beautiful*
+- sad news ever drawn 🔥
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime_news_network.png
+  wide: 250
+  x: 165.0
+  y: 428.25
+shots:
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 34.6
+  out: 38.542
+  zoom: 1.6095
+  x: 0.3265
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 38.542
+  out: 41.167
+  zoom: 1.6095
+  x: 0.4334
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 41.167
+  out: 43.417
+  zoom: 1.6095
+  x: 0.5042
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 43.417
+  out: 47.792
+  zoom: 1.6095
+  x: 0.407
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 47.792
+  out: 48.917
+  zoom: 1.6095
+  x: 0.4639
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 48.917
+  out: 54.458
+  zoom: 1.6095
+  x: 0.4084
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 54.458
+  out: 64.917
+  zoom: 1.6095
+  x: 0.593
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 64.917
+  out: 66.4
+  zoom: 1.6095
+  x: 0.4847
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/PNN_2_Barry.mp4
+  in: 34.6
+  out: 66.4
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.07
+  until: 1.73
+  text: And now
+  y: 1470
+  size: 66
+- at: 1.73
+  until: 4.4
+  text: there's a huge ass
+  y: 1429
+  size: 66
+- at: 1.73
+  until: 4.4
+  text: wildfire in Canada!
+  y: 1511
+  size: 66
+- at: 30.4
+  until: 31.73
+  text: This has been Jinx Lee,
+  y: 1470
+  size: 66

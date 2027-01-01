@@ -1,0 +1,36 @@
+name: A campaign the owner has joined
+# The owner only joins a campaign on Content Rewards. The server sees it within the hour and leaves the brand's facts in state/new_campaigns (cr_helper.py rules), tick.yml starts this: rules, two free channels and pages,
+# what the study looks for, one mail in plain words. Its reels follow by themselves (recipe-reels.yml, started by the next tick)
+on: {workflow_dispatch: {}}
+permissions: {contents: write, issues: write, actions: write}
+concurrency: {group: new-campaign}
+jobs:
+  setup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+      OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+      GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip, cache-dependency-path: requirements-cloud.txt}
+      - run: pip install -q -r requirements-cloud.txt
+      - run: python scripts/new_campaign.py
+      - name: Save
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/new_campaigns campaigns config/channels.yaml config/format_study.yaml 2>/dev/null || git add campaigns config
+          git add -u state; git diff --cached --quiet || { git commit -qm "A new campaign is set up"; bash scripts/push.sh; }
+      - name: One mail per campaign, then what wins in its subject
+        run: |
+          for f in work/joined/*.md; do
+            [ -e "$f" ] || { echo "nothing new"; break; }
+            n=$(gh issue create --title "$(head -n 1 "$f")" --body "$(tail -n +3 "$f")" --assignee "$GITHUB_REPOSITORY_OWNER"); echo "$n"
+            grep -q "runs by itself now" "$f" && gh issue close "$n"
+            c=$(basename "$f" .md); grep -q "^$c:" config/format_study.yaml && gh workflow run format-study.yml -f campaign="$c"
+          done
+          true

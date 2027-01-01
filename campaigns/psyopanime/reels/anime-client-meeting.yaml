@@ -1,0 +1,204 @@
+id: anime-client-meeting
+campaign: psyopanime
+title: Every designer after the client meeting 😭 | PSYOPANIME
+caption: '"We made a few visual upgrades." Tag the designer who needs a hug.
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- Every designer after
+- the *client meeting* 😭
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime.png
+  wide: 240
+  x: 160.0
+  y: 413.52
+shots:
+- src: work/psyopanime/source/Gaming.mp4
+  in: 129.4
+  out: 132.208
+  zoom: 1.6095
+  x: 0.4944
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 132.208
+  out: 132.958
+  zoom: 1.6095
+  x: 0.4459
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 132.958
+  out: 133.708
+  zoom: 1.6095
+  x: 0.4764
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 133.708
+  out: 136.75
+  zoom: 1.6095
+  x: 0.5069
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 136.75
+  out: 138.625
+  zoom: 1.6095
+  x: 0.5139
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 138.625
+  out: 150.5
+  zoom: 1.6095
+  x: 0.4528
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/Gaming.mp4
+  in: 150.5
+  out: 167.8
+  zoom: 1.6095
+  x: 0.4195
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/Gaming.mp4
+  in: 129.4
+  out: 167.8
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.27
+  until: 1.27
+  text: What changes?
+  y: 1470
+  size: 66
+- at: 1.27
+  until: 3.6
+  text: We thought that your
+  y: 1429
+  size: 66
+- at: 1.27
+  until: 3.6
+  text: Sentinel design...
+  y: 1511
+  size: 66
+- at: 3.6
+  until: 6.6
+  text: ..could benefit from
+  y: 1429
+  size: 66
+- at: 3.6
+  until: 6.6
+  text: a few visual upgrades.
+  y: 1511
+  size: 66
+- at: 6.6
+  until: 9.27
+  text: One designed for a
+  y: 1429
+  size: 66
+- at: 6.6
+  until: 9.27
+  text: more... modern audience.
+  y: 1511
+  size: 66
+- at: 9.27
+  until: 11.93
+  text: I don't want any
+  y: 1429
+  size: 66
+- at: 9.27
+  until: 11.93
+  text: visual upgrades!
+  y: 1511
+  size: 66
+- at: 11.93
+  until: 14.93
+  text: What's wrong with the
+  y: 1429
+  size: 66
+- at: 11.93
+  until: 14.93
+  text: way they look now?!
+  y: 1511
+  size: 66
+- at: 14.93
+  until: 16.93
+  text: These are supposed
+  y: 1429
+  size: 66
+- at: 14.93
+  until: 16.93
+  text: to strike fear
+  y: 1511
+  size: 66
+- at: 16.93
+  until: 20.93
+  text: in the heart of
+  y: 1429
+  size: 66
+- at: 16.93
+  until: 20.93
+  text: mutants everywhere!!
+  y: 1511
+  size: 66
+- at: 20.93
+  until: 22.27
+  text: Well, that's too bad!
+  y: 1470
+  size: 66
+- at: 22.27
+  until: 25.6
+  text: We've driven everybody
+  y: 1429
+  size: 66
+- at: 22.27
+  until: 25.6
+  text: else out of the industry,
+  y: 1511
+  size: 66
+- at: 25.6
+  until: 29.93
+  text: so this is the talent pool
+  y: 1429
+  size: 66
+- at: 25.6
+  until: 29.93
+  text: you have left to work with!
+  y: 1511
+  size: 66
+- at: 29.93
+  until: 31.6
+  text: Are you kidding me?!
+  y: 1470
+  size: 66
+- at: 32.27
+  until: 34.27
+  text: It looks so
+  y: 1429
+  size: 66
+- at: 32.27
+  until: 34.27
+  text: fucking stupid!
+  y: 1511
+  size: 66
+- at: 34.27
+  until: 38.27
+  text: I can make better
+  y: 1429
+  size: 66
+- at: 34.27
+  until: 38.27
+  text: designs using Play-Doh!
+  y: 1511
+  size: 66

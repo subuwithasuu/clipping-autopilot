@@ -1,0 +1,23 @@
+# Own clips of the brand's pitch (scripts/sub_clips.py). Never name the show, the network or any investor, no advice, no promise of profit. Left out: every sentence with an investor's name in it.
+campaign: parrot-finance
+work: work/parrot/new
+films: work/parrot
+say: true
+frame: {tall: 1180, top: 380, clean: [0, 858], brand: 0, head_y: 225}
+always: {text: "Download Parrot on iOS & Android", y: 1632, size: 50, color: [215, 240, 140]}
+tail: "Link in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner"
+clips:
+- {id: parrot-teenagers, film: source_syBO69j5SjI, parts: [[181.2, 184.9], [310.85, 313.05], [315.0, 331.1]], headline: ["They called them *teenagers*", "then heard their jobs 😳"], title: "They called them teenagers, then heard their jobs 😳", caption: "Never judge a founder by their age."}
+- {id: parrot-twins, film: source_syBO69j5SjI, parts: [[333.4, 357.0]], headline: ["Two of these founders", "are *twins* 👀"], title: "Two of these founders are twins 👀 Can you tell which?", caption: "Be honest: did you guess it right?", notes: [{at: 0.3, until: 5.8, text: "guess which two 👇", y: 1262, size: 74}]}
+- {id: parrot-scary-question, film: source_syBO69j5SjI, parts: [[384.3, 411.0]], headline: ["The question every", "founder is *scared* of 😬"], title: "The question every founder is scared of 😬", caption: "\"What are your sales?\" How would you answer it?"}
+- {id: parrot-lit-up, film: source_syBO69j5SjI, parts: [[276.2, 300.4]], headline: ["One number and this", "investor *lit up* 😂"], title: "One number and this investor lit up 😂", caption: "\"She's speaking my language!\" Which number was it?"}
+- {id: parrot-this-rich, film: source_syBO69j5SjI, parts: [[34.3, 46.25], [55.0, 73.1]], headline: ["You need to be *THIS* rich", "to invest like them 🚀"], title: "You need to be THIS rich to invest like them 🚀", caption: "The 1% have their own playbook. Did you know that?"}
+- {id: parrot-free-apps, film: source_syBO69j5SjI, parts: [[181.2, 184.9], [185.6, 199.1]], headline: ["How *free* trading apps", "really make money 💸"], title: "How free trading apps really make money 💸", caption: "If it is free, somebody else pays. Did you know this?"}
+- {id: parrot-politicians, film: source_syBO69j5SjI, parts: [[425.2, 452.6]], headline: ["Why people watch", "*politicians'* trades 👀"], title: "Why people watch politicians' trades 👀", caption: "Would you want to see what they buy?"}
+- {id: parrot-ten-percent, film: source_syBO69j5SjI, parts: [[25.9, 31.3], [527.3, 544.7]], headline: ["They asked for *2.5%*", "then came this offer 💀"], title: "They asked for 2.5%, then came this offer 💀", caption: "Four times more. Would you take it?", ask: "would you take it? 👇"}
+- {id: parrot-got-the-deal, film: source_syBO69j5SjI, parts: [[626.25, 627.6], [600.6, 612.1], [617.4, 626.0], [630.1, 639.7]], headline: ["Their faces when", "they got the *deal* 🥹"], title: "Their faces when they got the deal 🥹", caption: "This is the second they will never forget."}
+- {id: parrot-mascot, film: source_syBO69j5SjI, parts: [[133.8, 135.4], [124.4, 143.5]], headline: ["A giant *parrot*", "crashed their pitch 😭"], title: "A giant parrot crashed their pitch 😭", caption: "Best entrance ever or too much?"}
+- {id: parrot-rich-richer, film: source_syBO69j5SjI, parts: [[73.2, 79.95], [103.0, 108.3], [114.2, 123.9]], headline: ["\"The *rich* keep", "getting richer\" 🤫"], title: "\"The rich keep getting richer\" 🤫", caption: "For decades only the wealthy could see this."}
+- {id: parrot-fighting, film: source_syBO69j5SjI, parts: [[545.9, 549.7], [562.8, 571.0], [595.0, 606.2]], headline: ["Investors started *fighting*", "over this app 😭"], title: "Investors started fighting over this app 😭", caption: "\"She wasn't talking to you!\" Whose side are you on?"}
+- {id: parrot-250k-story, film: source_syBO69j5SjI, parts: [[25.9, 31.3], [181.2, 184.9], [359.9, 362.4], [384.3, 389.4], [464.9, 470.1], [595.0, 598.7], [601.9, 608.2]], headline: ["How 3 founders got", "*$250K* in one room 🤯"], title: "How 3 founders got $250K in one room 🤯", caption: "From \"little teenagers\" to a deal. Which moment was the best?"}
+- {id: parrot-how-money, film: source_syBO69j5SjI, parts: [[254.3, 276.3]], headline: ["25,000 users. So how do", "they make *money*? 🤔"], title: "25,000 users. So how do they make money? 🤔", caption: "Would you pay a monthly fee for this?"}

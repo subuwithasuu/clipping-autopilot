@@ -79,9 +79,9 @@ def draft_first(root: Path, campaign: str) -> bool:
 
 
 def channel_for(campaign: str, queue: list[dict]) -> str | None:
-    """The channel of this campaign with the fewest reels waiting. One without a key yet only when there is no other: the reel goes out as soon as the owner signed in."""
-    chans = {k: v for k, v in youtube().items() if campaign in v.get("campaigns", []) and not v.get("weak")}
-    waiting = Counter(c for x in queue if x.get("youtube") == "ready" for c in x.get("channels", []))
+    """The channel of this campaign with the fewest reels waiting, for a free window or for the brand's yes. One without a key yet only when there is no other: the reel goes out as soon as the owner signed in."""
+    chans = {k: v for k, v in youtube().items() if campaign in v.get("campaigns", []) and not v.get("weak") and not v.get("no_new")}
+    waiting = Counter(c for x in queue if x.get("youtube") == "ready" or x.get("status") in ("ready", "draft_pending") for c in x.get("channels", []))
     shut = keyless(); return min(chans, key=lambda c: (c in shut, waiting[c]), default=None)
 
 
@@ -94,7 +94,7 @@ def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]], 
             lines.append(f"{i}: already decided"); continue
         if not yes:
             x |= {"status": "rejected", "why_not": why or "no reason given", "note": "the owner said no"}; lines.append(f"{i}: not posted" + (f" ({why}), the next reels will respect that" if why else "")); continue
-        seen = any((x.get("cleared") or {}).values()); ch = (x.get("channels") or [None if seen else channel_for(x["campaign"], queue)])[0]
+        seen = any((x.get("cleared") or {}).values()); ch = (x.get("channels") or [None if seen else channel_for(x["campaign"], queue + (drafts or []))])[0]
         if drafts is not None and ch and not seen and draft_first(ROOT, x["campaign"]):
             queue.remove(x); names = [youtube().get(ch, {}).get("handle", ch), *([ch] if x.get("instagram") in (None, "ready") else [])]      # the names on the brand's form: the channel, and the Instagram page of the same name unless the reel is there already
             drafts.append({**x, "status": "ready", "pages": list(dict.fromkeys(names)), "channels": [ch], "owner_yes": True, "uploaded": True, "created": datetime.now(timezone.utc).isoformat(timespec="minutes"), "note": f"{how}, waits for the brand"})

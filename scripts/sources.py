@@ -46,6 +46,14 @@ def folder(url: str, kind: str = "video", pages: int = 40) -> list[str]:
     return list(dict.fromkeys(out))
 
 
+
+def brand_films(campaign: str) -> dict[str, str]:
+    """{name: link} of the films a brand shares by a public link (Drive, Dropbox ...). They are always loaded from there, never copied to our own public release. YouTube does not let GitHub load."""
+    import yaml
+    f = ROOT / "campaigns" / campaign / "rules.yaml"; src = ((yaml.safe_load(f.read_text()) or {}).get("sources") or {}) if f.exists() else {}
+    links = [v for u in [*(src.get("provided_files") or []), *(src.get("video_list") or [])] for v in (folder(u) if "/folders/" in u else [u])]
+    return {video_id(u): u for u in links if fetchable(u) and not is_youtube(u)}
+
 PROXY_CAP_BYTES = int(2.3e9 * 0.9)      # IPRoyal plan: ~2.3 GB left, stop at 90% and open a needs-you issue (health.py reads state/proxy_budget.json)
 
 
@@ -135,6 +143,9 @@ def download(url: str, out: Path, seconds: int = 1800, height: int = 720, sectio
 
 
 if __name__ == "__main__":
+    import sys
+    if sys.argv[1:2] == ["films"]:                        # names of the films of a campaign, for the workflows
+        print("\n".join(brand_films(sys.argv[2]))); sys.exit()
     for u in ("https://www.twitch.tv/videos/123456", "https://rumble.com/v5abc12-title.html", "https://archive.org/details/foo_bar",
               "https://drive.google.com/file/d/1AbC-dEf/view", "https://youtu.be/dQw4w9WgXcQ", "https://x.com/a"):
         print(fetchable(u), video_id(u), u)

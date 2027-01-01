@@ -9,7 +9,7 @@ import json
 import re
 import sys
 import time
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
@@ -182,12 +182,32 @@ class NoViewer(Exception):
     """The good models have no answer left today. The small one lets foreign houses and watermarks through, so its word is not enough."""
 
 
-def enough(queue: list[dict], campaign: str, posts_a_day: int = 0) -> bool:
-    """Four reels wait for the owner's yes, or as many lie ready as the campaign's channels post in two days: more would only get old."""
-    if not posts_a_day:
-        c = yaml.safe_load((ROOT / "config" / "channels.yaml").read_text()); posts_a_day = c["per_day"] * sum(campaign in x["campaigns"] and not x.get("weak") for x in c["youtube"].values()) or c["per_day"]
-    mine = [x for x in queue if x.get("campaign") == campaign]
-    return sum(x.get("status") == "asked" for x in mine) >= 4 or sum(x.get("youtube") == "ready" for x in mine) >= 2 * posts_a_day
+def a_day(campaign: str) -> int:
+    """Reels the campaign's channels post on one day."""
+    c = yaml.safe_load((ROOT / "config" / "channels.yaml").read_text()); return c["per_day"] * sum(campaign in x["campaigns"] and not x.get("weak") and not x.get("no_new") for x in c["youtube"].values())
+
+
+def enough(queue: list[dict], campaign: str, posts_a_day: int = 0, drafts: list[dict] = ()) -> bool:
+    """Four reels wait for the owner's yes, as many lie ready as the campaign's channels post in two days, or the brand has four days of them to look at: more would only get old."""
+    posts = posts_a_day or a_day(campaign) or 3; mine = [x for x in queue if x.get("campaign") == campaign]
+    return sum(x.get("status") == "asked" for x in mine) >= 4 or sum(x.get("youtube") == "ready" for x in mine) >= 2 * posts or waiting(drafts, campaign) >= 4 * posts
+
+
+def waiting(drafts: list[dict], campaign: str) -> int:
+    return sum(x.get("campaign") == campaign and x.get("status") in ("ready", "draft_pending") for x in drafts)
+
+
+def next_campaign(now: datetime) -> str:
+    """The campaign whose reels run out first, of those GitHub makes alone: in config/format_study.yaml without "cloud: false", with a channel, with films it can load. Each only once on one day of the free models, which begins at 08:00 UTC."""
+    load = lambda n, d: json.loads((ROOT / "state" / n).read_text()) if (ROOT / "state" / n).exists() else d
+    queue, drafts, tries, day = load("post_queue.json", []), load("draft_queue.json", []), load("reel_tries.json", {}), now.replace(hour=8, minute=0, second=0, microsecond=0) - timedelta(days=now.hour < 8)
+    due = {}
+    for c, x in yaml.safe_load((ROOT / "config" / "format_study.yaml").read_text()).items():
+        f = ROOT / "campaigns" / c / "rules.yaml"; rule = (yaml.safe_load(f.read_text()) or {}) if f.exists() else {}; src = rule.get("sources") or {}; posts = a_day(c)
+        if x.get("cloud", True) and posts and rule and rule.get("status", "active") == "active" and not enough(queue, c, posts, drafts) and not (c in tries and datetime.fromisoformat(tries[c]) >= day) \
+                and (any((ROOT / "state" / "shots").glob(f"{c}__*.json")) or any(h for h in [*(src.get("provided_files") or []), *(src.get("video_list") or [])] if "youtu" not in h)):
+            due[c] = (sum(q.get("campaign") == c and q.get("youtube") == "ready" for q in queue) + waiting(drafts, c)) / posts
+    return min(due, key=due.get, default="")
 
 
 def judge(client, film: Path, o: dict, cfg: dict) -> dict:
@@ -250,13 +270,19 @@ def good(v: dict) -> bool:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(); ap.add_argument("campaign"); ap.add_argument("--make", type=int, default=4); ap.add_argument("--keep", type=int, default=2); ap.add_argument("--dry-run", action="store_true", help="only write and check the orders")
-    a = ap.parse_args(); c = a.campaign; load = lambda f, d: json.loads(f.read_text()) if f.exists() else d
+    ap = argparse.ArgumentParser(); ap.add_argument("campaign", nargs="?"); ap.add_argument("--make", type=int, default=4); ap.add_argument("--keep", type=int, default=2); ap.add_argument("--dry-run", action="store_true", help="only write and check the orders")
+    ap.add_argument("--next", action="store_true", help="only print the campaign that needs reels most, or nothing")
+    a = ap.parse_args(); now = datetime.now(timezone.utc)
+    if a.next:
+        print(next_campaign(now)); return 0
+    if not a.dry_run and a.campaign:
+        f = ROOT / "state" / "reel_tries.json"; f.write_text(json.dumps((json.loads(f.read_text()) if f.exists() else {}) | {a.campaign: now.isoformat(timespec="seconds")}, indent=1))
+    c = a.campaign; load = lambda f, d: json.loads(f.read_text()) if f.exists() else d
     client = gemini(); cfg = yaml.safe_load((ROOT / "config" / "format_study.yaml").read_text())[c]; rule = yaml.safe_load((ROOT / "campaigns" / c / "rules.yaml").read_text())
     shots = {f.stem.split("__", 1)[1]: json.loads(f.read_text()) for f in sorted((ROOT / "state" / "shots").glob(f"{c}__*.json"))}; words = {f: reel.transcript(f) or reel.transcript(f, reel.source(c, f)) for f in shots}
     qf = ROOT / "state" / "post_queue.json"; queue = load(qf, []); folder = ROOT / "campaigns" / c / "reels"; folder.mkdir(parents=True, exist_ok=True)
     (ROOT / "work").mkdir(exist_ok=True); (ROOT / "work" / "new_reels.txt").write_text("")
-    if enough(queue, c) and not a.dry_run:
+    if enough(queue, c, drafts=load(qf.with_name("draft_queue.json"), [])) and not a.dry_run:
         print(f"{c}: enough reels wait to be posted"); return 0
     old = [x["hook"] for x in queue if x.get("campaign") == c and x.get("hook")] + [" ".join(yaml.safe_load(f.read_text())["headline"]) for f in folder.glob("*.yaml")]
     no = [f"{x.get('hook')}: {x['why_not']}" for x in queue if x.get("campaign") == c and x.get("why_not")]

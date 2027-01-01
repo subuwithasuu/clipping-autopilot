@@ -47,14 +47,20 @@ ONE = threading.Lock()
 
 
 def source(campaign: str, src: str) -> Path:
-    """The film on this computer, or from the GitHub release `sources` (scripts/fetch_sources.py puts it there)."""
+    """The film on this computer, from the brand's own link, or from the GitHub release `sources` (scripts/fetch_sources.py puts it there)."""
     with ONE:                                                               # several shots are cut at once: one of them fetches the film, the others wait
         for f in (ROOT / src, ROOT / "campaigns" / campaign / "source" / f"{src}.mp4", ROOT / "work" / "sources" / f"{campaign}__{src}.mp4"):
             if f.is_file():
                 return f
         f.parent.mkdir(parents=True, exist_ok=True)
         with tempfile.TemporaryDirectory(dir=f.parent) as t:                # a download that breaks off never looks like a film
-            sh("gh", "release", "download", "sources", "--pattern", f.name, "--dir", t); (Path(t) / f.name).replace(f)
+            import sources
+            if link := sources.brand_films(campaign).get(src):
+                if bad := sources.download(link, Path(t) / f.name):
+                    raise SystemExit(f"{campaign} {src}: {bad}")
+            else:
+                sh("gh", "release", "download", "sources", "--pattern", f.name, "--dir", t)
+            (Path(t) / f.name).replace(f)
         return f
 
 

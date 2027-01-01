@@ -1,4 +1,5 @@
-# What scripts/format_study.py looks at every day. youtube = what people type; the creator's or brand's own name comes first. instagram = public business/creator pages, read through Meta's official API (wrong or private names are skipped).
+# What scripts/format_study.py looks at every day, and what scripts/recipe_director.py needs to make reels. A campaign that the owner joins gets its entry from scripts/new_campaign.py.
+# youtube = what people type; the creator's or brand's own name comes first. instagram = public business/creator pages, read through Meta's official API (wrong or private names are skipped).
 boxabl:
   youtube: ["boxabl", "@BOXABL", "foldable house", "elon musk tiny house", "house unfolds", "tiny home tour"]
   instagram: [boxabl, tinyhouse, tinyhousemovement, livingbig, architectanddesign, designboom]
@@ -10,21 +11,25 @@ boxabl:
   brief: "The product: a real house that arrives folded in a box and is opened by a crew. Write BOXABL in capital letters. At least one shot shows the house from outside."
 
 pokemon-clipping:
+  cloud: false      # its reels are made by hand with a special form (scripts/price_reels.py, sub_clips.py, campaigns/pokemon-clipping/reels)
   youtube: ["pokemon card pull", "pokemon cards live stream", "whatnot pokemon", "pokemon card worth money", "pokemon childhood nostalgia", "rare pokemon card reaction"]
   instagram: [pokemontcg, whatnot, tcgplayer, psacard, pokebeach, pokemon]
   footage: "live streams in which raw Pokemon cards are opened and sold; an app that shows what a card is really worth"
   rules: "Raw cards being sold in live streams, the app shows the real value of the card. Music allowed."
 parrot-finance:
+  cloud: false      # its reels are made by hand with a special form (scripts/price_reels.py, sub_clips.py, campaigns/parrot-finance/reels)
   youtube: ["shark tank pitch", "shark tank best deal", "shark tank biggest regret", "shark tank rejected", "shark tank sharks shocked"]
   instagram: [sharktankabc, kevinolearytv, mcuban, barbaracorcoran, garyvee, parrotfinance]
   footage: "full Shark Tank pitches: the ask, the demo, the sharks' faces, the numbers, the deal or the walk-out"
   rules: "Strong hook in 2 seconds, burned-in captions, on-screen line 'Download Parrot on iOS & Android', never write the name of the show or its channel, no financial advice."
 psyopanime:
+  cloud: false      # its reels are made by hand with a special form (scripts/price_reels.py, sub_clips.py, campaigns/psyopanime/reels)
   youtube: ["psyopanime", "ai anime episode", "90s anime edit", "retro anime edit", "anime edit phonk", "anime childhood nostalgia"]
   instagram: [psyopanime, crunchyroll, retroanime, animeedits, studioghibli]
   footage: "finished AI-made anime episodes in the look of the 1990s, with their own sound"
   rules: "The original sound stays, no trending song on top. 9:16, faces out of the top and bottom 15 percent, series name on screen or in the caption, colours unchanged."
 harley-cameron:
+  cloud: false      # its reels are made by hand with a special form (scripts/price_reels.py, sub_clips.py, campaigns/harley-cameron/reels)
   youtube: ["harley cameron", "harley cameron aew", "harley cameron singing", "wrestler singing live", "aew women edit", "female rock singer live crowd"]
   instagram: [aew, wwe, loudwire, revolvermag, metalinjection, bleacherreport]
   footage: "two phone films of one live show, 21 and 29 seconds: she sings on a stage with drums, guitar and bass under coloured lights"

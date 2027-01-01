@@ -1,0 +1,137 @@
+id: anime-europe-no-ac
+campaign: psyopanime
+title: Europe in summer without AC 😭 | PSYOPANIME NEWS NETWORK
+caption: 'AC on or AC off? Tell me where you live.
+
+
+  Satire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime
+
+
+  #anime #90sanime #psyopanime #animeedit'
+headline:
+- Europe in summer
+- without *AC* 😭
+plain: true
+tall: 1350
+pic_y: 330
+head_y: 195
+logo:
+  file: assets/brands/psyopanime_news_network.png
+  wide: 250
+  x: 165.0
+  y: 428.25
+shots:
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 26.9
+  out: 35.75
+  zoom: 1.6095
+  x: 0.5069
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 35.75
+  out: 39.792
+  zoom: 1.6095
+  x: 0.4264
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 39.792
+  out: 43.0
+  zoom: 1.6095
+  x: 0.5
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 43.0
+  out: 45.042
+  zoom: 1.6095
+  x: 0.4542
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 45.042
+  out: 46.583
+  zoom: 1.6095
+  x: 0.4958
+  y: 0.3423
+  sync: true
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 46.583
+  out: 48.6
+  zoom: 1.6095
+  x: 0.4417
+  y: 0.3423
+  sync: true
+voice:
+- src: work/psyopanime/source/PNN_1_Barry.mp4
+  in: 26.9
+  out: 48.6
+  at: 0.0
+  mute_words: true
+notes:
+- at: 0.1
+  until: 1.43
+  text: Authorities remind
+  y: 1429
+  size: 66
+- at: 0.1
+  until: 1.43
+  text: citizens that
+  y: 1511
+  size: 66
+- at: 1.43
+  until: 3.43
+  text: the use of air
+  y: 1429
+  size: 66
+- at: 1.43
+  until: 3.43
+  text: conditioning
+  y: 1511
+  size: 66
+- at: 3.43
+  until: 6.1
+  text: remains strictly
+  y: 1429
+  size: 66
+- at: 3.43
+  until: 6.1
+  text: unadvised.
+  y: 1511
+  size: 66
+- at: 6.1
+  until: 8.43
+  text: Remember, your sacrifice
+  y: 1429
+  size: 66
+- at: 6.1
+  until: 8.43
+  text: keeps the Earth alive.
+  y: 1511
+  size: 66
+- at: 12.77
+  until: 16.1
+  text: How can you
+  y: 1429
+  size: 66
+- at: 12.77
+  until: 16.1
+  text: stand this heat?
+  y: 1511
+  size: 66
+- at: 16.1
+  until: 18.1
+  text: I keep myself busy.
+  y: 1470
+  size: 66
+- at: 18.1
+  until: 19.77
+  text: It's the only thing
+  y: 1429
+  size: 66
+- at: 18.1
+  until: 19.77
+  text: keeping me sane.
+  y: 1511
+  size: 66

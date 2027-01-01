@@ -1,0 +1,142 @@
+id: parrot-teenagers
+campaign: parrot-finance
+title: They called them teenagers, then heard their jobs 😳
+caption: 'Never judge a founder by their age.
+
+
+  Link in bio to download Parrot
+
+  @ParrotFinance @Parrot_Finance1
+
+
+  #ParrotPartner'
+headline:
+- They called them *teenagers*
+- then heard their jobs 😳
+plain: true
+tall: 1180
+pic_y: 380
+head_y: 225
+caps_y: 1370
+shots:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 181.2
+  out: 182.067
+  zoom: 1.2587
+  x: 0.4069
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 182.067
+  out: 183.167
+  zoom: 1.2587
+  x: 0.4188
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 183.167
+  out: 184.9
+  zoom: 1.2587
+  x: 0.9332
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 310.85
+  out: 312.0
+  zoom: 1.2587
+  x: 1.0
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 312.0
+  out: 313.05
+  zoom: 1.2587
+  x: 0.4763
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 315.0
+  out: 315.167
+  zoom: 1.2587
+  x: 0.4763
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 315.167
+  out: 317.067
+  zoom: 1.2587
+  x: 0.9755
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 317.067
+  out: 319.167
+  zoom: 1.2587
+  x: 0.5355
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 319.167
+  out: 320.367
+  zoom: 1.2587
+  x: 0.4103
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 320.367
+  out: 323.0
+  zoom: 1.2587
+  x: 0.5203
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 323.0
+  out: 324.1
+  zoom: 1.2587
+  x: 0.4543
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 324.1
+  out: 325.9
+  zoom: 1.2587
+  x: 0.4898
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 325.9
+  out: 330.0
+  zoom: 1.2587
+  x: 0.5085
+  y: 0.0
+  sync: true
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 330.0
+  out: 331.1
+  zoom: 1.2587
+  x: 0.4086
+  y: 0.0
+  sync: true
+voice:
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 181.2
+  out: 184.9
+  at: 0.0
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 310.85
+  out: 313.05
+  at: 3.7
+- src: work/parrot/source_syBO69j5SjI.mp4
+  in: 315.0
+  out: 331.1
+  at: 5.9
+notes:
+- at: 0
+  until: 22.0
+  text: Download Parrot on iOS & Android
+  y: 1632
+  size: 50
+  color:
+  - 215
+  - 240
+  - 140
