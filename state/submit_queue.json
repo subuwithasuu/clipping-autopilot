@@ -651,5 +651,23 @@
    "instagram": "ok"
   },
   "handed_in_at": "2027-01-01T18:32:59+00:00"
+ },
+ {
+  "id": "boxabl-studio-13_ig",
+  "campaign": "boxabl",
+  "hook": "THE FULL-SIZE BATHROOM INSIDE A FOLDABLE BOX",
+  "caption": "No drywall in here: the walls are ceramic concrete panels. Would you live in it? @boxabl",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DhqgPXynHkl/"
+  },
+  "posted_at": "2027-01-01T19:01:09Z",
+  "status": "urgent",
+  "pages": [
+   "scalemindsetdaily",
+   "scale-mindset-daily"
+  ],
+  "submitted": {
+   "instagram": "error: the window closed, but the site does not have the link"
+  }
  }
 ]
