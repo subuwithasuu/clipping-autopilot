@@ -3,15 +3,6 @@
   {
    "at": "2026-12-10T21:20+00:00",
    "stage": "score",
-   "result": "growth_20261210-0856 animation score 8.0/10 (weakest: motion)",
-   "next_action": "animation: fix Ensure the bottom caption line never overlaps with potential platform UI overlays in safe zones.",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 49372384428"
-  },
-  {
-   "at": "2026-12-10T21:20+00:00",
-   "stage": "score",
    "result": "growth_20261210-0923 animation score 8.0/10 (weakest: motion)",
    "next_action": "animation: fix Remove the redundant small caption track at the bottom to clean up screen clutter and improve overall composition legibi",
    "to": "produce",
@@ -1738,6 +1729,14 @@
   },
   {
    "at": "2027-01-01T14:13+00:00",
+   "stage": "early_signals",
+   "result": "15 clips, median watch 14%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
+  },
+  {
+   "at": "2027-01-01T17:11+00:00",
    "stage": "early_signals",
    "result": "15 clips, median watch 14%; looks nudged {}",
    "next_action": "diagnose weak clips (review3) and tell the picker",
