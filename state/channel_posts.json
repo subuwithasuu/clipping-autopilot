@@ -152,5 +152,38 @@
   "url": "https://www.youtube.com/shorts/RCb6Wx6I-Yk",
   "at": "2027-01-01T18:30:22+00:00",
   "public": true
+ },
+ {
+  "channel": "founderpitchdaily",
+  "shown_as": "Founder Pitch Daily",
+  "clip": "boxabl-rent-raise",
+  "campaign": "boxabl",
+  "hook": "My landlord raised the *RENT* again 😭",
+  "format": "",
+  "url": "https://www.youtube.com/shorts/kcQua6uoFps",
+  "at": "2027-01-01T22:32:19+00:00",
+  "public": true
+ },
+ {
+  "channel": "startupstagedaily",
+  "shown_as": "Startup Stage Daily",
+  "clip": "boxabl-mom-move-out",
+  "campaign": "boxabl",
+  "hook": "When mom says *MOVE OUT* 😭",
+  "format": "",
+  "url": "https://www.youtube.com/shorts/DcI1Ezz2aSY",
+  "at": "2027-01-01T22:32:19+00:00",
+  "public": true
+ },
+ {
+  "channel": "lastry-q9u",
+  "shown_as": "las try",
+  "clip": "pokemon-73-cents",
+  "campaign": "pokemon-clipping",
+  "hook": "The app says this card is *$0.73* now watch the bids 😳",
+  "format": "",
+  "url": "https://www.youtube.com/shorts/oQcQScnJc-o",
+  "at": "2027-01-01T22:32:19+00:00",
+  "public": true
  }
 ]
