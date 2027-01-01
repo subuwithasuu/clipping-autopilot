@@ -1,15 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-10T09:35+00:00",
-   "stage": "produce",
-   "result": "growth reel growth_20261210-0923",
-   "next_action": "publish: post in a US window",
-   "to": "publish",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
    "at": "2026-12-10T10:05+00:00",
    "stage": "score",
    "result": "growth_20261210-0951 animation score 7.75/10 (weakest: motion)",
@@ -1740,6 +1731,14 @@
    "at": "2027-01-01T03:53+00:00",
    "stage": "early_signals",
    "result": "14 clips, median watch 11%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
+  },
+  {
+   "at": "2027-01-01T06:53+00:00",
+   "stage": "early_signals",
+   "result": "15 clips, median watch 14%; looks nudged {}",
    "next_action": "diagnose weak clips (review3) and tell the picker",
    "to": "diagnose",
    "done": false
