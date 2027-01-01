@@ -1,15 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-10T21:20+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0951 animation score 8.0/10 (weakest: motion)",
-   "next_action": "animation: fix Increase the size of secondary bottom caption text boxes to enhance readability at a glance.",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 49372384428"
-  },
-  {
    "at": "2026-12-10T21:21+00:00",
    "stage": "score",
    "result": "growth_20261210-1307 animation score 7.75/10 (weakest: composition)",
@@ -1740,6 +1731,15 @@
    "result": "posted boxabl-elon-50k (instagram)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
+   "done": true,
+   "closed_by": "unknown"
+  },
+  {
+   "at": "2027-01-01T20:11+00:00",
+   "stage": "early_signals",
+   "result": "16 clips, median watch 13%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
    "done": false
   }
  ],

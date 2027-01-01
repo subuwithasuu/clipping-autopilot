@@ -1,6 +1,21 @@
 {
- "checked": "2027-01-01T17:11+00:00",
+ "checked": "2027-01-01T20:11+00:00",
  "problems": [
+  {
+   "platform": "instagram",
+   "clip_id": "boxabl-studio-13",
+   "error": "post not found on our Instagram account"
+  },
+  {
+   "platform": "instagram",
+   "clip_id": "harley-pro-wrestler",
+   "error": "post not found on our Instagram account"
+  },
+  {
+   "platform": "instagram",
+   "clip_id": "harley-wrestling-cruise",
+   "error": "post not found on our Instagram account"
+  },
   {
    "platform": "instagram",
    "clip_id": "parrot_draft_1a6f499c",
@@ -44,6 +59,16 @@
   {
    "platform": "instagram",
    "clip_id": "parrot_draft_6bad678c",
+   "error": "post not found on our Instagram account"
+  },
+  {
+   "platform": "instagram",
+   "clip_id": "pokemon-gengar-1000",
+   "error": "post not found on our Instagram account"
+  },
+  {
+   "platform": "instagram",
+   "clip_id": "pokemon-childhood",
    "error": "post not found on our Instagram account"
   }
  ]
