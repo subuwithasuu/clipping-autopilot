@@ -700,6 +700,7 @@ LINKS ON PAGE: {links[:60]}
 {docs_text}""", RULES_SCHEMA)
     if not r:
         return ""
+    r |= {k: r.get(k) or [] for k, v in RULES_SCHEMA["properties"].items() if v["type"] == "ARRAY"}              # some models answer null for an empty list
     r["provided_files"] = list(dict.fromkeys([*r["provided_files"], *footage]))              # the brand's own footage never depends on what the model noticed
     if real["pay"]:                      # money and conditions come from the site, never from the model
         r |= {"name": real["name"], "platforms_allowed": list(real["pay"]), "rate_per_1k_usd": max(p[0] for p in real["pay"].values()), "min_payout_usd": min(p[1] for p in real["pay"].values()),

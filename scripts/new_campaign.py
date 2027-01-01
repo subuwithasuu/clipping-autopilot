@@ -58,9 +58,10 @@ def mail(name: str, real: dict, r: dict, got: dict | None, refuse: str = "") -> 
         need.append(f"This brand wants its link in the bio of every page: {real['bio_link']} . Please put it into the bio of the pages above, a clip without it is refused.")
     if not sources.brand_films(name):
         need.append("The brand gives no film that the cloud can load (only YouTube links, or nothing). Please ask the brand in its chat for a Google Drive link to its films, then tell Claude or Antigravity the link.")
+    f = ROOT / "state" / "ig_keys.json"; keys = set(json.loads(f.read_text())) if f.exists() else set()
     first = ["The brand wants to see every reel first. The server sends them, and posts each one as soon as the brand says yes.", ""] if r["workflow"]["drafts_need_preapproval"] else []
     return "\n".join([f"You joined {title}. " + ("I need one thing from you" if len(need) == 1 else "I need your help with a few things" if need else "It runs by itself now"), "",
-                      *(["Its reels go to:", *have, "", "3 a day on each, links handed in right after the post. The first reels are made today.", ""] if have and sources.brand_films(name) else []), *first, *(f"- {x}" for x in need)]).rstrip() + "\n"
+                      *(["Its reels go to:", *have, "", "3 a day on each, links handed in right after the post. The first reels are made today.", *(["The Instagram pages start as soon as they have their key from Meta."] if set(got["instagram"]) - keys else []), ""] if have and sources.brand_films(name) else []), *first, *(f"- {x}" for x in need)]).rstrip() + "\n"
 
 
 def one(f: Path, ask, client) -> str:

@@ -51,18 +51,20 @@ def ask(client, prompt, schema):
     if "refuse" in schema["properties"]:
         return {"youtube": ["brand", "house tour"], "footage": "a film", "rules": "Tag @brand: always.", "never": ["rival", "stock"], "brief": "A box.", "refuse": refuse}
     t = ("folder", "name", "creator_name", "creator_about", "authorising_text", "caption_rules", "style_notes")
-    return {**{k: [] for k in schema["properties"]}, **{k: "New One" for k in t}, "folder": N.cr.re.search(r"Brand (\w+)", prompt)[0], "rate_per_1k_usd": 77, "min_seconds": 15, "max_seconds": 60, "drafts_need_preapproval": False, "face_min_share": .5, "video_list": films}
+    return {**{k: [] for k in schema["properties"]}, **{k: "New One" for k in t}, "folder": N.cr.re.search(r"Brand (\w+)", prompt)[0], "rate_per_1k_usd": 77, "min_seconds": 15, "max_seconds": 60, "drafts_need_preapproval": False, "face_min_share": .5, "video_list": films, "required_hashtags": None}
 
 
 # 1. joined: rules, study, two channels with a key and two pages, a mail without a question
 page("aaa"); assert N.todo() == ["aaa"]
 made = N.main(ask, None); assert made == ["brand-aaa"] and N.todo() == [], made
-r = yaml.safe_load((T / "campaigns/brand-aaa/rules.yaml").read_text()); assert r["payout"]["rate_per_1k_views_usd"] == 2.0 and "status" not in r
+r = yaml.safe_load((T / "campaigns/brand-aaa/rules.yaml").read_text()); assert r["clip"]["required_hashtags"] == [] and r["payout"]["rate_per_1k_views_usd"] == 2.0 and "status" not in r
 text = (T / "config/channels.yaml").read_text(); c = yaml.safe_load(text)
 assert [k for k, v in c["youtube"].items() if "brand-aaa" in v["campaigns"]] == ["one", "two"] and [k for k, v in c["instagram"].items() if "brand-aaa" in v["campaigns"]] == ["other", "one"], text
 assert text.replace("[brand-aaa]", "[]") == CH                                            # nothing else changed, every comment is still there
 s = yaml.safe_load((T / "config/format_study.yaml").read_text())["brand-aaa"]; assert s["youtube"][0] == "brand" and D.re.search(s["never"], "a RIVAL house", D.re.I) and not D.re.search(s["never"], "arrival", D.re.I)
 mail = (T / "work/joined/brand-aaa.md").read_text(); assert mail.startswith("You joined Brand aaa. It runs by itself now\n") and "one, two" in mail and "see every reel first" not in mail, mail
+assert "as soon as they have their key from Meta" in mail, mail                      # never promise a post on a page that cannot post yet
+(T / "state/ig_keys.json").write_text('["other", "one"]'); assert "key from Meta" not in N.mail("brand-aaa", {"name": "B"}, r, {"youtube": ["one"], "instagram": ["other", "one"]})
 print("ok  a joined campaign is set up completely")
 
 # 2. one channel left, a brand that wants to see everything first

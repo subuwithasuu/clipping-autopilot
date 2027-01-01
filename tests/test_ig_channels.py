@@ -38,6 +38,7 @@ with tempfile.TemporaryDirectory() as t:
         code = I.main()
     q = {x["id"]: x["instagram"] for x in json.loads((I.C.STATE / "post_queue.json").read_text())}
     assert sent == [("1", "SECRET-new"), ("2", "SECRET-2")] and code == 3 and "new key needed: foldablehomeclipshq" in out.getvalue() and "SECRET-" not in out.getvalue(), (sent, code, out.getvalue())
+    assert json.loads((I.C.STATE / "ig_keys.json").read_text()) == sorted(json.loads(I.KEYS.read_text()))      # names only, so that everybody sees which pages can post
     assert "meanwhile" in QF.read_text(), "what somebody else wrote into the queue during the post must stay"
     assert q["a"].endswith("/1") and q["b"] == "ready" and q["e"].endswith("/2") and q["c"] == "ready" and q["d"] == "no" and noted == ["instagram"] * 2, q
     assert [x["id"] for x in json.loads((I.C.STATE / "submit_queue.json").read_text())] == ["a_ig", "e_ig"]

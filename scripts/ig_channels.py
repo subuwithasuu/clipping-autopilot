@@ -64,6 +64,8 @@ def main() -> int:
     now = datetime.now(timezone.utc); dead = [] if dry else renew(keys, now)
     if "--keys" in sys.argv:
         print("\n".join(f"{'ok  ' if n in keys and n not in dead else 'none'} {n}" for n in pages["instagram"])); return 0
+    if not dry and sorted(keys) != C.load(C.STATE / "ig_keys.json", []):
+        (C.STATE / "ig_keys.json").write_text(json.dumps(sorted(keys), indent=1))       # names only, as in state/channel_keys.json
     sched, q, done = yaml.safe_load((C.ROOT / "config" / "posting.yaml").read_text())["schedule"], C.load(C.STATE / "post_queue.json", []), C.load(DONE, [])
     was = copy.deepcopy(q)
     for name, page in pages["instagram"].items():
