@@ -124,12 +124,22 @@ def note_login(ok: bool) -> None:
                                                       .isoformat(timespec="minutes")}))
 
 
+def keep_login(ctx, path: str) -> None:
+    """The server's saved login, renewed by what the site gave us on this visit, so that it does not end when the Mac stays closed for weeks. Nothing of other sites is kept."""
+    s = ctx.storage_state(); s = {"cookies": [c for c in s["cookies"] if "contentrewards" in c["domain"]], "origins": [o for o in s["origins"] if "contentrewards" in o["origin"]]}
+    if not any("session" in c["name"] for c in s["cookies"]):
+        return
+    new = Path(path + ".new"); new.touch(mode=0o600); new.chmod(0o600); new.write_text(json.dumps(s)); new.replace(path)
+
+
 def logged_in(page) -> bool | None:
     page.goto(f"{BASE}/c/campaigns", wait_until="domcontentloaded")    # needs login (Discover is public)
     page.wait_for_timeout(5000)
     for _ in range(40):                            # a slow page used to count as logged in, so wait for proof either way
         if (ok := signed_in(page)) is not None:
             note_login(ok)
+            if ok and os.environ.get("CR_STATE"):
+                keep_login(page.context, os.environ["CR_STATE"])
             return ok
         page.wait_for_timeout(1000)
     log("the campaigns page did not load: login state left as it was")

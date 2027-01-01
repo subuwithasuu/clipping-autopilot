@@ -86,12 +86,14 @@ print("ok  no film, no answer: nothing is lost")
 # 5. the films a brand shares by link
 assert sources.brand_films("brand-aaa") == {"IN-folder_1": "https://drive.google.com/file/d/IN-folder_1/view"}, sources.brand_films("brand-aaa")
 
+r["sources"] = {"video_list": ["https://www.dropbox.com/scl/fo/abc/folder?rlkey=1", "https://www.dropbox.com/scl/fi/xyz9/one.mp4?rlkey=2"]}; (T / "campaigns/brand-aaa/rules.yaml").write_text(yaml.safe_dump(r)); assert list(sources.brand_films("brand-aaa")) == ["xyz9"]      # a folder there cannot be opened, a single film can
+
 # 6. which campaign GitHub makes reels for
 now = datetime(2027, 1, 2, 9, tzinfo=timezone.utc); q = T / "state/post_queue.json"; q.write_text("[]"); (T / "state/draft_queue.json").write_text("[]")
 (T / "config/channels.yaml").write_text("per_day: 3\nyoutube:\n  a: {campaigns: [brand-aaa]}\n  b: {campaigns: [brand-bbb]}\n  c: {campaigns: [hand]}\n"); (T / "config/format_study.yaml").write_text("brand-aaa: {youtube: []}\nbrand-bbb: {youtube: []}\nhand: {youtube: [], cloud: false}\nnochannel: {youtube: []}\n")
 q.write_text(json.dumps([{"campaign": "brand-aaa", "youtube": "ready"}] * 2)); assert D.next_campaign(now) == "brand-bbb"                                      # the emptier line first
 (T / "state/reel_tries.json").write_text(json.dumps({"brand-bbb": "2027-01-02T08:01:00+00:00"})); assert D.next_campaign(now) == "brand-aaa"                       # once per day of the free models
 (T / "state/reel_tries.json").write_text(json.dumps({"brand-bbb": "2027-01-02T07:59:00+00:00"})); assert D.next_campaign(now) == "brand-bbb"                       # that was yesterday's
-q.write_text(json.dumps([{"campaign": "brand-aaa", "youtube": "ready"}] * 6)); (T / "state/draft_queue.json").write_text(json.dumps([{"campaign": "brand-bbb", "status": "draft_pending"}] * 12)); assert D.next_campaign(now) == ""
+q.write_text(json.dumps([{"campaign": "brand-aaa", "youtube": "ready"}] * 18)); (T / "state/draft_queue.json").write_text(json.dumps([{"campaign": "brand-bbb", "status": "draft_pending"}] * 18)); assert D.next_campaign(now) == ""
 print("ok  the emptiest line gets new reels, once a day")
 shutil.rmtree(T)

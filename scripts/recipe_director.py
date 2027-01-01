@@ -188,9 +188,9 @@ def a_day(campaign: str) -> int:
 
 
 def enough(queue: list[dict], campaign: str, posts_a_day: int = 0, drafts: list[dict] = ()) -> bool:
-    """Four reels wait for the owner's yes, as many lie ready as the campaign's channels post in two days, or the brand has four days of them to look at: more would only get old."""
+    """Four reels wait for the owner's yes, or six days of them lie ready or wait for the brand: the owner may be away for two weeks, and more would only get old."""
     posts = posts_a_day or a_day(campaign) or 3; mine = [x for x in queue if x.get("campaign") == campaign]
-    return sum(x.get("status") == "asked" for x in mine) >= 4 or sum(x.get("youtube") == "ready" for x in mine) >= 2 * posts or waiting(drafts, campaign) >= 4 * posts
+    return sum(x.get("status") == "asked" for x in mine) >= 4 or sum(x.get("youtube") == "ready" for x in mine) + waiting(drafts, campaign) >= 6 * posts
 
 
 def waiting(drafts: list[dict], campaign: str) -> int:

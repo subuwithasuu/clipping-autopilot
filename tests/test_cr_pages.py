@@ -209,6 +209,12 @@ def main():
     print("ok  one run at a time")
     flat = cr.fact({"name": "Shop", "configuration": {"budget": 100000, "payoutModel": [{"amount": 1000, "platform": "youtube"}]}})                       # pays per accepted post, not per view (Superstore, 28 Dec 2026)
     assert flat["pay"] == {} and flat["flat"] == {"youtube": 10.0}
+    # the server keeps the newer login of every visit, only this site's part, readable for nobody else; a visit without a login changes nothing
+    f, ctx = T / "login.json", types.SimpleNamespace(storage_state=lambda: {"cookies": got_, "origins": [{"origin": "https://contentrewards.com", "localStorage": []}, {"origin": "https://ads.example", "localStorage": []}]}); f.write_text("old")
+    got_ = [{"name": "x", "domain": ".ads.example"}]; cr.keep_login(ctx, str(f)); assert f.read_text() == "old"
+    got_ = [{"name": "__Host-cr-session", "domain": "contentrewards.com"}, {"name": "x", "domain": ".ads.example"}]; cr.keep_login(ctx, str(f)); s_ = json.loads(f.read_text())
+    assert [c["name"] for c in s_["cookies"]] == ["__Host-cr-session"] and len(s_["origins"]) == 1 and oct(f.stat().st_mode)[-3:] == "600", s_
+    print("ok  the server's login renews itself")
     print("PROVEN")
 
 

@@ -106,9 +106,9 @@ assert yaml.safe_load((R / "config" / "autopilot.yaml").read_text())["ask_owner"
 yt_, root_ = Y.youtube, Y.ROOT; Y.youtube = lambda: {"a": {"campaigns": ["boxabl"]}, "b": {"campaigns": ["boxabl"], "new": True}}; Y.ROOT = box
 assert Y.keyless() == {"b"} and Y.channel_for("boxabl", []) == "a"; (box / "state" / "channel_keys.json").write_text('["b"]'); assert Y.keyless() == {"a"} and Y.channel_for("boxabl", []) == "b"
 Y.youtube, Y.ROOT = yt_, root_
-# enough = what the campaign's channels post in two days, or four that wait for an answer
+# enough = what the campaign's channels post in six days, or four that wait for an answer
 wait_ = lambda n, **k: [{"campaign": "boxabl", **k} for _ in range(n)]
-assert D.enough(wait_(4, status="asked"), "boxabl") and not D.enough(wait_(5, status="approved", youtube="ready"), "boxabl", posts_a_day=3) and D.enough(wait_(6, status="approved", youtube="ready"), "boxabl", posts_a_day=3) and not D.enough(wait_(9, status="posted", youtube="https://x"), "boxabl", posts_a_day=3)
+assert D.enough(wait_(4, status="asked"), "boxabl") and not D.enough(wait_(17, status="approved", youtube="ready"), "boxabl", posts_a_day=3) and D.enough(wait_(18, status="approved", youtube="ready"), "boxabl", posts_a_day=3) and not D.enough(wait_(9, status="posted", youtube="https://x"), "boxabl", posts_a_day=3)
 
 # four mails answered within a minute: GitHub cancels a run that waits in line behind another one, and its yes would be lost. So no line; scripts/push.sh joins what runs at the same time
 w = yaml.safe_load((R / ".github/workflows/owner-yes.yml").read_text()); assert "concurrency" not in w and "scripts/push.sh" in w["jobs"]["answer"]["steps"][-1]["run"]

@@ -52,7 +52,7 @@ def brand_films(campaign: str) -> dict[str, str]:
     import yaml
     f = ROOT / "campaigns" / campaign / "rules.yaml"; src = ((yaml.safe_load(f.read_text()) or {}).get("sources") or {}) if f.exists() else {}
     links = [v for u in [*(src.get("provided_files") or []), *(src.get("video_list") or [])] for v in (folder(u) if "/folders/" in u else [u])]
-    return {video_id(u): u for u in links if fetchable(u) and not is_youtube(u)}
+    return {video_id(u): u for u in links if fetchable(u) and not is_youtube(u) and "/scl/fo/" not in u}      # a Dropbox folder comes as one big archive: cannot be opened here
 
 PROXY_CAP_BYTES = int(2.3e9 * 0.9)      # IPRoyal plan: ~2.3 GB left, stop at 90% and open a needs-you issue (health.py reads state/proxy_budget.json)
 
