@@ -1,6 +1,52 @@
 {
- "read": "2026-12-31T09:24+00:00",
+ "read": "2027-01-01T05:31+00:00",
  "campaigns": {
+  "060635de-eda4-4ed0-a019-b6ab1f5e2c46": {
+   "name": "Harley Cameron | Viral Clipping Campaign",
+   "brand": "harley cameron clipping",
+   "budget": 1000.0,
+   "spent": 178.11,
+   "open": true,
+   "almost_full": false,
+   "people": 25,
+   "approved_clips": 39,
+   "views": 189544,
+   "pay": {
+    "tiktok": [
+     1.0,
+     1.0,
+     50.0
+    ],
+    "instagram": [
+     1.0,
+     1.0,
+     50.0
+    ],
+    "youtube": [
+     1.0,
+     1.0,
+     50.0
+    ],
+    "x": [
+     1.0,
+     1.0,
+     50.0
+    ],
+    "facebook": [
+     1.0,
+     1.0,
+     50.0
+    ]
+   },
+   "flat": {},
+   "draft_first": false,
+   "show_audience": false,
+   "bio_link": "",
+   "topics": [
+    "entertainment"
+   ],
+   "rules": "Use the Harley Cameron video provided in the campaign reference materials\\.\nCreate engaging, high\\-quality short\\-form videos\\.\nUse an attention\\-grabbing hook within the first 2 seconds\\.\nKeep Harley Cameron as the main focus of the video\\.\nAdd engaging captions or creative edits where appropriate\\.\nUse vertical 9:16 format\\.\nInclude \\#HarleyCameron in the caption\\.\nDo not use fake views, bots or paid engagement\\.\nDo not add misleading captions or imply an official affiliation\\.\nOnly use authorized footage and audio\\.\nKeep your submitted videos public\\."
+  },
   "712b873b-e8ab-4006-a0d8-d70c110bf849": {
    "name": "Ryleeex YouTube Campaign",
    "brand": "Balance Reddit Marketing",
@@ -10,7 +56,7 @@
    "almost_full": false,
    "people": 106,
    "approved_clips": 153,
-   "views": 124470,
+   "views": 137571,
    "pay": {},
    "flat": {
     "youtube": 5.0
@@ -27,12 +73,12 @@
    "name": "Mobile Edtech App | $2.50 CPM Slideshows & Clips",
    "brand": "Peptides Academy",
    "budget": 1000.0,
-   "spent": 912.73,
+   "spent": 996.15,
    "open": true,
    "almost_full": true,
    "people": 9,
    "approved_clips": 47,
-   "views": 367609,
+   "views": 404559,
    "pay": {
     "instagram": [
      2.5,
@@ -64,57 +110,16 @@
    ],
    "rules": "Make one of these two formats. They are what gets views\nFormat 1, story to app. Open on a surprising peptide fact (for example the first drug in the Ozempic class came from Gila monster spit), tell the story in 30-60 s, show the Peptides Academy app near the start and end on that lesson\nFormat 2, Duolingo for peptides slideshow. 4-6 slides, slide 1 is your hook, the middle slides teach one thing with app screenshots, the last slide shows the app and your streak\nA dedicated account just for Peptides Academy posts is welcome, and no followers are needed to start\nFace videos are 15-45 s, vertical, in English, Spanish or Portuguese, with your face and voice\nHook in the first 2 seconds, for example I tried learning peptide science in 5 minutes a day\nEasy hook that works, Peptides Academy is like Duolingo for peptides\nBest topic right now is GLP-1s (semaglutide, tirzepatide, retatrutide). Most of our audience is 40 and over, so talk to them\nGLP-1 hooks that work, for example What nobody explains about how Ozempic actually works, or I finally understood the difference between semaglutide and tirzepatide\nFace videos and slideshows show the Peptides Academy app or website on screen for at least 3 seconds (a lesson, a quiz or your streak)\nShow the app near the beginning of the post, not only in the middle or at the end. The first 5 seconds of a video or slide 2 of a slideshow is best (new from Dec 22)\nEvery post needs a new story with a different angle. The same story reworded or with new photos gets rejected, but posting the same video on your other platforms is fine (new from Dec 22)\nUse a different real app screen in each post (new from Dec 22)\nPosts with under 0.5% likes per view get rejected, for example fewer than 5 likes on 1,000 views (new from Dec 22)\nKeep your post up. Deleted posts do not get paid (new from Dec 22)\nSay or show the name Peptides Academy in the video or caption\nUse the paid partnership label or #ad\nEducation only. No dosing, no how much to take, no where to buy\nNo claims that anything treats, cures or prevents a disease, and no medical advice\nYou can name the peptides the app has courses on (for example BPC-157, GHK-Cu, semaglutide), as things you are learning about\nNo before and after bodies, no injecting on camera\nNo AI voice spam, no bought views\nLink in bio is NOT required, even though it shows under requirements. You can skip it\nSlideshows go up as a Reel, Short or TikTok photo carousel, with your own text or voice. Ready-made slides and hooks are in the brand assets zip\nJoin the creator Discord for hooks, help and updates discord.gg/btx3uHRwEn\nThe app works in English, Spanish and Portuguese and we welcome Spanish and Portuguese speaking creators. Switch the app language to match your audience before you record (Profile, then Settings, then Language)"
   },
-  "401f9458-d426-47fb-9f8f-83002a162cb5": {
-   "name": "Jason Wojo Clipping | Coach & Mentor | Viral Clips",
-   "brand": "Jason Wojo",
-   "budget": 20400.0,
-   "spent": 19428.17,
-   "open": true,
-   "almost_full": true,
-   "people": 453,
-   "approved_clips": 5536,
-   "views": 16838963,
-   "pay": {
-    "tiktok": [
-     1.0,
-     1.0,
-     250.0
-    ],
-    "instagram": [
-     1.0,
-     1.0,
-     250.0
-    ],
-    "youtube": [
-     1.0,
-     1.0,
-     250.0
-    ],
-    "facebook": [
-     1.0,
-     1.0,
-     250.0
-    ]
-   },
-   "flat": {},
-   "draft_first": true,
-   "show_audience": false,
-   "bio_link": "",
-   "topics": [
-    "coach-mentor"
-   ],
-   "rules": "- Must tag @thejasonwojo in all posts and tag me too so I see it in my tags\n- must use the right branding and congruent fonts to what content you currently see on my instagram\n- editing must be very professional and stand out as we are B2B and need to make sure brand is congruent\n- do not post any clips that can hurt brand reputation ( I like cursing but don't have a clip with 10 curse words in it)\n- must target United States people with content - not international bot views ( if bots are found, refund will be required)\n- Videos must get at least 1000 views to be approved\n"
-  },
   "079cf4a5-9629-4a7a-b4e8-ca33d5b40258": {
    "name": "Pokemon Clipping !",
    "brand": "Clipperazzi",
    "budget": 4600.0,
-   "spent": 2948.86,
+   "spent": 3055.84,
    "open": true,
    "almost_full": false,
-   "people": 119,
-   "approved_clips": 1317,
-   "views": 2022214,
+   "people": 120,
+   "approved_clips": 1367,
+   "views": 2087301,
    "pay": {
     "tiktok": [
      1.5,
@@ -181,12 +186,12 @@
    "name": "Content Rewards x WayinVideo UGC",
    "brand": "Content Rewards x WayinVideo",
    "budget": 10000.0,
-   "spent": 3756.24,
+   "spent": 3791.2,
    "open": true,
    "almost_full": false,
    "people": 11,
-   "approved_clips": 83,
-   "views": 758270,
+   "approved_clips": 84,
+   "views": 769458,
    "pay": {
     "tiktok": [
      4.0,
@@ -282,12 +287,12 @@
    "name": "Boxabl Official Clipping",
    "brand": "Clip Farm",
    "budget": 110065.95,
-   "spent": 34495.57,
+   "spent": 34953.9,
    "open": true,
    "almost_full": false,
-   "people": 1120,
-   "approved_clips": 5287,
-   "views": 51579560,
+   "people": 1130,
+   "approved_clips": 5340,
+   "views": 52004779,
    "pay": {
     "youtube": [
      1.0,
