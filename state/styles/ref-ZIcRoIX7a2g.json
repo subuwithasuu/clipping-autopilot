@@ -1,0 +1,78 @@
+{
+ "psychology": {
+  "emotional_trigger": "National pride and curiosity",
+  "curiosity_gap": "Who will win the historical battle?",
+  "open_loop": "Will the fortress withstand the attack?",
+  "payoff_timing": "Midway through each character introduction",
+  "retention_mechanics": "Fast character swaps and dynamic camera angles",
+  "social_proof": "High engagement on historical comparison formats",
+  "shareable_because": "Appeals to history buffs and regional audiences"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated historical figure appears with dramatic sound and text popup",
+  "why": "Immediate visual engagement stops the scroll"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": [
+   "1.0x",
+   "1.5x on impact"
+  ],
+  "transitions": [
+   "whip pan",
+   "quick cut"
+  ],
+  "kinetic_type": "pop-in word by word"
+ },
+ "graphics": {
+  "layout": "Centered character with top subtitles and 3D environment",
+  "type_treatment": "Bold outlined sans-serif with high contrast",
+  "palette_mood": "Cinematic historical adventure"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Dramatic directional lighting",
+  "stop_motion_feel": false,
+  "depth": "Layered parallax backgrounds"
+ },
+ "sound": {
+  "music": "Epic orchestral cinematic beat",
+  "sfx": "Whooshes, sword clashes, footsteps",
+  "voice": "Deep theatrical narration"
+ },
+ "script_structure": "hook > character intro > conflict > escalation > climax",
+ "camera": "Dynamic orbits and push-ins on characters",
+ "caption_style": "Single centered word popups with outline",
+ "id": "ref-ZIcRoIX7a2g",
+ "name": "Historical Character Showdown",
+ "colors": {
+  "bg": "#2b2620",
+  "accent": "#d4af37",
+  "text": "#ffffff",
+  "extra": [
+   "#a83232",
+   "#3262a8",
+   "#d19a3b"
+  ]
+ },
+ "fonts": {
+  "head": "Poppins",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast rhythm with cuts every 1.5 seconds",
+ "signature": [
+  "Epic 3D characters",
+  "Rapid word reveals",
+  "Cinematic historical showdowns"
+ ],
+ "source": "reference reel state/refs/ZIcRoIX7a2g"
+}

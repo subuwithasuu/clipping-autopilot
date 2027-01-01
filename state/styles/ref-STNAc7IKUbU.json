@@ -1,0 +1,76 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity about smart business tactics",
+  "curiosity_gap": "Will lowering the price actually beat the competitor?",
+  "open_loop": "Who will get more customers in the end?",
+  "payoff_timing": "Final frame revealing the winner",
+  "retention_mechanics": "Pacing speed of sales transactions",
+  "social_proof": "Crowd choosing one stand over another",
+  "shareable_because": "Clever marketing trick viewers want to discuss"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Two stands side-by-side displaying different prices on signs",
+  "why": "Immediate visual contrast creates a puzzle the viewer needs solved"
+ },
+ "animation": {
+  "easing": [
+   "power2.out"
+  ],
+  "speed_ramps": [
+   "1.2x normal speed"
+  ],
+  "transitions": [
+   "hard cuts"
+  ],
+  "kinetic_type": [
+   "static text overlay"
+  ]
+ },
+ "graphics": {
+  "layout": "split screen format with blurred vertical edges",
+  "type_treatment": "minimalist sans serif with emoji",
+  "palette_mood": "neutral documentary style"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "natural daylight",
+  "stop_motion_feel": false,
+  "depth": "flat"
+ },
+ "sound": {
+  "music": "upbeat instrumental background track",
+  "sfx": "cash register and footsteps",
+  "voice": "none"
+ },
+ "script_structure": "hook > comparison > escalation > resolution > loop",
+ "camera": "static tripod medium shot",
+ "caption_style": "simple top aligned header",
+ "id": "ref-STNAc7IKUbU",
+ "name": "Pricing Strategy Comparison",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#228B22",
+   "#F5F5F5",
+   "#000000"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out"
+ ],
+ "pace": "fast rhythm with quick transaction cuts",
+ "signature": [
+  "business idea",
+  "strategy test",
+  "smart pricing"
+ ],
+ "source": "reference reel state/refs/STNAc7IKUbU"
+}

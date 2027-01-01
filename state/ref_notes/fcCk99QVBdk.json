@@ -1,0 +1,47 @@
+{
+ "src": "state/refs/fcCk99QVBdk",
+ "name": "Color Gamut Visualization",
+ "notes": {
+  "hook_by_second": [
+   "Show 3D pinboard, text: YOUR TV CAN'T",
+   "Text completes: SHOW ALL COLORS",
+   "Camera pans to show color spectrum triangle",
+   "UI elements pop up with BT.2020 specs",
+   "Counter starts ticking up rapidly"
+  ],
+  "script_lines": [
+   "Your TV can't show all colors.",
+   "Here is the BT.2020 standard.",
+   "Notice how much of the color space is left dark."
+  ],
+  "cut_times": [
+   0.0,
+   2.5,
+   5.0,
+   8.0
+  ],
+  "palette_hexes": [
+   "#EFECE6",
+   "#F5A623",
+   "#1A1A1A",
+   "#2C3E50",
+   "#E74C3C"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "parallax",
+   "orbit rotation",
+   "counter roll"
+  ],
+  "kinetic_text": "Pill container scales up with drop shadow",
+  "sfx_and_music": "Subtle mechanical clicks paired with digital risers",
+  "why_viral": "Combines satisfying 3D satisfying loops with educational data revelation"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Close up of 3D pinboard with text overlay: YOUR TV CAN'T SHOW ALL COLORS",
+  "why": "Challenges a common assumption with high-contrast text and 3D graphic"
+ },
+ "script_structure": "hook > problem > explanation > data > payoff",
+ "transcript": ""
+}

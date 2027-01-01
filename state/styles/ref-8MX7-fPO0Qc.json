@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "morbid curiosity",
+  "curiosity_gap": "what happens to the wound next",
+  "open_loop": "will the remedy work or worsen it",
+  "payoff_timing": "every 3 to 5 seconds",
+  "retention_mechanics": "rapid visual transformation loops",
+  "social_proof": "none",
+  "shareable_because": "grossly fascinating pixel simulation"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "pixel leg covered in strange parasites with a fluid pouring on it",
+  "why": "instantly triggers disgust and extreme curiosity to see the outcome"
+ },
+ "animation": {
+  "easing": [
+   "linear",
+   "steps(12)"
+  ],
+  "speed_ramps": "constant fast pace",
+  "transitions": "direct hard cuts",
+  "kinetic_type": "instant pop-up text labels"
+ },
+ "graphics": {
+  "layout": "vertical 9:16 retro pixel simulation",
+  "type_treatment": "pixelated boxed retro font",
+  "palette_mood": "gritty retro video game"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital pixel art",
+  "lighting": "flat retro game lighting",
+  "stop_motion_feel": false,
+  "depth": "2D side-scrolling layers"
+ },
+ "sound": {
+  "music": "chiptune ambient loop",
+  "sfx": "retro 8-bit squishing and splashing",
+  "voice": "text-to-speech narrator"
+ },
+ "script_structure": "hook > action > reaction > microscope zoom > final result",
+ "camera": "static wide shot with close-up pans",
+ "caption_style": "minimal pixel labels pointing to objects",
+ "id": "ref-8MX7-fPO0Qc",
+ "name": "Pixelated Medical Experiment",
+ "colors": {
+  "bg": "#101010",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#8B0000",
+   "#4169E1",
+   "#CD853F"
+  ]
+ },
+ "fonts": {
+  "head": "Press Start 2P",
+  "body": "VT323"
+ },
+ "easing": [
+  "linear",
+  "steps(12)"
+ ],
+ "pace": "fast, cuts every 2 seconds",
+ "signature": [
+  "pixel simulation",
+  "rapid progression",
+  "gross-out science"
+ ],
+ "source": "reference reel state/refs/8MX7-fPO0Qc"
+}

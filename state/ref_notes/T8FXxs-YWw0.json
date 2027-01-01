@@ -1,0 +1,49 @@
+{
+ "src": "state/refs/T8FXxs-YWw0",
+ "name": "Sewing Mechanism Explainer",
+ "notes": {
+  "hook_by_second": [
+   "Zoom into needle creating thread loop",
+   "Text label appears saying LOOP",
+   "Camera pans down to feed dogs",
+   "Label updates to FEED DOGS",
+   "Pull back to show full sewing machine"
+  ],
+  "script_lines": [
+   "Make a small loop with the thread.",
+   "These are called feed dogs.",
+   "And this part controls the tension.",
+   "This is how a sewing machine works."
+  ],
+  "cut_times": [
+   "0:00",
+   "0:03",
+   "0:06",
+   "0:09"
+  ],
+  "palette_hexes": [
+   "#1e293b",
+   "#f59e0b",
+   "#ffffff",
+   "#ef4444",
+   "#3b82f6",
+   "#d97706"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "macro pan",
+   "orbit rotate",
+   "pop-in text"
+  ],
+  "kinetic_text": "Centered bold outline text popping in word by word with yellow highlights",
+  "sfx_and_music": "Acoustic upbeat background track with crisp mechanical clicks on every part reveal",
+  "why_viral": "Combines highly satisfying 3D macro visuals of familiar objects with bite-sized educational pacing"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zoom into a needle forming a thread loop with clear text labeling 'LOOP'",
+  "why": "Instantly captures attention with macro visuals and clear on-screen labeling of mechanical parts"
+ },
+ "script_structure": "hook > mechanism_breakdown > internal_parts > full_view > loop",
+ "transcript": ""
+}

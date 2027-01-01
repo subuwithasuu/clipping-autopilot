@@ -1,0 +1,47 @@
+{
+ "src": "state/refs/M_eFg1-oEyQ",
+ "name": "Historical Storytelling Animation",
+ "notes": {
+  "hook_by_second": [
+   "Character looks over wall",
+   "Narration introduces tension",
+   "Music swells",
+   "Army shown below",
+   "Title setup"
+  ],
+  "script_lines": [
+   "A thousand men attempted to breach the wall.",
+   "The commander smiles as danger approaches.",
+   "Everyone was completely knocked out."
+  ],
+  "cut_times": [
+   0,
+   3,
+   7,
+   12,
+   18
+  ],
+  "palette_hexes": [
+   "#111827",
+   "#F59E0B",
+   "#FFFFFF",
+   "#1E3A8A",
+   "#EF4444"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax"
+  ],
+  "kinetic_text": "word by word color change",
+  "sfx_and_music": "orchestral buildup with transition whooshes",
+  "why_viral": "combines engaging 3D animation with strong historical storytelling and rapid pacing"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated character looking over a wall with dramatic music starting",
+  "why": "Instantly establishes stakes and setting"
+ },
+ "script_structure": "hook > escalation > twist > payoff > loop",
+ "transcript": ""
+}

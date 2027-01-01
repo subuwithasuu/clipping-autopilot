@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Awe and fascination",
+  "curiosity_gap": "How does this defense mechanism work?",
+  "open_loop": "What protection feature is coming next?",
+  "payoff_timing": "Every 3 to 4 seconds",
+  "retention_mechanics": "Fast visual transformations and 3D cutaways",
+  "social_proof": "High visual production quality",
+  "shareable_because": "Tech enthusiasts love hidden vehicle specs"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "3D animated vehicle driving with glowing shield dome activating",
+  "why": "Immediate high-end 3D visual spectacle arrests the scroll"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power3.inOut"
+  ],
+  "speed_ramps": "Constant smooth 60fps 3D motion",
+  "transitions": "Direct cut to new feature angle",
+  "kinetic_type": "Fade in with subtle upward drift"
+ },
+ "graphics": {
+  "layout": "Centered 3D object with floating callout text",
+  "type_treatment": "All-caps sans-serif with glowing stroke",
+  "palette_mood": "High-tech industrial cinematic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Studio lighting with ambient occlusion",
+  "stop_motion_feel": false,
+  "depth": "Deep 3D perspective"
+ },
+ "sound": {
+  "music": "Electronic tech beat",
+  "sfx": "Whooshes and mechanical hums",
+  "voice": "None"
+ },
+ "script_structure": "hook > feature_one > feature_two > feature_three > loop",
+ "camera": "Dynamic orbiting 3D camera",
+ "caption_style": "Minimal top-center floating labels",
+ "id": "ref-nXNL83Y7ZWU",
+ "name": "Armored Car Features",
+ "colors": {
+  "bg": "#111111",
+  "accent": "#F5D77F",
+  "text": "#FFFFFF",
+  "extra": [
+   "#4AA3DF",
+   "#2ECC71",
+   "#333333"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power3.inOut"
+ ],
+ "pace": "Fast, exactly one feature per cut",
+ "signature": [
+  "3D vehicle cutaways",
+  "Glowing tech labels",
+  "Rapid-fire features"
+ ],
+ "source": "reference reel state/refs/nXNL83Y7ZWU"
+}

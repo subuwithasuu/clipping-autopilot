@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement and curiosity",
+  "curiosity_gap": "How did he get trapped behind a wall?",
+  "open_loop": "Will the shopkeeper help him escape?",
+  "payoff_timing": "Mid-point revelation of the real estate plot",
+  "retention_mechanics": "Fast character animation and dialogue pacing",
+  "social_proof": "High engagement cartoon skits format",
+  "shareable_because": "Relatable property dispute wrapped in comedy"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated character jumping over a wall with bold text appearing below",
+  "why": "Visual absurdity creates immediate cognitive dissonance and forces the viewer to stay"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Constant dialogue pacing with quick cuts",
+  "transitions": "Hard cuts between scenes",
+  "kinetic_type": "Pop-in white text with black outlines"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 animated cartoon scene with centered captions",
+  "type_treatment": "Bold sans-serif with stroke, center-screen placement",
+  "palette_mood": "Bright, playful, animated comic style"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 2D animation",
+  "lighting": "Flat vector shading",
+  "stop_motion_feel": false,
+  "depth": "Layered 2.5D parallax background"
+ },
+ "sound": {
+  "music": "Upbeat comedic background track",
+  "sfx": "Cartoon pop and jump swooshes",
+  "voice": "Expressive voiceover dialogue in character"
+ },
+ "script_structure": "hook > problem > escalation > climax > resolution",
+ "camera": "Static wide shots with character tracking zooms",
+ "caption_style": "Single-word or short-phrase highlighted pop-ups",
+ "id": "ref-BToLT3KyUEY",
+ "name": "Animated Story Explainer",
+ "colors": {
+  "bg": "#8B4513",
+  "accent": "#FFD700",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1E90FF",
+   "#32CD32",
+   "#FF4500"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Fast-paced punchy cuts every 2-3 seconds",
+ "signature": [
+  "Animated sketch format",
+  "Bold outlined captions",
+  "Humorous storytelling"
+ ],
+ "source": "reference reel state/refs/BToLT3KyUEY"
+}

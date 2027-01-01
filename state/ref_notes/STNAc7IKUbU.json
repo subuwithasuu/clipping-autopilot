@@ -1,0 +1,48 @@
+{
+ "src": "state/refs/STNAc7IKUbU",
+ "name": "Pricing Strategy Comparison",
+ "notes": {
+  "hook_by_second": [
+   "Text overlay appears",
+   "Sign changes numbers",
+   "Customers arrive",
+   "Crowd forms",
+   "Stand sells out"
+  ],
+  "script_lines": [
+   "Watch these two stands compete on price.",
+   "Stand A drops prices.",
+   "Stand B holds steady.",
+   "Who wins the day?"
+  ],
+  "cut_times": [
+   "0.0",
+   "1.5",
+   "3.0",
+   "4.5",
+   "6.0"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#FFFFFF",
+   "#FFD700",
+   "#228B22",
+   "#F5F5F5"
+  ],
+  "motion_types": [
+   "static text",
+   "hard cuts",
+   "zoom punch"
+  ],
+  "kinetic_text": "fades in at top center",
+  "sfx_and_music": "upbeat tempo with cash chime",
+  "why_viral": "simple economic experiment with clear visual stakes"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Two stands side-by-side displaying different prices on signs",
+  "why": "Immediate visual contrast creates a puzzle the viewer needs solved"
+ },
+ "script_structure": "hook > comparison > escalation > resolution > loop",
+ "transcript": ""
+}

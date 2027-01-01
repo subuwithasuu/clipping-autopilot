@@ -1,0 +1,50 @@
+{
+ "src": "state/refs/8MX7-fPO0Qc",
+ "name": "Pixelated Medical Experiment",
+ "notes": {
+  "hook_by_second": [
+   "leg shown with infection",
+   "liquid poured on wound",
+   "parasites react",
+   "zoom into cellular level",
+   "immune system response"
+  ],
+  "script_lines": [
+   "What happens when you treat a wound with urine?",
+   "The parasites react instantly.",
+   "Inside the tissue, chaos ensues.",
+   "White blood cells arrive to clean up.",
+   "The final outcome might surprise you."
+  ],
+  "cut_times": [
+   "0:00",
+   "0:02",
+   "0:05",
+   "0:08",
+   "0:11"
+  ],
+  "palette_hexes": [
+   "#101010",
+   "#FFD700",
+   "#8B0000",
+   "#4169E1",
+   "#CD853F",
+   "#FFFFFF"
+  ],
+  "motion_types": [
+   "pixel scroll",
+   "zoom punch",
+   "fluid splash animation"
+  ],
+  "kinetic_text": "instant frame appearance with pointer arrows",
+  "sfx_and_music": "8bit squish effects with rhythmic chiptune",
+  "why_viral": "combines retro nostalgia with visceral biological curiosity in a fast loop"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "pixel leg covered in strange parasites with a fluid pouring on it",
+  "why": "instantly triggers disgust and extreme curiosity to see the outcome"
+ },
+ "script_structure": "hook > action > reaction > microscope zoom > final result",
+ "transcript": ""
+}

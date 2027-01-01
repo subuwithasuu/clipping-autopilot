@@ -1,0 +1,46 @@
+{
+ "src": "state/refs/nXNL83Y7ZWU",
+ "name": "Armored Car Features",
+ "notes": {
+  "hook_by_second": [
+   "Car drives into frame",
+   "Shield dome activates",
+   "Label fades in",
+   "Camera cuts to wheel",
+   "Wheel internal layer shown"
+  ],
+  "script_lines": [
+   "RF Signal Jammer",
+   "Run-flat ring 90 km/h",
+   "O2 Cylinder & Air Sealed"
+  ],
+  "cut_times": [
+   "0:00",
+   "0:03",
+   "0:06"
+  ],
+  "palette_hexes": [
+   "#111111",
+   "#F5D77F",
+   "#FFFFFF",
+   "#4AA3DF",
+   "#2ECC71"
+  ],
+  "motion_types": [
+   "3D orbit",
+   "Cutaway reveal",
+   "Zoom punch",
+   "Fade in"
+  ],
+  "kinetic_text": "Simple fade and subtle vertical drift",
+  "sfx_and_music": "Sleek electronic background track with mechanical swishes",
+  "why_viral": "Complex engineering made visually simple and mesmerizing"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "3D animated vehicle driving with glowing shield dome activating",
+  "why": "Immediate high-end 3D visual spectacle arrests the scroll"
+ },
+ "script_structure": "hook > feature_one > feature_two > feature_three > loop",
+ "transcript": ""
+}

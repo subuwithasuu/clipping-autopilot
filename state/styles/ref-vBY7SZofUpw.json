@@ -1,0 +1,65 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement",
+  "curiosity_gap": "Where is the joke heading?",
+  "open_loop": "Awaiting punchline delivery",
+  "payoff_timing": "End of clip",
+  "retention_mechanics": "Pacing and expressive facial reactions",
+  "social_proof": "Audience laughter in background",
+  "shareable_because": "Relatable comedic observation"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Comedian speaks directly into microphone on stage",
+  "why": "Establishes immediate performance context and engages viewer attention"
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "Constant",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Minimal captions"
+ },
+ "graphics": {
+  "layout": "Vertical centered subject",
+  "type_treatment": "Simple sans-serif subtitles",
+  "palette_mood": "Warm theatrical lighting"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital video",
+  "lighting": "Stage spotlight",
+  "stop_motion_feel": "None",
+  "depth": "Shallow depth of field"
+ },
+ "sound": {
+  "music": "None",
+  "sfx": "Live audience laughter",
+  "voice": "Clear microphone speech"
+ },
+ "script_structure": "hook > setup > punchline > laugh > loop",
+ "camera": "Locked tripod shot with blurred vertical pillars",
+ "caption_style": "Minimal white text bottom center",
+ "id": "ref-vBY7SZofUpw",
+ "name": "Standup Comedy Climax",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#E50914",
+  "text": "#FFFFFF",
+  "extra": [
+   "#808080",
+   "#2B2B2B"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "Measured comedic timing",
+ "signature": [
+  "Stage performance",
+  "Microphone standup",
+  "Punchline delivery"
+ ],
+ "source": "reference reel state/refs/vBY7SZofUpw"
+}

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity and satisfaction",
+  "curiosity_gap": "How does a sewing machine actually work inside?",
+  "open_loop": "Will the complex mechanism complete the stitch?",
+  "payoff_timing": "Every 3 seconds with a new mechanical part reveal",
+  "retention_mechanics": "Fast 3D animation zoom-ins on intricate moving parts",
+  "social_proof": "High engagement educational animation format",
+  "shareable_because": "Visually satisfying and explains a hidden everyday mechanism"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Zoom into a needle forming a thread loop with clear text labeling 'LOOP'",
+  "why": "Instantly captures attention with macro visuals and clear on-screen labeling of mechanical parts"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power1.inOut"
+  ],
+  "speed_ramps": "Constant smooth 60fps 3D animation with dynamic camera moves",
+  "transitions": "Smooth macro camera pans and zooms between internal parts",
+  "kinetic_type": "Pop-in scaling words with highlight colors on key terms"
+ },
+ "graphics": {
+  "layout": "Centered 3D macro model with lower-third kinetic captions",
+  "type_treatment": "Bold rounded sans-serif with black outline and yellow/white fill",
+  "palette_mood": "Educational, warm, high-contrast 3D studio lighting"
+ },
+ "craft": {
+  "applies": false,
+  "material": "3D rendered stylized plastic and metal",
+  "lighting": "Studio softbox lighting with warm wooden tabletop bounce",
+  "stop_motion_feel": "Smooth digital 3D with mechanical precision",
+  "depth": "Deep 3D perspective with blurred background bokeh"
+ },
+ "sound": {
+  "music": "Upbeat light acoustic rhythm track",
+  "sfx": "Satisfying mechanical clicks, whirs, and thread pulls",
+  "voice": "Clear energetic Hindi voiceover explaining mechanism parts"
+ },
+ "script_structure": "hook > mechanism_breakdown > internal_parts > full_view > loop",
+ "camera": "Dynamic 3D orbit, close-up macro zoom, smooth pan",
+ "caption_style": "Centered dynamic word-by-word highlight in bold yellow and white",
+ "id": "ref-T8FXxs-YWw0",
+ "name": "Sewing Mechanism Explainer",
+ "colors": {
+  "bg": "#1e293b",
+  "accent": "#f59e0b",
+  "text": "#ffffff",
+  "extra": [
+   "#ef4444",
+   "#3b82f6",
+   "#10b981"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power1.inOut"
+ ],
+ "pace": "Fast cuts every 2-3 seconds aligned with mechanical actions",
+ "signature": [
+  "Macro 3D mechanical breakdown",
+  "Clear on-screen part labels",
+  "Fast rhythmic educational pacing"
+ ],
+ "source": "reference reel state/refs/T8FXxs-YWw0"
+}

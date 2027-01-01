@@ -1,0 +1,44 @@
+{
+ "src": "state/refs/vBY7SZofUpw",
+ "name": "Standup Comedy Climax",
+ "notes": {
+  "hook_by_second": [
+   "Comedian starts joke setup",
+   "Continues building premise",
+   "Gestures with microphone",
+   "Delivers setup line",
+   "Pauses for effect"
+  ],
+  "script_lines": [
+   "Let me tell you about this weird situation.",
+   "It happens every single time.",
+   "And then they look right at me."
+  ],
+  "cut_times": [
+   "0.0s",
+   "2.1s",
+   "4.5s"
+  ],
+  "palette_hexes": [
+   "#121212",
+   "#E50914",
+   "#FFFFFF",
+   "#808080",
+   "#2B2B2B"
+  ],
+  "motion_types": [
+   "Static framing",
+   "Subtle head turns"
+  ],
+  "kinetic_text": "Static white subtitles matching speech",
+  "sfx_and_music": "Ambient room tone and live audience reaction",
+  "why_viral": "Relatable humor delivered with strong comedic timing and expressive delivery"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Comedian speaks directly into microphone on stage",
+  "why": "Establishes immediate performance context and engages viewer attention"
+ },
+ "script_structure": "hook > setup > punchline > laugh > loop",
+ "transcript": ""
+}

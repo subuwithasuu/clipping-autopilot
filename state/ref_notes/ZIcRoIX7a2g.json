@@ -1,0 +1,49 @@
+{
+ "src": "state/refs/ZIcRoIX7a2g",
+ "name": "Historical Character Showdown",
+ "notes": {
+  "hook_by_second": [
+   "Character appears with intro text",
+   "Camera pushes in as music drops",
+   "Action starts with sound effect",
+   "Quick cut to second character",
+   "Narrator delivers punchline"
+  ],
+  "script_lines": [
+   "Behold this legendary warrior.",
+   "None could match his bravery.",
+   "Until they met the ultimate defense.",
+   "History remembers the clash."
+  ],
+  "cut_times": [
+   0.0,
+   1.2,
+   2.5,
+   3.8,
+   5.0
+  ],
+  "palette_hexes": [
+   "#2b2620",
+   "#d4af37",
+   "#ffffff",
+   "#a83232",
+   "#3262a8"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "whip pan",
+   "parallax",
+   "bounce"
+  ],
+  "kinetic_text": "Centered bold words popping in sequentially",
+  "sfx_and_music": "Orchestral buildup with sharp impact sfx",
+  "why_viral": "Combines nostalgia of animation with high-energy historical battles"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated historical figure appears with dramatic sound and text popup",
+  "why": "Immediate visual engagement stops the scroll"
+ },
+ "script_structure": "hook > character intro > conflict > escalation > climax",
+ "transcript": ""
+}

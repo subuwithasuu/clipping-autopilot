@@ -1,0 +1,66 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity and intrigue about leadership succession",
+  "curiosity_gap": "Who will take over the company in the future?",
+  "open_loop": "Will the mentioned person actually become CEO?",
+  "payoff_timing": "Delivered at the final seconds of the reel",
+  "retention_mechanics": "Fast cuts, bold centered captions, and blurred side panels",
+  "social_proof": "Featured well-known public figures in a podcast setup",
+  "shareable_because": "Relates to popular brand leadership drama and speculation"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Speaker discusses who will run the company after him while animated captions highlight key words.",
+  "why": "Instantly targets followers of the brand with a high-stakes leadership question."
+ },
+ "animation": {
+  "easing": "power2.out",
+  "speed_ramps": "subtle zoom on emphasis words",
+  "transitions": "hard cuts",
+  "kinetic_type": "pop-in text with color change highlight"
+ },
+ "graphics": {
+  "layout": "centered 9:16 crop with blurred vertical pillars duplicating the main video",
+  "type_treatment": "bold rounded sans-serif with red outline and white fill",
+  "palette_mood": "high contrast dark podcast aesthetic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital video",
+  "lighting": "studio three-point lighting",
+  "stop_motion_feel": false,
+  "depth": "shallow depth of field with blurred background"
+ },
+ "sound": {
+  "music": "low subtle tension underscore",
+  "sfx": "pop and whoosh on text appearance",
+  "voice": "clear studio-recorded dialogue"
+ },
+ "script_structure": "hook > speculation > response > punchline > loop",
+ "camera": "static tripod shot cropped vertically with blurred side duplicates",
+ "caption_style": "centered 2-line animated captions with highlighted keywords",
+ "id": "ref-vUusekQCHd4",
+ "name": "Podcast Future CEO",
+ "colors": {
+  "bg": "#000000",
+  "accent": "#FFC107",
+  "text": "#FFFFFF",
+  "extra": [
+   "#0052CC",
+   "#D32F2F",
+   "#333333"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": "power2.out",
+ "pace": "fast, punchy cuts every 1-2 seconds",
+ "signature": [
+  "blurred side pillar format",
+  "bold outlined captions",
+  "podcast interview crop"
+ ],
+ "source": "reference reel state/refs/vUusekQCHd4"
+}

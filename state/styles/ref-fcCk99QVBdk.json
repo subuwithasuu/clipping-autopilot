@@ -1,0 +1,82 @@
+{
+ "psychology": {
+  "emotional_trigger": "Curiosity and mild disbelief",
+  "curiosity_gap": "Why can't our TVs show all colors?",
+  "open_loop": "Will the visualization cover the whole board?",
+  "payoff_timing": "Near the final seconds with full triangle reveal",
+  "retention_mechanics": "Satisfying 3D pin motion and counter ticker",
+  "social_proof": "Industry standard BT.2020 terminology",
+  "shareable_because": "Visually arresting data visualization explanation"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Close up of 3D pinboard with text overlay: YOUR TV CAN'T SHOW ALL COLORS",
+  "why": "Challenges a common assumption with high-contrast text and 3D graphic"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power1.inOut"
+  ],
+  "speed_ramps": [
+   "1x to 2x during counter spin"
+  ],
+  "transitions": [
+   "smooth 3D orbit cuts"
+  ],
+  "kinetic_type": [
+   "pop in",
+   "fade up"
+  ]
+ },
+ "graphics": {
+  "layout": "Centered 3D object with floating UI cards",
+  "type_treatment": "Pill badge highlighted headings",
+  "palette_mood": "Clean technical minimalist 3D studio"
+ },
+ "craft": {
+  "applies": true,
+  "material": "Matte plastic and metal pin grid",
+  "lighting": "Soft studio raytraced shadows",
+  "stop_motion_feel": "Smooth procedural 3D animation mimicking physical pins",
+  "depth": "High depth of field with 3D perspective"
+ },
+ "sound": {
+  "music": "Lo-fi ambient electronic pulse",
+  "sfx": [
+   "mechanical clicks",
+   "whooshes"
+  ],
+  "voice": "Deep authoritative smooth narrator"
+ },
+ "script_structure": "hook > problem > explanation > data > payoff",
+ "camera": "orbiting 3D macro shot",
+ "caption_style": "minimalist floating cards",
+ "id": "ref-fcCk99QVBdk",
+ "name": "Color Gamut Visualization",
+ "colors": {
+  "bg": "#EFECE6",
+  "accent": "#F5A623",
+  "text": "#1A1A1A",
+  "extra": [
+   "#2C3E50",
+   "#E74C3C",
+   "#3498DB"
+  ]
+ },
+ "fonts": {
+  "head": "Inter",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out",
+  "power1.inOut"
+ ],
+ "pace": "medium fast",
+ "signature": [
+  "Clean 3D style",
+  "Technical visualization",
+  "Satisfying movement"
+ ],
+ "source": "reference reel state/refs/fcCk99QVBdk"
+}

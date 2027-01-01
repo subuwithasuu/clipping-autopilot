@@ -1,0 +1,45 @@
+{
+ "src": "state/refs/vUusekQCHd4",
+ "name": "Podcast Future CEO",
+ "notes": {
+  "hook_by_second": [
+   "Speaker asks who will manage after him",
+   "Guest reacts and gestures to himself",
+   "Speaker responds about support",
+   "Guest jokes it is unnecessary",
+   "Both laugh closing the segment"
+  ],
+  "script_lines": [
+   "Who will run this company after me?",
+   "I will support whoever takes over.",
+   "That won't even be necessary."
+  ],
+  "cut_times": [
+   0.0,
+   1.5,
+   3.2,
+   5.0
+  ],
+  "palette_hexes": [
+   "#000000",
+   "#FFFFFF",
+   "#FFC107",
+   "#0052CC",
+   "#D32F2F"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "hard cut"
+  ],
+  "kinetic_text": "words pop up sequentially with red stroke and white fill",
+  "sfx_and_music": "subtle pop sfx on each caption word transition",
+  "why_viral": "combines celebrity founders, insider company talk, and fast engaging captions"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Speaker discusses who will run the company after him while animated captions highlight key words.",
+  "why": "Instantly targets followers of the brand with a high-stakes leadership question."
+ },
+ "script_structure": "hook > speculation > response > punchline > loop",
+ "transcript": ""
+}

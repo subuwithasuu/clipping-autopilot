@@ -1,0 +1,51 @@
+{
+ "src": "state/refs/BToLT3KyUEY",
+ "name": "Animated Story Explainer",
+ "notes": {
+  "hook_by_second": [
+   "Character jumping over wall with sound effect",
+   "Landing in yard holding document",
+   "Entering shop to confront owner",
+   "Dialogue exchange about property line",
+   "Zoom in on registry paper detail"
+  ],
+  "script_lines": [
+   "Look at this property issue.",
+   "Someone built a wall blocking the road.",
+   "Now I have to jump over to get out.",
+   "Let's check the registry papers.",
+   "This officially says there is a ten-foot road."
+  ],
+  "cut_times": [
+   0.0,
+   2.1,
+   4.5,
+   7.2,
+   10.0
+  ],
+  "palette_hexes": [
+   "#8B4513",
+   "#FFD700",
+   "#FFFFFF",
+   "#1E90FF",
+   "#32CD32",
+   "#FF4500"
+  ],
+  "motion_types": [
+   "zoom punch",
+   "character jump",
+   "hard cut",
+   "text pop"
+  ],
+  "kinetic_text": "Centered bold white words popping in sync with voiceover",
+  "sfx_and_music": "Comedic bouncy music with cartoon jumping sound effects",
+  "why_viral": "Combines bizarre visual storytelling with a universally understandable legal frustration"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Animated character jumping over a wall with bold text appearing below",
+  "why": "Visual absurdity creates immediate cognitive dissonance and forces the viewer to stay"
+ },
+ "script_structure": "hook > problem > escalation > climax > resolution",
+ "transcript": ""
+}
