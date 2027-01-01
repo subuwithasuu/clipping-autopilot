@@ -80,7 +80,7 @@ def posts_today(now: datetime, campaign: str | None = None) -> tuple[int, dateti
             if r["platform"] != "instagram" or not r.get("posted_at"):
                 continue
             t = datetime.fromisoformat(r["posted_at"].replace("Z", "+00:00"))
-            if now - t < timedelta(hours=24):
+            if now - t < timedelta(hours=23):      # not 24, see DAY in channels.py
                 n += 1
             last = max(last, t) if last else t
     return n, last

@@ -18,6 +18,10 @@ assert not C.due("a", sched, 3, [], at(6)) and C.due("a", sched, 3, [], at(9, 0)
 assert not C.due("a", sched, 3, [{"channel": "a", "at": at(8).isoformat()}], at(9, 0)), "one per window"
 assert C.due("a", sched, 3, [{"channel": "b", "at": at(8).isoformat()}, {"channel": "a", "at": at(8).isoformat()}], at(13, 20))
 assert not C.due("a", sched, 3, [{"channel": "a", "at": (at(13, 20) - timedelta(hours=h)).isoformat()} for h in (5, 10, 20)], at(13, 20)), "three in 24 hours are enough"
+late = [{"channel": "a", "at": (at(13, 20) - timedelta(hours=h)).isoformat()} for h in (23.99, 15, 4.5)]      # yesterday's post in this window was 30 seconds later than now: waiting a full 24 hours pushed every post back until it fell out of its window (4 of 36 lost in 12 days)
+assert C.due("a", sched, 3, late, at(13, 20)), "the same window of yesterday does not count"
+import post_next as N  # noqa: E402
+root_, N.ROOT = N.ROOT, Path(tempfile.mkdtemp()); (N.ROOT / "campaigns/c").mkdir(parents=True); (N.ROOT / "config").mkdir(); (N.ROOT / "config/pipeline.yaml").write_text("{}"); (N.ROOT / "campaigns/c/posted.csv").write_text("platform,posted_at\n" + "".join(f"instagram,{p['at']}\n" for p in late)); assert N.posts_today(at(13, 20), "c")[0] == 2; N.ROOT = root_
 
 with tempfile.TemporaryDirectory() as t:
     T = Path(t); C.ROOT, C.STATE = T, T / "state"

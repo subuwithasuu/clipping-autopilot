@@ -46,11 +46,14 @@ def window_start(sched: dict, now: datetime) -> datetime | None:
     return None
 
 
+DAY = timedelta(hours=23)      # not 24: the rounds of the server come some seconds early or late, and every post would slip by half an hour a day until it misses its window
+
+
 def due(name: str, sched: dict, per_day: int, done: list[dict], now: datetime) -> bool:
     """Once per window, each channel a little later than the one before: not all in the same minute."""
     start = window_start(sched, now)
     mine = [datetime.fromisoformat(p["at"]) for p in done if p["channel"] == name]
-    return bool(start) and now >= start + timedelta(minutes=zlib.crc32(name.encode()) % 75) and not any(t >= start for t in mine) and sum(now - t < timedelta(hours=24) for t in mine) < per_day
+    return bool(start) and now >= start + timedelta(minutes=zlib.crc32(name.encode()) % 75) and not any(t >= start for t in mine) and sum(now - t < DAY for t in mine) < per_day
 
 
 def same(hook: str) -> str:
