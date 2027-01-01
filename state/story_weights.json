@@ -4,5 +4,13 @@
   "contrarian_truth": 0.87
  },
  "pace": 1.5,
- "looks_off": []
+ "looks_off": [
+  "ascii-crt",
+  "blueprint",
+  "breakout-card",
+  "ink-wash",
+  "macro-tech",
+  "paper-grid",
+  "risograph"
+ ]
 }

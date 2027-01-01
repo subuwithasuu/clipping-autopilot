@@ -47,4 +47,31 @@ with tempfile.TemporaryDirectory() as t:
             P.main()
         took += out; queue = [x for x in queue if x["id"] not in out]
     assert took == ["new", "old"], took
+    # a reel that is on YouTube already still goes to Instagram and Facebook
+    (Path(t) / "campaigns/boxabl/posted.csv").write_text("platform,url,posted_at,clip_id,hook_text\nyoutube,u,2026-01-01T00:00:00Z,both,both\ninstagram,u,2026-01-01T00:00:00Z,was,was\n")
+    (P.STATE / "post_queue.json").write_text(json.dumps([row("was", status="approved"), row("both", status="approved", youtube="https://y")])); out.clear()
+    with contextlib.redirect_stdout(io.StringIO()):
+        P.main()
+    assert out == ["both"], out
+
+    # the night of 31 Dec 2026: one Parrot reel went out five times. It was marked as posted by hand, without links; the retry for Instagram took it, posted, and broke off before it was saved
+    PQ = P.STATE / "post_queue.json"; read = lambda: {x["id"]: x for x in json.loads(PQ.read_text())}  # noqa: E731
+    def run(answer):
+        def meta(item):
+            out.append((item["id"], item.get("only")))
+            if isinstance(answer, Exception):
+                raise answer
+            return dict(answer)
+        (Path(t) / "campaigns/boxabl/posted.csv").write_text("platform,url,posted_at,clip_id,hook_text\n")      # the day's pace is not what is tested here
+        P.post_meta = meta; out.clear(); sys.argv = ["post_next.py"]
+        with contextlib.redirect_stdout(io.StringIO()), contextlib.suppress(OSError):
+            P.main()
+        return list(out)
+    by_hand = row("hand", "parrot-finance", status="posted", youtube="https://y", note="posted by hand")
+    PQ.write_text(json.dumps([by_hand, row("next", status="approved")])); assert run({"instagram": "i", "facebook": "f"}) == [("next", None)] and read()["next"]["status"] == "posted" and "links" not in read()["hand"]
+    PQ.write_text(json.dumps([row("half", status="posted", links={"facebook": "f"})])); assert run({"instagram": "i"}) == [("half", "ig")] and read()["half"]["links"] == {"facebook": "f", "instagram": "i"} and run({}) == []      # the real use of the retry still works
+    # whatever breaks off after the post: the same reel is never posted a second time, the next one goes on
+    PQ.write_text(json.dumps([row("one", status="approved"), row("two", status="approved")])); assert run(OSError("gone")) == [("one", None)] and run({"instagram": "i", "facebook": "f"}) == [("two", None)]
+    assert read()["one"]["status"] == "post_failed" and "look" in read()["one"]["note"] and "trying" not in read()["two"], read()
+    PQ.write_text(json.dumps([row("half", status="posted", links={"facebook": "f"})])); assert [len(run(OSError("gone"))) for _ in range(3)] == [1, 0, 0]
 print("PROVEN")

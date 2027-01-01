@@ -156,6 +156,17 @@ def post_meta(item: dict) -> dict:
     return links
 
 
+def note(item: dict, **kw) -> None:
+    """Writes into the reel's queue entry at once; None takes the field out."""
+    f = STATE / ("post_queue.json" if item["kind"] == "campaign" else "growth_queue.json"); q = load(f, [])
+    for x in q:
+        if x["id"] == item["id"]:
+            x |= kw
+            for k in [k for k, v in kw.items() if v is None]:
+                del x[k]
+    f.write_text(json.dumps(q, indent=1, ensure_ascii=False))
+
+
 def main() -> int:
     try:
         sys.path.insert(0, str(ROOT / "scripts")); import brain; brain.close("publish")    # produce said a reel is ready to post: this stage has seen it
@@ -189,11 +200,15 @@ def main() -> int:
         print(json.dumps({"nothing_due": True, "why": "outside posting window"})); return 0
     raw = load(STATE / "post_queue.json", [])      # a clip posted with Facebook only (Instagram failed): retry Instagram alone, max 2 times
     was = copy.deepcopy(raw)
-    fix = next((x for x in raw if on and bool(x.get("mac")) == a.mac and x.get("status") == "posted" and ("instagram" not in x.get("links", {}) or ("facebook" not in x.get("links", {}) and allowed(x.get("campaign", ""), "facebook"))) and x.get("ig_tries", 0) < 3), None)
+    for x in raw:                                   # the last run broke off between the post and the saving: nobody knows whether it is online, so it is never posted again by itself
+        if x.pop("trying", None):
+            x |= {"ig_tries": 9} if x.get("status") == "posted" else {"status": "post_failed", "note": "the last try broke off: look on the page whether it is online before it is posted again"}
+    was = merge_state.keep(STATE / "post_queue.json", was, raw) if raw != was else was
+    fix = next((x for x in raw if on and bool(x.get("mac")) == a.mac and x.get("status") == "posted" and {"instagram", "facebook"} & set(x.get("links") or {}) and ("instagram" not in x.get("links", {}) or ("facebook" not in x.get("links", {}) and allowed(x.get("campaign", ""), "facebook"))) and x.get("ig_tries", 0) < 3), None)
     if fix and not a.dry_run:
-        fix["ig_tries"] = fix.get("ig_tries", 0) + 1
+        fix |= {"ig_tries": fix.get("ig_tries", 0) + 1, "trying": now.isoformat(timespec="minutes")}; was = merge_state.keep(STATE / "post_queue.json", was, raw)
         miss = "instagram" if "instagram" not in fix.get("links", {}) else "facebook"     # retry the missing platform alone
-        ig = post_meta({**fix, "kind": "campaign", "only": "ig" if miss == "instagram" else "fb"}).get(miss)
+        ig = post_meta({**fix, "kind": "campaign", "only": "ig" if miss == "instagram" else "fb"}).get(miss); fix.pop("trying")
         stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
         if ig:
             fix["links"][miss] = ig
@@ -209,7 +224,7 @@ def main() -> int:
         print(json.dumps({"retry": fix["id"], "platform": miss, "link": ig})); return 0 if ig else 1
     posted_ids = set()                      # never post a clip twice, whoever posted it (task, helper, by hand)
     for f in (ROOT / "campaigns").glob("*/posted.csv"):
-        posted_ids |= {r["clip_id"] for r in csv.DictReader(open(f, encoding="utf-8"))}
+        posted_ids |= {r["clip_id"] for r in csv.DictReader(open(f, encoding="utf-8")) if r["platform"] != "youtube"}      # YouTube has its own program (channels.py)
     pq = [x for x in load(STATE / "post_queue.json", []) if x["id"] not in posted_ids]
     gq = [x for x in load(STATE / "growth_queue.json", []) if x["id"] not in posted_ids]
     item = None if a.growth_only or not on else next(({**x, "kind": "campaign"} for x in for_this_page(pq) if x["status"] in (("mac_approved",) if a.mac else ("ready", "approved")) and campaign_due(x["campaign"])), None)
@@ -226,7 +241,8 @@ def main() -> int:
         print(json.dumps({"nothing_due": True, "why": f"the page got a reel at {t:%H:%M} UTC"})); return 0
     if item["kind"] == "campaign" and not allowed(item["campaign"], "facebook"):
         item["only"] = "ig"                 # this campaign does not allow Facebook
-    links = post_meta(item)
+    note(item, trying=now.isoformat(timespec="minutes"))      # written down before the post: a crash after it must never lead to a second one
+    links = post_meta(item); note(item, trying=None)
     if not links:                           # the post workflow failed (e.g. Instagram rejected the file): NOT posted. Retry next tick, give up after 2.
         qf = STATE / ("post_queue.json" if item["kind"] == "campaign" else "growth_queue.json")
         q = load(qf, [])
