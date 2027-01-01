@@ -1219,19 +1219,20 @@
   "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/1MNxORAgDrE": {
-  "status": "failed",
-  "why": "vision score 7.0 below the library median 7.7 (quality ratchet): Increase contrast of the green progress bar against the background panel and refine the phone's tilt animation in frame 4 so it doesn't look awkwardly semi-transparent.",
-  "tries": 4
+  "status": "built",
+  "slug": "wrestle_cam_beat",
+  "score": 7.7,
+  "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://www.youtube.com/shorts/89AU9wyvmUo": {
   "status": "failed",
-  "why": "vision score 6.3 < 7.0: Add a distinct transition or particle effect when the dollar sign pill appears to improve motion clarity and polish. | vision score 6.3 < 7.0: Replace placeholder text 'TEST HEADLINE' and 'Item 0' with actual copy and refine asset spacing to avoid looking like a wireframe template.",
-  "tries": 3
+  "why": "vision score 5.0 < 7.0: increase text contrast against the light background and center the headline properly | vision score 5.3 < 7.0: Ensure elements entering or exiting the frame don't awkwardly clip against the container border (like the yellow ticket sliding off the top edge in frames 3-4).",
+  "tries": 4
  },
  "https://www.youtube.com/shorts/q_1XF6dK-GE": {
   "status": "failed",
-  "why": "draws almost nothing beyond text (coverage 0.120, need >= 0.148): enlarge the main shapes 3x as solid filled blobs/bars (200+ px, fill #60a5fa/#fbbf24/#4ade80), not outlines or small icons | vision score 6.3 < 7.0: Add a distinct zoom or rotation to the sword in frames 2-3 to make the action obvious | vision score 6.3 < 7.0: Remove the distracting debug tracking dots in frames 2 and 3 and refine the expanding green circle animation so it doesn't abruptly appear and disappear.",
-  "tries": 2
+  "why": "nothing moves",
+  "tries": 3
  },
  "https://www.youtube.com/shorts/jTMJ9DSFQfY": {
   "status": "built",
@@ -1240,13 +1241,15 @@
   "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
  },
  "https://www.youtube.com/shorts/9U_cAvpe-uI": {
-  "status": "failed",
-  "why": "no eased entrance found: use expo.out or back.out | vision score 4.3 < 7.0: Replace the distracting glowing blob moving left and right with a clean, centered pulse animation on the green target graphic.",
-  "tries": 1
+  "status": "built",
+  "slug": "mecha_energy_surge",
+  "score": 7.7,
+  "model": "groq/qwen/qwen3.8-27b"
  },
  "https://www.youtube.com/shorts/jOD0XnFin0w": {
-  "status": "failed",
-  "why": "vision score 5.0 < 7.0: Increase contrast between the dark circle and text/background and refine the rough primitive shapes into polished UI elements.",
-  "tries": 1
+  "status": "built",
+  "slug": "earth_impact_bloom",
+  "score": 7.7,
+  "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
  }
 }

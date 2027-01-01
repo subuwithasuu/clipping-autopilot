@@ -1,0 +1,10 @@
+{
+ "slug": "wrestle_cam_beat",
+ "when_to_use": "Use when describing behind-the-scenes wrestling stunt filming with a phone camera, raw arena lighting.",
+ "html": "<div class=\"cb-wrestle_cam_beat\"><div class=\"wcb-t\">{{text}}</div><div class=\"wcb-stage\"><div class=\"wcb-bar\"></div><div class=\"wcb-phone\"><svg viewBox=\"0 0 80 140\" width=\"80\" height=\"140\"><rect x=\"0\" y=\"0\" width=\"80\" height=\"140\" rx=\"8\" fill=\"#60a5fa\"/><circle cx=\"40\" cy=\"16\" r=\"6\" fill=\"#fff\"/></svg></div><div class=\"wcb-wrestler\"><svg viewBox=\"0 0 80 140\" width=\"80\" height=\"140\"><rect x=\"0\" y=\"0\" width=\"80\" height=\"140\" rx=\"12\" fill=\"#fbbf24\"/></svg></div></div></div>",
+ "css": ".cb-wrestle_cam_beat{width:940px}.wcb-t{font:64px Anton;color:#fff;text-align:center;margin-bottom:20px;text-transform:uppercase}.wcb-stage{position:relative;height:520px;overflow:hidden;background:rgba(10,20,40,.9);border:2px solid rgba(96,165,250,.5);border-radius:20px}.wcb-bar{position:absolute;left:0;bottom:0;width:100%;height:80px;background:#4ade80;transform-origin:left center}.wcb-phone,.wcb-wrestler{position:absolute;top:50%;transform:translateY(-50%)}.wcb-phone{left:0}.wcb-wrestler{right:0}",
+ "js": "const phone=s.querySelector('.wcb-phone');const wrestler=s.querySelector('.wcb-wrestler');const bar=s.querySelector('.wcb-bar');tl.fromTo(bar,{scaleX:0,opacity:1},{scaleX:1,duration:1,ease:'expo.out'},t0);tl.fromTo(phone,{x:-200,opacity:0},{x:0,opacity:1,duration:0.4,ease:'expo.out'},t0);tl.fromTo(wrestler,{x:200,opacity:0},{x:0,opacity:1,duration:0.35,ease:'back.out(2)'},t0+0.2);tl.to(phone,{x:300,duration:1.5,ease:'power1.inOut'},t0+0.5);tl.to(wrestler,{x:-200,duration:1.2,ease:'power1.inOut'},t0+0.7);tl.to(bar,{scaleX:0,opacity:0,duration:0.5,ease:'power3.in'},t0+2.0);",
+ "source": "https://www.youtube.com/shorts/1MNxORAgDrE",
+ "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b",
+ "score": 7.7
+}
