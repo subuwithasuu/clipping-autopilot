@@ -1,5 +1,5 @@
 {
- "day": "2026-12-31",
+ "day": "2027-01-01",
  "campaigns": {
   "boxabl": {
    "winners": {
@@ -10,10 +10,10 @@
     {
      "page": "scalemindsetdaily (YouTube)",
      "followers": 1,
-     "posts_30_days": 10,
+     "posts_30_days": 12,
      "middle_views": 69,
      "best": {
-      "views": 1197,
+      "views": 1196,
       "title": "Elon Musk purchased this foldable home for $50,000.",
       "url": "https://youtube.com/shorts/8EHW8tWj8WA"
      },
@@ -45,7 +45,7 @@
        "secs": 19
       },
       {
-       "views": 1197,
+       "views": 1196,
        "title": "Elon Musk purchased this foldable home for $50,000.",
        "secs": 25
       },
@@ -61,16 +61,16 @@
       }
      ],
      "findings": [
-      "4 posts came less than 3 hours after the one before: they take each other's first viewers"
+      "5 posts came less than 3 hours after the one before: they take each other's first viewers"
      ],
      "before": 69,
-     "why": "Strangers scroll past because dry titles like 'We engineered our own custom shower' lack emotional tension or curiosity. Winning videos hook viewers immediately with dramatic storytelling, humor, or absurd events like a house dropped from the sky.",
-     "missing_feeling": "humor and playful surprise",
-     "change": "Stop posting dry engineering updates and start every video with a funny or shocking event in the first second.",
+     "why": "Dry corporate titles like 'We engineered our own custom shower' fail to spark curiosity, leaving viewers with zero reason to stop scrolling. Our middle views sit at 69 while top winners grab millions using dramatic hooks and relatable life chaos.",
+     "missing_feeling": "outrage or shock",
+     "change": "Put a high-stakes question or absurd scenario in the first 2 seconds of every video instead of a plain statement.",
      "headlines": [
-      "Roommate destroys my brand new Boxabl!",
-      "Santa dropped a house on my lawn!",
-      "I built a secret room inside my Boxabl!"
+      "Why my roommate hates this house",
+      "They dropped a car on it",
+      "How to get a free home"
      ]
     },
     {
@@ -112,22 +112,22 @@
       }
      ],
      "findings": [
-      "no new post for 4 days"
+      "no new post for 5 days"
      ],
      "before": 782,
-     "why": "Viewers scroll because abstract questions like 'Why is it worth $10 million?' feel like a boring lecture. Winning short-form content uses relatable characters and humorous conflicts instead of corporate valuation talk.",
-     "missing_feeling": "relatable frustration and comedy",
-     "change": "Add an absurd human reaction or dramatic character conflict to the first frame of every video.",
+     "why": "Inconsistent posting kills momentum, and dry investor jargon fails to compete with high-energy visual tricks. Winners instantly show a crane dropping a house or a wild stunt in the first frame.",
+     "missing_feeling": "sheer disbelief",
+     "change": "Post at least once every 24 hours and start every video with a massive physical stunt or bold money claim.",
      "headlines": [
-      "My ex-wife moved into my Boxabl!",
-      "Living in a Boxabl to hide from rent!",
-      "Free house hack nobody tells you about!"
+      "This house falls from the sky",
+      "They built a factory for this",
+      "Can you live in this?"
      ]
     },
     {
      "page": "startupstagedaily (YouTube)",
      "followers": 0,
-     "posts_30_days": 3,
+     "posts_30_days": 5,
      "middle_views": 1321,
      "best": {
       "views": 1423,
@@ -153,16 +153,16 @@
       }
      ],
      "findings": [
-      "no new post for 4 days"
+      "nothing technical stands out: the first two seconds and the subject decide"
      ],
      "before": 1321,
-     "why": "Audiences scroll away because captions like 'Never let a greedy pig steal equity' sound like a boring business podcast. Winning videos grab attention with high-stakes visual transformations and emotional highs.",
-     "missing_feeling": "jaw-dropping visual amazement",
-     "change": "Focus the first second on a massive physical change, like a crane lifting a house or a wild interior transformation.",
+     "why": "While our views are decent, titles like 'The magic equation for fintech growth' lack raw human emotion and depend entirely on niche business interest. Winners grab mass audiences with dramatic real-world problems.",
+     "missing_feeling": "relatable stress",
+     "change": "Hook viewers with a common daily struggle like rent prices before introducing the business solution.",
      "headlines": [
-      "They dropped a car on this house!",
-      "Watch this entire house fold in seconds!",
-      "Building a luxury mansion from a box!"
+      "Why rent is stealing your money",
+      "Build a house in one day",
+      "The end of paying rent"
      ]
     },
     {
@@ -177,30 +177,15 @@
     {
      "page": "scalemindsetdaily (Instagram)",
      "followers": 0,
-     "posts_30_days": 38,
-     "middle_views": 87,
+     "posts_30_days": 47,
+     "middle_views": 93,
      "best": {
       "views": 179,
       "title": "It's easier to sell air. Here's why most won't do done-for-you. @thejasonwojo #Business #E",
       "url": "https://www.instagram.com/reel/DgffiBytl6H/"
      },
-     "likes_per_1000": 2.1,
+     "likes_per_1000": 1.9,
      "last_posts": [
-      {
-       "views": 16,
-       "title": "The fastest prototype in gaming history taught us that giving up control is the ",
-       "secs": null
-      },
-      {
-       "views": 127,
-       "title": "Business discipline beats motivation every time. @thejasonwojo #Mindset #Entrepr",
-       "secs": null
-      },
-      {
-       "views": 132,
-       "title": "Small add-ons create massive gross margin leaps when priced for high perceived v",
-       "secs": null
-      },
       {
        "views": 52,
        "title": "Consistency beats raw talent every single time. Follow @scalemindsetdaily for on",
@@ -225,21 +210,36 @@
        "views": 13,
        "title": "Watch This Entire House Fold In Seconds — inside the foldable BOXABL Casita. @BO",
        "secs": null
+      },
+      {
+       "views": 122,
+       "title": "Inside The Massive Boxabl Mega-Factory — inside the foldable BOXABL Casita. @BOX",
+       "secs": null
+      },
+      {
+       "views": 99,
+       "title": "Full Kitchen Hidden Inside A Tiny Box — inside the foldable BOXABL Casita. @BOXA",
+       "secs": null
+      },
+      {
+       "views": 11,
+       "title": "Inside The Massive Boxabl Mega-Factory — inside the foldable BOXABL Casita. @BOX",
+       "secs": null
       }
      ],
      "findings": [
-      "35 of 35 posts stay under 200 views: the first small test audience scrolls away, so the platform stops showing them",
-      "9 posts came less than 3 hours after the one before: they take each other's first viewers",
-      "posts between 8:00 and 12:00 New York time get 104 views, between 4:00 and 8:00 only 52"
+      "38 of 38 posts stay under 200 views: the first small test audience scrolls away, so the platform stops showing them",
+      "15 posts came less than 3 hours after the one before: they take each other's first viewers",
+      "32 posts look like another post of ours: people and the platform have seen it"
      ],
      "before": 87,
-     "why": "Users scroll instantly because repetitive text-heavy clips fail to trigger emotional curiosity or visual wonder. Winners show crazy real-world surprises or funny life situations right away.",
-     "missing_feeling": "playful curiosity",
-     "change": "Remove dry business quotes from the first second and replace them with fast-paced visual transformations.",
+     "why": "Posting up to 15 times a day suffocates reach by cannibalizing views, and repetitive dry clips cause instant algorithmic death. Winning reels use strong visual transformations and emotional hooks within one second.",
+     "missing_feeling": "jaw-dropping awe",
+     "change": "Limit output to 1 unique post per day and lead with a fast house-folding or crashing visual in the first frame.",
      "headlines": [
-      "Unfolding a luxury house in the snow!",
-      "Tiny house trick that saves thousands!",
-      "Secret backyard house makes passive income!"
+      "Watch this house fold up",
+      "Santa brought a giant box",
+      "They dropped a truck on it"
      ]
     },
     {
@@ -276,16 +276,16 @@
       }
      ],
      "findings": [
-      "no new post for 4 days"
+      "no new post for 5 days"
      ],
      "before": 126,
-     "why": "People scroll past because weak hooks and missing captions leave no reason to stay. Winners use bold emotional statements and shocking visual proof in the opening second.",
-     "missing_feeling": "shock and delight",
-     "change": "Include a massive visual stunt, like dropping heavy objects or cars onto the structure, in the very first frame.",
+     "why": "Leaving captions blank and going days without posting starves the algorithm of engagement data. Winning pages leverage relatable lifestyle FOMO or extreme engineering transformations.",
+     "missing_feeling": "playful curiosity",
+     "change": "Add a punchy, curiosity-driven text overlay to every first frame and post consistently every single day.",
      "headlines": [
-      "Dropping a heavy car on a Boxabl!",
-      "Can this tiny house survive a crash?",
-      "The strongest foldable house ever built!"
+      "POV: You got a free home",
+      "How to hide a full kitchen",
+      "This tiny box changes everything"
      ]
     },
     {
@@ -322,16 +322,16 @@
       }
      ],
      "findings": [
-      "no new post for 4 days"
+      "no new post for 5 days"
      ],
      "before": 140,
-     "why": "Strangers scroll away because dry investment math fails to spark human interest. Winning reels rely on dramatic reveals, clever space-saving tricks, or heartwarming stories.",
-     "missing_feeling": "inspiring life transformation",
-     "change": "Show the finished, beautiful interior immediately before explaining any financial details.",
+     "why": "Relying on dry investment math and 'link in bio' calls-to-action fails to trigger the rapid visual dopamine loop required on Instagram Reels. Winners spark immediate emotional reactions like humor or shock.",
+     "missing_feeling": "instant amusement",
+     "change": "Remove all external link calls from the first three seconds and replace them with a surprising visual question.",
      "headlines": [
-      "Turning empty yards into luxury money makers!",
-      "This tiny home has a hidden bedroom!",
-      "The ultimate backyard house setup revealed!"
+      "Worst roommate ever moves in",
+      "A house in a tiny box",
+      "Why everyone wants this home"
      ]
     },
     {
@@ -355,7 +355,7 @@
     {
      "page": "boardroomdailyhq (YouTube)",
      "followers": 0,
-     "posts_30_days": 3,
+     "posts_30_days": 4,
      "middle_views": 2,
      "best": {
       "views": 11,
@@ -381,17 +381,16 @@
       }
      ],
      "findings": [
-      "no new post for 4 days",
       "our posts are 28 seconds long, the winners 50 seconds"
      ],
      "before": 2,
-     "why": "The titles sound like corporate homework rather than dramatic business fights. Winners use high-stakes personal drama and conflict right in the first second.",
-     "missing_feeling": "High tension and shock",
-     "change": "Increase video length to 50 seconds and start every video with a founder getting cut off or shocked.",
+     "why": "The titles are dry corporate reports instead of dramatic human struggles. Strangers scroll past because there is no emotional hook or conflict in the first frame.",
+     "missing_feeling": "High-stakes drama and shock",
+     "change": "Start every video mid-sentence with an argument or a shocking rejection instead of a dry business question.",
      "headlines": [
-      "Why Sharks Hated This Fintech Pitch",
-      "They Lost Everything In Year One",
-      "The 30 Million Dollar Mistake"
+      "They laughed at my $10M valuation",
+      "Why the sharks hated this fintech",
+      "The brutal truth about advisor fees"
      ]
     },
     {
@@ -428,17 +427,17 @@
       }
      ],
      "findings": [
-      "no new post for 4 days",
+      "no new post for 5 days",
       "our posts are 25 seconds long, the winners 50 seconds"
      ],
      "before": 1227,
-     "why": "Dry financial numbers don't stop the scroll. Winners hook viewers with emotional revenge or disbelief.",
-     "missing_feeling": "Dramatic suspense",
-     "change": "Start the next three clips with a judge saying no, then show how the founders won anyway.",
+     "why": "The pacing is too slow and lacks the fierce competitive tension seen in top reels. Viewers get bored within two seconds and swipe away.",
+     "missing_feeling": "Urgent suspense",
+     "change": "Cut the first five seconds entirely and open with the most shocking investor reaction.",
      "headlines": [
-      "They Said No To Two Million",
-      "Why Investors Walked Out On Us",
-      "The Pitch That Shocked Wall Street"
+      "Why Mark Cuban walked out",
+      "They raised $2.5M in pure panic",
+      "The pitch that shocked the room"
      ]
     },
     {
@@ -475,17 +474,17 @@
       }
      ],
      "findings": [
-      "no new post for 4 days",
+      "no new post for 5 days",
       "our posts are 28 seconds long, the winners 50 seconds"
      ],
      "before": 1641,
-     "why": "Titles like 4 percent or 7 percent read like math tests. Winners create immediate personal rivalry and high stakes.",
-     "missing_feeling": "Fierce competitive tension",
-     "change": "Cut straight to the most aggressive negotiation moment in the first frame.",
+     "why": "Titles read like boring math homework rather than a high-stakes battle for money. People do not feel any emotional pull to find out what happens next.",
+     "missing_feeling": "Inspirational triumph",
+     "change": "Use bold text overlays in the first second highlighting a massive dollar amount or a fierce disagreement.",
      "headlines": [
-      "The Craziest Deal In Startup History",
-      "Why Mark Cuban Got So Mad",
-      "A Bidding War Over One Feature"
+      "The craziest deal in fintech history",
+      "Why this founder rejected millions",
+      "How we closed a $10M deal"
      ]
     },
     {
@@ -512,16 +511,16 @@
       }
      ],
      "findings": [
-      "no new post for 4 days"
+      "no new post for 5 days"
      ],
      "before": 1730,
-     "why": "Asking dry strategic questions fails to spark curiosity. Winners show giant competitors losing their minds over a small player.",
-     "missing_feeling": "Shock and awe",
-     "change": "Focus the first second on a massive company trying and failing to copy the product.",
+     "why": "Asking dry hypothetical questions fails to trigger immediate curiosity. Winners use direct personal conflict and disbelief.",
+     "missing_feeling": "Outraged curiosity",
+     "change": "Focus the hook on a direct threat or a giant competitor trying to crush the startup.",
      "headlines": [
-      "Can Giants Crush This Tiny App?",
-      "Why Big Banks Are Panicking Now",
-      "The Secret Weapon Big Tech Fears"
+      "Can Robinhood crush this tiny startup?",
+      "Why everyone stole our playbook",
+      "The feature big banks tried to ban"
      ]
     },
     {
@@ -553,16 +552,16 @@
       }
      ],
      "findings": [
-      "no new post for 4 days"
+      "no new post for 5 days"
      ],
      "before": 1330,
-     "why": "Meet the founders is too generic and boring. Winners use bold, shocking claims about money and success.",
-     "missing_feeling": "Inspiration and admiration",
-     "change": "Lead with the most controversial piece of advice from the founder's playbook.",
+     "why": "Generic introductions like 'Meet the founders' offer zero reason to care. Without an immediate hook of success or failure, viewers scroll.",
+     "missing_feeling": "Pure shock",
+     "change": "Lead with the most controversial or impressive failure/success metric right at the start.",
      "headlines": [
-      "How He Made Ten Fortunes Fast",
-      "Why Most Founders Stay Broke",
-      "The Ten Million Dollar Secret"
+      "10 fintechs, 9 failures, 1 billionaire",
+      "Why 25,000 users almost left us",
+      "The secret playbook nobody shares"
      ]
     },
     {
@@ -599,16 +598,16 @@
       }
      ],
      "findings": [
-      "no new post for 4 days"
+      "no new post for 5 days"
      ],
      "before": 100,
-     "why": "Empty captions and missing titles give viewers no reason to pause. Winners hook eyes instantly with bold text overlays.",
-     "missing_feeling": "Urgent curiosity",
-     "change": "Add big, punchy text hooks on screen for every single reel.",
+     "why": "The posts lack titles, captions, and visual hooks, making them invisible in the feed. Users scroll past instantly because they have no context.",
+     "missing_feeling": "Instant clarity",
+     "change": "Add massive, high-contrast headline text directly onto the cover frame of every single reel.",
      "headlines": [
-      "Why Parrot Makes Millions",
-      "The Truth About Wealth",
-      "Stop Doing This With Money"
+      "How Parrot makes millions",
+      "The 2% fee trap revealed",
+      "Why rich people hide their cash"
      ]
     },
     {
@@ -634,7 +633,7 @@
        "secs": null
       },
       {
-       "views": 110,
+       "views": 111,
        "title": "",
        "secs": null
       },
@@ -654,7 +653,7 @@
        "secs": null
       },
       {
-       "views": 0,
+       "views": 2,
        "title": "",
        "secs": null
       },
@@ -669,20 +668,20 @@
       "10 posts came less than 3 hours after the one before: they take each other's first viewers"
      ],
      "before": 119,
-     "why": "Posting too frequently kills the algorithm and viewers scroll instantly past silent reels. Winners make every post feel like a rare, dramatic event.",
-     "missing_feeling": "Exclusive excitement",
-     "change": "Space out posts by at least 24 hours and add a dramatic conflict hook to every opening frame.",
+     "why": "Posting too frequently within hours ruins the distribution by making videos compete with each other. Empty titles fail to capture any interest.",
+     "missing_feeling": "Fear of missing out",
+     "change": "Space posts out to at least one per day and always include a punchy headline on the cover.",
      "headlines": [
-      "Rejected By Every Single Investor",
-      "How We Got Our Revenge",
-      "The Real Cost Of Raising Money"
+      "They said no. We made millions.",
+      "Why advisors are terrified of us",
+      "The pitch that changed everything"
      ]
     },
     {
      "page": "capitalbriefdailyhq (Instagram)",
      "followers": 0,
      "posts_30_days": 3,
-     "middle_views": 146,
+     "middle_views": 147,
      "best": {
       "views": 152,
       "title": "25,000 users in a year. How does Parrot make money? Link in bio to download Parrot ParrotF",
@@ -701,22 +700,22 @@
        "secs": null
       },
       {
-       "views": 146,
+       "views": 147,
        "title": "60% organic growth before spending big on ads. Link in bio to download Parrot Pa",
        "secs": null
       }
      ],
      "findings": [
-      "no new post for 4 days"
+      "no new post for 5 days"
      ],
      "before": 146,
-     "why": "Putting long download links in the title ruins the hook. Winners focus purely on a shocking emotional statement.",
-     "missing_feeling": "Desire for financial freedom",
-     "change": "Remove links from titles and put a provocative wealth statement in the opening text.",
+     "why": "Relying on a clunky 'Link in bio' call-to-action in the middle of the title kills engagement. Reels need to stand on their own emotional merit.",
+     "missing_feeling": "Aha moment",
+     "change": "Remove link prompts from titles and replace them with punchy, curiosity-driven statements.",
      "headlines": [
-      "Why Smart People Stay Poor",
-      "Real Wealth Is Not A Ferrari",
-      "How To Make Your First Million"
+      "25,000 users in just 12 months",
+      "Why smart investors ditch advisors",
+      "How we grew 60% with zero ads"
      ]
     },
     {
@@ -753,16 +752,16 @@
       }
      ],
      "findings": [
-      "no new post for 4 days"
+      "no new post for 5 days"
      ],
      "before": 0,
-     "why": "Zero views happen when the first second is completely lifeless. Winners start with high-energy emotional reactions.",
-     "missing_feeling": "Explosive energy",
-     "change": "Start videos mid-sentence during a heated debate or surprising financial reveal.",
+     "why": "Zero views happen when the first second of footage is completely dead and uninteresting. The algorithm immediately buries content that causes instant scrolling.",
+     "missing_feeling": "Excitement",
+     "change": "Start every video with a fast zoom-in on a controversial statement or a dramatic face expression.",
      "headlines": [
-      "They Called This Idea Stupid",
-      "Why Robinhood Is Watching Us",
-      "The Fintech War Starts Today"
+      "Why big tech is copying us",
+      "The brutal truth about fintech",
+      "How we beat the giant banks"
      ]
     }
    ],
@@ -782,7 +781,7 @@
      "posts_30_days": 11,
      "middle_views": 46,
      "best": {
-      "views": 659,
+      "views": 660,
       "title": "Bidder had NO idea what the market value actually was #Shorts",
       "url": "https://youtube.com/shorts/7Dyd5HjZIwA"
      },
@@ -799,7 +798,7 @@
        "secs": 12
       },
       {
-       "views": 32,
+       "views": 36,
        "title": "Real-time card pricing during a live Pokémon auction",
        "secs": 15
       },
@@ -809,12 +808,12 @@
        "secs": 36
       },
       {
-       "views": 83,
+       "views": 86,
        "title": "Checking live raw card prices so you don't overpay",
        "secs": 36
       },
       {
-       "views": 382,
+       "views": 384,
        "title": "Rare raw Pokémon card vs live market value check",
        "secs": 19
       },
@@ -830,16 +829,16 @@
       }
      ],
      "findings": [
-      "nothing technical stands out: the first two seconds and the subject decide"
+      "no new post for 3 days"
      ],
      "before": 46,
-     "why": "Your titles state plain facts like 'Real-time card pricing during a live Pokémon auction', while winners create immediate curiosity and extreme reactions like 'CRAZY RGB MEW PULLED'. Strangers scroll past because your hook lacks an emotional punch or a shocking question in the first second.",
-     "missing_feeling": "extreme excitement",
-     "change": "Put a giant price drop or a shocking overpay on screen in big bold letters during the very first frame of the video.",
+     "why": "Your titles sound like boring software manuals instead of human drama. Winners use intense emotional reactions and shocking financial stakes right in the first second.",
+     "missing_feeling": "extreme excitement and suspense",
+     "change": "Put a massive financial value or a shocked human face in the first frame of every video.",
      "headlines": [
-      "He totally got scammed on live stream",
-      "Is this card actually worth 500 bucks",
-      "He had zero clue what it is worth"
+      "He overpaid $500 for this fake card!",
+      "Chat went silent when this price dropped!",
+      "Worst mistake in Pokemon auction history!"
      ]
     },
     {
@@ -896,16 +895,17 @@
       }
      ],
      "findings": [
+      "no new post for 3 days",
       "11 of 11 posts stay under 200 views: the first small test audience scrolls away, so the platform stops showing them"
      ],
      "before": 112,
-     "why": "Your posts get zero views because the titles and cluttered hashtags cause the algorithm's initial test audience to swipe away immediately. Winners hook viewers instantly with a human reaction or a massive mystery rather than a dry price check label.",
-     "missing_feeling": "shock",
-     "change": "Remove hashtags from the middle of the caption block and start your video showing a streamer's jaw dropping in total disbelief.",
+     "why": "Stuffed hashtags and robotic titles make viewers scroll instantly. Winners hook people with a human story and high stakes immediately.",
+     "missing_feeling": "curiosity and shock",
+     "change": "Remove generic hashtags from the title space and start every caption with a bold question.",
      "headlines": [
-      "Worst overpay in pokemon auction history",
-      "Watch the chat lose their minds here",
-      "He paid way too much for this"
+      "He spent his rent money on this card!",
+      "Seller realizes chat caught his fake price!",
+      "Look at this insane auction fail!"
      ]
     },
     {
@@ -914,7 +914,7 @@
      "posts_30_days": 11,
      "middle_views": 128,
      "best": {
-      "views": 1746,
+      "views": 1747,
       "title": "The chat went silent the second the price popped up 👇 whatprice_app #pokemon #pokemoncards",
       "url": "https://www.instagram.com/reel/DhfCL3nSU0N/"
      },
@@ -946,7 +946,7 @@
        "secs": null
       },
       {
-       "views": 1746,
+       "views": 1747,
        "title": "The chat went silent the second the price popped up 👇 whatprice_app #pokemon #po",
        "secs": null
       },
@@ -962,16 +962,17 @@
       }
      ],
      "findings": [
+      "no new post for 3 days",
       "9 of 11 posts stay under 200 views: the first small test audience scrolls away, so the platform stops showing them"
      ],
      "before": 128,
-     "why": "Most of your posts stall under 200 views because your opening visual is too slow and your titles fail to create a strong fear of missing out. Unlike winning reels that feature intense human emotions right away, your clips start too quietly.",
-     "missing_feeling": "suspense",
-     "change": "Cut straight to the exact second the price pops up on screen with a loud sound effect in the first 0.5 seconds of the reel.",
+     "why": "Most of your posts stall under 200 views because the opening visual lacks punch. Winners create immediate chaos and high-energy drama.",
+     "missing_feeling": "amazement and joy",
+     "change": "Zoom in tightly on the card's price tag or the streamer's shocked face in the very first frame.",
      "headlines": [
-      "The chat went completely silent right here",
-      "Do not buy raw cards before seeing this",
-      "This 5 dollar bid turned into pure chaos"
+      "This $5 card sold for $1,000!",
+      "Streamer lost his mind over this pull!",
+      "The exact second the chat went wild!"
      ]
     }
    ],
@@ -1023,7 +1024,10 @@
    "unread": []
   },
   "harley-cameron": {
-   "winners": {},
+   "winners": {
+    "secs": 22,
+    "middle_views": 485102
+   },
    "pages": [
     {
      "page": "ringsiderockeditshq (YouTube)",
@@ -1074,6 +1078,26 @@
    "boardroomdailyhq (Instagram)": 100,
    "pitchroomdaily (Instagram)": 119,
    "capitalbriefdailyhq (Instagram)": 146,
+   "ventureclipdaily (Instagram)": 0,
+   "pokepricedailyhq (YouTube)": 46,
+   "pokepricedaily.hq (Instagram)": 112,
+   "tcgpricedetective.hq (Instagram)": 128
+  },
+  "2027-01-01": {
+   "scalemindsetdaily (YouTube)": 69,
+   "founderpitchdaily (YouTube)": 782,
+   "startupstagedaily (YouTube)": 1321,
+   "scalemindsetdaily (Instagram)": 93,
+   "founderpitchdaily (Instagram)": 126,
+   "startupstagedaily (Instagram)": 140,
+   "boardroomdailyhq (YouTube)": 2,
+   "pitchroomdaily-d7h (YouTube)": 1227,
+   "dealdeskdaily-w9c (YouTube)": 1641,
+   "ventureclipdaily (YouTube)": 1730,
+   "capitalbriefdailyhq (YouTube)": 1330,
+   "boardroomdailyhq (Instagram)": 100,
+   "pitchroomdaily (Instagram)": 119,
+   "capitalbriefdailyhq (Instagram)": 147,
    "ventureclipdaily (Instagram)": 0,
    "pokepricedailyhq (YouTube)": 46,
    "pokepricedaily.hq (Instagram)": 112,

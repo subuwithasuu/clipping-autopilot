@@ -1,42 +1,49 @@
-## Every page, 2026-12-31
+## Every page, 2027-01-01
 
-- **13 reels wait for your yes**: answer the mail "Yes or no?"
-- 1 reels are ready and go out on YouTube by themselves.
-- Silent for two days, and Content Rewards has no way to write to them: Superstore: Your Shop in One Link, Boxabl Official Clipping
+- **pokemon-clipping: 0 reels left, that is 0 day(s).** Tell Claude: make new pokemon-clipping reels
+- **parrot-finance: 4 channels have nothing to post.** The brand has not answered 31 reels yet. A campaign without approval would fill these channels
+- **harley-cameron: 0 reels left, that is 0 day(s).** Tell Claude: make new harley-cameron reels
+- **psyopanime: 2 channels have nothing to post.** The brand has not answered 57 reels yet. A campaign without approval would fill these channels
+- No reel waits for your yes.
+- 132 reels are ready and go out on YouTube by themselves.
+- Links handed in: 4, the slowest 1 minutes after its post (15 is the limit).
+- **Links that never arrived this week, no money for them**: boxabl-0cdqs2q1vis-0_yt
+- **No money for these posts of the last 7 days, nobody handed their link in**: 23 parrot-finance on youtube, 1 parrot-finance on instagram
+- Silent for two days, and Content Rewards has no way to write to them: Superstore: Your Shop in One Link, Boxabl Official Clipping, Psyopanime Clippers — $3 per 1,000 views
 
 ### boxabl: winners get 1,271,099 views, 21 seconds long
 
-**startupstagedaily (YouTube)**: middle 1321 views (+0 since last time), best 1423, 3 posts in 30 days
-- no new post for 4 days
-- Why: Audiences scroll away because captions like 'Never let a greedy pig steal equity' sound like a boring business podcast. Winning videos grab attention with high-stakes visual transformations and emotional highs.
-- Change: Focus the first second on a massive physical change, like a crane lifting a house or a wild interior transformation.
+**startupstagedaily (YouTube)**: middle 1321 views (+0 since last time), best 1423, 5 posts in 30 days
+- nothing technical stands out: the first two seconds and the subject decide
+- Why: While our views are decent, titles like 'The magic equation for fintech growth' lack raw human emotion and depend entirely on niche business interest. Winners grab mass audiences with dramatic real-world problems.
+- Change: Hook viewers with a common daily struggle like rent prices before introducing the business solution.
 
 **founderpitchdaily (YouTube)**: middle 782 views (+0 since last time), best 1416, 5 posts in 30 days
-- no new post for 4 days
-- Why: Viewers scroll because abstract questions like 'Why is it worth $10 million?' feel like a boring lecture. Winning short-form content uses relatable characters and humorous conflicts instead of corporate valuation talk.
-- Change: Add an absurd human reaction or dramatic character conflict to the first frame of every video.
+- no new post for 5 days
+- Why: Inconsistent posting kills momentum, and dry investor jargon fails to compete with high-energy visual tricks. Winners instantly show a crane dropping a house or a wild stunt in the first frame.
+- Change: Post at least once every 24 hours and start every video with a massive physical stunt or bold money claim.
 
 **startupstagedaily (Instagram)**: middle 140 views (+0 since last time), best 150, 4 posts in 30 days
-- no new post for 4 days
-- Why: Strangers scroll away because dry investment math fails to spark human interest. Winning reels rely on dramatic reveals, clever space-saving tricks, or heartwarming stories.
-- Change: Show the finished, beautiful interior immediately before explaining any financial details.
+- no new post for 5 days
+- Why: Relying on dry investment math and 'link in bio' calls-to-action fails to trigger the rapid visual dopamine loop required on Instagram Reels. Winners spark immediate emotional reactions like humor or shock.
+- Change: Remove all external link calls from the first three seconds and replace them with a surprising visual question.
 
 **founderpitchdaily (Instagram)**: middle 126 views (+0 since last time), best 161, 4 posts in 30 days
-- no new post for 4 days
-- Why: People scroll past because weak hooks and missing captions leave no reason to stay. Winners use bold emotional statements and shocking visual proof in the opening second.
-- Change: Include a massive visual stunt, like dropping heavy objects or cars onto the structure, in the very first frame.
+- no new post for 5 days
+- Why: Leaving captions blank and going days without posting starves the algorithm of engagement data. Winning pages leverage relatable lifestyle FOMO or extreme engineering transformations.
+- Change: Add a punchy, curiosity-driven text overlay to every first frame and post consistently every single day.
 
-**scalemindsetdaily (Instagram)**: middle 87 views (+0 since last time), best 179, 38 posts in 30 days
-- 35 of 35 posts stay under 200 views: the first small test audience scrolls away, so the platform stops showing them
-- 9 posts came less than 3 hours after the one before: they take each other's first viewers
-- posts between 8:00 and 12:00 New York time get 104 views, between 4:00 and 8:00 only 52
-- Why: Users scroll instantly because repetitive text-heavy clips fail to trigger emotional curiosity or visual wonder. Winners show crazy real-world surprises or funny life situations right away.
-- Change: Remove dry business quotes from the first second and replace them with fast-paced visual transformations.
+**scalemindsetdaily (Instagram)**: middle 93 views (+6 since last time), best 179, 47 posts in 30 days
+- 38 of 38 posts stay under 200 views: the first small test audience scrolls away, so the platform stops showing them
+- 15 posts came less than 3 hours after the one before: they take each other's first viewers
+- 32 posts look like another post of ours: people and the platform have seen it
+- Why: Posting up to 15 times a day suffocates reach by cannibalizing views, and repetitive dry clips cause instant algorithmic death. Winning reels use strong visual transformations and emotional hooks within one second.
+- Change: Limit output to 1 unique post per day and lead with a fast house-folding or crashing visual in the first frame.
 
-**scalemindsetdaily (YouTube)**: middle 69 views (+0 since last time), best 1197, 10 posts in 30 days
-- 4 posts came less than 3 hours after the one before: they take each other's first viewers
-- Why: Strangers scroll past because dry titles like 'We engineered our own custom shower' lack emotional tension or curiosity. Winning videos hook viewers immediately with dramatic storytelling, humor, or absurd events like a house dropped from the sky.
-- Change: Stop posting dry engineering updates and start every video with a funny or shocking event in the first second.
+**scalemindsetdaily (YouTube)**: middle 69 views (+0 since last time), best 1196, 12 posts in 30 days
+- 5 posts came less than 3 hours after the one before: they take each other's first viewers
+- Why: Dry corporate titles like 'We engineered our own custom shower' fail to spark curiosity, leaving viewers with zero reason to stop scrolling. Our middle views sit at 69 while top winners grab millions using dramatic hooks and relatable life chaos.
+- Change: Put a high-stakes question or absurd scenario in the first 2 seconds of every video instead of a plain statement.
 
 **foldablehomeclipshq (YouTube)**: nothing posted in the last 30 days: the page sleeps
 
@@ -45,72 +52,73 @@
 ### parrot-finance: winners get 1,585,715 views, 50 seconds long
 
 **ventureclipdaily (YouTube)**: middle 1730 views (+0 since last time), best 2414, 2 posts in 30 days
-- no new post for 4 days
-- Why: Asking dry strategic questions fails to spark curiosity. Winners show giant competitors losing their minds over a small player.
-- Change: Focus the first second on a massive company trying and failing to copy the product.
+- no new post for 5 days
+- Why: Asking dry hypothetical questions fails to trigger immediate curiosity. Winners use direct personal conflict and disbelief.
+- Change: Focus the hook on a direct threat or a giant competitor trying to crush the startup.
 
 **dealdeskdaily-w9c (YouTube)**: middle 1641 views (+0 since last time), best 2838, 4 posts in 30 days
-- no new post for 4 days
+- no new post for 5 days
 - our posts are 28 seconds long, the winners 50 seconds
-- Why: Titles like 4 percent or 7 percent read like math tests. Winners create immediate personal rivalry and high stakes.
-- Change: Cut straight to the most aggressive negotiation moment in the first frame.
+- Why: Titles read like boring math homework rather than a high-stakes battle for money. People do not feel any emotional pull to find out what happens next.
+- Change: Use bold text overlays in the first second highlighting a massive dollar amount or a fierce disagreement.
 
 **capitalbriefdailyhq (YouTube)**: middle 1330 views (+0 since last time), best 1393, 3 posts in 30 days
-- no new post for 4 days
-- Why: Meet the founders is too generic and boring. Winners use bold, shocking claims about money and success.
-- Change: Lead with the most controversial piece of advice from the founder's playbook.
+- no new post for 5 days
+- Why: Generic introductions like 'Meet the founders' offer zero reason to care. Without an immediate hook of success or failure, viewers scroll.
+- Change: Lead with the most controversial or impressive failure/success metric right at the start.
 
 **pitchroomdaily-d7h (YouTube)**: middle 1227 views (+0 since last time), best 3922, 4 posts in 30 days
-- no new post for 4 days
+- no new post for 5 days
 - our posts are 25 seconds long, the winners 50 seconds
-- Why: Dry financial numbers don't stop the scroll. Winners hook viewers with emotional revenge or disbelief.
-- Change: Start the next three clips with a judge saying no, then show how the founders won anyway.
+- Why: The pacing is too slow and lacks the fierce competitive tension seen in top reels. Viewers get bored within two seconds and swipe away.
+- Change: Cut the first five seconds entirely and open with the most shocking investor reaction.
 
-**capitalbriefdailyhq (Instagram)**: middle 146 views (+0 since last time), best 152, 3 posts in 30 days
-- no new post for 4 days
-- Why: Putting long download links in the title ruins the hook. Winners focus purely on a shocking emotional statement.
-- Change: Remove links from titles and put a provocative wealth statement in the opening text.
+**capitalbriefdailyhq (Instagram)**: middle 147 views (+1 since last time), best 152, 3 posts in 30 days
+- no new post for 5 days
+- Why: Relying on a clunky 'Link in bio' call-to-action in the middle of the title kills engagement. Reels need to stand on their own emotional merit.
+- Change: Remove link prompts from titles and replace them with punchy, curiosity-driven statements.
 
 **pitchroomdaily (Instagram)**: middle 119 views (+0 since last time), best 171, 13 posts in 30 days
 - 13 of 13 posts stay under 200 views: the first small test audience scrolls away, so the platform stops showing them
 - 10 posts came less than 3 hours after the one before: they take each other's first viewers
-- Why: Posting too frequently kills the algorithm and viewers scroll instantly past silent reels. Winners make every post feel like a rare, dramatic event.
-- Change: Space out posts by at least 24 hours and add a dramatic conflict hook to every opening frame.
+- Why: Posting too frequently within hours ruins the distribution by making videos compete with each other. Empty titles fail to capture any interest.
+- Change: Space posts out to at least one per day and always include a punchy headline on the cover.
 
 **boardroomdailyhq (Instagram)**: middle 100 views (+0 since last time), best 149, 4 posts in 30 days
-- no new post for 4 days
-- Why: Empty captions and missing titles give viewers no reason to pause. Winners hook eyes instantly with bold text overlays.
-- Change: Add big, punchy text hooks on screen for every single reel.
+- no new post for 5 days
+- Why: The posts lack titles, captions, and visual hooks, making them invisible in the feed. Users scroll past instantly because they have no context.
+- Change: Add massive, high-contrast headline text directly onto the cover frame of every single reel.
 
-**boardroomdailyhq (YouTube)**: middle 2 views (+0 since last time), best 11, 3 posts in 30 days
-- no new post for 4 days
+**boardroomdailyhq (YouTube)**: middle 2 views (+0 since last time), best 11, 4 posts in 30 days
 - our posts are 28 seconds long, the winners 50 seconds
-- Why: The titles sound like corporate homework rather than dramatic business fights. Winners use high-stakes personal drama and conflict right in the first second.
-- Change: Increase video length to 50 seconds and start every video with a founder getting cut off or shocked.
+- Why: The titles are dry corporate reports instead of dramatic human struggles. Strangers scroll past because there is no emotional hook or conflict in the first frame.
+- Change: Start every video mid-sentence with an argument or a shocking rejection instead of a dry business question.
 
 **ventureclipdaily (Instagram)**: middle 0 views (+0 since last time), best 33, 4 posts in 30 days
-- no new post for 4 days
-- Why: Zero views happen when the first second is completely lifeless. Winners start with high-energy emotional reactions.
-- Change: Start videos mid-sentence during a heated debate or surprising financial reveal.
+- no new post for 5 days
+- Why: Zero views happen when the first second of footage is completely dead and uninteresting. The algorithm immediately buries content that causes instant scrolling.
+- Change: Start every video with a fast zoom-in on a controversial statement or a dramatic face expression.
 
 Not readable from outside (private or not a professional page): dealdeskdailyhq (Instagram)
 
 ### pokemon-clipping: winners get 917,802 views, 29 seconds long
 
-**tcgpricedetective.hq (Instagram)**: middle 128 views (+0 since last time), best 1746, 11 posts in 30 days
+**tcgpricedetective.hq (Instagram)**: middle 128 views (+0 since last time), best 1747, 11 posts in 30 days
+- no new post for 3 days
 - 9 of 11 posts stay under 200 views: the first small test audience scrolls away, so the platform stops showing them
-- Why: Most of your posts stall under 200 views because your opening visual is too slow and your titles fail to create a strong fear of missing out. Unlike winning reels that feature intense human emotions right away, your clips start too quietly.
-- Change: Cut straight to the exact second the price pops up on screen with a loud sound effect in the first 0.5 seconds of the reel.
+- Why: Most of your posts stall under 200 views because the opening visual lacks punch. Winners create immediate chaos and high-energy drama.
+- Change: Zoom in tightly on the card's price tag or the streamer's shocked face in the very first frame.
 
 **pokepricedaily.hq (Instagram)**: middle 112 views (+0 since last time), best 162, 11 posts in 30 days
+- no new post for 3 days
 - 11 of 11 posts stay under 200 views: the first small test audience scrolls away, so the platform stops showing them
-- Why: Your posts get zero views because the titles and cluttered hashtags cause the algorithm's initial test audience to swipe away immediately. Winners hook viewers instantly with a human reaction or a massive mystery rather than a dry price check label.
-- Change: Remove hashtags from the middle of the caption block and start your video showing a streamer's jaw dropping in total disbelief.
+- Why: Stuffed hashtags and robotic titles make viewers scroll instantly. Winners hook people with a human story and high stakes immediately.
+- Change: Remove generic hashtags from the title space and start every caption with a bold question.
 
-**pokepricedailyhq (YouTube)**: middle 46 views (+0 since last time), best 659, 11 posts in 30 days
-- nothing technical stands out: the first two seconds and the subject decide
-- Why: Your titles state plain facts like 'Real-time card pricing during a live Pokémon auction', while winners create immediate curiosity and extreme reactions like 'CRAZY RGB MEW PULLED'. Strangers scroll past because your hook lacks an emotional punch or a shocking question in the first second.
-- Change: Put a giant price drop or a shocking overpay on screen in big bold letters during the very first frame of the video.
+**pokepricedailyhq (YouTube)**: middle 46 views (+0 since last time), best 660, 11 posts in 30 days
+- no new post for 3 days
+- Why: Your titles sound like boring software manuals instead of human drama. Winners use intense emotional reactions and shocking financial stakes right in the first second.
+- Change: Put a massive financial value or a shocked human face in the first frame of every video.
 
 ### psyopanime: winners get 2,837,298 views, 30 seconds long
 
@@ -122,7 +130,7 @@ Not readable from outside (private or not a professional page): dealdeskdailyhq 
 
 **retroanimedispatchhq (Instagram)**: nothing posted in the last 30 days: the page sleeps
 
-### harley-cameron
+### harley-cameron: winners get 485,102 views, 22 seconds long
 
 **ringsiderockeditshq (YouTube)**: nothing posted in the last 30 days: the page sleeps
 
