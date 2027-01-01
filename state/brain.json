@@ -1,15 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-10T10:05+00:00",
-   "stage": "produce",
-   "result": "growth reel growth_20261210-0951",
-   "next_action": "publish: post in a US window",
-   "to": "publish",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
    "at": "2026-12-10T10:37+00:00",
    "stage": "skip",
    "result": "growth reel built nothing (run 48521834581)",
@@ -1736,6 +1727,14 @@
   },
   {
    "at": "2027-01-01T09:53+00:00",
+   "stage": "early_signals",
+   "result": "15 clips, median watch 14%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
+  },
+  {
+   "at": "2027-01-01T09:55+00:00",
    "stage": "early_signals",
    "result": "15 clips, median watch 14%; looks nudged {}",
    "next_action": "diagnose weak clips (review3) and tell the picker",
