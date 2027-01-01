@@ -12,7 +12,7 @@ youtube:
   foldablehomeclipshq: {key: yt_tokens/foldablehomeclipshq.json, campaigns: []}
   scalemindsetdaily: {key: yt_tokens/scalemindsetdaily.json, campaigns: []}
   pokepricedailyhq: {key: yt_tokens/pokepricedailyhq.json, campaigns: [pokemon-clipping]}
-  tcgpricedetectivehq: {key: yt_tokens/tcgpricedetectivehq.json, new: true, campaigns: [pokemon-clipping]}
+  lastry-q9u: {key: yt_tokens/lastry-q9u.json, new: true, campaigns: [pokemon-clipping]}      # "las try", the owner's word of 1 Jan 2027: Pokemon's second channel. @tcgpricedetectivehq exists, but none of the owner's signed-in accounts may open it
   boardroomdailyhq: {key: yt_tokens/9333_capitalbrief.json, video: VUpPJzZTGDc, weak: true, campaigns: [parrot-finance]}
   pitchroomdaily: {key: yt_tokens/9334_founderpitch.json, handle: pitchroomdaily-d7h, video: SmerBmtwbfc, campaigns: [parrot-finance]}
   dealdeskdaily: {key: yt_tokens/9336_pitchroom.json, handle: dealdeskdaily-w9c, video: N9BMRCxTnog, campaigns: [parrot-finance]}
