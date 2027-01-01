@@ -180,3 +180,55 @@ Clips measured: 10. Evidence is thin (few clips): treat as hypotheses.
 - Cut or change the visual angle at least once within the first 2 to 3 seconds to prevent early drop-off.
 - Deliver on the promise of the text hook instantly rather than making viewers wait through stagnant establishing shots.
 SYSTEMATIC: yes
+
+
+# 3-day visual review 2027-01-01
+
+### WEAK boxabl-studio-01 (2.6s watch, 13 views)
+- Static kitchen interior occupies the center letterbox for the first 3 seconds, killing momentum.
+- The hook ("Watch this entire house fold in seconds") is text-only; the actual folding action is missing.
+- Zero visual change or camera movement between 0s and 3s, failing the 2-3s pacing rule.
+- Cut to the warehouse interview at 6s comes too late, explaining why retention tanked at 2.6s.
+
+### WEAK boxabl-studio-04 (2.8s watch, 11 views)
+- Framing: Horizontal video letterboxed in 9:16 with heavy blurred background padding above/below.
+- Hook/Pacing: Weak static wide shot (0–3s); zero visual changes or cuts every 2–3 seconds, causing drop-off.
+- Text: Large, high-contrast title box at the top, highly legible with no awkward overlaps.
+- Root cause: Slow pacing, dead air, and letterbox formatting kill retention (2.8s avg watch).
+
+### WEAK boxabl_8JMrfSFQdpo_443 (3.3s watch, 19 views)
+- Hook is clear in 0-1s via large centered text, but relies on static graphic instead of immediate b-roll action.
+- Framing stays wide/medium with minimal camera movement, leading to visual monotony after the first second.
+- On-screen text is large and readable, but by 6-10s graphic overlays block the speaker and clutter the lower third.
+- Pace is too slow: cuts happen every 3-4 seconds, but shots lack dynamic motion or angle shifts.
+- Low 3.3s retention stems from a weak, static intro and lack of visual changes every 2 seconds.
+
+### STRONG boxabl-0cdqs2q1vis-0 (8.1s watch, 140 views)
+- **Framing & Hook:** 9:16 vertical framing; the hook text ("Elon Musk purchased this foldable home for $50,000") is clearly visible at 0–1 s.
+- **Visual Movement:** Good dynamic pacing with visible action every 2-3 seconds (folding wall unfolding at 0-1s, camera zooming out to a drone shot at 3-6s, and cutting to Elon Musk speaking at 10s).
+- **Text & Readability:** Bold, high-contrast captions with yellow highlights; readable size, but placed centrally over crucial visual elements rather than safely in the lower-third.
+- **Pace:** Fast and engaging, effectively using scale shifts (warehouse interior to drone establishing shot to interview) to maintain viewer attention.
+- **Retention Analysis:** 8.1s average watch time is strong for this format, driven by the strong visual hook and rapid scene changes matching the 2-3s rule.
+
+### STRONG boxabl-uu5aorbyttg-13 (8.2s watch, 132 views)
+- Hook visible in frame 0-1s ("You could live in that's this affordable"), but contains a grammar error ("that's this").
+- Framing is static medium shot (0-1s), cutting abruptly to a screenshot graphic at 3-6s.
+- Text overlays are clear and high-contrast, but the top hook line is slightly cramped at the top edge.
+- Pacing is uneven; it lingers on the speaker from 0-2s before shifting to a chaotic screenshot-heavy middle section.
+- Visual variety exists (speaker to B-roll to UI graphic), but the 3-second graphic lacks movement, contributing to drop-off.
+
+### STRONG parrot-68aa6ef0 (9.4s watch, 155 views)
+- Framing & movement: Jumps from wide shots to medium close-ups every 1-3 seconds, keeping high visual variety.
+- Hook: Strong visual hook ("NEVER LET A GREEDY PIG STEAL EQUITY 🔥") clearly pinned at the top from 0-1s.
+- On-screen text: Bold, centered white captions with black outlines are large and highly readable with zero overlap.
+- Pace: Rapid-fire cutting and continuous visual shifts maintain high energy throughout the 10s timeline.
+- Retention: High visual dynamism explains the solid 9.4s average watch time.
+
+## Likely reasons + rules
+(1) The weak reels suffer from slow pacing, static intro shots with zero camera movement or action in the first 3 seconds, and improper letterbox formatting.
+(2) 
+- - Eliminate static wide shots in the first 3 seconds and start every video with immediate motion or dynamic action.
+- - Enforce a hard rule of cutting or changing the visual angle every 2 to 3 seconds.
+- - Reject any horizontal video assets unless cropped or reframed into true 9:16 vertical filling.
+- - Pair text-based hooks with simultaneous b-roll or action footage rather than stationary interiors.
+(3) SYSTEMATIC: yes

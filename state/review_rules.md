@@ -1,5 +1,5 @@
-# Rules from the 3-day visual review (2026-12-31); apply when picking and writing hooks
-- Start every reel with immediate, high-motion visual action or B-roll in the first frame instead of static title cards or wide resting shots.
-- Never use 16:9 letterboxing inside a 9:16 vertical frame; always crop or fill the entire screen real estate.
-- Cut or change the visual angle at least once within the first 2 to 3 seconds to prevent early drop-off.
-- Deliver on the promise of the text hook instantly rather than making viewers wait through stagnant establishing shots.
+# Rules from the 3-day visual review (2027-01-01); apply when picking and writing hooks
+- - Eliminate static wide shots in the first 3 seconds and start every video with immediate motion or dynamic action.
+- - Enforce a hard rule of cutting or changing the visual angle every 2 to 3 seconds.
+- - Reject any horizontal video assets unless cropped or reframed into true 9:16 vertical filling.
+- - Pair text-based hooks with simultaneous b-roll or action footage rather than stationary interiors.
