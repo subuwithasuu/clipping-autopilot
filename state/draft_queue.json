@@ -3128,14 +3128,14 @@
  {
   "id": "anime-what-fighting-for",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-what-fighting-for.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-what-fighting-for.mp4",
   "caption": "No gameplay, no story, no heroes. Be honest: which game is this about?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "Modern games in one anime scene 😭 | PSYOPANIME",
   "hook": "Modern games in *one* anime scene 😭",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/Asmongold_1.mp4",
   "created": "2027-01-01T09:58+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "90sovaarchive"
@@ -3144,19 +3144,25 @@
    "90sovaarchive"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "abed399f",
+  "draft_submitted_at": "2027-01-01T11:39+00:00"
  },
  {
   "id": "anime-halo",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-halo.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-halo.mp4",
   "caption": "\"John, you made it.\" If you know, you know.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "Halo fans are NOT ready for this 💔 | PSYOPANIME NEWS NETWORK",
   "hook": "Halo fans are NOT ready for *this* 💔",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_3_Asmongold2.mp4",
   "created": "2027-01-01T09:58+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "retroanimedispatchhq"
@@ -3165,19 +3171,25 @@
    "retroanimedispatchhq"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "59cd0c2c",
+  "draft_submitted_at": "2027-01-01T11:39+00:00"
  },
  {
   "id": "anime-asmon-vs-hasan",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-asmon-vs-hasan.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-asmon-vs-hasan.mp4",
   "caption": "Who wins this one?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "Asmongold vs Hasan, but it is a 90s anime 🔥 | PSYOPANIME NEWS NETWORK",
   "hook": "Asmongold vs Hasan but it's *90s anime* 🔥",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_3_Asmongold2.mp4",
   "created": "2027-01-01T09:58+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "90sovaarchive"
@@ -3186,19 +3198,25 @@
    "90sovaarchive"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "a4dea24b",
+  "draft_submitted_at": "2027-01-01T11:39+00:00"
  },
  {
   "id": "anime-enemy-friend",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-enemy-friend.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-enemy-friend.mp4",
   "caption": "Streamer beef, but drawn like 1994. Rate the fight from 1 to 10.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "\"The enemy of my enemy is my friend\" ⚔️ | PSYOPANIME NEWS NETWORK",
   "hook": "\"The enemy of my enemy is my *friend*\" ⚔️",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_3_Asmongold2.mp4",
   "created": "2027-01-01T10:00+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "retroanimedispatchhq"
@@ -3207,19 +3225,25 @@
    "retroanimedispatchhq"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "430e9242",
+  "draft_submitted_at": "2027-01-01T11:39+00:00"
  },
  {
   "id": "anime-orc-future",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-orc-future.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-orc-future.mp4",
   "caption": "\"I am just the messenger.\" What do you think he saw?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "The orc asked to see the future of his game 😭 | PSYOPANIME",
   "hook": "He asked to see the *future* of his game 😭",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/Gaming.mp4",
   "created": "2027-01-01T10:00+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "90sovaarchive"
@@ -3228,19 +3252,25 @@
    "90sovaarchive"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "defe4168",
+  "draft_submitted_at": "2027-01-01T11:39+00:00"
  },
  {
   "id": "anime-client-meeting",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-client-meeting.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-client-meeting.mp4",
   "caption": "\"We made a few visual upgrades.\" Tag the designer who needs a hug.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "Every designer after the client meeting 😭 | PSYOPANIME",
   "hook": "Every designer after the *client meeting* 😭",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/Gaming.mp4",
   "created": "2027-01-01T10:00+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "retroanimedispatchhq"
@@ -3249,19 +3279,25 @@
    "retroanimedispatchhq"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "1a744102",
+  "draft_submitted_at": "2027-01-01T11:39+00:00"
  },
  {
   "id": "anime-meme-army",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-meme-army.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-meme-army.mp4",
   "caption": "If you survived those lobbies, you are a veteran.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "Their secret weapon? Call of Duty lobbies 💀 | WORLD WAR 3 by PSYOPANIME",
   "hook": "Their secret weapon? *Call of Duty* lobbies 💀",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/WW3meme.mov",
   "created": "2027-01-01T10:00+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "90sovaarchive"
@@ -3270,19 +3306,25 @@
    "90sovaarchive"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "ab265a77",
+  "draft_submitted_at": "2027-01-01T11:39+00:00"
  },
  {
   "id": "anime-send-the-memes",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-send-the-memes.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-send-the-memes.mp4",
   "caption": "Nobody was ready for meme warfare.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "\"Send the memes\" 💀 | WORLD WAR 3 by PSYOPANIME",
   "hook": "The war was almost over then came the *memes* 💀",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/WW3meme.mov",
   "created": "2027-01-01T10:00+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "retroanimedispatchhq"
@@ -3291,19 +3333,25 @@
    "retroanimedispatchhq"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "6ca7e2db",
+  "draft_submitted_at": "2027-01-01T11:39+00:00"
  },
  {
   "id": "anime-school-trip",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-school-trip.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-school-trip.mp4",
   "caption": "\"Stay close, you don't want to get lost here.\"\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "Something is wrong with this school trip 👁️ | PSYOPANIME NEWS NETWORK",
   "hook": "Something is *wrong* with this school trip 👁️",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_3_smithsonian.mp4",
   "created": "2027-01-01T10:00+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "90sovaarchive"
@@ -3312,19 +3360,25 @@
    "90sovaarchive"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "836e26e1",
+  "draft_submitted_at": "2027-01-01T11:39+00:00"
  },
  {
   "id": "anime-news-intro",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-news-intro.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-news-intro.mp4",
   "caption": "Where do you get your news?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "If the news was a 90s anime 📺 | PSYOPANIME NEWS NETWORK",
   "hook": "If the *news* was a 90s anime 📺",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_1_Mamdani.mp4",
   "created": "2027-01-01T10:00+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "retroanimedispatchhq"
@@ -3333,19 +3387,25 @@
    "retroanimedispatchhq"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "64ecf085",
+  "draft_submitted_at": "2027-01-01T11:39+00:00"
  },
  {
   "id": "anime-halo-goodbye",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-halo-goodbye.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-halo-goodbye.mp4",
   "caption": "We were not ready the first time either. Which game death hurt you the most?\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "Not Cortana again 😭 | PSYOPANIME NEWS NETWORK",
   "hook": "Not *Cortana* again 😭",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_3_Asmongold2.mp4",
   "created": "2027-01-01T10:00+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "90sovaarchive"
@@ -3354,19 +3414,25 @@
    "90sovaarchive"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "28579d34",
+  "draft_submitted_at": "2027-01-01T11:39+00:00"
  },
  {
   "id": "anime-hard-life",
   "campaign": "psyopanime",
-  "file": "work/recipes/anime-hard-life.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/anime-hard-life.mp4",
   "caption": "\"What an unfair world.\" Said from a 2.7 million dollar house.\n\nSatire from PsyopAnime, the 90s-style anime about right now. Full episodes: @psyopanime\n\n#anime #90sanime #psyopanime #animeedit",
   "title": "Rich people explaining how hard life is 😭 | PSYOPANIME NEWS NETWORK",
   "hook": "Rich people explaining how *hard* life is 😭",
   "hook_style": "recipe",
   "source": "work/psyopanime/source/PNN_1_Piker.mp4",
   "created": "2027-01-01T10:00+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "retroanimedispatchhq"
@@ -3375,6 +3441,12 @@
    "retroanimedispatchhq"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "0edba503",
+  "draft_submitted_at": "2027-01-01T11:39+00:00"
  }
 ]
