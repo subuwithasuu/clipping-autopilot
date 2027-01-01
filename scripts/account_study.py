@@ -115,9 +115,9 @@ def waiting(queue: list[dict], book: dict, links: list[dict] = (), new: set = fr
 
 def stock(queue: list[dict], tube: dict, drafts: list[dict], made: set, shut: set, first: set) -> list[str]:
     """Campaigns whose channels run dry within two days, and what helps. made = the cloud makes their reels every day by itself, first = the brand wants to see every reel before it is posted."""
-    left, out = Counter(c for x in queue if x.get("youtube") == "ready" for c in x.get("channels", [])), []
+    out = []
     for c in dict.fromkeys(c for ch in tube.values() for c in ch["campaigns"] if c not in made):
-        names = [n for n, ch in tube.items() if c in ch["campaigns"] and not ch.get("weak") and n not in shut]; n = sum(left[x] for x in names); sent = sum(x["campaign"] == c and x["status"] == "draft_pending" for x in drafts)
+        names = [n for n, ch in tube.items() if c in ch["campaigns"] and not ch.get("weak") and n not in shut]; n = sum(q.get("youtube") == "ready" and q.get("campaign") == c and bool(set(q.get("channels") or names) & set(names)) for q in queue); sent = sum(x["campaign"] == c and x["status"] == "draft_pending" for x in drafts)
         if names and c in first and sent and not n:
             out.append(f"- **{c}: {len(names)} channels have nothing to post.** The brand has not answered {sent} reels yet. A campaign without approval would fill these channels")
         elif names and n <= 6 * len(names):
@@ -126,7 +126,7 @@ def stock(queue: list[dict], tube: dict, drafts: list[dict], made: set, shut: se
 
 
 def report(d: dict) -> str:
-    read = lambda f, e: json.loads((ROOT / "state" / f).read_text()) if (ROOT / "state" / f).exists() else e; made = {c for c, x in yaml.safe_load((ROOT / "config" / "format_study.yaml").read_text()).items() if isinstance(x, dict) and x.get("facts")}
+    read = lambda f, e: json.loads((ROOT / "state" / f).read_text()) if (ROOT / "state" / f).exists() else e; made = {c for c, x in yaml.safe_load((ROOT / "config" / "format_study.yaml").read_text()).items() if isinstance(x, dict) and x.get("cloud", True)}
     tube = yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"]; dry = stock(read("post_queue.json", []), tube, read("draft_queue.json", []), made, keyless(), {c for ch in tube.values() for c in ch["campaigns"] if draft_first(ROOT, c)})
     out = [f"## Every page, {d['day']}", "", *dry, *waiting(*(json.loads(f.read_text()) if f.exists() else e for f, e in ((ROOT / "state" / "post_queue.json", []), (ROOT / "state" / "brand_reminders.json", {}), (ROOT / "state" / "submit_queue.json", []))), keyless(), [x for x in audit() if (datetime.now(timezone.utc) - when(x["posted"])).days < 7])]
     for c, x in d["campaigns"].items():
