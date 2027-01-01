@@ -1,14 +1,14 @@
 {
- "checked": "2027-01-01T13:01+00:00",
+ "checked": "2027-01-01T19:46+00:00",
  "where": "github",
  "ok": false,
  "issues": [
   {
-   "id": "llm-exhausted",
+   "id": "post-failed",
    "who": "you",
-   "title": "Every free AI provider is out of quota",
-   "detail": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
-   "fix": "Wait for the daily quota reset, or add another free key (scripts/owner_setup.zsh)"
+   "title": "A clip could not be posted (2 tries)",
+   "detail": "boxabl-8jmrfsfqdpo-2",
+   "fix": "Open Actions > 'Post clip now' and read the failed run (Instagram/Facebook error). The clip stays queued as post_failed."
   },
   {
    "id": "metrics-errors",
@@ -18,11 +18,11 @@
    "fix": "Check scripts/metrics.py against the API error"
   },
   {
-   "id": "scout-stale",
-   "who": "you",
-   "title": "Campaign scout has not produced a ranking for over 36 hours",
-   "detail": "newest ranking is 37 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
-   "fix": "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked"
+   "id": "wf-trends.yml",
+   "who": "auto",
+   "title": "Workflow 'Weekly trend scout' failed",
+   "detail": "run 53148194673 at 2027-01-01T13:56:24Z",
+   "fix": "gh run view 53148194673 --log-failed, then fix"
   },
   {
    "id": "unsubmitted-links",
