@@ -2473,14 +2473,14 @@
  {
   "id": "parrot-teenagers",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-teenagers.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-teenagers.mp4",
   "caption": "Never judge a founder by their age.\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "They called them teenagers, then heard their jobs 😳",
   "hook": "They called them *teenagers* then heard their jobs 😳",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:56+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "dealdeskdaily-w9c",
@@ -2490,19 +2490,24 @@
    "dealdeskdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "youtube"
+  ],
+  "draft": "107aed14",
+  "draft_submitted_at": "2027-01-01T10:39+00:00"
  },
  {
   "id": "parrot-twins",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-twins.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-twins.mp4",
   "caption": "Be honest: did you guess it right?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "Two of these founders are twins 👀 Can you tell which?",
   "hook": "Two of these founders are *twins* 👀",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:56+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "pitchroomdaily-d7h",
@@ -2512,19 +2517,25 @@
    "pitchroomdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "69c81b69",
+  "draft_submitted_at": "2027-01-01T10:39+00:00"
  },
  {
   "id": "parrot-scary-question",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-scary-question.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-scary-question.mp4",
   "caption": "\"What are your sales?\" How would you answer it?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "The question every founder is scared of 😬",
   "hook": "The question every founder is *scared* of 😬",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:56+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "dealdeskdaily-w9c",
@@ -2534,19 +2545,24 @@
    "dealdeskdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "youtube"
+  ],
+  "draft": "0c0039cc",
+  "draft_submitted_at": "2027-01-01T10:39+00:00"
  },
  {
   "id": "parrot-lit-up",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-lit-up.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-lit-up.mp4",
   "caption": "\"She's speaking my language!\" Which number was it?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "One number and this investor lit up 😂",
   "hook": "One number and this investor *lit up* 😂",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:56+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "pitchroomdaily-d7h",
@@ -2556,19 +2572,25 @@
    "pitchroomdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "6c5dad0c",
+  "draft_submitted_at": "2027-01-01T10:39+00:00"
  },
  {
   "id": "parrot-this-rich",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-this-rich.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-this-rich.mp4",
   "caption": "The 1% have their own playbook. Did you know that?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "You need to be THIS rich to invest like them 🚀",
   "hook": "You need to be *THIS* rich to invest like them 🚀",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:56+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "dealdeskdaily-w9c",
@@ -2578,19 +2600,24 @@
    "dealdeskdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "youtube"
+  ],
+  "draft": "1df972c1",
+  "draft_submitted_at": "2027-01-01T10:39+00:00"
  },
  {
   "id": "parrot-free-apps",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-free-apps.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-free-apps.mp4",
   "caption": "If it is free, somebody else pays. Did you know this?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "How free trading apps really make money 💸",
   "hook": "How *free* trading apps really make money 💸",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:56+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "pitchroomdaily-d7h",
@@ -2600,19 +2627,25 @@
    "pitchroomdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "bdf36514",
+  "draft_submitted_at": "2027-01-01T10:39+00:00"
  },
  {
   "id": "parrot-politicians",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-politicians.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-politicians.mp4",
   "caption": "Would you want to see what they buy?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "Why people watch politicians' trades 👀",
   "hook": "Why people watch *politicians'* trades 👀",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:56+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "dealdeskdaily-w9c",
@@ -2622,19 +2655,24 @@
    "dealdeskdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "youtube"
+  ],
+  "draft": "7e0e111a",
+  "draft_submitted_at": "2027-01-01T10:39+00:00"
  },
  {
   "id": "parrot-ten-percent",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-ten-percent.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-ten-percent.mp4",
   "caption": "Four times more. Would you take it?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "They asked for 2.5%, then came this offer 💀",
   "hook": "They asked for *2.5%* then came this offer 💀",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:56+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "pitchroomdaily-d7h",
@@ -2644,19 +2682,25 @@
    "pitchroomdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "22780d33",
+  "draft_submitted_at": "2027-01-01T10:39+00:00"
  },
  {
   "id": "parrot-got-the-deal",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-got-the-deal.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-got-the-deal.mp4",
   "caption": "This is the second they will never forget.\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "Their faces when they got the deal 🥹",
   "hook": "Their faces when they got the *deal* 🥹",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:56+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "dealdeskdaily-w9c",
@@ -2666,19 +2710,24 @@
    "dealdeskdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "youtube"
+  ],
+  "draft": "d8ae7da1",
+  "draft_submitted_at": "2027-01-01T10:39+00:00"
  },
  {
   "id": "parrot-mascot",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-mascot.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-mascot.mp4",
   "caption": "Best entrance ever or too much?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "A giant parrot crashed their pitch 😭",
   "hook": "A giant *parrot* crashed their pitch 😭",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:57+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "pitchroomdaily-d7h",
@@ -2688,19 +2737,25 @@
    "pitchroomdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "be02be48",
+  "draft_submitted_at": "2027-01-01T10:39+00:00"
  },
  {
   "id": "parrot-rich-richer",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-rich-richer.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-rich-richer.mp4",
   "caption": "For decades only the wealthy could see this.\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "\"The rich keep getting richer\" 🤫",
   "hook": "\"The *rich* keep getting richer\" 🤫",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:57+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "dealdeskdaily-w9c",
@@ -2710,19 +2765,24 @@
    "dealdeskdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "youtube"
+  ],
+  "draft": "7200d7f2",
+  "draft_submitted_at": "2027-01-01T10:39+00:00"
  },
  {
   "id": "parrot-fighting",
   "campaign": "parrot-finance",
-  "file": "work/recipes/parrot-fighting.mp4",
+  "file": "/home/ubuntu/clipping-autopilot/work/release/parrot-fighting.mp4",
   "caption": "\"She wasn't talking to you!\" Whose side are you on?\n\nLink in bio to download Parrot\n@ParrotFinance @Parrot_Finance1\n\n#ParrotPartner",
   "title": "Investors started fighting over this app 😭",
   "hook": "Investors started *fighting* over this app 😭",
   "hook_style": "recipe",
   "source": "work/parrot/source_syBO69j5SjI.mp4",
   "created": "2027-01-01T09:57+00:00",
-  "status": "ready",
+  "status": "draft_pending",
   "note": "passed the strict look, goes out without asking, waits for the brand",
   "pages": [
    "pitchroomdaily-d7h",
@@ -2732,7 +2792,13 @@
    "pitchroomdaily"
   ],
   "owner_yes": true,
-  "uploaded": true
+  "uploaded": true,
+  "accounts": [
+   "instagram",
+   "youtube"
+  ],
+  "draft": "17422fde",
+  "draft_submitted_at": "2027-01-01T10:39+00:00"
  },
  {
   "id": "parrot-250k-story",
