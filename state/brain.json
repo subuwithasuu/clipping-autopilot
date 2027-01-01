@@ -2,15 +2,6 @@
  "log": [
   {
    "at": "2026-12-10T09:35+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0923 animation score 8.25/10 (weakest: motion)",
-   "next_action": "animation: fix Refine text positioning to avoid any overlap with central 3D assets and improve overall visual hierarchy.",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 48518063446"
-  },
-  {
-   "at": "2026-12-10T09:35+00:00",
    "stage": "produce",
    "result": "growth reel growth_20261210-0923",
    "next_action": "publish: post in a US window",
@@ -1744,6 +1735,14 @@
    "to": "style",
    "done": true,
    "closed_by": "unknown"
+  },
+  {
+   "at": "2027-01-01T03:53+00:00",
+   "stage": "early_signals",
+   "result": "14 clips, median watch 11%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
   }
  ],
  "weights": {
