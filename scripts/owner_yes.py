@@ -118,6 +118,7 @@ def head(x: dict) -> str:
 
 def add(root: Path, ids: list[str], queue: list[dict]) -> None:
     """Films made by hand get their place in the line. The order of the line is the order of posting."""
+    from recipe_reel import lengths                                         # only here: the server has no Pillow
     for i in ids:
         order, film, used = next((root / "campaigns").glob(f"*/reels/{i}.yaml"), None), root / "work" / "recipes" / f"{i}.mp4", {head(x): x["id"] for x in queue}
         if any(x["id"] == i for x in queue):
@@ -126,7 +127,10 @@ def add(root: Path, ids: list[str], queue: list[dict]) -> None:
             raise SystemExit(f"{i}: no order or no film")
         if film.stat().st_mtime < order.stat().st_mtime:
             raise SystemExit(f"{i}: the film is older than its order, build it again")
-        o = yaml.safe_load(order.read_text()); x = {"id": i, "campaign": order.parts[-3], "file": f"work/recipes/{i}.mp4", "caption": o["caption"], "title": o["title"], "hook": " ".join(o["headline"]), "hook_style": "recipe",
+        o, clip = yaml.safe_load(order.read_text()), (yaml.safe_load((order.parents[1] / "rules.yaml").read_text()) or {}).get("clip", {}); sec, lo, hi = lengths(o["shots"])[-1][1], clip.get("min_seconds", 5), clip.get("max_seconds", 60)
+        if not lo <= sec <= hi:
+            raise SystemExit(f"{i}: {sec:.1f} s, the brand wants {lo} to {hi}")
+        x = {"id": i, "campaign": order.parts[-3], "file": f"work/recipes/{i}.mp4", "caption": o["caption"], "title": o["title"], "hook": " ".join(o["headline"]), "hook_style": "recipe",
              "source": o["shots"][0]["src"], "created": datetime.now(timezone.utc).isoformat(timespec="seconds"), "status": "asked", "note": "made by hand"}
         if head(x) in used:
             raise SystemExit(f"{i}: {used[head(x)]} has the same headline, and no headline runs twice")

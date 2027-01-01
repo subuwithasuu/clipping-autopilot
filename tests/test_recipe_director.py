@@ -140,14 +140,14 @@ except D.NoViewer:
 
 # a film made by hand: the command reads its order, and refuses what would be posted wrongly
 with tempfile.TemporaryDirectory() as t:
-    r = Path(t); (r / "campaigns/pokemon-clipping/reels").mkdir(parents=True); (r / "work/recipes").mkdir(parents=True); line = [{"id": "old", "hook": "Ran *already* 😳"}]
-    def made(i, *head, later=0):
+    r = Path(t); (r / "campaigns/pokemon-clipping/reels").mkdir(parents=True); (r / "work/recipes").mkdir(parents=True); line = [{"id": "old", "hook": "Ran *already* 😳"}]; (r / "campaigns/pokemon-clipping/rules.yaml").write_text("clip: {min_seconds: 10, max_seconds: 60}")
+    def made(i, *head, later=0, sec=12):
         f, film = r / f"campaigns/pokemon-clipping/reels/{i}.yaml", r / f"work/recipes/{i}.mp4"
-        f.write_text(yaml.safe_dump({"headline": list(head), "title": f"{i} #Shorts", "caption": "c", "shots": [{"src": "fresh1/1"}]}, allow_unicode=True)); film.write_bytes(b"x"); os.utime(film, (film.stat().st_mtime + 9 - later,) * 2)
-    made("a", "*$940* for", "this?"); made("b", "two"); made("stale", "three", later=99); made("twin", "ran already")
+        f.write_text(yaml.safe_dump({"headline": list(head), "title": f"{i} #Shorts", "caption": "c", "shots": [{"src": "fresh1/1", "in": 2, "out": 2 + sec * 2, "speed": 2}]}, allow_unicode=True)); film.write_bytes(b"x"); os.utime(film, (film.stat().st_mtime + 9 - later,) * 2)
+    made("a", "*$940* for", "this?"); made("b", "two"); made("stale", "three", later=99); made("twin", "ran already"); made("short", "four", sec=9)
     Y.add(r, ["a", "b"], line)
     assert [x["id"] for x in line] == ["old", "a", "b"] and {k: line[1][k] for k in ("campaign", "file", "hook", "title", "source", "status", "hook_style")} == {"campaign": "pokemon-clipping", "file": "work/recipes/a.mp4", "hook": "*$940* for this?", "title": "a #Shorts", "source": "fresh1/1", "status": "asked", "hook_style": "recipe"}, line
-    for wrong, says in (["a"], "already"), (["stale"], "older"), (["twin"], "headline"), (["nowhere"], "no order"):
+    for wrong, says in (["a"], "already"), (["stale"], "older"), (["twin"], "headline"), (["nowhere"], "no order"), (["short"], "9.0 s, the brand wants 10 to 60"):
         try:
             Y.add(r, wrong, line); raise AssertionError(f"{wrong} got into the line")
         except SystemExit as e:

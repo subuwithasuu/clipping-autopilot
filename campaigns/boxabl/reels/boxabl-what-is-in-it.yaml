@@ -1,0 +1,84 @@
+id: boxabl-what-is-in-it
+campaign: boxabl
+title: 'What is this truck hiding? 🤔 @BOXABL #Shorts'
+caption: 'A wrapped box as big as a house 📦 What was your first guess? @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: 'A wrapped box as big as a house: people stay to see it open'
+tall: 1400
+headline:
+- What is this truck
+- '*HIDING?* 🤔'
+head_y: 215
+shots:
+- src: Cz9cwL_fqTI
+  in: 264.4
+  out: 267.1
+  x: 0.48
+- src: Cz9cwL_fqTI
+  in: 267.4
+  out: 270.0
+  x: 0.39
+- src: 8JMrfSFQdpo
+  in: 32.6
+  out: 34.6
+  x: 0.32
+  fx: whoosh
+  noise: 0.3
+- src: 8JMrfSFQdpo
+  in: 651.8
+  out: 654.0
+  x: 0.68
+  fx: impact
+  noise: 0.3
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 661.0
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+- src: 0Cdqs2Q1Vis
+  in: 80.7
+  out: 81.7
+  x: 0.85
+  fx: impact
+- src: 0Cdqs2Q1Vis
+  in: 85.0
+  out: 86.0
+  x: 0.5
+- src: 0Cdqs2Q1Vis
+  in: 539.6
+  out: 540.6
+  x: 0.6
+- src: 8JMrfSFQdpo
+  in: 1015.4
+  out: 1016.5
+  x: 0.68
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 6.2
+  x: 0.5
+  fx: whoosh
+notes:
+- at: 1.0
+  until: 2.7
+  text: a boat? 🚤
+- at: 2.7
+  until: 5.3
+  text: a tiny plane? ✈️
+- at: 5.3
+  until: 7.3
+  text: wait for it...
+  size: 80
+- at: 7.3
+  until: 11.6
+  text: A HOUSE?! 🤯
+- at: 14.63
+  text: what did you guess? 👇
+  size: 80
+music:
+  genre: suspense
+  seed: 24
+  turn: 7.3
+  gain: 1.0

@@ -1,0 +1,76 @@
+id: boxabl-truck-or-house
+campaign: boxabl
+title: '$50,000: the truck or what''s BEHIND it? 🤔 @BOXABL #Shorts'
+caption: 'A new truck, or the house it is pulling? A or B 👇 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: A choice everybody has an opinion on
+tall: 1400
+headline:
+- You have *$50,000*
+- pick ONE 🤔
+head_y: 215
+shots:
+- src: Cz9cwL_fqTI
+  in: 258.7
+  out: 261.2
+  x: 0.3
+- src: Cz9cwL_fqTI
+  in: 264.4
+  out: 267.0
+  x: 0.48
+  fx: whoosh
+- src: 8JMrfSFQdpo
+  in: 32.6
+  out: 34.8
+  x: 0.32
+  fx: impact
+  noise: 0.3
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 661.0
+  x: 0.59
+  speed: 1.6
+  noise: 0.3
+- src: 0Cdqs2Q1Vis
+  in: 417.5
+  out: 418.6
+  x: 0.4
+  fx: impact
+- src: eS-fnedN2yI
+  in: 252.4
+  out: 253.5
+  x: 0.5
+- src: 0Cdqs2Q1Vis
+  in: 539.6
+  out: 540.7
+  x: 0.6
+- src: Cz9cwL_fqTI
+  in: 261.5
+  out: 264.0
+  x: 0.55
+  fx: whoosh
+notes:
+- at: 0.1
+  until: 2.5
+  text: A) a new truck 🛻
+- at: 2.5
+  until: 5.1
+  text: B) what's BEHIND it 📦
+- at: 9.3
+  until: 10.4
+  text: + living room
+- at: 10.4
+  until: 11.5
+  text: + kitchen
+- at: 11.5
+  until: 12.6
+  text: + bathroom
+- at: 12.65
+  text: A or B? 👇
+music:
+  genre: phonk
+  seed: 23
+  turn: 5.1
+  gain: 1.0

@@ -1,0 +1,73 @@
+id: boxabl-2027-goals
+campaign: boxabl
+title: 'My 2027 goals, day 1 😭🏠 @BOXABL #Shorts'
+caption: 'One out of three is a good start 😭 Which goal is yours? @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: New year, everybody has the same list, and the last point comes in a box
+tall: 1400
+headline:
+- My 2027 goals
+- '*day 1* 📝'
+head_y: 215
+shots:
+- src: uu5aORByttg
+  in: 720.9
+  out: 722.7
+  x: 0.57
+  noise: 0.5
+- src: Cz9cwL_fqTI
+  in: 264.4
+  out: 266.0
+  x: 0.48
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 349.8
+  out: 356.4
+  x: 0.5
+  speed: 1.8
+  fx: impact
+- src: uu5aORByttg
+  in: 431.9
+  out: 433.29999999999995
+  x: 0.45
+  fx: impact
+- src: eS-fnedN2yI
+  in: 252.4
+  out: 253.8
+  x: 0.5
+- src: eS-fnedN2yI
+  in: 281.5
+  out: 282.9
+  x: 0.4
+- src: 8JMrfSFQdpo
+  in: 1015.4
+  out: 1016.5
+  x: 0.68
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 6.95
+  x: 0.5
+  fx: whoosh
+notes:
+- at: 0.1
+  until: 1.8
+  text: go to the gym 💀
+- at: 1.8
+  until: 3.4
+  text: stop spending 💀
+- at: 3.4
+  until: 7.0
+  text: own a house...
+- at: 7.07
+  until: 11.27
+  text: ✅ ✅ ✅
+- at: 11.27
+  text: which one is yours? 👇
+  size: 80
+music:
+  genre: trap
+  seed: 22
+  turn: 3.4
+  gain: 1.0

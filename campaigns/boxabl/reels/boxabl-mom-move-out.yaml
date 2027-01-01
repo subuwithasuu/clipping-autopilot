@@ -1,0 +1,85 @@
+id: boxabl-mom-move-out
+campaign: boxabl
+title: 'Mom said MOVE OUT so I unboxed a house 😭📦 @BOXABL #Shorts'
+caption: 'Mom gave me an ultimatum. I gave her a tour 📦🏠 Would you live in it? @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: Everybody knows the question, and the answer is absurd
+tall: 1400
+headline:
+- When mom says
+- '*MOVE OUT* 😭'
+head_y: 215
+shots:
+- src: Cz9cwL_fqTI
+  in: 261.5
+  out: 264.0
+  x: 0.55
+- src: Cz9cwL_fqTI
+  in: 267.4
+  out: 269.2
+  x: 0.39
+  fx: whoosh
+- src: 8JMrfSFQdpo
+  in: 651.8
+  out: 654.0
+  x: 0.68
+  fx: impact
+  noise: 0.3
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 661.0
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+- src: 0Cdqs2Q1Vis
+  in: 80.7
+  out: 81.8
+  x: 0.85
+  fx: impact
+- src: 0Cdqs2Q1Vis
+  in: 85.0
+  out: 86.1
+  x: 0.5
+- src: 0Cdqs2Q1Vis
+  in: 539.6
+  out: 540.7
+  x: 0.6
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 7.300000000000001
+  x: 0.5
+  fx: whoosh
+bubbles:
+- at: 0
+  until: 4.3
+  who: them
+  text: when are you moving out?
+- at: 1.4
+  until: 4.3
+  who: me
+  text: give me an hour 🙂
+- at: 2.8
+  until: 4.3
+  who: them
+  text: an HOUR??
+- at: 12.1
+  who: them
+  text: is there a room for me? 🥺
+notes:
+- at: 8.63
+  until: 9.73
+  text: bedroom ✅
+- at: 9.73
+  until: 10.83
+  text: kitchen ✅
+- at: 10.83
+  until: 11.9
+  text: bathroom ✅
+music:
+  genre: phonk
+  seed: 21
+  turn: 4.3
+  gain: 1.0
+  start: problem
