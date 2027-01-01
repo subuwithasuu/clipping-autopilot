@@ -663,7 +663,8 @@
   "title": "A full-size kitchen AND bathroom are inside this box 😳 @boxabl #Shorts",
   "note": "passed the strict look, goes out without asking",
   "youtube": "https://www.youtube.com/shorts/lj2blyP8KyY",
-  "instagram": "ready"
+  "instagram": "ready",
+  "ig_fails": 1
  },
  {
   "id": "boxabl-studio-13",
@@ -687,7 +688,7 @@
   ],
   "title": "The walk-in shower inside a FOLDING house 🚿 @boxabl #Shorts",
   "note": "passed the strict look, goes out without asking",
-  "youtube": "ready",
+  "youtube": "https://www.youtube.com/shorts/44fh7HzmNxA",
   "instagram": "ready"
  },
  {
@@ -1514,13 +1515,17 @@
   "hook_style": "recipe",
   "source": "0Cdqs2Q1Vis",
   "created": "2026-12-31T11:45:59+00:00",
-  "status": "approved",
+  "status": "posted",
   "note": "approved by the owner",
   "youtube": "https://www.youtube.com/shorts/SaOJa17hek0",
   "channels": [
    "startupstagedaily"
   ],
-  "instagram": "ready"
+  "instagram": "ready",
+  "posted_at": "2027-01-01T17:30:22Z",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DhqWDigRq_Z/"
+  }
  },
  {
   "id": "boxabl-kicks-a-house",
@@ -1552,7 +1557,7 @@
   "created": "2026-12-31T11:45:59+00:00",
   "status": "approved",
   "note": "approved by the owner",
-  "youtube": "ready",
+  "youtube": "https://www.youtube.com/shorts/aJe1D2ZmVko",
   "instagram": "ready"
  },
  {
@@ -1626,7 +1631,7 @@
    "makes_you_feel": 7
   },
   "youtube": "https://www.youtube.com/shorts/xTKoUO2Zbao",
-  "instagram": "ready"
+  "instagram": "https://www.instagram.com/reel/DhqWiOUg-FT/"
  },
  {
   "id": "pokemon-childhood",
@@ -1645,7 +1650,7 @@
    "clear_without_sound": 8,
    "makes_you_feel": 8
   },
-  "youtube": "ready",
+  "youtube": "https://www.youtube.com/shorts/tGjSdnkQ-zU",
   "instagram": "ready"
  },
  {
