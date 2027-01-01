@@ -1,41 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-10T14:02+00:00",
-   "stage": "publish",
-   "result": "posted growth_20261205-1548 (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-10T16:58+00:00",
-   "stage": "early_signals",
-   "result": "6 clips, median watch 16%; looks nudged {}",
-   "next_action": "diagnose weak clips (review3) and tell the picker",
-   "to": "diagnose",
-   "done": false
-  },
-  {
-   "at": "2026-12-10T17:05+00:00",
-   "stage": "publish",
-   "result": "posted growth_20261206-1318 (facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-10T17:33+00:00",
-   "stage": "publish",
-   "result": "posted growth_20261206-1349 (instagram)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
    "at": "2026-12-10T20:48+00:00",
    "stage": "outlier",
    "result": "3 new outlier recipe(s)",
@@ -1746,13 +1711,45 @@
    "next_action": "style: favour the fresh ref recipes",
    "to": "style",
    "done": false
+  },
+  {
+   "at": "2027-01-01T13:57+00:00",
+   "stage": "score",
+   "result": "growth_20261226-1008 animation score 7.75/10 (weakest: composition)",
+   "next_action": "animation: fix Maintain a consistent color grading and palette mood across all background clips to unify the overall composition.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2027-01-01T13:57+00:00",
+   "stage": "score",
+   "result": "growth_20261227-1048 animation score 8.5/10 (weakest: motion)",
+   "next_action": "animation: fix Incorporate more dynamic physics-based easing or smooth scaling on the 3D graphic elements during cuts to increase visua",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2027-01-01T13:57+00:00",
+   "stage": "score",
+   "result": "growth_20261231-1118 animation score 8.0/10 (weakest: motion)",
+   "next_action": "animation: fix Ensure all animated text highlights stay precisely synchronized with the voiceover pacing to eliminate micro-delays.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2027-01-01T13:57+00:00",
+   "stage": "score",
+   "result": "growth_20270101-1112 animation score 6.75/10 (weakest: legibility)",
+   "next_action": "animation: fix Use consistent font sizes and add a dark semi-transparent backdrop behind all text overlays to maximize contrast and leg",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
   "none": 1.0,
-  "hanazi": 0.88,
+  "hanazi": 0.87,
   "ref-fDa0DayIpsie": 1.04,
-  "ref-fDedej7cjpIf": 0.99,
+  "ref-fDedej7cjpIf": 0.98,
   "ref-6rNkFGbzBd4": 1.0,
   "ref-fDcvVpQof2x": 1.01,
   "ref-fDgINKMTxm68": 1.01,
@@ -1760,11 +1757,13 @@
   "ref-fDXdtUc2D77x": 1.09,
   "ref-Df7WCLIhioY": 1.07,
   "ref-fDetbkyuOUL8": 1.1,
-  "ref-DfXWSw-B7du": 0.9,
-  "ref-fDd5k6mwToFt": 0.99,
+  "ref-DfXWSw-B7du": 0.89,
+  "ref-fDd5k6mwToFt": 0.98,
   "ref-UHOZRdaz4iQ": 0.96,
   "ref-UjXxWtYbz3c": 1.0,
-  "ref-Dd5k6mwToFt": 0.98,
-  "ref-fDfXaWfLBk1b": 0.94
+  "ref-Dd5k6mwToFt": 0.99,
+  "ref-fDfXaWfLBk1b": 0.97,
+  "ref-fDfJNCNTN3w": 1.02,
+  "ref-DfvMBHrGYal": 1.04
  }
 }

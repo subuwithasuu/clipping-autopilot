@@ -1,41 +1,5 @@
 [
  {
-  "at": "2026-12-06T13:29+00:00",
-  "playbook_since": "20261206-1326",
-  "reels": [
-   {
-    "reel": "growth_20261205-1459.mp4",
-    "phase": "before",
-    "total": 8.0,
-    "weakest": "motion",
-    "fix": "Add continuous dynamic camera movement or fluid scaling to the central text and graphics to eliminate static frames and increase visual engagement."
-   },
-   {
-    "reel": "growth_20261205-1535.mp4",
-    "phase": "before",
-    "total": 5.75,
-    "weakest": "motion",
-    "fix": "Add dynamic scaling and moving vector pathway animations to illustrate the data points rather than relying on static text cards."
-   },
-   {
-    "reel": "growth_20261205-1548.mp4",
-    "phase": "before",
-    "total": 5.75,
-    "weakest": "motion",
-    "fix": "Add continuous kinetic typography scaling and smooth vector background animations to increase motion and visual engagement across frames."
-   },
-   {
-    "reel": "growth_20261206-1318.mp4",
-    "phase": "before",
-    "total": 5.0,
-    "weakest": "motion",
-    "fix": "Animate the main central text block to scale and shift dynamically with each narrative beat rather than keeping it static while only the bottom caption changes."
-   }
-  ],
-  "mean_before": 6.12,
-  "mean_after": null
- },
- {
   "at": "2026-12-06T13:32+00:00",
   "playbook_since": "20261206-1326",
   "reels": [
@@ -1093,5 +1057,41 @@
   ],
   "mean_before": null,
   "mean_after": 6.06
+ },
+ {
+  "at": "2027-01-01T13:57+00:00",
+  "playbook_since": "20261206-1326",
+  "reels": [
+   {
+    "reel": "growth_20261226-1008.mp4",
+    "phase": "after",
+    "total": 7.75,
+    "weakest": "composition",
+    "fix": "Maintain a consistent color grading and palette mood across all background clips to unify the overall composition."
+   },
+   {
+    "reel": "growth_20261227-1048.mp4",
+    "phase": "after",
+    "total": 8.5,
+    "weakest": "motion",
+    "fix": "Incorporate more dynamic physics-based easing or smooth scaling on the 3D graphic elements during cuts to increase visual depth."
+   },
+   {
+    "reel": "growth_20261231-1118.mp4",
+    "phase": "after",
+    "total": 8.0,
+    "weakest": "motion",
+    "fix": "Ensure all animated text highlights stay precisely synchronized with the voiceover pacing to eliminate micro-delays."
+   },
+   {
+    "reel": "growth_20270101-1112.mp4",
+    "phase": "after",
+    "total": 6.75,
+    "weakest": "legibility",
+    "fix": "Use consistent font sizes and add a dark semi-transparent backdrop behind all text overlays to maximize contrast and legibility."
+   }
+  ],
+  "mean_before": null,
+  "mean_after": 7.75
  }
 ]

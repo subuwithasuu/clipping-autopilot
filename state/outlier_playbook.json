@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-31T13:28+00:00",
- "n_recipes": 213,
+ "generated": "2027-01-01T13:56+00:00",
+ "n_recipes": 223,
  "outliers_ranked": 40,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 161.52,
+   "weight": 185.04,
    "example": "Comedian speaking into microphone with bold animated captions"
   },
   {
@@ -40,6 +40,14 @@
    "weight": 11.84
   },
   {
+   "item": "hook > escalation > twist > payoff > loop",
+   "weight": 6.28
+  },
+  {
+   "item": "hook > problem > escalation > climax > resolution",
+   "weight": 6.23
+  },
+  {
    "item": "hook > action > escalation > resolution > loop",
    "weight": 6.13
   },
@@ -50,20 +58,12 @@
   {
    "item": "hook > problem > escalation > turning point > payoff",
    "weight": 5.95
-  },
-  {
-   "item": "hook > problem > contrast > payoff > cta",
-   "weight": 5.87
-  },
-  {
-   "item": "hook > build > climax > chaos > loop",
-   "weight": 5.75
   }
  ],
  "animation": [
   {
    "item": "Hard cuts",
-   "weight": 38.94
+   "weight": 39.94
   },
   {
    "item": "None",
@@ -79,14 +79,18 @@
   },
   {
    "item": "hard cuts",
-   "weight": 14.05
+   "weight": 15.05
   },
   {
-   "item": "None visible",
-   "weight": 11.0
+   "item": "[\"hard cuts\"]",
+   "weight": 10.94
   }
  ],
  "format": [
+  {
+   "item": "animated_morality_tale",
+   "weight": 10.76
+  },
   {
    "item": "Vertical 9:16 centered tabletop diorama",
    "weight": 9.77
@@ -106,10 +110,6 @@
   {
    "item": "bold sans-serif with yellow highlight",
    "weight": 5.95
-  },
-  {
-   "item": "centered",
-   "weight": 5.87
   }
  ],
  "pace": [
@@ -118,16 +118,16 @@
    "weight": 10.97
   },
   {
-   "item": "Fast rhythmic cuts",
-   "weight": 10.53
-  },
-  {
    "item": "Fast cuts every 1.5 to 2 seconds",
    "weight": 7.28
   },
   {
    "item": "fast snappy cuts",
    "weight": 6.95
+  },
+  {
+   "item": "rapid cuts",
+   "weight": 6.27
   }
  ],
  "craft": [
@@ -148,7 +148,7 @@
   "emotional_trigger": [
    {
     "item": "Amusement",
-    "weight": 10.94
+    "weight": 17.42
    },
    {
     "item": "fascination",
@@ -161,16 +161,16 @@
   ],
   "curiosity_gap": [
    {
-    "item": "What happens next?",
-    "weight": 6.65
-   },
-   {
     "item": "will the dog actually harm the baby?",
     "weight": 6.13
    },
    {
     "item": "why build a wall to destroy it",
     "weight": 5.95
+   },
+   {
+    "item": "late lessons",
+    "weight": 5.87
    }
   ],
   "open_loop": [
@@ -190,15 +190,15 @@
   "payoff_timing": [
    {
     "item": "End of clip",
-    "weight": 15.0
-   },
-   {
-    "item": "Near the end",
-    "weight": 10.65
+    "weight": 11.35
    },
    {
     "item": "Final frame",
     "weight": 6.62
+   },
+   {
+    "item": "Middle of the video",
+    "weight": 6.34
    }
   ],
   "retention_mechanics": [
@@ -218,15 +218,15 @@
   "social_proof": [
    {
     "item": "High view count",
-    "weight": 20.66
+    "weight": 26.14
+   },
+   {
+    "item": "high view velocity",
+    "weight": 10.7
    },
    {
     "item": "viral view count",
     "weight": 10.43
-   },
-   {
-    "item": "High view count relative to subscriber base",
-    "weight": 10.24
    }
   ],
   "shareable_because": [
@@ -245,13 +245,13 @@
   ]
  },
  "rules": [
-  "Open your animated short with a curiosity-gap hook backed by bold animated captions to maximize immediate outlier retention.",
-  "Structure your script using the sequence hook > action > escalation > climax > loop to force seamless algorithmic rewatches.",
-  "Execute rapid, hard-cut transitions every 1.5 to 2 seconds to maintain high viewer pacing and prevent drop-off.",
-  "Design your layout using a vertical 9:16 centered tabletop or miniature diorama format with minimalist title overlays.",
-  "Deploy tactile craft elements like brown clay or plasticine combined with rapid visual transformations to trigger viewer fascination.",
-  "Build an unresolving psychological open loop or narrative tension that defers its ultimate payoff entirely to the final frame.",
-  "Trigger audience amusement and curiosity by framing the core visual drama around relatable human paradigms or miniature dilemmas.",
-  "Drive high shareability by anchoring the narrative in extreme visual contrast and an unresolved tension that demands social validation."
+  "Structure every reel script using the 'hook > escalation > climax > resolution > loop' framework to maximize watch time and seamless replays",
+  "Open every video with a high-weight 'curiosity_gap' hook mechanism, such as a comedian speaking into a microphone with bold animated caption",
+  "Edit using hard cuts every 1.5 to 2 seconds to maintain a rapid, snappy pace that prevents viewer drop-off.",
+  "Use a vertical 9:16 centered format with minimalist title overlays or bold sans-serif text featuring yellow highlights for optimal mobile re",
+  "Trigger amusement and fascination by leveraging extreme visual drama in miniature forms or clay-molding processes that continuously reveal t",
+  "Maintain an open loop through unresolved tension and high-stakes questions early in the video, deferring the payoff strictly to the final fr",
+  "Engage viewer identity and loss aversion by framing the narrative around relatable parables of self-reliance, multitasking traps, or caution",
+  "Drive algorithmic velocity by engineering the script around high-contrast visual transformations that instantly satisfy the initial curiosit"
  ]
 }

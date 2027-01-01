@@ -1,7 +1,7 @@
 {
- "reels_studied": 163,
- "recipes": 213,
- "script_lines_read": 1373,
+ "reels_studied": 173,
+ "recipes": 223,
+ "script_lines_read": 1410,
  "palettes_multicolour": [
   {
    "id": "ref-WyFxSq21vrE",
@@ -36,6 +36,18 @@
     "#d92b2b",
     "#2b5cd9",
     "#2bd965"
+   ],
+   "hue_families": 4
+  },
+  {
+   "id": "ref-BToLT3KyUEY",
+   "colors": [
+    "#8B4513",
+    "#FFD700",
+    "#FFFFFF",
+    "#1E90FF",
+    "#32CD32",
+    "#FF4500"
    ],
    "hue_families": 4
   },
@@ -123,26 +135,14 @@
    "hue_families": 4
   },
   {
-   "id": "ref-I-klXiGOpdY",
+   "id": "ref-HuAKG-7riHk",
    "colors": [
-    "#00FF00",
-    "#FFA500",
+    "#3B82F6",
+    "#FACC15",
     "#FFFFFF",
-    "#8A2BE2",
-    "#8B4513",
-    "#000000"
-   ],
-   "hue_families": 4
-  },
-  {
-   "id": "ref-I_PkxZlXeoc",
-   "colors": [
-    "#C2B280",
-    "#00CC44",
-    "#FFFFFF",
-    "#FF3333",
-    "#2C3539",
-    "#4A6B82"
+    "#1E293B",
+    "#EF4444",
+    "#22C55E"
    ],
    "hue_families": 4
   }
@@ -150,23 +150,23 @@
  "motion_vocabulary": [
   [
    "zoom punch",
-   106
+   115
   ],
   [
    "whip pan",
-   29
+   31
   ],
   [
    "hard cut",
-   27
+   29
   ],
   [
    "parallax",
-   24
+   27
   ],
   [
    "bounce",
-   19
+   20
   ],
   [
    "morph",
@@ -174,7 +174,7 @@
   ],
   [
    "text pop",
-   11
+   12
   ],
   [
    "wipe",
@@ -205,12 +205,12 @@
    6
   ],
   [
-   "paper slide",
+   "pop-in text",
    5
   ],
   [
-   "pop-in text",
-   4
+   "paper slide",
+   5
   ],
   [
    "parallax pan",
@@ -324,101 +324,101 @@
   ]
  ],
  "rules": [
-  "Use high-contrast multi-color palettes across at least 4 distinct hue families per reel, never blue-only; apply recipes like #2c3e50/#e74c3c/#ffffff/#3498db/#f1c40f/#27ae60, #1a1a1a/#ffcc00/#ffffff/#d92b2b/#2b5cd9/#2bd96",
-  "Apply rapid kinetic motion using zoom punches (106+ instances), whip pans, and parallax layers with snappy exponential easing under 0.4 seconds per transition.",
-  "Animate kinetic text with dynamic pop-ins, word-by-word scaling, or framed white rectangular banners matching primary speech beats.",
-  "Structure every script for immediate retention: deliver a high-stakes hook in the first 2 seconds, follow a problem-proof-payoff framework, and force an absolute loop at the final frame.",
-  "Keep script lines punchy and concise, averaging 3 to 7 words per line to maintain ultra-fast cognitive processing.",
-  "Alternate cuts and visual actions on every beat or strict 1-second intervals to maximize viewer attention span and eliminate dead air.",
-  "Synchronize heavy sound design elements\u2014such as phonk bass drops, low-frequency drones, and sharp metallic hits\u2014directly with impact frames and visual transitions.",
-  "Pair clean voiceover tracks featuring light room reverb with high-energy sound effects (swords, thuds, paper slides) to anchor the motion graphics.",
-  "Utilize centered pop-in words flashing on every beat or words that scale up individually as spoken to drive viewer reading speed.",
-  "Maintain a relentless pacing rhythm using bounce, morph, and scale pop effects to keep the visual hierarchy chaotic yet intelligible."
+  "Use multi-colour palettes: [#2c3e50,#e74c3c,#ffffff], [#1a1a1a,#ffcc00,#ffffff], [#E8F0F2,#FF4B6C,#6C5CE7].",
+  "Analyse motion vocabulary: apply zoom punch, whip pan, and parallax.",
+  "Animate motion entries under 0.3s with snappy exponential easing.",
+  "Render kinetic text as centered pop-in words flashing on every beat.",
+  "Write hooks delivering a bold problem statement in under 2 seconds.",
+  "Keep script line lengths under 8 words for optimal mobile readability.",
+  "Structure scripts with hook, mechanism, proof, payoff, and open loop.",
+  "Cut every 1.5 to 2.5 seconds to maintain high viewer retention.",
+  "Sync heavy bass drops and sharp metallic hits with key visual impacts.",
+  "Deliver voiceovers with clean vocal tracks and light room reverb."
  ],
  "technique_catalogue": [
   {
    "technique": "Zoom Punch",
-   "how_built": "Animate scale and translate using GSAP with transform-origin center on the target element.",
-   "timing": "0.3s to 0.5s, power2.out, 0s delay",
-   "use_when": "To emphasize sudden impactful moments, punchlines, or key product reveals."
+   "how_built": "Animate scale from 1.15 to 1 using GSAP with transformOrigin center on a container div.",
+   "timing": "0.2s, power2.out, delay 0s",
+   "use_when": "Emphasizing sudden shifts, hooks, or focal points."
   },
   {
    "technique": "Whip Pan",
-   "how_built": "Rapidly shift x-percent or transform translateX across the viewport using a quick keyframed container shift.",
-   "timing": "0.4s, power2.inOut, 0s delay",
-   "use_when": "To transition between scenes or connect two unrelated subjects dynamically."
+   "how_built": "Translate element X from offset value to 0 using CSS transforms driven by GSAP timeline.",
+   "timing": "0.3s, power2.inOut, delay 0s",
+   "use_when": "Transitioning quickly between distinct visual subjects."
   },
   {
    "technique": "Hard Cut",
-   "how_built": "Toggle visibility or display properties instantly without intermediate transition frames.",
-   "timing": "0.0s, linear, 0s delay",
-   "use_when": "For rapid-fire pacing, beat-matching edits, or stark thematic shifts."
+   "how_built": "Instantly toggle CSS display or visibility properties at exact timeline timestamps without interpolation.",
+   "timing": "0.0s, linear, delay 0s",
+   "use_when": "Syncing rapid dialogue beats or high-energy rhythmic cuts."
   },
   {
-   "technique": "Parallax Slide",
-   "how_built": "Animate foreground and background wrapper elements at differing translation speeds using overlapping timelines.",
-   "timing": "0.8s to 1.5s, power2.out, 0.1s delay",
-   "use_when": "To create depth and 3D space in flat 2D graphic layouts."
+   "technique": "Parallax Layering",
+   "how_built": "Move foreground and background elements at differential distances using mouse or scroll coordinates via GSAP.",
+   "timing": "0.8s, power1.inOut, delay 0s",
+   "use_when": "Adding depth and dimension to flat graphic compositions."
   },
   {
-   "technique": "Bounce Pop",
-   "how_built": "Scale element from 0 to 1 with an overshoot easing curve applied to the transform property.",
-   "timing": "0.5s, back.out(1.7), 0.0s delay",
-   "use_when": "To introduce UI badges, icons, or important callout bubbles playfully."
+   "technique": "Elastic Bounce",
+   "how_built": "Animate scale or position properties using GSAP back or elastic easing functions on container elements.",
+   "timing": "0.5s, back.out(1.7), delay 0.1s",
+   "use_when": "Creating playful, bouncy UI interactions or celebratory reveals."
   },
   {
    "technique": "Morph Shape",
-   "how_built": "Tween SVG path data (d attribute) smoothly from one vector shape configuration to another.",
-   "timing": "0.6s, power2.inOut, 0s delay",
-   "use_when": "To visually transform icons or illustrations into new symbols seamlessly."
+   "how_built": "Interpolate SVG path data attributes smoothly using the GSAP MorphSVG plugin.",
+   "timing": "0.6s, power3.inOut, delay 0s",
+   "use_when": "Transforming icons or graphical shapes seamlessly into one another."
   },
   {
-   "technique": "Text Pop-In",
-   "how_built": "Animate opacity from 0 to 1 alongside a quick scale-up on individual word spans.",
-   "timing": "0.3s, back.out, 0.0s delay",
-   "use_when": "To highlight dynamic kinetic typography synced to voiceover beats."
+   "technique": "Text Pop",
+   "how_built": "Scale text elements from 0 to 1 with an overshoot easing curve applied via GSAP.",
+   "timing": "0.3s, back.out, delay 0s",
+   "use_when": "Highlighting key subtitles, punchlines, or important keywords."
   },
   {
    "technique": "Wipe Transition",
-   "how_built": "Animate clip-path polygon or inset values across the container element to reveal content.",
-   "timing": "0.5s, power2.inOut, 0s delay",
-   "use_when": "For clean screen transitions or progressive data reveals."
+   "how_built": "Animate a CSS clip-path polygon or width property across the target element container.",
+   "timing": "0.4s, power2.inOut, delay 0s",
+   "use_when": "Revealing scenes or text blocks cleanly from left to right."
   },
   {
-   "technique": "Speed Ramp Slow-Mo",
-   "how_built": "Animate playback rate or stagger timeline timeScale smoothly from fast motion down to linear slow.",
-   "timing": "1.2s, power1.inOut, 0s delay",
-   "use_when": "To draw dramatic focus to a specific action or intricate visual detail."
+   "technique": "Scale Pop",
+   "how_built": "Animate element scale property from 0.8 to 1 with a snappy ease-out curve.",
+   "timing": "0.25s, easeOutBack, delay 0s",
+   "use_when": "Drawing quick user attention to secondary badges or icons."
+  },
+  {
+   "technique": "Parallax Scroll",
+   "how_built": "Bind vertical container translation directly to window scroll progress using GSAP ScrollTrigger.",
+   "timing": "1.0s, linear, delay 0s",
+   "use_when": "Creating immersive, depth-driven storytelling web pages."
+  },
+  {
+   "technique": "Slide Up",
+   "how_built": "Animate element Y translation from positive viewport height offset to 0 using GSAP.",
+   "timing": "0.4s, power2.out, delay 0.1s",
+   "use_when": "Bringing in modal windows, headers, or lower-third graphics."
+  },
+  {
+   "technique": "Slow-Mo Ramp",
+   "how_built": "Gradually transition timeline timeScale from fast to slow using GSAP global timeline controls.",
+   "timing": "1.5s, power2.inOut, delay 0s",
+   "use_when": "Dramatizing high-impact action sequences or emotional moments."
   },
   {
    "technique": "Glow Pulse",
-   "how_built": "Loop an animation toggling filter drop-shadow and box-shadow intensity values on the target element.",
-   "timing": "0.8s, ease-out, 0s delay",
-   "use_when": "To draw the viewer's eye to interactive elements, CTAs, or glowing highlights."
-  },
-  {
-   "technique": "Isometric Pan",
-   "how_built": "Rotate and translate isometric graphic containers along specific coordinate axes using GSAP 3D transforms.",
-   "timing": "1.0s, power3.inOut, 0s delay",
-   "use_when": "To showcase architectural layouts, dashboards, or multi-layered isometric product mocks."
+   "how_built": "Animate CSS box-shadow blur and spread radii infinitely using a yoyo GSAP timeline.",
+   "timing": "0.8s, easeInOutQuad, delay 0s",
+   "use_when": "Drawing focus to active states, buttons, or glowing graphic accents."
   },
   {
    "technique": "Particle Flow",
-   "how_built": "Animate multiple small SVG circles or HTML dots along staggered random offset paths with fading opacity.",
-   "timing": "1.5s, linear, 0s delay",
-   "use_when": "To add ambient background energy, magic trails, or celebratory confetti effects."
-  },
-  {
-   "technique": "Typewriter Text",
-   "how_built": "Animate the width or character count of a clipping mask or inline text string incrementally.",
-   "timing": "1.2s, linear, 0.1s delay",
-   "use_when": "To simulate live typing for code snippets, subtitles, or conversational intros."
-  },
-  {
-   "technique": "Elastic Scale",
-   "how_built": "Scale element dimensions using an overshoot spring physics easing function on transform.",
-   "timing": "0.7s, elastic.out, 0.0s delay",
-   "use_when": "To add bouncy, energetic personality to buttons, logos, or UI notifications."
+   "how_built": "Animate multiple small absolute-positioned SVG dots along randomized bezier curves using GSAP.",
+   "timing": "2.0s, linear, delay 0s",
+   "use_when": "Adding ambient background energy, magic, or dynamic motion texture."
   }
  ]
 }
