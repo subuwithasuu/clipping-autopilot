@@ -1,0 +1,78 @@
+id: boxabl-grandma-yard
+campaign: boxabl
+title: 'POV: grandma gets her OWN house 🥹 @BOXABL #Shorts'
+caption: 'Who would you surprise? 🥹 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: The best film of this kind gives an old man a house
+tall: 1400
+headline:
+- Grandma gets her
+- '*OWN house* 🥹'
+head_y: 215
+shots:
+- src: 9ThVUNGj3To
+  in: 260.0
+  out: 262.8
+  x: 0.6
+- src: 9ThVUNGj3To
+  in: 800.2
+  out: 802.0
+  x: 0.42
+  fx: whoosh
+- src: 9ThVUNGj3To
+  in: 221.4
+  out: 222.8
+  x: 0.62
+  fx: impact
+- src: 9ThVUNGj3To
+  in: 223.8
+  out: 226.4
+  x: 0.5
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 80.7
+  out: 82.0
+  x: 0.85
+- src: 0Cdqs2Q1Vis
+  in: 85.0
+  out: 86.3
+  x: 0.5
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 417.5
+  out: 418.8
+  x: 0.4
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 7.2
+  x: 0.5
+  fx: whoosh
+notes:
+- at: 0.1
+  until: 2.8
+  text: look outside, grandma
+- at: 2.8
+  until: 4.6
+  text: no... 🥹
+- at: 4.6
+  until: 8.6
+  text: yes 🥹
+- at: 8.6
+  until: 9.9
+  text: her bedroom
+- at: 9.9
+  until: 11.2
+  text: her kitchen
+- at: 11.2
+  until: 12.5
+  text: her TV corner
+- at: 12.5
+  text: send this to grandma 👇
+  size: 72
+music:
+  genre: wonder
+  seed: 209
+  turn: 4.6
+  gain: 1.0

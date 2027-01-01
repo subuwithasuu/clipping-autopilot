@@ -1,0 +1,98 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rank-water
+campaign: pokemon-clipping
+title: 'RANKING water Pokémon by what people PAID 🌊 #Shorts'
+caption: 'The fish again. Your favourite water type? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'The ranking form wins in this niche: nobody leaves before number 1'
+headline:
+- RANKING *water* Pokémon 🌊
+- by what people really paid
+head_until: 9.05
+shots:
+- src: fresh1/9
+  in: 2.5
+  out: 5.55
+  sync: true
+  y: 0.62
+- src: fresh2/18
+  in: 62.25
+  out: 83.8
+  speed: 11.34
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/18
+  in: 83.8
+  out: 85.3
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/4
+  in: 2
+  out: 94
+  speed: 45
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/4
+  in: 148.2
+  out: 151.9
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 9.05
+  until: 12.2
+  text: 'Magikarp number 1 😭
+
+    of course 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 3
+    name: app $41.98
+    steps:
+    - - 0.0
+      - $83
+  - n: 2
+    name: app $16.05
+    steps:
+    - - 3.07
+      - $75
+    - - 3.44
+      - $78
+    - - 3.86
+      - $84
+    - - 4.15
+      - $89
+    - - 4.5
+      - $92
+  - n: 1
+    name: app $445
+    steps:
+    - - 6.83
+      - $565
+    - - 7.07
+      - $600
+    - - 7.87
+      - $630
+    - - 8.47
+      - $650
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 5.67
+  seed: 131

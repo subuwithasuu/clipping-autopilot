@@ -99,8 +99,8 @@ def apply(queue: list[dict], ids: list[str], said: dict[int, tuple[bool, str]], 
             queue.remove(x); names = [youtube().get(ch, {}).get("handle", ch), *([ch] if x.get("instagram") in (None, "ready") else [])]      # the names on the brand's form: the channel, and the Instagram page of the same name unless the reel is there already
             drafts.append({**x, "status": "ready", "pages": list(dict.fromkeys(names)), "channels": [ch], "owner_yes": True, "uploaded": True, "created": datetime.now(timezone.utc).isoformat(timespec="minutes"), "note": f"{how}, waits for the brand"})
             lines.append(f"{i}: goes to the brand first, for {ch}. It is posted by itself as soon as the brand says yes"); continue
-        x |= {"status": "approved", "note": how} | ({"youtube": "ready", "channels": [ch]} if ch else {}) | {"instagram": x.get("instagram") or "ready"}      # goes out as soon as a page of the campaign has a key
-        lines.append(f"{i}: approved, but {ch} has no key yet. It goes out as soon as you sign in to that channel once" if ch in keyless() else f"{i}: goes out on YouTube, {ch}, in the next free posting window" if ch else f"{i}: approved, but no YouTube channel with a key belongs to {x['campaign']}")
+        x |= {"status": "approved", "note": how} | ({"youtube": "ready"} if ch else {}) | {"instagram": x.get("instagram") or "ready"}      # goes out as soon as a page of the campaign has a key
+        lines.append(f"{i}: approved, but {ch} has no key yet. It goes out as soon as you sign in to that channel once" if ch in keyless() else f"{i}: goes out on YouTube{', ' + ch if x.get('channels') else ''}, in the next free posting window" if ch else f"{i}: approved, but no YouTube channel with a key belongs to {x['campaign']}")
     return lines
 
 

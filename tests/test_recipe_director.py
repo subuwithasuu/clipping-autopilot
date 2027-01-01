@@ -88,7 +88,7 @@ with tempfile.TemporaryDirectory() as t:
     assert Y.unasked(many, {"7": ["m0", "m1"]}) == {"x": ["m2", "m3", "m4", "m5"]}, "six at a time, those already in a question count"
     assert Y.unasked([{"id": "ig", "campaign": "x", "status": "asked", "hook": "h", "cleared": {"youtube": [], "instagram": ["p"]}}, many[0] | {"hook": "h"}], {}) == {"x": ["m0"]}, "only what a channel can post, and it must not take the headline of a reel that can"
     q = comment(Y.OWNER, "yes 1\nno 2 boring")
-    assert q[0]["youtube"] == "ready" and len(q[0]["channels"]) == 1 and q[1]["why_not"] == "boring" and "youtube" not in q[1] and said[-1][:2] == ("issue", "close")
+    assert q[0]["youtube"] == "ready" and "channels" not in q[0] and q[1]["why_not"] == "boring" and "youtube" not in q[1] and said[-1][:2] == ("issue", "close")
 
 # the owner, 31 Dec 2026: "i cant approve everything so you post it". With ask_owner off the same reels go out without a mail, a brand that wants drafts still sees them first
 Y.asks_first, was_asks = (lambda: False), Y.asks_first; box = Path(tempfile.mkdtemp()); (box / "state").mkdir(); keep_ = (Y.QUEUE, Y.ASKED); Y.QUEUE, Y.ASKED = box / "state" / "post_queue.json", box / "state" / "reel_asks.json"
@@ -111,11 +111,12 @@ assert D.enough(wait_(4, status="asked"), "boxabl") and not D.enough(wait_(5, st
 # four mails answered within a minute: GitHub cancels a run that waits in line behind another one, and its yes would be lost. So no line; scripts/push.sh joins what runs at the same time
 w = yaml.safe_load((R / ".github/workflows/owner-yes.yml").read_text()); assert "concurrency" not in w and "scripts/push.sh" in w["jobs"]["answer"]["steps"][-1]["run"]
 
+# a reel waits for whichever channel of its campaign is free first: tied to one channel it would wait for ever when that channel dies. Only a brand's yes names the channel
 # a yes for a campaign whose only channel still needs the owner's sign-in is kept and says so
 with tempfile.TemporaryDirectory() as t:
     keep, Y.ROOT = Y.ROOT, Path(t); (Y.ROOT / "config").mkdir(); (Y.ROOT / "config/channels.yaml").write_text("youtube: {a: {campaigns: [boxabl]}, b: {campaigns: [boxabl], new: true}, c: {campaigns: [pokemon], new: true}, d: {campaigns: [parrot], weak: true}}")
     q = [{"id": i, "campaign": c, "status": "asked"} for i, c in (("x", "boxabl"), ("y", "pokemon"), ("z", "parrot"))]; said = Y.apply(q, ["x", "y", "z"], {1: (True, ""), 2: (True, ""), 3: (True, "")}); Y.ROOT = keep
-    assert [x.get("channels") for x in q] == [["a"], ["c"], None] and q[1]["youtube"] == "ready" and "sign in" in said[1] and "sign in" not in said[0] and "no YouTube channel" in said[2], (q, said)
+    assert [x.get("channels") for x in q] == [None] * 3 and [x.get("youtube") for x in q] == ["ready", "ready", None] and "sign in" in said[1] and "sign in" not in said[0] and "no YouTube channel" in said[2], (q, said)
 
 # the question itself says when a channel still needs the owner's sign-in
 Y.youtube = lambda: {"a": {"campaigns": ["boxabl"]}, "c": {"campaigns": ["pokemon"], "new": True}}; Y.keyless = lambda: {"c"}      # not the live list of the server

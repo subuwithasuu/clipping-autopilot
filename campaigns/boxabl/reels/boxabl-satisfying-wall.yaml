@@ -1,0 +1,71 @@
+id: boxabl-satisfying-wall
+campaign: boxabl
+title: 'Wait for the WALL 😌 so satisfying @BOXABL #Shorts'
+caption: 'Rate it from 1 to 10 😌 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: Movement that ends with a click
+tall: 1400
+headline:
+- Wait for the *WALL*
+- so satisfying 😌
+head_y: 215
+shots:
+- src: 8JMrfSFQdpo
+  in: 32.6
+  out: 34.7
+  x: 0.32
+  noise: 0.3
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 662.15
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+  fx: whoosh
+- src: 9ThVUNGj3To
+  in: 223.8
+  out: 226.7
+  x: 0.5
+- src: 9ThVUNGj3To
+  in: 231.9
+  out: 234.1
+  x: 0.5
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 349.8
+  out: 354.6
+  x: 0.5
+  speed: 1.5
+  fx: impact
+- src: 8JMrfSFQdpo
+  in: 1015.4
+  out: 1016.5
+  x: 0.68
+  noise: 0.3
+  fx: whoosh
+- src: 9ThVUNGj3To
+  in: 288.3
+  out: 290.5
+  x: 0.5
+notes:
+- at: 2.1
+  until: 5.0
+  text: wait for it...
+- at: 5.0
+  until: 7.9
+  text: again
+- at: 7.9
+  until: 10.1
+  text: one more
+- at: 10.1
+  until: 13.3
+  text: and the whole house 😌
+- at: 14.4
+  text: rate it 1 to 10 👇
+music:
+  genre: pulse
+  seed: 220
+  turn: 10.1
+  gain: 1.0

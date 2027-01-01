@@ -1,0 +1,81 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-glaceon-close
+campaign: pokemon-clipping
+title: 'How close can an app get to a live auction? ❄️ #Shorts'
+caption: 'It said $538. It sold for $570. Would you trust it? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- How close can an *app* get? ❄️
+- it says $538
+head_until: 10.3
+shots:
+- src: fresh2/12
+  in: 12.25
+  out: 61.45
+  speed: 5.47
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/12
+  in: 61.45
+  out: 65.25
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.3
+  until: 12.8
+  text: 'SOLD for $570 ❄️
+
+    off by $32 🤏 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $538
+  - name: they bid
+    steps:
+    - - 0.0
+      - $1
+    - - 0.46
+      - $2
+    - - 0.96
+      - $340
+    - - 1.37
+      - $400
+    - - 1.6
+      - $430
+    - - 2.01
+      - $460
+    - - 2.47
+      - $480
+    - - 2.88
+      - $500
+    - - 3.2
+      - $510
+    - - 4.8
+      - $530
+    - - 5.21
+      - $540
+    - - 6.58
+      - $560
+    - - 7.22
+      - $570
+music:
+  genre: suspense
+  gain: 0.8
+  turn: 7.22
+  seed: 111

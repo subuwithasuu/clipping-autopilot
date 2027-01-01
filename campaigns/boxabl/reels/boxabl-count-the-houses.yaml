@@ -1,0 +1,72 @@
+id: boxabl-count-the-houses
+campaign: boxabl
+title: 'Every white box here is a HOUSE 🤯 count them @BOXABL #Shorts'
+caption: 'How many did you count? 👀 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: People stop to count
+tall: 1400
+headline:
+- Every white box is
+- a *HOUSE* 🤯
+head_y: 215
+shots:
+- src: 9ThVUNGj3To
+  in: 1039.9
+  out: 1043.1
+  x: 0.5
+- src: 9ThVUNGj3To
+  in: 720.6
+  out: 723.2
+  x: 0.6
+  fx: whoosh
+- src: 8JMrfSFQdpo
+  in: 32.6
+  out: 34.7
+  x: 0.32
+  noise: 0.3
+  fx: impact
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 661.1
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 417.5
+  out: 418.6
+  x: 0.4
+- src: eS-fnedN2yI
+  in: 252.4
+  out: 253.5
+  x: 0.5
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 539.6
+  out: 540.7
+  x: 0.6
+- src: 9ThVUNGj3To
+  in: 1043.1
+  out: 1044.9
+  x: 0.5
+  fx: whoosh
+notes:
+- at: 0.1
+  until: 3.2
+  text: count them 👀
+- at: 3.2
+  until: 5.8
+  text: keep counting...
+- at: 5.8
+  until: 10.1
+  text: one box opens like this
+  size: 72
+- at: 13.4
+  text: your number? 👇
+music:
+  genre: suspense
+  seed: 211
+  turn: 5.8
+  gain: 1.0

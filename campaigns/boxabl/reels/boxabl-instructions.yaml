@@ -1,0 +1,80 @@
+id: boxabl-instructions
+campaign: boxabl
+title: 'The instructions just say ''unfold house'' 😭 @BOXABL #Shorts'
+caption: 'Be honest, do you read the instructions? 😭 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: Everybody has had a screw left over
+tall: 1400
+headline:
+- The instructions say
+- '*''unfold house''* 😭'
+head_y: 215
+shots:
+- src: 8JMrfSFQdpo
+  in: 32.6
+  out: 34.7
+  x: 0.32
+  noise: 0.3
+- src: 9ThVUNGj3To
+  in: 221.4
+  out: 222.8
+  x: 0.62
+  fx: whoosh
+- src: 9ThVUNGj3To
+  in: 223.8
+  out: 226.4
+  x: 0.5
+- src: uu5aORByttg
+  in: 720.9
+  out: 722.7
+  x: 0.57
+  fx: impact
+- src: 0Cdqs2Q1Vis
+  in: 80.7
+  out: 81.8
+  x: 0.85
+- src: 0Cdqs2Q1Vis
+  in: 85.0
+  out: 86.1
+  x: 0.5
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 539.6
+  out: 540.7
+  x: 0.6
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 8.2
+  x: 0.5
+  fx: whoosh
+notes:
+- at: 0.1
+  until: 2.1
+  text: 'step 1: open box'
+- at: 2.1
+  until: 3.5
+  text: 'step 2: floor'
+- at: 3.5
+  until: 6.1
+  text: 'step 3: wall'
+- at: 6.1
+  until: 7.9
+  text: 'step 4: kick it?? 💀'
+- at: 7.9
+  until: 9.0
+  text: 'step 5: nap'
+- at: 9.0
+  until: 10.1
+  text: 'step 6: snack'
+- at: 10.1
+  until: 11.2
+  text: 'step 7: done'
+- at: 11.2
+  text: one screw left over 👇
+music:
+  genre: trap
+  seed: 215
+  turn: 6.1
+  gain: 1.0

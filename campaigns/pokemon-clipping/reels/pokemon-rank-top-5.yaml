@@ -1,0 +1,146 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rank-top-5
+campaign: pokemon-clipping
+title: 'The 5 MOST EXPENSIVE cards we caught live 💸 #Shorts'
+caption: 'Real auctions, real bids. Which one do you want? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'The ranking form wins in this niche: nobody leaves before number 1'
+headline:
+- The *5 most expensive* cards
+- we caught on a live stream 💸
+head_until: 15.3
+shots:
+- src: fresh2/7
+  in: 26
+  out: 115.8
+  speed: 47.26
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/7
+  in: 115.8
+  out: 117.3
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/1
+  in: 22.5
+  out: 74.8
+  speed: 27.53
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/1
+  in: 74.8
+  out: 76.3
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/11
+  in: 23.25
+  out: 125.55
+  speed: 53.84
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/11
+  in: 125.55
+  out: 127.05
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh1/3
+  in: 7.5
+  out: 9.5
+  speed: 2
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/3
+  in: 10.1
+  out: 11.6
+  sync: true
+  y: 0.62
+- src: fresh2/10
+  in: 8
+  out: 58.05
+  speed: 26.34
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/10
+  in: 58.05
+  out: 61.35
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 15.3
+  until: 17.9
+  text: '$1,100 for ONE card
+
+    worth it? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 5
+    name: app $325
+    steps:
+    - - 0.15
+      - $610
+    - - 0.39
+      - $630
+    - - 1.27
+      - $810
+    - - 1.47
+      - $830
+    - - 1.68
+      - $850
+  - n: 4
+    name: app $345
+    steps:
+    - - 3.4
+      - $390
+    - - 4.5
+      - $840
+    - - 4.93
+      - $870
+  - n: 3
+    name: app $200
+    steps:
+    - - 8.51
+      - $903
+  - n: 2
+    name: app $4,954
+    steps:
+    - - 10.2
+      - $940
+  - n: 1
+    name: app $725
+    steps:
+    - - 13.0
+      - $990
+    - - 13.39
+      - $1,010
+    - - 13.82
+      - $1,050
+    - - 14.21
+      - $1,100
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 11.85
+  seed: 143

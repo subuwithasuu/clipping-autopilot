@@ -1,0 +1,81 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-scizor-or-charizard
+campaign: pokemon-clipping
+title: 'Scizor or Charizard? Not as easy as you think 😤 #Shorts'
+caption: 'Who wins for you? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+headline:
+- '*Scizor* or *Charizard*?'
+- not as easy as you think 😤
+head_until: 10.6
+shots:
+- src: fresh2/7
+  in: 9
+  out: 115.8
+  speed: 26.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/7
+  in: 115.8
+  out: 117.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh1/3
+  in: 0
+  out: 10.05
+  speed: 2.51
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/3
+  in: 10.05
+  out: 13.35
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 10.6
+  until: 13.2
+  text: 'Charizard 🔥 by $90
+
+    close one 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Scizor
+    steps:
+    - - 0.91
+      - $610
+    - - 1.33
+      - $630
+    - - 1.82
+      - $650
+    - - 2.21
+      - $680
+    - - 2.89
+      - $810
+    - - 3.24
+      - $830
+    - - 3.61
+      - $850
+  - name: Charizard
+    steps:
+    - - 5.9
+      - $940
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 129

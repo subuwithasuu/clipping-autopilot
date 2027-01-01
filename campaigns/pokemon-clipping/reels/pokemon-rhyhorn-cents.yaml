@@ -1,0 +1,79 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rhyhorn-cents
+campaign: pokemon-clipping
+title: 'A 48 cent Rhyhorn? 🦏 wait for the hammer #Shorts'
+caption: 'The app said $0.48. The stream said $92. Who is right? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- A *48 cent* Rhyhorn? 🦏
+- wait for the hammer
+head_until: 10.3
+shots:
+- src: fresh2/17
+  in: 15.25
+  out: 57.2
+  speed: 4.66
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/17
+  in: 57.2
+  out: 61.0
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.3
+  until: 12.8
+  text: 'SOLD for $92 🦏
+
+    explain this 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $0.48
+  - name: they bid
+    steps:
+    - - 0.0
+      - $1
+    - - 0.43
+      - $2
+    - - 0.86
+      - $40
+    - - 1.61
+      - $42
+    - - 2.04
+      - $48
+    - - 2.58
+      - $57
+    - - 2.84
+      - $62
+    - - 4.02
+      - $67
+    - - 4.35
+      - $77
+    - - 4.67
+      - $82
+    - - 6.01
+      - $87
+    - - 7.56
+      - $92
+music:
+  genre: pulse
+  gain: 0.8
+  turn: 7.56
+  seed: 106

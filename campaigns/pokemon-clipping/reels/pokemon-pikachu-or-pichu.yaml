@@ -1,0 +1,93 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-pikachu-or-pichu
+campaign: pokemon-clipping
+title: 'Pikachu or baby Pichu? ⚡ which one sells for MORE? #Shorts'
+caption: 'Be honest, what did you say first? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+headline:
+- '*Pikachu* or baby *Pichu*? ⚡'
+- which one sells for more?
+head_until: 10.6
+shots:
+- src: fresh2/5
+  in: 0.25
+  out: 15.05
+  speed: 3.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/5
+  in: 15.05
+  out: 16.95
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/6
+  in: 37.5
+  out: 46.3
+  speed: 2.2
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/6
+  in: 46.3
+  out: 49.6
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.6
+  until: 13.2
+  text: 'baby Pichu 😭 $55
+
+    did you guess it? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Pikachu
+    steps:
+    - - 0.14
+      - $18
+    - - 0.34
+      - $21
+    - - 0.68
+      - $23
+    - - 1.08
+      - $25
+    - - 1.28
+      - $27
+    - - 1.76
+      - $31
+    - - 2.36
+      - $35
+    - - 3.18
+      - $39
+  - name: Pichu
+    steps:
+    - - 5.9
+      - $1
+    - - 7.26
+      - $15
+    - - 7.49
+      - $21
+    - - 7.95
+      - $51
+    - - 8.97
+      - $55
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 119

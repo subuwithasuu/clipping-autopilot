@@ -622,6 +622,21 @@
   "note": "held 31 Dec 2026: headline and picture must be compared first (Antigravity's batch, posted ones got 11 to 122 views)"
  },
  {
+  "id": "boxabl-santa-late",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-santa-late.mp4",
+  "caption": "Who in your family would get it? 🥹 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Santa forgot ONE gift 🎁 it did not fit the chimney @BOXABL #Shorts",
+  "hook": "Santa forgot *ONE* gift 🎁 it did not fit the chimney",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:34:14+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
   "id": "boxabl-studio-12",
   "campaign": "boxabl",
   "file": "work/recipes/boxabl-studio-12.mp4",
@@ -642,9 +657,6 @@
    "scale-mindset-daily"
   ],
   "title": "A full-size kitchen AND bathroom are inside this box 😳 @boxabl #Shorts",
-  "channels": [
-   "founderpitchdaily"
-  ],
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
   "instagram": "ready"
@@ -670,9 +682,6 @@
    "scale-mindset-daily"
   ],
   "title": "The walk-in shower inside a FOLDING house 🚿 @boxabl #Shorts",
-  "channels": [
-   "foldablehomeclipshq"
-  ],
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
   "instagram": "ready"
@@ -1540,9 +1549,6 @@
   "status": "approved",
   "note": "approved by the owner",
   "youtube": "ready",
-  "channels": [
-   "startupstagedaily"
-  ],
   "instagram": "ready"
  },
  {
@@ -1558,9 +1564,6 @@
   "status": "approved",
   "note": "approved by the owner",
   "youtube": "ready",
-  "channels": [
-   "startupstagedaily"
-  ],
   "instagram": "ready"
  },
  {
@@ -1619,9 +1622,6 @@
    "makes_you_feel": 7
   },
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1642,9 +1642,6 @@
    "makes_you_feel": 8
   },
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1665,9 +1662,6 @@
    "makes_you_feel": 8
   },
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1688,9 +1682,6 @@
    "makes_you_feel": 8
   },
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1711,9 +1702,6 @@
    "makes_you_feel": 7
   },
   "youtube": "ready",
-  "channels": [
-   "wrathstageclipshq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1734,9 +1722,6 @@
    "makes_you_feel": 7
   },
   "youtube": "ready",
-  "channels": [
-   "ringsiderockeditshq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1749,9 +1734,6 @@
   "hook": "WRESTLER BY DAY, ROCKSTAR BY NIGHT: HARLEY CAMERON",
   "hook_style": "studio_batch",
   "status": "needs_page",
-  "channels": [
-   "ringsiderockeditshq"
-  ],
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
   "instagram": "ready"
@@ -1766,9 +1748,6 @@
   "hook": "HARLEY CAMERON AND THE WRATH UNLEASHED LIVE",
   "hook_style": "studio_batch",
   "status": "needs_page",
-  "channels": [
-   "wrathstageclipshq"
-  ],
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
   "instagram": "ready"
@@ -1786,9 +1765,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1804,9 +1780,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1822,9 +1795,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1840,9 +1810,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1858,9 +1825,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1876,9 +1840,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1894,9 +1855,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1912,9 +1870,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1930,9 +1885,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1948,9 +1900,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1966,9 +1915,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -1984,9 +1930,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -2002,9 +1945,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -2020,9 +1960,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -2038,9 +1975,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -2056,9 +1990,6 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "pokepricedailyhq"
-  ],
   "instagram": "ready"
  },
  {
@@ -2074,9 +2005,6 @@
   "status": "approved",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "scalemindsetdaily"
-  ],
   "instagram": "ready"
  },
  {
@@ -2092,9 +2020,6 @@
   "status": "approved",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "founderpitchdaily"
-  ],
   "instagram": "ready"
  },
  {
@@ -2110,9 +2035,6 @@
   "status": "approved",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "foldablehomeclipshq"
-  ],
   "instagram": "ready"
  },
  {
@@ -2128,9 +2050,6 @@
   "status": "approved",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "scalemindsetdaily"
-  ],
   "instagram": "ready"
  },
  {
@@ -2146,9 +2065,1476 @@
   "status": "approved",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "channels": [
-   "founderpitchdaily"
-  ],
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-charizard-or-gengar",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-charizard-or-gengar.mp4",
+  "caption": "Which one would you keep? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Charizard or Gengar? One breaks $1,000 🤯 #Shorts",
+  "hook": "*Charizard* or *Gengar*? one breaks $1,000 🤯",
+  "hook_style": "recipe",
+  "source": "fresh1/3",
+  "created": "2027-01-01T06:23:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-tyranitar-from-1",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-tyranitar-from-1.mp4",
+  "caption": "31 bids for one Tyranitar. Would you have stopped at $345? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "This Tyranitar started at $1 😳 wait for the end #Shorts",
+  "hook": "This *Tyranitar* started at $1 where does it end? 😳",
+  "hook_style": "recipe",
+  "source": "fresh2/1",
+  "created": "2027-01-01T06:23:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-ponyta-or-arcanine",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-ponyta-or-arcanine.mp4",
+  "caption": "Fire against fire. Your pick? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Ponyta or Arcanine? 🔥 which card costs MORE? #Shorts",
+  "hook": "*Ponyta* or *Arcanine*? 🔥 which one costs more?",
+  "hook_style": "recipe",
+  "source": "fresh2/8",
+  "created": "2027-01-01T06:23:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-laughed-at-magikarp",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-laughed-at-magikarp.mp4",
+  "caption": "The app says $445. The fish says $650. Would you pay that? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "They laughed at Magikarp 😭 now watch this #Shorts",
+  "hook": "They laughed at *Magikarp* now watch this auction 😭",
+  "hook_style": "recipe",
+  "source": "fresh2/4",
+  "created": "2027-01-01T06:23:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-kyogre-or-gyarados",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-kyogre-or-gyarados.mp4",
+  "caption": "Nine dollars decide it. Team who? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Kyogre or Gyarados? 🌊 this one is CLOSE #Shorts",
+  "hook": "*Kyogre* or *Gyarados*? 🌊 this one is close",
+  "hook_style": "recipe",
+  "source": "fresh1/9",
+  "created": "2027-01-01T06:23:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-sinnoh",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-sinnoh.mp4",
+  "caption": "An Eevee evolution beats a legendary. Agree? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "RANKING Sinnoh cards: number 1 is NOT the legendary ❄️ #Shorts",
+  "hook": "RANKING *Sinnoh* cards ❄️ number 1 is NOT the legendary",
+  "hook_style": "recipe",
+  "source": "fresh1/13",
+  "created": "2027-01-01T06:23:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-kangaskhan-stop",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-kangaskhan-stop.mp4",
+  "caption": "The app said $14.67. Somebody paid $122. Too much? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "$1... $11... $50... where does this card STOP? 😳 #Shorts",
+  "hook": "$1... $11... $50... where does *Kangaskhan* STOP? 😳",
+  "hook_style": "recipe",
+  "source": "fresh2/2",
+  "created": "2027-01-01T06:23:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-scizor-or-tyranitar",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-scizor-or-tyranitar.mp4",
+  "caption": "Two cards from $1 up, $870 at the end. Your pick? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Scizor or Tyranitar? Only $20 between them 😳 #Shorts",
+  "hook": "*Scizor* or *Tyranitar*? only $20 between them 😳",
+  "hook_style": "recipe",
+  "source": "fresh2/7",
+  "created": "2027-01-01T06:23:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-water",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-water.mp4",
+  "caption": "The fish again. Your favourite water type? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "RANKING water Pokémon by what people PAID 🌊 #Shorts",
+  "hook": "RANKING *water* Pokémon 🌊 by what people really paid",
+  "hook_style": "recipe",
+  "source": "fresh1/9",
+  "created": "2027-01-01T06:23:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-leafeon-bids",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-leafeon-bids.mp4",
+  "caption": "The app said $200. They did not care. Worth it? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "38 bids for ONE Pokémon card 😤 #Shorts",
+  "hook": "*38 bids* for ONE card 😤 the app said $200",
+  "hook_style": "recipe",
+  "source": "fresh2/11",
+  "created": "2027-01-01T06:26:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-pikachu-or-pichu",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-pikachu-or-pichu.mp4",
+  "caption": "Be honest, what did you say first? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Pikachu or baby Pichu? ⚡ which one sells for MORE? #Shorts",
+  "hook": "*Pikachu* or baby *Pichu*? ⚡ which one sells for more?",
+  "hook_style": "recipe",
+  "source": "fresh2/5",
+  "created": "2027-01-01T06:26:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-fire",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-fire.mp4",
+  "caption": "Three fire cards, three live auctions. Your number 1? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "RANKING fire Pokémon by what ONE card sold for 🔥 #Shorts",
+  "hook": "RANKING *fire* Pokémon 🔥 by what ONE card sold for",
+  "hook_style": "recipe",
+  "source": "fresh2/8",
+  "created": "2027-01-01T06:26:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rhyhorn-cents",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rhyhorn-cents.mp4",
+  "caption": "The app said $0.48. The stream said $92. Who is right? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "A 48 cent Rhyhorn? 🦏 wait for the hammer #Shorts",
+  "hook": "A *48 cent* Rhyhorn? 🦏 wait for the hammer",
+  "hook_style": "recipe",
+  "source": "fresh2/17",
+  "created": "2027-01-01T06:26:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-magikarp-evolves",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-magikarp-evolves.mp4",
+  "caption": "Never evolve it 😭 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Magikarp becomes Gyarados. So which card costs MORE? 🤔 #Shorts",
+  "hook": "*Magikarp* becomes *Gyarados* so which one costs more? 🤔",
+  "hook_style": "recipe",
+  "source": "fresh2/18",
+  "created": "2027-01-01T06:26:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-hoenn",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-hoenn.mp4",
+  "caption": "Live auctions, real bids. Best region? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "RANKING Hoenn cards from cheap to crazy 🏝️ #Shorts",
+  "hook": "RANKING *Hoenn* cards 🏝️ from cheap to crazy",
+  "hook_style": "recipe",
+  "source": "fresh1/7",
+  "created": "2027-01-01T06:26:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-ponyta-fight",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-ponyta-fight.mp4",
+  "caption": "The app says $51.48. Was it worth the fight? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "They fight over a PONYTA 🔥 32 bids, no joke #Shorts",
+  "hook": "They fight over a *Ponyta* 🔥 32 bids. no joke",
+  "hook_style": "recipe",
+  "source": "fresh2/8",
+  "created": "2027-01-01T06:26:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-palkia-or-articuno",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-palkia-or-articuno.mp4",
+  "caption": "Two legendaries, two good deals? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Palkia or Articuno? Both sold UNDER the app price 😳 #Shorts",
+  "hook": "*Palkia* or *Articuno*? both sold under the app price 😳",
+  "hook_style": "recipe",
+  "source": "fresh1/13",
+  "created": "2027-01-01T06:26:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-johto",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-johto.mp4",
+  "caption": "Best region for cards? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "RANKING Johto cards: 1 and 2 are only $20 apart 😳 #Shorts",
+  "hook": "RANKING *Johto* cards 1 and 2 are only $20 apart 😳",
+  "hook_style": "recipe",
+  "source": "fresh2/6",
+  "created": "2027-01-01T06:26:55+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-voltorb-boom",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-voltorb-boom.mp4",
+  "caption": "The app says $35.98, it sold for $48. Boom or bust? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Voltorb: BOOM or BUST? 💣 #Shorts",
+  "hook": "Voltorb: *boom or bust?* 💣 the app says $35.98",
+  "hook_style": "recipe",
+  "source": "fresh2/19",
+  "created": "2027-01-01T06:31:04+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rayquaza-or-deoxys",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rayquaza-or-deoxys.mp4",
+  "caption": "Old rivals, new prices. Team who? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Rayquaza or Deoxys? 🌌 sky against space #Shorts",
+  "hook": "*Rayquaza* or *Deoxys*? 🌌 sky against space",
+  "hook_style": "recipe",
+  "source": "fresh2/15",
+  "created": "2027-01-01T06:31:04+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-jigglypuff-pay",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-jigglypuff-pay.mp4",
+  "caption": "The app says $4.87. Would you pay $22? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Who pays THIS much for a Jigglypuff? 🎤 #Shorts",
+  "hook": "Who pays *this much* for a $4.87 Jigglypuff? 🎤",
+  "hook_style": "recipe",
+  "source": "fresh2/20",
+  "created": "2027-01-01T06:31:04+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-500-club",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-500-club.mp4",
+  "caption": "Every one of them sold for more than $500. Do you own one? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "The $500 CLUB 💸 would you know these cards? #Shorts",
+  "hook": "The *$500 club* 💸 would you know these cards?",
+  "hook_style": "recipe",
+  "source": "fresh1/5",
+  "created": "2027-01-01T06:31:04+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-voltorb-or-rhyhorn",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-voltorb-or-rhyhorn.mp4",
+  "caption": "Nobody talks about them. Until now 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Voltorb or Rhyhorn? The forgotten ones 🤔 #Shorts",
+  "hook": "*Voltorb* or *Rhyhorn*? the forgotten ones 🤔",
+  "hook_style": "recipe",
+  "source": "fresh2/19",
+  "created": "2027-01-01T06:31:04+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-scary",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-scary.mp4",
+  "caption": "Which one scared you as a kid? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "RANKING the SCARY Pokémon 👻 fear has a price #Shorts",
+  "hook": "RANKING the *scary* ones 👻 fear has a price",
+  "hook_style": "recipe",
+  "source": "fresh1/1",
+  "created": "2027-01-01T06:31:04+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-pichu-seven-seconds",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-pichu-seven-seconds.mp4",
+  "caption": "Tiny card, fast fingers. Would you have been quick enough? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "From $1 to HOW MUCH? ⚡ this takes 7 seconds #Shorts",
+  "hook": "$1 to *HOW MUCH?* ⚡ this takes 7 seconds",
+  "hook_style": "recipe",
+  "source": "fresh2/6",
+  "created": "2027-01-01T06:31:04+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-jigglypuff-or-pikachu",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-jigglypuff-or-pikachu.mp4",
+  "caption": "Cute against cute. Who should win? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Jigglypuff or Pikachu? The CUTE card battle 🥊 #Shorts",
+  "hook": "*Jigglypuff* or *Pikachu*? the cute card battle 🥊",
+  "hook_style": "recipe",
+  "source": "fresh2/20",
+  "created": "2027-01-01T06:31:04+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-fights",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-fights.mp4",
+  "caption": "Not the price, the number of bids. Who wanted it most? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "RANKING cards by how hard people FOUGHT for them 🥊 #Shorts",
+  "hook": "RANKING cards by *how hard* people FOUGHT for them 🥊",
+  "hook_style": "recipe",
+  "source": "fresh2/9",
+  "created": "2027-01-01T06:31:04+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-gengar-fan",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-gengar-fan.mp4",
+  "caption": "Two cards, two hammers. Which fans pay more? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "What does a GENGAR FAN pay? 👻 #Shorts",
+  "hook": "What does a *Gengar fan* pay? 👻 2 cards. watch the total",
+  "hook_style": "recipe",
+  "source": "fresh1/1",
+  "created": "2027-01-01T06:31:50+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-glaceon-close",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-glaceon-close.mp4",
+  "caption": "It said $538. It sold for $570. Would you trust it? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "How close can an app get to a live auction? ❄️ #Shorts",
+  "hook": "How close can an *app* get? ❄️ it says $538",
+  "hook_style": "recipe",
+  "source": "fresh2/12",
+  "created": "2027-01-01T06:31:50+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-deoxys-or-palkia",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-deoxys-or-palkia.mp4",
+  "caption": "So close. Your pick? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Deoxys or Palkia? $30 decides it 👀 #Shorts",
+  "hook": "*Deoxys* or *Palkia*? $30 decides it 👀",
+  "hook_style": "recipe",
+  "source": "fresh1/4",
+  "created": "2027-01-01T06:31:50+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-forgotten-151",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-forgotten-151.mp4",
+  "caption": "Everybody looks for Charizard. Look for these too 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "The original 151 cards NOBODY checks 👀 #Shorts",
+  "hook": "The *original 151* nobody checks ranked by what they sold for 👀",
+  "hook_style": "recipe",
+  "source": "fresh2/20",
+  "created": "2027-01-01T06:31:50+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-three-cards-bank",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-three-cards-bank.mp4",
+  "caption": "Three hammers, one sum. Which one would you drop? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "3 Pokémon cards vs my bank account 😭 #Shorts",
+  "hook": "*3 cards* vs my bank account 😭 watch the total",
+  "hook_style": "recipe",
+  "source": "fresh2/11",
+  "created": "2027-01-01T06:31:50+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-pikachu-fans",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-pikachu-fans.mp4",
+  "caption": "The app says $19.68, they paid $39. Are you one of them? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Pikachu fans are NOT okay ⚡ #Shorts",
+  "hook": "*Pikachu* fans are not okay ⚡ look at the two prices",
+  "hook_style": "recipe",
+  "source": "fresh2/5",
+  "created": "2027-01-01T06:31:50+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-guess-level-1",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-guess-level-1.mp4",
+  "caption": "Four cards. Be honest in the comments 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Guess the price: LEVEL 1 🟢 4 Pokémon cards #Shorts",
+  "hook": "Guess the price: *level 1* 🟢 say it before the hammer",
+  "hook_style": "recipe",
+  "source": "fresh2/5",
+  "created": "2027-01-01T06:32:33+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-kangaskhan-or-ponyta",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-kangaskhan-or-ponyta.mp4",
+  "caption": "And then the bids came. Your pick? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Kangaskhan or Ponyta? Both are under $60 in the app 😳 #Shorts",
+  "hook": "*Kangaskhan* or *Ponyta*? under $60 in the app. both 😳",
+  "hook_style": "recipe",
+  "source": "fresh2/2",
+  "created": "2027-01-01T06:31:50+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-top-5",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-top-5.mp4",
+  "caption": "Real auctions, real bids. Which one do you want? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "The 5 MOST EXPENSIVE cards we caught live 💸 #Shorts",
+  "hook": "The *5 most expensive* cards we caught on a live stream 💸",
+  "hook_style": "recipe",
+  "source": "fresh2/7",
+  "created": "2027-01-01T06:31:50+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-you-have-500",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-you-have-500.mp4",
+  "caption": "Or something else for the same money? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "You have $500. Would you take THESE 5 cards? 💰 #Shorts",
+  "hook": "You have *$500* 💰 would you take these 5?",
+  "hook_style": "recipe",
+  "source": "fresh2/5",
+  "created": "2027-01-01T06:32:33+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-treecko-65",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-treecko-65.mp4",
+  "caption": "The app says $67.16. Would you have said 70? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "$65 and NOBODY goes higher 😶 #Shorts",
+  "hook": "*$65* and nobody goes higher 😶 would you?",
+  "hook_style": "recipe",
+  "source": "fresh1/7",
+  "created": "2027-01-01T06:32:33+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-app-way-off",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-app-way-off.mp4",
+  "caption": "Small price in the app, big price live. Why? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "The app was WAY OFF on these 5 cards 😭 #Shorts",
+  "hook": "The app was *WAY OFF* on these 5 cards 😭",
+  "hook_style": "recipe",
+  "source": "fresh2/2",
+  "created": "2027-01-01T06:32:33+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-tyranitar-or-gengar",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-tyranitar-or-gengar.mp4",
+  "caption": "Which one would you want? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Tyranitar or Gengar? Pick before the hammer 🔨 #Shorts",
+  "hook": "*Tyranitar* or *Gengar*? pick before the hammer 🔨",
+  "hook_style": "recipe",
+  "source": "fresh2/1",
+  "created": "2027-01-01T06:32:33+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-guess-level-2",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-guess-level-2.mp4",
+  "caption": "It gets harder. How many out of 4? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Guess the price: LEVEL 2 🟡 4 Pokémon cards #Shorts",
+  "hook": "Guess the price: *level 2* 🟡 say it before the hammer",
+  "hook_style": "recipe",
+  "source": "fresh2/2",
+  "created": "2027-01-01T06:33:24+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-two-eevee",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-two-eevee.mp4",
+  "caption": "Leafeon and Glaceon. Which one first? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "2 cards, both were EEVEE once 🌿 guess the total #Shorts",
+  "hook": "2 cards. *both were Eevee* once guess the total first 🌿",
+  "hook_style": "recipe",
+  "source": "fresh2/12",
+  "created": "2027-01-01T06:32:33+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-deoxys-two-dollars",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-deoxys-two-dollars.mp4",
+  "caption": "It said $243. Look at the last bid. Luck? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "This app GUESSED a live auction 👀 #Shorts",
+  "hook": "This app *guesses* auctions? watch the last bid 👀",
+  "hook_style": "recipe",
+  "source": "fresh1/4",
+  "created": "2027-01-01T06:32:33+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-scizor-or-charizard",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-scizor-or-charizard.mp4",
+  "caption": "Who wins for you? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Scizor or Charizard? Not as easy as you think 😤 #Shorts",
+  "hook": "*Scizor* or *Charizard*? not as easy as you think 😤",
+  "hook_style": "recipe",
+  "source": "fresh2/7",
+  "created": "2027-01-01T06:32:33+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-under-60",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-under-60.mp4",
+  "caption": "Small budget, big names. Where would you start? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "RANKING Pokémon cards UNDER $60 🎒 #Shorts",
+  "hook": "RANKING cards *under $60* 🎒 good ones to start with?",
+  "hook_style": "recipe",
+  "source": "fresh2/20",
+  "created": "2027-01-01T06:32:33+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-one-or-five",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-one-or-five.mp4",
+  "caption": "One big card or a small collection? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "One Charizard for $940 or ALL 5 of these? 🤔 #Shorts",
+  "hook": "One Charizard for *$940* or ALL 5 of these? 🤔",
+  "hook_style": "recipe",
+  "source": "fresh2/2",
+  "created": "2027-01-01T06:33:24+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-mortys-gengar",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-mortys-gengar.mp4",
+  "caption": "The app says $680. They went to $761. Fair? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Morty's Gengar: app price vs live auction 👻 #Shorts",
+  "hook": "*Morty's Gengar* 👻 $680 in the app. and live?",
+  "hook_style": "recipe",
+  "source": "fresh1/1",
+  "created": "2027-01-01T06:33:24+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-arcanine-or-leafeon",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-arcanine-or-leafeon.mp4",
+  "caption": "In the game fire wins. Here? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Arcanine or Leafeon? Fire against grass 🔥 #Shorts",
+  "hook": "*Arcanine* or *Leafeon*? fire against grass 🔥",
+  "hook_style": "recipe",
+  "source": "fresh2/9",
+  "created": "2027-01-01T06:33:24+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-cheap-adds-up",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-cheap-adds-up.mp4",
+  "caption": "How it starts, and how it ends 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "5 CHEAP cards in a row 😭 it adds up fast #Shorts",
+  "hook": "5 *cheap* cards in a row it adds up fast 😭",
+  "hook_style": "recipe",
+  "source": "fresh2/20",
+  "created": "2027-01-01T06:33:24+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-guess-level-3",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-guess-level-3.mp4",
+  "caption": "Now it gets expensive. How many out of 4? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Guess the price: LEVEL 3 🟠 4 Pokémon cards #Shorts",
+  "hook": "Guess the price: *level 3* 🟠 say it before the hammer",
+  "hook_style": "recipe",
+  "source": "fresh1/13",
+  "created": "2027-01-01T06:31:50+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-rank-cute",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-rank-cute.mp4",
+  "caption": "Who is the cutest? Wrong answers only 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "RANKING cute Pokémon 🥹 cute is getting EXPENSIVE #Shorts",
+  "hook": "RANKING *cute* Pokémon 🥹 cute is getting expensive",
+  "hook_style": "recipe",
+  "source": "fresh2/20",
+  "created": "2027-01-01T06:33:24+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "pokemon-guess-level-4",
+  "campaign": "pokemon-clipping",
+  "file": "work/recipes/pokemon-guess-level-4.mp4",
+  "caption": "Nobody gets all 4. Or do you? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "title": "Guess the price: LEVEL 4 🔴 4 Pokémon cards #Shorts",
+  "hook": "Guess the price: *level 4* 🔴 say it before the hammer",
+  "hook_style": "recipe",
+  "source": "fresh1/1",
+  "created": "2027-01-01T06:33:24+00:00",
+  "status": "by_hand",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-cars-on-the-roof",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-cars-on-the-roof.mp4",
+  "caption": "Would you go inside while the cars are up there? 😳 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "They put CARS on the roof of a foldable house 😳 @BOXABL #Shorts",
+  "hook": "They put *CARS* on the roof 😳",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:34:14+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-need-space",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-need-space.mp4",
+  "caption": "Did I understand that right? 😭 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "She said she needs SPACE 💔 so I ordered some @BOXABL #Shorts",
+  "hook": "She said she needs *SPACE* 💔",
+  "hook_style": "recipe",
+  "source": "Cz9cwL_fqTI",
+  "created": "2027-01-01T06:34:14+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-guess-the-price",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-guess-the-price.mp4",
+  "caption": "A, B or C? Be honest 👇 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Guess the PRICE of this house 💸 A, B or C? @BOXABL #Shorts",
+  "hook": "Guess the *PRICE* of this house 💸",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:34:14+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-house-in-the-sky",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-house-in-the-sky.mp4",
+  "caption": "Would you stand under it? 💀 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Why is there a HOUSE in the sky?! 😳 @BOXABL #Shorts",
+  "hook": "Why is there a *HOUSE* in the sky?! 😳",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:34:14+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-night-neighbor",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-night-neighbor.mp4",
+  "caption": "Good neighbor or bad neighbor? 😭 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "My neighbor at 2 AM, what is he DOING?! 😭 @BOXABL #Shorts",
+  "hook": "My neighbor at *2 AM* what is he doing?! 😭",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:34:14+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-creative-mode",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-creative-mode.mp4",
+  "caption": "What would you place next? 🎮 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Real life on CREATIVE MODE 🎮 @BOXABL #Shorts",
+  "hook": "Real life on *CREATIVE MODE* 🎮",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:34:14+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-count-the-houses",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-count-the-houses.mp4",
+  "caption": "How many did you count? 👀 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Every white box here is a HOUSE 🤯 count them @BOXABL #Shorts",
+  "hook": "Every white box is a *HOUSE* 🤯",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:34:14+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-dads-shed",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-dads-shed.mp4",
+  "caption": "Mom is not ready for this. Would you help him? 😭 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Dad said he is building a SHED 🛠️😭 @BOXABL #Shorts",
+  "hook": "Dad's weekend *PROJECT* 🛠️",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:34:14+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-hotel-or-box",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-hotel-or-box.mp4",
+  "caption": "What was your first guess? 👀 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Hotel room or FOLDABLE HOUSE? 🤔 @BOXABL #Shorts",
+  "hook": "Hotel room or *FOLDABLE HOUSE?* 🤔",
+  "hook_style": "recipe",
+  "source": "0Cdqs2Q1Vis",
+  "created": "2027-01-01T06:34:53+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-back-to-office",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-back-to-office.mp4",
+  "caption": "Seven steps to work. Would your boss allow this? 😭 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Boss: come back to the office. Me: I AM in the office 🙂 @BOXABL #Shorts",
+  "hook": "Boss: *come back to the office* me: 🙂",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:34:53+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-satisfying-wall",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-satisfying-wall.mp4",
+  "caption": "Rate it from 1 to 10 😌 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Wait for the WALL 😌 so satisfying @BOXABL #Shorts",
+  "hook": "Wait for the *WALL* so satisfying 😌",
+  "hook_style": "recipe",
+  "source": "8JMrfSFQdpo",
+  "created": "2027-01-01T06:34:53+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-playhouse",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-playhouse.mp4",
+  "caption": "Best dad ever, or too much? 😅 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "The kids wanted a PLAYHOUSE. Dad went too far 😅 @BOXABL #Shorts",
+  "hook": "The kids wanted a *playhouse* dad went too far 😅",
+  "hook_style": "recipe",
+  "source": "Cz9cwL_fqTI",
+  "created": "2027-01-01T06:34:53+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-fifty-k-inside",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-fifty-k-inside.mp4",
+  "caption": "Too small, or just right? 👇 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Inside the $50,000 house Elon Musk bought 👀 @BOXABL #Shorts",
+  "hook": "Inside the *$50,000* house Elon Musk bought 👀",
+  "hook_style": "recipe",
+  "source": "8JMrfSFQdpo",
+  "created": "2027-01-01T06:34:53+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-in-laws",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-in-laws.mp4",
+  "caption": "Kind or rude? 😭 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "The in-laws stay for a MONTH 😬 so I got them a house @BOXABL #Shorts",
+  "hook": "The in-laws stay for a *MONTH* 😬",
+  "hook_style": "recipe",
+  "source": "Cz9cwL_fqTI",
+  "created": "2027-01-01T06:34:53+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-instructions",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-instructions.mp4",
+  "caption": "Be honest, do you read the instructions? 😭 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "The instructions just say 'unfold house' 😭 @BOXABL #Shorts",
+  "hook": "The instructions say *'unfold house'* 😭",
+  "hook_style": "recipe",
+  "source": "8JMrfSFQdpo",
+  "created": "2027-01-01T06:34:53+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-ate-my-pizza",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-ate-my-pizza.mp4",
+  "caption": "Was that too much? 😭 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "My roommate ate my food AGAIN 😤 so I moved out @BOXABL #Shorts",
+  "hook": "My roommate ate my food *AGAIN* 😤",
+  "hook_style": "recipe",
+  "source": "Cz9cwL_fqTI",
+  "created": "2027-01-01T06:34:53+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-empty-yard",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-empty-yard.mp4",
+  "caption": "Your yard, your roof, your rules. Where would you put it? 👇 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "This yard was EMPTY an hour ago 😳 @BOXABL #Shorts",
+  "hook": "This yard was *EMPTY* an hour ago 😳",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:34:53+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-house-online",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-house-online.mp4",
+  "caption": "What would you order with it? 🛒 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "POV: you ordered a HOUSE online 📦 @BOXABL #Shorts",
+  "hook": "POV: you ordered a *HOUSE* online 📦",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:35:24+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-pick-one-room",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-pick-one-room.mp4",
+  "caption": "1, 2, 3 or 4? 👇 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "You can keep only ONE room 😳 which one? @BOXABL #Shorts",
+  "hook": "You can keep only *ONE* room 😳",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:35:24+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-landlord-last-text",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-landlord-last-text.mp4",
+  "caption": "What would your last text be? 😌 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "My LAST text to the landlord 😌 @BOXABL #Shorts",
+  "hook": "My *LAST* text to the landlord 😌",
+  "hook_style": "recipe",
+  "source": "Cz9cwL_fqTI",
+  "created": "2027-01-01T06:35:24+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-job-unfolding",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-job-unfolding.mp4",
+  "caption": "Would you take this job? 🦺 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "POV: your job is unfolding HOUSES 🦺😭 @BOXABL #Shorts",
+  "hook": "POV: your job is *unfolding houses* 🦺",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:35:24+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-downloading",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-downloading.mp4",
+  "caption": "What do you install first? 💻 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Downloading your house... 99% 😭 @BOXABL #Shorts",
+  "hook": "*Downloading* your house... do not close this window 💻",
+  "hook_style": "recipe",
+  "source": "Cz9cwL_fqTI",
+  "created": "2027-01-01T06:35:24+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-grandma-yard",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-grandma-yard.mp4",
+  "caption": "Who would you surprise? 🥹 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "POV: grandma gets her OWN house 🥹 @BOXABL #Shorts",
+  "hook": "Grandma gets her *OWN house* 🥹",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:35:24+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-dorm-or-this",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-dorm-or-this.mp4",
+  "caption": "Which one would you move into? 🎓 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Dorm room or THIS? Be honest 🎓 @BOXABL #Shorts",
+  "hook": "Dorm room or *THIS*? be honest 🎓",
+  "hook_style": "recipe",
+  "source": "Cz9cwL_fqTI",
+  "created": "2027-01-01T06:35:24+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-guests-wont-leave",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-guests-wont-leave.mp4",
+  "caption": "Tag the person who would never leave 😭 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "I built a guest house. Now they won't LEAVE 😭 @BOXABL #Shorts",
+  "hook": "I built a *guest house* now they won't leave 😭",
+  "hook_style": "recipe",
+  "source": "9ThVUNGj3To",
+  "created": "2027-01-01T06:35:24+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "boxabl-moving-day",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-moving-day.mp4",
+  "caption": "Who do you call to help you move? 🚚 @boxabl\n\n#boxabl #tinyhouse #foldablehouse #tinyhome",
+  "title": "Moving day, but I bring the WHOLE house 🚚 @BOXABL #Shorts",
+  "hook": "Moving day, but I bring the *WHOLE HOUSE* 🚚",
+  "hook_style": "recipe",
+  "source": "Cz9cwL_fqTI",
+  "created": "2027-01-01T06:35:24+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-did-you-know",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-did-you-know.mp4",
+  "caption": "Harley Cameron and the Wrath. Did you know? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Wrestling fans, did you know she has a BAND? 😳 #HarleyCameron #Shorts",
+  "hook": "Wrestling fans, *did you know?* she has a BAND 😳",
+  "hook_style": "recipe",
+  "source": "show-a",
+  "created": "2027-01-01T09:06:40+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-watch-the-drummer",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-watch-the-drummer.mp4",
+  "caption": "Drummers always have the most fun. 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Everybody looks at her. Now watch the DRUMMER 🥁 #HarleyCameron #Shorts",
+  "hook": "Everybody looks at her but watch the *DRUMMER* 🥁",
+  "hook_style": "recipe",
+  "source": "show-a",
+  "created": "2027-01-01T09:06:40+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-points-at-you",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-points-at-you.mp4",
+  "caption": "Would you wave back? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Wait until she POINTS at the crowd 👉 #HarleyCameron #Shorts",
+  "hook": "Wait until she *POINTS* at the crowd 👉",
+  "hook_style": "recipe",
+  "source": "show-b",
+  "created": "2027-01-01T09:06:40+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-lights-change",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-lights-change.mp4",
+  "caption": "Green or red, which light is better? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Wait for the LIGHTS to change 😳 live on stage #HarleyCameron #Shorts",
+  "hook": "Wait for the *LIGHTS* 😳 to change",
+  "hook_style": "recipe",
+  "source": "show-a",
+  "created": "2027-01-01T09:06:40+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-front-row",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-front-row.mp4",
+  "caption": "Who would you take with you? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "POV: front row at Harley Cameron's show 🤘 #HarleyCameron #Shorts",
+  "hook": "POV: *front row* 🤘 at Harley Cameron's show",
+  "hook_style": "recipe",
+  "source": "show-a",
+  "created": "2027-01-01T09:06:40+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-needs-a-mic",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-needs-a-mic.mp4",
+  "caption": "Ring or stage, where is she better? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Most wrestlers need a ring. She only needs a MIC 🎤 #HarleyCameron #Shorts",
+  "hook": "Most wrestlers need a *ring* she only needs a mic 🎤",
+  "hook_style": "recipe",
+  "source": "show-a",
+  "created": "2027-01-01T09:06:40+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-name-a-wrestler",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-name-a-wrestler.mp4",
+  "caption": "There must be one. Or not? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Name a wrestler who sings better. I'll wait 😌 #HarleyCameron #Shorts",
+  "hook": "Name a *wrestler* who sings better 😌",
+  "hook_style": "recipe",
+  "source": "show-b",
+  "created": "2027-01-01T09:06:40+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-rate-the-stage",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-rate-the-stage.mp4",
+  "caption": "Honest numbers only. 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Rate her STAGE PRESENCE from 1 to 10 🔥 #HarleyCameron #Shorts",
+  "hook": "Rate her *STAGE PRESENCE* 1 to 10 🔥",
+  "hook_style": "recipe",
+  "source": "show-a",
+  "created": "2027-01-01T09:06:40+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-gym-partner",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-gym-partner.mp4",
+  "caption": "Send this to your gym partner. 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "POV: your gym partner also has a BAND 💪 #HarleyCameron #Shorts",
+  "hook": "POV: your *gym partner* also has a band 💪",
+  "hook_style": "recipe",
+  "source": "show-b",
+  "created": "2027-01-01T09:06:40+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-no-studio",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-no-studio.mp4",
+  "caption": "Would you listen to a whole show? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "No studio, just her LIVE voice 🔊 #HarleyCameron #Shorts",
+  "hook": "No studio. *LIVE* voice 🔊 sound on",
+  "hook_style": "recipe",
+  "source": "show-b",
+  "created": "2027-01-01T09:07:37+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-both-careers",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-both-careers.mp4",
+  "caption": "Which one should she do full time? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Wrestling or music? She does BOTH 😤 #HarleyCameron #Shorts",
+  "hook": "Wrestling *or* music? she does BOTH 😤",
+  "hook_style": "recipe",
+  "source": "show-b",
+  "created": "2027-01-01T09:07:37+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-tell-me-wrestler",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-tell-me-wrestler.mp4",
+  "caption": "What gave it away? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Tell me she's a WRESTLER without telling me 😤 #HarleyCameron #Shorts",
+  "hook": "Tell me she's a *wrestler* without telling me 😤",
+  "hook_style": "recipe",
+  "source": "show-a",
+  "created": "2027-01-01T09:07:37+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-rock-or-pop",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-rock-or-pop.mp4",
+  "caption": "One word is enough. 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Is this ROCK or POP? Sound on, then decide 🎸 #HarleyCameron #Shorts",
+  "hook": "Is this *ROCK* or *POP*? sound on, then decide 🎸",
+  "hook_style": "recipe",
+  "source": "show-a",
+  "created": "2027-01-01T09:07:37+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-remember-the-name",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-remember-the-name.mp4",
+  "caption": "Have you heard them before? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Harley Cameron and the Wrath: remember this name 🤘 #HarleyCameron #Shorts",
+  "hook": "*Harley Cameron* and the Wrath remember this name 🤘",
+  "hook_style": "recipe",
+  "source": "show-a",
+  "created": "2027-01-01T09:07:37+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-ship-vacation",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-ship-vacation.mp4",
+  "caption": "Beach or this? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Imagine this is your VACATION 🚢 a rock show at sea #HarleyCameron #Shorts",
+  "hook": "Imagine this is your *vacation* 🚢 a rock show at sea",
+  "hook_style": "recipe",
+  "source": "show-a",
+  "created": "2027-01-01T09:07:37+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-sent-a-friend",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-sent-a-friend.mp4",
+  "caption": "She sings it live, too. 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Send this to a friend who says wrestling is fake 😭 #HarleyCameron #Shorts",
+  "hook": "Send this to a friend who says wrestling is *fake* 😭",
+  "hook_style": "recipe",
+  "source": "show-a",
+  "created": "2027-01-01T09:07:37+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-real-star",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-real-star.mp4",
+  "caption": "Pick one and say why. 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Singer, drummer or bass: who is the REAL star here? 🎸 #HarleyCameron #Shorts",
+  "hook": "Singer, *drummer* or bass? 🎸 who is the real star here",
+  "hook_style": "recipe",
+  "source": "show-b",
+  "created": "2027-01-01T09:07:37+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-entrance-vs-this",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-entrance-vs-this.mp4",
+  "caption": "Entrance or concert? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "Forget the entrance, THIS is the real show 🔥 #HarleyCameron #Shorts",
+  "hook": "Forget the *entrance* 🔥 this is the real show",
+  "hook_style": "recipe",
+  "source": "show-b",
+  "created": "2027-01-01T09:07:37+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-first-time",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-first-time.mp4",
+  "caption": "First impression, no filter. 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "First time hearing her? Say what you think 🎤 #HarleyCameron #Shorts",
+  "hook": "First time hearing *her*? say what you think 🎤",
+  "hook_style": "recipe",
+  "source": "show-a",
+  "created": "2027-01-01T09:08:42+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
+  "instagram": "ready"
+ },
+ {
+  "id": "harley-arms-up",
+  "campaign": "harley-cameron",
+  "file": "work/recipes/harley-arms-up.mp4",
+  "caption": "Who is in? 👇\n\n#HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert",
+  "title": "ARMS UP if you would be in this crowd 🙌 #HarleyCameron #Shorts",
+  "hook": "*ARMS UP* if you would be in this crowd 🙌",
+  "hook_style": "recipe",
+  "source": "show-b",
+  "created": "2027-01-01T09:08:42+00:00",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
+  "youtube": "ready",
   "instagram": "ready"
  }
 ]

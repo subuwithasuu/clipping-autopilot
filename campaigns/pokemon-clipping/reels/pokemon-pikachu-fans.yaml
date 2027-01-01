@@ -1,0 +1,73 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-pikachu-fans
+campaign: pokemon-clipping
+title: 'Pikachu fans are NOT okay ⚡ #Shorts'
+caption: 'The app says $19.68, they paid $39. Are you one of them? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- '*Pikachu* fans are not okay ⚡'
+- look at the two prices
+head_until: 10.3
+shots:
+- src: fresh2/5
+  in: 0.25
+  out: 14.45
+  speed: 1.58
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/5
+  in: 14.45
+  out: 18.25
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.3
+  until: 12.8
+  text: 'SOLD for $39 ⚡
+
+    almost double 😭 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $19.68
+  - name: they bid
+    steps:
+    - - 0.0
+      - $15
+    - - 0.32
+      - $18
+    - - 0.79
+      - $21
+    - - 1.58
+      - $23
+    - - 2.53
+      - $25
+    - - 3.01
+      - $27
+    - - 4.11
+      - $31
+    - - 5.54
+      - $35
+    - - 7.44
+      - $39
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 7.44
+  seed: 110

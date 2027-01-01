@@ -1,0 +1,83 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-voltorb-boom
+campaign: pokemon-clipping
+title: 'Voltorb: BOOM or BUST? 💣 #Shorts'
+caption: 'The app says $35.98, it sold for $48. Boom or bust? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- 'Voltorb: *boom or bust?* 💣'
+- the app says $35.98
+head_until: 10.3
+shots:
+- src: fresh2/19
+  in: 11
+  out: 26.95
+  speed: 1.77
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/19
+  in: 26.95
+  out: 30.75
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.3
+  until: 12.8
+  text: 'SOLD for $48 💣
+
+    fair price? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $35.98
+  - name: they bid
+    steps:
+    - - 0.0
+      - $1
+    - - 1.55
+      - $2
+    - - 2.12
+      - $3
+    - - 2.54
+      - $7
+    - - 2.82
+      - $14
+    - - 3.39
+      - $17
+    - - 3.95
+      - $20
+    - - 4.52
+      - $23
+    - - 4.8
+      - $26
+    - - 5.37
+      - $32
+    - - 5.65
+      - $36
+    - - 6.64
+      - $40
+    - - 7.2
+      - $44
+    - - 8.19
+      - $48
+music:
+  genre: pulse
+  gain: 0.8
+  turn: 8.19
+  seed: 108

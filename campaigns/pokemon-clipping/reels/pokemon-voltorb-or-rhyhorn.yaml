@@ -1,0 +1,107 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-voltorb-or-rhyhorn
+campaign: pokemon-clipping
+title: 'Voltorb or Rhyhorn? The forgotten ones 🤔 #Shorts'
+caption: 'Nobody talks about them. Until now 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+headline:
+- '*Voltorb* or *Rhyhorn*?'
+- the forgotten ones 🤔
+head_until: 10.6
+shots:
+- src: fresh2/19
+  in: 11
+  out: 27.55
+  speed: 4.14
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/19
+  in: 27.55
+  out: 29.45
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/17
+  in: 15.25
+  out: 57.8
+  speed: 10.64
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/17
+  in: 57.8
+  out: 61.1
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.6
+  until: 13.2
+  text: 'Rhyhorn 🦏 $92
+
+    who saw that coming? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Voltorb
+    steps:
+    - - 0.0
+      - $1
+    - - 0.66
+      - $2
+    - - 0.91
+      - $3
+    - - 1.21
+      - $14
+    - - 1.45
+      - $17
+    - - 1.69
+      - $20
+    - - 2.05
+      - $26
+    - - 2.42
+      - $36
+    - - 2.84
+      - $40
+    - - 3.08
+      - $44
+    - - 3.5
+      - $48
+  - name: Rhyhorn
+    steps:
+    - - 5.9
+      - $1
+    - - 6.09
+      - $2
+    - - 6.28
+      - $40
+    - - 6.6
+      - $42
+    - - 6.79
+      - $48
+    - - 7.15
+      - $62
+    - - 7.94
+      - $82
+    - - 8.53
+      - $87
+    - - 9.21
+      - $92
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 125

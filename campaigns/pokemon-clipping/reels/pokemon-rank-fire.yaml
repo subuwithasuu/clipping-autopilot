@@ -1,0 +1,104 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rank-fire
+campaign: pokemon-clipping
+title: 'RANKING fire Pokémon by what ONE card sold for 🔥 #Shorts'
+caption: 'Three fire cards, three live auctions. Your number 1? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'The ranking form wins in this niche: nobody leaves before number 1'
+headline:
+- RANKING *fire* Pokémon 🔥
+- by what ONE card sold for
+head_until: 8.45
+shots:
+- src: fresh2/8
+  in: 20.5
+  out: 71.05
+  speed: 26.61
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/8
+  in: 71.05
+  out: 72.55
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/9
+  in: 14.75
+  out: 58.55
+  speed: 23.05
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/9
+  in: 58.55
+  out: 60.05
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh1/3
+  in: 7.5
+  out: 9.5
+  speed: 2
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/3
+  in: 10.1
+  out: 13.3
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 8.45
+  until: 11.0
+  text: 'would you pay
+
+    $940 for it? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 3
+    name: app $51.48
+    steps:
+    - - 0.5
+      - $89
+    - - 0.67
+      - $105
+    - - 1.24
+      - $165
+    - - 1.52
+      - $185
+  - n: 2
+    name: app $477
+    steps:
+    - - 3.81
+      - $645
+    - - 4.12
+      - $675
+    - - 4.32
+      - $685
+    - - 4.68
+      - $700
+    - - 4.86
+      - $710
+  - n: 1
+    name: app $4,954
+    steps:
+    - - 6.8
+      - $940
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 6.0
+  seed: 132

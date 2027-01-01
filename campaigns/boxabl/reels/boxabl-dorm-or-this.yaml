@@ -1,0 +1,79 @@
+id: boxabl-dorm-or-this
+campaign: boxabl
+title: 'Dorm room or THIS? Be honest 🎓 @BOXABL #Shorts'
+caption: 'Which one would you move into? 🎓 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: Every student has an opinion
+tall: 1400
+headline:
+- Dorm room or *THIS*?
+- be honest 🎓
+head_y: 215
+shots:
+- src: Cz9cwL_fqTI
+  in: 261.5
+  out: 263.8
+  x: 0.55
+- src: 8JMrfSFQdpo
+  in: 32.6
+  out: 34.7
+  x: 0.32
+  noise: 0.3
+  fx: impact
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 661.1
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+- src: uu5aORByttg
+  in: 431.9
+  out: 433.1
+  x: 0.45
+  fx: whoosh
+- src: eS-fnedN2yI
+  in: 252.4
+  out: 253.6
+  x: 0.5
+- src: eS-fnedN2yI
+  in: 281.5
+  out: 282.7
+  x: 0.4
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 417.5
+  out: 418.7
+  x: 0.4
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 8.1
+  x: 0.5
+  fx: whoosh
+notes:
+- at: 0.1
+  until: 2.3
+  text: move-in day 🎓
+- at: 2.3
+  until: 6.6
+  text: 'my dorm:'
+- at: 6.6
+  until: 7.8
+  text: no roommate ✅
+- at: 7.8
+  until: 9.0
+  text: no line for food ✅
+- at: 9.0
+  until: 10.2
+  text: own shower ✅
+- at: 10.2
+  until: 11.4
+  text: party room ✅
+- at: 11.4
+  text: dorm or this? 👇
+music:
+  genre: trap
+  seed: 222
+  turn: 2.3
+  gain: 1.0

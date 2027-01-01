@@ -1,0 +1,79 @@
+id: boxabl-back-to-office
+campaign: boxabl
+title: 'Boss: come back to the office. Me: I AM in the office 🙂 @BOXABL #Shorts'
+caption: 'Seven steps to work. Would your boss allow this? 😭 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: A small story everybody knows, and the house is the joke
+tall: 1400
+headline:
+- 'Boss: *come back to the office*'
+- 'me: 🙂'
+head_y: 215
+shots:
+- src: 9ThVUNGj3To
+  in: 288.3
+  out: 290.9
+  x: 0.5
+- src: Cz9cwL_fqTI
+  in: 264.4
+  out: 266.4
+  x: 0.48
+  fx: whoosh
+- src: 9ThVUNGj3To
+  in: 221.4
+  out: 222.8
+  x: 0.62
+- src: 9ThVUNGj3To
+  in: 223.8
+  out: 226.3
+  x: 0.5
+  fx: impact
+- src: 0Cdqs2Q1Vis
+  in: 417.5
+  out: 418.7
+  x: 0.4
+- src: eS-fnedN2yI
+  in: 252.4
+  out: 253.6
+  x: 0.5
+  fx: whoosh
+- src: uu5aORByttg
+  in: 431.9
+  out: 433.1
+  x: 0.45
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 7.4
+  x: 0.5
+  fx: whoosh
+bubbles:
+- at: 0.2
+  until: 4.6
+  who: them
+  text: back to the office Monday
+- at: 1.8
+  until: 4.6
+  who: me
+  text: I'm bringing my own
+notes:
+- at: 6.0
+  until: 8.5
+  text: building the office
+- at: 8.5
+  until: 9.7
+  text: meeting room ✅
+- at: 9.7
+  until: 10.9
+  text: coffee ✅
+- at: 10.9
+  until: 12.1
+  text: nap room ✅
+- at: 12.1
+  text: am I fired? 👇
+music:
+  genre: trap
+  seed: 204
+  turn: 6.0
+  gain: 1.0

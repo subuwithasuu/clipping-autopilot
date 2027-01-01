@@ -60,6 +60,9 @@ for f in sorted((R / "campaigns").glob("*/reels/*.yaml")):
 
 # four shots of one film are cut at the same time: the film is fetched once, and nobody reads half a film (cloud run of 31 Dec: "file exists")
 import tempfile, time  # noqa: E402, E401
+with tempfile.TemporaryDirectory() as d:                                    # a brand that wants its logo on every reel (Psyopanime)
+    B.Image.new("RGBA", (400, 200), (255, 0, 0, 255)).save(f"{d}/logo.png"); im = B.Words({"logo": {"file": f"{d}/logo.png", "wide": 300, "y": 1700}}, []).page(1)
+    assert im.getbbox() == (390, 1625, 690, 1775), im.getbbox()
 from concurrent.futures import ThreadPoolExecutor  # noqa: E402
 with tempfile.TemporaryDirectory() as t:
     keep, B.ROOT, got = (B.ROOT, B.sh), Path(t), []

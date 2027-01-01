@@ -1,0 +1,75 @@
+id: boxabl-empty-yard
+campaign: boxabl
+title: 'This yard was EMPTY an hour ago 😳 @BOXABL #Shorts'
+caption: 'Your yard, your roof, your rules. Where would you put it? 👇 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: Before and after in one breath
+tall: 1400
+headline:
+- This yard was *EMPTY*
+- an hour ago 😳
+head_y: 215
+shots:
+- src: 9ThVUNGj3To
+  in: 288.3
+  out: 290.7
+  x: 0.5
+- src: Cz9cwL_fqTI
+  in: 267.4
+  out: 269.4
+  x: 0.39
+  fx: whoosh
+- src: 9ThVUNGj3To
+  in: 800.2
+  out: 801.9
+  x: 0.42
+- src: 9ThVUNGj3To
+  in: 221.4
+  out: 222.8
+  x: 0.62
+  fx: impact
+- src: 9ThVUNGj3To
+  in: 223.8
+  out: 226.4
+  x: 0.5
+- src: uu5aORByttg
+  in: 431.9
+  out: 433.0
+  x: 0.45
+  fx: whoosh
+- src: eS-fnedN2yI
+  in: 252.4
+  out: 253.5
+  x: 0.5
+- src: eS-fnedN2yI
+  in: 281.5
+  out: 282.6
+  x: 0.4
+  fx: whoosh
+- src: 9ThVUNGj3To
+  in: 260.0
+  out: 262.6
+  x: 0.6
+notes:
+- at: 0.1
+  until: 2.4
+  text: watch how 👀
+- at: 2.4
+  until: 4.4
+  text: first a truck
+- at: 4.4
+  until: 6.1
+  text: then a crane
+- at: 6.1
+  until: 10.1
+  text: then it opens
+- at: 13.4
+  text: where would you put it? 👇
+  size: 72
+music:
+  genre: trap
+  seed: 218
+  turn: 6.1
+  gain: 1.0

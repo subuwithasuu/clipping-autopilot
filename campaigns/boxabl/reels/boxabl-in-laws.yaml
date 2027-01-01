@@ -1,0 +1,85 @@
+id: boxabl-in-laws
+campaign: boxabl
+title: 'The in-laws stay for a MONTH 😬 so I got them a house @BOXABL #Shorts'
+caption: 'Kind or rude? 😭 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: A small story everybody knows, and the house is the joke
+tall: 1400
+headline:
+- The in-laws stay for
+- a *MONTH* 😬
+head_y: 215
+shots:
+- src: Cz9cwL_fqTI
+  in: 261.5
+  out: 263.8
+  x: 0.55
+- src: Cz9cwL_fqTI
+  in: 258.7
+  out: 261.0
+  x: 0.3
+  fx: whoosh
+- src: 8JMrfSFQdpo
+  in: 651.8
+  out: 653.8
+  x: 0.68
+  noise: 0.3
+  fx: impact
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 661.25
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 80.7
+  out: 81.8
+  x: 0.85
+- src: 0Cdqs2Q1Vis
+  in: 85.0
+  out: 86.1
+  x: 0.5
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 539.6
+  out: 540.7
+  x: 0.6
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 7.4
+  x: 0.5
+  fx: whoosh
+bubbles:
+- at: 0
+  until: 4.6
+  who: them
+  text: my parents come Friday
+- at: 1.5
+  until: 4.6
+  who: me
+  text: how long?
+- at: 2.8
+  until: 4.6
+  who: them
+  text: only a month 🙂
+notes:
+- at: 8.9
+  until: 10.0
+  text: own bed ✅
+- at: 10.0
+  until: 11.1
+  text: own kitchen ✅
+- at: 11.1
+  until: 12.2
+  text: own bathroom ✅
+- at: 12.2
+  text: far enough away? 👇
+music:
+  genre: phonk
+  seed: 206
+  turn: 4.6
+  gain: 1.0
+  start: problem

@@ -1,0 +1,99 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-jigglypuff-or-pikachu
+campaign: pokemon-clipping
+title: 'Jigglypuff or Pikachu? The CUTE card battle 🥊 #Shorts'
+caption: 'Cute against cute. Who should win? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+headline:
+- '*Jigglypuff* or *Pikachu*?'
+- the cute card battle 🥊
+head_until: 10.6
+shots:
+- src: fresh2/20
+  in: 10.25
+  out: 21.8
+  speed: 2.89
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/20
+  in: 21.8
+  out: 23.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/5
+  in: 0.25
+  out: 15.05
+  speed: 3.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/5
+  in: 15.05
+  out: 18.35
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.6
+  until: 13.2
+  text: 'Pikachu ⚡ $39
+
+    no surprise? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Jigglypuff
+    steps:
+    - - 0.0
+      - $1
+    - - 1.21
+      - $2
+    - - 1.56
+      - $6
+    - - 1.9
+      - $9
+    - - 2.08
+      - $11
+    - - 2.51
+      - $14
+    - - 2.94
+      - $20
+    - - 3.29
+      - $22
+  - name: Pikachu
+    steps:
+    - - 6.04
+      - $18
+    - - 6.24
+      - $21
+    - - 6.58
+      - $23
+    - - 6.98
+      - $25
+    - - 7.18
+      - $27
+    - - 7.66
+      - $31
+    - - 8.26
+      - $35
+    - - 9.08
+      - $39
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 124

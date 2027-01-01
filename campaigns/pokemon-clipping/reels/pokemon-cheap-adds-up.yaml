@@ -1,0 +1,141 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-cheap-adds-up
+campaign: pokemon-clipping
+title: '5 CHEAP cards in a row 😭 it adds up fast #Shorts'
+caption: 'How it starts, and how it ends 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: The sum climbs with every hammer, nobody leaves before the last one
+headline:
+- 5 *cheap* cards in a row
+- it adds up fast 😭
+head_until: 2.6
+shots:
+- src: fresh2/20
+  in: 10.25
+  out: 21.8
+  speed: 6.08
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/20
+  in: 21.8
+  out: 23.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/5
+  in: 0.25
+  out: 15.05
+  speed: 7.79
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/5
+  in: 15.05
+  out: 16.95
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/19
+  in: 11
+  out: 27.55
+  speed: 8.71
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/19
+  in: 27.55
+  out: 29.45
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/6
+  in: 37.5
+  out: 46.3
+  speed: 4.63
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/6
+  in: 46.3
+  out: 48.2
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh1/7
+  in: 10.25
+  out: 18.05
+  speed: 4.11
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/7
+  in: 18.05
+  out: 21.35
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 2.6
+  until: 6.4
+  text: 'Jigglypuff: +$22 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 6.4
+  until: 10.2
+  text: 'Pikachu VMAX: +$39 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 10.2
+  until: 14.0
+  text: 'Voltorb: +$48 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 14.0
+  until: 17.8
+  text: 'Pichu: +$55 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 17.8
+  until: 20.4
+  text: '$229 😭
+
+    cheap, they said 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: total so far
+    steps:
+    - - 0
+      - $0
+    - - 2.6
+      - $22
+    - - 6.4
+      - $61
+    - - 10.2
+      - $109
+    - - 14.0
+      - $164
+    - - 17.8
+      - $229
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 14.0
+  seed: 151

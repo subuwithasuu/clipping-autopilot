@@ -1,0 +1,132 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rank-app-way-off
+campaign: pokemon-clipping
+title: 'The app was WAY OFF on these 5 cards 😭 #Shorts'
+caption: 'Small price in the app, big price live. Why? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'The ranking form wins in this niche: nobody leaves before number 1'
+headline:
+- The app was *WAY OFF*
+- on these 5 cards 😭
+head_until: 14.0
+shots:
+- src: fresh2/2
+  in: 64.25
+  out: 94.8
+  speed: 16.08
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/2
+  in: 94.8
+  out: 96.3
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh1/8
+  in: 6.6
+  out: 8.6
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/12
+  in: 0
+  out: 2.6
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh2/17
+  in: 24.75
+  out: 57.8
+  speed: 17.39
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/17
+  in: 57.8
+  out: 59.3
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/15
+  in: 10.25
+  out: 35.05
+  speed: 13.05
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/15
+  in: 35.05
+  out: 38.35
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 14.0
+  until: 16.6
+  text: 'from $0.73 to $170 🤯
+
+    why?! 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 5
+    name: app $14.67
+    steps:
+    - - 0.75
+      - $97
+    - - 1.29
+      - $122
+  - n: 4
+    name: app $9.97
+    steps:
+    - - 3.4
+      - $101
+  - n: 3
+    name: app $4.68
+    steps:
+    - - 5.4
+      - $74
+  - n: 2
+    name: app $0.48
+    steps:
+    - - 8.22
+      - $62
+    - - 8.7
+      - $82
+    - - 9.06
+      - $87
+    - - 9.48
+      - $92
+  - n: 1
+    name: app $0.73
+    steps:
+    - - 11.9
+      - $84
+    - - 12.2
+      - $100
+    - - 12.49
+      - $125
+    - - 12.68
+      - $140
+    - - 12.88
+      - $155
+    - - 13.07
+      - $170
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 10.6
+  seed: 138

@@ -1,0 +1,62 @@
+id: boxabl-house-in-the-sky
+campaign: boxabl
+title: 'Why is there a HOUSE in the sky?! 😳 @BOXABL #Shorts'
+caption: 'Would you stand under it? 💀 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: 'A house that flies: nobody scrolls past that'
+tall: 1400
+headline:
+- Why is there a *HOUSE*
+- in the sky?! 😳
+head_y: 215
+shots:
+- src: 9ThVUNGj3To
+  in: 800.2
+  out: 802.1
+  x: 0.42
+- src: 9ThVUNGj3To
+  in: 798.7
+  out: 799.9
+  x: 0.4
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 221.7
+  out: 226.7
+  x: 0.5
+  fx: impact
+- src: uu5aORByttg
+  in: 431.9
+  out: 433.0
+  x: 0.45
+  fx: whoosh
+- src: eS-fnedN2yI
+  in: 252.4
+  out: 253.5
+  x: 0.5
+- src: eS-fnedN2yI
+  in: 281.5
+  out: 282.6
+  x: 0.4
+  fx: whoosh
+- src: 9ThVUNGj3To
+  in: 288.3
+  out: 292.2
+  x: 0.5
+notes:
+- at: 1.9
+  until: 3.1
+  text: don't stand there 💀
+- at: 3.1
+  until: 8.1
+  text: and it lands on a house
+  size: 72
+- at: 11.4
+  text: would you stand under it? 👇
+  size: 72
+music:
+  genre: suspense
+  seed: 210
+  turn: 3.1
+  gain: 1.0

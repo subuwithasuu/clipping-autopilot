@@ -1,0 +1,104 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rank-sinnoh
+campaign: pokemon-clipping
+title: 'RANKING Sinnoh cards: number 1 is NOT the legendary ❄️ #Shorts'
+caption: 'An Eevee evolution beats a legendary. Agree? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'The ranking form wins in this niche: nobody leaves before number 1'
+headline:
+- RANKING *Sinnoh* cards ❄️
+- number 1 is NOT the legendary
+head_until: 9.4
+shots:
+- src: fresh1/13
+  in: 5.75
+  out: 55.3
+  speed: 26.08
+  sync: true
+  y: 0.62
+- src: fresh1/13
+  in: 55.3
+  out: 56.8
+  sync: true
+  y: 0.62
+- src: fresh2/12
+  in: 19.75
+  out: 62.05
+  speed: 22.26
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/12
+  in: 62.05
+  out: 63.55
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/11
+  in: 23.25
+  out: 125.55
+  speed: 53.84
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/11
+  in: 125.55
+  out: 128.85
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 9.4
+  until: 12.0
+  text: 'Leafeon beats Palkia 🌿
+
+    agree? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 3
+    name: app $491
+    steps:
+    - - 0.0
+      - $225
+    - - 0.35
+      - $235
+    - - 0.52
+      - $240
+    - - 0.87
+      - $255
+    - - 1.22
+      - $265
+    - - 1.5
+      - $275
+  - n: 2
+    name: app $538
+    steps:
+    - - 3.85
+      - $510
+    - - 4.34
+      - $540
+    - - 4.84
+      - $570
+  - n: 1
+    name: app $200
+    steps:
+    - - 8.51
+      - $903
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 6.0
+  seed: 134

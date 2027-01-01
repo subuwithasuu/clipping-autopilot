@@ -1,0 +1,135 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-guess-level-2
+campaign: pokemon-clipping
+title: 'Guess the price: LEVEL 2 🟡 4 Pokémon cards #Shorts'
+caption: 'It gets harder. How many out of 4? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'A quiz: the viewer says a number before the hammer and stays to see whether it was right'
+headline:
+- 'Guess the price: *level 2* 🟡'
+- say it before the hammer
+head_until: 2.6
+shots:
+- src: fresh2/2
+  in: 64.25
+  out: 94.8
+  speed: 16.08
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/2
+  in: 94.8
+  out: 96.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh1/6
+  in: 0
+  out: 6.3
+  speed: 3.32
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/6
+  in: 6.3
+  out: 8.2
+  sync: true
+  y: 0.62
+- src: fresh2/8
+  in: 20.5
+  out: 71.05
+  speed: 26.61
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/8
+  in: 71.05
+  out: 72.95
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh1/4
+  in: 0
+  out: 21.05
+  speed: 11.08
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/4
+  in: 21.05
+  out: 24.35
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 2.6
+  until: 6.4
+  text: $122! got it? 👀
+  fx: ding
+- y: 148
+  size: 86
+  at: 6.4
+  until: 10.2
+  text: $137! and now? 👀
+  fx: ding
+- y: 148
+  size: 86
+  at: 10.2
+  until: 14.0
+  text: $185! one more 👀
+  fx: ding
+- y: 148
+  size: 86
+  at: 14.0
+  until: 16.6
+  text: '$245! 🏁
+
+    how many did you get? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 1
+    name: app $14.67
+    steps:
+    - - 0.75
+      - $97
+    - - 1.29
+      - $122
+  - n: 2
+    name: app $80.25
+    steps:
+    - - 3.8
+      - $137
+  - n: 3
+    name: app $51.48
+    steps:
+    - - 8.27
+      - $105
+    - - 8.84
+      - $165
+    - - 9.12
+      - $185
+  - n: 4
+    name: app $243
+    steps:
+    - - 11.4
+      - $225
+    - - 12.05
+      - $235
+    - - 12.42
+      - $245
+music:
+  genre: pulse
+  gain: 0.8
+  turn: 10.2
+  seed: 145

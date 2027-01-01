@@ -1,0 +1,69 @@
+id: boxabl-dads-shed
+campaign: boxabl
+title: 'Dad said he is building a SHED 🛠️😭 @BOXABL #Shorts'
+caption: 'Mom is not ready for this. Would you help him? 😭 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: A small story everybody knows, and the house is the joke
+tall: 1400
+headline:
+- Dad's weekend
+- '*PROJECT* 🛠️'
+head_y: 215
+shots:
+- src: 9ThVUNGj3To
+  in: 13.8
+  out: 15.1
+  x: 0.45
+- src: 9ThVUNGj3To
+  in: 231.9
+  out: 234.1
+  x: 0.5
+  fx: whoosh
+- src: 9ThVUNGj3To
+  in: 800.2
+  out: 801.9
+  x: 0.42
+  fx: impact
+- src: 0Cdqs2Q1Vis
+  in: 221.7
+  out: 224.3
+  x: 0.5
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 417.5
+  out: 418.6
+  x: 0.4
+- src: eS-fnedN2yI
+  in: 252.4
+  out: 253.5
+  x: 0.5
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 539.6
+  out: 540.7
+  x: 0.6
+- src: 9ThVUNGj3To
+  in: 288.3
+  out: 292.5
+  x: 0.5
+  fx: whoosh
+bubbles:
+- at: 0
+  until: 3.5
+  who: them
+  text: what is dad building?
+- at: 1.4
+  until: 3.5
+  who: me
+  text: a shed I think
+- at: 11.3
+  who: them
+  text: THAT IS NOT A SHED 😭
+music:
+  genre: phonk
+  seed: 202
+  turn: 3.5
+  gain: 1.0
+  start: problem

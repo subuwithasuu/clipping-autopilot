@@ -1,0 +1,85 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rayquaza-or-deoxys
+campaign: pokemon-clipping
+title: 'Rayquaza or Deoxys? 🌌 sky against space #Shorts'
+caption: 'Old rivals, new prices. Team who? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+headline:
+- '*Rayquaza* or *Deoxys*? 🌌'
+- sky against space
+head_until: 10.6
+shots:
+- src: fresh2/15
+  in: 4.25
+  out: 35.05
+  speed: 7.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/15
+  in: 35.05
+  out: 36.95
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh1/4
+  in: 0
+  out: 21.05
+  speed: 5.26
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/4
+  in: 21.05
+  out: 24.35
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 10.6
+  until: 13.2
+  text: 'Deoxys 🌌 $245
+
+    team who? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Rayquaza
+    steps:
+    - - 1.4
+      - $81
+    - - 1.62
+      - $84
+    - - 2.14
+      - $100
+    - - 2.63
+      - $125
+    - - 2.95
+      - $140
+    - - 3.28
+      - $155
+    - - 3.6
+      - $170
+  - name: Deoxys
+    steps:
+    - - 5.9
+      - $225
+    - - 7.28
+      - $235
+    - - 8.04
+      - $245
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 122

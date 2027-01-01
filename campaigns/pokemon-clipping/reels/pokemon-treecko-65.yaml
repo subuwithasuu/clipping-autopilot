@@ -1,0 +1,54 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-treecko-65
+campaign: pokemon-clipping
+title: '$65 and NOBODY goes higher 😶 #Shorts'
+caption: 'The app says $67.16. Would you have said 70? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- '*$65* and nobody goes higher 😶'
+- would you?
+head_until: 8.5
+shots:
+- src: fresh1/7
+  in: 10.25
+  out: 17.45
+  sync: true
+  y: 0.62
+- src: fresh1/7
+  in: 17.45
+  out: 21.25
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 8.5
+  until: 11.0
+  text: 'SOLD for $65 🌱
+
+    the app said $67.16 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $67.16
+  - name: they bid
+    steps:
+    - - 0.0
+      - $65
+music:
+  genre: suspense
+  gain: 0.8
+  turn: 0
+  seed: 113

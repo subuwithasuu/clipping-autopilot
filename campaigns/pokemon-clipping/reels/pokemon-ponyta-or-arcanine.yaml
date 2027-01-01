@@ -1,0 +1,99 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-ponyta-or-arcanine
+campaign: pokemon-clipping
+title: 'Ponyta or Arcanine? 🔥 which card costs MORE? #Shorts'
+caption: 'Fire against fire. Your pick? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+headline:
+- '*Ponyta* or *Arcanine*? 🔥'
+- which one costs more?
+head_until: 10.6
+shots:
+- src: fresh2/8
+  in: 8
+  out: 71.05
+  speed: 15.76
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/8
+  in: 71.05
+  out: 72.95
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/9
+  in: 7
+  out: 58.55
+  speed: 12.89
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/9
+  in: 58.55
+  out: 61.85
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.6
+  until: 13.2
+  text: 'Arcanine 🔥 $710
+
+    did you get it? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Ponyta
+    steps:
+    - - 1.63
+      - $89
+    - - 1.92
+      - $105
+    - - 2.41
+      - $125
+    - - 2.66
+      - $145
+    - - 2.89
+      - $165
+    - - 3.36
+      - $185
+  - name: Arcanine
+    steps:
+    - - 5.9
+      - $1
+    - - 6.15
+      - $375
+    - - 6.93
+      - $615
+    - - 7.24
+      - $645
+    - - 7.55
+      - $665
+    - - 7.78
+      - $675
+    - - 8.15
+      - $685
+    - - 8.52
+      - $696
+    - - 8.79
+      - $700
+    - - 9.12
+      - $710
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 117

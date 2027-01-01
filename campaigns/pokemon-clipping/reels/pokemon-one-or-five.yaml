@@ -1,0 +1,141 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-one-or-five
+campaign: pokemon-clipping
+title: 'One Charizard for $940 or ALL 5 of these? 🤔 #Shorts'
+caption: 'One big card or a small collection? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: The sum climbs with every hammer, nobody leaves before the last one
+headline:
+- One Charizard for *$940*
+- or ALL 5 of these? 🤔
+head_until: 2.6
+shots:
+- src: fresh2/2
+  in: 38.5
+  out: 94.8
+  speed: 29.63
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/2
+  in: 94.8
+  out: 96.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh1/6
+  in: 0
+  out: 6.3
+  speed: 3.32
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/6
+  in: 6.3
+  out: 8.2
+  sync: true
+  y: 0.62
+- src: fresh2/17
+  in: 15.25
+  out: 57.8
+  speed: 22.39
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/17
+  in: 57.8
+  out: 59.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/18
+  in: 53
+  out: 83.8
+  speed: 16.21
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/18
+  in: 83.8
+  out: 85.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/8
+  in: 8
+  out: 71.05
+  speed: 33.18
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/8
+  in: 71.05
+  out: 74.35
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 2.6
+  until: 6.4
+  text: 'Kangaskhan: +$122 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 6.4
+  until: 10.2
+  text: 'Flygon δ: +$137 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 10.2
+  until: 14.0
+  text: 'Rhyhorn: +$92 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 14.0
+  until: 17.8
+  text: 'Gyarados: +$92 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 17.8
+  until: 20.4
+  text: '$628 for all 5 🤯
+
+    which side? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: total so far
+    steps:
+    - - 0
+      - $0
+    - - 2.6
+      - $122
+    - - 6.4
+      - $259
+    - - 10.2
+      - $351
+    - - 14.0
+      - $443
+    - - 17.8
+      - $628
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 14.0
+  seed: 148

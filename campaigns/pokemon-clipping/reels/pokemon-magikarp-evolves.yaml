@@ -1,0 +1,95 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-magikarp-evolves
+campaign: pokemon-clipping
+title: 'Magikarp becomes Gyarados. So which card costs MORE? 🤔 #Shorts'
+caption: 'Never evolve it 😭 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+headline:
+- '*Magikarp* becomes *Gyarados*'
+- so which one costs more? 🤔
+head_until: 9.98
+shots:
+- src: fresh2/18
+  in: 53
+  out: 83.8
+  speed: 7.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/18
+  in: 83.8
+  out: 85.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/4
+  in: 2
+  out: 94
+  speed: 26
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/4
+  in: 148.2
+  out: 151.9
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 9.98
+  until: 13.133333333333333
+  text: 'the FISH 😭 $650
+
+    did you guess it? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Gyarados
+    steps:
+    - - 0.0
+      - $1
+    - - 0.52
+      - $60
+    - - 1.2
+      - $75
+    - - 1.75
+      - $78
+    - - 2.18
+      - $81
+    - - 2.37
+      - $84
+    - - 2.79
+      - $89
+    - - 3.31
+      - $92
+  - name: Magikarp
+    steps:
+    - - 6.11
+      - $410
+    - - 6.29
+      - $510
+    - - 6.53
+      - $565
+    - - 6.94
+      - $600
+    - - 8.33
+      - $630
+    - - 9.36
+      - $650
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 120

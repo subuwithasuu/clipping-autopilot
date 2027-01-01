@@ -1,0 +1,91 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-ponyta-fight
+campaign: pokemon-clipping
+title: 'They fight over a PONYTA 🔥 32 bids, no joke #Shorts'
+caption: 'The app says $51.48. Was it worth the fight? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- They fight over a *Ponyta* 🔥
+- 32 bids. no joke
+head_until: 10.3
+shots:
+- src: fresh2/8
+  in: 8
+  out: 70.45
+  speed: 6.94
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/8
+  in: 70.45
+  out: 74.25
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.3
+  until: 12.8
+  text: 'SOLD for $185 🔥
+
+    3x the app price 😳 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $51.48
+  - name: they bid
+    steps:
+    - - 0.0
+      - $1
+    - - 0.32
+      - $2
+    - - 0.79
+      - $7
+    - - 1.04
+      - $8
+    - - 1.55
+      - $11
+    - - 1.87
+      - $17
+    - - 2.34
+      - $44
+    - - 2.63
+      - $50
+    - - 2.85
+      - $53
+    - - 3.21
+      - $67
+    - - 3.49
+      - $83
+    - - 3.71
+      - $89
+    - - 4.36
+      - $105
+    - - 5.48
+      - $125
+    - - 6.05
+      - $145
+    - - 6.56
+      - $165
+    - - 7.35
+      - $175
+    - - 7.64
+      - $185
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 7.64
+  seed: 105

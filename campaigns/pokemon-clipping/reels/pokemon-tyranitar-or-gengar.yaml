@@ -1,0 +1,91 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-tyranitar-or-gengar
+campaign: pokemon-clipping
+title: 'Tyranitar or Gengar? Pick before the hammer 🔨 #Shorts'
+caption: 'Which one would you want? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+headline:
+- '*Tyranitar* or *Gengar*?'
+- pick before the hammer 🔨
+head_until: 10.6
+shots:
+- src: fresh2/1
+  in: 0
+  out: 74.8
+  speed: 18.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/1
+  in: 74.8
+  out: 76.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/10
+  in: 3.25
+  out: 58.05
+  speed: 13.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/10
+  in: 58.05
+  out: 61.35
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.6
+  until: 13.2
+  text: 'Gengar 👻 $1,100
+
+    were you right? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Tyranitar
+    steps:
+    - - 0.21
+      - $125
+    - - 0.47
+      - $300
+    - - 1.2
+      - $390
+    - - 2.35
+      - $800
+    - - 2.82
+      - $840
+    - - 3.45
+      - $870
+  - name: Gengar
+    steps:
+    - - 6.59
+      - $980
+    - - 6.83
+      - $990
+    - - 7.58
+      - $1,010
+    - - 8.11
+      - $1,030
+    - - 8.4
+      - $1,050
+    - - 9.15
+      - $1,100
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 126

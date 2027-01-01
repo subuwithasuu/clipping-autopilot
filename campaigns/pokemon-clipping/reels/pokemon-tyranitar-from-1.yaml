@@ -1,0 +1,85 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-tyranitar-from-1
+campaign: pokemon-clipping
+title: 'This Tyranitar started at $1 😳 wait for the end #Shorts'
+caption: '31 bids for one Tyranitar. Would you have stopped at $345? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- This *Tyranitar* started at $1
+- where does it end? 😳
+head_until: 10.3
+shots:
+- src: fresh2/1
+  in: 0
+  out: 74.2
+  speed: 8.24
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/1
+  in: 74.2
+  out: 78.0
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.3
+  until: 12.8
+  text: 'SOLD for $870
+
+    the app said $345 🤯 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $345
+  - name: they bid
+    steps:
+    - - 0.0
+      - $1
+    - - 0.49
+      - $125
+    - - 1.06
+      - $300
+    - - 1.58
+      - $310
+    - - 1.97
+      - $330
+    - - 2.25
+      - $350
+    - - 2.43
+      - $370
+    - - 2.73
+      - $390
+    - - 3.43
+      - $420
+    - - 5.34
+      - $800
+    - - 5.86
+      - $810
+    - - 6.07
+      - $830
+    - - 6.4
+      - $840
+    - - 7.49
+      - $860
+    - - 7.83
+      - $870
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 7.83
+  seed: 101

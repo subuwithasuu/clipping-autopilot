@@ -1,0 +1,83 @@
+id: boxabl-landlord-last-text
+campaign: boxabl
+title: 'My LAST text to the landlord 😌 @BOXABL #Shorts'
+caption: 'What would your last text be? 😌 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: Rent makes everybody angry, this is the answer
+tall: 1400
+headline:
+- My *LAST* text
+- to the landlord 😌
+head_y: 215
+shots:
+- src: Cz9cwL_fqTI
+  in: 258.7
+  out: 261.2
+  x: 0.3
+- src: Cz9cwL_fqTI
+  in: 264.4
+  out: 266.7
+  x: 0.48
+  fx: whoosh
+- src: 8JMrfSFQdpo
+  in: 32.6
+  out: 34.7
+  x: 0.32
+  noise: 0.3
+  fx: impact
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 661.25
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 417.5
+  out: 418.6
+  x: 0.4
+- src: eS-fnedN2yI
+  in: 252.4
+  out: 253.5
+  x: 0.5
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 539.6
+  out: 540.7
+  x: 0.6
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 7.2
+  x: 0.5
+  fx: whoosh
+bubbles:
+- at: 0
+  until: 4.8
+  who: them
+  text: rent goes up again 🙂
+- at: 1.5
+  until: 4.8
+  who: me
+  text: no it doesn't
+- at: 3.1
+  until: 4.8
+  who: them
+  text: what do you mean?
+- at: 12.7
+  who: them
+  text: please come back 🥺
+notes:
+- at: 9.2
+  until: 11.4
+  text: no rent
+- at: 11.4
+  until: 12.5
+  text: no rent 😌
+music:
+  genre: phonk
+  seed: 224
+  turn: 4.8
+  gain: 1.0
+  start: problem

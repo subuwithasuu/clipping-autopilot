@@ -1,0 +1,71 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-jigglypuff-pay
+campaign: pokemon-clipping
+title: 'Who pays THIS much for a Jigglypuff? 🎤 #Shorts'
+caption: 'The app says $4.87. Would you pay $22? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- Who pays *this much*
+- for a $4.87 Jigglypuff? 🎤
+head_until: 10.27
+shots:
+- src: fresh2/20
+  in: 10.25
+  out: 21.2
+  speed: 1.22
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/20
+  in: 21.2
+  out: 25.0
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.27
+  until: 12.766666666666667
+  text: 'SOLD for $22 🎤
+
+    would you? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $4.87
+  - name: they bid
+    steps:
+    - - 0.0
+      - $1
+    - - 2.87
+      - $2
+    - - 3.69
+      - $6
+    - - 4.51
+      - $9
+    - - 4.92
+      - $11
+    - - 5.94
+      - $14
+    - - 6.97
+      - $20
+    - - 7.79
+      - $22
+music:
+  genre: wonder
+  gain: 0.8
+  turn: 7.79
+  seed: 109

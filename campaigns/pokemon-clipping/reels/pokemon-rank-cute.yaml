@@ -1,0 +1,137 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rank-cute
+campaign: pokemon-clipping
+title: 'RANKING cute Pokémon 🥹 cute is getting EXPENSIVE #Shorts'
+caption: 'Who is the cutest? Wrong answers only 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'The ranking form wins in this niche: nobody leaves before number 1'
+headline:
+- RANKING *cute* Pokémon 🥹
+- cute is getting expensive
+head_until: 12.8
+shots:
+- src: fresh2/20
+  in: 14.75
+  out: 21.8
+  speed: 3.71
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/20
+  in: 21.8
+  out: 23.3
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/5
+  in: 2.75
+  out: 15.05
+  speed: 6.47
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/5
+  in: 15.05
+  out: 16.55
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/6
+  in: 37.5
+  out: 46.3
+  speed: 4.63
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/6
+  in: 46.3
+  out: 47.8
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/8
+  in: 20.5
+  out: 71.05
+  speed: 26.61
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/8
+  in: 71.05
+  out: 74.35
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 12.8
+  until: 15.4
+  text: 'cutest one?
+
+    say it 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 4
+    name: app $4.87
+    steps:
+    - - 0.0
+      - $6
+    - - 0.4
+      - $11
+    - - 0.74
+      - $14
+    - - 1.08
+      - $20
+    - - 1.35
+      - $22
+  - n: 3
+    name: app $19.68
+    steps:
+    - - 3.4
+      - $23
+    - - 3.75
+      - $27
+    - - 4.02
+      - $31
+    - - 4.37
+      - $35
+    - - 4.83
+      - $39
+  - n: 2
+    name: app $7.47
+    steps:
+    - - 6.8
+      - $1
+    - - 7.56
+      - $21
+    - - 7.77
+      - $51
+    - - 8.26
+      - $55
+  - n: 1
+    name: app $51.48
+    steps:
+    - - 10.87
+      - $105
+    - - 11.44
+      - $165
+    - - 11.72
+      - $185
+music:
+  genre: wonder
+  gain: 0.8
+  turn: 9.4
+  seed: 141

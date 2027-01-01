@@ -1,0 +1,73 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-kangaskhan-stop
+campaign: pokemon-clipping
+title: '$1... $11... $50... where does this card STOP? 😳 #Shorts'
+caption: 'The app said $14.67. Somebody paid $122. Too much? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- $1... $11... $50...
+- where does *Kangaskhan* STOP? 😳
+head_until: 10.3
+shots:
+- src: fresh2/2
+  in: 38.5
+  out: 94.2
+  speed: 6.19
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/2
+  in: 94.2
+  out: 98.0
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.3
+  until: 12.8
+  text: 'SOLD for $122
+
+    the app said $14.67 😭 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $14.67
+  - name: they bid
+    steps:
+    - - 0.0
+      - $1
+    - - 1.82
+      - $14
+    - - 2.38
+      - $18
+    - - 3.68
+      - $19
+    - - 4.16
+      - $26
+    - - 5.41
+      - $65
+    - - 6.1
+      - $97
+    - - 7.19
+      - $107
+    - - 7.51
+      - $122
+music:
+  genre: suspense
+  gain: 0.8
+  turn: 7.51
+  seed: 104

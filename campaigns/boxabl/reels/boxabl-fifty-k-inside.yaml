@@ -1,0 +1,80 @@
+id: boxabl-fifty-k-inside
+campaign: boxabl
+title: 'Inside the $50,000 house Elon Musk bought 👀 @BOXABL #Shorts'
+caption: 'Too small, or just right? 👇 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: A famous name and a look inside
+tall: 1400
+headline:
+- Inside the *$50,000* house
+- Elon Musk bought 👀
+head_y: 215
+shots:
+- src: 8JMrfSFQdpo
+  in: 651.8
+  out: 653.8
+  x: 0.68
+  noise: 0.3
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 661.1
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+  fx: impact
+- src: 0Cdqs2Q1Vis
+  in: 80.7
+  out: 82.2
+  x: 0.85
+- src: 0Cdqs2Q1Vis
+  in: 85.0
+  out: 86.5
+  x: 0.5
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 539.6
+  out: 541.1
+  x: 0.6
+- src: 0Cdqs2Q1Vis
+  in: 417.5
+  out: 419.0
+  x: 0.4
+  fx: whoosh
+- src: Cz9cwL_fqTI
+  in: 264.4
+  out: 266.4
+  x: 0.48
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 7.2
+  x: 0.5
+  fx: whoosh
+notes:
+- at: 2.0
+  until: 4.2
+  text: it folds open
+- at: 4.2
+  until: 5.7
+  text: bedroom
+- at: 5.7
+  until: 7.2
+  text: full kitchen
+- at: 7.2
+  until: 8.7
+  text: real bathroom
+- at: 8.7
+  until: 10.2
+  text: living room
+- at: 10.2
+  until: 12.2
+  text: all in THIS box 🤯
+- at: 12.2
+  text: would you live in it? 👇
+  size: 72
+music:
+  genre: trap
+  seed: 225
+  turn: 2.0
+  gain: 1.0

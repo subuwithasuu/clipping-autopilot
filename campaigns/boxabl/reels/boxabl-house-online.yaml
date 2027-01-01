@@ -1,0 +1,90 @@
+id: boxabl-house-online
+campaign: boxabl
+title: 'POV: you ordered a HOUSE online 📦 @BOXABL #Shorts'
+caption: 'What would you order with it? 🛒 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: Everybody knows the delivery status, nobody knows it with a house
+tall: 1400
+headline:
+- 'POV: you ordered a *HOUSE*'
+- online 📦
+head_y: 215
+shots:
+- src: 9ThVUNGj3To
+  in: 720.6
+  out: 722.8
+  x: 0.6
+- src: Cz9cwL_fqTI
+  in: 261.5
+  out: 263.5
+  x: 0.55
+  fx: whoosh
+- src: Cz9cwL_fqTI
+  in: 267.4
+  out: 269.6
+  x: 0.39
+- src: 9ThVUNGj3To
+  in: 800.2
+  out: 801.9
+  x: 0.42
+  fx: whoosh
+- src: 8JMrfSFQdpo
+  in: 32.6
+  out: 34.7
+  x: 0.32
+  noise: 0.3
+  fx: impact
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 660.95
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 80.7
+  out: 81.7
+  x: 0.85
+- src: 0Cdqs2Q1Vis
+  in: 85.0
+  out: 86.0
+  x: 0.5
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 539.6
+  out: 540.6
+  x: 0.6
+- src: 8JMrfSFQdpo
+  in: 1015.4
+  out: 1016.5
+  x: 0.68
+  noise: 0.3
+  fx: whoosh
+notes:
+- at: 0.1
+  until: 2.2
+  text: order received 📦
+- at: 2.2
+  until: 4.2
+  text: out for delivery 🚚
+- at: 4.2
+  until: 6.4
+  text: 2 stops away...
+- at: 6.4
+  until: 8.1
+  text: delivered ✅
+- at: 8.1
+  until: 12.3
+  text: unboxing 😳
+- at: 12.3
+  until: 15.3
+  text: 5 stars 🌟
+- at: 15.3
+  text: add to cart? 👇
+music:
+  genre: pulse
+  seed: 208
+  turn: 8.1
+  gain: 1.0

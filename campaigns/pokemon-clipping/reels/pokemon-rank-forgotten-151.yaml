@@ -1,0 +1,142 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rank-forgotten-151
+campaign: pokemon-clipping
+title: 'The original 151 cards NOBODY checks 👀 #Shorts'
+caption: 'Everybody looks for Charizard. Look for these too 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'The ranking form wins in this niche: nobody leaves before number 1'
+headline:
+- The *original 151* nobody checks
+- ranked by what they sold for 👀
+head_until: 14.8
+shots:
+- src: fresh2/20
+  in: 14.75
+  out: 21.8
+  speed: 3.71
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/20
+  in: 21.8
+  out: 23.3
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/19
+  in: 16
+  out: 27.55
+  speed: 6.08
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/19
+  in: 27.55
+  out: 29.05
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/17
+  in: 24.75
+  out: 57.8
+  speed: 17.39
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/17
+  in: 57.8
+  out: 59.3
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh1/8
+  in: 6.6
+  out: 8.6
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh2/2
+  in: 64.25
+  out: 94.8
+  speed: 16.08
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/2
+  in: 94.8
+  out: 98.1
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 14.8
+  until: 17.4
+  text: 'do you own one?
+
+    go and look 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 5
+    name: app $4.87
+    steps:
+    - - 0.0
+      - $6
+    - - 0.4
+      - $11
+    - - 0.74
+      - $14
+    - - 1.08
+      - $20
+    - - 1.35
+      - $22
+  - n: 4
+    name: app $35.98
+    steps:
+    - - 4.22
+      - $36
+    - - 4.67
+      - $44
+    - - 4.96
+      - $48
+  - n: 3
+    name: app $0.48
+    steps:
+    - - 7.02
+      - $62
+    - - 7.5
+      - $82
+    - - 7.86
+      - $87
+    - - 8.28
+      - $92
+  - n: 2
+    name: app $9.97
+    steps:
+    - - 10.2
+      - $101
+  - n: 1
+    name: app $14.67
+    steps:
+    - - 12.95
+      - $97
+    - - 13.49
+      - $122
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 10.2
+  seed: 136

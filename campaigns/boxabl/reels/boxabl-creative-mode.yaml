@@ -1,0 +1,87 @@
+id: boxabl-creative-mode
+campaign: boxabl
+title: 'Real life on CREATIVE MODE 🎮 @BOXABL #Shorts'
+caption: 'What would you place next? 🎮 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: Everybody who ever built a house in a game gets it
+tall: 1400
+headline:
+- Real life on
+- '*CREATIVE MODE* 🎮'
+head_y: 215
+shots:
+- src: 9ThVUNGj3To
+  in: 800.2
+  out: 802.1
+  x: 0.42
+- src: 9ThVUNGj3To
+  in: 221.4
+  out: 222.8
+  x: 0.62
+  fx: whoosh
+- src: 9ThVUNGj3To
+  in: 231.9
+  out: 234.1
+  x: 0.5
+  fx: impact
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 661.1
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+  fx: whoosh
+- src: uu5aORByttg
+  in: 431.9
+  out: 433.0
+  x: 0.45
+- src: eS-fnedN2yI
+  in: 252.4
+  out: 253.5
+  x: 0.5
+  fx: whoosh
+- src: eS-fnedN2yI
+  in: 281.5
+  out: 282.6
+  x: 0.4
+- src: 0Cdqs2Q1Vis
+  in: 221.7
+  out: 224.3
+  x: 0.5
+  fx: whoosh
+- src: 9ThVUNGj3To
+  in: 288.3
+  out: 290.7
+  x: 0.5
+notes:
+- at: 0.1
+  until: 1.9
+  text: place house
+- at: 1.9
+  until: 3.3
+  text: place floor
+- at: 3.3
+  until: 7.7
+  text: place wall
+- at: 7.7
+  until: 8.8
+  text: + bed
+- at: 8.8
+  until: 9.9
+  text: + kitchen
+- at: 9.9
+  until: 11.0
+  text: + bathroom
+- at: 11.0
+  until: 13.6
+  text: place ANOTHER house 😳
+- at: 13.6
+  text: what do you build next? 👇
+  size: 72
+music:
+  genre: pulse
+  seed: 214
+  turn: 3.3
+  gain: 1.0

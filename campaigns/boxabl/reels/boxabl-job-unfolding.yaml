@@ -1,0 +1,74 @@
+id: boxabl-job-unfolding
+campaign: boxabl
+title: 'POV: your job is unfolding HOUSES 🦺😭 @BOXABL #Shorts'
+caption: 'Would you take this job? 🦺 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: A job nobody knew existed
+tall: 1400
+headline:
+- 'POV: your job is'
+- '*unfolding houses* 🦺'
+head_y: 215
+shots:
+- src: 9ThVUNGj3To
+  in: 231.9
+  out: 234.1
+  x: 0.5
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 661.1
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+  fx: whoosh
+- src: uu5aORByttg
+  in: 720.9
+  out: 722.7
+  x: 0.57
+  fx: impact
+- src: 0Cdqs2Q1Vis
+  in: 349.8
+  out: 354.9
+  x: 0.5
+  speed: 1.5
+  fx: whoosh
+- src: 9ThVUNGj3To
+  in: 1039.9
+  out: 1042.7
+  x: 0.5
+- src: 8JMrfSFQdpo
+  in: 1015.4
+  out: 1016.5
+  x: 0.68
+  noise: 0.3
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 6.8
+  x: 0.5
+notes:
+- at: 0.1
+  until: 2.2
+  text: first one today
+- at: 2.2
+  until: 4.4
+  text: second one
+- at: 4.4
+  until: 6.2
+  text: technique 💀
+- at: 6.2
+  until: 9.6
+  text: faster!!
+- at: 9.6
+  until: 12.4
+  text: only 400 left 😭
+- at: 13.5
+  text: would you take this job? 👇
+  size: 72
+music:
+  genre: phonk
+  seed: 219
+  turn: 4.4
+  gain: 1.0

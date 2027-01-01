@@ -1,0 +1,137 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rank-under-60
+campaign: pokemon-clipping
+title: 'RANKING Pokémon cards UNDER $60 🎒 #Shorts'
+caption: 'Small budget, big names. Where would you start? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'The ranking form wins in this niche: nobody leaves before number 1'
+headline:
+- RANKING cards *under $60* 🎒
+- good ones to start with?
+head_until: 12.8
+shots:
+- src: fresh2/20
+  in: 14.75
+  out: 21.8
+  speed: 3.71
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/20
+  in: 21.8
+  out: 23.3
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/5
+  in: 2.75
+  out: 15.05
+  speed: 6.47
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/5
+  in: 15.05
+  out: 16.55
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/19
+  in: 16
+  out: 27.55
+  speed: 6.08
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/19
+  in: 27.55
+  out: 29.05
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/6
+  in: 37.5
+  out: 46.3
+  speed: 4.63
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/6
+  in: 46.3
+  out: 49.6
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 12.8
+  until: 15.4
+  text: 'which one would
+
+    you start with? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 4
+    name: app $4.87
+    steps:
+    - - 0.0
+      - $6
+    - - 0.4
+      - $11
+    - - 0.74
+      - $14
+    - - 1.08
+      - $20
+    - - 1.35
+      - $22
+  - n: 3
+    name: app $19.68
+    steps:
+    - - 3.4
+      - $23
+    - - 3.75
+      - $27
+    - - 4.02
+      - $31
+    - - 4.37
+      - $35
+    - - 4.83
+      - $39
+  - n: 2
+    name: app $35.98
+    steps:
+    - - 7.62
+      - $36
+    - - 8.07
+      - $44
+    - - 8.36
+      - $48
+  - n: 1
+    name: app $7.47
+    steps:
+    - - 10.2
+      - $1
+    - - 10.96
+      - $21
+    - - 11.17
+      - $51
+    - - 11.66
+      - $55
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 9.4
+  seed: 140

@@ -1,0 +1,77 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-two-eevee
+campaign: pokemon-clipping
+title: '2 cards, both were EEVEE once 🌿 guess the total #Shorts'
+caption: 'Leafeon and Glaceon. Which one first? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: The sum climbs with every hammer, nobody leaves before the last one
+headline:
+- 2 cards. *both were Eevee* once
+- guess the total first 🌿
+head_until: 4.68
+shots:
+- src: fresh2/12
+  in: 12.25
+  out: 61.6
+  speed: 14
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/12
+  in: 61.6
+  out: 64.0
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/11
+  in: 0
+  out: 125.1
+  speed: 35
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/11
+  in: 125.1
+  out: 128.8
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 4.68
+  until: 10.65
+  text: 'Glaceon LV.X: +$570 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 10.65
+  until: 13.2
+  text: '$1,473 🤯
+
+    who guessed it? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: total so far
+    steps:
+    - - 0
+      - $0
+    - - 4.68
+      - $570
+    - - 10.65
+      - $1,473
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.68
+  seed: 153

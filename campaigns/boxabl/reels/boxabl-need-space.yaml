@@ -1,0 +1,86 @@
+id: boxabl-need-space
+campaign: boxabl
+title: 'She said she needs SPACE 💔 so I ordered some @BOXABL #Shorts'
+caption: 'Did I understand that right? 😭 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: A small story everybody knows, and the house is the joke
+tall: 1400
+headline:
+- She said she needs
+- '*SPACE* 💔'
+head_y: 215
+shots:
+- src: Cz9cwL_fqTI
+  in: 261.5
+  out: 264.0
+  x: 0.55
+- src: Cz9cwL_fqTI
+  in: 267.4
+  out: 269.7
+  x: 0.39
+  fx: whoosh
+- src: 8JMrfSFQdpo
+  in: 651.8
+  out: 653.8
+  x: 0.68
+  noise: 0.3
+  fx: impact
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 661.1
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+  fx: whoosh
+- src: uu5aORByttg
+  in: 431.9
+  out: 433.0
+  x: 0.45
+- src: eS-fnedN2yI
+  in: 252.4
+  out: 253.5
+  x: 0.5
+  fx: whoosh
+- src: eS-fnedN2yI
+  in: 281.5
+  out: 282.6
+  x: 0.4
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 7.4
+  x: 0.5
+  fx: whoosh
+bubbles:
+- at: 0
+  until: 4.8
+  who: them
+  text: I need space 💔
+- at: 1.5
+  until: 4.8
+  who: me
+  text: say no more
+- at: 3.0
+  until: 4.8
+  who: them
+  text: what is that truck??
+- at: 12.5
+  who: them
+  text: THAT'S NOT WHAT I MEANT 😭
+notes:
+- at: 9.0
+  until: 10.1
+  text: space ✅
+- at: 10.1
+  until: 11.2
+  text: more space ✅
+- at: 11.2
+  until: 12.3
+  text: even more ✅
+music:
+  genre: phonk
+  seed: 201
+  turn: 4.8
+  gain: 1.0
+  start: problem

@@ -14,6 +14,8 @@ import ig_channels as I  # noqa: E402
 
 now = datetime.now(timezone.utc)
 with tempfile.TemporaryDirectory() as t:
+    (Path(t) / "config").mkdir(); I.C.ROOT = Path(t); (Path(t) / "config/posting.yaml").write_text((R / "config/posting.yaml").read_text())      # its own pages: which page belongs to which campaign changes
+    (Path(t) / "config/channels.yaml").write_text("per_day: 3\ninstagram: {founderpitchdaily: {campaigns: [boxabl]}, startupstagedaily: {campaigns: [boxabl]}, foldablehomeclipshq: {campaigns: [boxabl]}}")
     I.C.STATE, I.KEYS, I.DONE, calls, sent, noted = Path(t), Path(t) / "k.json", Path(t) / "ig.json", [], [], []
     I.C.due = lambda name, sched, per_day, done, at: not any(p["channel"] == name for p in done)
     I.C.video, I.C.note = lambda x: "film.mp4", lambda *a: noted.append(a[0])

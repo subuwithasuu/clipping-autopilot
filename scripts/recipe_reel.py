@@ -269,6 +269,8 @@ class Words:
         im = Image.new("RGBA", (W, H)); get = lambda k, f: self.made[k] if k in self.made else self.made.setdefault(k, f())
         if head and self.head:
             put(im, self.head, W / 2, self.top)
+        if g := self.o.get("logo"):                                             # a brand's own logo, on the whole reel
+            put(im, get("logo", lambda: (lambda p: p.resize((g["wide"], round(p.height * g["wide"] / p.width)), Image.LANCZOS))(Image.open(ROOT / g["file"]).convert("RGBA"))), g.get("x", W / 2), g["y"])
         y = self.o.get("bubbles_y", 560)
         for i, age in bubs:
             b = self.o["bubbles"][i]; p = get(("b", i), lambda: bubble(b["text"], b["who"] == "me"))

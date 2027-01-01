@@ -1,0 +1,77 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-kyogre-or-gyarados
+campaign: pokemon-clipping
+title: 'Kyogre or Gyarados? 🌊 this one is CLOSE #Shorts'
+caption: 'Nine dollars decide it. Team who? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+headline:
+- '*Kyogre* or *Gyarados*? 🌊'
+- this one is close
+head_until: 7.77
+shots:
+- src: fresh1/9
+  in: 2.5
+  out: 5.55
+  sync: true
+  y: 0.62
+- src: fresh2/18
+  in: 53
+  out: 83.8
+  speed: 7.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/18
+  in: 83.8
+  out: 87.1
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 7.77
+  until: 10.366666666666667
+  text: 'Gyarados 🌊 by $9
+
+    team who? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Kyogre
+    steps:
+    - - 0.0
+      - $83
+  - name: Gyarados
+    steps:
+    - - 3.07
+      - $1
+    - - 3.59
+      - $60
+    - - 4.27
+      - $75
+    - - 4.82
+      - $78
+    - - 5.24
+      - $81
+    - - 5.44
+      - $84
+    - - 5.86
+      - $89
+    - - 6.38
+      - $92
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 2.25
+  seed: 118

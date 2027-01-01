@@ -1,0 +1,59 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-deoxys-two-dollars
+campaign: pokemon-clipping
+title: 'This app GUESSED a live auction 👀 #Shorts'
+caption: 'It said $243. Look at the last bid. Luck? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- This app *guesses* auctions?
+- watch the last bid 👀
+head_until: 10.3
+shots:
+- src: fresh1/4
+  in: 0
+  out: 20.45
+  speed: 2.27
+  sync: true
+  y: 0.62
+- src: fresh1/4
+  in: 20.45
+  out: 24.25
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 10.3
+  until: 12.8
+  text: 'off by $2 🤯
+
+    lucky or good? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $243
+  - name: they bid
+    steps:
+    - - 0.0
+      - $225
+    - - 3.19
+      - $235
+    - - 4.96
+      - $245
+music:
+  genre: suspense
+  gain: 0.8
+  turn: 4.96
+  seed: 112

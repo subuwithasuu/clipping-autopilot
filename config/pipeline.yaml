@@ -33,6 +33,7 @@ windows:                        # page: [its own Chrome profile, port]. Where it
   youtube ringsiderockeditshq: [chrome-brands/pitchroom, 9336]
   youtube capitalbriefdailyhq: [chrome-brands/dealdesk, 9337]
   youtube retroanimedispatchhq: [chrome-brands/dealdesk, 9337]
+  youtube tcgpricedetectivehq: [chrome-brands/pokemon, 9341]
   tcgpricedetective.hq: [chrome-brands/pokemon, 9341]
   lastry-q9u: [chrome-brands/pokemon, 9341]
   pokepricedaily.hq: [chrome-brands/pokemon-2, 9342]

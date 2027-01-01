@@ -167,3 +167,1150 @@
   caption: "Four cards, four live auctions, everyone paid at least double. Which one was worth it? 👇"
   why: The same surprise four times, each time bigger
   music: {genre: phonk, seed: 56}
+
+# 1 Jan 2027: for 12 days at 3 a day on two channels
+- id: pokemon-tyranitar-from-1
+  form: race
+  headline:
+  - This *Tyranitar* started at $1
+  - where does it end? 😳
+  cards:
+  - src: fresh2/1
+    cut:
+    - - 0
+      - 74.2
+      - 8.24
+    - - 74.2
+      - 78.0
+  end: 'SOLD for {sold}
+
+    the app said {app} 🤯 👇'
+  title: This Tyranitar started at $1 😳 wait for the end
+  caption: '{bids} bids for one Tyranitar. Would you have stopped at {app}? 👇'
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: phonk
+    seed: 101
+- id: pokemon-laughed-at-magikarp
+  form: race
+  headline:
+  - They laughed at *Magikarp*
+  - now watch this auction 😭
+  cards:
+  - src: fresh2/4
+    cut:
+    - - 14
+      - 94
+      - 8.9
+    - - 147.45
+      - 151.25
+  end: 'SOLD for {sold} 🐟
+
+    who is laughing now? 👇'
+  title: They laughed at Magikarp 😭 now watch this
+  caption: The app says {app}. The fish says {sold}. Would you pay that? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: epic
+    seed: 102
+- id: pokemon-leafeon-bids
+  form: race
+  headline:
+  - '*{bids} bids* for ONE card 😤'
+  - the app said {app}
+  cards:
+  - src: fresh2/11
+    cut:
+    - - 21.5
+      - 124.95
+      - 11.5
+    - - 124.95
+      - 128.75
+  end: 'SOLD for {sold} 🌿
+
+    {bids} bids later 👇'
+  title: '{bids} bids for ONE Pokémon card 😤'
+  caption: The app said {app}. They did not care. Worth it? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: phonk
+    seed: 103
+- id: pokemon-kangaskhan-stop
+  form: race
+  headline:
+  - $1... $11... $50...
+  - where does *Kangaskhan* STOP? 😳
+  cards:
+  - src: fresh2/2
+    cut:
+    - - 38.5
+      - 94.2
+      - 6.19
+    - - 94.2
+      - 98.0
+  end: 'SOLD for {sold}
+
+    the app said {app} 😭 👇'
+  title: $1... $11... $50... where does this card STOP? 😳
+  caption: The app said {app}. Somebody paid {sold}. Too much? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: suspense
+    seed: 104
+- id: pokemon-ponyta-fight
+  form: race
+  headline:
+  - They fight over a *Ponyta* 🔥
+  - '{bids} bids. no joke'
+  cards:
+  - src: fresh2/8
+    cut:
+    - - 8
+      - 70.45
+      - 6.94
+    - - 70.45
+      - 74.25
+  end: 'SOLD for {sold} 🔥
+
+    3x the app price 😳 👇'
+  title: They fight over a PONYTA 🔥 {bids} bids, no joke
+  caption: The app says {app}. Was it worth the fight? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: phonk
+    seed: 105
+- id: pokemon-rhyhorn-cents
+  form: race
+  headline:
+  - A *48 cent* Rhyhorn? 🦏
+  - wait for the hammer
+  cards:
+  - src: fresh2/17
+    cut:
+    - - 15.25
+      - 57.2
+      - 4.66
+    - - 57.2
+      - 61.0
+  end: 'SOLD for {sold} 🦏
+
+    explain this 👇'
+  title: A 48 cent Rhyhorn? 🦏 wait for the hammer
+  caption: The app said {app}. The stream said {sold}. Who is right? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: pulse
+    seed: 106
+- id: pokemon-pichu-seven-seconds
+  form: race
+  headline:
+  - $1 to *HOW MUCH?* ⚡
+  - this takes 7 seconds
+  cards:
+  - src: fresh2/6
+    cut:
+    - - 37.5
+      - 45.7
+      - 1
+    - - 45.7
+      - 49.5
+  end: 'SOLD for {sold} ⚡
+
+    the app said {app} 👇'
+  title: From $1 to HOW MUCH? ⚡ this takes 7 seconds
+  caption: Tiny card, fast fingers. Would you have been quick enough? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: phonk
+    seed: 107
+- id: pokemon-voltorb-boom
+  form: race
+  headline:
+  - 'Voltorb: *boom or bust?* 💣'
+  - the app says {app}
+  cards:
+  - src: fresh2/19
+    cut:
+    - - 11
+      - 26.95
+      - 1.77
+    - - 26.95
+      - 30.75
+  end: 'SOLD for {sold} 💣
+
+    fair price? 👇'
+  title: 'Voltorb: BOOM or BUST? 💣'
+  caption: The app says {app}, it sold for {sold}. Boom or bust? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: pulse
+    seed: 108
+- id: pokemon-jigglypuff-pay
+  form: race
+  headline:
+  - Who pays *this much*
+  - for a {app} Jigglypuff? 🎤
+  cards:
+  - src: fresh2/20
+    cut:
+    - - 10.25
+      - 21.2
+      - 1.22
+    - - 21.2
+      - 25.0
+  end: 'SOLD for {sold} 🎤
+
+    would you? 👇'
+  title: Who pays THIS much for a Jigglypuff? 🎤
+  caption: The app says {app}. Would you pay {sold}? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: wonder
+    seed: 109
+- id: pokemon-pikachu-fans
+  form: race
+  headline:
+  - '*Pikachu* fans are not okay ⚡'
+  - look at the two prices
+  cards:
+  - src: fresh2/5
+    cut:
+    - - 0.25
+      - 14.45
+      - 1.58
+    - - 14.45
+      - 18.25
+  end: 'SOLD for {sold} ⚡
+
+    almost double 😭 👇'
+  title: Pikachu fans are NOT okay ⚡
+  caption: The app says {app}, they paid {sold}. Are you one of them? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: phonk
+    seed: 110
+- id: pokemon-glaceon-close
+  form: race
+  headline:
+  - How close can an *app* get? ❄️
+  - it says {app}
+  cards:
+  - src: fresh2/12
+    cut:
+    - - 12.25
+      - 61.45
+      - 5.47
+    - - 61.45
+      - 65.25
+  end: 'SOLD for {sold} ❄️
+
+    off by {gap} 🤏 👇'
+  title: How close can an app get to a live auction? ❄️
+  caption: It said {app}. It sold for {sold}. Would you trust it? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: suspense
+    seed: 111
+- id: pokemon-deoxys-two-dollars
+  form: race
+  headline:
+  - This app *guesses* auctions?
+  - watch the last bid 👀
+  cards:
+  - src: fresh1/4
+    cut:
+    - - 0
+      - 20.45
+      - 2.27
+    - - 20.45
+      - 24.25
+  end: 'off by {gap} 🤯
+
+    lucky or good? 👇'
+  title: This app GUESSED a live auction 👀
+  caption: It said {app}. Look at the last bid. Luck? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: suspense
+    seed: 112
+- id: pokemon-treecko-65
+  form: race
+  headline:
+  - '*$65* and nobody goes higher 😶'
+  - would you?
+  cards:
+  - src: fresh1/7
+    cut:
+    - - 10.25
+      - 17.45
+      - 1
+    - - 17.45
+      - 21.25
+  end: 'SOLD for {sold} 🌱
+
+    the app said {app} 👇'
+  title: $65 and NOBODY goes higher 😶
+  caption: The app says {app}. Would you have said 70? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: suspense
+    seed: 113
+- id: pokemon-mortys-gengar
+  form: race
+  headline:
+  - '*Morty''s Gengar* 👻'
+  - '{app} in the app. and live?'
+  cards:
+  - src: fresh1/1
+    cut:
+    - - 0
+      - 40.95
+      - 4.55
+    - - 40.95
+      - 44.75
+  end: 'SOLD for {sold} 👻
+
+    fair or crazy? 👇'
+  title: 'Morty''s Gengar: app price vs live auction 👻'
+  caption: The app says {app}. They went to {sold}. Fair? 👇
+  why: One number climbs, and nobody knows where it stops
+  music:
+    genre: phonk
+    seed: 114
+- id: pokemon-charizard-or-gengar
+  form: duel
+  headline:
+  - '*Charizard* or *Gengar*?'
+  - one breaks $1,000 🤯
+  cards:
+  - src: fresh1/3
+    name: Charizard
+  - src: fresh2/10
+    name: Gengar
+  end: 'Gengar 👻 {sold}
+
+    surprised? 👇'
+  title: Charizard or Gengar? One breaks $1,000 🤯
+  caption: Which one would you keep? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 115
+- id: pokemon-scizor-or-tyranitar
+  form: duel
+  headline:
+  - '*Scizor* or *Tyranitar*?'
+  - only $20 between them 😳
+  cards:
+  - src: fresh2/7
+    name: Scizor
+  - src: fresh2/1
+    name: Tyranitar
+  end: 'Tyranitar. by $20 🤏
+
+    which one is yours? 👇'
+  title: Scizor or Tyranitar? Only $20 between them 😳
+  caption: Two cards from $1 up, {sold} at the end. Your pick? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 116
+- id: pokemon-ponyta-or-arcanine
+  form: duel
+  headline:
+  - '*Ponyta* or *Arcanine*? 🔥'
+  - which one costs more?
+  cards:
+  - src: fresh2/8
+    name: Ponyta
+  - src: fresh2/9
+    name: Arcanine
+  end: 'Arcanine 🔥 {sold}
+
+    did you get it? 👇'
+  title: Ponyta or Arcanine? 🔥 which card costs MORE?
+  caption: Fire against fire. Your pick? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 117
+- id: pokemon-kyogre-or-gyarados
+  form: duel
+  headline:
+  - '*Kyogre* or *Gyarados*? 🌊'
+  - this one is close
+  cards:
+  - src: fresh1/9
+    cut: &id001
+    - - 2.5
+      - 5.55
+    name: Kyogre
+  - src: fresh2/18
+    name: Gyarados
+  end: 'Gyarados 🌊 by $9
+
+    team who? 👇'
+  title: Kyogre or Gyarados? 🌊 this one is CLOSE
+  caption: Nine dollars decide it. Team who? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 118
+- id: pokemon-pikachu-or-pichu
+  form: duel
+  headline:
+  - '*Pikachu* or baby *Pichu*? ⚡'
+  - which one sells for more?
+  cards:
+  - src: fresh2/5
+    name: Pikachu
+  - src: fresh2/6
+    name: Pichu
+  end: 'baby Pichu 😭 {sold}
+
+    did you guess it? 👇'
+  title: Pikachu or baby Pichu? ⚡ which one sells for MORE?
+  caption: Be honest, what did you say first? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 119
+- id: pokemon-magikarp-evolves
+  form: duel
+  headline:
+  - '*Magikarp* becomes *Gyarados*'
+  - so which one costs more? 🤔
+  cards:
+  - src: fresh2/18
+    name: Gyarados
+  - src: fresh2/4
+    name: Magikarp
+    cut:
+    - - 2
+      - 94
+      - 26
+    - - 148.2
+      - 151.9
+  end: 'the FISH 😭 {sold}
+
+    did you guess it? 👇'
+  title: Magikarp becomes Gyarados. So which card costs MORE? 🤔
+  caption: Never evolve it 😭 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 120
+- id: pokemon-palkia-or-articuno
+  form: duel
+  headline:
+  - '*Palkia* or *Articuno*?'
+  - both sold under the app price 😳
+  cards:
+  - src: fresh1/13
+    name: Palkia
+  - src: fresh1/11
+    name: Articuno
+  end: 'Articuno ❄️ {sold}
+
+    steal or not? 👇'
+  title: Palkia or Articuno? Both sold UNDER the app price 😳
+  caption: Two legendaries, two good deals? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 121
+- id: pokemon-rayquaza-or-deoxys
+  form: duel
+  headline:
+  - '*Rayquaza* or *Deoxys*? 🌌'
+  - sky against space
+  cards:
+  - src: fresh2/15
+    name: Rayquaza
+  - src: fresh1/4
+    name: Deoxys
+  end: 'Deoxys 🌌 {sold}
+
+    team who? 👇'
+  title: Rayquaza or Deoxys? 🌌 sky against space
+  caption: Old rivals, new prices. Team who? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 122
+- id: pokemon-jigglypuff-or-pikachu
+  form: duel
+  headline:
+  - '*Jigglypuff* or *Pikachu*?'
+  - the cute card battle 🥊
+  cards:
+  - src: fresh2/20
+    name: Jigglypuff
+  - src: fresh2/5
+    name: Pikachu
+  end: 'Pikachu ⚡ {sold}
+
+    no surprise? 👇'
+  title: Jigglypuff or Pikachu? The CUTE card battle 🥊
+  caption: Cute against cute. Who should win? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 124
+- id: pokemon-voltorb-or-rhyhorn
+  form: duel
+  headline:
+  - '*Voltorb* or *Rhyhorn*?'
+  - the forgotten ones 🤔
+  cards:
+  - src: fresh2/19
+    name: Voltorb
+  - src: fresh2/17
+    name: Rhyhorn
+  end: 'Rhyhorn 🦏 {sold}
+
+    who saw that coming? 👇'
+  title: Voltorb or Rhyhorn? The forgotten ones 🤔
+  caption: Nobody talks about them. Until now 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 125
+- id: pokemon-tyranitar-or-gengar
+  form: duel
+  headline:
+  - '*Tyranitar* or *Gengar*?'
+  - pick before the hammer 🔨
+  cards:
+  - src: fresh2/1
+    name: Tyranitar
+  - src: fresh2/10
+    name: Gengar
+  end: 'Gengar 👻 {sold}
+
+    were you right? 👇'
+  title: Tyranitar or Gengar? Pick before the hammer 🔨
+  caption: Which one would you want? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 126
+- id: pokemon-arcanine-or-leafeon
+  form: duel
+  headline:
+  - '*Arcanine* or *Leafeon*?'
+  - fire against grass 🔥
+  cards:
+  - src: fresh2/9
+    name: Arcanine
+    cut:
+    - - 25.2
+      - 58.55
+      - 8.4
+    - - 58.55
+      - 60.45
+  - src: fresh2/11
+    name: Leafeon
+  end: 'Leafeon 🌿 {sold}
+
+    fire lost?! 👇'
+  title: Arcanine or Leafeon? Fire against grass 🔥
+  caption: In the game fire wins. Here? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 127
+- id: pokemon-deoxys-or-palkia
+  form: duel
+  headline:
+  - '*Deoxys* or *Palkia*?'
+  - $30 decides it 👀
+  cards:
+  - src: fresh1/4
+    name: Deoxys
+  - src: fresh1/13
+    name: Palkia
+  end: 'Palkia 🌀 by $30
+
+    did you get it? 👇'
+  title: Deoxys or Palkia? $30 decides it 👀
+  caption: So close. Your pick? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 128
+- id: pokemon-scizor-or-charizard
+  form: duel
+  headline:
+  - '*Scizor* or *Charizard*?'
+  - not as easy as you think 😤
+  cards:
+  - src: fresh2/7
+    name: Scizor
+  - src: fresh1/3
+    name: Charizard
+  end: 'Charizard 🔥 by $90
+
+    close one 👇'
+  title: Scizor or Charizard? Not as easy as you think 😤
+  caption: Who wins for you? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 129
+- id: pokemon-kangaskhan-or-ponyta
+  form: duel
+  headline:
+  - '*Kangaskhan* or *Ponyta*?'
+  - under $60 in the app. both 😳
+  cards:
+  - src: fresh2/2
+    name: Kangaskhan
+  - src: fresh2/8
+    name: Ponyta
+  end: 'Ponyta 🔥 {sold}
+
+    both went crazy 👇'
+  title: Kangaskhan or Ponyta? Both are under $60 in the app 😳
+  caption: And then the bids came. Your pick? 👇
+  why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+  music:
+    genre: phonk
+    seed: 130
+- id: pokemon-rank-water
+  form: rank
+  headline:
+  - RANKING *water* Pokémon 🌊
+  - by what people really paid
+  cards:
+  - src: fresh1/9
+    cut: *id001
+  - src: fresh2/18
+  - src: fresh2/4
+    cut: &id004
+    - - 2
+      - 94
+      - 45
+    - - 148.2
+      - 151.9
+  end: 'Magikarp number 1 😭
+
+    of course 👇'
+  title: RANKING water Pokémon by what people PAID 🌊
+  caption: The fish again. Your favourite water type? 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: phonk
+    seed: 131
+- id: pokemon-rank-fire
+  form: rank
+  headline:
+  - RANKING *fire* Pokémon 🔥
+  - by what ONE card sold for
+  cards:
+  - src: fresh2/8
+  - src: fresh2/9
+  - src: fresh1/3
+    cut:
+    - - 7.5
+      - 9.5
+      - 2
+    - - 10.1
+      - 13.3
+  end: 'would you pay
+
+    {sold} for it? 👇'
+  title: RANKING fire Pokémon by what ONE card sold for 🔥
+  caption: Three fire cards, three live auctions. Your number 1? 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: phonk
+    seed: 132
+- id: pokemon-rank-hoenn
+  form: rank
+  headline:
+  - RANKING *Hoenn* cards 🏝️
+  - from cheap to crazy
+  cards:
+  - src: fresh1/7
+  - src: fresh1/9
+    cut: *id001
+  - src: fresh1/6
+  - src: fresh1/4
+  - src: fresh1/5
+  end: 'your favourite
+
+    from Hoenn? 👇'
+  title: RANKING Hoenn cards from cheap to crazy 🏝️
+  caption: Live auctions, real bids. Best region? 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: phonk
+    seed: 133
+- id: pokemon-rank-sinnoh
+  form: rank
+  headline:
+  - RANKING *Sinnoh* cards ❄️
+  - number 1 is NOT the legendary
+  cards:
+  - src: fresh1/13
+  - src: fresh2/12
+  - src: fresh2/11
+  end: 'Leafeon beats Palkia 🌿
+
+    agree? 👇'
+  title: 'RANKING Sinnoh cards: number 1 is NOT the legendary ❄️'
+  caption: An Eevee evolution beats a legendary. Agree? 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: phonk
+    seed: 134
+- id: pokemon-rank-johto
+  form: rank
+  headline:
+  - RANKING *Johto* cards
+  - 1 and 2 are only $20 apart 😳
+  cards:
+  - src: fresh2/6
+  - src: fresh2/7
+  - src: fresh2/1
+  end: '{sold} 🏆
+
+    Johto = best region? 👇'
+  title: 'RANKING Johto cards: 1 and 2 are only $20 apart 😳'
+  caption: Best region for cards? 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: phonk
+    seed: 135
+- id: pokemon-rank-forgotten-151
+  form: rank
+  headline:
+  - The *original 151* nobody checks
+  - ranked by what they sold for 👀
+  cards:
+  - src: fresh2/20
+  - src: fresh2/19
+  - src: fresh2/17
+  - src: fresh1/8
+    cut: &id002
+    - - 6.6
+      - 8.6
+  - src: fresh2/2
+  end: 'do you own one?
+
+    go and look 👇'
+  title: The original 151 cards NOBODY checks 👀
+  caption: Everybody looks for Charizard. Look for these too 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: phonk
+    seed: 136
+- id: pokemon-rank-fights
+  form: rank
+  headline:
+  - RANKING cards by *how hard*
+  - people FOUGHT for them 🥊
+  cards:
+  - src: fresh2/9
+    verdict: '{bids} bids 🥊'
+  - src: fresh2/15
+    verdict: '{bids} bids 🥊'
+  - src: fresh2/7
+    verdict: '{bids} bids 🥊'
+  - src: fresh2/8
+    verdict: '{bids} bids 🥊'
+  - src: fresh2/11
+  end: '{bids} bids for ONE card 🤯
+
+    worth it? 👇'
+  title: RANKING cards by how hard people FOUGHT for them 🥊
+  caption: Not the price, the number of bids. Who wanted it most? 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: phonk
+    seed: 137
+- id: pokemon-rank-app-way-off
+  form: rank
+  headline:
+  - The app was *WAY OFF*
+  - on these 5 cards 😭
+  cards:
+  - src: fresh2/2
+  - src: fresh1/8
+    cut: *id002
+  - src: fresh1/12
+    cut:
+    - - 0
+      - 2.6
+  - src: fresh2/17
+  - src: fresh2/15
+  end: 'from {app} to {sold} 🤯
+
+    why?! 👇'
+  title: The app was WAY OFF on these 5 cards 😭
+  caption: Small price in the app, big price live. Why? 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: phonk
+    seed: 138
+- id: pokemon-rank-500-club
+  form: rank
+  headline:
+  - The *$500 club* 💸
+  - would you know these cards?
+  cards:
+  - src: fresh1/5
+  - src: fresh2/12
+  - src: fresh2/4
+    cut:
+    - - 2
+      - 94
+      - 45
+    - - 148.2
+      - 149.9
+  - src: fresh2/9
+  - src: fresh2/7
+  end: 'how many did
+
+    you know? 👇'
+  title: The $500 CLUB 💸 would you know these cards?
+  caption: Every one of them sold for more than $500. Do you own one? 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: phonk
+    seed: 139
+- id: pokemon-rank-under-60
+  form: rank
+  headline:
+  - RANKING cards *under $60* 🎒
+  - good ones to start with?
+  cards:
+  - src: fresh2/20
+  - src: fresh2/5
+  - src: fresh2/19
+  - src: fresh2/6
+  end: 'which one would
+
+    you start with? 👇'
+  title: RANKING Pokémon cards UNDER $60 🎒
+  caption: Small budget, big names. Where would you start? 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: phonk
+    seed: 140
+- id: pokemon-rank-cute
+  form: rank
+  headline:
+  - RANKING *cute* Pokémon 🥹
+  - cute is getting expensive
+  cards:
+  - src: fresh2/20
+  - src: fresh2/5
+  - src: fresh2/6
+  - src: fresh2/8
+  end: 'cutest one?
+
+    say it 👇'
+  title: RANKING cute Pokémon 🥹 cute is getting EXPENSIVE
+  caption: Who is the cutest? Wrong answers only 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: wonder
+    seed: 141
+- id: pokemon-rank-scary
+  form: rank
+  headline:
+  - RANKING the *scary* ones 👻
+  - fear has a price
+  cards:
+  - src: fresh1/1
+  - src: fresh2/1
+  - src: fresh1/3
+    cut: &id003
+    - - 7.5
+      - 9.5
+      - 2
+    - - 10.1
+      - 11.6
+  - src: fresh2/10
+  end: 'would you sleep
+
+    next to it? 😭 👇'
+  title: RANKING the SCARY Pokémon 👻 fear has a price
+  caption: Which one scared you as a kid? 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: phonk
+    seed: 142
+- id: pokemon-rank-top-5
+  form: rank
+  headline:
+  - The *5 most expensive* cards
+  - we caught on a live stream 💸
+  cards:
+  - src: fresh2/7
+  - src: fresh2/1
+  - src: fresh2/11
+  - src: fresh1/3
+    cut: *id003
+  - src: fresh2/10
+  end: '{sold} for ONE card
+
+    worth it? 👇'
+  title: The 5 MOST EXPENSIVE cards we caught live 💸
+  caption: Real auctions, real bids. Which one do you want? 👇
+  why: 'The ranking form wins in this niche: nobody leaves before number 1'
+  music:
+    genre: phonk
+    seed: 143
+- id: pokemon-guess-level-1
+  form: test
+  headline:
+  - 'Guess the price: *level 1* 🟢'
+  - say it before the hammer
+  cards:
+  - src: fresh2/5
+    verdict: '{sold}! got it? 👀'
+  - src: fresh2/19
+    verdict: '{sold}! and now? 👀'
+  - src: fresh1/9
+    cut: *id001
+    verdict: '{sold}! one more 👀'
+  - src: fresh2/18
+  end: '{sold}! 🏁
+
+    how many did you get? 👇'
+  title: 'Guess the price: LEVEL 1 🟢 4 Pokémon cards'
+  caption: Four cards. Be honest in the comments 👇
+  why: 'A quiz: the viewer says a number before the hammer and stays to see whether it was right'
+  music:
+    genre: pulse
+    seed: 144
+- id: pokemon-guess-level-2
+  form: test
+  headline:
+  - 'Guess the price: *level 2* 🟡'
+  - say it before the hammer
+  cards:
+  - src: fresh2/2
+    verdict: '{sold}! got it? 👀'
+  - src: fresh1/6
+    verdict: '{sold}! and now? 👀'
+  - src: fresh2/8
+    verdict: '{sold}! one more 👀'
+  - src: fresh1/4
+  end: '{sold}! 🏁
+
+    how many did you get? 👇'
+  title: 'Guess the price: LEVEL 2 🟡 4 Pokémon cards'
+  caption: It gets harder. How many out of 4? 👇
+  why: 'A quiz: the viewer says a number before the hammer and stays to see whether it was right'
+  music:
+    genre: pulse
+    seed: 145
+- id: pokemon-guess-level-3
+  form: test
+  headline:
+  - 'Guess the price: *level 3* 🟠'
+  - say it before the hammer
+  cards:
+  - src: fresh1/13
+    verdict: '{sold}! got it? 👀'
+  - src: fresh1/11
+    verdict: '{sold}! and now? 👀'
+  - src: fresh2/12
+    verdict: '{sold}! one more 👀'
+  - src: fresh2/4
+    cut: *id004
+  end: '{sold}! 🏁
+
+    how many did you get? 👇'
+  title: 'Guess the price: LEVEL 3 🟠 4 Pokémon cards'
+  caption: Now it gets expensive. How many out of 4? 👇
+  why: 'A quiz: the viewer says a number before the hammer and stays to see whether it was right'
+  music:
+    genre: pulse
+    seed: 146
+- id: pokemon-guess-level-4
+  form: test
+  headline:
+  - 'Guess the price: *level 4* 🔴'
+  - say it before the hammer
+  cards:
+  - src: fresh1/1
+    verdict: '{sold}! got it? 👀'
+  - src: fresh2/7
+    verdict: '{sold}! and now? 👀'
+  - src: fresh2/11
+    verdict: '{sold}! one more 👀'
+  - src: fresh2/10
+  end: '{sold}! 🏁
+
+    how many did you get? 👇'
+  title: 'Guess the price: LEVEL 4 🔴 4 Pokémon cards'
+  caption: Nobody gets all 4. Or do you? 👇
+  why: 'A quiz: the viewer says a number before the hammer and stays to see whether it was right'
+  music:
+    genre: pulse
+    seed: 147
+- id: pokemon-one-or-five
+  form: total
+  headline:
+  - One Charizard for *$940*
+  - or ALL 5 of these? 🤔
+  cards:
+  - src: fresh2/2
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh1/6
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh2/17
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh2/18
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh2/8
+  end: '{total} for all 5 🤯
+
+    which side? 👇'
+  title: One Charizard for $940 or ALL 5 of these? 🤔
+  caption: One big card or a small collection? 👇
+  why: The sum climbs with every hammer, nobody leaves before the last one
+  music:
+    genre: phonk
+    seed: 148
+  box: total so far
+- id: pokemon-you-have-500
+  form: total
+  headline:
+  - You have *$500* 💰
+  - would you take these 5?
+  cards:
+  - src: fresh2/5
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh2/19
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh2/6
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh1/9
+    cut: *id001
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh1/4
+  end: '{total} 💰
+
+    yes or no? 👇'
+  title: You have $500. Would you take THESE 5 cards? 💰
+  caption: Or something else for the same money? 👇
+  why: The sum climbs with every hammer, nobody leaves before the last one
+  music:
+    genre: phonk
+    seed: 149
+  box: total so far
+- id: pokemon-three-cards-bank
+  form: total
+  headline:
+  - '*3 cards* vs my bank account 😭'
+  - watch the total
+  cards:
+  - src: fresh2/11
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh1/3
+    cut: *id003
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh2/10
+  end: '{total} 💀
+
+    who has this money? 👇'
+  title: 3 Pokémon cards vs my bank account 😭
+  caption: Three hammers, one sum. Which one would you drop? 👇
+  why: The sum climbs with every hammer, nobody leaves before the last one
+  music:
+    genre: phonk
+    seed: 150
+  box: total so far
+- id: pokemon-cheap-adds-up
+  form: total
+  headline:
+  - 5 *cheap* cards in a row
+  - it adds up fast 😭
+  cards:
+  - src: fresh2/20
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh2/5
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh2/19
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh2/6
+    verdict: '{card}: +{sold} 🔨'
+  - src: fresh1/7
+  end: '{total} 😭
+
+    cheap, they said 👇'
+  title: 5 CHEAP cards in a row 😭 it adds up fast
+  caption: How it starts, and how it ends 👇
+  why: The sum climbs with every hammer, nobody leaves before the last one
+  music:
+    genre: phonk
+    seed: 151
+  box: total so far
+- id: pokemon-gengar-fan
+  form: total
+  headline:
+  - What does a *Gengar fan* pay? 👻
+  - 2 cards. watch the total
+  cards:
+  - src: fresh1/1
+    verdict: '{card}: +{sold} 🔨'
+    cut:
+    - - 0
+      - 41.2
+      - 13
+    - - 41.2
+      - 43.6
+  - src: fresh2/10
+    cut:
+    - - 3.25
+      - 57.6
+      - 16
+    - - 57.6
+      - 61.3
+  end: '{total} 👻
+
+    biggest fans? 👇'
+  title: What does a GENGAR FAN pay? 👻
+  caption: Two cards, two hammers. Which fans pay more? 👇
+  why: The sum climbs with every hammer, nobody leaves before the last one
+  music:
+    genre: phonk
+    seed: 152
+  box: total so far
+- id: pokemon-two-eevee
+  form: total
+  headline:
+  - 2 cards. *both were Eevee* once
+  - guess the total first 🌿
+  cards:
+  - src: fresh2/12
+    verdict: '{card}: +{sold} 🔨'
+    cut:
+    - - 12.25
+      - 61.6
+      - 14
+    - - 61.6
+      - 64.0
+  - src: fresh2/11
+    cut:
+    - - 0
+      - 125.1
+      - 35
+    - - 125.1
+      - 128.8
+  end: '{total} 🤯
+
+    who guessed it? 👇'
+  title: 2 cards, both were EEVEE once 🌿 guess the total
+  caption: Leafeon and Glaceon. Which one first? 👇
+  why: The sum climbs with every hammer, nobody leaves before the last one
+  music:
+    genre: phonk
+    seed: 153
+  box: total so far

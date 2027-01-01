@@ -50,7 +50,7 @@ hourly tick via cron-job.org) + Mac helper (scripts/mac_helper.py: produce, post
 state/health.json, docs/engine-wishlist.md and the "Open follow-ups" in HANDOFF.md.
 
 Test before you push: `.venv/bin/python scripts/health.py --local`, `scripts/post_next.py --dry-run`,
-`scripts/produce.py --dry-run`, and every file in `tests/` (`test_way_out.py` with the Python named in config/pipeline.yaml). Python: .venv/bin/python. gh CLI is logged in.
+`scripts/produce.py --dry-run`, and every file in `tests/`: `tests/run_all.sh` runs them all at once (push only when it ends with `, 0 failed`). Python: .venv/bin/python. gh CLI is logged in.
 
 ## Making a clipping reel (since 31 Dec 2026)
 One small order file makes one reel: `campaigns/<campaign>/reels/ID.yaml`. Form and examples: the text at the top of `scripts/recipe_reel.py`. What wins right now in each campaign: `state/format_study.json` and `state/account_study.md` (new every day). Use the Python named in `config/pipeline.yaml`.
@@ -60,7 +60,8 @@ One small order file makes one reel: `campaigns/<campaign>/reels/ID.yaml`. Form 
   2. Write the idea into `price_reels.yaml` (which cards, which cuts, headline). `python scripts/price_orders.py pokemon-clipping ID` makes the order. No number is typed by hand.
   3. `python scripts/recipe_reel.py campaigns/pokemon-clipping/reels/ID.yaml` builds the film. It stops when a swear word would be heard.
 - Look before it goes out. The very first picture shows the card or the house, not a card back, a banner or a price table. The headline is true for every card in the film ("double" means at least twice). No music from the seller's room, no rude chat line, text covers no card and no app window, about -14 LUFS.
-- Then `python scripts/owner_yes.py add ID ID ...`: uploads the films and puts them into the line. The order of the line is the order of posting. Commit and push `state/post_queue.json` with `bash scripts/push.sh`.
+- Look at every film: `scripts/look_reels.sh OUT ID ID ...` makes one picture of up to 14 films and measures the loudness. Wrong: an empty square instead of an emoji, a cut-off face, a card back or banner as the first picture, a claim the brand never made.
+- Then `python scripts/line_up.py ID ID ...`: uploads the films, puts them into the line and checks that each one is complete on GitHub. The order of the line is the order of posting; any free channel of the campaign takes the next one. Drafts-first brands: the reel goes to the brand by itself. Commit and push `state/post_queue.json` with `bash scripts/push.sh`.
 
 ## Self-heal rule (owner, 2026-12-10)
 Any failure class must be fixed at the root AND guarded in the same pass (independent watchdog outside GitHub Actions, one deduped mail per 12 h). On a failed run with no logs, read the check-run annotations first (billing/limits). The repo is public so Actions minutes are free; never make it private again without a replacement.

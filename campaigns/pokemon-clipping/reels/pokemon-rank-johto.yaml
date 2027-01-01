@@ -1,0 +1,110 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rank-johto
+campaign: pokemon-clipping
+title: 'RANKING Johto cards: 1 and 2 are only $20 apart 😳 #Shorts'
+caption: 'Best region for cards? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'The ranking form wins in this niche: nobody leaves before number 1'
+headline:
+- RANKING *Johto* cards
+- 1 and 2 are only $20 apart 😳
+head_until: 9.4
+shots:
+- src: fresh2/6
+  in: 37.5
+  out: 46.3
+  speed: 4.63
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/6
+  in: 46.3
+  out: 47.8
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/7
+  in: 26
+  out: 115.8
+  speed: 47.26
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/7
+  in: 115.8
+  out: 117.3
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/1
+  in: 22.5
+  out: 74.8
+  speed: 27.53
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/1
+  in: 74.8
+  out: 78.1
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 9.4
+  until: 12.0
+  text: '$870 🏆
+
+    Johto = best region? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 3
+    name: app $7.47
+    steps:
+    - - 0.0
+      - $1
+    - - 0.76
+      - $21
+    - - 0.97
+      - $51
+    - - 1.46
+      - $55
+  - n: 2
+    name: app $325
+    steps:
+    - - 3.55
+      - $610
+    - - 3.79
+      - $630
+    - - 4.67
+      - $810
+    - - 4.87
+      - $830
+    - - 5.08
+      - $850
+  - n: 1
+    name: app $345
+    steps:
+    - - 6.8
+      - $390
+    - - 7.9
+      - $840
+    - - 8.33
+      - $870
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 6.0
+  seed: 135

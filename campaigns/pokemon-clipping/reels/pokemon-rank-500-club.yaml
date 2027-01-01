@@ -1,0 +1,158 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rank-500-club
+campaign: pokemon-clipping
+title: 'The $500 CLUB 💸 would you know these cards? #Shorts'
+caption: 'Every one of them sold for more than $500. Do you own one? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'The ranking form wins in this niche: nobody leaves before number 1'
+headline:
+- The *$500 club* 💸
+- would you know these cards?
+head_until: 16.53
+shots:
+- src: fresh1/5
+  in: 10
+  out: 37.8
+  speed: 14.63
+  sync: true
+  y: 0.62
+- src: fresh1/5
+  in: 37.8
+  out: 39.3
+  sync: true
+  y: 0.62
+- src: fresh2/12
+  in: 19.75
+  out: 62.05
+  speed: 22.26
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/12
+  in: 62.05
+  out: 63.55
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/4
+  in: 2
+  out: 94
+  speed: 45
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/4
+  in: 148.2
+  out: 149.9
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/9
+  in: 14.75
+  out: 58.55
+  speed: 23.05
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/9
+  in: 58.55
+  out: 60.05
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/7
+  in: 26
+  out: 115.8
+  speed: 47.26
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/7
+  in: 115.8
+  out: 119.1
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 16.53
+  until: 19.133333333333333
+  text: 'how many did
+
+    you know? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 5
+    name: app $185
+    steps:
+    - - 0.0
+      - $516
+    - - 0.44
+      - $526
+    - - 0.82
+      - $536
+    - - 1.42
+      - $566
+  - n: 4
+    name: app $538
+    steps:
+    - - 3.85
+      - $510
+    - - 4.34
+      - $540
+    - - 4.84
+      - $570
+  - n: 3
+    name: app $445
+    steps:
+    - - 7.17
+      - $565
+    - - 7.4
+      - $600
+    - - 8.21
+      - $630
+    - - 8.8
+      - $650
+  - n: 2
+    name: app $477
+    steps:
+    - - 11.25
+      - $675
+    - - 11.46
+      - $685
+    - - 11.81
+      - $700
+    - - 12.0
+      - $710
+  - n: 1
+    name: app $325
+    steps:
+    - - 14.09
+      - $610
+    - - 14.32
+      - $630
+    - - 15.21
+      - $810
+    - - 15.4
+      - $830
+    - - 15.62
+      - $850
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 13.13
+  seed: 139

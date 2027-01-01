@@ -1,0 +1,129 @@
+id: harley-watch-the-drummer
+campaign: harley-cameron
+title: 'Everybody looks at her. Now watch the DRUMMER 🥁 #HarleyCameron #Shorts'
+caption: 'Drummers always have the most fun. 👇
+
+
+  #HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert'
+why: another part of the show with a question wrestling and rock fans answer; her live sound only
+headline:
+- Everybody looks at her
+- but watch the *DRUMMER* 🥁
+head_until: 13.11
+shots:
+- src: show-a
+  in: 6.39
+  out: 7.69
+  zoom: 2.0
+  x: 1
+  y: 0.5
+  sync: true
+- src: show-a
+  in: 0
+  out: 2.25
+  zoom: 1.5
+  x: 0
+  y: 0.55
+  sync: true
+- src: show-a
+  in: 2.25
+  out: 3.94
+  zoom: 1.5
+  x: 0
+  y: 0.55
+  sync: true
+- src: show-a
+  in: 3.94
+  out: 5.17
+  zoom: 1.0
+  x: 0.5
+  y: 0
+  sync: true
+- src: show-a
+  in: 5.17
+  out: 6.39
+  zoom: 1.6
+  x: 1
+  y: 0.42
+  sync: true
+- src: show-a
+  in: 6.39
+  out: 7.62
+  zoom: 1.6
+  x: 1
+  y: 0.42
+  sync: true
+- src: show-a
+  in: 7.62
+  out: 8.67
+  zoom: 1.6
+  x: 1
+  y: 0.42
+  sync: true
+- src: show-a
+  in: 8.67
+  out: 9.59
+  zoom: 1.6
+  x: 1
+  y: 0.42
+  sync: true
+- src: show-a
+  in: 9.59
+  out: 10.19
+  zoom: 1.6
+  x: 0.37
+  y: 0.6
+  sync: true
+- src: show-a
+  in: 10.19
+  out: 11.28
+  zoom: 1.0
+  x: 0.5
+  y: 0
+  sync: true
+- src: show-a
+  in: 11.28
+  out: 12.5
+  zoom: 1.35
+  x: 0.67
+  y: 0.65
+  sync: true
+- src: show-a
+  in: 12.5
+  out: 13.89
+  zoom: 1.0
+  x: 0.5
+  y: 0
+  sync: true
+- src: show-a
+  in: 13.89
+  out: 15.0
+  zoom: 1.5
+  x: 0.08
+  y: 0.6
+  sync: true
+- src: show-a
+  in: 15.0
+  out: 16.01
+  zoom: 1.0
+  x: 0.5
+  y: 0
+  sync: true
+voice:
+- src: show-a
+  in: 6.39
+  out: 7.69
+  at: 0
+  mute_words: true
+- src: show-a
+  in: 0
+  out: 16.01
+  at: 1.3
+  mute_words: true
+notes:
+- at: 13.11
+  until: 17.31
+  text: did you see it? 👇
+  size: 84
+  y: 250
+  fx: pop

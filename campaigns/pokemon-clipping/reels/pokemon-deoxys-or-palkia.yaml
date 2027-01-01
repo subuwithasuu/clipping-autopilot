@@ -1,0 +1,83 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-deoxys-or-palkia
+campaign: pokemon-clipping
+title: 'Deoxys or Palkia? $30 decides it 👀 #Shorts'
+caption: 'So close. Your pick? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+headline:
+- '*Deoxys* or *Palkia*?'
+- $30 decides it 👀
+head_until: 10.6
+shots:
+- src: fresh1/4
+  in: 0
+  out: 21.05
+  speed: 5.26
+  sync: true
+  y: 0.62
+- src: fresh1/4
+  in: 21.05
+  out: 22.95
+  sync: true
+  y: 0.62
+- src: fresh1/13
+  in: 0
+  out: 55.3
+  speed: 13.82
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/13
+  in: 55.3
+  out: 58.6
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 10.6
+  until: 13.2
+  text: 'Palkia 🌀 by $30
+
+    did you get it? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Deoxys
+    steps:
+    - - 0.0
+      - $225
+    - - 1.38
+      - $235
+    - - 2.14
+      - $245
+  - name: Palkia
+    steps:
+    - - 5.99
+      - $215
+    - - 6.32
+      - $225
+    - - 6.97
+      - $235
+    - - 7.29
+      - $240
+    - - 7.96
+      - $255
+    - - 8.61
+      - $265
+    - - 9.14
+      - $275
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 128

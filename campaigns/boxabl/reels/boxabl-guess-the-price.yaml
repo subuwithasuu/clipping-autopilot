@@ -1,0 +1,83 @@
+id: boxabl-guess-the-price
+campaign: boxabl
+title: 'Guess the PRICE of this house 💸 A, B or C? @BOXABL #Shorts'
+caption: 'A, B or C? Be honest 👇 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: A price quiz, and the answer surprises
+tall: 1400
+headline:
+- Guess the *PRICE*
+- of this house 💸
+head_y: 215
+shots:
+- src: 9ThVUNGj3To
+  in: 288.3
+  out: 290.7
+  x: 0.5
+- src: 0Cdqs2Q1Vis
+  in: 80.7
+  out: 81.9
+  x: 0.85
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 85.0
+  out: 86.2
+  x: 0.5
+- src: 0Cdqs2Q1Vis
+  in: 539.6
+  out: 540.8
+  x: 0.6
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 417.5
+  out: 418.7
+  x: 0.4
+- src: 8JMrfSFQdpo
+  in: 657.8
+  out: 661.4
+  x: 0.59
+  speed: 1.5
+  noise: 0.3
+  fx: whoosh
+- src: 8JMrfSFQdpo
+  in: 32.6
+  out: 34.7
+  x: 0.32
+  noise: 0.3
+  fx: impact
+- src: 8JMrfSFQdpo
+  in: 651.8
+  out: 653.8
+  x: 0.68
+  noise: 0.3
+  fx: whoosh
+- src: 0Cdqs2Q1Vis
+  in: 4.2
+  out: 6.6
+  x: 0.5
+notes:
+- at: 0.1
+  until: 2.4
+  text: A) $500,000
+- at: 2.4
+  until: 4.8
+  text: B) $250,000
+- at: 4.8
+  until: 7.2
+  text: C) $50,000
+- at: 7.2
+  until: 9.6
+  text: say it now ⏱️
+- at: 9.6
+  until: 13.7
+  text: $50,000 🤯
+- at: 13.7
+  text: Elon Musk bought one 👇
+  size: 72
+music:
+  genre: suspense
+  seed: 217
+  turn: 9.6
+  gain: 1.0

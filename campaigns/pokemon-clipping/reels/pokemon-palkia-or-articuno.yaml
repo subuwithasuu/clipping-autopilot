@@ -1,0 +1,81 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-palkia-or-articuno
+campaign: pokemon-clipping
+title: 'Palkia or Articuno? Both sold UNDER the app price 😳 #Shorts'
+caption: 'Two legendaries, two good deals? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+headline:
+- '*Palkia* or *Articuno*?'
+- both sold under the app price 😳
+head_until: 10.6
+shots:
+- src: fresh1/13
+  in: 0
+  out: 55.3
+  speed: 13.82
+  sync: true
+  y: 0.62
+- src: fresh1/13
+  in: 55.3
+  out: 57.2
+  sync: true
+  y: 0.62
+- src: fresh1/11
+  in: 0
+  out: 13.55
+  speed: 3.39
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/11
+  in: 13.55
+  out: 16.85
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 10.6
+  until: 13.2
+  text: 'Articuno ❄️ $350
+
+    steal or not? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Palkia
+    steps:
+    - - 0.09
+      - $215
+    - - 0.42
+      - $225
+    - - 1.07
+      - $235
+    - - 1.39
+      - $240
+    - - 2.06
+      - $255
+    - - 2.71
+      - $265
+    - - 3.24
+      - $275
+  - name: Articuno
+    steps:
+    - - 5.9
+      - $320
+    - - 6.93
+      - $350
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 121

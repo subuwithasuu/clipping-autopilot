@@ -1,0 +1,147 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-guess-level-4
+campaign: pokemon-clipping
+title: 'Guess the price: LEVEL 4 🔴 4 Pokémon cards #Shorts'
+caption: 'Nobody gets all 4. Or do you? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'A quiz: the viewer says a number before the hammer and stays to see whether it was right'
+headline:
+- 'Guess the price: *level 4* 🔴'
+- say it before the hammer
+head_until: 2.6
+shots:
+- src: fresh1/1
+  in: 0
+  out: 41.55
+  speed: 21.87
+  sync: true
+  y: 0.62
+- src: fresh1/1
+  in: 41.55
+  out: 43.45
+  sync: true
+  y: 0.62
+- src: fresh2/7
+  in: 26
+  out: 115.8
+  speed: 47.26
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/7
+  in: 115.8
+  out: 117.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/11
+  in: 23.25
+  out: 125.55
+  speed: 53.84
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/11
+  in: 125.55
+  out: 127.45
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/10
+  in: 8
+  out: 58.05
+  speed: 26.34
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/10
+  in: 58.05
+  out: 61.35
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 2.6
+  until: 6.4
+  text: $761! got it? 👀
+  fx: ding
+- y: 148
+  size: 86
+  at: 6.4
+  until: 10.2
+  text: $850! and now? 👀
+  fx: ding
+- y: 148
+  size: 86
+  at: 10.2
+  until: 14.0
+  text: $903! one more 👀
+  fx: ding
+- y: 148
+  size: 86
+  at: 14.0
+  until: 16.6
+  text: '$1,100! 🏁
+
+    how many did you get? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 1
+    name: app $680
+    steps:
+    - - 0.0
+      - $660
+    - - 0.63
+      - $690
+    - - 0.98
+      - $741
+    - - 1.41
+      - $761
+  - n: 2
+    name: app $325
+    steps:
+    - - 3.95
+      - $610
+    - - 4.19
+      - $630
+    - - 5.07
+      - $810
+    - - 5.27
+      - $830
+    - - 5.48
+      - $850
+  - n: 3
+    name: app $200
+    steps:
+    - - 9.31
+      - $903
+  - n: 4
+    name: app $725
+    steps:
+    - - 11.7
+      - $990
+    - - 12.09
+      - $1,010
+    - - 12.52
+      - $1,050
+    - - 12.91
+      - $1,100
+music:
+  genre: pulse
+  gain: 0.8
+  turn: 10.2
+  seed: 147

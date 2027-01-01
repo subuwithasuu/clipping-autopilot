@@ -1,0 +1,123 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rank-scary
+campaign: pokemon-clipping
+title: 'RANKING the SCARY Pokémon 👻 fear has a price #Shorts'
+caption: 'Which one scared you as a kid? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'The ranking form wins in this niche: nobody leaves before number 1'
+headline:
+- RANKING the *scary* ones 👻
+- fear has a price
+head_until: 11.9
+shots:
+- src: fresh1/1
+  in: 0
+  out: 41.55
+  speed: 21.87
+  sync: true
+  y: 0.62
+- src: fresh1/1
+  in: 41.55
+  out: 43.05
+  sync: true
+  y: 0.62
+- src: fresh2/1
+  in: 22.5
+  out: 74.8
+  speed: 27.53
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/1
+  in: 74.8
+  out: 76.3
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh1/3
+  in: 7.5
+  out: 9.5
+  speed: 2
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/3
+  in: 10.1
+  out: 11.6
+  sync: true
+  y: 0.62
+- src: fresh2/10
+  in: 8
+  out: 58.05
+  speed: 26.34
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/10
+  in: 58.05
+  out: 61.35
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 11.9
+  until: 14.5
+  text: 'would you sleep
+
+    next to it? 😭 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 4
+    name: app $680
+    steps:
+    - - 0.0
+      - $660
+    - - 0.63
+      - $690
+    - - 0.98
+      - $741
+    - - 1.41
+      - $761
+  - n: 3
+    name: app $345
+    steps:
+    - - 3.4
+      - $390
+    - - 4.5
+      - $840
+    - - 4.93
+      - $870
+  - n: 2
+    name: app $4,954
+    steps:
+    - - 6.8
+      - $940
+  - n: 1
+    name: app $725
+    steps:
+    - - 9.6
+      - $990
+    - - 9.99
+      - $1,010
+    - - 10.42
+      - $1,050
+    - - 10.81
+      - $1,100
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 8.45
+  seed: 142

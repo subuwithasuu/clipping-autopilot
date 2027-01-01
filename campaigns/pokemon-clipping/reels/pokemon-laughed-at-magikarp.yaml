@@ -1,0 +1,67 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-laughed-at-magikarp
+campaign: pokemon-clipping
+title: 'They laughed at Magikarp 😭 now watch this #Shorts'
+caption: 'The app says $445. The fish says $650. Would you pay that? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- They laughed at *Magikarp*
+- now watch this auction 😭
+head_until: 10.3
+shots:
+- src: fresh2/4
+  in: 14
+  out: 94
+  speed: 8.9
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/4
+  in: 147.45
+  out: 151.25
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.3
+  until: 12.8
+  text: 'SOLD for $650 🐟
+
+    who is laughing now? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $445
+  - name: they bid
+    steps:
+    - - 0.0
+      - $510
+    - - 0.51
+      - $565
+    - - 1.69
+      - $600
+    - - 5.39
+      - $610
+    - - 5.76
+      - $630
+    - - 8.76
+      - $650
+music:
+  genre: epic
+  gain: 0.8
+  turn: 8.76
+  seed: 102

@@ -1,0 +1,93 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-scizor-or-tyranitar
+campaign: pokemon-clipping
+title: 'Scizor or Tyranitar? Only $20 between them 😳 #Shorts'
+caption: 'Two cards from $1 up, $870 at the end. Your pick? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'Two names everybody knows: the viewer picks a side in one second and waits for the answer'
+headline:
+- '*Scizor* or *Tyranitar*?'
+- only $20 between them 😳
+head_until: 10.6
+shots:
+- src: fresh2/7
+  in: 9
+  out: 115.8
+  speed: 26.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/7
+  in: 115.8
+  out: 117.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/1
+  in: 0
+  out: 74.8
+  speed: 18.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/1
+  in: 74.8
+  out: 78.1
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.6
+  until: 13.2
+  text: 'Tyranitar. by $20 🤏
+
+    which one is yours? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Scizor
+    steps:
+    - - 0.91
+      - $610
+    - - 1.33
+      - $630
+    - - 1.82
+      - $650
+    - - 2.21
+      - $680
+    - - 2.89
+      - $810
+    - - 3.24
+      - $830
+    - - 3.61
+      - $850
+  - name: Tyranitar
+    steps:
+    - - 6.11
+      - $125
+    - - 6.37
+      - $300
+    - - 7.1
+      - $390
+    - - 8.25
+      - $800
+    - - 8.72
+      - $840
+    - - 9.35
+      - $870
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 116

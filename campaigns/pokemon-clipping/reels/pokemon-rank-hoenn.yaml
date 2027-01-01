@@ -1,0 +1,124 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-rank-hoenn
+campaign: pokemon-clipping
+title: 'RANKING Hoenn cards from cheap to crazy 🏝️ #Shorts'
+caption: 'Live auctions, real bids. Best region? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: 'The ranking form wins in this niche: nobody leaves before number 1'
+headline:
+- RANKING *Hoenn* cards 🏝️
+- from cheap to crazy
+head_until: 15.87
+shots:
+- src: fresh1/7
+  in: 10.25
+  out: 18.05
+  speed: 4.11
+  sync: true
+  y: 0.62
+- src: fresh1/7
+  in: 18.05
+  out: 19.55
+  sync: true
+  y: 0.62
+- src: fresh1/9
+  in: 2.5
+  out: 5.55
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/6
+  in: 0
+  out: 6.3
+  speed: 3.32
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/6
+  in: 6.3
+  out: 7.8
+  sync: true
+  y: 0.62
+- src: fresh1/4
+  in: 0
+  out: 21.05
+  speed: 11.08
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/4
+  in: 21.05
+  out: 22.55
+  sync: true
+  y: 0.62
+- src: fresh1/5
+  in: 10
+  out: 37.8
+  speed: 14.63
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/5
+  in: 37.8
+  out: 41.1
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 15.87
+  until: 18.466666666666665
+  text: 'your favourite
+
+    from Hoenn? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 5
+    name: app $67.16
+    steps:
+    - - 0.0
+      - $65
+  - n: 4
+    name: app $41.98
+    steps:
+    - - 3.4
+      - $83
+  - n: 3
+    name: app $80.25
+    steps:
+    - - 6.47
+      - $137
+  - n: 2
+    name: app $243
+    steps:
+    - - 9.87
+      - $225
+    - - 10.52
+      - $235
+    - - 10.88
+      - $245
+  - n: 1
+    name: app $185
+    steps:
+    - - 13.27
+      - $516
+    - - 13.71
+      - $526
+    - - 14.09
+      - $536
+    - - 14.68
+      - $566
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 12.47
+  seed: 133

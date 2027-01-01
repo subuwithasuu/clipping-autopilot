@@ -1,0 +1,85 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-leafeon-bids
+campaign: pokemon-clipping
+title: '38 bids for ONE Pokémon card 😤 #Shorts'
+caption: 'The app said $200. They did not care. Worth it? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- '*38 bids* for ONE card 😤'
+- the app said $200
+head_until: 10.3
+shots:
+- src: fresh2/11
+  in: 21.5
+  out: 124.95
+  speed: 11.5
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/11
+  in: 124.95
+  out: 128.75
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.3
+  until: 12.8
+  text: 'SOLD for $903 🌿
+
+    38 bids later 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $200
+  - name: they bid
+    steps:
+    - - 0.28
+      - $550
+    - - 0.63
+      - $590
+    - - 1.83
+      - $722
+    - - 2.04
+      - $732
+    - - 2.24
+      - $742
+    - - 2.46
+      - $752
+    - - 3.13
+      - $772
+    - - 3.87
+      - $792
+    - - 4.13
+      - $802
+    - - 4.87
+      - $822
+    - - 5.37
+      - $832
+    - - 6.09
+      - $852
+    - - 6.85
+      - $873
+    - - 7.43
+      - $883
+    - - 8.17
+      - $903
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 8.17
+  seed: 103

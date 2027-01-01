@@ -1,0 +1,110 @@
+id: harley-did-you-know
+campaign: harley-cameron
+title: 'Wrestling fans, did you know she has a BAND? 😳 #HarleyCameron #Shorts'
+caption: 'Harley Cameron and the Wrath. Did you know? 👇
+
+
+  #HarleyCameron #wrestling #aew #rock #livemusic #wrestler #concert'
+why: another part of the show with a question wrestling and rock fans answer; her live sound only
+headline:
+- Wrestling fans, *did you know?*
+- she has a BAND 😳
+head_until: 12.45
+tall: 1350
+head_y: 205
+shots:
+- src: show-a
+  in: 7.62
+  out: 8.67
+  zoom: 1.9
+  x: 0.46
+  y: 0.53
+  sync: true
+- src: show-b
+  in: 0.1
+  out: 2.2
+  zoom: 1
+  x: 0.8
+  y: 0
+  sync: true
+- src: show-b
+  in: 2.2
+  out: 4.3
+  zoom: 1.15
+  x: 0.57
+  y: 0.5
+  sync: true
+- src: show-b
+  in: 4.3
+  out: 6.5
+  zoom: 1
+  x: 0.57
+  y: 0
+  sync: true
+- src: show-b
+  in: 6.5
+  out: 8.6
+  zoom: 1.15
+  x: 0.72
+  y: 0.4
+  sync: true
+- src: show-b
+  in: 8.6
+  out: 10
+  zoom: 1
+  x: 0.62
+  y: 0
+  sync: true
+- src: show-b
+  in: 10
+  out: 11
+  zoom: 1
+  x: 0.35
+  y: 0
+  sync: true
+- src: show-b
+  in: 11
+  out: 12.2
+  zoom: 1
+  x: 0.295
+  y: 0
+  sync: true
+- src: show-b
+  in: 12.2
+  out: 13.3
+  zoom: 1.2
+  x: 0.243
+  y: 0.16
+  sync: true
+- src: show-b
+  in: 13.3
+  out: 14.5
+  zoom: 1
+  x: 0.295
+  y: 0
+  sync: true
+- src: show-b
+  in: 14.5
+  out: 15.7
+  zoom: 1
+  x: 0.45
+  y: 0
+  sync: true
+voice:
+- src: show-a
+  in: 7.62
+  out: 8.67
+  at: 0
+  mute_words: true
+- src: show-b
+  in: 0.1
+  out: 15.7
+  at: 1.05
+  mute_words: true
+notes:
+- at: 12.45
+  until: 16.65
+  text: since when did you know? 👇
+  size: 84
+  y: 1360
+  fx: pop

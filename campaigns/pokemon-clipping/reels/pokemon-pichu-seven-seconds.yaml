@@ -1,0 +1,64 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-pichu-seven-seconds
+campaign: pokemon-clipping
+title: 'From $1 to HOW MUCH? ⚡ this takes 7 seconds #Shorts'
+caption: 'Tiny card, fast fingers. Would you have been quick enough? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: One number climbs, and nobody knows where it stops
+headline:
+- $1 to *HOW MUCH?* ⚡
+- this takes 7 seconds
+head_until: 9.5
+shots:
+- src: fresh2/6
+  in: 37.5
+  out: 45.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/6
+  in: 45.7
+  out: 49.5
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 9.5
+  until: 12.0
+  text: 'SOLD for $55 ⚡
+
+    the app said $7.47 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $7.47
+  - name: they bid
+    steps:
+    - - 0.0
+      - $1
+    - - 3.0
+      - $15
+    - - 3.5
+      - $21
+    - - 4.5
+      - $51
+    - - 6.75
+      - $55
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 6.75
+  seed: 107
