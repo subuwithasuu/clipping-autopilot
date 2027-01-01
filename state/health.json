@@ -1,14 +1,35 @@
 {
- "checked": "2027-01-01T06:42+00:00",
+ "checked": "2027-01-01T13:01+00:00",
  "where": "github",
  "ok": false,
  "issues": [
+  {
+   "id": "llm-exhausted",
+   "who": "you",
+   "title": "Every free AI provider is out of quota",
+   "detail": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}",
+   "fix": "Wait for the daily quota reset, or add another free key (scripts/owner_setup.zsh)"
+  },
   {
    "id": "metrics-errors",
    "who": "auto",
    "title": "9 views lookups failed",
    "detail": "[{\"platform\": \"instagram\", \"clip_id\": \"parrot_draft_1a6f499c\", \"error\": \"post not found on our Instagram account\"}, {\"platform\": \"instagram\", \"clip_id\": \"parrot_draft_aea78059\", \"error\": \"post not found on our Instagram account\"}, {\"platform\": \"instagram\", \"clip_id\": \"parrot_draft_3a81a975\", \"error\"",
    "fix": "Check scripts/metrics.py against the API error"
+  },
+  {
+   "id": "scout-stale",
+   "who": "you",
+   "title": "Campaign scout has not produced a ranking for over 36 hours",
+   "detail": "newest ranking is 37 h old: Mac `cr_helper.py discover` is failing (login expired / selector change?)",
+   "fix": "Run `.venv/bin/python scripts/cr_helper.py discover` in the Mac window and read the error; log in to Content Rewards if asked"
+  },
+  {
+   "id": "unsubmitted-links",
+   "who": "auto",
+   "title": "1 post(s) of the last 3 days earn nothing: Content Rewards never got their link",
+   "detail": "parrot-finance/parrot-68aa6ef0 instagram (never queued for submit)",
+   "fix": "Too late for these: the site takes a link for 30 minutes only. Post with scripts/channels.py, ig_channels.py or post_next.py, they hand it in at once. Where the brand wants drafts first, the draft must cover the page that posts"
   }
  ]
 }
