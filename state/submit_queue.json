@@ -420,5 +420,24 @@
    "youtube": "ok"
   },
   "handed_in_at": "2027-01-01T12:33:12+00:00"
+ },
+ {
+  "id": "boxabl-studio-12_yt",
+  "campaign": "boxabl",
+  "hook": "FULL KITCHEN HIDDEN INSIDE A TINY BOX",
+  "caption": "Folded it is only 8.5 feet wide, so it travels on a normal trailer. What would you put in yours? @boxabl",
+  "links": {
+   "youtube": "https://www.youtube.com/shorts/lj2blyP8KyY"
+  },
+  "posted_at": "2027-01-01T13:00:28Z",
+  "status": "done",
+  "pages": [
+   "scalemindsetdaily",
+   "scale-mindset-daily"
+  ],
+  "submitted": {
+   "youtube": "ok"
+  },
+  "handed_in_at": "2027-01-01T13:00:59+00:00"
  }
 ]
