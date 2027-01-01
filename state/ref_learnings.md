@@ -1,15 +1,3 @@
-- [sound] (ref-NASLQiCebz4) music: Upbeat quirky instrumental background track; sfx: Wooden creaks and mechanical clanks; voice: Clear energetic Hindi voiceover narration
-- [craft] (ref-NASLQiCebz4) material Wooden toy and claymation aesthetic; lighting Warm directional studio lighting with soft shadows; stop-motion Slight jitter on puppet movements; depth Shallow depth of field focusing on mechanism
-- [hook] (ref-boia8EwHP-U) formula curiosity_gap: A man mocks a firefighter in front of a station while flames glow nearby. (Instantly establishes conflict and unlikeable protagonist.)
-- [psychology] (ref-boia8EwHP-U) trigger Schadenfreude and instant karma; curiosity gap When will the arrogant neighbor face consequences?; open loop Will the arrogant man learn his lesson before it's too late?; payoff At the final second when karma strikes; retention Fast visual escalation of the fire crisis; shareable because Satisfying instant karma narrative
-- [script] (ref-boia8EwHP-U) hook > mockery > escalation > crisis > karma payoff
-- [animation] (ref-boia8EwHP-U) easing: ['power2.inOut', 'bounce.out']; speed_ramps: Constant medium pace with fast impact punches; transitions: Hard cuts and vertical pans; kinetic_type: Comic speech bubbles popping in
-- [graphics] (ref-boia8EwHP-U) layout: Vertical stacked apartment cutaway view; type_treatment: Bold white sans-serif in black speech bubbles; palette_mood: Dark moody blue contrasted with intense fiery orange; camera Vertical tracking shots and quick vertical pans; captions Comic-style speech bubbles with high contrast text
-- [sound] (ref-boia8EwHP-U) music: Suspenseful building tension drone; sfx: Crackle of fire, comedic laugh, heavy footsteps; voice: Narrator voiceover with dramatic storytelling cadence
-- [hook] (ref-63gtrsGQRzU) formula curiosity_gap: animated countryballs clashing with swords and dramatic sound effects (instant action grabs attention)
-- [psychology] (ref-63gtrsGQRzU) trigger nostalgia; curiosity gap who will win; open loop battle outcome; payoff rapid cuts; retention constant motion; shareable because relatable history humor
-- [script] (ref-63gtrsGQRzU) hook > action > escalation > climax > loop
-- [animation] (ref-63gtrsGQRzU) easing: power2.out; speed_ramps: subtle slow motion on impact; transitions: whip pan; kinetic_type: pop up words
 - [graphics] (ref-63gtrsGQRzU) layout: centered character action; type_treatment: bold stroke uppercase; palette_mood: vibrant energetic; camera dynamic tracking zoom; captions centered bottom subtitle
 - [sound] (ref-63gtrsGQRzU) music: epic orchestral beat; sfx: sword clangs and impacts; voice: none
 - [hook] (ref-70xjxRKQQAI) formula bold_claim: Map view zooms into Countryballs fighting with swords while dramatic text appears (Combines familiar characters with high-stakes conflict instantly)
@@ -238,3 +226,15 @@
 - [animation] (ref-vUusekQCHd4) easing: power2.out; speed_ramps: subtle zoom on emphasis words; transitions: hard cuts; kinetic_type: pop-in text with color change highlight
 - [graphics] (ref-vUusekQCHd4) layout: centered 9:16 crop with blurred vertical pillars duplicating the main video; type_treatment: bold rounded sans-serif with red outline and white fill; palette_mood: high contrast dark podcast aesthetic; camera static tripod shot cropped vertically with blurred side duplicates; captions centered 2-line animated captions with highlighted keywords
 - [sound] (ref-vUusekQCHd4) music: low subtle tension underscore; sfx: pop and whoosh on text appearance; voice: clear studio-recorded dialogue
+- [hook] (ref-HuAKG-7riHk) formula curiosity_gap: Character skating frantically behind bus with bold title card (Immediate visual action and absurd premise creates instant engagement)
+- [psychology] (ref-HuAKG-7riHk) trigger Amusement; curiosity gap Will he catch it?; open loop Escalating wacky attempts; payoff Rapid fire every 2s; retention Visual absurdity; shareable because Relatable morning struggle exaggerated
+- [script] (ref-HuAKG-7riHk) hook > escalation > escalation > payoff > loop
+- [animation] (ref-HuAKG-7riHk) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Fast cut action timing; transitions: Whip pan cuts; kinetic_type: Pop-in subtitles
+- [graphics] (ref-HuAKG-7riHk) layout: Vertical 9:16 centered 3D character action; type_treatment: Thick stroke bold subtitles; palette_mood: Vibrant cartoon bright; camera Dynamic following tracking shots; captions Centered yellow/white word pop
+- [sound] (ref-HuAKG-7riHk) music: Upbeat cartoon chase track; sfx: Whooshes skids crashes; voice: None, visual storytelling
+- [hook] (ref-ChfgVSCWap8) formula curiosity_gap: stick figure planting two seeds in contrasting conditions under storm clouds (sets up an immediate visual contrast and predictable outcome test)
+- [psychology] (ref-ChfgVSCWap8) trigger inadequacy; curiosity gap which plant survives the storm; open loop comparing sheltered vs harsh growing; payoff at final storm test; retention visual progression timer; shareable because relatable life lesson
+- [script] (ref-ChfgVSCWap8) hook > comparison > escalation > climax > moral payoff
+- [animation] (ref-ChfgVSCWap8) easing: ['power2.out', 'power1.inOut']; speed_ramps: subtle slow down on impact moments; transitions: match cuts on action; kinetic_type: fade up minimalist labels
+- [graphics] (ref-ChfgVSCWap8) layout: vertical 9:16 split environment view; type_treatment: clean minimal uppercase tracking; palette_mood: moody overcast cinematic; camera static locked-off wide with occasional micro pans; captions minimalist top center counter
+- [sound] (ref-ChfgVSCWap8) music: ambient cinematic tension build; sfx: wind, digging, rope strain impacts; voice: none

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement",
+  "curiosity_gap": "Will he catch it?",
+  "open_loop": "Escalating wacky attempts",
+  "payoff_timing": "Rapid fire every 2s",
+  "retention_mechanics": "Visual absurdity",
+  "social_proof": "High view count",
+  "shareable_because": "Relatable morning struggle exaggerated"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "Character skating frantically behind bus with bold title card",
+  "why": "Immediate visual action and absurd premise creates instant engagement"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Fast cut action timing",
+  "transitions": "Whip pan cuts",
+  "kinetic_type": "Pop-in subtitles"
+ },
+ "graphics": {
+  "layout": "Vertical 9:16 centered 3D character action",
+  "type_treatment": "Thick stroke bold subtitles",
+  "palette_mood": "Vibrant cartoon bright"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Bright daylight studio look",
+  "stop_motion_feel": false,
+  "depth": "Full 3D perspective"
+ },
+ "sound": {
+  "music": "Upbeat cartoon chase track",
+  "sfx": "Whooshes skids crashes",
+  "voice": "None, visual storytelling"
+ },
+ "script_structure": "hook > escalation > escalation > payoff > loop",
+ "camera": "Dynamic following tracking shots",
+ "caption_style": "Centered yellow/white word pop",
+ "id": "ref-HuAKG-7riHk",
+ "name": "Animated Bus Chase",
+ "colors": {
+  "bg": "#3B82F6",
+  "accent": "#FACC15",
+  "text": "#FFFFFF",
+  "extra": [
+   "#1E293B",
+   "#EF4444",
+   "#22C55E"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Rapid 1-2 second cuts",
+ "signature": [
+  "Fast 3D action",
+  "Visual comedy",
+  "Absurd escalation"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/HuAKG-7riHk"
+}

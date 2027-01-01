@@ -1,15 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-10T13:14+00:00",
-   "stage": "produce",
-   "result": "growth reel growth_20261210-1307",
-   "next_action": "publish: post in a US window",
-   "to": "publish",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
    "at": "2026-12-10T14:02+00:00",
    "stage": "publish",
    "result": "posted growth_20261205-1548 (instagram,facebook)",
@@ -1746,6 +1737,14 @@
    "result": "posted boxabl-santa-late (instagram)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
+   "done": false
+  },
+  {
+   "at": "2027-01-01T13:33+00:00",
+   "stage": "outlier",
+   "result": "2 new outlier recipe(s)",
+   "next_action": "style: favour the fresh ref recipes",
+   "to": "style",
    "done": false
   }
  ],

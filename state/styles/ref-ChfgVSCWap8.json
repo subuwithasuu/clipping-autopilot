@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "inadequacy",
+  "curiosity_gap": "which plant survives the storm",
+  "open_loop": "comparing sheltered vs harsh growing",
+  "payoff_timing": "at final storm test",
+  "retention_mechanics": "visual progression timer",
+  "social_proof": "high view velocity",
+  "shareable_because": "relatable life lesson"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "stick figure planting two seeds in contrasting conditions under storm clouds",
+  "why": "sets up an immediate visual contrast and predictable outcome test"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "power1.inOut"
+  ],
+  "speed_ramps": "subtle slow down on impact moments",
+  "transitions": "match cuts on action",
+  "kinetic_type": "fade up minimalist labels"
+ },
+ "graphics": {
+  "layout": "vertical 9:16 split environment view",
+  "type_treatment": "clean minimal uppercase tracking",
+  "palette_mood": "moody overcast cinematic"
+ },
+ "craft": {
+  "applies": false,
+  "material": "digital vector 2D",
+  "lighting": "directional twilight gradient",
+  "stop_motion_feel": false,
+  "depth": "multiplane parallax layers"
+ },
+ "sound": {
+  "music": "ambient cinematic tension build",
+  "sfx": "wind, digging, rope strain impacts",
+  "voice": "none"
+ },
+ "script_structure": "hook > comparison > escalation > climax > moral payoff",
+ "camera": "static locked-off wide with occasional micro pans",
+ "caption_style": "minimalist top center counter",
+ "id": "ref-ChfgVSCWap8",
+ "name": "Visual Metaphor Discipline",
+ "colors": {
+  "bg": "#2A2E33",
+  "accent": "#4CAF50",
+  "text": "#FFFFFF",
+  "extra": [
+   "#B0BEC5",
+   "#D32F2F",
+   "#8D6E63"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "power1.inOut"
+ ],
+ "pace": "deliberate rhythmic storytelling",
+ "signature": [
+  "visual parable",
+  "silent story",
+  "metaphorical journey"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/ChfgVSCWap8"
+}

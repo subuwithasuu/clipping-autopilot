@@ -135,7 +135,8 @@
   "views": 5666486,
   "title": "#cartoon #drawing #shorts #paperart #satisfying #viral",
   "niche": "paper craft animation",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "3jbF6GDKW9o": {
   "outlier": 1981.4,
@@ -452,7 +453,8 @@
   "views": 2177925,
   "title": "Don't Dig More Holes. Dig Deeper \ud83d\udca7 | Motivational Story #shorts",
   "niche": "stick figure animation story",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "ZeL_cAC9HDs": {
   "outlier": 25114.9,
@@ -519,6 +521,26 @@
   "outlier": 21643.4,
   "views": 12528867,
   "title": "You fell. now get up. #motivation #obsession #humanity #stickman #discipline #foryou#inspiration",
+  "niche": "stick figure animation story",
+  "ok": true
+ },
+ "HuAKG-7riHk": {
+  "outlier": 30639.8,
+  "views": 3796190,
+  "title": "How to Catch a School Bus? \ud83d\ude02 | Crazy 3D Animation #shorts",
+  "niche": "3D animated explainer",
+  "ok": true
+ },
+ "kt0Nm-z49kk": {
+  "outlier": 0,
+  "ok": false,
+  "tries": 1,
+  "err": "vision gave no valid bg colour"
+ },
+ "ChfgVSCWap8": {
+  "outlier": 25691.7,
+  "views": 10879947,
+  "title": "Comfort Grows Weak Roots #discipline #animation #motivation",
   "niche": "stick figure animation story",
   "ok": true
  }
