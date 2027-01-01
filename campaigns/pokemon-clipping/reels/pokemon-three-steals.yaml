@@ -1,0 +1,90 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-three-steals
+campaign: pokemon-clipping
+title: '3 Pokémon cards that sold WAY too cheap 😭 #Shorts'
+caption: 'App price on top, hammer price below. Which one hurts the most? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: Everybody would like to have been there
+headline:
+- 3 cards that sold *way too cheap*
+- number 1 hurts 😭
+head_until: 9.45
+shots:
+- src: fresh1/13
+  in: 38.5
+  out: 55.3
+  speed: 8.8
+  sync: true
+  y: 0.62
+- src: fresh1/13
+  in: 55.3
+  out: 56.8
+  sync: true
+  y: 0.62
+- src: fresh1/11
+  in: 0
+  out: 13.55
+  speed: 7.13
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/11
+  in: 13.55
+  out: 15.05
+  sync: true
+  y: 0.62
+- src: fresh1/3
+  in: 5.5
+  out: 9.5
+  speed: 2
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/3
+  in: 10.1
+  out: 13.4
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 9.45
+  until: 12.1
+  text: 'which one would
+
+    you grab? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 3
+    name: app $491
+    steps:
+    - - 0.0
+      - $265
+    - - 0.71
+      - $275
+  - n: 2
+    name: app $822
+    steps:
+    - - 3.4
+      - $320
+    - - 3.89
+      - $350
+  - n: 1
+    name: app $4,954
+    steps:
+    - - 6.8
+      - $940
+music:
+  genre: suspense
+  gain: 0.8
+  turn: 6.0
+  seed: 49

@@ -28,4 +28,10 @@ assert "handed in: 2, the slowest 11 minutes" in w and "gone" in w and "old" not
 w = " ".join(A.waiting([], {}, [], set(), [{"campaign": "parrot-finance", "platform": "youtube"}] * 3 + [{"campaign": "boxabl", "platform": "instagram"}])); assert "3 parrot-finance on youtube" in w and "1 boxabl on instagram" in w, w      # posted, but nobody ever handed the link in
 w = " ".join(A.waiting([{"youtube": "ready", "channels": ["poke"]}, {"youtube": "ready", "channels": ["ok"]}], {}, [], {"poke"}))
 assert "1 approved reels wait for your sign-in** on poke" in w and "- 1 reels are ready" in w, w
+# a channel that runs dry is named two days before, with what helps: new reels, or only the brand's answer. What the cloud makes by itself, weak channels and channels without a key are no news
+tube = {"poke": {"campaigns": ["pokemon"]}, "fin1": {"campaigns": ["parrot-finance"]}, "fin2": {"campaigns": ["parrot-finance"]}, "box": {"campaigns": ["boxabl"]}, "old": {"campaigns": ["pokemon"], "weak": True}, "shut": {"campaigns": ["harley"]}}
+ready = lambda n: [{"youtube": "ready", "channels": ["poke"]}] * n
+w = A.stock(ready(4), tube, [{"campaign": "parrot-finance", "status": "draft_pending"}] * 31 + [{"campaign": "parrot-finance", "status": "resolved"}], {"boxabl"}, {"shut"}, {"parrot-finance"})
+assert len(w) == 2 and "pokemon" in w[0] and "4 reels" in w[0] and "1 day" in w[0] and "parrot-finance" in w[1] and "31" in w[1] and "2 channels" in w[1], w
+one = {"poke": tube["poke"]}; assert len(A.stock(ready(6), one, [], set(), set(), set())) == 1 and not A.stock(ready(7), one, [], set(), set(), set())
 print("PROVEN")

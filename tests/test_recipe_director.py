@@ -45,6 +45,7 @@ assert "voice" not in o
 buy = {"f": [(w, 4.2 + i * .5, 4.6 + i * .5) for i, w in enumerate("you open the box and one hour later buy our stock now".split())]}
 v = D.order_of(m | {"shots": [shot(0), shot(1, quote="you open the box and one hour later buy our stock now"), shot(3, 1.5), shot(3, 3, skip=4), shot(0, 3)]}, "boxabl", shots, buy)
 assert v["voice"] and any("forbidden word: stock" in b for b in D.problems(D.dress(v, rule["clip"]), rule, cfg, shots, buy, [])), "a word the brand forbids may not be spoken either"
+assert any("swear word: fucking" in b for b in D.problems(D.dress(v, rule["clip"]), rule, cfg, shots, {k: [*w, ("fucking", v["voice"][0]["in"] + .2, v["voice"][0]["in"] + .5)] if k == v["voice"][0]["src"] else w for k, w in words.items()}, []))
 say = lambda text: {"f": [(w, i * .3, i * .3 + .25) for i, w in enumerate(text.split())]}
 boss, list_ = say("and once we are fully dialed in with factory two, I'm thinking around 15 minutes to build a complete home"), say("such a big wait list now for the product that's got over 160,000 names on it")
 assert "15 minutes" in D.only_a_hope("15", boss) and D.only_a_hope("160,000", list_) == "" and D.only_a_hope("15", boss | {"g": say("this one took 15 minutes")["f"]}) == ""      # one clean sentence is enough
@@ -136,6 +137,21 @@ try:
     D.judge(N(files=N(upload=lambda file: N(state=N(name="ACTIVE"), uri="u", name="n"))), Path("x.mp4"), o, cfg); raise SystemExit("a reel went through without a good viewer")
 except D.NoViewer:
     assert used == [["gemini-3.6-flash", "gemini-3.5-flash"]], used
+
+# a film made by hand: the command reads its order, and refuses what would be posted wrongly
+with tempfile.TemporaryDirectory() as t:
+    r = Path(t); (r / "campaigns/pokemon-clipping/reels").mkdir(parents=True); (r / "work/recipes").mkdir(parents=True); line = [{"id": "old", "hook": "Ran *already* 😳"}]
+    def made(i, *head, later=0):
+        f, film = r / f"campaigns/pokemon-clipping/reels/{i}.yaml", r / f"work/recipes/{i}.mp4"
+        f.write_text(yaml.safe_dump({"headline": list(head), "title": f"{i} #Shorts", "caption": "c", "shots": [{"src": "fresh1/1"}]}, allow_unicode=True)); film.write_bytes(b"x"); os.utime(film, (film.stat().st_mtime + 9 - later,) * 2)
+    made("a", "*$940* for", "this?"); made("b", "two"); made("stale", "three", later=99); made("twin", "ran already")
+    Y.add(r, ["a", "b"], line)
+    assert [x["id"] for x in line] == ["old", "a", "b"] and {k: line[1][k] for k in ("campaign", "file", "hook", "title", "source", "status", "hook_style")} == {"campaign": "pokemon-clipping", "file": "work/recipes/a.mp4", "hook": "*$940* for this?", "title": "a #Shorts", "source": "fresh1/1", "status": "asked", "hook_style": "recipe"}, line
+    for wrong, says in (["a"], "already"), (["stale"], "older"), (["twin"], "headline"), (["nowhere"], "no order"):
+        try:
+            Y.add(r, wrong, line); raise AssertionError(f"{wrong} got into the line")
+        except SystemExit as e:
+            assert says in str(e) and len(line) == 3, e
 
 # four reels already wait for the owner's answer: no more until some are answered
 assert D.enough([{"campaign": "boxabl", "status": "asked"}] * 4, "boxabl") and not D.enough([{"campaign": "boxabl", "status": "asked"}] * 3 + [{"campaign": "pokemon", "status": "asked"}], "boxabl")

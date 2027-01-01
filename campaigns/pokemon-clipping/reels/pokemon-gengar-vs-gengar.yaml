@@ -1,0 +1,87 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-gengar-vs-gengar
+campaign: pokemon-clipping
+title: 'Gengar vs Gengar 👻 which one sells for MORE? #Shorts'
+caption: 'Two Gengars, two live auctions. Pick one 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: The fans of one Pokémon have to take a side
+headline:
+- '*Gengar* vs *Gengar* 👻'
+- which one sells for more?
+head_until: 10.6
+shots:
+- src: fresh1/1
+  in: 0
+  out: 41.55
+  speed: 10.39
+  sync: true
+  y: 0.62
+- src: fresh1/1
+  in: 41.55
+  out: 43.45
+  sync: true
+  y: 0.62
+- src: fresh2/10
+  in: 3.25
+  out: 58.05
+  speed: 13.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/10
+  in: 58.05
+  out: 61.35
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.6
+  until: 13.2
+  text: '$1,100 👻
+
+    which one do you want? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Morty's Gengar
+    steps:
+    - - 0.0
+      - $660
+    - - 1.32
+      - $690
+    - - 1.78
+      - $711
+    - - 2.07
+      - $741
+    - - 2.96
+      - $761
+  - name: Gengar Prime
+    steps:
+    - - 6.59
+      - $980
+    - - 6.83
+      - $990
+    - - 7.58
+      - $1,010
+    - - 8.11
+      - $1,030
+    - - 8.4
+      - $1,050
+    - - 9.15
+      - $1,100
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 48

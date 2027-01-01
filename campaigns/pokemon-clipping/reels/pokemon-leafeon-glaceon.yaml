@@ -1,0 +1,105 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-leafeon-glaceon
+campaign: pokemon-clipping
+title: 'Leafeon or Glaceon: which one sells for MORE? 🤔 #Shorts'
+caption: 'The app had a favourite. The bidders had another one. Which one is yours? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: The app points to one card, the bidders take the other one
+headline:
+- '*Leafeon* or *Glaceon*?'
+- which one sells for more? 🤔
+head_until: 10.6
+shots:
+- src: fresh2/12
+  in: 12.25
+  out: 62.05
+  speed: 12.45
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/12
+  in: 62.05
+  out: 63.95
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/11
+  in: 0
+  out: 125.55
+  speed: 31.39
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/11
+  in: 125.55
+  out: 128.85
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 10.6
+  until: 13.2
+  text: 'Leafeon. the app said $200 😳
+
+    which one is yours? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: Glaceon
+    steps:
+    - - 0.0
+      - $1
+    - - 0.42
+      - $340
+    - - 0.7
+      - $430
+    - - 0.88
+      - $460
+    - - 1.08
+      - $480
+    - - 1.41
+      - $510
+    - - 2.11
+      - $530
+    - - 2.29
+      - $540
+    - - 2.89
+      - $560
+    - - 3.17
+      - $570
+  - name: Leafeon
+    steps:
+    - - 7.48
+      - $752
+    - - 7.73
+      - $772
+    - - 8.1
+      - $802
+    - - 8.37
+      - $822
+    - - 8.55
+      - $832
+    - - 8.81
+      - $852
+    - - 9.09
+      - $873
+    - - 9.31
+      - $883
+    - - 9.58
+      - $903
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 4.7
+  seed: 50

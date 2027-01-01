@@ -132,6 +132,7 @@ def problems(o: dict, rule: dict, cfg: dict, shots: dict, words: dict, old: list
     said = " ".join(w for s in [*(s for s in o["shots"] if s.get("say")), *o.get("voice", [])] for w, a, _ in words.get(s["src"], []) if s["in"] <= a < s["out"])      # the captions show it, so the brand reads it too
     if m := re.search(cfg.get("never", r"$^"), " ".join([shown, said, *(b["text"] for b in o.get("bubbles", []))]), re.I):
         bad.append(f"forbidden word: {m.group()}")
+    bad += [f"swear word: {x}" for x in reel.rude(o, words)][:2]
     mine = set(plain(" ".join(o["headline"])).split())
     if any(len(mine & set(plain(h).split())) >= .6 * max(1, len(mine)) for h in old):
         bad.append("we had this headline before")

@@ -1,0 +1,93 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-three-seconds
+campaign: pokemon-clipping
+title: '3 seconds left on a $822 card 😳 #Shorts'
+caption: 'Somebody bid in the last second. Was $350 a steal? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: The seller counts down, and the last second decides
+headline:
+- '*3 seconds* left on a $822 card'
+- then this happens 😳
+head_until: 4.02
+shots:
+- src: fresh1/11
+  in: 1.6
+  out: 5.6
+  say: true
+  mute_words: true
+  y: 0.62
+- src: fresh1/11
+  in: 5.6
+  out: 8.3
+  say: true
+  y: 0.62
+- src: fresh1/11
+  in: 11.38
+  out: 16.3
+  say: true
+  mute_words: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  fx: pop
+  at: 6.8
+  until: 9.5
+  text: last call ⏱️
+- y: 148
+  size: 86
+  at: 9.57
+  until: 11.633333333333333
+  text: 'SOLD for $350
+
+    steal of the stream? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $822
+  - name: they bid
+    steps:
+    - - 0.0
+      - $320
+    - - 1.9
+      - $350
+  - name: time left
+    steps:
+    - - 0.0
+      - 0:03
+    - - 0.65
+      - 0:02
+    - - 1.65
+      - 0:01
+    - - 1.9
+      - 0:09
+    - - 2.9
+      - 0:08
+    - - 4.65
+      - 0:07
+    - - 4.9
+      - 0:06
+    - - 5.9
+      - 0:05
+    - - 6.82
+      - 0:01
+    - - 7.82
+      - 0:00
+    - - 9.57
+      - SOLD
+music:
+  genre: suspense
+  gain: 0.8
+  turn: 9.57
+  seed: 51

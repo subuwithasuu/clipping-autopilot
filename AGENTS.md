@@ -6,6 +6,8 @@
 - More about what Claude did, or a job outside this folder: run `python3 ~/tools/relay/takeover.py brief`. It prints the task, the plan, the next step and what other AIs did since. Before you stop: `python3 ~/tools/relay/takeover.py note "YOUR NAME: done | next"`.
 - Antigravity posts on the owner's pages without an API, on the owner's order. Before every slot open `data/to_post.md`: a reel listed there for your page goes out instead of one of your own, then run the command written under it. One poster per page: 2 reels a day per page, 12 hours apart, your own and listed ones together.
 - Owner's decision, 31 Dec 2026 (typed in chat): reels go out WITHOUT asking the owner, up to 3 a day per account, in every joined campaign (`ask_owner: false` in config/autopilot.yaml). So the check before posting is the only gate. A film may only get the status `ready` or `approved` when somebody has looked at it: the headline is true for the picture, the text covers no card and no app window, no foreign subtitles, the sound is at about -14 LUFS, the same film never ran on that platform. Films with the status `look` in state/post_queue.json failed that check or have not had it: never set them to `ready` in bulk. Brands that want drafts first still get the draft first.
+- Owner's permission, 31 Dec 2026 (typed in chat, after the list of steps): an agent may click through Google's consent pages for the owner's own 14 YouTube channels and publish the owner's own Google app (`scripts/youtube_sign_in.py`, done on 1 Jan 2027). Passwords, codes, passkeys, CAPTCHAs and "Verify it's you" stay with the owner.
+- One film goes to one page once. Every try is written down before the post (`trying` in `state/post_queue.json`, `scripts/post_next.py`), because a page that reports an error may have posted anyway: on 31 Dec one reel went out five times on Instagram that way.
 - A brand asks for statistics in the Content Rewards chat: the loop records them and answers by itself within the hour (`addons/submission_manager.py`, `addons/stats.py`, owner's order of 27 Dec 2026). Do not answer the same request a second time. Any other message to a brand needs the owner's yes.
 - `supervisor.py` runs all the time. It loads repaired code by itself two minutes after the last edit, if that code can be loaded. Never start a second one.
 
@@ -49,6 +51,16 @@ state/health.json, docs/engine-wishlist.md and the "Open follow-ups" in HANDOFF.
 
 Test before you push: `.venv/bin/python scripts/health.py --local`, `scripts/post_next.py --dry-run`,
 `scripts/produce.py --dry-run`, and every file in `tests/` (`test_way_out.py` with the Python named in config/pipeline.yaml). Python: .venv/bin/python. gh CLI is logged in.
+
+## Making a clipping reel (since 31 Dec 2026)
+One small order file makes one reel: `campaigns/<campaign>/reels/ID.yaml`. Form and examples: the text at the top of `scripts/recipe_reel.py`. What wins right now in each campaign: `state/format_study.json` and `state/account_study.md` (new every day). Use the Python named in `config/pipeline.yaml`.
+- Boxabl: the cloud does it alone every day (`scripts/recipe_director.py`, `.github/workflows/recipe-reels.yml`), because its films may be public.
+- Pokémon auctions: on the Mac, because the brand's clips are private (`campaigns/pokemon-clipping/source/`, never in git).
+  1. `python scripts/price_read.py pokemon-clipping fresh3/1 fresh3/2` reads card, app price, every bid and the hammer into `prices.yaml`. Look at each clip once.
+  2. Write the idea into `price_reels.yaml` (which cards, which cuts, headline). `python scripts/price_orders.py pokemon-clipping ID` makes the order. No number is typed by hand.
+  3. `python scripts/recipe_reel.py campaigns/pokemon-clipping/reels/ID.yaml` builds the film. It stops when a swear word would be heard.
+- Look before it goes out. The very first picture shows the card or the house, not a card back, a banner or a price table. The headline is true for every card in the film ("double" means at least twice). No music from the seller's room, no rude chat line, text covers no card and no app window, about -14 LUFS.
+- Then `python scripts/owner_yes.py add ID ID ...`: uploads the films and puts them into the line. The order of the line is the order of posting. Commit and push `state/post_queue.json` with `bash scripts/push.sh`.
 
 ## Self-heal rule (owner, 2026-12-10)
 Any failure class must be fixed at the root AND guarded in the same pass (independent watchdog outside GitHub Actions, one deduped mail per 12 h). On a failed run with no logs, read the check-run annotations first (billing/limits). The repo is public so Actions minutes are free; never make it private again without a replacement.

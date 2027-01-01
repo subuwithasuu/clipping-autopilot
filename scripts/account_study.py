@@ -26,7 +26,7 @@ import trend_scout as ts  # noqa: E402
 from audit_submissions import audit  # noqa: E402
 from format_study import ask, gemini  # noqa: E402
 from metrics import ApiError, G, get  # noqa: E402
-from owner_yes import OWNER, REPO, gh, keyless  # noqa: E402
+from owner_yes import OWNER, REPO, draft_first, gh, keyless  # noqa: E402
 
 OUT, NY, LABEL = ROOT / "state" / "account_study.json", ZoneInfo("America/New_York"), "daily-study"
 SAY = {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {k: {"type": "STRING"} for k in ("page", "why", "missing_feeling", "change")} | {"headlines": {"type": "ARRAY", "items": {"type": "STRING"}}}, "required": ["page", "why", "missing_feeling", "change", "headlines"]}}
@@ -113,8 +113,22 @@ def waiting(queue: list[dict], book: dict, links: list[dict] = (), new: set = fr
             *([f"- Silent for two days, and Content Rewards has no way to write to them: {', '.join(mute)}"] if mute else []), ""]
 
 
+def stock(queue: list[dict], tube: dict, drafts: list[dict], made: set, shut: set, first: set) -> list[str]:
+    """Campaigns whose channels run dry within two days, and what helps. made = the cloud makes their reels every day by itself, first = the brand wants to see every reel before it is posted."""
+    left, out = Counter(c for x in queue if x.get("youtube") == "ready" for c in x.get("channels", [])), []
+    for c in dict.fromkeys(c for ch in tube.values() for c in ch["campaigns"] if c not in made):
+        names = [n for n, ch in tube.items() if c in ch["campaigns"] and not ch.get("weak") and n not in shut]; n = sum(left[x] for x in names); sent = sum(x["campaign"] == c and x["status"] == "draft_pending" for x in drafts)
+        if names and c in first and sent and not n:
+            out.append(f"- **{c}: {len(names)} channels have nothing to post.** The brand has not answered {sent} reels yet. A campaign without approval would fill these channels")
+        elif names and n <= 6 * len(names):
+            out.append(f"- **{c}: {n} reels left, that is {n // (3 * len(names))} day(s).** Tell Claude: make new {c} reels")
+    return out
+
+
 def report(d: dict) -> str:
-    out = [f"## Every page, {d['day']}", "", *waiting(*(json.loads(f.read_text()) if f.exists() else e for f, e in ((ROOT / "state" / "post_queue.json", []), (ROOT / "state" / "brand_reminders.json", {}), (ROOT / "state" / "submit_queue.json", []))), keyless(), [x for x in audit() if (datetime.now(timezone.utc) - when(x["posted"])).days < 7])]
+    read = lambda f, e: json.loads((ROOT / "state" / f).read_text()) if (ROOT / "state" / f).exists() else e; made = {c for c, x in yaml.safe_load((ROOT / "config" / "format_study.yaml").read_text()).items() if isinstance(x, dict) and x.get("facts")}
+    tube = yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"]; dry = stock(read("post_queue.json", []), tube, read("draft_queue.json", []), made, keyless(), {c for ch in tube.values() for c in ch["campaigns"] if draft_first(ROOT, c)})
+    out = [f"## Every page, {d['day']}", "", *dry, *waiting(*(json.loads(f.read_text()) if f.exists() else e for f, e in ((ROOT / "state" / "post_queue.json", []), (ROOT / "state" / "brand_reminders.json", {}), (ROOT / "state" / "submit_queue.json", []))), keyless(), [x for x in audit() if (datetime.now(timezone.utc) - when(x["posted"])).days < 7])]
     for c, x in d["campaigns"].items():
         out += [f"### {c}: winners get {x['winners']['middle_views']:,} views, {x['winners']['secs']} seconds long" if x["winners"].get("middle_views") else f"### {c}", ""]
         for p in sorted(x["pages"], key=lambda p: -p.get("middle_views", -1)):

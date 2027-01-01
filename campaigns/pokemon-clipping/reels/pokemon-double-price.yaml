@@ -1,0 +1,127 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-double-price
+campaign: pokemon-clipping
+title: 'They all sold for DOUBLE the app price 😳 #Shorts'
+caption: 'Four cards, four live auctions, everyone paid at least double. Which one was worth it? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: The same surprise four times, each time bigger
+headline:
+- They all sold for *DOUBLE* or more
+- the app price is on top 😳
+head_until: 12.8
+shots:
+- src: fresh2/6
+  in: 37.5
+  out: 46.3
+  speed: 4.63
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/6
+  in: 46.3
+  out: 47.8
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/2
+  in: 64.25
+  out: 94.8
+  speed: 16.08
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/2
+  in: 94.8
+  out: 96.3
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/8
+  in: 20.5
+  out: 71.05
+  speed: 26.61
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/8
+  in: 71.05
+  out: 72.55
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/1
+  in: 22.5
+  out: 74.8
+  speed: 27.53
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/1
+  in: 74.8
+  out: 78.1
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 12.8
+  until: 15.4
+  text: 'which one was
+
+    worth it? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 4
+    name: app $7.47
+    steps:
+    - - 0.0
+      - $1
+    - - 0.76
+      - $21
+    - - 0.97
+      - $51
+    - - 1.46
+      - $55
+  - n: 3
+    name: app $14.67
+    steps:
+    - - 4.15
+      - $97
+    - - 4.69
+      - $122
+  - n: 2
+    name: app $51.48
+    steps:
+    - - 7.47
+      - $105
+    - - 8.04
+      - $165
+    - - 8.32
+      - $185
+  - n: 1
+    name: app $345
+    steps:
+    - - 10.2
+      - $390
+    - - 11.3
+      - $840
+    - - 11.73
+      - $870
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 9.4
+  seed: 56

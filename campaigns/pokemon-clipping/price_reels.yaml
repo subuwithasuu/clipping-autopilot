@@ -1,0 +1,169 @@
+# Ideas for reels out of live auctions, strongest first. How to write one: head of scripts/price_orders.py. Every number comes from prices.yaml.
+# Not to be used: fresh1/10, fresh2/13 and fresh2/16 (rude names and words in the chat), fresh1/2 (ends before the hammer), the sound of fresh1/1, 1/3 and 1/4 (the seller plays songs).
+
+- id: pokemon-charizard-940
+  form: race
+  clock: true
+  headline: ["*{app}* Charizard. 8 seconds left", "and nobody else bids 😳"]
+  cards: [{src: fresh1/3, cut: [[1.0, 9.4, 1.35], [9.4, 13.4]]}]
+  end: "SOLD for {sold}\nwould you buy it? 👇"
+  title: "{app} Charizard. 8 seconds left. Nobody bids 😳"
+  caption: "The app says {app}. The last bid says {sold}. Steal, or is something wrong with it? 👇"
+  why: The clock in the picture is the tension, the gap between both numbers is the question
+  music: {genre: suspense, seed: 41}
+
+- id: pokemon-pikachu-magikarp
+  form: duel
+  headline: ["*Pikachu* or *Magikarp*?", "which card costs more? 🤔"]
+  cards: [{src: fresh2/5, name: Pikachu}, {src: fresh2/4, name: Magikarp, cut: [[2, 94, 26], [148.2, 151.9]]}]
+  end: "Magikarp. by a LOT 😭\ndid you guess it? 👇"
+  title: "Pikachu or Magikarp: which card costs MORE? 🤔"
+  caption: "Everybody laughed at Magikarp. Who is laughing now? 👇"
+  why: A guess everybody makes at once, and most guess wrong
+  music: {genre: phonk, seed: 42}
+
+- id: pokemon-original-151
+  form: rank
+  headline: ["RANKING the *original 151*", "by what ONE card sold for 💸"]
+  cards: [{src: fresh2/2, name: Kangaskhan}, {src: fresh2/8, name: Ponyta}, {src: fresh2/4, name: Magikarp, cut: [[2, 94, 45], [148.2, 149.9]]}, {src: fresh1/3, name: Charizard, cut: [[7.5, 9.5, 2], [10.1, 11.6]]}, {src: fresh2/10, name: Gengar}]
+  end: "Gengar over Charizard?!\nfight me 😭 👇"
+  title: "RANKING the original 151 by what ONE card sold for 💸"
+  caption: "Live auctions, real bids. Who should be number 1? 👇"
+  why: The ranking form wins in this niche, and number 1 is not the one everybody expects
+  music: {genre: phonk, seed: 43}
+
+- id: pokemon-scizor-war
+  form: race
+  headline: ["It started at *$1*", "then 2 people refused to stop 😤"]
+  cards: [{src: fresh2/7, cut: [[9.2, 13.2, 1.6], [13.2, 75.8, 15], [75.8, 78.4, 1, say], [79.95, 82.1, 1, say], [82.1, 115.5, 10], [115.5, 119]]}]
+  notes: [{at: 11.45, until: 15.9, text: "{bids}+ bids. still going 😭"}]
+  end: "SOLD for {sold}\nthe app said {app} 😳 worth it? 👇"
+  title: "It started at $1. Then 2 people refused to stop 😤"
+  caption: "From $1 to {sold} in under two minutes. Who overpaid: nobody, or the winner? 👇"
+  why: A fight between two people, and the number never stops
+  music: {genre: phonk, seed: 44}
+
+- id: pokemon-check-your-binder
+  form: rank
+  headline: ["Check your old binder *right now*", "the app says these are under $10 😳"]
+  cards: [fresh2/20, fresh2/6, {src: fresh1/12, cut: [[0, 2.6]]}, {src: fresh1/8, cut: [[6.6, 8.6]]}, fresh2/15]
+  end: "found one of these?\ntell me 👇"
+  title: "Check your old binder RIGHT NOW 😳"
+  caption: "Cheap in the app, not so cheap in a live auction. Which one do you have at home? 👇"
+  why: The viewer can win something by watching, and by looking at home
+  music: {genre: wonder, seed: 45, mode: major, gain: 1.0}
+
+- id: pokemon-half-off
+  form: race
+  headline: ["The seller is *begging* them to bid 😭", "the app says {app}"]
+  cards: [{src: fresh1/13, cut: [[26.25, 30.35, 1, hear], [33.95, 36.75, 1, say], [36.75, 54.8, 6], [54.8, 58.3]]}]
+  notes: [{at: 6.95, until: 11.1, text: "anyone?? 😶"}]
+  end: "SOLD for {sold}\n{gap} under the app 🤯"
+  title: "The seller was BEGGING them to bid 😭"
+  caption: "The app says {app}. It went for {sold}. Would you have taken it? 👇"
+  why: The seller's own panic is the hook, the price is the proof
+  music: {genre: phonk, seed: 46}
+
+- id: pokemon-five-cards
+  form: total
+  headline: ["5 Pokémon cards. *1 live stream*", "how much money is that? 💰"]
+  box: total so far
+  cards: [{src: fresh2/12, cut: [[17.5, 62.0, 22], [62.0, 63.6]], verdict: "{card}: +{sold} 🔨"}, {src: fresh2/9, verdict: "{card}: +{sold} 🔨"}, {src: fresh2/7, verdict: "{card}: +{sold} 🔨"}, {src: fresh2/11, verdict: "{card}: +{sold} 🔨"}, {src: fresh2/10}]
+  end: "{total} for 5 cards\nwhat would YOU buy? 👇"
+  title: "5 Pokémon cards. 1 live stream. How much money? 💰"
+  caption: "Five cards, one stream, {total}. What would you have bought with it? 👇"
+  why: The sum climbs with every hammer, nobody leaves before the last one
+  music: {genre: phonk, seed: 47}
+
+- id: pokemon-gengar-vs-gengar
+  form: duel
+  headline: ["*Gengar* vs *Gengar* 👻", "which one sells for more?"]
+  cards: [{src: fresh1/1, name: Morty's Gengar}, {src: fresh2/10, name: Gengar Prime}]
+  end: "{sold} 👻\nwhich one do you want? 👇"
+  title: "Gengar vs Gengar 👻 which one sells for MORE?"
+  caption: "Two Gengars, two live auctions. Pick one 👇"
+  why: The fans of one Pokémon have to take a side
+  music: {genre: phonk, seed: 48}
+
+- id: pokemon-three-steals
+  form: rank
+  headline: ["3 cards that sold *way too cheap*", "number 1 hurts 😭"]
+  cards: [{src: fresh1/13, cut: [[38.5, 55.3, 8.8], [55.3, 56.8]]}, fresh1/11, {src: fresh1/3, cut: [[5.5, 9.5, 2], [10.1, 13.4]]}]
+  end: "which one would\nyou grab? 👇"
+  title: "3 Pokémon cards that sold WAY too cheap 😭"
+  caption: "App price on top, hammer price below. Which one hurts the most? 👇"
+  why: Everybody would like to have been there
+  music: {genre: suspense, seed: 49}
+
+- id: pokemon-leafeon-glaceon
+  form: duel
+  headline: ["*Leafeon* or *Glaceon*?", "which one sells for more? 🤔"]
+  cards: [{src: fresh2/12, name: Glaceon}, {src: fresh2/11, name: Leafeon}]
+  end: "Leafeon. the app said {app} 😳\nwhich one is yours? 👇"
+  title: "Leafeon or Glaceon: which one sells for MORE? 🤔"
+  caption: "The app had a favourite. The bidders had another one. Which one is yours? 👇"
+  why: The app points to one card, the bidders take the other one
+  music: {genre: phonk, seed: 50}
+
+- id: pokemon-three-seconds
+  form: race
+  clock: true
+  headline: ["*3 seconds* left on a {app} card", "then this happens 😳"]
+  cards: [{src: fresh1/11, cut: [[1.6, 5.6, 1, hear], [5.6, 8.3, 1, say], [11.38, 16.3, 1, hear]]}]
+  notes: [{at: 6.8, until: 9.5, text: "last call ⏱️"}]
+  end: "SOLD for {sold}\nsteal of the stream? 👇"
+  title: "3 seconds left on a {app} card 😳"
+  caption: "Somebody bid in the last second. Was {sold} a steal? 👇"
+  why: The seller counts down, and the last second decides
+  music: {genre: suspense, seed: 51}
+
+- id: pokemon-can-an-app
+  form: test
+  headline: ["Can an app *predict* an auction? 🤔", "let's test it on 4 cards"]
+  cards: [{src: fresh1/7, verdict: "off by {gap} ✅"}, {src: fresh1/4, verdict: "off by {gap} ✅ again?!"}, {src: fresh2/12, verdict: "off by {gap} 🤏 still close"}, {src: fresh2/18}]
+  end: "off by {gap} ❌\n3 out of 4 👀 would you use it? 👇"
+  title: "Can an app PREDICT a live auction? 🤔"
+  caption: "Four cards, four live auctions, one app. Where did it go wrong? 👇"
+  why: A test with an open end, and it is honest about the miss
+  music: {genre: pulse, seed: 52}
+
+- id: pokemon-heavyweight
+  form: race
+  headline: ["The seller called it a", "*heavyweight battle* 🥊"]
+  cards: [{src: fresh2/9, cut: [[7.2, 10.8, 1.8], [10.8, 22.2, 5], [22.25, 26.45, 1, say], [26.45, 57.5, 9], [58.0, 60.9]]}]
+  notes: [{at: 8.5, until: 13.1, text: "{bids}+ bids later 🥊"}]
+  end: "SOLD for {sold}\nthe app said {app} 😳 👇"
+  title: "The seller called it a HEAVYWEIGHT battle 🥊"
+  caption: "From $1 to {sold}. Would you have stopped at the app price? 👇"
+  why: The seller's own words make the story
+  music: {genre: phonk, seed: 53}
+
+- id: pokemon-legendaries
+  form: rank
+  headline: ["RANKING *legendary* cards", "by what people really paid 💸"]
+  cards: [{src: fresh1/9, name: Kyogre, cut: [[2.5, 5.55]]}, {src: fresh1/13, name: Palkia}, {src: fresh1/11, name: Articuno}, {src: fresh1/5, name: Latias}]
+  end: "which legendary\nis yours? 👇"
+  title: "RANKING legendary Pokémon cards by what people PAID 💸"
+  caption: "Live auctions, real bids. Which legendary is yours? 👇"
+  why: The ranking form, and everybody has a favourite
+  music: {genre: epic, seed: 54}
+
+- id: pokemon-cracked-ice
+  form: race
+  headline: ["The app says *{app}*", "the chat says no 😭"]
+  cards: [{src: fresh2/18, cut: [[52.4, 54.85, 1, hear], [54.85, 78.0, 6], [78.0, 84.0, 2.5], [84.0, 87.9]]}]
+  end: "SOLD for {sold}\nworth it for cracked ice? 🧊 👇"
+  title: "The app says {app}. The chat says NO 😭"
+  caption: "Same Gyarados, special print: cracked ice. Would you pay {sold}? 👇"
+  why: A small lesson at the end, why one print costs more than the other
+  music: {genre: phonk, seed: 55}
+
+- id: pokemon-double-price
+  form: rank
+  headline: ["They all sold for *DOUBLE* or more", "the app price is on top 😳"]
+  cards: [fresh2/6, fresh2/2, fresh2/8, fresh2/1]
+  end: "which one was\nworth it? 👇"
+  title: "They all sold for DOUBLE the app price 😳"
+  caption: "Four cards, four live auctions, everyone paid at least double. Which one was worth it? 👇"
+  why: The same surprise four times, each time bigger
+  music: {genre: phonk, seed: 56}

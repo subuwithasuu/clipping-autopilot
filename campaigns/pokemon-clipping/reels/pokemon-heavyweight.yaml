@@ -1,0 +1,117 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-heavyweight
+campaign: pokemon-clipping
+title: 'The seller called it a HEAVYWEIGHT battle 🥊 #Shorts'
+caption: 'From $1 to $710. Would you have stopped at the app price? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: The seller's own words make the story
+headline:
+- The seller called it a
+- '*heavyweight battle* 🥊'
+head_until: 4.32
+shots:
+- src: fresh2/9
+  in: 7.2
+  out: 10.8
+  speed: 1.8
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/9
+  in: 10.8
+  out: 22.2
+  speed: 5
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/9
+  in: 22.25
+  out: 26.45
+  say: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/9
+  in: 26.45
+  out: 57.5
+  speed: 9
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/9
+  in: 58.0
+  out: 60.9
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  fx: pop
+  at: 8.5
+  until: 13.1
+  text: 20+ bids later 🥊
+- y: 148
+  size: 86
+  at: 13.18
+  until: 14.833333333333334
+  text: 'SOLD for $710
+
+    the app said $477 😳 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $477
+  - name: they bid
+    steps:
+    - - 0.0
+      - $1
+    - - 1.42
+      - $2
+    - - 1.69
+      - $375
+    - - 2.34
+      - $395
+    - - 2.79
+      - $475
+    - - 3.04
+      - $505
+    - - 3.24
+      - $535
+    - - 3.44
+      - $565
+    - - 3.64
+      - $595
+    - - 3.89
+      - $615
+    - - 5.02
+      - $625
+    - - 6.27
+      - $645
+    - - 8.67
+      - $665
+    - - 9.0
+      - $675
+    - - 9.53
+      - $685
+    - - 10.06
+      - $696
+    - - 10.44
+      - $700
+    - - 10.92
+      - $710
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 10.92
+  seed: 53

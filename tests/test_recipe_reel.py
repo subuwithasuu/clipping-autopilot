@@ -70,4 +70,14 @@ with tempfile.TemporaryDirectory() as t:
     with ThreadPoolExecutor(4) as ex:
         read = list(ex.map(lambda _: B.source("boxabl", "v").read_bytes(), range(4)))
     B.ROOT, B.sh = keep; assert len(got) == 1 and set(read) == {b"whole film"}, (len(got), read)
+# a clip whose sound starts late (or has a hole) keeps the film's clock: otherwise every word sits too early and a cut word is still heard
+with tempfile.TemporaryDirectory() as t:
+    f = Path(t) / "late.mp4"; B.sh("ffmpeg", "-nostdin", "-y", "-v", "error", "-f", "lavfi", "-i", "color=red:s=64x64:d=3", "-itsoffset", 1, "-f", "lavfi", "-i", "sine=440:d=2", f)
+    x = B.pcm(f, 16000); assert abs(len(x) / 16000 - 3) < .1 and abs(x[:15000]).max() < .01 < abs(x[17000:20000]).max(), len(x) / 16000
+    y = B.pcm(f, 16000, "-ss", .5, "-t", 1); assert abs(y[:7000]).max() < .01 < abs(y[9000:]).max(), len(y)
+assert B.EMOJI.findall("last call ⏱️ 🔨 ✅ ⏰") == ["⏱️", "🔨", "✅", "⏰"]      # the clock signs stood there as empty boxes
+# a swear word that would be heard stops the reel, with or without captions; cut out, or in a shot without sound, it does no harm
+say = [["what", 1.0, 1.2], ["a", 1.2, 1.3], ["fucking", 1.3, 1.6], ["card", 1.6, 2.0]]; shot = lambda a, b, **k: {"shots": [{"src": "a", "in": a, "out": b} | k]}
+assert B.rude(shot(0, 3, say=True), {"a": say}) == B.rude(shot(0, 3, say=True, mute_words=True), {"a": say}) == ["fucking at 1.3 s of a"] and B.rude({"shots": [], "voice": [{"src": "a", "in": 1, "out": 2, "at": 4}]}, {"a": say})
+assert not B.rude(shot(0, 3), {"a": say}) and not B.rude({"shots": [*shot(.5, 1.3, say=True)["shots"], *shot(1.6, 3, say=True)["shots"]]}, {"a": say})
 print("PROVEN")

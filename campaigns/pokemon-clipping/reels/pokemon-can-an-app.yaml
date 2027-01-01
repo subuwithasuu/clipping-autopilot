@@ -1,0 +1,141 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-can-an-app
+campaign: pokemon-clipping
+title: 'Can an app PREDICT a live auction? 🤔 #Shorts'
+caption: 'Four cards, four live auctions, one app. Where did it go wrong? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: A test with an open end, and it is honest about the miss
+headline:
+- Can an app *predict* an auction? 🤔
+- let's test it on 4 cards
+head_until: 2.6
+shots:
+- src: fresh1/7
+  in: 10.25
+  out: 18.05
+  speed: 4.11
+  sync: true
+  y: 0.62
+- src: fresh1/7
+  in: 18.05
+  out: 19.95
+  sync: true
+  y: 0.62
+- src: fresh1/4
+  in: 0
+  out: 21.05
+  speed: 11.08
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/4
+  in: 21.05
+  out: 22.95
+  sync: true
+  y: 0.62
+- src: fresh2/12
+  in: 19.75
+  out: 62.05
+  speed: 22.26
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/12
+  in: 62.05
+  out: 63.95
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/18
+  in: 62.25
+  out: 83.8
+  speed: 11.34
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/18
+  in: 83.8
+  out: 87.1
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 2.6
+  until: 6.4
+  text: off by $2.16 ✅
+  fx: ding
+- y: 148
+  size: 86
+  at: 6.4
+  until: 10.2
+  text: off by $2 ✅ again?!
+  fx: ding
+- y: 148
+  size: 86
+  at: 10.2
+  until: 14.0
+  text: off by $32 🤏 still close
+  fx: ding
+- y: 148
+  size: 86
+  at: 14.0
+  until: 16.6
+  text: 'off by $75.95 ❌
+
+    3 out of 4 👀 would you use it? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 1
+    name: app $67.16
+    steps:
+    - - 0.0
+      - $65
+  - n: 2
+    name: app $243
+    steps:
+    - - 3.8
+      - $225
+    - - 4.45
+      - $235
+    - - 4.82
+      - $245
+  - n: 3
+    name: app $538
+    steps:
+    - - 8.05
+      - $510
+    - - 8.54
+      - $540
+    - - 9.04
+      - $570
+  - n: 4
+    name: app $16.05
+    steps:
+    - - 11.4
+      - $75
+    - - 11.77
+      - $78
+    - - 12.19
+      - $84
+    - - 12.48
+      - $89
+    - - 12.83
+      - $92
+music:
+  genre: pulse
+  gain: 0.8
+  turn: 10.2
+  seed: 52

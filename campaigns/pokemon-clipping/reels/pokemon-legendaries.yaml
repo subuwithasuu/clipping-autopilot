@@ -1,0 +1,113 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-legendaries
+campaign: pokemon-clipping
+title: 'RANKING legendary Pokémon cards by what people PAID 💸 #Shorts'
+caption: 'Live auctions, real bids. Which legendary is yours? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: The ranking form, and everybody has a favourite
+headline:
+- RANKING *legendary* cards
+- by what people really paid 💸
+head_until: 12.47
+shots:
+- src: fresh1/9
+  in: 2.5
+  out: 5.55
+  sync: true
+  y: 0.62
+- src: fresh1/13
+  in: 5.75
+  out: 55.3
+  speed: 26.08
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/13
+  in: 55.3
+  out: 56.8
+  sync: true
+  y: 0.62
+- src: fresh1/11
+  in: 0
+  out: 13.55
+  speed: 7.13
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/11
+  in: 13.55
+  out: 15.05
+  sync: true
+  y: 0.62
+- src: fresh1/5
+  in: 10
+  out: 37.8
+  speed: 14.63
+  sync: true
+  y: 0.62
+  fx: whoosh
+- src: fresh1/5
+  in: 37.8
+  out: 41.1
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 12.47
+  until: 15.066666666666666
+  text: 'which legendary
+
+    is yours? 👇'
+  fx: impact
+board:
+  y: 324
+  boxes:
+  - n: 4
+    name: Kyogre
+    steps:
+    - - 0.0
+      - $83
+  - n: 3
+    name: Palkia
+    steps:
+    - - 3.07
+      - $225
+    - - 3.58
+      - $240
+    - - 3.94
+      - $255
+    - - 4.28
+      - $265
+    - - 4.56
+      - $275
+  - n: 2
+    name: Articuno
+    steps:
+    - - 6.47
+      - $320
+    - - 6.96
+      - $350
+  - n: 1
+    name: Latias
+    steps:
+    - - 9.87
+      - $516
+    - - 10.31
+      - $526
+    - - 10.69
+      - $536
+    - - 11.28
+      - $566
+music:
+  genre: epic
+  gain: 0.8
+  turn: 9.07
+  seed: 54

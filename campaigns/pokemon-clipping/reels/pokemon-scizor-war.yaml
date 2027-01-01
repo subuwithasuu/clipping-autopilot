@@ -1,0 +1,121 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-scizor-war
+campaign: pokemon-clipping
+title: 'It started at $1. Then 2 people refused to stop 😤 #Shorts'
+caption: 'From $1 to $850 in under two minutes. Who overpaid: nobody, or the winner? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: A fight between two people, and the number never stops
+headline:
+- It started at *$1*
+- then 2 people refused to stop 😤
+head_until: 6.76
+shots:
+- src: fresh2/7
+  in: 9.2
+  out: 13.2
+  speed: 1.6
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/7
+  in: 13.2
+  out: 75.8
+  speed: 15
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/7
+  in: 75.8
+  out: 78.4
+  say: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/7
+  in: 79.95
+  out: 82.1
+  say: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/7
+  in: 82.1
+  out: 115.5
+  speed: 10
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/7
+  in: 115.5
+  out: 119
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  fx: pop
+  at: 11.45
+  until: 15.73
+  text: 31+ bids. still going 😭
+- y: 148
+  size: 86
+  at: 15.73
+  until: 18.233333333333334
+  text: 'SOLD for $850
+
+    the app said $325 😳 worth it? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $325
+  - name: they bid
+    steps:
+    - - 0.0
+      - $1
+    - - 1.59
+      - $2
+    - - 1.91
+      - $310
+    - - 2.99
+      - $460
+    - - 3.84
+      - $610
+    - - 4.59
+      - $630
+    - - 5.19
+      - $640
+    - - 5.45
+      - $650
+    - - 5.97
+      - $670
+    - - 6.15
+      - $680
+    - - 6.5
+      - $690
+    - - 7.37
+      - $710
+    - - 9.27
+      - $730
+    - - 10.32
+      - $750
+    - - 11.82
+      - $810
+    - - 12.74
+      - $830
+    - - 13.74
+      - $850
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 13.74
+  seed: 44

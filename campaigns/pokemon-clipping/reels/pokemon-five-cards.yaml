@@ -1,0 +1,143 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-five-cards
+campaign: pokemon-clipping
+title: '5 Pokémon cards. 1 live stream. How much money? 💰 #Shorts'
+caption: 'Five cards, one stream, $4,133. What would you have bought with it? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: The sum climbs with every hammer, nobody leaves before the last one
+headline:
+- 5 Pokémon cards. *1 live stream*
+- how much money is that? 💰
+head_until: 2.78
+shots:
+- src: fresh2/12
+  in: 17.5
+  out: 62.0
+  speed: 22
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/12
+  in: 62.0
+  out: 63.6
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/9
+  in: 7
+  out: 58.55
+  speed: 27.13
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/9
+  in: 58.55
+  out: 60.45
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/7
+  in: 9
+  out: 115.8
+  speed: 56.21
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/7
+  in: 115.8
+  out: 117.7
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/11
+  in: 0
+  out: 125.55
+  speed: 66.08
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/11
+  in: 125.55
+  out: 127.45
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/10
+  in: 3.25
+  out: 58.05
+  speed: 28.84
+  sync: true
+  zoom: 1.36
+  y: 0.04
+  fx: whoosh
+- src: fresh2/10
+  in: 58.05
+  out: 61.35
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 2.78
+  until: 6.23
+  text: 'Glaceon LV.X: +$570 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 6.23
+  until: 10.03
+  text: 'Arcanine ex: +$710 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 10.03
+  until: 13.83
+  text: 'Rocket''s Scizor ex: +$850 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 13.83
+  until: 17.63
+  text: 'Leafeon LV.X: +$903 🔨'
+  fx: ding
+- y: 148
+  size: 86
+  at: 17.63
+  until: 20.233333333333334
+  text: '$4,133 for 5 cards
+
+    what would YOU buy? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: total so far
+    steps:
+    - - 0
+      - $0
+    - - 2.78
+      - $570
+    - - 6.23
+      - $1,280
+    - - 10.03
+      - $2,130
+    - - 13.83
+      - $3,033
+    - - 17.63
+      - $4,133
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 13.83
+  seed: 47

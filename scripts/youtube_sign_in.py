@@ -25,7 +25,7 @@ sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "addons"), str(ROOT)]
 import youtube_api_upload as yt  # noqa: E402
 
 KEYS, WAIT = ROOT / "secrets" / "yt_tokens", 3600
-HAND_OVER = """In clipping-autopilot, folder secrets/yt_tokens, there are new channel keys: {names}. Copy these files into the same folder on my Oracle server, readable only for the owner (mode 600), as you did on 30 December. Do not print what is in them and do not put them on GitHub. Then run there: .venv/bin/python scripts/channels.py --keys, and tell me which channels have a key now."""
+HAND_OVER = """In clipping-autopilot, folder secrets/yt_tokens, there are new channel keys: {names}. Copy these files into the same folder on my Oracle server, readable only for the owner (mode 600), as you did on 30 December. Do not print what is in them and do not put them on GitHub. Then run there: ~/pw/bin/python scripts/channels.py --keys, and tell me which channels have a key now."""
 
 
 def missing(cfg: dict, keys: Path) -> list[str]:

@@ -32,8 +32,8 @@ SCORE = ROOT / "pipeline" / "score"
 W, H, FPS, SR = 1080, 1920, 30, 48000
 FONT, YELLOW, WHITE, BLACK = str(ROOT / "assets" / "fonts" / "Montserrat-ExtraBold.ttf"), (255, 214, 10), (255, 255, 255), (12, 12, 12)
 TIKTOK = str(ROOT / "assets" / "fonts" / "TikTokSans.ttf")      # SIL Open Font License 1.1, github.com/tiktok/TikTokSans
-EMOJI = re.compile(r"([\U0001F000-\U0001FAFF☀-➿]️?)")
-SPELL = {"boxable": "BOXABL", "boxables": "BOXABLs", "boxabl": "BOXABL"}
+EMOJI = re.compile(r"([\U0001F000-\U0001FAFF☀-➿⌚-⏿]️?)")
+SPELL = {"boxable": "BOXABL", "boxables": "BOXABLs", "boxabl": "BOXABL", "scissor": "Scizor"}
 
 
 def sh(*a, **k) -> subprocess.CompletedProcess:
@@ -88,6 +88,14 @@ def spoken(shots: list[dict], words: dict[str, list], voice=()) -> list[dict]:
     return out
 
 
+RUDE = re.compile(r"\b(motherf|fuck|shit|bitch|cunt|nigg|faggot|asshole|pussy|whore|slut)", re.I)
+
+
+def rude(o: dict, words: dict[str, list]) -> list[str]:
+    """Swear words that would be heard, with or without captions. Cut them out, or show the shot without its sound."""
+    return [f"{w} at {a:.1f} s of {s['src']}" for s in [*o["shots"], *o.get("voice", [])] if s.get("say") or "at" in s for w, a, b in words.get(s["src"], []) if RUDE.search(w) and b > s["in"] + .05 and a < s["out"] - .05]
+
+
 def joined(ws: list) -> list:
     """The speech model writes "$50" and ",000" as two words."""
     out = []
@@ -99,9 +107,16 @@ def joined(ws: list) -> list:
     return out
 
 
+def pcm(film: Path, rate: int, *cut, ac: int = 1, af: str = "anull"):
+    """The sound of a film on the film's own clock: a hole in it becomes silence. Left out, every word behind it would sit too early."""
+    import numpy as np
+    return np.frombuffer(sh("ffmpeg", "-nostdin", "-v", "error", *cut, "-i", film, "-vn", "-af", f"aresample=async=1:first_pts=0,{af}", "-ac", ac, "-ar", rate, "-f", "f32le", "-").stdout, np.float32)
+
+
 def transcript(src: str, film: Path | None = None) -> list:
     """Every spoken word with its time: from the Mac's transcript, or state/words (made here once when the film is at hand)."""
-    f, kept = ROOT / "work" / f"{Path(src).stem}.transcript.json", ROOT / "state" / "words" / f"{Path(src).stem}.json"
+    name = Path(src).stem if Path(src).suffix else src.replace("/", "_")         # fresh1/13 and fresh2/13 are two films
+    f, kept = ROOT / "work" / f"{name}.transcript.json", ROOT / "state" / "words" / f"{name}.json"
     if kept.exists():
         return [tuple(w) for w in json.loads(kept.read_text())]
     if not f.exists() and not film:
@@ -109,9 +124,8 @@ def transcript(src: str, film: Path | None = None) -> list:
     if f.exists():
         d = json.loads(f.read_text())
     else:
-        import numpy as np
         from faster_whisper import WhisperModel
-        sound = np.frombuffer(sh("ffmpeg", "-nostdin", "-v", "error", "-i", film, "-vn", "-ac", 1, "-ar", 16000, "-f", "f32le", "-").stdout, np.float32)      # not the file: its own reader breaks with new versions of PyAV
+        sound = pcm(film, 16000)                                                # not the file: its own reader breaks with new versions of PyAV
         d = [{"w": w.word, "s": w.start, "e": w.end} for x in WhisperModel("small.en", compute_type="int8").transcribe(sound, word_timestamps=True, vad_filter=True)[0] for w in x.words]
     ws = d["words"] if isinstance(d, dict) and "words" in d else [w for s in d["segments"] for w in s.get("words") or []] if isinstance(d, dict) else d
     out = joined([((w.get("word") or w.get("w") or w.get("text") or "").strip(), float(w.get("start", w.get("s", 0))), float(w.get("end", w.get("e", 0)))) for w in ws])
@@ -216,7 +230,7 @@ class Words:
         return pill([fit(x, size, 960, fill=BLACK, key=BLACK) for x in lines], back=back, pad=(26, 12), gap=-8, r=14)
 
     def text(self, t: str, size: int, wide: int, fill=WHITE) -> Image.Image:
-        return self.boxed([t], round(size * .62)) if self.o.get("box") else fit(t, size, wide, fill=fill, edge=9)
+        return self.boxed(t.split("\n"), round(size * .62)) if self.o.get("box") else fit(t, size, wide, fill=fill, edge=9)
 
     def board(self, t: float) -> tuple:
         """(which step, frames since it came) of every box; -1 = still waiting."""
@@ -232,7 +246,7 @@ class Words:
         b = self.o["board"]["boxes"][i]; up = 26 if "n" in b else 0          # the place number sits on the upper edge, never on a letter
         im = Image.new("RGBA", (wide, 150 + up)); d = ImageDraw.Draw(im)
         d.rounded_rectangle((0, 10 + up // 2, wide - 1, 149 + up), 14, fill=(*WHITE, 255 if k >= 0 else 150), outline=(46, 224, 60, 255) if live else None, width=7 if live else 0)
-        for text, size, y in ((self.label(i, k), 38, 22 + up), (b["steps"][k][1] if k >= 0 else "?", 70, 56 + up if k >= 0 else 36 + up // 2)):
+        for text, size, y in ((self.label(i, k), 38, 22 + up), (b["steps"][k][1] if k >= 0 else "?", 70, 56 + up if self.label(i, k) else 36 + up // 2)):
             p = fit(text, size, wide - 24, fill=BLACK, key=BLACK); im.alpha_composite(p, (max(0, (wide - p.width) // 2), y + (round(size * 1.34) - p.height) // 2))
         if "n" in b:
             x = wide // 2 - 24; d.ellipse((x, 0, x + 47, 47), fill=(*BLACK, 255), outline=(*WHITE, 255), width=3); d.text((x + 24, 24), str(b["n"]), font=font(30), fill=(*WHITE, 255), anchor="mm")
@@ -311,8 +325,8 @@ def sound(o: dict, shots: list[dict], when: list, total: float, d: Path) -> Path
     n = int(round(total * SR)); voice, fx = np.zeros((n, 2)), np.zeros((n, 2))
     for s, (a, b) in [*zip(shots, when), *[(v | {"say": True}, (v["at"], v["at"] + v["out"] - v["in"])) for v in o.get("voice", [])]]:
         if s.get("say") or s.get("noise"):
-            v = s.get("speed", 1); raw = sh("ffmpeg", "-nostdin", "-v", "error", "-ss", s["in"], "-t", s["out"] - s["in"], "-i", source(o["campaign"], s["src"]), "-vn", "-af", f"atempo={min(2, max(.5, v))}", "-ac", 2, "-ar", SR, "-f", "f32le", "-").stdout
-            x = np.frombuffer(raw, np.float32).reshape(-1, 2).astype(float)[: int((b - a) * SR)]; k = min(720, len(x) // 4)
+            v = s.get("speed", 1); raw = pcm(source(o["campaign"], s["src"]), SR, "-ss", s["in"], "-t", s["out"] - s["in"], ac=2, af=f"atempo={min(2, max(.5, v))}")
+            x = raw.reshape(-1, 2).astype(float)[: int((b - a) * SR)]; k = min(720, len(x) // 4)
             x[:k] *= np.linspace(0, 1, k)[:, None]; x[-k:] *= np.linspace(1, 0, k)[:, None]
             r = np.sqrt((x ** 2).mean()) + 1e-6; i = int(a * SR); x = x * (min(4, .11 / r) if s.get("say") else s["noise"]); voice[i:i + len(x)] += x[: n - i]
     sys.path.insert(0, str(SCORE))
@@ -341,6 +355,8 @@ def build(o: dict, out: Path) -> Path:
     with ThreadPoolExecutor(4) as ex:
         shots = o["shots"] = list(ex.map(lambda s: steady(s, cuts_in(source(o["campaign"], s["src"]), s["in"], s["out"])), o["shots"]))
     when = lengths(shots); total = when[-1][1]; words = {s["src"]: transcript(s["src"]) for s in [*shots, *o.get("voice", [])] if s.get("say") or "at" in s}
+    if bad := rude(o, words):
+        raise SystemExit(f"{o['id']}: a swear word would be heard: {', '.join(bad)}")
     out.mkdir(parents=True, exist_ok=True); film = out / f"{o['id']}.mp4"
     with tempfile.TemporaryDirectory() as t:
         d = Path(t)

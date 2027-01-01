@@ -1,0 +1,78 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-half-off
+campaign: pokemon-clipping
+title: 'The seller was BEGGING them to bid 😭 #Shorts'
+caption: 'The app says $491. It went for $275. Would you have taken it? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: The seller's own panic is the hook, the price is the proof
+headline:
+- The seller is *begging* them to bid 😭
+- the app says $491
+head_until: 4.17
+shots:
+- src: fresh1/13
+  in: 26.25
+  out: 30.35
+  say: true
+  mute_words: true
+  y: 0.62
+- src: fresh1/13
+  in: 33.95
+  out: 36.75
+  say: true
+  y: 0.62
+- src: fresh1/13
+  in: 36.75
+  out: 54.8
+  speed: 6
+  sync: true
+  y: 0.62
+- src: fresh1/13
+  in: 54.8
+  out: 58.3
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  fx: pop
+  at: 6.95
+  until: 11.1
+  text: anyone?? 😶
+- y: 148
+  size: 86
+  at: 11.1
+  until: 13.4
+  text: 'SOLD for $275
+
+    $216 under the app 🤯'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $491
+  - name: they bid
+    steps:
+    - - 0.0
+      - $240
+    - - 2.25
+      - $255
+    - - 7.03
+      - $265
+    - - 8.23
+      - $275
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 8.23
+  seed: 46

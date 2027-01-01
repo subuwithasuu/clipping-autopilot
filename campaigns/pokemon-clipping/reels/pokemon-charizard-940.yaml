@@ -1,0 +1,77 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-charizard-940
+campaign: pokemon-clipping
+title: '$4,954 Charizard. 8 seconds left. Nobody bids 😳 #Shorts'
+caption: 'The app says $4,954. The last bid says $940. Steal, or is something wrong with it? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: The clock in the picture is the tension, the gap between both numbers is the question
+headline:
+- '*$4,954* Charizard. 8 seconds left'
+- and nobody else bids 😳
+head_until: 7.58
+shots:
+- src: fresh1/3
+  in: 1.0
+  out: 9.4
+  speed: 1.35
+  sync: true
+  y: 0.62
+- src: fresh1/3
+  in: 9.4
+  out: 13.4
+  sync: true
+  y: 0.62
+notes:
+- y: 148
+  size: 86
+  at: 7.58
+  until: 10.233333333333333
+  text: 'SOLD for $940
+
+    would you buy it? 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $4,954
+  - name: they bid
+    steps:
+    - - 0.0
+      - $940
+  - name: time left
+    steps:
+    - - 0.0
+      - 0:08
+    - - 0.74
+      - 0:07
+    - - 1.48
+      - 0:06
+    - - 2.22
+      - 0:05
+    - - 2.96
+      - 0:04
+    - - 3.7
+      - 0:03
+    - - 4.44
+      - 0:02
+    - - 5.19
+      - 0:01
+    - - 5.93
+      - 0:00
+    - - 7.58
+      - SOLD
+music:
+  genre: suspense
+  gain: 0.8
+  turn: 7.58
+  seed: 41

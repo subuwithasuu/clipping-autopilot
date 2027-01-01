@@ -2,6 +2,7 @@
 """New reels go out. Since 31 Dec 2026 without a question ("i cant approve everything so you post it"): what passed the strict look is posted by itself. ask_owner: true in config/autopilot.yaml brings the question back:
 GitHub mails an issue with the new reels, the owner's answer to that mail decides. No Mac, no mail password.
   python scripts/owner_yes.py ask ID [ID ...]     these reels go out, or one issue for them when the owner wants to be asked (on GitHub: it sends no mail about issues that you open yourself)
+  python scripts/owner_yes.py add ID [ID ...]     films made by hand (campaigns/*/reels/ID.yaml, work/recipes/ID.mp4): into the line in this order, then as "ask". Only after you have looked at them: AGENTS.md, "Making a clipping reel"
   python scripts/owner_yes.py unasked             reels a brand has approved and nobody has asked the owner about: one line per campaign, "campaign ID ID ..."
   python scripts/owner_yes.py answer              reads the comment that started the workflow (GITHUB_EVENT_PATH); only the owner's own words count
 Answers: "yes" = all, "yes 1 3" = only these, "no 2 text too small" = the reason goes to the next orders."""
@@ -111,10 +112,31 @@ def key_note(reels: list[dict], queue: list[dict]) -> list[str]:
     return first + [f"**{c}** has no key yet: they go out by themselves as soon as you sign in to that channel once. Your yes is kept until then." for c in shut] + [""] * bool(shut)
 
 
+def head(x: dict) -> str:
+    return re.sub(r"\W+", " ", x.get("hook") or x["id"]).strip().lower()
+
+
+def add(root: Path, ids: list[str], queue: list[dict]) -> None:
+    """Films made by hand get their place in the line. The order of the line is the order of posting."""
+    for i in ids:
+        order, film, used = next((root / "campaigns").glob(f"*/reels/{i}.yaml"), None), root / "work" / "recipes" / f"{i}.mp4", {head(x): x["id"] for x in queue}
+        if any(x["id"] == i for x in queue):
+            raise SystemExit(f"{i} is in the line already")
+        if not order or not film.exists():
+            raise SystemExit(f"{i}: no order or no film")
+        if film.stat().st_mtime < order.stat().st_mtime:
+            raise SystemExit(f"{i}: the film is older than its order, build it again")
+        o = yaml.safe_load(order.read_text()); x = {"id": i, "campaign": order.parts[-3], "file": f"work/recipes/{i}.mp4", "caption": o["caption"], "title": o["title"], "hook": " ".join(o["headline"]), "hook_style": "recipe",
+             "source": o["shots"][0]["src"], "created": datetime.now(timezone.utc).isoformat(timespec="seconds"), "status": "asked", "note": "made by hand"}
+        if head(x) in used:
+            raise SystemExit(f"{i}: {used[head(x)]} has the same headline, and no headline runs twice")
+        queue.append(x)
+
+
 def unasked(queue: list[dict], asks: dict) -> dict[str, list[str]]:
     """Reels that wait for the owner and are in no question yet, per campaign. One for each headline, because no headline runs twice; at most MOST waiting per campaign, the rest after the answer.
     shortcut: a reel the brand approved for Instagram only is left out, because no Instagram page has a key yet (31 Dec 2026)."""
-    known, head, out = {i for ids in asks.values() for i in ids}, lambda x: re.sub(r"\W+", " ", x.get("hook") or x["id"]).strip().lower(), {}
+    known, out = {i for ids in asks.values() for i in ids}, {}
     used, waits = {head(x) for x in queue if x["status"] != "asked" or x["id"] in known}, Counter(x["campaign"] for x in queue if x["status"] == "asked" and x["id"] in known)
     for x in queue:
         if x["status"] == "asked" and x["id"] not in known and head(x) not in used and waits[x["campaign"]] < MOST and (x.get("channels") or not x.get("cleared")):
@@ -161,5 +183,7 @@ def answer() -> None:
 if __name__ == "__main__":
     if sys.argv[1:2] == ["unasked"]:
         print("\n".join(" ".join([c, *ids]) for c, ids in unasked(json.loads(QUEUE.read_text()), json.loads(ASKED.read_text()) if ASKED.exists() else {}).items()))
+    elif sys.argv[1:2] == ["add"]:
+        rows = json.loads(QUEUE.read_text()); add(ROOT, sys.argv[2:], rows); QUEUE.write_text(json.dumps(rows, indent=1, ensure_ascii=False)); ask(sys.argv[2:])
     else:
         ask(sys.argv[2:]) if sys.argv[1:2] == ["ask"] else answer()

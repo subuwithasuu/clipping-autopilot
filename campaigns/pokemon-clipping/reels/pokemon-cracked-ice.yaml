@@ -1,0 +1,87 @@
+box: true
+plain: true
+tall: 1520
+pic_y: 400
+head_y: 148
+caps_y: 148
+id: pokemon-cracked-ice
+campaign: pokemon-clipping
+title: 'The app says $16.05. The chat says NO 😭 #Shorts'
+caption: 'Same Gyarados, special print: cracked ice. Would you pay $92? 👇 @whatprice_app
+
+
+  #pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive'
+why: A small lesson at the end, why one print costs more than the other
+headline:
+- The app says *$16.05*
+- the chat says no 😭
+head_until: 9.23
+shots:
+- src: fresh2/18
+  in: 52.4
+  out: 54.85
+  say: true
+  mute_words: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/18
+  in: 54.85
+  out: 78.0
+  speed: 6
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/18
+  in: 78.0
+  out: 84.0
+  speed: 2.5
+  sync: true
+  zoom: 1.36
+  y: 0.04
+- src: fresh2/18
+  in: 84.0
+  out: 87.9
+  sync: true
+  zoom: 1.36
+  y: 0.04
+notes:
+- y: 148
+  size: 86
+  at: 9.23
+  until: 12.633333333333333
+  text: 'SOLD for $92
+
+    worth it for cracked ice? 🧊 👇'
+  fx: impact
+board:
+  y: 316
+  boxes:
+  - name: the app says
+    steps:
+    - - 0
+      - $16.05
+  - name: they bid
+    steps:
+    - - 0.6
+      - $1
+    - - 2.82
+      - $60
+    - - 3.49
+      - $70
+    - - 3.7
+      - $75
+    - - 4.41
+      - $78
+    - - 4.95
+      - $81
+    - - 5.2
+      - $84
+    - - 5.74
+      - $89
+    - - 6.53
+      - $92
+music:
+  genre: phonk
+  gain: 0.8
+  turn: 6.53
+  seed: 55
