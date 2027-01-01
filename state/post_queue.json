@@ -347,8 +347,8 @@
   "start": 2.4,
   "end": 47.75,
   "created": "2026-12-28T16:41:45+00:00",
-  "note": "approved by the owner",
-  "status": "mac_approved",
+  "note": "the last try broke off: look on the page whether it is online before it is posted again",
+  "status": "post_failed",
   "mac": true,
   "pages": [
    "scalemindsetdaily",
@@ -358,8 +358,7 @@
   "channels": [
    "boardroomdailyhq"
   ],
-  "title": "One hour to build your entire home 🏠 @BOXABL #Shorts",
-  "trying": "2027-01-01T14:08+00:00"
+  "title": "One hour to build your entire home 🏠 @BOXABL #Shorts"
  },
  {
   "id": "boxabl-studio-01",
