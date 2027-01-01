@@ -64,5 +64,27 @@
   "url": "https://www.youtube.com/shorts/VTTfBSFIZes",
   "at": "2027-01-01T13:30:22+00:00",
   "public": true
+ },
+ {
+  "channel": "pokepricedailyhq",
+  "shown_as": "PokePrice Daily",
+  "clip": "pokemon-gengar-1000",
+  "campaign": "pokemon-clipping",
+  "hook": "Will this Gengar hit *$1,000*? 👻 the app says $725",
+  "format": "",
+  "url": "https://www.youtube.com/shorts/xTKoUO2Zbao",
+  "at": "2027-01-01T14:00:40+00:00",
+  "public": true
+ },
+ {
+  "channel": "ringsiderockeditshq",
+  "shown_as": "Ringside Rock Edits",
+  "clip": "harley-wrestling-cruise",
+  "campaign": "harley-cameron",
+  "hook": "POV: you're on a *WRESTLING CRUISE* 🚢 and the wrestler starts singing 🤯",
+  "format": "",
+  "url": "https://www.youtube.com/shorts/LyHwSWz3m1w",
+  "at": "2027-01-01T14:00:40+00:00",
+  "public": true
  }
 ]

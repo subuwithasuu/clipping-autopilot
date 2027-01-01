@@ -449,9 +449,38 @@
    "youtube": "https://www.youtube.com/shorts/VTTfBSFIZes"
   },
   "posted_at": "2027-01-01T13:30:33Z",
-  "status": "urgent",
+  "status": "expired",
   "submitted": {
    "youtube": "error: Locator.fill: Timeout 25000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"dialog\").last.get_by_placeholder(re.compi /home/ubuntu/clipping-autopilot/data/cr_debug/20270101-133814_submit_youtube"
+  }
+ },
+ {
+  "id": "pokemon-gengar-1000_yt",
+  "campaign": "pokemon-clipping",
+  "hook": "Will this Gengar hit *$1,000*? 👻 the app says $725",
+  "caption": "Stuck at $990 with the clock running. Would you have said one more? 👇 @whatprice_app\n\n#pokemon #pokemoncards #pokemontcg #tcg #cardcollector #pokemoncommunity #whatprice #tcgstreamer #pokemonlive",
+  "links": {
+   "youtube": "https://www.youtube.com/shorts/xTKoUO2Zbao"
+  },
+  "posted_at": "2027-01-01T14:00:50Z",
+  "status": "done",
+  "submitted": {
+   "youtube": "ok"
+  },
+  "handed_in_at": "2027-01-01T14:01:25+00:00"
+ },
+ {
+  "id": "harley-wrestling-cruise_yt",
+  "campaign": "harley-cameron",
+  "hook": "POV: you're on a *WRESTLING CRUISE* 🚢 and the wrestler starts singing 🤯",
+  "caption": "A wrestling cruise, and one of the wrestlers has her own rock band 🤘 Would you book it? 👇\n\n#HarleyCameron #aew #wrestling #rock #cruise #livemusic #concert",
+  "links": {
+   "youtube": "https://www.youtube.com/shorts/LyHwSWz3m1w"
+  },
+  "posted_at": "2027-01-01T14:01:43Z",
+  "status": "urgent",
+  "submitted": {
+   "youtube": "error: Locator.fill: Timeout 25000ms exceeded.\nCall log:\n  - waiting for get_by_role(\"dialog\").last.get_by_placeholder(re.compi /home/ubuntu/clipping-autopilot/data/cr_debug/20270101-140924_submit_youtube"
   }
  }
 ]
