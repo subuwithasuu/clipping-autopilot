@@ -679,9 +679,40 @@
    "youtube": "https://youtube.com/shorts/3j9Jas19zek"
   },
   "posted_at": "2027-01-01T19:04:14Z",
-  "status": "retry",
+  "status": "done",
   "submitted": {
    "youtube": "ok"
-  }
+  },
+  "handed_in_at": "2027-01-01T19:09:37+00:00"
+ },
+ {
+  "id": "boxabl-studio-04_yt",
+  "campaign": "boxabl",
+  "hook": "INSIDE THE MASSIVE BOXABL MEGA-FACTORY",
+  "caption": "Inside The Massive Boxabl Mega-Factory — inside the foldable BOXABL Casita. @BOXABL #boxabl #tinyhome #elonmusk #housing",
+  "links": {
+   "youtube": "https://youtube.com/shorts/4z1z36Q0NFM"
+  },
+  "posted_at": "2027-01-01T19:10:39Z",
+  "status": "done",
+  "submitted": {
+   "youtube": "ok"
+  },
+  "handed_in_at": "2027-01-01T19:11:26+00:00"
+ },
+ {
+  "id": "boxabl-studio-05_yt",
+  "campaign": "boxabl",
+  "hook": "INSIDE THE MASSIVE BOXABL MEGA-FACTORY",
+  "caption": "Inside The Massive Boxabl Mega-Factory — inside the foldable BOXABL Casita. @BOXABL #boxabl #tinyhome #elonmusk #housing",
+  "links": {
+   "youtube": "https://youtube.com/shorts/VrWklXqZn_w"
+  },
+  "posted_at": "2027-01-01T19:15:59Z",
+  "status": "done",
+  "submitted": {
+   "youtube": "ok"
+  },
+  "handed_in_at": "2027-01-01T19:17:51+00:00"
  }
 ]
