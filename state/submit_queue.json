@@ -669,5 +669,19 @@
   "submitted": {
    "instagram": "error: the window closed, but the site does not have the link"
   }
+ },
+ {
+  "id": "boxabl-studio-03_yt",
+  "campaign": "boxabl",
+  "hook": "FULL KITCHEN HIDDEN INSIDE A TINY BOX",
+  "caption": "Full Kitchen Hidden Inside A Tiny Box — inside the foldable BOXABL Casita. @BOXABL #boxabl #tinyhome #elonmusk #housing",
+  "links": {
+   "youtube": "https://youtube.com/shorts/3j9Jas19zek"
+  },
+  "posted_at": "2027-01-01T19:04:14Z",
+  "status": "retry",
+  "submitted": {
+   "youtube": "ok"
+  }
  }
 ]

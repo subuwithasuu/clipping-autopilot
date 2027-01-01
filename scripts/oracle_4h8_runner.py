@@ -76,12 +76,20 @@ def main() -> int:
         alert_owner("yt-keys", "A YouTube channel needs a new sign-in", ch.stdout.strip().splitlines()[-1],
                     "Tell Claude or Antigravity: sign in to the YouTube channels again. They open the pages, you press Allow. If this comes every week: the Google app is still in test mode and must be published.")
 
+    if ch.returncode == 4:
+        alert_owner("yt-channel", "A YouTube channel does not take our reels", ch.stdout.strip().splitlines()[-1],
+                    "Open YouTube Studio with this channel once: often it shows a notice. The other channels go on posting, and no reel is lost.")
+
     # 2c. Every Instagram page through the official API, as soon as it has a key (config/channels.yaml)
     ig = run([PY, "scripts/ig_channels.py"], timeout=1700)
     print((ig.stdout + ig.stderr[-300:]).strip(), flush=True)
     if ig.returncode == 3:
         alert_owner("ig-keys", "An Instagram page needs a new key", ig.stdout.strip().splitlines()[-1],
                     "In developers.facebook.com, our app, Instagram, Generate access tokens: press the button next to the page, then run `python scripts/ig_channels.py login` and paste the key.")
+
+    if ig.returncode == 4:
+        alert_owner("ig-page", "An Instagram page does not take our reels", ig.stdout.strip().splitlines()[-1],
+                    "Open Instagram on your phone with this page. Often there is a question to answer, for example \"confirm it's you\". The other pages go on posting, and no reel is lost.")
 
     # 3. YouTube backfill (API backfill when youtube_api_backfill is enabled, else no-op)
     yb = run([PY, "scripts/youtube_backfill.py"], timeout=900)

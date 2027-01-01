@@ -52,6 +52,11 @@ with tempfile.TemporaryDirectory() as t:
             code = C.main()
         q[:] = json.loads((T / "state/post_queue.json").read_text()); return code, out.getvalue()
 
+    # YouTube refuses a channel for a while (its own daily limit, for example): no reel is used up, the next try takes another one, after three refusals the owner hears of it
+    (T / "config/autopilot.yaml").write_text("youtube_channels: true\n"); keep_ = (C.pick, C.post, [dict(x) for x in q]); tried_ = []; cy_ = (T / "config/channels.yaml").read_text(); (T / "config/channels.yaml").write_text("per_day: 3\nyoutube:\n  one: {key: k1, campaigns: [boxabl]}\n")
+    def refuse(name, ch, x, now): tried_.append(x["id"]); raise OSError("uploadLimitExceeded")
+    C.post = refuse; codes_ = [run()[0] for _ in range(3)]; assert codes_ == [0, 0, 4] and len(set(tried_)) >= 2 and not any(x.get("youtube") == "failed" for x in q) and json.loads((T / "state/yt_fails.json").read_text())["one"]["n"] == 3, (codes_, tried_)
+    C.pick, C.post, q[:] = keep_; (T / "config/channels.yaml").write_text(cy_); (T / "state/yt_fails.json").unlink(); sent.clear(); looked.clear()
     (T / "config/autopilot.yaml").write_text("youtube_channels: false\n")
     assert run()[0] == 0 and not sent, "the switch is off"
     (T / "config/autopilot.yaml").write_text("youtube_channels: true\n")

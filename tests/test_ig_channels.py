@@ -42,6 +42,17 @@ with tempfile.TemporaryDirectory() as t:
     assert "meanwhile" in QF.read_text(), "what somebody else wrote into the queue during the post must stay"
     assert q["a"].endswith("/1") and q["b"] == "ready" and q["e"].endswith("/2") and q["c"] == "ready" and q["d"] == "no" and noted == ["instagram"] * 2, q
     assert [x["id"] for x in json.loads((I.C.STATE / "submit_queue.json").read_text())] == ["a_ig", "e_ig"]
+# Meta refuses a page now and then (startupstagedaily, 1 Jan 2027, three times in one evening): its reels are not used up, the next try takes another one, after three refusals the owner hears of it
+with tempfile.TemporaryDirectory() as t_:
+    I.C.ROOT, I.C.STATE = Path(t_), Path(t_) / "state"; I.C.STATE.mkdir(); (I.C.ROOT / "config").mkdir(); I.DONE, I.KEYS = I.C.STATE / "ig_posts.json", Path(t_) / "k.json"; I.KEYS.write_text(json.dumps({"p": {"token": "T", "user_id": "1", "made": I.datetime.now(I.timezone.utc).isoformat()}}))
+    (I.C.ROOT / "config" / "channels.yaml").write_text("per_day: 3\ninstagram:\n  p: {campaigns: [c]}\n"); (I.C.ROOT / "config" / "posting.yaml").write_text("schedule: {timezone: UTC, windows: []}\n"); QF_ = I.C.STATE / "post_queue.json"; QF_.write_text(json.dumps([{"id": i, "campaign": "c", "hook": i, "caption": "", "instagram": "ready"} for i in ("r1", "r2")]))
+    tried_ = []; old_post, old_due, old_first, old_posted = I.post, I.C.due, I.C.draft_first, I.C.posted; I.C.due, I.C.draft_first, I.C.posted = lambda *k: True, lambda *k: False, lambda f: set(); I.sys.argv = ["x"]
+    def no_(name, k, x, now): tried_.append(x["id"]); raise SystemExit("Graph API error 400 rupload ProcessingFailedError")
+    I.post = no_; codes_ = [I.main() for _ in range(3)]; rows_ = json.loads(QF_.read_text()); book_ = json.loads((I.C.STATE / "ig_fails.json").read_text())
+    assert tried_ == ["r1", "r2", "r1"] and all(r["instagram"] == "ready" for r in rows_) and codes_ == [0, 0, 4] and book_["p"]["n"] == 3 and "ProcessingFailed" in book_["p"]["why"], (tried_, codes_, rows_, book_)
+    I.post, I.C.hand_in, I.C.link_is_in = lambda name, k, x, now: {"channel": name, "clip": x["id"], "hook": x["hook"], "url": "https://i/1", "at": now.isoformat()}, lambda *k: None, lambda *k: True
+    assert I.main() == 0 and json.loads((I.C.STATE / "ig_fails.json").read_text()) == {} and sum(r["instagram"] == "https://i/1" for r in json.loads(QF_.read_text())) == 1
+    I.post, I.C.due, I.C.draft_first, I.C.posted = old_post, old_due, old_first, old_posted
 # since 1 Jan 2027 Meta gives keys that do not end and work on another address (scripts/ig_connect.py)
 seen_ = []; I.pm.call = lambda *k, **q: seen_.append(k) or {"access_token": "new"}; old_ = "2026-01-01T00:00:00+00:00"; ks = {"never": {"token": "T", "user_id": "9", "made": old_, "host": "https://graph.facebook.com", "ends": False}, "sixty": {"token": "T", "user_id": "8", "made": old_}}; I.save = lambda keys: None
 assert I.renew(ks, I.datetime.now(I.timezone.utc)) == [] and len(seen_) == 1 and ks["never"]["token"] == "T" and ks["sixty"]["token"] == "new", (seen_, ks)

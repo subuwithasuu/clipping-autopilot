@@ -51,7 +51,13 @@ def renew(keys: dict, now: datetime) -> list[str]:
 
 def post(name: str, k: dict, x: dict, now: datetime) -> dict:
     pm.G, pm.IG, pm.TOKEN = f"{k.get('host', HOST)}/{pm.V}", k["user_id"], k["token"]
-    url = pm.post_instagram(C.video(x), x["caption"])
+    film = C.video(x)
+    try:
+        url = pm.post_instagram(film, x["caption"])
+    except SystemExit as e:                                                 # refused while uploading, so nothing is online yet
+        if "rupload" not in str(e):
+            raise
+        url = pm._post_instagram(film, x["caption"], f"https://github.com/{C.REPO}/releases/download/clips/{x['id']}.mp4")
     C.note("instagram", url, x, now)
     return {"channel": name, "clip": x["id"], "campaign": x["campaign"], "hook": x.get("hook", ""), "url": url, "at": now.isoformat(timespec="seconds")}
 
@@ -68,9 +74,9 @@ def main() -> int:
     if not dry and sorted(keys) != C.load(C.STATE / "ig_keys.json", []):
         (C.STATE / "ig_keys.json").write_text(json.dumps(sorted(keys), indent=1))       # names only, as in state/channel_keys.json
     sched, q, done = yaml.safe_load((C.ROOT / "config" / "posting.yaml").read_text())["schedule"], C.load(C.STATE / "post_queue.json", []), C.load(DONE, [])
-    was = copy.deepcopy(q)
+    was, book = copy.deepcopy(q), C.STATE / "ig_fails.json"; fails = C.load(book, {}); before = copy.deepcopy(fails)
     for name, page in pages["instagram"].items():
-        x = C.pick(name, page, q, done, "instagram", "ig_pages") if name in keys and name not in dead and C.due(name, sched, pages["per_day"], done, now) else None
+        x = C.pick(name, page, sorted(q, key=lambda r: r.get("ig_fails", 0)), done, "instagram", "ig_pages") if name in keys and name not in dead and C.due(name, sched, pages["per_day"], done, now) else None
         if not x:
             continue
         if dry:
@@ -78,18 +84,23 @@ def main() -> int:
         try:
             p = post(name, keys[name], x, now)
         except (Exception, SystemExit) as e:  # noqa: BLE001
-            said = f"{type(e).__name__}: {e}"[:220].replace(keys[name]["token"], "KEY"); x["ig_fails"] = x.get("ig_fails", 0) + 1; x["instagram"] = "failed" if x["ig_fails"] > 1 else "ready"
+            said = f"{type(e).__name__}: {e}"[:220].replace(keys[name]["token"], "KEY"); x["ig_fails"] = x.get("ig_fails", 0) + 1                       # the reel stays ready, the next try takes another one: mostly it is the page that is refused, not the film
+            fails[name] = {"n": fails.get(name, {}).get("n", 0) + 1, "why": said, "at": now.isoformat(timespec="minutes")}
             if '"code":190' in said:                                       # Meta: the key is no longer valid
-                dead.append(name); x["instagram"] = "ready"
+                dead.append(name)
             print(f"instagram: {name} {x['id']} not posted: {said}")
         else:
-            done.append(p); x["instagram"] = p["url"]; DONE.write_text(json.dumps(done, indent=1, ensure_ascii=False)); C.hand_in(x, "ig", "instagram", p["url"], now); print(f"instagram: {p['url']} on {name}")
+            fails.pop(name, None); done.append(p); x["instagram"] = p["url"]; DONE.write_text(json.dumps(done, indent=1, ensure_ascii=False)); C.hand_in(x, "ig", "instagram", p["url"], now); print(f"instagram: {p['url']} on {name}")
         was = merge_state.keep(C.STATE / "post_queue.json", was, q)
         if x["instagram"].startswith("http") and not C.link_is_in(x["id"] + "_ig"):
             break
+    if not dry and fails != before:
+        book.write_text(json.dumps(fails, indent=1))
     if dead:
-        print("instagram: new key needed: " + ", ".join(dead))
-    return 3 if dead else 0
+        print("instagram: new key needed: " + ", ".join(dead)); return 3
+    if stuck := [f"{n}: {f['why']}" for n, f in fails.items() if f["n"] >= 3 and f != before.get(n)]:
+        print("instagram: a page is refused again and again: " + "; ".join(stuck)); return 4
+    return 0
 
 
 if __name__ == "__main__":

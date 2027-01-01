@@ -158,13 +158,14 @@ def main() -> int:
     if not on and not a.dry_run:
         print("channels: switched off in config/autopilot.yaml"); return 0
     now, q, done = datetime.now(timezone.utc), load(STATE / "post_queue.json", []), load(STATE / "channel_posts.json", [])
+    book = STATE / "yt_fails.json"; fails = load(book, {}); before = copy.deepcopy(fails)
     was = copy.deepcopy(q); have = sorted(n for n, ch in cfg["youtube"].items() if key_of(n, ch).exists())
     if os.environ.get("CR_STATE") and have != load(STATE / "channel_keys.json", []):
         (STATE / "channel_keys.json").write_text(json.dumps(have, indent=1))           # names only: everybody else sees which channels can post
     for name, ch in cfg["youtube"].items():
         if not (a.now == name or not a.now and due(name, sched, cfg["per_day"], done, now)):
             continue
-        x = pick(name, ch, q, done)
+        x = pick(name, ch, sorted(q, key=lambda r: r.get("yt_fails", 0)), done)
         if not x or ch.get("new") and not key_of(name, ch).exists():      # new = waits for its first sign-in: no alarm
             continue
         if a.dry_run:
@@ -178,19 +179,23 @@ def main() -> int:
             if "invalid_grant" in said or "not logged in" in said:
                 dead.append(name)
             else:
-                x["yt_fails"] = x.get("yt_fails", 0) + 1
-                x["youtube"] = "failed" if x["yt_fails"] > 1 else "ready"
+                x["yt_fails"] = x.get("yt_fails", 0) + 1                        # the reel stays ready, the next try takes another one: mostly it is the channel that is refused, not the film
+                fails[name] = {"n": fails.get(name, {}).get("n", 0) + 1, "why": said, "at": now.isoformat(timespec="minutes")}
             print(f"channels: {name} {x['id']} not posted: {said}")
         else:
-            p["public"] = public(p["url"].rsplit("/", 1)[1]); done.append(p); x["youtube"] = p["url"]
+            fails.pop(name, None); p["public"] = public(p["url"].rsplit("/", 1)[1]); done.append(p); x["youtube"] = p["url"]
             hand_in(x, "yt", "youtube", p["url"], now); (STATE / "channel_posts.json").write_text(json.dumps(done, indent=1, ensure_ascii=False))
             print(f"channels: {p['url']} on {p['shown_as'] or name}, public: {p['public']}")
         was = merge_state.keep(STATE / "post_queue.json", was, q)
         if x["youtube"].startswith("http") and not link_is_in(x["id"] + "_yt"):
             break
+    if not a.dry_run and fails != before:
+        book.write_text(json.dumps(fails, indent=1))
     if dead:
-        print("channels: sign in again: " + ", ".join(dead))
-    return 3 if dead else 0
+        print("channels: sign in again: " + ", ".join(dead)); return 3
+    if stuck := [f"{n}: {f['why']}" for n, f in fails.items() if f["n"] >= 3 and f != before.get(n)]:
+        print("channels: a channel is refused again and again: " + "; ".join(stuck)); return 4
+    return 0
 
 
 if __name__ == "__main__":

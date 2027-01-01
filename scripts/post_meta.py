@@ -65,15 +65,16 @@ def post_instagram(video, caption):
     return _post_instagram(video, caption)
 
 
-def _post_instagram(video, caption):
-    size = os.path.getsize(video)
+def _post_instagram(video, caption, link=""):
+    """link = Meta fetches the film from there itself: the second way, for a page whose upload it refuses."""
     c = call("POST", f"{G}/{IG}/media", data=form({
-        "media_type": "REELS", "upload_type": "resumable", "caption": caption,
+        "media_type": "REELS", **({"video_url": link} if link else {"upload_type": "resumable"}), "caption": caption,
         "share_to_feed": "true", "access_token": TOKEN}))
-    cid, uri = c["id"], c["uri"]
-    with open(video, "rb") as f:
-        call("POST", uri, data=f.read(), headers={
-            "Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(size)})
+    cid = c["id"]
+    if not link:
+        with open(video, "rb") as f:
+            call("POST", c["uri"], data=f.read(), headers={
+                "Authorization": f"OAuth {TOKEN}", "offset": "0", "file_size": str(os.path.getsize(video))})
     for _ in range(90):                                   # up to ~7.5 min processing
         st = call("GET", f"{G}/{cid}", {"fields": "status_code,status", "access_token": TOKEN})
         if st.get("status_code") == "FINISHED":
