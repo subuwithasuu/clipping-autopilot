@@ -240,5 +240,38 @@
   "url": "https://www.youtube.com/shorts/xhYtx9pwYtM",
   "at": "2027-01-02T12:32:45+00:00",
   "public": true
+ },
+ {
+  "channel": "founderpitchdaily",
+  "shown_as": "Founder Pitch Daily",
+  "clip": "boxabl-drag-race",
+  "campaign": "boxabl",
+  "hook": "A drag race with *HOUSES* 🏁",
+  "format": "",
+  "url": "https://www.youtube.com/shorts/_Ob95awsVTE",
+  "at": "2027-01-02T13:00:22+00:00",
+  "public": true
+ },
+ {
+  "channel": "lastry-q9u",
+  "shown_as": "las try",
+  "clip": "pokemon-charizard-or-gengar",
+  "campaign": "pokemon-clipping",
+  "hook": "*Charizard* or *Gengar*? one breaks $1,000 🤯",
+  "format": "",
+  "url": "https://www.youtube.com/shorts/H6p64fr9zts",
+  "at": "2027-01-02T13:00:22+00:00",
+  "public": true
+ },
+ {
+  "channel": "dealdeskdaily",
+  "shown_as": "Deal Desk Daily",
+  "clip": "boxabl-scooter-job",
+  "campaign": "boxabl",
+  "hook": "First day at the *HOUSE* factory 🛴",
+  "format": "",
+  "url": "https://www.youtube.com/shorts/-ffTy_UCtOA",
+  "at": "2027-01-02T13:00:22+00:00",
+  "public": true
  }
 ]
