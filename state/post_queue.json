@@ -3592,5 +3592,23 @@
   },
   "youtube": "ready",
   "instagram": "ready"
+ },
+ {
+  "id": "boxabl-crane-delivery-drop",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-crane-delivery-drop.mp4",
+  "caption": "Would you order your next home on a flatbed truck? Tell us below @BOXABL",
+  "title": "Unboxing a real home in 60 seconds 📦 @BOXABL #Shorts",
+  "hook": "When a crane drops a *HOUSE* in your yard 🏗️",
+  "hook_style": "recipe",
+  "source": "5Lo54Lx7MCU",
+  "created": "2027-01-02T08:07:03+00:00",
+  "status": "asked",
+  "note": "waits for the owner's yes",
+  "marks": {
+   "stops_the_thumb": 7,
+   "clear_without_sound": 8,
+   "makes_you_feel": 7
+  }
  }
 ]

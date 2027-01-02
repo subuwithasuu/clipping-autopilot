@@ -1,0 +1,107 @@
+id: boxabl-crane-delivery-drop
+campaign: boxabl
+title: 'Unboxing a real home in 60 seconds 📦 @BOXABL #Shorts'
+caption: Would you order your next home on a flatbed truck? Tell us below @BOXABL
+why: A massive white building module hovering in mid-air hooked to a heavy crane. (form of LaV5XWaxMZc)
+headline:
+- When a crane drops a
+- '*HOUSE* in your yard 🏗️'
+shots:
+- src: 5Lo54Lx7MCU
+  x: 0.8
+  fx: whoosh
+  in: 126.3
+  out: 128.66
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  fx: slam
+  in: 128.82
+  out: 130.82
+- src: 5Lo54Lx7MCU
+  x: 0.6
+  fx: impact
+  in: 91.9
+  out: 92.8
+- src: 5Lo54Lx7MCU
+  x: 0.8
+  fx: slam
+  in: 97.18
+  out: 99.58
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  fx: pop
+  in: 258.58
+  out: 260.78
+- src: 5Lo54Lx7MCU
+  x: 0.2
+  fx: tick
+  in: 196.74
+  out: 200.74
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  fx: ding
+  in: 222.54
+  out: 224.82
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  in: 226.5
+  out: 227.5
+- src: 5Lo54Lx7MCU
+  x: 0.8
+  fx: shutter
+  in: 242.18
+  out: 244.68
+- src: 8JMrfSFQdpo
+  x: 0.5
+  fx: cash
+  in: 35.03
+  out: 37.41
+music:
+  genre: phonk
+  seed: 73
+  turn: 4.366666666666666
+  gain: 1.0
+tall: 1400
+head_y: 215
+caps_y: 1400
+notes:
+- at: 0.05
+  until: 2.3666666666666667
+  text: CRANE DELIVERY 🏗️
+  y: 1390
+- at: 2.4166666666666665
+  until: 4.366666666666666
+  text: DROPPED ON SITE
+  y: 1390
+- at: 4.416666666666666
+  until: 5.266666666666667
+  text: UNFOLDING NOW 🤯
+  y: 1390
+- at: 5.316666666666666
+  until: 7.666666666666667
+  text: ROOF GOES UP
+  y: 1390
+- at: 7.716666666666667
+  until: 9.866666666666667
+  text: WALL OPENS OUT
+  y: 1390
+- at: 9.916666666666668
+  until: 13.866666666666667
+  text: CREW AT WORK 🦺
+  y: 1390
+- at: 13.916666666666668
+  until: 16.133333333333333
+  text: FULL KITCHEN INSIDE
+  y: 1390
+- at: 16.183333333333334
+  until: 17.133333333333333
+  text: COZY BEDROOM ✨
+  y: 1390
+- at: 17.183333333333334
+  until: 19.633333333333333
+  text: GLASS SLIDING DOOR
+  y: 1390
+- at: 19.683333333333334
+  until: 22.0
+  text: DONE IN 1 HOUR ⏱️
+  y: 1390
