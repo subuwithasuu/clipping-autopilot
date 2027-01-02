@@ -191,7 +191,7 @@ class NoViewer(Exception):
 
 def a_day(campaign: str) -> int:
     """Reels the campaign's channels post on one day."""
-    c = yaml.safe_load((ROOT / "config" / "channels.yaml").read_text()); return c["per_day"] * sum(campaign in x["campaigns"] and not x.get("weak") and not x.get("no_new") for x in c["youtube"].values())
+    c = yaml.safe_load((ROOT / "config" / "channels.yaml").read_text()); return c["per_day"] * sum(campaign in x["campaigns"] and not x.get("weak") and not x.get("no_new") for x in c["youtube"].values()) + sum(campaign in x.get("also", []) for x in c["youtube"].values())
 
 
 def enough(queue: list[dict], campaign: str, posts_a_day: int = 0, drafts: list[dict] = ()) -> bool:

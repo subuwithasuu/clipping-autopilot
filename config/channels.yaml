@@ -4,6 +4,7 @@ per_day: 3            # the owner, 31 Dec 2026: "from 2 posts we can do 3"
 # Every key was matched to its real channel on 31 Dec 2026 (the file names are old and say nothing). channels.py checks it again before every upload: handle = the channel, video = one of its own videos, needed for keys that can only upload.
 # The owner, 1 Jan 2027: every campaign has 2 YouTube and 2 Instagram accounts. campaigns: [] = free, the next campaign the owner joins gets it. Parrot keeps five: the brand's yes counts only for the account on each draft; new drafts go to pitchroomdaily and dealdeskdaily (most views).
 # no_new: true = posts only what the brand has already cleared for it, gets no new drafts.
+# also: [boxabl] = while the channel's own brand has said yes to nothing, one reel a day of this campaign. 2 Jan 2027: pitchroomdaily and dealdeskdaily get 1,200 to 3,900 views per Short and stood idle since 27 Dec, while five other channels were shown to nobody.
 # weak: true = YouTube shows it to nobody (four posts, 0 to 11 views, while the sister channels get 1,300): no new reels until that changes.
 # New key: python scripts/youtube_sign_in.py saves it as yt_tokens/<channel>.json; the server needs a copy. Which channels have one there: state/channel_keys.json
 youtube:
@@ -14,8 +15,8 @@ youtube:
   pokepricedailyhq: {key: yt_tokens/pokepricedailyhq.json, campaigns: [pokemon-clipping]}
   lastry-q9u: {key: yt_tokens/lastry-q9u.json, new: true, campaigns: [pokemon-clipping]}      # "las try", the owner's word of 1 Jan 2027: Pokemon's second channel. @tcgpricedetectivehq exists, but none of the owner's signed-in accounts may open it
   boardroomdailyhq: {key: yt_tokens/9333_capitalbrief.json, video: VUpPJzZTGDc, weak: true, campaigns: [parrot-finance]}
-  pitchroomdaily: {key: yt_tokens/9334_founderpitch.json, handle: pitchroomdaily-d7h, video: SmerBmtwbfc, campaigns: [parrot-finance]}
-  dealdeskdaily: {key: yt_tokens/9336_pitchroom.json, handle: dealdeskdaily-w9c, video: N9BMRCxTnog, campaigns: [parrot-finance]}
+  pitchroomdaily: {key: yt_tokens/9334_founderpitch.json, handle: pitchroomdaily-d7h, video: SmerBmtwbfc, campaigns: [parrot-finance], also: [boxabl]}
+  dealdeskdaily: {key: yt_tokens/9336_pitchroom.json, handle: dealdeskdaily-w9c, video: N9BMRCxTnog, campaigns: [parrot-finance], also: [boxabl]}
   ventureclipdaily: {key: yt_tokens/9332_startupstage.json, video: MYIuLWmppRw, no_new: true, campaigns: [parrot-finance]}
   capitalbriefdailyhq: {key: yt_tokens/9337_dealdesk.json, video: SZW6W9Q8i18, no_new: true, campaigns: [parrot-finance]}
   wrathstageclipshq: {key: yt_tokens/wrathstageclipshq.json, campaigns: [harley-cameron]}

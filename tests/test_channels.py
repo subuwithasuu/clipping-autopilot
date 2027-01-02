@@ -45,6 +45,7 @@ with tempfile.TemporaryDirectory() as t:
     reel = lambda i, hook, camp="boxabl", **k: {"id": i, "campaign": camp, "hook": hook, "caption": f"{hook}. More @boxabl", "file": f"{i}.mp4", "status": "ready", "youtube": "ready", **k}
     old = {**reel("old", "Old pile"), "youtube": ""}; old.pop("youtube")
     q = [old, reel("a", "They dropped a car on it"), reel("b", "they dropped a CAR on it!"), reel("c", "It folds"), reel("p", "Pikachu", "pokemon")]
+    due_, win_ = C.due, C.window_start
     sent, C.public, C.due = [], lambda v: True, lambda name, s, n, done, now: not any(p["channel"] == name for p in done)
     [(T / f"{x['id']}.mp4").write_bytes(b"") for x in q]
 
@@ -71,6 +72,12 @@ with tempfile.TemporaryDirectory() as t:
     def refuse(name, ch, x, now): tried_.append(x["id"]); raise OSError("uploadLimitExceeded")
     C.post = refuse; codes_ = [run()[0] for _ in range(3)]; assert codes_ == [0, 0, 4] and len(set(tried_)) >= 2 and not any(x.get("youtube") == "failed" for x in q) and json.loads((T / "state/yt_fails.json").read_text())["one"]["n"] == 3, (codes_, tried_)
     C.pick, C.post, q[:] = keep_; (T / "config/channels.yaml").write_text(cy_); (T / "state/yt_fails.json").unlink(); sent.clear(); looked.clear()
+    # a channel that is shown but idle, because its own brand answers nothing, takes one reel a day of the campaign under "also"; its own reels come first
+    keep_ = (C.due, [dict(x) for x in q]); C.due = due_; posts_ = T / "state/channel_posts.json"; (T / "config/channels.yaml").write_text("per_day: 3\nyoutube:\n  idle: {key: k1, campaigns: [parrot], also: [boxabl]}\n"); C.window_start = lambda sched, now: now - timedelta(minutes=80)
+    run(); assert [x[0] for x in sent] == ["a"], sent
+    d_ = json.loads(posts_.read_text()); d_[0]["at"] = (datetime.now(UTC) - timedelta(hours=5)).isoformat(); posts_.write_text(json.dumps(d_)); run(); assert len(sent) == 1, "one a day"
+    q.append(reel("own", "Shark on fire", "parrot")); (T / "own.mp4").write_bytes(b""); run(); assert [x[0] for x in sent] == ["a", "own"], sent
+    C.window_start = win_; C.due, q[:] = keep_; (T / "config/channels.yaml").write_text(cy_); posts_.unlink(); [f.unlink() for f in [*T.glob("campaigns/*/posted.csv"), *T.glob("state/submit_queue.json")]]; sent.clear(); looked.clear(); handed.clear()
     (T / "config/autopilot.yaml").write_text("youtube_channels: false\n")
     assert run()[0] == 0 and not sent, "the switch is off"
     (T / "config/autopilot.yaml").write_text("youtube_channels: true\n")

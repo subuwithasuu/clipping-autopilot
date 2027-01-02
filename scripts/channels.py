@@ -188,7 +188,9 @@ def main() -> int:
             continue
         if not a.now and unseen(name, done) and not first_window(sched, now):       # one try a day, no reel for nothing (the owner, 2 Jan 2027: "do what ever to get views")
             continue
-        x = pick(name, ch, sorted(q, key=lambda r: (r.get("yt_fails", 0), not r.get("first"))), done)
+        line = sorted(q, key=lambda r: (r.get("yt_fails", 0), not r.get("first"))); x = pick(name, ch, line, done)
+        if not x and ch.get("also") and (a.now or due(name, sched, 1, done, now)):       # its own brand has said yes to nothing: one reel a day of another campaign, so that a channel people are shown does not stand idle
+            x = pick(name, ch | {"campaigns": ch["also"]}, line, done)
         if not x or ch.get("new") and not key_of(name, ch).exists():      # new = waits for its first sign-in: no alarm
             continue
         if a.dry_run:
