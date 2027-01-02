@@ -15,7 +15,7 @@ why: One number climbs, and nobody knows where it stops
 headline:
 - '*Morty''s Gengar* 👻'
 - $680 in the app. and live?
-head_until: 10.3
+head_until: 3.02
 shots:
 - src: fresh1/1
   in: 0
@@ -29,6 +29,11 @@ shots:
   sync: true
   y: 0.62
 notes:
+- y: 148
+  size: 86
+  at: 3.02
+  until: 10.3
+  text: over the app price 📈
 - y: 148
   size: 86
   at: 10.3

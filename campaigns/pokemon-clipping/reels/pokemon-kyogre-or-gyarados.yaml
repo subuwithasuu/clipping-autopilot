@@ -15,7 +15,7 @@ why: 'Two names everybody knows: the viewer picks a side in one second and waits
 headline:
 - '*Kyogre* or *Gyarados*? 🌊'
 - this one is close
-head_until: 7.77
+head_until: 3.12
 shots:
 - src: fresh1/9
   in: 2.5
@@ -37,6 +37,11 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.12
+  until: 7.77
+  text: now Gyarados. the app says $16.05
 - y: 148
   size: 86
   at: 7.77

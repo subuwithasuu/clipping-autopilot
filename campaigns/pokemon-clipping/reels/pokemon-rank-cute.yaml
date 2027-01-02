@@ -15,7 +15,7 @@ why: 'The ranking form wins in this niche: nobody leaves before number 1'
 headline:
 - RANKING *cute* Pokémon 🥹
 - cute is getting expensive
-head_until: 12.8
+head_until: 3.45
 shots:
 - src: fresh2/20
   in: 14.75
@@ -73,6 +73,21 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 6.85
+  text: 'number 3: Pikachu VMAX'
+- y: 148
+  size: 86
+  at: 6.85
+  until: 10.25
+  text: 'number 2: Pichu'
+- y: 148
+  size: 86
+  at: 10.25
+  until: 12.8
+  text: 'number 1: Ponyta'
 - y: 148
   size: 86
   at: 12.8

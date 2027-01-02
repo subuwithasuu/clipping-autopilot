@@ -116,6 +116,36 @@ voice:
   at: 0
   mute_words: true
 notes:
+- at: 1.23
+  until: 3.45
+  text: 'the walk: 10'
+  size: 80
+  y: 1330
+  fx: pop
+- at: 3.5
+  until: 4.98
+  text: 'the hair: 11'
+  size: 80
+  y: 1330
+  fx: pop
+- at: 5.03
+  until: 7.32
+  text: 'the boots: 12 👢'
+  size: 80
+  y: 1330
+  fx: pop
+- at: 7.37
+  until: 9.82
+  text: 'the drummer: also 12 🥁'
+  size: 80
+  y: 1330
+  fx: pop
+- at: 9.87
+  until: 11.78
+  text: 'the voice: ___ / 10'
+  size: 80
+  y: 1330
+  fx: pop
 - at: 11.83
   until: 16.03
   text: your number? 👇

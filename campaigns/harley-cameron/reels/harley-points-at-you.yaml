@@ -111,6 +111,36 @@ voice:
   at: 0
   mute_words: true
 notes:
+- at: 2.1
+  until: 3.45
+  text: not yet...
+  size: 80
+  y: 1360
+  fx: pop
+- at: 3.5
+  until: 5.65
+  text: still not yet...
+  size: 80
+  y: 1360
+  fx: pop
+- at: 5.7
+  until: 7.95
+  text: any second now 👀
+  size: 80
+  y: 1360
+  fx: pop
+- at: 8.0
+  until: 10.55
+  text: get ready...
+  size: 80
+  y: 1360
+  fx: pop
+- at: 10.6
+  until: 11.85
+  text: THERE 👉
+  size: 80
+  y: 1360
+  fx: pop
 - at: 11.9
   until: 16.1
   text: would you wave back? 👇

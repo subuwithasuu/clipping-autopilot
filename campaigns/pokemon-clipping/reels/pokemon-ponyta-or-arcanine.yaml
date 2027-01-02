@@ -15,7 +15,7 @@ why: 'Two names everybody knows: the viewer picks a side in one second and waits
 headline:
 - '*Ponyta* or *Arcanine*? 🔥'
 - which one costs more?
-head_until: 10.6
+head_until: 4.7
 shots:
 - src: fresh2/8
   in: 8
@@ -45,6 +45,16 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 4.7
+  until: 5.95
+  text: SOLD $185 🔨
+- y: 148
+  size: 86
+  at: 5.95
+  until: 10.6
+  text: now Arcanine. the app says $477
 - y: 148
   size: 86
   at: 10.6

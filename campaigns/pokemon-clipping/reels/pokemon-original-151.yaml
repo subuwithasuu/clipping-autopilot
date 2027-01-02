@@ -15,7 +15,7 @@ why: The ranking form wins in this niche, and number 1 is not the one everybody 
 headline:
 - RANKING the *original 151*
 - by what ONE card sold for 💸
-head_until: 15.63
+head_until: 3.45
 shots:
 - src: fresh2/2
   in: 64.25
@@ -85,6 +85,26 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 6.85
+  text: 'number 4: Ponyta'
+- y: 148
+  size: 86
+  at: 6.85
+  until: 10.58
+  text: 'number 3: Shining Magikarp'
+- y: 148
+  size: 86
+  at: 10.58
+  until: 13.08
+  text: 'number 2: Dark Charizard'
+- y: 148
+  size: 86
+  at: 13.08
+  until: 15.63
+  text: 'number 1: Gengar'
 - y: 148
   size: 86
   at: 15.63

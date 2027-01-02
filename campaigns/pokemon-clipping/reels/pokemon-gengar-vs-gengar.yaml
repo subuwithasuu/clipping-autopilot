@@ -15,7 +15,7 @@ why: The fans of one Pokémon have to take a side
 headline:
 - '*Gengar* vs *Gengar* 👻'
 - which one sells for more?
-head_until: 10.6
+head_until: 4.7
 shots:
 - src: fresh1/1
   in: 0
@@ -43,6 +43,21 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 4.7
+  until: 5.95
+  text: SOLD $761 🔨
+- y: 148
+  size: 86
+  at: 5.95
+  until: 7.58
+  text: now Gengar Prime. the app says $725
+- y: 148
+  size: 86
+  at: 7.58
+  until: 10.6
+  text: $1,000 is gone 💸
 - y: 148
   size: 86
   at: 10.6

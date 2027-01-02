@@ -15,7 +15,7 @@ why: The same surprise four times, each time bigger
 headline:
 - They all sold for *DOUBLE* or more
 - the app price is on top 😳
-head_until: 12.8
+head_until: 3.45
 shots:
 - src: fresh2/6
   in: 37.5
@@ -73,6 +73,26 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 4.57
+  text: 'number 3: Kangaskhan'
+- y: 148
+  size: 86
+  at: 4.57
+  until: 6.85
+  text: $100 is gone 💸
+- y: 148
+  size: 86
+  at: 6.85
+  until: 10.25
+  text: 'number 2: Ponyta'
+- y: 148
+  size: 86
+  at: 10.25
+  until: 12.8
+  text: 'number 1: Shining Tyranitar'
 - y: 148
   size: 86
   at: 12.8

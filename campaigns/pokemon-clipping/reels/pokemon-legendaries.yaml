@@ -15,7 +15,7 @@ why: The ranking form, and everybody has a favourite
 headline:
 - RANKING *legendary* cards
 - by what people really paid 💸
-head_until: 12.47
+head_until: 3.12
 shots:
 - src: fresh1/9
   in: 2.5
@@ -59,6 +59,21 @@ shots:
   sync: true
   y: 0.62
 notes:
+- y: 148
+  size: 86
+  at: 3.12
+  until: 6.52
+  text: 'number 3: Palkia-EX'
+- y: 148
+  size: 86
+  at: 6.52
+  until: 9.92
+  text: 'number 2: Articuno-EX'
+- y: 148
+  size: 86
+  at: 9.92
+  until: 12.47
+  text: 'number 1: Latias δ'
 - y: 148
   size: 86
   at: 12.47

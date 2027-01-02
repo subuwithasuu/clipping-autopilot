@@ -15,7 +15,7 @@ why: 'The ranking form wins in this niche: nobody leaves before number 1'
 headline:
 - The *original 151* nobody checks
 - ranked by what they sold for 👀
-head_until: 14.8
+head_until: 3.45
 shots:
 - src: fresh2/20
   in: 14.75
@@ -79,6 +79,31 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 6.85
+  text: 'number 4: Voltorb'
+- y: 148
+  size: 86
+  at: 6.85
+  until: 10.25
+  text: 'number 3: Rhyhorn'
+- y: 148
+  size: 86
+  at: 10.25
+  until: 12.25
+  text: 'number 2: Nidoqueen'
+- y: 148
+  size: 86
+  at: 12.25
+  until: 13.37
+  text: 'number 1: Kangaskhan'
+- y: 148
+  size: 86
+  at: 13.37
+  until: 14.8
+  text: $100 is gone 💸
 - y: 148
   size: 86
   at: 14.8

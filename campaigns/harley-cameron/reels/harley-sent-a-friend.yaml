@@ -116,6 +116,36 @@ voice:
   at: 0
   mute_words: true
 notes:
+- at: 1.23
+  until: 3.45
+  text: 'friend: wrestling is fake'
+  size: 80
+  y: 1330
+  fx: pop
+- at: 3.5
+  until: 4.98
+  text: 'me: ok. *sends this*'
+  size: 80
+  y: 1330
+  fx: pop
+- at: 5.03
+  until: 7.32
+  text: 'friend: wait who is THAT'
+  size: 80
+  y: 1330
+  fx: pop
+- at: 7.37
+  until: 9.82
+  text: 'me: a wrestler'
+  size: 80
+  y: 1330
+  fx: pop
+- at: 9.87
+  until: 11.78
+  text: 'friend: WHAT 😳'
+  size: 80
+  y: 1330
+  fx: pop
 - at: 11.83
   until: 16.03
   text: what will they say? 👇

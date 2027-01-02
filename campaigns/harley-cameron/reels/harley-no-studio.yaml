@@ -121,9 +121,39 @@ voice:
   at: 1.3
   mute_words: true
 notes:
+- at: 1.3
+  until: 3.52
+  text: just a mic 🎤
+  size: 80
+  y: 1330
+  fx: pop
+- at: 3.57
+  until: 5.22
+  text: a ship at sea 🚢
+  size: 80
+  y: 1330
+  fx: pop
+- at: 5.27
+  until: 7.68
+  text: a drummer who hits HARD 🥁
+  size: 80
+  y: 1330
+  fx: pop
+- at: 7.73
+  until: 10.88
+  text: and a pro wrestler singing
+  size: 80
+  y: 1330
+  fx: pop
+- at: 10.93
+  until: 13.06
+  text: wait... a WRESTLER?! 😳
+  size: 80
+  y: 1330
+  fx: pop
 - at: 13.11
   until: 17.31
-  text: yes or no? 👇
+  text: would you buy a ticket? 👇
   size: 84
   y: 250
   fx: pop

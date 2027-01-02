@@ -118,6 +118,36 @@ voice:
   at: 0
   mute_words: true
 notes:
+- at: 1.1
+  until: 3.45
+  text: 'day job: wrestler 🤼'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 3.5
+  until: 6.05
+  text: 'night job: THIS 🎤'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 6.1
+  until: 8.15
+  text: 'my day job: emails'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 8.2
+  until: 10.35
+  text: 'my night job: also emails 😭'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 10.4
+  until: 12.8
+  text: ok she wins 🏆
+  size: 80
+  y: 1360
+  fx: pop
 - at: 12.85
   until: 17.05
   text: could you do both? 👇

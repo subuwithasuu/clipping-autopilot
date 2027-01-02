@@ -15,7 +15,7 @@ why: 'The ranking form wins in this niche: nobody leaves before number 1'
 headline:
 - The *$500 club* 💸
 - would you know these cards?
-head_until: 16.53
+head_until: 3.45
 shots:
 - src: fresh1/5
   in: 10
@@ -85,6 +85,26 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 6.85
+  text: 'number 4: Glaceon LV.X'
+- y: 148
+  size: 86
+  at: 6.85
+  until: 10.58
+  text: 'number 3: Shining Magikarp'
+- y: 148
+  size: 86
+  at: 10.58
+  until: 13.98
+  text: 'number 2: Arcanine ex'
+- y: 148
+  size: 86
+  at: 13.98
+  until: 16.53
+  text: 'number 1: Rocket''s Scizor ex'
 - y: 148
   size: 86
   at: 16.53

@@ -15,7 +15,7 @@ why: 'The ranking form wins in this niche: nobody leaves before number 1'
 headline:
 - RANKING *water* Pokémon 🌊
 - by what people really paid
-head_until: 9.05
+head_until: 3.12
 shots:
 - src: fresh1/9
   in: 2.5
@@ -51,6 +51,16 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.12
+  until: 6.52
+  text: 'number 2: Gyarados'
+- y: 148
+  size: 86
+  at: 6.52
+  until: 9.05
+  text: 'number 1: Shining Magikarp'
 - y: 148
   size: 86
   at: 9.05

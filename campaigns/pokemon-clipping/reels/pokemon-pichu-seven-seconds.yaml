@@ -15,7 +15,7 @@ why: One number climbs, and nobody knows where it stops
 headline:
 - $1 to *HOW MUCH?* ⚡
 - this takes 7 seconds
-head_until: 9.5
+head_until: 3.0
 shots:
 - src: fresh2/6
   in: 37.5
@@ -30,6 +30,16 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.0
+  until: 4.5
+  text: $10 is gone 💸
+- y: 148
+  size: 86
+  at: 4.5
+  until: 9.5
+  text: $50 is gone 💸
 - y: 148
   size: 86
   at: 9.5

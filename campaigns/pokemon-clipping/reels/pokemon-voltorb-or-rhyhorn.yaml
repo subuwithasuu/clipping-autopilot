@@ -15,7 +15,7 @@ why: 'Two names everybody knows: the viewer picks a side in one second and waits
 headline:
 - '*Voltorb* or *Rhyhorn*?'
 - the forgotten ones 🤔
-head_until: 10.6
+head_until: 4.7
 shots:
 - src: fresh2/19
   in: 11
@@ -45,6 +45,21 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 4.7
+  until: 5.95
+  text: SOLD $48 🔨
+- y: 148
+  size: 86
+  at: 5.95
+  until: 6.98
+  text: now Rhyhorn. the app says $0.48
+- y: 148
+  size: 86
+  at: 6.98
+  until: 10.6
+  text: $50 is gone 💸
 - y: 148
   size: 86
   at: 10.6

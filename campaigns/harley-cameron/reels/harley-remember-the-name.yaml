@@ -109,6 +109,36 @@ voice:
   at: 0
   mute_words: true
 notes:
+- at: 2.27
+  until: 3.92
+  text: 'today: a show on a ship 🚢'
+  size: 80
+  y: 1330
+  fx: pop
+- at: 3.97
+  until: 5.15
+  text: 'next year: an arena?'
+  size: 80
+  y: 1330
+  fx: pop
+- at: 5.2
+  until: 7.62
+  text: you saw her here first
+  size: 80
+  y: 1330
+  fx: pop
+- at: 7.67
+  until: 9.58
+  text: save this video 📌
+  size: 80
+  y: 1330
+  fx: pop
+- at: 9.63
+  until: 11.76
+  text: come back in a year ⏰
+  size: 80
+  y: 1330
+  fx: pop
 - at: 11.81
   until: 16.01
   text: heard of them? 👇

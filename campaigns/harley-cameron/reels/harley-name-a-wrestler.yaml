@@ -90,6 +90,30 @@ voice:
   at: 0
   mute_words: true
 notes:
+- at: 2.1
+  until: 4.15
+  text: take your time
+  size: 80
+  y: 1360
+  fx: pop
+- at: 4.2
+  until: 6.35
+  text: still waiting... ⏳
+  size: 80
+  y: 1360
+  fx: pop
+- at: 6.4
+  until: 8.45
+  text: your uncle does not count
+  size: 80
+  y: 1360
+  fx: pop
+- at: 8.5
+  until: 11.35
+  text: nobody? 😌
+  size: 80
+  y: 1360
+  fx: pop
 - at: 11.4
   until: 15.6
   text: I'm waiting 👇

@@ -15,7 +15,7 @@ why: 'Two names everybody knows: the viewer picks a side in one second and waits
 headline:
 - '*Pikachu* or baby *Pichu*? ⚡'
 - which one sells for more?
-head_until: 10.6
+head_until: 4.7
 shots:
 - src: fresh2/5
   in: 0.25
@@ -45,6 +45,21 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 4.7
+  until: 5.95
+  text: SOLD $39 🔨
+- y: 148
+  size: 86
+  at: 5.95
+  until: 7.26
+  text: now Pichu. the app says $7.47
+- y: 148
+  size: 86
+  at: 7.26
+  until: 10.6
+  text: $10 is gone 💸
 - y: 148
   size: 86
   at: 10.6

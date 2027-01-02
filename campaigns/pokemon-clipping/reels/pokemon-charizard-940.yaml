@@ -15,7 +15,7 @@ why: The clock in the picture is the tension, the gap between both numbers is th
 headline:
 - '*$4,954* Charizard. 8 seconds left'
 - and nobody else bids 😳
-head_until: 7.58
+head_until: 3.7
 shots:
 - src: fresh1/3
   in: 1.0
@@ -29,6 +29,11 @@ shots:
   sync: true
   y: 0.62
 notes:
+- y: 148
+  size: 86
+  at: 3.7
+  until: 7.58
+  text: 3 seconds left ⏳
 - y: 148
   size: 86
   at: 7.58

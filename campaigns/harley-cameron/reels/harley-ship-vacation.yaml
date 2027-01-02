@@ -123,6 +123,42 @@ voice:
   at: 1.05
   mute_words: true
 notes:
+- at: 1.03
+  until: 3.08
+  text: '8 AM: buffet 🍳'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 3.13
+  until: 4.48
+  text: '1 PM: pool'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 4.53
+  until: 6.68
+  text: '6 PM: sunburn 🦞'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 6.73
+  until: 8.98
+  text: '9 PM: THIS 🤘'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 9.03
+  until: 11.58
+  text: 'boss: are you rested?'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 11.63
+  until: 12.9
+  text: 'me: no 😂'
+  size: 80
+  y: 1360
+  fx: pop
 - at: 12.95
   until: 17.15
   text: would you go? 👇

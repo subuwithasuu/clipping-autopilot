@@ -15,7 +15,7 @@ why: 'Two names everybody knows: the viewer picks a side in one second and waits
 headline:
 - '*Kangaskhan* or *Ponyta*?'
 - under $60 in the app. both 😳
-head_until: 10.6
+head_until: 3.16
 shots:
 - src: fresh2/2
   in: 38.5
@@ -45,6 +45,26 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.16
+  until: 4.7
+  text: $100 is gone 💸
+- y: 148
+  size: 86
+  at: 4.7
+  until: 5.95
+  text: SOLD $122 🔨
+- y: 148
+  size: 86
+  at: 5.95
+  until: 7.06
+  text: now Ponyta. the app says $51.48
+- y: 148
+  size: 86
+  at: 7.06
+  until: 10.6
+  text: $50 is gone 💸
 - y: 148
   size: 86
   at: 10.6

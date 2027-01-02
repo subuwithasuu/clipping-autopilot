@@ -15,7 +15,7 @@ why: 'Two names everybody knows: the viewer picks a side in one second and waits
 headline:
 - '*Scizor* or *Tyranitar*?'
 - only $20 between them 😳
-head_until: 10.6
+head_until: 4.7
 shots:
 - src: fresh2/7
   in: 9
@@ -45,6 +45,21 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 4.7
+  until: 5.95
+  text: SOLD $850 🔨
+- y: 148
+  size: 86
+  at: 5.95
+  until: 7.72
+  text: now Tyranitar. the app says $345
+- y: 148
+  size: 86
+  at: 7.72
+  until: 10.6
+  text: $500 is gone 💸
 - y: 148
   size: 86
   at: 10.6

@@ -15,7 +15,7 @@ why: 'Two names everybody knows: the viewer picks a side in one second and waits
 headline:
 - '*Palkia* or *Articuno*?'
 - both sold under the app price 😳
-head_until: 10.6
+head_until: 4.7
 shots:
 - src: fresh1/13
   in: 0
@@ -41,6 +41,16 @@ shots:
   sync: true
   y: 0.62
 notes:
+- y: 148
+  size: 86
+  at: 4.7
+  until: 5.95
+  text: SOLD $275 🔨
+- y: 148
+  size: 86
+  at: 5.95
+  until: 10.6
+  text: now Articuno. the app says $822
 - y: 148
   size: 86
   at: 10.6

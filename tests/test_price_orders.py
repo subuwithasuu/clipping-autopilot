@@ -30,8 +30,15 @@ o = P.order(base | {"form": "duel", "cards": ["fresh2/2", "fresh1/1"]}, PRICES, 
 o = P.order(base | {"form": "test", "cards": [{"src": "fresh2/2", "verdict": "off by {gap}"}, {"src": "fresh1/1", "verdict": "off by {gap}"}]}, PRICES, "c", "#t")
 n = o["notes"]; assert [b["n"] for b in o["board"]["boxes"]] == [1, 2] and [x["text"] for x in n] == ["off by $41.02", "off by $216", "SOLD for $275, $216 off"] and o["head_until"] == n[0]["at"] and n[0]["until"] == n[1]["at"], n
 assert all(x["y"] == 148 for x in n), "text over a card or an app window"
-# only heard: no captions, the headline stays
-o = P.order(base | {"form": "race", "cards": [{"src": "fresh1/1", "cut": [[20, 23, 1, "hear"], [23, 42, 2]]}]}, PRICES, "c", "#t"); assert o["head_until"] == o["notes"][-1]["at"] == 11.5 and o["shots"][0]["mute_words"]
+# a live commentary out of the measured bids takes the headline's place after three seconds: nothing in it that the clip does not show, every line long enough to read
+talk = lambda form, *cards: P.order(base | {"form": form, "cards": list(cards)}, PRICES | {"up": {"card": "Gengar", "app": 90, "sold": 30.0, "bids": [[0, 20], [10, 25], [20, 95], [25, 120]]}}, "c", "#t")
+o = talk("duel", "up", "fresh1/1"); n = o["notes"]; t = [x["text"] for x in n]
+assert "SOLD $120 🔨" in t and "now Palkia-EX. the app says $491" in t and t[-1] == "SOLD for $275, $216 off" and o["head_until"] == n[0]["at"] >= 3, n
+assert all(b["at"] - a["at"] >= .95 and a["until"] <= b["at"] for a, b in zip(n, n[1:])) and all(x["y"] == 148 for x in n), n
+o = talk("race", "up"); t = [x["text"] for x in o["notes"]]; assert any(x in t for x in ("$100 is gone 💸", "over the app price 📈", "+$70 in one bid 😳")) and o["notes"][-1]["text"] == "SOLD for $120, $30 off", t
+t = [x["text"] for x in talk("rank", "fresh2/2", "up")["notes"]]; assert "number 1: Gengar" in t and set(t[:-1]) <= {"SOLD $83 🔨", "number 1: Gengar", "$50 is gone 💸", "$100 is gone 💸"}, t
+# only heard: no captions, the headline leaves when the commentary starts
+o = P.order(base | {"form": "race", "cards": [{"src": "fresh1/1", "cut": [[20, 23, 1, "hear"], [23, 42, 2]]}]}, PRICES, "c", "#t"); assert o["head_until"] == o["notes"][0]["at"] and o["notes"][-1]["at"] == 11.5 and o["shots"][0]["mute_words"]
 
 # the clock as a third box: it ends with the hammer, and no second of it is made up
 o = P.order(base | {"form": "race", "clock": True, "cards": [{"src": "fresh1/3", "cut": [[0, 4, 2], [4, 7]]}]}, PRICES | {"fresh1/3": {"card": "c", "app": 4954, "sold": 5.0, "bids": [[0, 940]], "clock": [[0, 3], [2, 2], [3, 1], [4.2, 0]]}}, "c", "#t")

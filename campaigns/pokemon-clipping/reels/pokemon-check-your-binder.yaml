@@ -15,7 +15,7 @@ why: The viewer can win something by watching, and by looking at home
 headline:
 - Check your old binder *right now*
 - the app says these are under $10 😳
-head_until: 14.0
+head_until: 3.45
 shots:
 - src: fresh2/20
   in: 14.75
@@ -71,6 +71,26 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 6.85
+  text: 'number 4: Pichu'
+- y: 148
+  size: 86
+  at: 6.85
+  until: 9.45
+  text: 'number 3: Milotic'
+- y: 148
+  size: 86
+  at: 9.45
+  until: 11.45
+  text: 'number 2: Nidoqueen'
+- y: 148
+  size: 86
+  at: 11.45
+  until: 14.0
+  text: 'number 1: Rayquaza Spirit Link'
 - y: 148
   size: 86
   at: 14.0

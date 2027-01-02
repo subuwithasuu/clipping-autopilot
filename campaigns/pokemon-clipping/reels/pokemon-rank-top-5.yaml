@@ -15,7 +15,7 @@ why: 'The ranking form wins in this niche: nobody leaves before number 1'
 headline:
 - The *5 most expensive* cards
 - we caught on a live stream 💸
-head_until: 15.3
+head_until: 3.45
 shots:
 - src: fresh2/7
   in: 26
@@ -85,6 +85,26 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 6.85
+  text: 'number 4: Shining Tyranitar'
+- y: 148
+  size: 86
+  at: 6.85
+  until: 10.25
+  text: 'number 3: Leafeon LV.X'
+- y: 148
+  size: 86
+  at: 10.25
+  until: 12.75
+  text: 'number 2: Dark Charizard'
+- y: 148
+  size: 86
+  at: 12.75
+  until: 15.3
+  text: 'number 1: Gengar'
 - y: 148
   size: 86
   at: 15.3

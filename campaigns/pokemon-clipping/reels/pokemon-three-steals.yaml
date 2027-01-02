@@ -15,7 +15,7 @@ why: Everybody would like to have been there
 headline:
 - 3 cards that sold *way too cheap*
 - number 1 hurts 😭
-head_until: 9.45
+head_until: 3.45
 shots:
 - src: fresh1/13
   in: 38.5
@@ -53,6 +53,16 @@ shots:
   sync: true
   y: 0.62
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 6.85
+  text: 'number 2: Articuno-EX'
+- y: 148
+  size: 86
+  at: 6.85
+  until: 9.45
+  text: 'number 1: Dark Charizard'
 - y: 148
   size: 86
   at: 9.45

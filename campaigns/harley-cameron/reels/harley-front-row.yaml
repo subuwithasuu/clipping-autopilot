@@ -130,6 +130,42 @@ voice:
   at: 1.05
   mute_words: true
 notes:
+- at: 1.03
+  until: 3.28
+  text: you came for the wrestling 🤼
+  size: 80
+  y: 1360
+  fx: pop
+- at: 3.33
+  until: 5.88
+  text: 'a friend said: stay for the band'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 5.93
+  until: 7.08
+  text: '"ok, five minutes"'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 7.13
+  until: 9.18
+  text: 'your phone: 3% 🔋'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 9.23
+  until: 11.38
+  text: you film it anyway 😭
+  size: 80
+  y: 1360
+  fx: pop
+- at: 11.43
+  until: 13.85
+  text: zero regrets
+  size: 80
+  y: 1360
+  fx: pop
 - at: 13.9
   until: 18.1
   text: would you go? 👇

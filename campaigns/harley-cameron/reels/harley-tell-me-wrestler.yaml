@@ -116,6 +116,36 @@ voice:
   at: 0
   mute_words: true
 notes:
+- at: 1.23
+  until: 3.45
+  text: that look 👀
+  size: 80
+  y: 1330
+  fx: pop
+- at: 3.5
+  until: 4.98
+  text: that stance
+  size: 80
+  y: 1330
+  fx: pop
+- at: 5.03
+  until: 7.32
+  text: that energy ⚡
+  size: 80
+  y: 1330
+  fx: pop
+- at: 7.37
+  until: 9.82
+  text: she could lift the drummer
+  size: 80
+  y: 1330
+  fx: pop
+- at: 9.87
+  until: 11.78
+  text: AND the drums 😭
+  size: 80
+  y: 1330
+  fx: pop
 - at: 11.83
   until: 16.03
   text: what gave it away? 👇

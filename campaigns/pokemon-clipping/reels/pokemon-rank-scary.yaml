@@ -15,7 +15,7 @@ why: 'The ranking form wins in this niche: nobody leaves before number 1'
 headline:
 - RANKING the *scary* ones 👻
 - fear has a price
-head_until: 11.9
+head_until: 3.45
 shots:
 - src: fresh1/1
   in: 0
@@ -69,6 +69,21 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 6.85
+  text: 'number 3: Shining Tyranitar'
+- y: 148
+  size: 86
+  at: 6.85
+  until: 9.35
+  text: 'number 2: Dark Charizard'
+- y: 148
+  size: 86
+  at: 9.35
+  until: 11.9
+  text: 'number 1: Gengar'
 - y: 148
   size: 86
   at: 11.9

@@ -15,7 +15,7 @@ why: 'The ranking form wins in this niche: nobody leaves before number 1'
 headline:
 - RANKING *Johto* cards
 - 1 and 2 are only $20 apart 😳
-head_until: 9.4
+head_until: 3.45
 shots:
 - src: fresh2/6
   in: 37.5
@@ -59,6 +59,16 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 6.85
+  text: 'number 2: Rocket''s Scizor ex'
+- y: 148
+  size: 86
+  at: 6.85
+  until: 9.4
+  text: 'number 1: Shining Tyranitar'
 - y: 148
   size: 86
   at: 9.4

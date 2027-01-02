@@ -109,6 +109,36 @@ voice:
   at: 0
   mute_words: true
 notes:
+- at: 2.27
+  until: 3.92
+  text: no ropes
+  size: 80
+  y: 1330
+  fx: pop
+- at: 3.97
+  until: 5.15
+  text: no belt
+  size: 80
+  y: 1330
+  fx: pop
+- at: 5.2
+  until: 7.62
+  text: no ring
+  size: 80
+  y: 1330
+  fx: pop
+- at: 7.67
+  until: 9.58
+  text: ONE mic 🎤
+  size: 80
+  y: 1330
+  fx: pop
+- at: 9.63
+  until: 11.76
+  text: same energy ⚡
+  size: 80
+  y: 1330
+  fx: pop
 - at: 11.81
   until: 16.01
   text: ring or stage? 👇

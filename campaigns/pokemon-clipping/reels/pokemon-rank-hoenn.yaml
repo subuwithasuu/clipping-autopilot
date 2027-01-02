@@ -15,7 +15,7 @@ why: 'The ranking form wins in this niche: nobody leaves before number 1'
 headline:
 - RANKING *Hoenn* cards 🏝️
 - from cheap to crazy
-head_until: 15.87
+head_until: 3.45
 shots:
 - src: fresh1/7
   in: 10.25
@@ -71,6 +71,26 @@ shots:
   sync: true
   y: 0.62
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 6.52
+  text: 'number 4: Kyogre'
+- y: 148
+  size: 86
+  at: 6.52
+  until: 9.92
+  text: 'number 3: Flygon δ'
+- y: 148
+  size: 86
+  at: 9.92
+  until: 13.32
+  text: 'number 2: Deoxys'
+- y: 148
+  size: 86
+  at: 13.32
+  until: 15.87
+  text: 'number 1: Latias δ'
 - y: 148
   size: 86
   at: 15.87

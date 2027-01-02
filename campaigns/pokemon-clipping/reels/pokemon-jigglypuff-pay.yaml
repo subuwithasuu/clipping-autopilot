@@ -15,7 +15,7 @@ why: One number climbs, and nobody knows where it stops
 headline:
 - Who pays *this much*
 - for a $4.87 Jigglypuff? 🎤
-head_until: 10.27
+head_until: 3.69
 shots:
 - src: fresh2/20
   in: 10.25
@@ -31,6 +31,16 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.69
+  until: 4.92
+  text: over the app price 📈
+- y: 148
+  size: 86
+  at: 4.92
+  until: 10.27
+  text: $10 is gone 💸
 - y: 148
   size: 86
   at: 10.27

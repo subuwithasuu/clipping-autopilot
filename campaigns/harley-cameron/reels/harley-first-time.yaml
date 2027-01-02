@@ -102,6 +102,36 @@ voice:
   at: 1.05
   mute_words: true
 notes:
+- at: 1.03
+  until: 3.08
+  text: 'second 1: ok, a rock band'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 3.13
+  until: 5.18
+  text: wait, she is GOOD
+  size: 80
+  y: 1360
+  fx: pop
+- at: 5.23
+  until: 7.38
+  text: '...she is a WRESTLER?! 😳'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 7.43
+  until: 9.48
+  text: turn it UP 🔊
+  size: 80
+  y: 1360
+  fx: pop
+- at: 9.53
+  until: 12.4
+  text: ok from the start 🔁
+  size: 80
+  y: 1360
+  fx: pop
 - at: 12.45
   until: 16.65
   text: honest answer 👇

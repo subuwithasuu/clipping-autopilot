@@ -111,6 +111,36 @@ voice:
   at: 0
   mute_words: true
 notes:
+- at: 2.1
+  until: 3.45
+  text: 'her: come see my band'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 3.5
+  until: 5.65
+  text: 'me: sure, 10 people in a garage?'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 5.7
+  until: 7.95
+  text: 'the show: 😳'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 8.0
+  until: 9.15
+  text: 'her: leg day tomorrow 6 AM'
+  size: 80
+  y: 1360
+  fx: pop
+- at: 9.2
+  until: 11.85
+  text: 'me: I can''t feel my legs 😭'
+  size: 80
+  y: 1360
+  fx: pop
 - at: 11.9
   until: 16.1
   text: who is your gym partner? 👇

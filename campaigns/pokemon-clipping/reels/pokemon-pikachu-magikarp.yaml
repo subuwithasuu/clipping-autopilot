@@ -15,7 +15,7 @@ why: A guess everybody makes at once, and most guess wrong
 headline:
 - '*Pikachu* or *Magikarp*?'
 - which card costs more? 🤔
-head_until: 9.98
+head_until: 4.7
 shots:
 - src: fresh2/5
   in: 0.25
@@ -45,6 +45,16 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 4.7
+  until: 5.95
+  text: SOLD $39 🔨
+- y: 148
+  size: 86
+  at: 5.95
+  until: 9.98
+  text: now Magikarp. the app says $445
 - y: 148
   size: 86
   at: 9.98

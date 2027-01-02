@@ -15,7 +15,7 @@ why: 'The ranking form wins in this niche: nobody leaves before number 1'
 headline:
 - RANKING *fire* Pokémon 🔥
 - by what ONE card sold for
-head_until: 8.45
+head_until: 3.45
 shots:
 - src: fresh2/8
   in: 20.5
@@ -57,6 +57,16 @@ shots:
   sync: true
   y: 0.62
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 6.85
+  text: 'number 2: Arcanine ex'
+- y: 148
+  size: 86
+  at: 6.85
+  until: 8.45
+  text: 'number 1: Dark Charizard'
 - y: 148
   size: 86
   at: 8.45

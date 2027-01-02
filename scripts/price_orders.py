@@ -52,6 +52,32 @@ def steps(row: list, parts: list, when: list, show=lambda b: money(b)) -> list[l
     return [q for q, n in zip(s, [*s[1:], [1e9, ""]]) if n[0] - q[0] > .17]
 
 
+def talk(cards: list, hammers: list, when: list, form: str, end: float) -> list[dict]:
+    """A live commentary from second three to the last hammer, out of the measured bids. Since 1 Oct 2026 YouTube shows clips with nothing but a headline to nobody: it wants commentary and a story of our own."""
+    say = []                                                                # (second, how much it matters, words)
+    for k, ((c, p, parts, i), h) in enumerate(zip(cards, hammers)):
+        w = when[i:i + len(parts)]; app, sold = p["app"], p["bids"][-1][1]; bids = [(x, b) for t, b in p["bids"] if (x := at(t, parts, w)) is not None and x < h - .3]
+        if k:
+            say.append((w[0][0] + .05, 3, f"number {len(cards) - k}: {p['card']}" if form == "rank" else f"card {k + 1}: {p['card']}" if form in ("test", "total") else f"now {c.get('name') or p['card']}. the app says {money(app)}"))
+        for (_, a), (x, b) in zip(bids, bids[1:]):
+            if level := next((n for n in (1000, 500, 100, 50, 10) if a < n <= b), 0):
+                say.append((x, 2, f"{money(level)} is gone 💸"))
+            elif a <= app < b:
+                say.append((x, 2, "over the app price 📈"))
+            elif b - a >= max(10, .12 * sold):
+                say.append((x, 1, f"+{money(b - a)} in one bid 😳"))
+        if t := next((t for t, left in p.get("clock", []) if left == 3 and t < p["sold"]), None):
+            say.append((at(t, parts, w) or 0, 1, "3 seconds left ⏳"))
+        if k < len(cards) - 1 and form != "rank":                         # in a ranking the box rings the till, the name of the next card tells more
+            say.append((h, 4, f"SOLD {money(sold)} 🔨"))
+    kept: list[tuple] = []
+    for x in sorted(say, key=lambda x: (-x[1], x[0])):                       # what matters most first, each line at least a second
+        if 3 <= x[0] <= end - 1 and all(abs(x[0] - y[0]) >= 1 for y in kept) and x[2] not in [y[2] for y in kept]:
+            kept.append(x)
+    kept.sort()
+    return [top | {"at": round(a, 2), "until": round(min(b, end), 2), "text": t} for (a, _, t), b in zip(kept, [*(x[0] for x in kept[1:]), end])]
+
+
 def order(r: dict, prices: dict, campaign: str, tags: str) -> dict:
     shots, cards = [], []
     for j, c in enumerate(r["cards"]):
@@ -73,9 +99,10 @@ def order(r: dict, prices: dict, campaign: str, tags: str) -> dict:
     last = cards[-1][1]; end = round(hammers[-1], 2); verdicts = [(round(h, 2), c["verdict"], p) for (c, p, *_), h in zip(cards, hammers) if c.get("verdict")]
     say = lambda t, p=last: t.format(card=p["card"], sold=money(p["bids"][-1][1]), app=money(p["app"]), gap=money(round(abs(p["bids"][-1][1] - p["app"]), 2)), bids=len(p["bids"]), total=money(total))
     voices = spoken(shots, {s["src"]: transcript(s["src"]) for s in shots if s.get("say") and not s.get("mute_words")})      # where the seller is heard his words take the headline's place
-    return LOOK | {"id": r["id"], "campaign": campaign, "title": f"{say(r['title'])} #Shorts", "caption": f"{say(r['caption'])} @whatprice_app\n\n{tags}", "why": r["why"], "headline": [say(h) for h in r["headline"]], "head_until": r.get("head_until") or min([round(v["at"], 2) for v in voices] + [v[0] for v in verdicts] + [end]),
+    live = [] if voices or verdicts or r.get("notes") or r.get("head_until") else talk(cards, hammers, when, r["form"], end)
+    return LOOK | {"id": r["id"], "campaign": campaign, "title": f"{say(r['title'])} #Shorts", "caption": f"{say(r['caption'])} @whatprice_app\n\n{tags}", "why": r["why"], "headline": [say(h) for h in r["headline"]], "head_until": r.get("head_until") or min([round(v["at"], 2) for v in voices] + [v[0] for v in verdicts] + [n["at"] for n in live] + [end]),
                    "shots": shots} | {
-        "notes": [top | {"fx": "pop"} | n | {"until": min(n.get("until", end), end), "text": say(n["text"])} for n in r.get("notes", [])] + [top | {"at": a, "until": min([b for b, *_ in verdicts if b > a] + [end]), "text": say(t, p), "fx": "ding"} for a, t, p in verdicts] + [top | {"at": end, "until": when[-1][1], "text": say(r["end"]), "fx": "impact"}],
+        "notes": live + [top | {"fx": "pop"} | n | {"until": min(n.get("until", end), end), "text": say(n["text"])} for n in r.get("notes", [])] + [top | {"at": a, "until": min([b for b, *_ in verdicts if b > a] + [end]), "text": say(t, p), "fx": "ding"} for a, t, p in verdicts] + [top | {"at": end, "until": when[-1][1], "text": say(r["end"]), "fx": "impact"}],
         "board": {"y": 324 if r["form"] in ("rank", "test") else 316, "boxes": boxes}, "music": {"genre": "phonk", "gain": .8, "turn": round(max(0, (hammers[-2] if len(hammers) > 1 else boxes[-1]["steps"][-1][0])), 2), **r.get("music", {})}}
 
 

@@ -15,7 +15,7 @@ why: 'Two names everybody knows: the viewer picks a side in one second and waits
 headline:
 - '*Magikarp* becomes *Gyarados*'
 - so which one costs more? 🤔
-head_until: 9.98
+head_until: 4.7
 shots:
 - src: fresh2/18
   in: 53
@@ -45,6 +45,16 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 4.7
+  until: 5.95
+  text: SOLD $92 🔨
+- y: 148
+  size: 86
+  at: 5.95
+  until: 9.98
+  text: now Magikarp. the app says $445
 - y: 148
   size: 86
   at: 9.98

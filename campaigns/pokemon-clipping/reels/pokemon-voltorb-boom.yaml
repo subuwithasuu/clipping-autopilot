@@ -15,7 +15,7 @@ why: One number climbs, and nobody knows where it stops
 headline:
 - 'Voltorb: *boom or bust?* 💣'
 - the app says $35.98
-head_until: 10.3
+head_until: 5.65
 shots:
 - src: fresh2/19
   in: 11
@@ -31,6 +31,11 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 5.65
+  until: 10.3
+  text: over the app price 📈
 - y: 148
   size: 86
   at: 10.3

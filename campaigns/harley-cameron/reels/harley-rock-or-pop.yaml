@@ -102,6 +102,36 @@ voice:
   at: 1.05
   mute_words: true
 notes:
+- at: 1.03
+  until: 3.08
+  text: the guitar says ROCK 🎸
+  size: 80
+  y: 1360
+  fx: pop
+- at: 3.13
+  until: 5.18
+  text: the boots say ROCK 👢
+  size: 80
+  y: 1360
+  fx: pop
+- at: 5.23
+  until: 7.38
+  text: that melody says... pop?
+  size: 80
+  y: 1360
+  fx: pop
+- at: 7.43
+  until: 9.48
+  text: the drums say ROCK 🥁
+  size: 80
+  y: 1360
+  fx: pop
+- at: 9.53
+  until: 12.4
+  text: I can't decide 😭
+  size: 80
+  y: 1360
+  fx: pop
 - at: 12.45
   until: 16.65
   text: rock or pop? 👇

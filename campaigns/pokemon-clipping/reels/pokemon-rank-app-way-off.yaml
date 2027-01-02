@@ -15,7 +15,7 @@ why: 'The ranking form wins in this niche: nobody leaves before number 1'
 headline:
 - The app was *WAY OFF*
 - on these 5 cards 😭
-head_until: 14.0
+head_until: 3.45
 shots:
 - src: fresh2/2
   in: 64.25
@@ -71,6 +71,26 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 5.45
+  text: 'number 4: Nidoqueen'
+- y: 148
+  size: 86
+  at: 5.45
+  until: 8.05
+  text: 'number 3: Milotic'
+- y: 148
+  size: 86
+  at: 8.05
+  until: 11.45
+  text: 'number 2: Rhyhorn'
+- y: 148
+  size: 86
+  at: 11.45
+  until: 14.0
+  text: 'number 1: Rayquaza Spirit Link'
 - y: 148
   size: 86
   at: 14.0

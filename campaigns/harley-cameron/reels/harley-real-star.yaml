@@ -118,6 +118,42 @@ voice:
   at: 0
   mute_words: true
 notes:
+- at: 1.1
+  until: 3.45
+  text: everybody looks at HER
+  size: 80
+  y: 1360
+  fx: pop
+- at: 3.5
+  until: 4.85
+  text: fair enough 😅
+  size: 80
+  y: 1360
+  fx: pop
+- at: 4.9
+  until: 7.15
+  text: now listen to the drums 🥁
+  size: 80
+  y: 1360
+  fx: pop
+- at: 7.2
+  until: 9.25
+  text: and that bass line 🎸
+  size: 80
+  y: 1360
+  fx: pop
+- at: 9.3
+  until: 10.35
+  text: close your eyes 🎧
+  size: 80
+  y: 1360
+  fx: pop
+- at: 10.4
+  until: 12.8
+  text: ok NOW pick
+  size: 80
+  y: 1360
+  fx: pop
 - at: 12.85
   until: 17.05
   text: pick one 👇

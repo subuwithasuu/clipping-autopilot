@@ -15,7 +15,7 @@ why: One number climbs, and nobody knows where it stops
 headline:
 - This *Tyranitar* started at $1
 - where does it end? 😳
-head_until: 10.3
+head_until: 4.13
 shots:
 - src: fresh2/1
   in: 0
@@ -31,6 +31,11 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 4.13
+  until: 10.3
+  text: $500 is gone 💸
 - y: 148
   size: 86
   at: 10.3

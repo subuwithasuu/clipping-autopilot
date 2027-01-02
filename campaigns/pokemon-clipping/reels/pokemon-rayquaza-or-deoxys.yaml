@@ -15,7 +15,7 @@ why: 'Two names everybody knows: the viewer picks a side in one second and waits
 headline:
 - '*Rayquaza* or *Deoxys*? 🌌'
 - sky against space
-head_until: 10.6
+head_until: 4.7
 shots:
 - src: fresh2/15
   in: 4.25
@@ -43,6 +43,21 @@ shots:
   sync: true
   y: 0.62
 notes:
+- y: 148
+  size: 86
+  at: 4.7
+  until: 5.95
+  text: SOLD $170 🔨
+- y: 148
+  size: 86
+  at: 5.95
+  until: 8.04
+  text: now Deoxys. the app says $243
+- y: 148
+  size: 86
+  at: 8.04
+  until: 10.6
+  text: over the app price 📈
 - y: 148
   size: 86
   at: 10.6

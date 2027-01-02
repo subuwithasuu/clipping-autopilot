@@ -15,7 +15,7 @@ why: 'Two names everybody knows: the viewer picks a side in one second and waits
 headline:
 - '*Scizor* or *Charizard*?'
 - not as easy as you think 😤
-head_until: 10.6
+head_until: 4.7
 shots:
 - src: fresh2/7
   in: 9
@@ -43,6 +43,21 @@ shots:
   sync: true
   y: 0.62
 notes:
+- y: 148
+  size: 86
+  at: 4.7
+  until: 5.95
+  text: SOLD $850 🔨
+- y: 148
+  size: 86
+  at: 5.95
+  until: 8.29
+  text: now Charizard. the app says $4,954
+- y: 148
+  size: 86
+  at: 8.29
+  until: 10.6
+  text: 3 seconds left ⏳
 - y: 148
   size: 86
   at: 10.6

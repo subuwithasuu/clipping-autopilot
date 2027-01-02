@@ -15,7 +15,7 @@ why: 'Two names everybody knows: the viewer picks a side in one second and waits
 headline:
 - '*Arcanine* or *Leafeon*?'
 - fire against grass 🔥
-head_until: 10.57
+head_until: 4.67
 shots:
 - src: fresh2/9
   in: 25.2
@@ -45,6 +45,16 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 4.67
+  until: 5.92
+  text: SOLD $710 🔨
+- y: 148
+  size: 86
+  at: 5.92
+  until: 10.57
+  text: now Leafeon. the app says $200
 - y: 148
   size: 86
   at: 10.57

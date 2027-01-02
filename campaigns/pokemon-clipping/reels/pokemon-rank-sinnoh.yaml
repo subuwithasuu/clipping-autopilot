@@ -15,7 +15,7 @@ why: 'The ranking form wins in this niche: nobody leaves before number 1'
 headline:
 - RANKING *Sinnoh* cards ❄️
 - number 1 is NOT the legendary
-head_until: 9.4
+head_until: 3.45
 shots:
 - src: fresh1/13
   in: 5.75
@@ -57,6 +57,16 @@ shots:
   zoom: 1.36
   y: 0.04
 notes:
+- y: 148
+  size: 86
+  at: 3.45
+  until: 6.85
+  text: 'number 2: Glaceon LV.X'
+- y: 148
+  size: 86
+  at: 6.85
+  until: 9.4
+  text: 'number 1: Leafeon LV.X'
 - y: 148
   size: 86
   at: 9.4
