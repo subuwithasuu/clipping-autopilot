@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-02T02:01+00:00",
+ "checked": "2027-01-02T05:59+00:00",
  "where": "github",
  "ok": false,
  "issues": [
@@ -13,8 +13,8 @@
   {
    "id": "metrics-errors",
    "who": "auto",
-   "title": "14 views lookups failed",
-   "detail": "[{\"platform\": \"instagram\", \"clip_id\": \"boxabl-studio-13\", \"error\": \"post not found on our Instagram account\"}, {\"platform\": \"instagram\", \"clip_id\": \"harley-pro-wrestler\", \"error\": \"post not found on our Instagram account\"}, {\"platform\": \"instagram\", \"clip_id\": \"harley-wrestling-cruise\", \"error\": \"po",
+   "title": "19 views lookups failed",
+   "detail": "[{\"platform\": \"instagram\", \"clip_id\": \"boxabl-studio-13\", \"error\": \"post not found on our Instagram account\"}, {\"platform\": \"instagram\", \"clip_id\": \"boxabl-kicks-a-house\", \"error\": \"post not found on our Instagram account\"}, {\"platform\": \"instagram\", \"clip_id\": \"harley-pro-wrestler\", \"error\": \"post ",
    "fix": "Check scripts/metrics.py against the API error"
   },
   {
