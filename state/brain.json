@@ -1,33 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-11T21:54+00:00",
-   "stage": "outlier",
-   "result": "3 new outlier recipe(s)",
-   "next_action": "style: favour the fresh ref recipes",
-   "to": "style",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
-   "at": "2026-12-11T22:22+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0856 animation score 9.0/10 (weakest: motion)",
-   "next_action": "animation: fix Maintain the current high production standard; ensure audio sync points remain razor-sharp across all cuts.",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 49372384428"
-  },
-  {
-   "at": "2026-12-11T22:22+00:00",
-   "stage": "score",
-   "result": "growth_20261210-0923 animation score 7.5/10 (weakest: composition)",
-   "next_action": "animation: fix Incorporate more varied foreground/background framing to enhance depth and visual interest in composition.",
-   "to": "produce",
-   "done": true,
-   "closed_by": "growth run 49372384428"
-  },
-  {
    "at": "2026-12-11T22:22+00:00",
    "stage": "score",
    "result": "growth_20261210-0951 animation score 7.75/10 (weakest: composition)",
@@ -1739,6 +1712,38 @@
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
    "done": false
+  },
+  {
+   "at": "2027-01-02T12:37+00:00",
+   "stage": "score",
+   "result": "growth_20261226-1008 animation score 6.75/10 (weakest: legibility)",
+   "next_action": "animation: fix Increase size and contrast of the bottom purple pill captions.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2027-01-02T12:37+00:00",
+   "stage": "score",
+   "result": "growth_20261227-1048 animation score 7.25/10 (weakest: motion)",
+   "next_action": "animation: fix Add smooth custom easing or elastic bounce to 3D graphic transitions to enhance visual dynamism.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2027-01-02T12:38+00:00",
+   "stage": "score",
+   "result": "growth_20261231-1118 animation score 7.25/10 (weakest: motion)",
+   "next_action": "animation: fix Add more fluid easing and camera movement in 3D animated segments to increase visual depth.",
+   "to": "produce",
+   "done": false
+  },
+  {
+   "at": "2027-01-02T12:38+00:00",
+   "stage": "score",
+   "result": "growth_20270101-1112 animation score 4.0/10 (weakest: motion)",
+   "next_action": "animation: fix ",
+   "to": "produce",
+   "done": false
   }
  ],
  "weights": {
@@ -1754,12 +1759,12 @@
   "ref-Df7WCLIhioY": 1.07,
   "ref-fDetbkyuOUL8": 1.1,
   "ref-DfXWSw-B7du": 0.89,
-  "ref-fDd5k6mwToFt": 0.98,
+  "ref-fDd5k6mwToFt": 0.99,
   "ref-UHOZRdaz4iQ": 0.96,
   "ref-UjXxWtYbz3c": 1.0,
   "ref-Dd5k6mwToFt": 0.99,
-  "ref-fDfXaWfLBk1b": 0.97,
-  "ref-fDfJNCNTN3w": 1.02,
+  "ref-fDfXaWfLBk1b": 0.98,
+  "ref-fDfJNCNTN3w": 0.95,
   "ref-DfvMBHrGYal": 1.04
  }
 }

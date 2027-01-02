@@ -2141,5 +2141,78 @@
   },
   "fix": "Use consistent font sizes and add a dark semi-transparent backdrop behind all text overlays to maximize contrast and legibility.",
   "ref": "ref-fDfJNCNTN3w"
+ },
+ {
+  "id": "growth_20261226-1008",
+  "style": "ref-Dd5k6mwToFt",
+  "at": "2027-01-02T12:37+00:00",
+  "motion": 7.0,
+  "legibility": 6.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 6.75,
+  "reasons": {
+   "motion": "Good pace with frequent cuts and 3D animated elements.",
+   "legibility": "Main captions clear, but lower purple pill captions are small.",
+   "composition": "Vertical 9:16 layout centered well with nice 3D assets.",
+   "polish": "Clean execution, cohesive style, no glaring glitches present."
+  },
+  "fix": "Increase size and contrast of the bottom purple pill captions.",
+  "ref": "ref-Dd5k6mwToFt"
+ },
+ {
+  "id": "growth_20261227-1048",
+  "style": "ref-fDfXaWfLBk1b",
+  "at": "2027-01-02T12:37+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.25,
+  "reasons": {
+   "motion": "Good pace with frequent cuts and varied 3D element changes, though transitions rely mostly on hard cuts without dynamic easing.",
+   "legibility": "Captions are clear with high contrast white text and yellow highlights, positioned well above the lower third safe area.",
+   "composition": "Decent vertical framing with clear separation between the central 3D graphic elements and background video loops.",
+   "polish": "Clean execution with consistent typography and theme, though minor visual noise in background footage slightly lowers finish."
+  },
+  "fix": "Add smooth custom easing or elastic bounce to 3D graphic transitions to enhance visual dynamism.",
+  "ref": "ref-fDfXaWfLBk1b"
+ },
+ {
+  "id": "growth_20261231-1118",
+  "style": "ref-DfvMBHrGYal",
+  "at": "2027-01-02T12:38+00:00",
+  "motion": 7.0,
+  "legibility": 8.0,
+  "composition": 7.0,
+  "polish": 7.0,
+  "total": 7.25,
+  "reasons": {
+   "motion": "Good use of 3D elements and dynamic cut pacing, though some transitions are basic.",
+   "legibility": "Clear bold sans-serif fonts with yellow highlights, placed well within safe zones.",
+   "composition": "Centered miniatures and clear focal points, though background environments feel repetitive or low-contrast in places.",
+   "polish": "Clean graphic design and consistent subtitle styling, matching the viral playbook well."
+  },
+  "fix": "Add more fluid easing and camera movement in 3D animated segments to increase visual depth.",
+  "ref": "ref-DfvMBHrGYal"
+ },
+ {
+  "id": "growth_20270101-1112",
+  "style": "ref-fDfJNCNTN3w",
+  "at": "2027-01-02T12:38+00:00",
+  "motion": 3.0,
+  "legibility": 6.0,
+  "composition": 4.0,
+  "polish": 3.0,
+  "total": 4.0,
+  "reasons": {
+   "motion": "Extremely static; relies on basic cuts between unrelated stock backgrounds and floating 3D assets without fluid easing or camera movement.",
+   "legibility": "Text is generally readable but inconsistent in placement; some captions are too low, risking overlap with UI elements.",
+   "composition": "Poor; assets like the lightbulb and character feel 'pasted on' with no depth integration or cohesive layout. Backgrounds are random and don't support the narrative.",
+   "polish": "Low; inconsistent color grading (purple to blue to grey), generic 3D assets, and a lack of a unified visual identity.",
+   "fix": "Replace random stock backgrounds with a consistent dark-mode minimalist environment and implement smooth 'back.out' easing for all entering graphics."
+  },
+  "fix": "",
+  "ref": "ref-fDfJNCNTN3w"
  }
 ]

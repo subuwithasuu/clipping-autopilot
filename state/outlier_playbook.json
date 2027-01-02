@@ -1,22 +1,17 @@
 {
- "generated": "2027-01-01T13:56+00:00",
+ "generated": "2027-01-02T12:37+00:00",
  "n_recipes": 223,
  "outliers_ranked": 40,
  "hooks": [
   {
    "item": "curiosity_gap",
-   "weight": 185.04,
+   "weight": 195.83,
    "example": "Comedian speaking into microphone with bold animated captions"
   },
   {
    "item": "story_open_loop",
-   "weight": 95.92,
+   "weight": 86.49,
    "example": "Crowd of identical stick figures marching in dark uniform rhythm."
-  },
-  {
-   "item": "direct_question",
-   "weight": 15.72,
-   "example": "Black void, curved dark surface, caption 'so perfectly'"
   },
   {
    "item": "contrarian",
@@ -32,6 +27,11 @@
    "item": "shock_fact",
    "weight": 12.38,
    "example": "Blade in fire hotter than melting point"
+  },
+  {
+   "item": "stakes",
+   "weight": 12.2,
+   "example": "red hospital voiceover danger"
   }
  ],
  "script_structures": [
@@ -63,7 +63,7 @@
  "animation": [
   {
    "item": "Hard cuts",
-   "weight": 39.94
+   "weight": 40.51
   },
   {
    "item": "None",
@@ -78,8 +78,8 @@
    "weight": 18.43
   },
   {
-   "item": "hard cuts",
-   "weight": 15.05
+   "item": "fast cuts matching audio beats",
+   "weight": 11.43
   },
   {
    "item": "[\"hard cuts\"]",
@@ -155,8 +155,8 @@
     "weight": 8.0
    },
    {
-    "item": "Curiosity",
-    "weight": 6.77
+    "item": "Suspense",
+    "weight": 6.62
    }
   ],
   "curiosity_gap": [
@@ -221,12 +221,12 @@
     "weight": 26.14
    },
    {
-    "item": "high view velocity",
-    "weight": 10.7
+    "item": "High view count validation",
+    "weight": 10.91
    },
    {
-    "item": "viral view count",
-    "weight": 10.43
+    "item": "high view velocity",
+    "weight": 10.7
    }
   ],
   "shareable_because": [
@@ -245,13 +245,13 @@
   ]
  },
  "rules": [
-  "Structure every reel script using the 'hook > escalation > climax > resolution > loop' framework to maximize watch time and seamless replays",
-  "Open every video with a high-weight 'curiosity_gap' hook mechanism, such as a comedian speaking into a microphone with bold animated caption",
-  "Edit using hard cuts every 1.5 to 2 seconds to maintain a rapid, snappy pace that prevents viewer drop-off.",
-  "Use a vertical 9:16 centered format with minimalist title overlays or bold sans-serif text featuring yellow highlights for optimal mobile re",
-  "Trigger amusement and fascination by leveraging extreme visual drama in miniature forms or clay-molding processes that continuously reveal t",
-  "Maintain an open loop through unresolved tension and high-stakes questions early in the video, deferring the payoff strictly to the final fr",
-  "Engage viewer identity and loss aversion by framing the narrative around relatable parables of self-reliance, multitasking traps, or caution",
-  "Drive algorithmic velocity by engineering the script around high-contrast visual transformations that instantly satisfy the initial curiosit"
+  "Open with curiosity gap and bold caption in first second.",
+  "Cut hard on audio beats every 1.5 to 2 seconds.",
+  "Keep vertical 9:16 centered miniature diorama with minimalist title overlay.",
+  "Structure hook > tension > payoff > loop.",
+  "Pose one unanswered question in hook; withhold answer until end.",
+  "Show identity loss in first 3 seconds; promise avoidance by watching.",
+  "Include one specific number in every tension beat to raise stakes.",
+  "Place payoff on final frame; loop immediately to restart retention."
  ]
 }
