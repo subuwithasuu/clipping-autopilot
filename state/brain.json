@@ -1,14 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-11T16:01+00:00",
-   "stage": "early_signals",
-   "result": "6 clips, median watch 16%; looks nudged {}",
-   "next_action": "diagnose weak clips (review3) and tell the picker",
-   "to": "diagnose",
-   "done": false
-  },
-  {
    "at": "2026-12-11T17:41+00:00",
    "stage": "publish",
    "result": "posted growth_20261210-0442 (instagram,facebook)",
@@ -1735,6 +1727,14 @@
   },
   {
    "at": "2027-01-02T09:20+00:00",
+   "stage": "early_signals",
+   "result": "17 clips, median watch 14%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
+  },
+  {
+   "at": "2027-01-02T11:01+00:00",
    "stage": "early_signals",
    "result": "17 clips, median watch 14%; looks nudged {}",
    "next_action": "diagnose weak clips (review3) and tell the picker",
