@@ -10,6 +10,14 @@ import second_look as S  # noqa: E402
 
 film = Path(tempfile.mkdtemp()) / "a.mp4"; subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-f", "lavfi", "-i", "testsrc=s=270x480:d=6:r=10", str(film)], check=True)
 pics = S.sheets(film); assert len(pics) == 2 and all(p[:2] == b"\xff\xd8" and len(p) > 3000 for p in pics)                       # twelve moments on two pictures
+R = lambda code, text, body=None: type("R", (), {"status_code": code, "ok": code == 200, "text": text, "json": lambda self: {"choices": [{"message": {"content": body}}]}})()      # noqa: E731
+line = [R(429, "Rate limit, please try again in 0.01s"), R(200, "", '<think>maybe {"a": 0}</think>Here it is:\n```json\n{"a": 1}\n```')]; sys.modules["requests"] = type("M", (), {"post": staticmethod(lambda *a, **k: line.pop(0))}); naps = []; S.time.sleep = naps.append
+assert S.call("u", "k", "m", "t", pics) == {"a": 1} and len(naps) == 1                                                                # a minute's limit is waited for; thoughts and a code fence around the answer do no harm
+line = [R(429, "tokens per day, org_01abc. Please try again in 30m50.2s")]
+try:
+    S.call("u", "k", "m", "t", pics); raise SystemExit("waited half an hour")
+except RuntimeError as e:
+    assert "429" in str(e) and "org_" not in str(e) and len(naps) == 1                                                                 # a day's limit: the next company, and no account number in the public log
 asked, says = [], {}
 S.call = lambda url, key, model, text, images: asked.append((model, len(images), text)) or (_ for _ in ()).throw(RuntimeError("429")) if says.get(model) is None else says[model]
 S.VIEWERS = [("a", "u", "KEY_A", "one"), ("b", "u", "KEY_B", "two"), ("c", "u", "KEY_C", "three")]; S.os.environ |= {"KEY_A": "x", "KEY_C": "x"}; S.os.environ.pop("KEY_B", None)

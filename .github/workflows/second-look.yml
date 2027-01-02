@@ -2,7 +2,7 @@ name: Reserve viewers, a trial
 # How strict and how right the reserve viewers are (scripts/second_look.py): their marks for reels we already know. Posts and changes nothing
 on:
   workflow_dispatch:
-    inputs: {ids: {description: "finished reels of the release clips", required: true}}
+    inputs: {ids: {description: "finished reels of the release clips, and company=model to try others", required: true}}
 permissions: {contents: read}
 jobs:
   look:
