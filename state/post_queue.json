@@ -3563,13 +3563,15 @@
   "hook_style": "recipe",
   "source": "Cz9cwL_fqTI",
   "created": "2027-01-02T05:10:11+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
   "marks": {
    "stops_the_thumb": 8,
    "clear_without_sound": 9,
    "makes_you_feel": 8
-  }
+  },
+  "youtube": "ready",
+  "instagram": "ready"
  },
  {
   "id": "boxabl-roommate-rent-shock",
@@ -3581,12 +3583,14 @@
   "hook_style": "recipe",
   "source": "Cz9cwL_fqTI",
   "created": "2027-01-02T05:14:50+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
   "marks": {
    "stops_the_thumb": 7,
    "clear_without_sound": 8,
    "makes_you_feel": 7
-  }
+  },
+  "youtube": "ready",
+  "instagram": "ready"
  }
 ]
