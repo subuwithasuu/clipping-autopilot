@@ -6,6 +6,7 @@ boxabl:
   footage: "BOXABL's own videos: founder talking, factory, a house that folds out of a box in an hour, drone shots, finished rooms"
   rules: "Caption mentions @BOXABL. Only approved footage. No Kanye West. Music allowed. A BOXABL is a plain white box house with a flat roof: the wooden, coloured or gabled tiny houses in the films belong to other makers and are never shown as the product. No watermark, caption or website of somebody else in the picture."
   facts: ["it costs about $50,000", "a crew opens it in about 1 hour, under an hour", "they folded it in 23 minutes in one film"]
+  search: [foldable house, tiny house, tiny house tour, boxabl casita, elon musk house, house in a box]      # what people type (YouTube's own suggestions, 2 Jan 2027): a channel that is not in the feed is still found there
   must_show: "house|home|casita|modular|building|interior|kitchen|bed|room|crane"
   never: "\\b(stock|ticker|shares?|invest\\w*|kanye|ye|trump|biden|election|politic\\w*|guarantee\\w*|scam|cheap)\\b"
   brief: "The product: a real house that arrives folded in a box and is opened by a crew. Write BOXABL in capital letters. At least one shot shows the house from outside."

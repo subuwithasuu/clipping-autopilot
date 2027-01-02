@@ -53,6 +53,13 @@ assert "15 minutes" in D.only_a_hope("15", boss) and D.only_a_hope("160,000", li
 assert any("plan or a guess" in b for b in D.problems(D.dress(D.order_of(m | {"headline": ["A house", "in *15 MINUTES*"]}, "boxabl", shots, words), rule["clip"]), rule, cfg, shots, words | {"g": boss["f"]}, []))      # the reel of 31 Dec that was taken back
 assert any("too slow" in b for b in bad(make(shots=[shot(0), shot(3, 8), shot(0), shot(0), shot(0)]))) and not any("too slow" in b for b in bad(o))
 assert any("before" in b for b in bad(o, ["I stopped paying RENT"]))
+# 2 Jan 2027: the same kitchen stood in 21 of 39 reels, and reels with one headline over a clip were shown to nobody
+mute = make(shots=[shot(0), shot(3, 4), shot(3, 3, skip=4, note="bedroom ✅"), shot(0, 3), shot(3, 2, skip=2)], chat=[]); assert any("our own" in b for b in bad(mute)), bad(mute)      # nobody speaks, one label: a re-posted clip
+assert not any("our own" in b for b in bad(o)), "somebody speaks with captions, that carries a story too"
+with tempfile.TemporaryDirectory() as t:
+    for k in range(5):
+        (Path(t) / f"r{k}.yaml").write_text(yaml.safe_dump({"shots": [{"src": "f", "in": 13, "out": 15}, {"src": "f", "in": 1, "out": 2}][: 1 + (k < 2)]}))
+    left = D.fresh(shots, Path(t), least=1); assert [x["n"] for x in left["f"]] == [0, 1, 2] and D.fresh(shots, Path(t), least=99) == shots      # five reels have shot 3: it rests. With too few shots left nothing is taken away
 heard = []
 def asked(extra):
     heard.append(extra); return [m] if extra else [m | {"shots": m["shots"][:2]}, m | {"shots": [shot(1, quote="invented words here")]}]

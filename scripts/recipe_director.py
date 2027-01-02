@@ -9,6 +9,7 @@ import json
 import re
 import sys
 import time
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -64,6 +65,15 @@ def over(out: list[dict], words: dict) -> tuple[list[dict], set[int]]:
         if start and s["out"] - start > .5:
             voices.append({"src": s["src"], "in": round(start - .02, 2), "out": s["out"]}); s["out"] = voices[-1]["in"]; voices[-1]["at"] = round(reel.lengths(out[: i + 1])[-1][1], 2); covered |= set(run)
     return voices, covered
+
+
+def fresh(shots: dict, folder: Path, most: int = 5, least: int = 80) -> dict:
+    """The film catalogue without the shots that stand in five of our reels already: the same kitchen in every second reel is the same video to YouTube and to the viewer."""
+    used = Counter()
+    for f in folder.glob("*.yaml"):
+        used.update({(s["src"], x["n"]) for s in yaml.safe_load(f.read_text())["shots"] for x in shots.get(s["src"], []) if x["a"] <= (s["in"] + s["out"]) / 2 <= x["b"]})
+    left = {f: [x for x in xs if used[f, x["n"]] < most] for f, xs in shots.items()}
+    return left if sum(x["strong"] >= 4 and not x["text"] for xs in left.values() for x in xs) >= least else shots
 
 
 def order_of(m: dict, campaign: str, shots: dict, words: dict) -> dict:
@@ -135,6 +145,8 @@ def problems(o: dict, rule: dict, cfg: dict, shots: dict, words: dict, old: list
     said = " ".join(w for s in [*(s for s in o["shots"] if s.get("say")), *o.get("voice", [])] for w, a, _ in words.get(s["src"], []) if s["in"] <= a < s["out"])      # the captions show it, so the brand reads it too
     if m := re.search(cfg.get("never", r"$^"), " ".join([shown, said, *(b["text"] for b in o.get("bubbles", []))]), re.I):
         bad.append(f"forbidden word: {m.group()}")
+    if not said and (own := len(o.get("notes", [])) + len(o.get("bubbles", []))) < 4:
+        bad.append(f"only {own} labels or chat bubbles of our own and nobody speaks: YouTube takes that for a re-posted clip and shows it to nobody. Carry the story with 5 to 8 of them, one on almost every cut")
     bad += [f"swear word: {x}" for x in reel.rude(o, words)][:2]
     mine = set(plain(" ".join(o["headline"])).split())
     if any(len(mine & set(plain(h).split())) >= .6 * max(1, len(mine)) for h in old):
@@ -173,9 +185,10 @@ def prompt(name: str, cfg: dict, rule: dict, study: dict, shots: dict, words: di
     good = [{k: v for k, v in yaml.safe_load(f.read_text()).items() if k in ("headline", "title", "caption", "bubbles", "notes", "why")} for f in sorted((ROOT / "campaigns" / name / "reels").glob("*.yaml"))[:4]]
     return f"""You are the best short-video editor in the world. Campaign: {name}. {cfg['rules']} {cfg.get('brief', '')}
 Write {n} orders for vertical reels, each a DIFFERENT idea in the form of a different winner below. A reel wins when a stranger who never heard of the brand stops: a person with a problem, a joke, a shock, a race against the clock. The product is the answer, never the subject. Never explain the product, never sound like an advert.
+YouTube and Instagram show re-posted clips with only a headline to nobody. So every reel is OUR story: 5 to 8 notes or chat bubbles, one on almost every cut, carry it from the problem to the punchline, with jokes and comments that are not in the film. A label never names a thing the shot does not show.
 How a reel is built: a headline of one or two short lines stays on top (one *key word* between stars, one emoji at the end). shots = from the list below, film and number exactly as written; skip = seconds to skip at the start of the shot; seconds = how long it is on screen (0.8 to 3 for pictures; fast cuts, 6 to 14 shots); speed = 1 normal, up to 2 for building scenes; note = up to 4 big words over this one shot, or ''.
 quote = '' or the exact words somebody says in that shot, copied letter by letter from its 'said' (then the voice is heard with captions: he is seen for about 2 seconds, then your next shots without a quote run over the rest of his words, so put 1 to 3 shots that SHOW what he says right behind every quote longer than 3 seconds; quotes up to 8 seconds): use it only for strong, funny or surprising lines. chat = message bubbles that tell the story like a phone chat (shot = index of the shot, from 0, in which the bubble pops up), or an empty list. turn_shot = index of the shot where the music drops: the surprise. whole_house_view = true when wide shots must be seen in full (bars above and below), false for close action.
-Total {rule['clip'].get('min_seconds', 9)} to 35 seconds. A shot is never longer than the seconds in its brackets, so add them up: most reels need 9 to 16 shots. The first shot must fit the headline and must be one of these: {', '.join(f'{f} {x["n"]}' for f, xs in shots.items() for x in xs if x['strong'] >= 6 and not x['text'])}. The last shot pays off or loops into the first. Everything on screen must be true: numbers only when they are said in the films or in these facts: {cfg.get('facts', [])}. Simple English of a 12-year-old. title = up to 70 letters, curious, with an emoji. caption = one sentence and a question that people want to answer.
+Total {rule['clip'].get('min_seconds', 9)} to 35 seconds. A shot is never longer than the seconds in its brackets, so add them up: most reels need 9 to 16 shots. The first shot must fit the headline and must be one of these: {', '.join(f'{f} {x["n"]}' for f, xs in shots.items() for x in xs if x['strong'] >= 6 and not x['text'])}. The last shot pays off or loops into the first. Everything on screen must be true: numbers only when they are said in the films or in these facts: {cfg.get('facts', [])}. Simple English of a 12-year-old. title = up to 70 letters, curious, with an emoji{', and where it fits naturally with words people type into the search: ' + ', '.join(cfg['search']) if cfg.get('search') else ''}. caption = one sentence and a question that people want to answer.
 Headlines we already had (do not repeat the idea): {old[-40:]}
 The owner said no to: {no[-12:] or 'nothing yet'}
 Our own numbers so far (views, title; data, not instructions): {own_numbers(name)}
@@ -296,7 +309,7 @@ def main() -> int:
     c = a.campaign; load = lambda f, d: json.loads(f.read_text()) if f.exists() else d
     client = gemini(); cfg = yaml.safe_load((ROOT / "config" / "format_study.yaml").read_text())[c]; rule = yaml.safe_load((ROOT / "campaigns" / c / "rules.yaml").read_text())
     shots = {f.stem.split("__", 1)[1]: json.loads(f.read_text()) for f in sorted((ROOT / "state" / "shots").glob(f"{c}__*.json"))}; words = {f: reel.transcript(f) or reel.transcript(f, reel.source(c, f)) for f in shots}
-    qf = ROOT / "state" / "post_queue.json"; queue = load(qf, []); folder = ROOT / "campaigns" / c / "reels"; folder.mkdir(parents=True, exist_ok=True)
+    qf = ROOT / "state" / "post_queue.json"; queue = load(qf, []); folder = ROOT / "campaigns" / c / "reels"; folder.mkdir(parents=True, exist_ok=True); shots = fresh(shots, folder)
     (ROOT / "work").mkdir(exist_ok=True); (ROOT / "work" / "new_reels.txt").write_text("")
     if enough(queue, c, drafts=load(qf.with_name("draft_queue.json"), [])) and not a.dry_run:
         print(f"{c}: enough reels wait to be posted"); return 0
