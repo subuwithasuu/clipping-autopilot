@@ -37,6 +37,8 @@ assert "SOLD $120 🔨" in t and "now Palkia-EX. the app says $491" in t and t[-
 assert all(b["at"] - a["at"] >= .95 and a["until"] <= b["at"] for a, b in zip(n, n[1:])) and all(x["y"] == 148 for x in n), n
 o = talk("race", "up"); t = [x["text"] for x in o["notes"]]; assert any(x in t for x in ("$100 is gone 💸", "over the app price 📈", "+$70 in one bid 😳")) and o["notes"][-1]["text"] == "SOLD for $120, $30 off", t
 t = [x["text"] for x in talk("rank", "fresh2/2", "up")["notes"]]; assert "number 1: Gengar" in t and set(t[:-1]) <= {"SOLD $83 🔨", "number 1: Gengar", "$50 is gone 💸", "$100 is gone 💸"}, t
+o = P.order(base | {"form": "race", "clock": True, "cards": [{"src": "late", "cut": [[0, 12]]}]}, PRICES | {"late": {"card": "c", "app": 9, "sold": 9.0, "bids": [[0, 5]], "clock": [[0, 9], [6, 3], [7, 2], [8, 1], [9, 0]]}}, "c", "#t")
+n = o["notes"][0]; assert n["text"] == "3 seconds left ⏳" and n["at"] == 6 and n["until"] == 7.2, "gone before the clock beside it says something else"
 # only heard: no captions, the headline leaves when the commentary starts
 o = P.order(base | {"form": "race", "cards": [{"src": "fresh1/1", "cut": [[20, 23, 1, "hear"], [23, 42, 2]]}]}, PRICES, "c", "#t"); assert o["head_until"] == o["notes"][0]["at"] and o["notes"][-1]["at"] == 11.5 and o["shots"][0]["mute_words"]
 

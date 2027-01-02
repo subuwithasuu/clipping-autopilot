@@ -75,7 +75,7 @@ def talk(cards: list, hammers: list, when: list, form: str, end: float) -> list[
         if 3 <= x[0] <= end - 1 and all(abs(x[0] - y[0]) >= 1 for y in kept) and x[2] not in [y[2] for y in kept]:
             kept.append(x)
     kept.sort()
-    return [top | {"at": round(a, 2), "until": round(min(b, end), 2), "text": t} for (a, _, t), b in zip(kept, [*(x[0] for x in kept[1:]), end])]
+    return [top | {"at": round(a, 2), "until": round(min(b, end, a + 1.2 if "seconds left" in t else end), 2), "text": t} for (a, _, t), b in zip(kept, [*(x[0] for x in kept[1:]), end])]
 
 
 def order(r: dict, prices: dict, campaign: str, tags: str) -> dict:
