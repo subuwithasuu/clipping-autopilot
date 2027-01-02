@@ -3603,12 +3603,14 @@
   "hook_style": "recipe",
   "source": "5Lo54Lx7MCU",
   "created": "2027-01-02T08:07:03+00:00",
-  "status": "asked",
-  "note": "waits for the owner's yes",
+  "status": "approved",
+  "note": "passed the strict look, goes out without asking",
   "marks": {
    "stops_the_thumb": 7,
    "clear_without_sound": 8,
    "makes_you_feel": 7
-  }
+  },
+  "youtube": "ready",
+  "instagram": "ready"
  }
 ]
