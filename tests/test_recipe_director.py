@@ -28,6 +28,7 @@ make = lambda **k: D.dress(D.order_of(m | k, "boxabl", shots, words), rule["clip
 bad = lambda o, old=(): D.problems(o, rule, cfg, shots, words, list(old))
 o = make()
 assert bad(o) == [], bad(o)
+wrong = make(shots=[*m["shots"][:3], shot(3, 3, skip=4, note="ROOF GOES UP"), m["shots"][4]]); assert any("ROOF GOES UP" in b and "bed" in b for b in bad(wrong)), bad(wrong)      # 2 Jan 2027: a wall was lifted, the label said roof, and the viewer did not see it
 assert o["id"] == "boxabl-rent-is-dead" and o["title"] == "I stopped paying rent 😭 @boxabl #Shorts" and o["caption"] == "Would you? @boxabl\n\n#home"
 assert o["shots"][1]["in"] == 4.44 and o["shots"][1]["out"] == 6.14 and o["bubbles"][0]["until"] == o["music"]["turn"] and o["notes"][0]["text"] == "bedroom ✅"
 assert D.two_lines(["House built in under *1 HOUR?* ⏱️"]) == ["House built in", "under *1 HOUR?* ⏱️"] and D.two_lines(["I stopped", "paying *RENT*"]) == ["I stopped", "paying *RENT*"] and D.two_lines(["They dropped a *WHOLE HOUSE* right here"]) == ["They dropped a *WHOLE*", "*HOUSE* right here"]

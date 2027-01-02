@@ -28,6 +28,9 @@ ORDER = obj({"name": S, "winner": S, "why_people_stop": S, "headline": arr(S), "
              "chat": arr(obj({"shot": I, "who": {"type": "STRING", "enum": ["them", "me"]}, "text": S})), "turn_shot": I, "music": {"type": "STRING", "enum": ["phonk", "trap", "epic", "suspense", "wonder", "pulse", "chill"]}})
 JUDGE = obj({"stops_the_thumb": I, "clear_without_sound": I, "makes_you_feel": I, "voice_understandable": {"type": "BOOLEAN"}, "text_errors": arr(S), "wrong_or_stray_pictures": arr(S), "breaks_a_rule": arr(S), "untrue": arr(S), "better": S})
 EMOJI = reel.EMOJI
+# a thing named in a label -> how the film catalogue may call it. A viewer believes the label, so this is checked by rule
+THINGS = {"roof": "roof|ceiling", "bedroom": "bed", "bed": "bed", "bathroom": "bath|shower|toilet", "shower": "shower|bath", "kitchen": "kitchen|stove|fridge|counter|cabinet|sink", "sofa": "sofa|couch|living", "couch": "sofa|couch|living", "laundry": "laundry|wash|dryer",
+          "fridge": "fridge|refrigerator|kitchen", "truck": "truck|trailer|tow|haul", "crane": "crane|lift|hoist"}
 plain = lambda t: re.sub(r"[^a-z0-9$%, ]", "", EMOJI.sub("", t).replace("*", "").lower()).strip()
 token = lambda w: re.sub(r"[^a-z0-9$%]", "", w.lower().replace("boxable", "boxabl"))
 
@@ -136,6 +139,10 @@ def problems(o: dict, rule: dict, cfg: dict, shots: dict, words: dict, old: list
     mine = set(plain(" ".join(o["headline"])).split())
     if any(len(mine & set(plain(h).split())) >= .6 * max(1, len(mine)) for h in old):
         bad.append("we had this headline before")
+    for n in o.get("notes", []):
+        x = next((r for r, (a, b) in zip(rows, when) if a <= (n["at"] + min(n.get("until", sec), sec)) / 2 < b), None)
+        if x and (t := next((t for t, seen in THINGS.items() if re.search(rf"\b{t}s?\b", plain(n["text"])) and not re.search(seen, x["what"], re.I)), "")):
+            bad.append(f"the label '{n['text']}' names a {t}, but the picture there shows: {x['what']}")
     slow = [f"shot {i} stands for {b - a:.1f} seconds" for i, (s, (a, b)) in enumerate(zip(o["shots"], when)) if b - a > (5.2 if s.get("say") else 4.5)]
     if slow or len(o["shots"]) < 4:
         bad.append(f"too slow: {', '.join(slow) or 'fewer than 4 shots'} (a picture up to 4.5 seconds, a voice up to 5: take a shorter quote)")
