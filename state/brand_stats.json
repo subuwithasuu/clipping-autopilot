@@ -22,5 +22,13 @@
   "how": "sent",
   "audience": false,
   "tries": 1
+ },
+ "stats:01a2b3e6-3913-7000-908b-beec2a83f1de:2027-01-02T04:48:21.272Z": {
+  "campaign": "Pokemon Clipping !",
+  "thread": "01a2b3e6-3913-7000-908b-beec2a83f1de",
+  "asked": "",
+  "how": "sent",
+  "audience": false,
+  "tries": 1
  }
 }

@@ -72,12 +72,13 @@ def by_hand() -> set[str]:
 
 def posts_today(now: datetime, campaign: str | None = None) -> tuple[int, datetime | None]:
     n, last, hand = 0, None, by_hand()
+    others = {p.get("url") for p in load(STATE / "ig_posts.json", [])}      # the campaign's other pages (scripts/ig_channels.py) write into the same posted.csv, but take no room on this page
     files = [ROOT / "campaigns" / campaign / "posted.csv"] if campaign else list((ROOT / "campaigns").glob("*/posted.csv"))
     for f in files:
         if not f.exists() or (not campaign and f.parent.name in hand):
             continue
         for r in csv.DictReader(open(f, encoding="utf-8")):
-            if r["platform"] != "instagram" or not r.get("posted_at"):
+            if r["platform"] != "instagram" or not r.get("posted_at") or r.get("url") in others:
                 continue
             t = datetime.fromisoformat(r["posted_at"].replace("Z", "+00:00"))
             if now - t < timedelta(hours=23):      # not 24, see DAY in channels.py
