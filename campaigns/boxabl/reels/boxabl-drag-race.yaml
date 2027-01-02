@@ -1,0 +1,129 @@
+id: boxabl-drag-race
+campaign: boxabl
+title: 'Drag race with foldable HOUSES 🏁😳 @BOXABL #Shorts'
+caption: 'Left or right? 👇 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: nobody has seen two houses race; a question everybody can answer
+tall: 1400
+headline:
+- A drag race
+- with *HOUSES* 🏁
+head_y: 215
+caps_y: 1400
+shots:
+- src: b9erzF6LHKI
+  in: 119.15
+  out: 120.4
+  x: 0.5
+  speed: 0.8
+- src: b9erzF6LHKI
+  in: 116.0
+  out: 117.1
+  x: 0.03
+  fx: tick
+- src: b9erzF6LHKI
+  in: 116.0
+  out: 117.1
+  x: 0.93
+  fx: tick
+- src: b9erzF6LHKI
+  in: 105.62
+  out: 106.4
+  x: 1
+  speed: 0.7
+  fx: whoosh
+- src: b9erzF6LHKI
+  in: 119.35
+  out: 120.4
+  x: 0.5
+  fx: impact
+- src: b9erzF6LHKI
+  in: 120.64
+  out: 121.22
+  x: 0.5
+  speed: 0.45
+  fx: whoosh
+- src: 5Lo54Lx7MCU
+  in: 211.8
+  out: 213.8
+  x: 0.55
+  speed: 1.3
+- src: eS-fnedN2yI
+  in: 210.8
+  out: 215.0
+  x: 0.5
+  speed: 1.4
+  fx: impact
+- src: b9erzF6LHKI
+  in: 109.64
+  out: 110.14
+  x: 0.25
+  speed: 0.45
+  fx: pop
+- src: b9erzF6LHKI
+  in: 105.0
+  out: 105.48
+  x: 0.38
+  speed: 0.42
+  fx: ding
+- src: b9erzF6LHKI
+  in: 116.0
+  out: 117.1
+  x: 0.93
+  speed: 0.5
+notes:
+- at: 0.05
+  until: 1.47
+  text: wait... are those HOUSES?
+  y: 1390
+  size: 80
+- at: 1.62
+  until: 2.57
+  text: 'left lane: a house'
+  y: 1390
+- at: 2.72
+  until: 3.67
+  text: 'right lane: also a house 😭'
+  y: 1390
+  size: 80
+- at: 3.82
+  until: 4.77
+  text: warming up 💨
+  y: 1390
+- at: 4.92
+  until: 5.83
+  text: GO GO GO
+  y: 1390
+- at: 5.98
+  until: 7.13
+  text: the whole street is moving
+  y: 1390
+  size: 80
+- at: 7.28
+  until: 8.67
+  text: and the winner...
+  y: 1390
+- at: 8.82
+  until: 11.67
+  text: '...unfolds first 📦'
+  y: 1390
+- at: 11.82
+  until: 12.77
+  text: the driver, one hour later 😌
+  y: 1390
+  size: 80
+- at: 12.92
+  until: 13.9
+  text: the judge 🦄
+  y: 1390
+- at: 14.05
+  until: 16.1
+  text: left or right? 👇
+  y: 1390
+music:
+  genre: phonk
+  seed: 302
+  turn: 5.15
+  gain: 1.0

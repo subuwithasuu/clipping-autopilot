@@ -1,0 +1,147 @@
+id: boxabl-things-i-saw
+campaign: boxabl
+title: 'Things I saw at a foldable house factory 🦄💨 @BOXABL #Shorts'
+caption: 'Which one is your favourite? 👇 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: a list that gets crazier with every cut; all of it is real and from the brand's own film
+tall: 1400
+headline:
+- Things I saw at
+- a house *FACTORY* 🤯
+head_y: 215
+caps_y: 1400
+shots:
+- src: b9erzF6LHKI
+  in: 103.75
+  out: 104.85
+  x: 0.71
+  speed: 0.8
+- src: b9erzF6LHKI
+  in: 105.62
+  out: 106.4
+  x: 1
+  speed: 0.8
+  fx: whoosh
+- src: b9erzF6LHKI
+  in: 108.05
+  out: 108.9
+  x: 0.5
+  speed: 0.9
+  fx: impact
+- src: b9erzF6LHKI
+  in: 109.64
+  out: 110.14
+  x: 0.25
+  speed: 0.5
+  fx: pop
+- src: b9erzF6LHKI
+  in: 110.42
+  out: 110.9
+  x: 0.36
+  speed: 0.5
+  fx: impact
+- src: b9erzF6LHKI
+  in: 112.3
+  out: 112.95
+  x: 0.12
+  speed: 0.7
+  fx: whoosh
+- src: b9erzF6LHKI
+  in: 112.95
+  out: 113.55
+  x: 1
+  speed: 0.6
+  fx: slam
+- src: b9erzF6LHKI
+  in: 114.95
+  out: 115.75
+  x: 0.73
+  speed: 0.9
+  fx: whoosh
+- src: b9erzF6LHKI
+  in: 116.0
+  out: 117.1
+  x: 0.93
+  fx: tick
+- src: b9erzF6LHKI
+  in: 119.15
+  out: 120.4
+  x: 0.5
+  fx: whoosh
+- src: 8JMrfSFQdpo
+  in: 568.4
+  out: 571.4
+  x: 0.5
+  speed: 2
+  fx: whoosh
+- src: 5Lo54Lx7MCU
+  in: 65.95
+  out: 67.2
+  x: 0.5
+  fx: ding
+- src: 5Lo54Lx7MCU
+  in: 107.2
+  out: 109.9
+  x: 0.5
+  speed: 1.2
+notes:
+- at: 0.05
+  until: 1.27
+  text: a unicorn 🦄
+  y: 1390
+- at: 1.42
+  until: 2.23
+  text: a truck warming up 💨
+  y: 1390
+- at: 2.38
+  until: 3.17
+  text: a flying car 🚗
+  y: 1390
+- at: 3.32
+  until: 4.17
+  text: the night shift 😴
+  y: 1390
+- at: 4.32
+  until: 5.13
+  text: a very heavy hat 🎩
+  y: 1390
+- at: 5.28
+  until: 6.07
+  text: a man with a rope...
+  y: 1390
+- at: 6.22
+  until: 7.07
+  text: '...pulling a HOUSE?! 😳'
+  y: 1390
+- at: 7.22
+  until: 7.97
+  text: the new intern 🏍️
+  y: 1390
+- at: 8.12
+  until: 9.07
+  text: 2 houses at the start line
+  y: 1390
+  size: 80
+- at: 9.22
+  until: 10.33
+  text: RACING. HOUSES. 🏁
+  y: 1390
+- at: 10.48
+  until: 11.83
+  text: the office chairs 🛴
+  y: 1390
+- at: 11.98
+  until: 13.1
+  text: oh. and houses 🏠
+  y: 1390
+- at: 13.25
+  until: 15.37
+  text: where do I apply? 👇
+  y: 1390
+music:
+  genre: phonk
+  seed: 301
+  turn: 6.6
+  gain: 1.0

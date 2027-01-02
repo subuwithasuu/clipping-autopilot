@@ -1,0 +1,101 @@
+id: boxabl-car-is-extra
+campaign: boxabl
+title: 'They dropped a CAR on a foldable house 😳 then looked inside @BOXABL #Shorts'
+caption: 'Would you still move in? 👇 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: 'a shock in the first second, then the joke of the man inside: the car is extra'
+tall: 1400
+headline:
+- They dropped a *CAR*
+- on this house 😳
+head_y: 215
+caps_y: 1400
+shots:
+- src: b9erzF6LHKI
+  in: 121.45
+  out: 122.5
+  x: 0.55
+  speed: 0.8
+- src: b9erzF6LHKI
+  in: 108.05
+  out: 108.9
+  x: 0.5
+  speed: 0.8
+  fx: whoosh
+- src: uu5aORByttg
+  in: 515.75
+  out: 517.6
+  x: 0.55
+  fx: impact
+  say: true
+- src: uu5aORByttg
+  in: 518.05
+  out: 520.15
+  x: 0.5
+- src: uu5aORByttg
+  in: 523.75
+  out: 525.95
+  x: 0.5
+  fx: whoosh
+- src: uu5aORByttg
+  in: 526.1
+  out: 527.6
+  x: 0.5
+- src: uu5aORByttg
+  in: 530.5
+  out: 532.4
+  x: 0.82
+  fx: slam
+- src: b9erzF6LHKI
+  in: 110.42
+  out: 110.9
+  x: 0.36
+  speed: 0.4
+  fx: impact
+- src: eS-fnedN2yI
+  in: 2.15
+  out: 3.15
+  x: 0.25
+  speed: 0.45
+notes:
+- at: 0.05
+  until: 1.2
+  text: that is a real car 🚗
+  y: 1390
+- at: 1.35
+  until: 2.27
+  text: 3... 2... 1...
+  y: 1390
+- at: 4.28
+  until: 6.23
+  text: the car is IN the house 💀
+  y: 1390
+  size: 80
+- at: 11.98
+  until: 13.03
+  text: this one got SIX 😭
+  y: 1390
+- at: 13.18
+  until: 15.27
+  text: still want one? 👇
+  y: 1390
+music:
+  genre: suspense
+  seed: 305
+  turn: 2.4
+  gain: 0.6
+voice:
+- src: uu5aORByttg
+  in: 520.2
+  out: 521.95
+  at: 6.38
+- src: uu5aORByttg
+  in: 522.33
+  out: 523.4
+  at: 8.58
+- src: uu5aORByttg
+  in: 530.95
+  out: 532.35
+  at: 10.08

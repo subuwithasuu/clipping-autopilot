@@ -1,0 +1,111 @@
+id: boxabl-scooter-job
+campaign: boxabl
+title: 'First day at the foldable house factory 🛴 they gave me a scooter @BOXABL #Shorts'
+caption: 'Would you take this job? 👇 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: everybody knows a first day at work; the size of the hall is the joke
+tall: 1400
+headline:
+- First day at the
+- '*HOUSE* factory 🛴'
+head_y: 215
+caps_y: 1400
+shots:
+- src: 8JMrfSFQdpo
+  in: 533.4
+  out: 536.4
+  x: 0.5
+  speed: 1.5
+- src: 8JMrfSFQdpo
+  in: 545.1
+  out: 548.1
+  x: 0.5
+  speed: 1.7
+  fx: whoosh
+- src: 8JMrfSFQdpo
+  in: 552.9
+  out: 556.4
+  x: 0.5
+  speed: 2
+  fx: whoosh
+- src: 8JMrfSFQdpo
+  in: 568.4
+  out: 572.4
+  x: 0.5
+  speed: 2
+  fx: tick
+- src: 5Lo54Lx7MCU
+  in: 349.8
+  out: 352.8
+  x: 0.8
+  speed: 1.6
+- src: 8JMrfSFQdpo
+  in: 1013.35
+  out: 1015.2
+  x: 0.5
+  speed: 1.3
+- src: 8JMrfSFQdpo
+  in: 1019.7
+  out: 1022.6
+  x: 0.5
+  speed: 1.4
+  fx: impact
+- src: 5Lo54Lx7MCU
+  in: 209.15
+  out: 211.5
+  x: 0.5
+  speed: 1.5
+- src: 5Lo54Lx7MCU
+  in: 174.9
+  out: 177.9
+  x: 0.56
+  speed: 1.3
+  fx: pop
+notes:
+- at: 0.05
+  until: 1.9
+  text: 'boss: your desk is over there'
+  y: 1390
+  size: 80
+- at: 2.05
+  until: 3.67
+  text: 'me: where exactly?'
+  y: 1390
+- at: 3.82
+  until: 5.4
+  text: 'boss: just keep driving'
+  y: 1390
+  size: 80
+- at: 5.55
+  until: 7.4
+  text: 10 minutes later ⏰
+  y: 1390
+- at: 7.55
+  until: 9.27
+  text: 'me: is this still ONE building?'
+  y: 1390
+  size: 80
+- at: 9.42
+  until: 10.7
+  text: 'boss: yes'
+  y: 1390
+- at: 10.85
+  until: 12.77
+  text: oh. 😳
+  y: 1390
+- at: 12.92
+  until: 14.33
+  text: lunch break = road trip 😭
+  y: 1390
+  size: 80
+- at: 14.48
+  until: 16.63
+  text: would you work here? 👇
+  y: 1390
+music:
+  genre: pulse
+  seed: 303
+  turn: 11.0
+  gain: 1.0

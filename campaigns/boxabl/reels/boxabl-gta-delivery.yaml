@@ -1,0 +1,129 @@
+id: boxabl-gta-delivery
+campaign: boxabl
+title: 'GTA in real life: deliver one foldable HOUSE 🎮 @BOXABL #Shorts'
+caption: 'What is the next mission? 👇 @boxabl
+
+
+  #boxabl #tinyhouse #foldablehouse #tinyhome'
+why: everybody who plays knows these missions; real stunts as a game
+tall: 1400
+headline:
+- '*GTA* in real life'
+- deliver one house 🎮
+head_y: 215
+caps_y: 1400
+shots:
+- src: b9erzF6LHKI
+  in: 124.95
+  out: 125.95
+  x: 0.7
+  speed: 0.75
+- src: b9erzF6LHKI
+  in: 116.0
+  out: 117.1
+  x: 0.93
+  fx: ding
+- src: b9erzF6LHKI
+  in: 105.62
+  out: 106.4
+  x: 1
+  speed: 0.7
+  fx: whoosh
+- src: b9erzF6LHKI
+  in: 114.95
+  out: 115.75
+  x: 0.73
+  speed: 0.9
+  fx: whoosh
+- src: b9erzF6LHKI
+  in: 117.65
+  out: 118.9
+  x: 0.76
+  speed: 1.1
+  fx: whoosh
+- src: uu5aORByttg
+  in: 530.5
+  out: 532.4
+  x: 0.82
+  fx: slam
+- src: b9erzF6LHKI
+  in: 119.15
+  out: 120.4
+  x: 0.5
+  fx: impact
+- src: b9erzF6LHKI
+  in: 120.64
+  out: 121.22
+  x: 0.5
+  speed: 0.6
+- src: b9erzF6LHKI
+  in: 108.05
+  out: 108.9
+  x: 0.5
+  speed: 0.7
+  fx: glitch
+- src: eS-fnedN2yI
+  in: 210.8
+  out: 214.9
+  x: 0.5
+  speed: 2.3
+  fx: whoosh
+- src: b9erzF6LHKI
+  in: 109.64
+  out: 110.14
+  x: 0.25
+  speed: 0.45
+  fx: ding
+- src: eS-fnedN2yI
+  in: 79.75
+  out: 81.45
+  x: 0.75
+  speed: 0.65
+  fx: cash
+notes:
+- at: 0.05
+  until: 1.23
+  text: get in the vehicle
+  y: 1390
+- at: 1.38
+  until: 2.33
+  text: 'cargo: 1 HOUSE'
+  y: 1390
+- at: 2.48
+  until: 3.43
+  text: drive carefully 🙂
+  y: 1390
+- at: 3.58
+  until: 5.47
+  text: side mission 🏍️
+  y: 1390
+- at: 5.62
+  until: 7.37
+  text: 'wanted level: 1 🚓'
+  y: 1390
+- at: 7.52
+  until: 9.6
+  text: LOSE THE COPS 🚨
+  y: 1390
+- at: 9.75
+  until: 10.8
+  text: wrong cargo 😭
+  y: 1390
+- at: 10.95
+  until: 12.57
+  text: cargo delivered 📦
+  y: 1390
+- at: 12.72
+  until: 13.67
+  text: safe house unlocked 🏠
+  y: 1390
+- at: 13.82
+  until: 16.27
+  text: mission passed! 🏆 next one? 👇
+  y: 1390
+  size: 80
+music:
+  genre: phonk
+  seed: 304
+  turn: 5.9
+  gain: 1.0
