@@ -3552,5 +3552,41 @@
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
   "instagram": "ready"
+ },
+ {
+  "id": "boxabl-delivery-shock-transformation",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-delivery-shock-transformation.mp4",
+  "caption": "Would you order your next home online? @BOXABL",
+  "title": "When your delivery is bigger than your driveway 📦🏠 @BOXABL #Shorts",
+  "hook": "When your Amazon *BOX* is actually a house 📦",
+  "hook_style": "recipe",
+  "source": "Cz9cwL_fqTI",
+  "created": "2027-01-02T05:10:11+00:00",
+  "status": "asked",
+  "note": "waits for the owner's yes",
+  "marks": {
+   "stops_the_thumb": 8,
+   "clear_without_sound": 9,
+   "makes_you_feel": 8
+  }
+ },
+ {
+  "id": "boxabl-roommate-rent-shock",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-roommate-rent-shock.mp4",
+  "caption": "Would you move into your own folded house? @BOXABL",
+  "title": "Landlord doubled my rent so I got a BOXABL 💀 @BOXABL #Shorts",
+  "hook": "My landlord said *PACK* your bags 😭",
+  "hook_style": "recipe",
+  "source": "Cz9cwL_fqTI",
+  "created": "2027-01-02T05:14:50+00:00",
+  "status": "asked",
+  "note": "waits for the owner's yes",
+  "marks": {
+   "stops_the_thumb": 7,
+   "clear_without_sound": 8,
+   "makes_you_feel": 7
+  }
  }
 ]

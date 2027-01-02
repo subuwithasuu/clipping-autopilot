@@ -1,0 +1,118 @@
+id: boxabl-roommate-rent-shock
+campaign: boxabl
+title: 'Landlord doubled my rent so I got a BOXABL 💀 @BOXABL #Shorts'
+caption: Would you move into your own folded house? @BOXABL
+why: A truck hauling a folded house transitions into a full personal setup. (form of Nm08mCLTJ2o)
+headline:
+- My landlord said *PACK*
+- your bags 😭
+shots:
+- src: Cz9cwL_fqTI
+  x: 0.5
+  fx: whoosh
+  in: 256.78
+  out: 258.48
+- src: 9ThVUNGj3To
+  x: 0.5
+  fx: slam
+  in: 798.61
+  out: 800.01
+- src: 5Lo54Lx7MCU
+  x: 0.6
+  fx: pop
+  in: 91.9
+  out: 92.8
+- src: 8JMrfSFQdpo
+  x: 0.5
+  in: 32.53
+  out: 34.91
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  fx: cash
+  in: 222.54
+  out: 224.82
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  in: 227.62
+  out: 229.0
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  in: 260.92
+  out: 262.0
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  fx: tick
+  in: 269.34
+  out: 270.42
+- src: 5Lo54Lx7MCU
+  x: 0.8
+  fx: shutter
+  in: 242.18
+  out: 244.68
+- src: 8JMrfSFQdpo
+  x: 0.5
+  fx: ding
+  in: 35.03
+  out: 37.41
+music:
+  genre: phonk
+  seed: 92
+  turn: 3.1
+  gain: 1.0
+tall: 1400
+head_y: 215
+caps_y: 1400
+notes:
+- at: 0.05
+  until: 1.7
+  text: BYE LANDLORD
+  y: 1390
+- at: 1.75
+  until: 3.1
+  text: UNLOADING HOME
+  y: 1390
+- at: 3.15
+  until: 4.0
+  text: UNFOLDING
+  y: 1390
+- at: 4.05
+  until: 6.366666666666666
+  text: SETTING UP
+  y: 1390
+- at: 6.416666666666666
+  until: 8.633333333333333
+  text: NO RENT EVER
+  y: 1390
+- at: 8.683333333333334
+  until: 10.0
+  text: MY KITCHEN
+  y: 1390
+- at: 10.05
+  until: 11.066666666666666
+  text: MY SOFA
+  y: 1390
+- at: 11.116666666666667
+  until: 12.133333333333333
+  text: LAUNDRY READY
+  y: 1390
+- at: 12.183333333333334
+  until: 14.633333333333333
+  text: MY BEDROOM
+  y: 1390
+- at: 14.683333333333334
+  until: 17.0
+  text: ALL MINE
+  y: 1390
+bubbles:
+- at: 0.0
+  until: 3.1
+  who: them
+  text: Rent is going up next month
+- at: 1.35
+  until: 3.1
+  who: me
+  text: Keep the keys I'm moving out
+- at: 10.15
+  until: 17.0
+  who: them
+  text: Wait where are you living?!
