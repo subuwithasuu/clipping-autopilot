@@ -98,7 +98,8 @@
   "views": 619702,
   "title": "\u0c2a\u0c3e\u0c24 \u0c15\u0c3e\u0c32\u0c02\u0c32\u0c4b \u0c28\u0c26\u0c41\u0c32\u0c2a\u0c48 \u0c35\u0c02\u0c24\u0c46\u0c28\u0c32\u0c41 \u0c0e\u0c32\u0c3e \u0c15\u0c1f\u0c4d\u0c1f\u0c47\u0c35\u0c3e\u0c30\u0c41? \ud83d\ude32 #shorts",
   "niche": "animated explainer shorts",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "3mDQTpOWUHY": {
   "outlier": 1163.5,
@@ -206,7 +207,8 @@
   "views": 1776612,
   "title": "In this town, every Friday, the ground sings. #shorts",
   "niche": "animated story time shorts",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "ZVlXedCgbpk": {
   "outlier": 3833.1,
@@ -474,7 +476,8 @@
   "views": 4070697,
   "title": "I Thought You Were Pulling Against Me \ud83e\udea2",
   "niche": "stick figure animation story",
-  "ok": true
+  "ok": false,
+  "err": "pruned"
  },
  "Ak7q4oNF28Y": {
   "outlier": 88181.1,
@@ -532,15 +535,30 @@
   "ok": true
  },
  "kt0Nm-z49kk": {
-  "outlier": 0,
-  "ok": false,
-  "tries": 1,
-  "err": "vision gave no valid bg colour"
+  "outlier": 20418.4,
+  "views": 47889196,
+  "title": "#foryou\u00a0#funny\u00a0#lifeisbutadream\u00a0#storytime\u00a0#youtubeshorts\u00a0#memes\u00a0#viralvideo\u00a0#funnyvideo\u00a0#shorts",
+  "niche": "animated story time shorts",
+  "ok": true
  },
  "ChfgVSCWap8": {
   "outlier": 25691.7,
   "views": 10879947,
   "title": "Comfort Grows Weak Roots #discipline #animation #motivation",
+  "niche": "stick figure animation story",
+  "ok": true
+ },
+ "t2VlybiYxbI": {
+  "outlier": 30136.2,
+  "views": 19270983,
+  "title": "Turn Paper Towel Rolls Into a Robot Hand \ud83e\udd2f",
+  "niche": "paper craft animation",
+  "ok": true
+ },
+ "JcPbVZ07wL0": {
+  "outlier": 18823.2,
+  "views": 9707945,
+  "title": "Talent vs Hard Work \ud83d\udcaa Who Really Wins? #shorts",
   "niche": "stick figure animation story",
   "ok": true
  }

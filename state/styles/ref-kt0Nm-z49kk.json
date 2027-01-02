@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Amusement and disbelief",
+  "curiosity_gap": "Will the chicken character survive the knife?",
+  "open_loop": "What absurd action will the fried chicken take next?",
+  "payoff_timing": "Quick comedic escalation every 2-3 seconds",
+  "retention_mechanics": "Sub-surface gaming gameplay overlay underneath bizarre AI visuals",
+  "social_proof": "High view-to-subscriber ratio indicating massive algorithmic reach",
+  "shareable_because": "Bizarre absurd AI humour triggers immediate looping and sharing"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "A fried chicken drumstick character pops out in a kitchen setting while mobile game footage plays below.",
+  "why": "Immediate visual cognitive dissonance between gameplay and absurd AI characters keeps viewers from swiping."
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "Variable pacing matching comedic beats",
+  "transitions": "Hard cuts synchronized with audio pops",
+  "kinetic_type": "Pop-in scaling with slight bounce"
+ },
+ "graphics": {
+  "layout": "Split vertical video with gameplay bottom half and AI animation top",
+  "type_treatment": "Minimalist centered bold text with drop shadow",
+  "palette_mood": "Warm food tones mixed with dark gaming HUD elements"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital 3D render",
+  "lighting": "Cinematic studio lighting with warm highlights",
+  "stop_motion_feel": false,
+  "depth": "Strong depth of field with blurred backgrounds"
+ },
+ "sound": {
+  "music": "Upbeat comedic electronic track",
+  "sfx": "Whooshes, knife slicing, cartoon pops",
+  "voice": "Expressive AI-generated character voiceover"
+ },
+ "script_structure": "hook > escalation > bizarre action > punchline > loop",
+ "camera": "Dynamic push-ins and close-ups on character expressions",
+ "caption_style": "Auto-generated yellow highlight words on screen",
+ "id": "ref-kt0Nm-z49kk",
+ "name": "AI Chicken Drumstick Transformation",
+ "colors": {
+  "bg": "#121212",
+  "accent": "#E65100",
+  "text": "#FFFFFF",
+  "extra": [
+   "#C62828",
+   "#FFB300",
+   "#3E2723"
+  ]
+ },
+ "fonts": {
+  "head": "Bangers",
+  "body": "Roboto"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "Fast-paced under 1 second cuts",
+ "signature": [
+  "AI character skit",
+  "Split screen gameplay",
+  "Absurd comedy loop"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/kt0Nm-z49kk"
+}

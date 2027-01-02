@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "Inspiration from underdogs",
+  "curiosity_gap": "Will hard work overcome the head start?",
+  "open_loop": "Who wins the long-term race?",
+  "payoff_timing": "Climax at the final second",
+  "retention_mechanics": "Visual progress bars and growing roots",
+  "social_proof": "High view count validation",
+  "shareable_because": "Relatable motivational message"
+ },
+ "hook": {
+  "formula": "us_vs_them",
+  "first_3s": "Stick figures watering plants with text 'Talent got a head start.'",
+  "why": "Sets up an immediate competitive rivalry viewers care about"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out"
+  ],
+  "speed_ramps": "Constant linear progression",
+  "transitions": "Hard cuts",
+  "kinetic_type": "Fade up with scale punch"
+ },
+ "graphics": {
+  "layout": "Vertical split showing surface and underground roots",
+  "type_treatment": "Bold centered top titles",
+  "palette_mood": "Midnight atmospheric motivational"
+ },
+ "craft": {
+  "applies": false,
+  "material": "Digital vector illustration",
+  "lighting": "Soft moonlight directional glow",
+  "stop_motion_feel": false,
+  "depth": "Layered parallax foreground and background"
+ },
+ "sound": {
+  "music": "Lifting inspirational ambient beat",
+  "sfx": "Water splashing and growing whooshes",
+  "voice": "Clear authoritative narrative voiceover"
+ },
+ "script_structure": "hook > setup > escalation > climax > payoff",
+ "camera": "Fixed vertical framing with underground cross-section",
+ "caption_style": "Minimal bottom-aligned channel watermark",
+ "id": "ref-JcPbVZ07wL0",
+ "name": "Stick Figure Growth Story",
+ "colors": {
+  "bg": "#121824",
+  "accent": "#F5C343",
+  "text": "#FFFFFF",
+  "extra": [
+   "#E74C3C",
+   "#2ECC71",
+   "#34495E"
+  ]
+ },
+ "fonts": {
+  "head": "Montserrat",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out"
+ ],
+ "pace": "Steady deliberate rhythm building tension",
+ "signature": [
+  "Root growth metric",
+  "Crown vs headband",
+  "Underground cross-section view"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/JcPbVZ07wL0"
+}

@@ -1,0 +1,72 @@
+{
+ "psychology": {
+  "emotional_trigger": "amazement at household transformation",
+  "curiosity_gap": "how ordinary trash becomes functional robotics",
+  "open_loop": "will the cardboard fingers actually articulate?",
+  "payoff_timing": "at final reveal showing working mechanism",
+  "retention_mechanics": "fast assembly pacing and visual progression",
+  "social_proof": "high view velocity on small channel",
+  "shareable_because": "clever DIY engineering appeals to makers"
+ },
+ "hook": {
+  "formula": "curiosity_gap",
+  "first_3s": "cereal box shown dropping into scene, transforming into cardboard tubes",
+  "why": "immediately contrasts ordinary trash with a surprising creative outcome"
+ },
+ "animation": {
+  "easing": [
+   "power2.out",
+   "back.out(1.7)"
+  ],
+  "speed_ramps": "fast cuts matching audio beats",
+  "transitions": "quick zoom punch and slide",
+  "kinetic_type": "bouncing text with yellow highlights"
+ },
+ "graphics": {
+  "layout": "centered vertical subject with floating UI text",
+  "type_treatment": "bold sans-serif with stroke and drop shadow",
+  "palette_mood": "warm craft materials against dark studio background"
+ },
+ "craft": {
+  "applies": true,
+  "material": "cardboard and paper tubes",
+  "lighting": "directional spotlight on central object",
+  "stop_motion_feel": "simulated stop-motion papercraft animation",
+  "depth": "layered 2.5D parallax cutout elements"
+ },
+ "sound": {
+  "music": "upbeat quirky maker instrumental",
+  "sfx": "cardboard crunches and robotic clicks",
+  "voice": "fast upbeat energetic narrator"
+ },
+ "script_structure": "hook > process > assembly > test > payoff",
+ "camera": "locked tripod with subtle digital punch-ins",
+ "caption_style": "centered bold pop-up keywords",
+ "id": "ref-t2VlybiYxbI",
+ "name": "Paper Towel Robot Hand",
+ "colors": {
+  "bg": "#121826",
+  "accent": "#FF4D4D",
+  "text": "#FFFFFF",
+  "extra": [
+   "#C88A52",
+   "#FFD700",
+   "#3E4C59"
+  ]
+ },
+ "fonts": {
+  "head": "Fredoka One",
+  "body": "Inter"
+ },
+ "easing": [
+  "power2.out",
+  "back.out(1.7)"
+ ],
+ "pace": "fast cuts every 1.5 to 2 seconds",
+ "signature": [
+  "turn trash into treasure",
+  "satisfying paper engineering",
+  "unexpected DIY projects"
+ ],
+ "source": "reference reel https://www.youtube.com/shorts/t2VlybiYxbI"
+}

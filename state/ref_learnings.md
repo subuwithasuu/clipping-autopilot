@@ -1,22 +1,3 @@
-- [graphics] (ref-63gtrsGQRzU) layout: centered character action; type_treatment: bold stroke uppercase; palette_mood: vibrant energetic; camera dynamic tracking zoom; captions centered bottom subtitle
-- [sound] (ref-63gtrsGQRzU) music: epic orchestral beat; sfx: sword clangs and impacts; voice: none
-- [hook] (ref-70xjxRKQQAI) formula bold_claim: Map view zooms into Countryballs fighting with swords while dramatic text appears (Combines familiar characters with high-stakes conflict instantly)
-- [psychology] (ref-70xjxRKQQAI) trigger Excitement and competitive tension; curiosity gap How will this historical conflict resolve?; open loop Who wins the ongoing battle sequences?; payoff Rapid micro-payoffs every two seconds; retention Fast visual changes and sword clashes; shareable because Combines history with popular internet meme culture
-- [script] (ref-70xjxRKQQAI) hook > action > escalation > climax > loop
-- [animation] (ref-70xjxRKQQAI) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Fast cuts on every beat; transitions: Whip pans and quick zooms; kinetic_type: Pop-in scaling with drop shadow
-- [graphics] (ref-70xjxRKQQAI) layout: Centered map with dynamic character overlays; type_treatment: Bold white sans-serif with thick black stroke; palette_mood: High contrast vibrant historical warfare; camera Dynamic panning across map coordinates with sudden zoom punches; captions Centered bold kinetic typography highlighting key words
-- [sound] (ref-70xjxRKQQAI) music: Epic cinematic phonk remix; sfx: Sword clangs and battle impacts; voice: None, purely music and SFX driven
-- [hook] (ref-Pq-S6ddV_-Q) formula you_address: Split-screen with graduation photo top and speaker bottom, bold text overlay (Directly calls out professional identity to instantly target audience)
-- [psychology] (ref-Pq-S6ddV_-Q) trigger Amusement at professional roast; curiosity gap What did she say about CAs?; open loop Will the speaker praise or mock?; payoff Middle of video clip; retention Fast visual contrast split-screen; shareable because Relatable professional humor
-- [script] (ref-Pq-S6ddV_-Q) hook > quote > reaction > loop
-- [animation] (ref-Pq-S6ddV_-Q) easing: ['power2.out']; speed_ramps: ['1x normal speed']; transitions: ['hard cut']; kinetic_type: ['static highlight pop']
-- [graphics] (ref-Pq-S6ddV_-Q) layout: vertical split screen top video bottom video with central text box; type_treatment: bold sans-serif with yellow accent word; palette_mood: informative professional contrast; camera fixed tripod broadcast archive footage; captions centered stacked uppercase with highlighted keyword
-- [sound] (ref-Pq-S6ddV_-Q) music: trending TikTok audio beat; sfx: whoosh on text entry; voice: original speech audio
-- [hook] (ref-SyAeLp_QqFc) formula story_open_loop: Character riding a motorcycle past a building (Immediate visual action and unique art style)
-- [psychology] (ref-SyAeLp_QqFc) trigger Amusement and curiosity; curiosity gap What happens next in the race?; open loop Will the main character win?; payoff Middle of the video; retention Fast visual gags; shareable because Funny cartoon narrative
-- [script] (ref-SyAeLp_QqFc) hook > setup > conflict > escalation > resolution
-- [animation] (ref-SyAeLp_QqFc) easing: ['power2.out', 'elastic.out']; speed_ramps: standard dialogue pacing; transitions: hard cuts; kinetic_type: pop-in captions
-- [graphics] (ref-SyAeLp_QqFc) layout: centered 3d character animation; type_treatment: bold white subtitle cards; palette_mood: playful indie animation; camera dynamic tracking shots; captions minimalist bold center-screen words
 - [sound] (ref-SyAeLp_QqFc) music: upbeat quirky comedy track; sfx: cartoon engine revs and pops; voice: expressive male narration
 - [hook] (ref-gOFdeyq2BTM) formula us_vs_them: 0s: Split screen labels. 1s: Perfectionist staring. 2s: Action taker striking stone. (Immediate visual dichotomy creates instant cognitive tension.)
 - [psychology] (ref-gOFdeyq2BTM) trigger frustration with stagnation; curiosity gap contrast between two mindsets; open loop will the action taker succeed?; payoff immediate visual contrast; retention split-screen comparison; shareable because validates 'imperfect action' philosophy
@@ -238,3 +219,22 @@
 - [animation] (ref-ChfgVSCWap8) easing: ['power2.out', 'power1.inOut']; speed_ramps: subtle slow down on impact moments; transitions: match cuts on action; kinetic_type: fade up minimalist labels
 - [graphics] (ref-ChfgVSCWap8) layout: vertical 9:16 split environment view; type_treatment: clean minimal uppercase tracking; palette_mood: moody overcast cinematic; camera static locked-off wide with occasional micro pans; captions minimalist top center counter
 - [sound] (ref-ChfgVSCWap8) music: ambient cinematic tension build; sfx: wind, digging, rope strain impacts; voice: none
+- [hook] (ref-t2VlybiYxbI) formula curiosity_gap: cereal box shown dropping into scene, transforming into cardboard tubes (immediately contrasts ordinary trash with a surprising creative outcome)
+- [psychology] (ref-t2VlybiYxbI) trigger amazement at household transformation; curiosity gap how ordinary trash becomes functional robotics; open loop will the cardboard fingers actually articulate?; payoff at final reveal showing working mechanism; retention fast assembly pacing and visual progression; shareable because clever DIY engineering appeals to makers
+- [script] (ref-t2VlybiYxbI) hook > process > assembly > test > payoff
+- [animation] (ref-t2VlybiYxbI) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: fast cuts matching audio beats; transitions: quick zoom punch and slide; kinetic_type: bouncing text with yellow highlights
+- [graphics] (ref-t2VlybiYxbI) layout: centered vertical subject with floating UI text; type_treatment: bold sans-serif with stroke and drop shadow; palette_mood: warm craft materials against dark studio background; camera locked tripod with subtle digital punch-ins; captions centered bold pop-up keywords
+- [sound] (ref-t2VlybiYxbI) music: upbeat quirky maker instrumental; sfx: cardboard crunches and robotic clicks; voice: fast upbeat energetic narrator
+- [craft] (ref-t2VlybiYxbI) material cardboard and paper tubes; lighting directional spotlight on central object; stop-motion simulated stop-motion papercraft animation; depth layered 2.5D parallax cutout elements
+- [hook] (ref-kt0Nm-z49kk) formula curiosity_gap: A fried chicken drumstick character pops out in a kitchen setting while mobile game footage plays below. (Immediate visual cognitive dissonance between gameplay and absurd AI characters keeps viewers from swiping.)
+- [psychology] (ref-kt0Nm-z49kk) trigger Amusement and disbelief; curiosity gap Will the chicken character survive the knife?; open loop What absurd action will the fried chicken take next?; payoff Quick comedic escalation every 2-3 seconds; retention Sub-surface gaming gameplay overlay underneath bizarre AI visuals; shareable because Bizarre absurd AI humour triggers immediate looping and sharing
+- [script] (ref-kt0Nm-z49kk) hook > escalation > bizarre action > punchline > loop
+- [animation] (ref-kt0Nm-z49kk) easing: ['power2.out', 'back.out(1.7)']; speed_ramps: Variable pacing matching comedic beats; transitions: Hard cuts synchronized with audio pops; kinetic_type: Pop-in scaling with slight bounce
+- [graphics] (ref-kt0Nm-z49kk) layout: Split vertical video with gameplay bottom half and AI animation top; type_treatment: Minimalist centered bold text with drop shadow; palette_mood: Warm food tones mixed with dark gaming HUD elements; camera Dynamic push-ins and close-ups on character expressions; captions Auto-generated yellow highlight words on screen
+- [sound] (ref-kt0Nm-z49kk) music: Upbeat comedic electronic track; sfx: Whooshes, knife slicing, cartoon pops; voice: Expressive AI-generated character voiceover
+- [hook] (ref-JcPbVZ07wL0) formula us_vs_them: Stick figures watering plants with text 'Talent got a head start.' (Sets up an immediate competitive rivalry viewers care about)
+- [psychology] (ref-JcPbVZ07wL0) trigger Inspiration from underdogs; curiosity gap Will hard work overcome the head start?; open loop Who wins the long-term race?; payoff Climax at the final second; retention Visual progress bars and growing roots; shareable because Relatable motivational message
+- [script] (ref-JcPbVZ07wL0) hook > setup > escalation > climax > payoff
+- [animation] (ref-JcPbVZ07wL0) easing: ['power2.out', 'back.out']; speed_ramps: Constant linear progression; transitions: Hard cuts; kinetic_type: Fade up with scale punch
+- [graphics] (ref-JcPbVZ07wL0) layout: Vertical split showing surface and underground roots; type_treatment: Bold centered top titles; palette_mood: Midnight atmospheric motivational; camera Fixed vertical framing with underground cross-section; captions Minimal bottom-aligned channel watermark
+- [sound] (ref-JcPbVZ07wL0) music: Lifting inspirational ambient beat; sfx: Water splashing and growing whooshes; voice: Clear authoritative narrative voiceover
