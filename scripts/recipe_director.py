@@ -215,7 +215,7 @@ def next_campaign(now: datetime) -> str:
     return min(due, key=due.get, default="")
 
 
-def judge(client, film: Path, o: dict, cfg: dict) -> dict:
+def judge(client, film: Path, o: dict, cfg: dict, words: dict | None = None) -> dict:
     from google.genai import types
     from pick_moments import MODELS
     f = client.files.upload(file=str(film))
@@ -225,6 +225,10 @@ def judge(client, film: Path, o: dict, cfg: dict) -> dict:
         time.sleep(1.5); f = client.files.get(name=f.name)
     v = ask(client, [types.Part.from_uri(file_uri=f.uri, mime_type="video/mp4"), types.Part(text=f"""You scroll through Shorts on your phone and you are hard to please. Watch this one with its sound. Marks from 0 to 10, 7 = better than most, 9 = rare. stops_the_thumb = the first 2 seconds. clear_without_sound = a stranger understands the story muted. makes_you_feel = laugh, wow or suspense.
 text_errors = spelling faults or texts that cover each other or are cut off. wrong_or_stray_pictures = pictures that do not fit the words over them, or flashes of another scene. breaks_a_rule = against these rules: {cfg['rules']} untrue = a claim on the screen or in the voice about the product, a person or a price that goes beyond these facts and beyond what is said in the clip: {cfg.get('facts', [])} (a hope, a plan or a guess of a speaker that the screen shows as a fact is untrue; an obvious joke or a made-up chat is fine). Empty lists when nothing is wrong. better = the one change that would help most.""")], JUDGE, models=MODELS[:2])
+    if not v:                                                               # Google's good models are used up or busy: a free model of another company looks (scripts/second_look.py)
+        import second_look
+        said = " ".join(w for s in [*(s for s in o["shots"] if s.get("say")), *o.get("voice", [])] for w, a, _ in (words or {}).get(s["src"], []) if s["in"] <= a < s["out"])
+        v = second_look.look(film, cfg["rules"], said)
     if not v:
         raise NoViewer
     return v
@@ -307,7 +311,7 @@ def main() -> int:
         if not a.dry_run:
             film = reel.build(o, ROOT / "work" / "recipes")
             try:
-                v = judge(client, film, o, cfg)
+                v = judge(client, film, o, cfg, words)
             except NoViewer:
                 f.unlink(); raise
             print(f"  {'KEEP' if good(v) else 'no'}: {json.dumps(v, ensure_ascii=False)[:500]}", flush=True)
