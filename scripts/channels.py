@@ -56,6 +56,20 @@ def due(name: str, sched: dict, per_day: int, done: list[dict], now: datetime) -
     return bool(start) and now >= start + timedelta(minutes=zlib.crc32(name.encode()) % 75) and not any(t >= start for t in mine) and sum(now - t < DAY for t in mine) < per_day
 
 
+def unseen(name: str, done: list[dict]) -> bool:
+    """YouTube shows this channel to nobody: its last two posts had under 20 views when they were five hours old or more (state/metrics.csv, read every three hours). A channel that is shown has hundreds by then."""
+    tail, seen, f = lambda url: (url or "")[-11:], {}, STATE / "metrics.csv"
+    if f.exists():
+        with open(f, encoding="utf-8") as h:
+            seen = {tail(r["url"]): float(r["views"] or 0) for r in csv.DictReader(h) if r["platform"] == "youtube" and float(r["hours_since_post"] or 0) >= 5}
+    last = [seen[tail(p.get("url"))] for p in done if p["channel"] == name and tail(p.get("url")) in seen][-2:]
+    return len(last) == 2 and max(last) < 20
+
+
+def first_window(sched: dict, now: datetime) -> bool:
+    return bool(start := window_start(sched, now)) and start.strftime("%H:%M") == sched["windows"][0].split("-")[0]
+
+
 def same(hook: str) -> str:
     return re.sub(r"\W+", " ", hook or "").strip().lower()
 
@@ -172,7 +186,9 @@ def main() -> int:
             continue
         if signed_out("youtube", ch.get("handle", name)):
             continue
-        x = pick(name, ch, sorted(q, key=lambda r: r.get("yt_fails", 0)), done)
+        if not a.now and unseen(name, done) and not first_window(sched, now):       # one try a day, no reel for nothing (the owner, 2 Jan 2027: "do what ever to get views")
+            continue
+        x = pick(name, ch, sorted(q, key=lambda r: (r.get("yt_fails", 0), not r.get("first"))), done)
         if not x or ch.get("new") and not key_of(name, ch).exists():      # new = waits for its first sign-in: no alarm
             continue
         if a.dry_run:

@@ -20,6 +20,16 @@ assert C.due("a", sched, 3, [{"channel": "b", "at": at(8).isoformat()}, {"channe
 assert not C.due("a", sched, 3, [{"channel": "a", "at": (at(13, 20) - timedelta(hours=h)).isoformat()} for h in (5, 10, 20)], at(13, 20)), "three in 24 hours are enough"
 late = [{"channel": "a", "at": (at(13, 20) - timedelta(hours=h)).isoformat()} for h in (23.99, 15, 4.5)]      # yesterday's post in this window was 30 seconds later than now: waiting a full 24 hours pushed every post back until it fell out of its window (4 of 36 lost in 12 days)
 assert C.due("a", sched, 3, late, at(13, 20)), "the same window of yesterday does not count"
+# 2 Jan 2027: five of six channels were shown to nobody and used up 15 reels a day. Such a channel tries one reel a day, in the first window, and is back at three as soon as one is shown
+state_, C.STATE = C.STATE, Path(tempfile.mkdtemp()); u = lambda i: f"https://www.youtube.com/shorts/{i * 11}"                                # noqa: E731
+mine = [{"channel": "a", "url": u(k), "at": (at(13) - timedelta(hours=h)).isoformat()} for k, h in (("x", 33), ("y", 23), ("z", 1))]
+seen = lambda *v: (C.STATE / "metrics.csv").write_text("platform,url,hours_since_post,views\n" + "".join(f"youtube,{u(k)},{h},{n}\n" for k, h, n in v))      # noqa: E731
+assert not C.unseen("a", mine), "no numbers yet: nobody is stuck"
+seen(("x", 8, 0), ("y", 2, 0), ("y", 9, 3), ("z", 1, 0)); assert C.unseen("a", mine) and not C.unseen("b", mine)                                # z is too young to say anything
+seen(("x", 8, 0), ("y", 9, 3), ("y", 12, 340)); assert not C.unseen("a", mine), "shown after all"
+seen(("x", 8, 900), ("y", 9, 0)); assert not C.unseen("a", mine), "one weak reel is no stuck channel"
+assert C.first_window(sched, at(8)) and not C.first_window(sched, at(13)) and not C.first_window(sched, at(18))
+C.STATE = state_
 import post_next as N  # noqa: E402
 root_, N.ROOT = N.ROOT, Path(tempfile.mkdtemp()); (N.ROOT / "campaigns/c").mkdir(parents=True); (N.ROOT / "config").mkdir(); (N.ROOT / "config/pipeline.yaml").write_text("{}"); (N.ROOT / "campaigns/c/posted.csv").write_text("platform,posted_at\n" + "".join(f"instagram,{p['at']}\n" for p in late)); assert N.posts_today(at(13, 20), "c")[0] == 2
 state_, N.STATE = N.STATE, N.ROOT / "state"; N.STATE.mkdir(); (N.ROOT / "campaigns/c/posted.csv").write_text("platform,posted_at,url\n" + "".join(f"instagram,{p['at']},https://i/{k}\n" for k, p in enumerate(late))); (N.STATE / "ig_posts.json").write_text(json.dumps([{"url": "https://i/2"}]))
