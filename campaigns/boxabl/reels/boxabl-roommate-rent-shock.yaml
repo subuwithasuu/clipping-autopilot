@@ -10,8 +10,8 @@ shots:
 - src: Cz9cwL_fqTI
   x: 0.5
   fx: whoosh
-  in: 256.78
-  out: 258.48
+  in: 258.7
+  out: 260.4
 - src: 9ThVUNGj3To
   x: 0.5
   fx: slam
@@ -97,7 +97,7 @@ notes:
   y: 1390
 - at: 12.183333333333334
   until: 14.633333333333333
-  text: MY BEDROOM
+  text: MY FRONT DOOR
   y: 1390
 - at: 14.683333333333334
   until: 17.0
