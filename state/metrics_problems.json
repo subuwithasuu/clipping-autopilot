@@ -1,6 +1,11 @@
 {
- "checked": "2027-01-02T04:59+00:00",
+ "checked": "2027-01-02T09:20+00:00",
  "problems": [
+  {
+   "platform": "facebook",
+   "clip_id": "boxabl_0Cdqs2Q1Vis_545",
+   "error": "429: {\"error\":{\"message\":\"Page Insights is temporarily rate limited. Please try again later.\",\"type\":\"GraphServiceThrottlingHttp429Exception\",\"is_transient\":true,\"code\":4,\"fbtrace_id\":\"Az5ybCQ65B6kLPiHV7Mcruu\"}}"
+  },
   {
    "platform": "instagram",
    "clip_id": "boxabl-studio-13",
