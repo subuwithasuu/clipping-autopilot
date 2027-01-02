@@ -1,0 +1,136 @@
+id: boxabl-roommate-revenge-move-out
+campaign: boxabl
+title: 'My ex wouldn''t leave so I got a house in a box 😭 @BOXABL #Shorts'
+caption: Would you move into your own backyard unit to escape your ex? @BOXABL
+why: A wild motorcycle stunt opening captures attention before revealing a hilarious moving out story. (form of Nm08mCLTJ2o)
+headline:
+- Living with *MY EX*
+- is getting crazy 💀
+shots:
+- src: b9erzF6LHKI
+  x: 0.52
+  fx: whoosh
+  in: 114.86
+  out: 115.84
+- src: b9erzF6LHKI
+  x: 0.5
+  fx: pop
+  in: 112.29
+  out: 113.61
+  speed: 1.2
+- src: 5Lo54Lx7MCU
+  x: 0.6
+  fx: slam
+  in: 91.9
+  out: 92.8
+  speed: 1.5
+- src: 5Lo54Lx7MCU
+  x: 0.2
+  fx: whoosh
+  in: 196.74
+  out: 199.24
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  fx: ding
+  in: 222.54
+  out: 224.82
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  fx: pop
+  in: 226.5
+  out: 227.5
+- src: 5Lo54Lx7MCU
+  x: 0.8
+  fx: slam
+  in: 242.18
+  out: 244.68
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  fx: tick
+  in: 269.34
+  out: 270.42
+- src: 5Lo54Lx7MCU
+  x: 0.5
+  fx: ding
+  in: 271.84
+  out: 274.12
+- src: b9erzF6LHKI
+  x: 0.5
+  fx: cash
+  in: 46.66
+  out: 48.74
+- src: IBV7eIH3Bdw
+  x: 0.5
+  fx: pop
+  in: 9.14
+  out: 10.08
+music:
+  genre: phonk
+  seed: 12
+  turn: 2.066666666666667
+  gain: 1.0
+tall: 1400
+head_y: 215
+caps_y: 1400
+notes:
+- at: 0.05
+  until: 0.9666666666666667
+  text: NO MORE DRAMA
+  y: 1390
+- at: 1.0166666666666666
+  until: 2.066666666666667
+  text: towing my new home
+  y: 1390
+- at: 2.1166666666666667
+  until: 2.6666666666666665
+  text: unfolding the walls
+  y: 1390
+- at: 2.7166666666666663
+  until: 5.166666666666667
+  text: walking inside prototype
+  y: 1390
+- at: 5.216666666666667
+  until: 7.433333333333334
+  text: kitchen locked in
+  y: 1390
+- at: 7.483333333333333
+  until: 8.433333333333334
+  text: my own bed finally
+  y: 1390
+- at: 8.483333333333334
+  until: 10.933333333333334
+  text: door locked forever
+  y: 1390
+- at: 10.983333333333334
+  until: 12.0
+  text: laundry included
+  y: 1390
+- at: 12.05
+  until: 14.266666666666667
+  text: full size sink
+  y: 1390
+- at: 14.316666666666668
+  until: 16.333333333333332
+  text: best $50,000 spent
+  y: 1390
+- at: 16.383333333333333
+  until: 17.266666666666666
+  text: living in peace
+  y: 1390
+bubbles:
+- at: 0.0
+  until: 2.066666666666667
+  who: them
+  text: who ate my leftovers??
+- at: 1.12
+  until: 2.066666666666667
+  who: me
+  text: I moved to the backyard lol
+- at: 2.22
+  until: 17.266666666666666
+  who: them
+  text: wait you brought a WHOLE HOUSE?!
+- at: 8.58
+  until: 17.266666666666666
+  who: me
+  text: bye forever 👋

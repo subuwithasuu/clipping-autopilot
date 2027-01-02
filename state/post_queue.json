@@ -3739,5 +3739,23 @@
    "startupstagedaily"
   ],
   "first": 3
+ },
+ {
+  "id": "boxabl-roommate-revenge-move-out",
+  "campaign": "boxabl",
+  "file": "work/recipes/boxabl-roommate-revenge-move-out.mp4",
+  "caption": "Would you move into your own backyard unit to escape your ex? @BOXABL",
+  "title": "My ex wouldn't leave so I got a house in a box 😭 @BOXABL #Shorts",
+  "hook": "Living with *MY EX* is getting crazy 💀",
+  "hook_style": "recipe",
+  "source": "b9erzF6LHKI",
+  "created": "2027-01-02T12:31:53+00:00",
+  "status": "asked",
+  "note": "waits for the owner's yes",
+  "marks": {
+   "stops_the_thumb": 7,
+   "clear_without_sound": 8,
+   "makes_you_feel": 7
+  }
  }
 ]
