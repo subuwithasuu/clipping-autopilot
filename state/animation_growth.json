@@ -1226,13 +1226,13 @@
  },
  "https://www.youtube.com/shorts/89AU9wyvmUo": {
   "status": "failed",
-  "why": "vision score 5.0 < 7.0: increase text contrast against the light background and center the headline properly | vision score 5.3 < 7.0: Ensure elements entering or exiting the frame don't awkwardly clip against the container border (like the yellow ticket sliding off the top edge in frames 3-4).",
-  "tries": 4
+  "why": "vision score 5.3 < 7.0: Increase contrast between the elements and background by using a distinct dark navy panel as specified instead of monochromatic green tones.",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/q_1XF6dK-GE": {
   "status": "failed",
-  "why": "nothing moves",
-  "tries": 3
+  "why": "vision score 6.3 < 7.0: Add depth and easing to the expanding green pulse in frame 1 so it feels like an intentional radar/sonar scan rather than an abrupt shrink-to-nothing.",
+  "tries": 6
  },
  "https://www.youtube.com/shorts/jTMJ9DSFQfY": {
   "status": "built",
@@ -1251,5 +1251,26 @@
   "slug": "earth_impact_bloom",
   "score": 7.7,
   "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://www.youtube.com/shorts/rUuFRvCma-c": {
+  "status": "built",
+  "slug": "beat_progress_glide",
+  "score": 7.7,
+  "model": "nvidia/nvidia/nemotron-3-ultra-550b-a55b"
+ },
+ "https://www.youtube.com/shorts/GP4t1ZfqGR0": {
+  "status": "failed",
+  "why": "draws almost nothing beyond text (coverage 0.057, need >= 0.110): enlarge the main shapes 3x as solid filled blobs/bars (200+ px, fill #60a5fa/#fbbf24/#4ade80), not outlines or small icons",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/kQAk85BgizQ": {
+  "status": "failed",
+  "why": "no candidate produced",
+  "tries": 3
+ },
+ "https://www.youtube.com/shorts/O1j2F3xBW34": {
+  "status": "failed",
+  "why": "nothing moves | vision score 6.3 < 7.0: Increase the contrast between the background and foreground elements and refine the color palette to avoid muddy brown tones.",
+  "tries": 2
  }
 }

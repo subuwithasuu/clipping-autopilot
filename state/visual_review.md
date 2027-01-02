@@ -206,3 +206,6 @@ review failed: HTTP Error 429: Too Many Requests
 
 ## 2027-01-01 boxabl-elon-50k.mp4
 review failed: HTTP Error 429: Too Many Requests
+
+## 2027-01-02 boxabl-crane-delivery-drop.mp4
+review failed: HTTP Error 429: Too Many Requests
