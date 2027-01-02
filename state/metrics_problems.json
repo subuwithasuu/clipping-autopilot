@@ -1,9 +1,14 @@
 {
- "checked": "2027-01-01T20:11+00:00",
+ "checked": "2027-01-02T04:59+00:00",
  "problems": [
   {
    "platform": "instagram",
    "clip_id": "boxabl-studio-13",
+   "error": "post not found on our Instagram account"
+  },
+  {
+   "platform": "instagram",
+   "clip_id": "boxabl-kicks-a-house",
    "error": "post not found on our Instagram account"
   },
   {
@@ -14,6 +19,16 @@
   {
    "platform": "instagram",
    "clip_id": "harley-wrestling-cruise",
+   "error": "post not found on our Instagram account"
+  },
+  {
+   "platform": "instagram",
+   "clip_id": "harley-reel-3",
+   "error": "post not found on our Instagram account"
+  },
+  {
+   "platform": "instagram",
+   "clip_id": "harley-reel-8",
    "error": "post not found on our Instagram account"
   },
   {
@@ -69,6 +84,16 @@
   {
    "platform": "instagram",
    "clip_id": "pokemon-childhood",
+   "error": "post not found on our Instagram account"
+  },
+  {
+   "platform": "instagram",
+   "clip_id": "pokemon-app-vs-paid",
+   "error": "post not found on our Instagram account"
+  },
+  {
+   "platform": "instagram",
+   "clip_id": "pokemon-73-cents",
    "error": "post not found on our Instagram account"
   }
  ]

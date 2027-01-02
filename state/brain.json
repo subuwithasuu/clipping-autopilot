@@ -1,15 +1,6 @@
 {
  "log": [
   {
-   "at": "2026-12-11T12:33+00:00",
-   "stage": "publish",
-   "result": "posted growth_20261210-0335 (instagram,facebook)",
-   "next_action": "early_signals: measure retention at 6-48 h",
-   "to": "early_signals",
-   "done": true,
-   "closed_by": "unknown"
-  },
-  {
    "at": "2026-12-11T14:02+00:00",
    "stage": "publish",
    "result": "posted growth_20261210-0412 (instagram,facebook)",
@@ -1731,7 +1722,8 @@
    "result": "posted growth_20261231-1118 (instagram,facebook)",
    "next_action": "early_signals: measure retention at 6-48 h",
    "to": "early_signals",
-   "done": false
+   "done": true,
+   "closed_by": "unknown"
   },
   {
    "at": "2027-01-01T13:33+00:00",
@@ -1741,6 +1733,14 @@
    "to": "style",
    "done": true,
    "closed_by": "unknown"
+  },
+  {
+   "at": "2027-01-02T04:59+00:00",
+   "stage": "early_signals",
+   "result": "17 clips, median watch 14%; looks nudged {}",
+   "next_action": "diagnose weak clips (review3) and tell the picker",
+   "to": "diagnose",
+   "done": false
   }
  ],
  "weights": {

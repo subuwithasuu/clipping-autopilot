@@ -117,27 +117,36 @@
   "length": -467
  },
  "boxabl-studio-05": {
-  "hours": 31.7,
+  "hours": 40.5,
   "watch_ratio": -0.068,
-  "views_per_h": 3.79,
+  "views_per_h": 2.96,
   "look": "",
   "hook_style": "studio_batch",
   "formula": "",
   "length": -107
  },
  "parrot-68aa6ef0": {
-  "hours": 22.2,
+  "hours": 31.0,
   "watch_ratio": 0.248,
-  "views_per_h": 6.98,
+  "views_per_h": 5.0,
   "look": "",
   "hook_style": "headline",
   "formula": "",
   "length": 38
  },
  "boxabl-santa-late": {
-  "hours": 7.7,
+  "hours": 16.5,
   "watch_ratio": 0.123,
-  "views_per_h": 16.23,
+  "views_per_h": 7.58,
+  "look": "",
+  "hook_style": "recipe",
+  "formula": "",
+  "length": 38
+ },
+ "boxabl-elon-50k": {
+  "hours": 11.5,
+  "watch_ratio": 0.205,
+  "views_per_h": 12.0,
   "look": "",
   "hook_style": "recipe",
   "formula": "",
