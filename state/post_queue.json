@@ -1562,10 +1562,14 @@
   "hook_style": "recipe",
   "source": "0Cdqs2Q1Vis",
   "created": "2026-12-31T11:45:59+00:00",
-  "status": "approved",
+  "status": "posted",
   "note": "approved by the owner",
   "youtube": "https://www.youtube.com/shorts/aJe1D2ZmVko",
-  "instagram": "ready"
+  "instagram": "ready",
+  "posted_at": "2027-01-02T12:30:22Z",
+  "links": {
+   "instagram": "https://www.instagram.com/reel/DhsYgzyM6PL/"
+  }
  },
  {
   "id": "boxabl-rent-raise",
@@ -2100,7 +2104,7 @@
   "status": "by_hand",
   "note": "passed the strict look, goes out without asking",
   "youtube": "ready",
-  "instagram": "ready",
+  "instagram": "https://www.instagram.com/reel/DhsZFfcNNwH/",
   "first": 1,
   "channels": [
    "lastry-q9u"
@@ -3657,8 +3661,8 @@
   "created": "2027-01-02T12:19:39+00:00",
   "status": "approved",
   "note": "made by hand, looked at, goes out without asking",
-  "youtube": "ready",
-  "instagram": "ready",
+  "youtube": "https://www.youtube.com/shorts/lrHtYgNRaDw",
+  "instagram": "https://www.instagram.com/reel/DhsY7bVIPFW/",
   "channels": [
    "startupstagedaily"
   ],
@@ -3676,7 +3680,7 @@
   "created": "2027-01-02T12:19:39+00:00",
   "status": "approved",
   "note": "made by hand, looked at, goes out without asking",
-  "youtube": "ready",
+  "youtube": "https://www.youtube.com/shorts/xhYtx9pwYtM",
   "instagram": "ready",
   "channels": [
    "pitchroomdaily"

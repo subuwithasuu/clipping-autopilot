@@ -218,5 +218,27 @@
   "url": "https://www.youtube.com/shorts/DBuAhEZMdJg",
   "at": "2027-01-01T23:30:20+00:00",
   "public": true
+ },
+ {
+  "channel": "startupstagedaily",
+  "shown_as": "Startup Stage Daily",
+  "clip": "boxabl-things-i-saw",
+  "campaign": "boxabl",
+  "hook": "Things I saw at a house *FACTORY* 🤯",
+  "format": "",
+  "url": "https://www.youtube.com/shorts/lrHtYgNRaDw",
+  "at": "2027-01-02T12:32:45+00:00",
+  "public": true
+ },
+ {
+  "channel": "pitchroomdaily",
+  "shown_as": "Pitch Room Daily",
+  "clip": "boxabl-car-is-extra",
+  "campaign": "boxabl",
+  "hook": "There is a *CAR* inside this house 💀",
+  "format": "",
+  "url": "https://www.youtube.com/shorts/xhYtx9pwYtM",
+  "at": "2027-01-02T12:32:45+00:00",
+  "public": true
  }
 ]
