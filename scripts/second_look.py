@@ -16,7 +16,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 NVIDIA = "https://integrate.api.nvidia.com/v1/chat/completions"
 HOUSES = {"nvidia": (NVIDIA, "NVIDIA_API_KEY"), "groq": ("https://api.groq.com/openai/v1/chat/completions", "GROQ_API_KEY"), "openrouter": ("https://openrouter.ai/api/v1/chat/completions", "OPENROUTER_API_KEY")}
-VIEWERS = [(h, *HOUSES[h], m) for h, m in (("groq", "qwen/qwen3.8-27b"), ("openrouter", "particle-ai/particle-1:free"))]      # only models that were right about known reels: nobody else looks before a reel goes out
+# Only a model that was right about known reels looks before a reel goes out. Tried on 2 Jan 2027 with seven reels: Groq's kept the three good ones and no bad one (200,000 tokens a day, about 45 looks).
+# OpenRouter's particle-ai/particle-1:free sees more but marks everything lower and calls a real BOXABL with a roof a stranger's house; NVIDIA's nemotron-3.5-super-vl-120b-a12b had an outage that day (not tried); Mistral wants money; GitHub's models give no answer.
+VIEWERS = [(h, *HOUSES[h], m) for h, m in (("groq", "qwen/qwen3.8-27b"),)]
 MARKS, LISTS = ("stops_the_thumb", "clear_without_sound", "makes_you_feel"), ("text_errors", "wrong_or_stray_pictures", "breaks_a_rule", "untrue")
 
 
