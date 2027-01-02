@@ -28,6 +28,7 @@ assert not C.unseen("a", mine), "no numbers yet: nobody is stuck"
 seen(("x", 8, 0), ("y", 2, 0), ("y", 9, 3), ("z", 1, 0)); assert C.unseen("a", mine) and not C.unseen("b", mine)                                # z is too young to say anything
 seen(("x", 8, 0), ("y", 9, 3), ("y", 12, 340)); assert not C.unseen("a", mine), "shown after all"
 seen(("x", 8, 900), ("y", 9, 0)); assert not C.unseen("a", mine), "one weak reel is no stuck channel"
+assert [x["id"] for x in C.line([{"id": 1}, {"id": 2, "first": 2}, {"id": 3, "first": 1}, {"id": 4, "first": 1, "yt_fails": 1}], "yt_fails")] == [3, 2, 1, 4]
 assert C.first_window(sched, at(8)) and not C.first_window(sched, at(13)) and not C.first_window(sched, at(18))
 C.STATE = state_
 import post_next as N  # noqa: E402

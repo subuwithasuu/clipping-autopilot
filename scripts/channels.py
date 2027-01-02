@@ -83,6 +83,11 @@ def posted(platform: str) -> set[str]:
     return out
 
 
+def line(queue: list[dict], fails: str) -> list[dict]:
+    """Who is next: a reel the platform refused goes back, first: 1, 2, 3 goes before all the others."""
+    return sorted(queue, key=lambda r: (r.get(fails, 0), r.get("first") or 99))
+
+
 def pick(name: str, ch: dict, queue: list[dict], done: list[dict], field: str = "youtube", only: str = "channels") -> dict | None:
     """The next reel of this channel. A headline that already ran on any of our channels is not used again: viewers and YouTube both take twins for spam.
     Where the brand wants drafts first, only a channel its yes covers ("cleared", scripts/cr_helper.py): the site refuses every other link, and the views earn nothing."""
@@ -188,9 +193,9 @@ def main() -> int:
             continue
         if not a.now and unseen(name, done) and not first_window(sched, now):       # one try a day, no reel for nothing (the owner, 2 Jan 2027: "do what ever to get views")
             continue
-        line = sorted(q, key=lambda r: (r.get("yt_fails", 0), not r.get("first"))); x = pick(name, ch, line, done)
+        x = pick(name, ch, line(q, "yt_fails"), done)
         if not x and ch.get("also") and (a.now or due(name, sched, 1, done, now)):       # its own brand has said yes to nothing: one reel a day of another campaign, so that a channel people are shown does not stand idle
-            x = pick(name, ch | {"campaigns": ch["also"]}, line, done)
+            x = pick(name, ch | {"campaigns": ch["also"]}, line(q, "yt_fails"), done)
         if not x or ch.get("new") and not key_of(name, ch).exists():      # new = waits for its first sign-in: no alarm
             continue
         if a.dry_run:
