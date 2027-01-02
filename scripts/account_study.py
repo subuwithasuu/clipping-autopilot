@@ -61,8 +61,11 @@ def facts(page: str, d: dict, sisters: list[str], win: dict, now: datetime) -> d
     """Counted, not guessed. findings = what is measurably different from pages that are shown to people, the heaviest first."""
     posts = sorted(d["posts"], key=lambda p: p["at"]); month = [p for p in posts if (now - when(p["at"])).days < 30]; ripe = [p for p in month if (now - when(p["at"])).total_seconds() > 86400]
     out, find = {"page": page, "followers": d["followers"], "posts_30_days": len(month)}, []
+    tail = [p["views"] for p in posts if (now - when(p["at"])).total_seconds() > 43200]; stuck = next((i for i, x in enumerate(reversed(tail)) if x >= 20), len(tail))
+    if stuck >= 3:                                                            # the middle of 30 days hides this
+        out["stuck"] = stuck; find.append(f"the last {stuck} posts were shown to nobody (under 20 views each after 12 hours): the platform holds this page back, the reels are not the reason")
     if not ripe:
-        return out | {"findings": ["no post of the last 30 days is older than a day: nothing to measure yet" if month else "nothing posted in the last 30 days: the page sleeps"]}
+        return out | {"findings": find or ["no post of the last 30 days is older than a day: nothing to measure yet" if month else "nothing posted in the last 30 days: the page sleeps"]}
     v = [p["views"] for p in ripe]; best = max(ripe, key=lambda p: p["views"]); quiet = (now - when(posts[-1]["at"])).days
     out |= {"middle_views": round(st.median(v)), "best": {"views": best["views"], "title": best["title"][:90], "url": best["url"]}, "likes_per_1000": round(1000 * sum(p["likes"] for p in ripe) / max(1, sum(v)), 1), "last_posts": [{"views": p["views"], "title": p["title"][:80], "secs": p["secs"]} for p in ripe[-8:]]}
     if quiet >= 3:
@@ -133,7 +136,7 @@ def notices(known: dict, now: datetime) -> list[str]:
 def report(d: dict) -> str:
     read = lambda f, e: json.loads((ROOT / "state" / f).read_text()) if (ROOT / "state" / f).exists() else e; made = {c for c, x in yaml.safe_load((ROOT / "config" / "format_study.yaml").read_text()).items() if isinstance(x, dict) and x.get("cloud", True)}
     tube = yaml.safe_load((ROOT / "config" / "channels.yaml").read_text())["youtube"]; dry = stock(read("post_queue.json", []), tube, read("draft_queue.json", []), made, keyless(), {c for ch in tube.values() for c in ch["campaigns"] if draft_first(ROOT, c)})
-    out = [f"## Every page, {d['day']}", "", *dry, *notices(read("notices.json", {}), datetime.now(timezone.utc)), *waiting(*(json.loads(f.read_text()) if f.exists() else e for f, e in ((ROOT / "state" / "post_queue.json", []), (ROOT / "state" / "brand_reminders.json", {}), (ROOT / "state" / "submit_queue.json", []))), keyless(), [x for x in audit() if (datetime.now(timezone.utc) - when(x["posted"])).days < 7])]
+    out = [f"## Every page, {d['day']}", "", *([f"- **Shown to nobody at the moment**: {', '.join(held)}. Every reel posted there is used up without views"] if (held := [p["page"] for x in d["campaigns"].values() for p in x["pages"] if p.get("stuck")]) else []), *dry, *notices(read("notices.json", {}), datetime.now(timezone.utc)), *waiting(*(json.loads(f.read_text()) if f.exists() else e for f, e in ((ROOT / "state" / "post_queue.json", []), (ROOT / "state" / "brand_reminders.json", {}), (ROOT / "state" / "submit_queue.json", []))), keyless(), [x for x in audit() if (datetime.now(timezone.utc) - when(x["posted"])).days < 7])]
     for c, x in d["campaigns"].items():
         out += [f"### {c}: winners get {x['winners']['middle_views']:,} views, {x['winners']['secs']} seconds long" if x["winners"].get("middle_views") else f"### {c}", ""]
         for p in sorted(x["pages"], key=lambda p: -p.get("middle_views", -1)):
