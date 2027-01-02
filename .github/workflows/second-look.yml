@@ -3,7 +3,7 @@ name: Reserve viewers, a trial
 on:
   workflow_dispatch:
     inputs: {ids: {description: "finished reels of the release clips", required: true}}
-permissions: {contents: read, models: read}
+permissions: {contents: read}
 jobs:
   look:
     runs-on: ubuntu-latest
@@ -16,6 +16,5 @@ jobs:
       - run: python scripts/second_look.py ${{ inputs.ids }}
         env:
           GH_TOKEN: ${{ github.token }}
-          GITHUB_MODELS_TOKEN: ${{ github.token }}
-          MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}

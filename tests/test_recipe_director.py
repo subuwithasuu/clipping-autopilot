@@ -136,10 +136,13 @@ from types import SimpleNamespace as N  # noqa: E402
 seen, used = [], []
 assert D.repair(lambda extra: [1, 2, 3], lambda m: seen.append(m) or (("a", "") if m == 1 else (_ for _ in ()).throw(D.NoViewer())), 3, 15) == ["a"] and seen == [1, 2], seen
 D.ask = lambda client, parts, schema, models=None, **k: used.append(models)
+import second_look; heard, answer = [], [None]; second_look.look = lambda film, rules, said: heard.append(said) or answer[0]      # Google has nothing left: the reserve viewer is asked, and when it has nothing either there is no reel
 try:
     D.judge(N(files=N(upload=lambda file: N(state=N(name="ACTIVE"), uri="u", name="n"))), Path("x.mp4"), o, cfg); raise SystemExit("a reel went through without a good viewer")
 except D.NoViewer:
     assert used == [["gemini-3.6-flash", "gemini-3.5-flash"]], used
+answer[0] = {"stops_the_thumb": 8, "clear_without_sound": 8, "makes_you_feel": 8}; w = {o["shots"][0]["src"]: [["hello", o["shots"][0]["in"], o["shots"][0]["in"] + .2], ["later", 99999, 99999.5]]}; o["shots"][0]["say"] = True
+assert D.judge(N(files=N(upload=lambda file: N(state=N(name="ACTIVE"), uri="u", name="n"))), Path("x.mp4"), o, cfg, w) == answer[0] and heard[0] == "" and heard[1] == "hello", heard      # and it is told what the voice says in those seconds, no more
 
 # a film made by hand: the command reads its order, and refuses what would be posted wrongly
 with tempfile.TemporaryDirectory() as t:

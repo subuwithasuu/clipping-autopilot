@@ -16,9 +16,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-from brand_chat import chat, threads, wanted  # noqa: E402
+from brand_chat import chat, clips, threads, wanted  # noqa: E402
 
 BOOK, MOST = ROOT / "state" / "brand_stats.json", 12
+RECORDED = ROOT / "state" / "brand_recordings.json"      # brand -> page -> the day its audience recording went into the brand's own Whop chat
 AUDIENCE = re.compile(r"(?i)analytic|insight|demograph|audience|geograph|countr|\btier|\bt1\b|recording|retention")
 video = lambda url: (re.findall(r"(?:v=|shorts/|youtu\.be/)([\w-]{11})", url or "") or [""])[0]  # noqa: E731
 
@@ -54,14 +55,15 @@ def answer(page, ts: list[dict], posts: list[dict], camps: dict, really: bool = 
             how = "none of our clips is in the list"
         else:
             more, top = bool(AUDIENCE.search(x["text"])), rows[:MOST]
+            asked = {f"{p['platform']} {p['page']}" for p in clips(x, posts)}; got = json.loads(RECORDED.read_text()).get(x["campaign"], {}) if RECORDED.exists() else {}; there = more and bool(asked) and asked <= set(got)
             text = f"Hi! Here are the numbers of our {len(rows)} clip{'s' * (len(rows) > 1)} for {x['campaign'].split('|')[0].strip()}, {sum(r['views'] for r in rows):,} views in all. " + " ".join(f"{k}. {r['title']}: {r['views']:,} views." for k, r in enumerate(top, 1)) \
-                + " The picture shows the links and the time." + (" The audience page with countries and age is a screen recording, I send it as soon as I am at my computer." if more else "")
+                + " The picture shows the links and the time." + (f" The screen recording of the audience page is in your Whop support chat: {', '.join(f'{p} ({datetime.fromisoformat(got[p]):%-d %B})' for p in sorted(asked))}." if there else " The audience page with countries and age is a screen recording, I send it as soon as I am at my computer." if more else "")
             if not really:
                 print(f"  {x['campaign']}: {text}"); continue
             how = chat(page, {"thread": x["id"], "campaign": x["campaign"], "brand": camps.get(x["campaign_id"], {}).get("brand", ""), "text": text, "files": [picture(page, x["campaign"], top)]}, ts, True)
         audience = bool(AUDIENCE.search(x["text"]))
         done[x["key"]] = {"campaign": x["campaign"], "thread": x["id"], "asked": x.get("at", ""), "at": datetime.now(timezone.utc).isoformat(timespec="minutes"), "how": how, "audience": audience, "tries": 2 if how.startswith("not sure") else done.get(x["key"], {}).get("tries", 0) + 1}
-        BOOK.write_text(json.dumps(done, indent=1, ensure_ascii=False)); out.append((x["campaign"], how, audience))
+        BOOK.write_text(json.dumps(done, indent=1, ensure_ascii=False)); out.append((x["campaign"], how, audience and not (rows and there)))
     return out
 
 

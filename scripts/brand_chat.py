@@ -57,6 +57,16 @@ def chat(page, x: dict, ts: list[dict], really: bool) -> str:
     return "sent" if n and not n["theirs"] and n["count"] > (t or {"count": 0})["count"] else "not sure it went out"
 
 
+def whop(campaign: str) -> str:
+    """The brand's support chat on Whop, when our own rules.yaml names it (campaign: stats_chat): there it wants the recordings. Never an address out of a message."""
+    import yaml
+    for f in (ROOT / "campaigns").glob("*/rules.yaml"):
+        c = (yaml.safe_load(f.read_text()) or {}).get("campaign")
+        if isinstance(c, dict) and str(c.get("name", "")).strip().lower() == campaign.strip().lower():
+            return c.get("stats_chat", "")
+    return ""
+
+
 def tail(url: str) -> str:
     return (re.findall(r"(?:v=|shorts/|youtu\.be/|reels?/|videos/)([\w-]+)", url) or [url])[0]
 

@@ -9,7 +9,7 @@ on:
       keep: {description: "reels to keep", default: "5"}
       ids: {description: "only ask about these finished orders (built when needed)", default: ""}
       ask: {description: "no = a trial: keep the films as a download, no mail to the owner", default: "yes"}
-permissions: {contents: write, issues: write, models: read}
+permissions: {contents: write, issues: write}
 concurrency: {group: recipe-reels}
 jobs:
   reels:
@@ -21,8 +21,6 @@ jobs:
       NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
       OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-      MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
-      GITHUB_MODELS_TOKEN: ${{ github.token }}      # GitHub's own free models, the reserve viewer (scripts/second_look.py)
       C: ${{ inputs.campaign || 'boxabl' }}
       IDS: ${{ inputs.ids }}
       MAKE: ${{ inputs.make || '8' }}

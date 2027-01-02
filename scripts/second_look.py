@@ -10,11 +10,12 @@ import os
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-GITHUB, MISTRAL, ROUTER = "https://models.github.ai/inference/chat/completions", "https://api.mistral.ai/v1/chat/completions", "https://openrouter.ai/api/v1/chat/completions"
-VIEWERS = [("github", GITHUB, "GITHUB_MODELS_TOKEN", "openai/gpt-4.1"), ("github", GITHUB, "GITHUB_MODELS_TOKEN", "openai/gpt-4o"), ("mistral", MISTRAL, "MISTRAL_API_KEY", "mistral-medium-latest"), ("openrouter", ROUTER, "OPENROUTER_API_KEY", "google/gemma-4-31b-it:free")]
+GROQ, ROUTER = "https://api.groq.com/openai/v1/chat/completions", "https://openrouter.ai/api/v1/chat/completions"
+VIEWERS = [("groq", GROQ, "GROQ_API_KEY", "qwen/qwen3.8-27b"), ("openrouter", ROUTER, "OPENROUTER_API_KEY", "google/gemma-4-31b-it:free")]      # tried on 2 Jan 2027 with seven known reels: Groq's model kept the three good ones and no bad one, 100 looks a day, about one a minute. Mistral wants money now, GitHub's models give no answer
 MARKS, LISTS = ("stops_the_thumb", "clear_without_sound", "makes_you_feel"), ("text_errors", "wrong_or_stray_pictures", "breaks_a_rule", "untrue")
 
 
@@ -25,10 +26,13 @@ def sheets(film: Path) -> list[bytes]:
     return [half(0), half(1)]
 
 
-def call(url: str, key: str, model: str, text: str, images: list[bytes]) -> dict:
+def call(url: str, key: str, model: str, text: str, images: list[bytes], again: int = 3) -> dict:
     import requests
     r = requests.post(url, headers={"Authorization": f"Bearer {key}"}, timeout=120, json={"model": model, "temperature": .2, "response_format": {"type": "json_object"}, "messages": [{"role": "user", "content": [
         {"type": "text", "text": text}, *({"type": "image_url", "image_url": {"url": "data:image/jpeg;base64," + base64.b64encode(i).decode()}} for i in images)]}]})
+    wait = re.search(r"try again in (?:(\d+)m)?([\d.]+)s", r.text) if r.status_code == 429 and again else None
+    if wait and (secs := int(wait[1] or 0) * 60 + float(wait[2])) < 90:            # a limit for this minute, not for the day
+        time.sleep(secs + 1); return call(url, key, model, text, images, again - 1)
     if not r.ok:
         raise RuntimeError(f"HTTP {r.status_code}: {r.text[:160]}")
     return json.loads(re.sub(r"^```(?:json)?|```$", "", r.json()["choices"][0]["message"]["content"].strip()).strip())

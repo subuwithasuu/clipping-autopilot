@@ -24,4 +24,11 @@ S.BOOK.unlink(); out = go("Please send a screen recording of your audience analy
 assert "recording" not in S.BOOK.read_text()                                                                                       # state/ is public: never the brand's words
 S.BOOK.unlink(); says[0] = "no message box"; go("send stats please"); go("send stats please"); n = len(sent); assert go("send stats please") == [] and len(sent) == n      # two tries, then it is the owner's
 S.BOOK.unlink(); says[0] = "not sure it went out"; go("send stats please"); n = len(sent); assert go("send stats please") == [] and len(sent) == n                        # in doubt never twice
+import brand_chat as B  # noqa: E402
+S.BOOK.unlink(); says[0] = "sent"; S.RECORDED = T / "rec.json"; S.RECORDED.write_text(json.dumps({"Brand": {"youtube us": "2027-01-02"}})); q = "Please send a screen recording of your audience analytics in our whop support chat"
+ask = lambda: S.answer(None, [{**thread(q)[0], "url": posts[0]["url"]}], posts, {"c": {"brand": "Brand Inc"}})                       # noqa: E731
+assert ask() == [("Brand", "sent", False)] and "in your Whop support chat" in sent[-1]["text"] and "2 January" in sent[-1]["text"] and "computer" not in sent[-1]["text"]      # the recording of that page is there already: nobody has to open the Mac
+assert json.loads(S.BOOK.read_text())["stats:t1:2027-01-01T10:00:00Z"]["audience"] is True                                          # a fresh one follows when the Mac is open anyway
+S.BOOK.unlink(); S.RECORDED.write_text(json.dumps({"Brand": {"instagram us": "2027-01-02"}})); assert ask() == [("Brand", "sent", True)] and "computer" in sent[-1]["text"]      # another page's recording is no answer
+B.ROOT = T; (T / "campaigns" / "x").mkdir(parents=True); (T / "campaigns" / "x" / "rules.yaml").write_text("campaign: {name: 'Brand !', stats_chat: brandhouse}"); assert B.whop("brand !") == "brandhouse" and B.whop("Other") == ""      # only an address the owner's own rules name
 print("PROVEN")

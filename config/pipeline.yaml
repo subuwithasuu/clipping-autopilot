@@ -34,6 +34,7 @@ windows:                        # page: [its own Chrome profile, port]. Where it
   youtube capitalbriefdailyhq: [chrome-brands/dealdesk, 9337]
   youtube retroanimedispatchhq: [chrome-brands/dealdesk, 9337]
   youtube lastry-q9u: [chrome-brands/pokemon, 9341]
+  whop clipperazzi: [~/.cliphelper-chrome, 9226]      # the Pokemon brand's support chat on Whop (addons/whop_chat.py); the owner signed in there on 2 Jan 2027
   # Instagram pages: the true page of every window, read on 1 Jan 2027 (the folder names are old and say nothing)
   instagram startupstagedaily: [chrome-brands/boardroom, 9331]
   instagram ventureclipdaily: [chrome-brands/startupstage, 9332]

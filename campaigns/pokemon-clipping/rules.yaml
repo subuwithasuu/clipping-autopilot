@@ -2,6 +2,7 @@ campaign:
   name: Pokemon Clipping !
   url: https://contentrewards.com/c/campaigns/079cf4a5-9629-4a7a-b4e8-ca33d5b40258
   joined_on: '2026-12-23'
+  stats_chat: clipperazzi      # this brand wants audience recordings in its support chat on whop.com/clipperazzi, not on Content Rewards (1 Jan 2027)
   approved_by_owner: true
   created_by: cr_helper rules (Gemini) - check once
 creator:
